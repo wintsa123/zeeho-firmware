@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、findPossibleEncodings。以下功能依据静态注释推断。
+共享库 · findPossibleEncodings、cs\_malloc、cs\_free。以下功能依据静态注释推断。
 
-- [0x1140c](functions/0x1140c.c) ELF 退出清理，0x391d0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x11378 调用 \_\_cxa\_finalize，再调用 0x113ac 并将该字节置 1。
-- [0x11388](functions/0x11388.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x11484](functions/0x11484.c) 查找 PossibleEncodings。
+- [0x11618](functions/0x11618.c) 分配堆内存 并返回调用结果。
+- [0x1161c](functions/0x1161c.c) 释放堆内存（free）。
 
 ## 调用线索
 
-[0x1140c](functions/0x1140c.c) → [0x113ac](functions/0x113ac.c) · [0x11484](functions/0x11484.c) → [0x11450](functions/0x11450.c) · [0x11290](functions/0x11290.c) → [0x11388](functions/0x11388.c) · [0x118a4](functions/0x118a4.c) → [0x1183c](functions/0x1183c.c) · [0x11b70](functions/0x11b70.c) → [0x11b08](functions/0x11b08.c)
+[0x11484](functions/0x11484.c) → [0x11450](functions/0x11450.c) · [0x11290](functions/0x11290.c) → [0x11388](functions/0x11388.c) · [0x1140c](functions/0x1140c.c) → [0x113ac](functions/0x113ac.c) · [0x118a4](functions/0x118a4.c) → [0x1183c](functions/0x1183c.c) · [0x11b70](functions/0x11b70.c) → [0x11b08](functions/0x11b08.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `288ab0bb45c120eb` 和地址查找待复核项。

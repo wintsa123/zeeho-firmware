@@ -6,7 +6,7 @@
 
 正文 364 · 未确认 70 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
-建议从 0x17ac4 → 0x17a40 → 0x17b08 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x17b08 → 0x17b3c → 0x17b72 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -198,7 +198,7 @@
 | [0x17a40](0x17a40.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x17a64](0x17a64.c) | `FUN_00017a64` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x17a90](0x17a90.c) | `FUN_00017a90` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x17ac4](0x17ac4.c) | `_FINI_0` | ELF 退出清理，0x2c374 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x179d8 调用 \_\_cxa\_finalize，再调用 0x17a64 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x17ac4](0x17ac4.c) | `_FINI_0` | ELF 退出清理，0x2c374 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x179d8 调用 \_\_cxa\_finalize，再调用 0x17a64 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x17b04](0x17b04.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x17b08](0x17b08.c) | `QByteArray::~QByteArray` | 析构 QByteArray 对象。 | 已注释 | — |
 | [0x17b3c](0x17b3c.c) | `QMagicsoundPlugin::QMagicsoundPlugin` | 构造 QMagicsoundPlugin 对象。 | 已注释 | — |
@@ -271,7 +271,7 @@
 | [0x18f62](0x18f62.c) | `QMagicsoundAudioOutput::close` | 功能未能确认；可见对 timerStop、audio::SPAudioTrack::destroy 的调用。 | 待确认 | — |
 | [0x18fa0](0x18fa0.c) | `QMagicsoundAudioOutput::~QMagicsoundAudioOutput` | 析构 QMagicsoundAudioOutput 对象。 | 已注释 | — |
 | [0x19028](0x19028.c) | `QMagicsoundAudioOutput::~QMagicsoundAudioOutput` | 析构 QMagicsoundAudioOutput 对象。 | 已注释 | — |
-| [0x1903c](0x1903c.c) | `QMagicsoundAudioOutput::bytesFree` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001904a） |
+| [0x1903c](0x1903c.c) | `QMagicsoundAudioOutput::bytesFree` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001904a） .text Thumb，入口 ldr r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
 | [0x19050](0x19050.c) | `QMagicsoundAudioOutput::periodSize` | 读取并返回 this 偏移 0x28 处的字段。 | 已注释 | — |
 | [0x19054](0x19054.c) | `QMagicsoundAudioOutput::setBufferSize` | QMagicsoundAudioOutput：设置 BufferSize。 | 已注释 | — |
 | [0x1905e](0x1905e.c) | `QMagicsoundAudioOutput::bufferSize` | 读取并返回 this 偏移 0x24 处的字段。 | 已注释 | — |
@@ -281,7 +281,7 @@
 | [0x190c4](0x190c4.c) | `QMagicsoundAudioOutput::setFormat` | QMagicsoundAudioOutput：设置 格式。 | 已注释 | — |
 | [0x190d2](0x190d2.c) | `QMagicsoundAudioOutput::format` | 功能未能确认；可见对 QAudioFormat::QAudioFormat 的调用。 | 待确认 | — |
 | [0x190e0](0x190e0.c) | `QMagicsoundAudioOutput::elapsedUSecs` | 功能未能确认；可见对 QTime::elapsed 的调用。 | 待确认 | — |
-| [0x190fe](0x190fe.c) | `QMagicsoundAudioOutput::reset` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019102） |
+| [0x190fe](0x190fe.c) | `QMagicsoundAudioOutput::reset` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019102） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x19104](0x19104.c) | `QMagicsoundAudioOutput::setError` | QMagicsoundAudioOutput：设置 Error。 | 已注释 | — |
 | [0x1911c](0x1911c.c) | `QMagicsoundAudioOutput::setState` | QMagicsoundAudioOutput：设置 状态。 | 已注释 | — |
 | [0x19134](0x19134.c) | `QMagicsoundAudioOutput::stop` | 功能未能确认；可见对 QMutexLocker::QMutexLocker、close 的调用。 | 待确认 | — |
@@ -308,7 +308,7 @@
 | [0x199a6](0x199a6.c) | `QMagicsoundAudioInput::close` | 功能未能确认；可见对 QTimer::stop、audio::SPAudioRecord::destroy 的调用。 | 待确认 | — |
 | [0x199d8](0x199d8.c) | `QMagicsoundAudioInput::~QMagicsoundAudioInput` | 析构 QMagicsoundAudioInput 对象。 | 已注释 | — |
 | [0x19a44](0x19a44.c) | `QMagicsoundAudioInput::~QMagicsoundAudioInput` | 析构 QMagicsoundAudioInput 对象。 | 已注释 | — |
-| [0x19a58](0x19a58.c) | `QMagicsoundAudioInput::checkBytesReady` | QMagicsoundAudioInput：检查 BytesReady。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019a66） |
+| [0x19a58](0x19a58.c) | `QMagicsoundAudioInput::checkBytesReady` | QMagicsoundAudioInput：检查 BytesReady。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019a66） .text Thumb，入口 ldr r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
 | [0x19a6c](0x19a6c.c) | `QMagicsoundAudioInput::bytesReady` | 功能未能确认。 | 待确认 | — |
 | [0x19a74](0x19a74.c) | `QMagicsoundAudioInput::setBufferSize` | QMagicsoundAudioInput：设置 BufferSize。 | 已注释 | — |
 | [0x19a78](0x19a78.c) | `QMagicsoundAudioInput::bufferSize` | 读取并返回 this 偏移 0x2c 处的字段。 | 已注释 | — |
@@ -317,7 +317,7 @@
 | [0x19a88](0x19a88.c) | `QMagicsoundAudioInput::notifyInterval` | QMagicsoundAudioInput：通知 Interval。 | 已注释 | — |
 | [0x19a8c](0x19a8c.c) | `QMagicsoundAudioInput::processedUSecs` | 功能未能确认；可见对 QAudioFormat::channelCount、QAudioFormat::sampleSize 的调用。 | 待确认 | — |
 | [0x19ae0](0x19ae0.c) | `QMagicsoundAudioInput::elapsedUSecs` | 功能未能确认；可见对 QTime::elapsed 的调用。 | 待确认 | — |
-| [0x19afe](0x19afe.c) | `QMagicsoundAudioInput::reset` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019b02） |
+| [0x19afe](0x19afe.c) | `QMagicsoundAudioInput::reset` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019b02） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x19b04](0x19b04.c) | `QMagicsoundAudioInput::setError` | QMagicsoundAudioInput：设置 Error。 | 已注释 | — |
 | [0x19b1c](0x19b1c.c) | `QMagicsoundAudioInput::setState` | QMagicsoundAudioInput：设置 状态。 | 已注释 | — |
 | [0x19b34](0x19b34.c) | `QMagicsoundAudioInput::stop` | 功能未能确认；可见对 close、setError 的调用。 | 待确认 | — |

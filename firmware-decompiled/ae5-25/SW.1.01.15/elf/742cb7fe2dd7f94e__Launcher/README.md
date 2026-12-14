@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 200 · 未确认 22 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 200 · 未确认 21 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spapp/bin/Launcher`
 
@@ -29,3 +29,5 @@
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `742cb7fe2dd7f94e` 和地址查找待复核项。

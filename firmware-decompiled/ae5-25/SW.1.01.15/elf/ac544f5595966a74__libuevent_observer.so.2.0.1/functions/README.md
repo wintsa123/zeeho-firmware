@@ -6,7 +6,7 @@
 
 正文 126 · 未确认 20 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
-建议从 0x1326e → 0x13274 → 0x131b8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1326e → 0x13274 → 0x1320c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -80,15 +80,15 @@
 | [0x13134](0x13134.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x13158](0x13158.c) | `FUN_00013158` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x13184](0x13184.c) | `FUN_00013184` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x131b8](0x131b8.c) | `_FINI_0` | ELF 退出清理，0x25130 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x13128 调用 \_\_cxa\_finalize，再调用 0x13158 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x131b8](0x131b8.c) | `_FINI_0` | ELF 退出清理，0x25130 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x13128 调用 \_\_cxa\_finalize，再调用 0x13158 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x131f8](0x131f8.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x131fc](0x131fc.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x1320c](0x1320c.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x13234](0x13234.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x13248](0x13248.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_compare` | 功能未能确认。 | 待确认 | — |
 | [0x13260](0x13260.c) | `android::Mutex::Autolock::~Autolock` | 析构 Autolock 对象。 | 已注释 | — |
-| [0x1326e](0x1326e.c) | `service_utils::UeventObserver::start` | 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x13118 尾跳到 service\_utils::EventLooper::start()，本件目标 0x13924。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x13274](0x13274.c) | `service_utils::UeventObserver::stop` | 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x13068 尾跳到 service\_utils::EventLooper::stop()，本件目标 0x13944。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x1326e](0x1326e.c) | `service_utils::UeventObserver::start` | 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x13118 尾跳到 service\_utils::EventLooper::start()，本件目标 0x13924。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x13274](0x13274.c) | `service_utils::UeventObserver::stop` | 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x13068 尾跳到 service\_utils::EventLooper::stop()，本件目标 0x13944。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x1327a](0x1327a.c) | `android::sp<service_utils::Uevent>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x13294](0x13294.c) | `android::sp<service_utils::EventLooper>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x132ae](0x132ae.c) | `android::sp<android::Looper>::~sp` | 析构 sp 对象。 | 已注释 | — |
@@ -115,7 +115,7 @@
 | [0x13862](0x13862.c) | `service_utils::EventLooper::threadLoop` | 将调用转交给 threadLoop。 | 已注释 | — |
 | [0x13874](0x13874.c) | `service_utils::EventLooper::EventLooper` | 构造 EventLooper 对象。 | 已注释 | — |
 | [0x138a4](0x138a4.c) | `service_utils::EventLooper::EventLooper` | 构造 EventLooper 对象。 | 已注释 | — |
-| [0x13924](0x13924.c) | `service_utils::EventLooper::start` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001393e） |
+| [0x13924](0x13924.c) | `service_utils::EventLooper::start` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001393e） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x13944](0x13944.c) | `service_utils::EventLooper::stop` | 功能未能确认；可见对 android::Looper::wake、android::Thread::join 的调用。 | 待确认 | — |
 | [0x139f0](0x139f0.c) | `service_utils::EventLooper::~EventLooper` | 析构 EventLooper 对象。 | 已注释 | — |
 | [0x139f8](0x139f8.c) | `service_utils::EventLooper::~EventLooper` | 析构 EventLooper 对象。 | 已注释 | — |

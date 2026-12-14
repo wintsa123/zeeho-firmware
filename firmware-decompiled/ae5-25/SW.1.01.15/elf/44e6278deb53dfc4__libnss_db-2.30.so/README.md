@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、\_DT\_INIT。以下功能依据静态注释推断。
+共享库。以下功能依据静态注释推断。
 
-- [0x11400](functions/0x11400.c) ELF 退出清理，0x260d4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x111cc 调用 \_\_cxa\_finalize，再调用 0x113a0 并将该字节置 1。
-- [0x11370](functions/0x11370.c) 按 Thumb 解码后可见直接调用 abort 终止进程。
-- [0x11194](functions/0x11194.c) 将调用转交给 FUN\_0001137c，不传入参数。
+- [0x1137c](functions/0x1137c.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+- [0x113a0](functions/0x113a0.c) 直接返回，伪代码中未见其他操作。
+- [0x113cc](functions/0x113cc.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 
@@ -29,3 +29,5 @@
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `44e6278deb53dfc4` 和地址查找待复核项。

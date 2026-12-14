@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、destroyCallee。以下功能依据静态注释推断。
+共享库 · destroyCallee、\~MetaDataService。以下功能依据静态注释推断。
 
-- [0x1365c](functions/0x1365c.c) ELF 退出清理，0x2710c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x135c0 调用 \_\_cxa\_finalize，再调用 0x135fc 并将该字节置 1。
-- [0x135d8](functions/0x135d8.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x136ac](functions/0x136ac.c) MetaDataService：销毁 Callee。
+- [0x136b8](functions/0x136b8.c) 析构 MetaDataService 对象。
+- [0x136e4](functions/0x136e4.c) 析构 MetaDataService 对象。
 
 ## 调用线索
 
-[0x1365c](functions/0x1365c.c) → [0x135fc](functions/0x135fc.c) · [0x13350](functions/0x13350.c) → [0x135d8](functions/0x135d8.c) · [0x133d0](functions/0x133d0.c) → [0x13838](functions/0x13838.c) · [0x13550](functions/0x13550.c) → [0x13744](functions/0x13744.c) · [0x136e4](functions/0x136e4.c) → [0x13744](functions/0x13744.c)
+[0x136e4](functions/0x136e4.c) → [0x13744](functions/0x13744.c) · [0x13350](functions/0x13350.c) → [0x135d8](functions/0x135d8.c) · [0x133d0](functions/0x133d0.c) → [0x13838](functions/0x13838.c) · [0x13550](functions/0x13550.c) → [0x13744](functions/0x13744.c) · [0x1365c](functions/0x1365c.c) → [0x135fc](functions/0x135fc.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `916698f4f53fd7cb` 和地址查找待复核项。

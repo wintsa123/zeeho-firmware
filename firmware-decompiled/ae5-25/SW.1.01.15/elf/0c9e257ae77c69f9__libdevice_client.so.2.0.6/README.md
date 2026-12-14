@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、startup、startup。以下功能依据静态注释推断。
+共享库 · startup、shutdown。以下功能依据静态注释推断。
 
-- [0x1290c](functions/0x1290c.c) ELF 退出清理，0x240f0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x127cc 调用 \_\_cxa\_finalize，再调用 0x128ac 并将该字节置 1。
 - [0x12950](functions/0x12950.c) 通过表中偏移 0x10 处的函数指针转发调用。
 - [0x12960](functions/0x12960.c) 将调用转交给 startup，不传入参数。
+- [0x12974](functions/0x12974.c) 通过表中偏移 0x14 处的函数指针转发调用。
 
 ## 调用线索
 
-[0x1290c](functions/0x1290c.c) → [0x128ac](functions/0x128ac.c) · [0x125a4](functions/0x125a4.c) → [0x12888](functions/0x12888.c) · [0x12f50](functions/0x12f50.c) → [0x12ca8](functions/0x12ca8.c) · [0x12fe0](functions/0x12fe0.c) → [0x12ca8](functions/0x12ca8.c)
+[0x125a4](functions/0x125a4.c) → [0x12888](functions/0x12888.c) · [0x1290c](functions/0x1290c.c) → [0x128ac](functions/0x128ac.c) · [0x12f50](functions/0x12f50.c) → [0x12ca8](functions/0x12ca8.c) · [0x12fe0](functions/0x12fe0.c) → [0x12ca8](functions/0x12ca8.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `0c9e257ae77c69f9` 和地址查找待复核项。

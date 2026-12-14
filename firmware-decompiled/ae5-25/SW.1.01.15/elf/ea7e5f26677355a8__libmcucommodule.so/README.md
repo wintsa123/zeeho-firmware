@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,985 · 未确认 253 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
+正文 1,985 · 未确认 252 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
 
 原件路径 `filesystems/spapp/lib/module/default/libmcucommodule.so`
 
@@ -17,8 +17,8 @@
 MCU 通信及报文分派。以下功能依据静态注释推断。
 
 - [0x4796c](functions/0x4796c.c) 校验动力电池载荷长度为 16 字节，复制到对象 +0x64，取前三字节按电池一、电池二、总电量顺序经 0x470e8 比较再通知。长度不符仅记录日志。
+- [0x470e8](functions/0x470e8.c) 比较缓存引用和新字节，相同返回 0。变化时写回，成员指针可用则发射信号，缺失时仅记录日志，两种变化路径均返回 1。
 - [0x63d44](functions/0x63d44.c) 由 MCUCOMModule::qt\_metacall（0x6792c）转入，按元方法编号分派调用，支持按信号指针反查编号。
-- [0x416d8](functions/0x416d8.c) 从对象偏移 0x120 开始复制 11 个 32 位车辆设置字段到返回缓冲区，参数由寄存器传入。
 
 ## 调用线索
 
@@ -29,5 +29,7 @@ MCU 通信及报文分派。以下功能依据静态注释推断。
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `ea7e5f26677355a8` 和地址查找待复核项。
 
 [跨组件电量链路与待验证项](../../../../battery-review.md)

@@ -6,7 +6,7 @@
 
 正文 293 · 未确认 47 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x16e24 → 0x16da0 → 0x16e92 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x16e92 → 0x16eac → 0x16ec8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -175,7 +175,7 @@
 | [0x16da0](0x16da0.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x16dc4](0x16dc4.c) | `FUN_00016dc4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x16df0](0x16df0.c) | `FUN_00016df0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x16e24](0x16e24.c) | `_FINI_0` | ELF 退出清理，0x2c348 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16d48 调用 \_\_cxa\_finalize，再调用 0x16dc4 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x16e24](0x16e24.c) | `_FINI_0` | ELF 退出清理，0x2c348 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16d48 调用 \_\_cxa\_finalize，再调用 0x16dc4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x16e64](0x16e64.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x16e68](0x16e68.c) | `QtPrivate::RefCount::deref` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
 | [0x16e92](0x16e92.c) | `QByteArray::~QByteArray` | 析构 QByteArray 对象。 | 已注释 | — |
@@ -249,7 +249,7 @@
 | [0x1852a](0x1852a.c) | `FUN_0001852a` | 功能未能确认；可见对 QString、QListData::dispose 的调用。 | 待确认 | — |
 | [0x18558](0x18558.c) | `QFunnyPlayerServicePlugin::create` | 功能未能确认；可见对 QMessageLogger::debug、QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
 | [0x186f8](0x186f8.c) | `QFunnyPlayerServicePlugin::create` | 将调用转交给 create。 | 已注释 | — |
-| [0x18700](0x18700.c) | `QFunnyPlayerServicePlugin::release` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018708） |
+| [0x18700](0x18700.c) | `QFunnyPlayerServicePlugin::release` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018708） .text Thumb，入口 mov r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x1870c](0x1870c.c) | `QFunnyPlayerServicePlugin::release` | 将调用转交给 release。 | 已注释 | — |
 | [0x18714](0x18714.c) | `QFunnyPlayerServicePlugin::supportedFeatures` | 直接返回常量 5。 | 已注释 | — |
 | [0x18718](0x18718.c) | `QFunnyPlayerServicePlugin::supportedFeatures` | 直接返回常量 5。 | 已注释 | — |

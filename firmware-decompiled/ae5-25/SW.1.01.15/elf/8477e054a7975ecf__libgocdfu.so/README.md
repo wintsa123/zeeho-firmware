@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、get\_time\_s。以下功能依据静态注释推断。
+共享库 · get\_time\_s、get\_time\_ms、ThreadUpgradeTimeout。以下功能依据静态注释推断。
 
-- [0x11838](functions/0x11838.c) ELF 退出清理，0x23518 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1178c 调用 \_\_cxa\_finalize，再调用 0x117d4 并将该字节置 1。
-- [0x117b0](functions/0x117b0.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x118e0](functions/0x118e0.c) 读取 time\_s。
+- [0x118f8](functions/0x118f8.c) 读取 time\_ms。
+- [0x11b5c](functions/0x11b5c.c) 使用互斥锁并通过条件变量通知等待者。
 
 ## 调用线索
 
-[0x11838](functions/0x11838.c) → [0x117d4](functions/0x117d4.c) · [0x11434](functions/0x11434.c) → [0x117b0](functions/0x117b0.c) · [0x118f8](functions/0x118f8.c) → [0x12b60](functions/0x12b60.c) · [0x122d0](functions/0x122d0.c) → [0x12148](functions/0x12148.c) · [0x1230c](functions/0x1230c.c) → [0x12148](functions/0x12148.c)
+[0x118f8](functions/0x118f8.c) → [0x12b60](functions/0x12b60.c) · [0x11434](functions/0x11434.c) → [0x117b0](functions/0x117b0.c) · [0x11838](functions/0x11838.c) → [0x117d4](functions/0x117d4.c) · [0x122d0](functions/0x122d0.c) → [0x12148](functions/0x12148.c) · [0x1230c](functions/0x1230c.c) → [0x12148](functions/0x12148.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `8477e054a7975ecf` 和地址查找待复核项。

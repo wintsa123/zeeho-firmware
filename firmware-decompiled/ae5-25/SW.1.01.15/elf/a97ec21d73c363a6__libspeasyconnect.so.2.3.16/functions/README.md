@@ -6,7 +6,7 @@
 
 正文 380 · 未确认 261 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0x12cb8 → 0x13354 → 0x13b70 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x13354 → 0x13b70 → 0x13c4c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -64,7 +64,7 @@
 | [0x12c34](0x12c34.c) | `FUN_00012c34` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x12c58](0x12c58.c) | `FUN_00012c58` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x12c84](0x12c84.c) | `FUN_00012c84` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x12cb8](0x12cb8.c) | `_FINI_0` | ELF 退出清理，0x2d18c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x12bd0 调用 \_\_cxa\_finalize，再调用 0x12c58 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x12cb8](0x12cb8.c) | `_FINI_0` | ELF 退出清理，0x2d18c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x12bd0 调用 \_\_cxa\_finalize，再调用 0x12c58 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x12cf8](0x12cf8.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x12d24](0x12d24.c) | `FUN_00012d24` | 功能未能确认；可见对 speasyconnect::atomic::add 的调用。 | 待确认 | — |
 | [0x12d56](0x12d56.c) | `FUN_00012d56` | 功能未能确认；可见对 speasyconnect::atomic::add 的调用。 | 待确认 | — |
@@ -339,7 +339,7 @@
 | [0x193e0](0x193e0.c) | `FUN_000193e0` | 功能未能确认；函数体调用了 FUN\_000193cc。 | 待确认 | — |
 | [0x1942e](0x1942e.c) | `FUN_0001942e` | 功能未能确认；函数体调用了 FUN\_000165cc。 | 待确认 | — |
 | [0x19464](0x19464.c) | `FUN_00019464` | 功能未能确认；函数体调用了 FUN\_0001942e。 | 待确认 | — |
-| [0x194f4](0x194f4.c) | `FUN_000194f4` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000194f8） |
+| [0x194f4](0x194f4.c) | `FUN_000194f4` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000194f8） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x19650](0x19650.c) | `FUN_00019650` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
 | [0x19688](0x19688.c) | `FUN_00019688` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x1969c](0x1969c.c) | `FUN_0001969c` | 功能未能确认；函数体调用了 FUN\_00012d8e、FUN\_00019650。 | 待确认 | — |
@@ -381,7 +381,7 @@
 | [0x1a100](0x1a100.c) | `FUN_0001a100` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x45 处的操作。 | 待确认 | — |
 | [0x1a3d8](0x1a3d8.c) | `std::vector<service_framework::IPCInt32,std::allocator<service_framework::IPCInt32>>::_M_realloc_insert<service_framework::IPCInt32_const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0x1a4d8](0x1a4d8.c) | `std::vector<service_framework::IPCInt32,std::allocator<service_framework::IPCInt32>>::push_back` | vector：在末尾添加元素。 | 已注释 | — |
-| [0x1a698](0x1a698.c) | `std::_Destroy<service_framework::IPCInt32>` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a69c） |
+| [0x1a698](0x1a698.c) | `std::_Destroy<service_framework::IPCInt32>` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a69c） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1a6a0](0x1a6a0.c) | `std::vector<service_framework::IPCInt32,std::allocator<service_framework::IPCInt32>>::operator=` | vector：执行赋值操作。 | 已注释 | — |
 | [0x1aa7c](0x1aa7c.c) | `FUN_0001aa7c` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
 | [0x1aab4](0x1aab4.c) | `FUN_0001aab4` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |

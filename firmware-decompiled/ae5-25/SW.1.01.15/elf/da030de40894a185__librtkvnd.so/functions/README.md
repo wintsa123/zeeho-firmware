@@ -6,7 +6,7 @@
 
 正文 525 · 未确认 195 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 8 · 已解释 0 · 剩余疑点 8
 
-建议从 0x16834 → 0x167b0 → 0x18314 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x18314 → 0x18698 → 0x1a324 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -285,7 +285,7 @@
 | [0x167b0](0x167b0.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x167d4](0x167d4.c) | `FUN_000167d4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x16800](0x16800.c) | `FUN_00016800` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x16834](0x16834.c) | `_FINI_0` | ELF 退出清理，0x41d10 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x15b50 调用 \_\_cxa\_finalize，再调用 0x167d4 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x16834](0x16834.c) | `_FINI_0` | ELF 退出清理，0x41d10 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x15b50 调用 \_\_cxa\_finalize，再调用 0x167d4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x16860](0x16860.c) | `FUN_00016860` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x16874](0x16874.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x16878](0x16878.c) | `Skt_Read` | 功能未能确认；可见对 poll、\_\_errno\_location 的调用。 | 待确认 | — |
@@ -305,7 +305,7 @@
 | [0x188d8](0x188d8.c) | `rtk_insert_fw_patch_fragment_to_linklist` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
 | [0x18950](0x18950.c) | `rtk_get_fw_patch_link_list` | 功能未能确认；可见对 bw\_debug、rtk\_insert\_fw\_patch\_fragment\_to\_linklist 的调用。 | 待确认 | — |
 | [0x18c4c](0x18c4c.c) | `rtk_get_v2_final_fw` | 功能未能确认；可见对 rtk\_get\_fw\_patch\_link\_list、bw\_debug 的调用。 | 待确认 | — |
-| [0x18e10](0x18e10.c) | `hw_lpm_ctrl_cback` | 功能未能确认；通过 bt\_vendor\_cbacks + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018e36） |
+| [0x18e10](0x18e10.c) | `hw_lpm_ctrl_cback` | 功能未能确认；通过 bt\_vendor\_cbacks + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018e36） .text Thumb，入口 ldr r3, \[pc, #0x28\]。核对间接跳转目标及返回寄存器 |
 | [0x18e44](0x18e44.c) | `FUN_00018e44` | 功能未能确认；可见对 RtbAllocate、memcpy 的调用。 | 待确认 | — |
 | [0x18f2c](0x18f2c.c) | `FUN_00018f2c` | 功能未能确认；可见对 prctl、bw\_debug 的调用。 | 待确认 | — |
 | [0x19088](0x19088.c) | `FUN_00019088` | 功能未能确认；可见对 prctl、bw\_debug 的调用。 | 待确认 | — |
@@ -331,7 +331,7 @@
 | [0x1ae98](0x1ae98.c) | `FUN_0001ae98` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
 | [0x1af48](0x1af48.c) | `FUN_0001af48` | 功能未能确认；可见对 prctl、bw\_debug 的调用。 | 待确认 | — |
 | [0x1bc50](0x1bc50.c) | `userial_vendor_usb_open` | 功能未能确认；可见对 open、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x1bcd0](0x1bcd0.c) | `userial_set_bt_interface_state` | 功能未能确认；通过 DAT\_00047900 + 0x20 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001bcde） |
+| [0x1bcd0](0x1bcd0.c) | `userial_set_bt_interface_state` | 功能未能确认；通过 DAT\_00047900 + 0x20 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001bcde） .text Thumb，入口 ldr r3, \[pc, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x1bce8](0x1bce8.c) | `bt_wake_up_host_mode_set` | 功能未能确认；可见对 bw\_debug、builtin\_strncpy 的调用。 | 待确认 | — |
 | [0x1be00](0x1be00.c) | `upio_init` | 功能未能确认；可见将 0 写入 DAT\_0004899c 的操作。 | 待确认 | — |
 | [0x1be10](0x1be10.c) | `upio_cleanup` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -510,13 +510,13 @@
 | [0x24280](0x24280.c) | `FUN_00024280` | 功能未能确认；可见对 stpcpy、strcpy 的调用。 | 待确认 | — |
 | [0x24584](0x24584.c) | `FUN_00024584` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
 | [0x24664](0x24664.c) | `FUN_00024664` | 功能未能确认；可见对 calloc、bw\_debug 的调用。 | 待确认 | — |
-| [0x24efc](0x24efc.c) | `hw_config_cback` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00025086） |
-| [0x25b10](0x25b10.c) | `hw_config_start` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00025b8e、0x00025b70） |
+| [0x24efc](0x24efc.c) | `hw_config_cback` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00025086） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x25b10](0x25b10.c) | `hw_config_start` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00025b8e、0x00025b70） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x25be8](0x25be8.c) | `FUN_00025be8` | 功能未能确认；可见对 rtk\_check\_epatch\_signature、rtk\_get\_fw\_project\_id 的调用。 | 待确认 | — |
 | [0x25d60](0x25d60.c) | `FUN_00025d60` | 功能未能确认；可见对 stpcpy、strcpy 的调用。 | 待确认 | — |
 | [0x2613c](0x2613c.c) | `FUN_0002613c` | 功能未能确认；可见对 calloc、bw\_debug 的调用。 | 待确认 | — |
-| [0x269d4](0x269d4.c) | `hw_usb_config_cback` | 功能未能确认；可见对 bw\_debug、userial\_vendor\_usb\_ioctl 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00026eaa） |
-| [0x270f4](0x270f4.c) | `hw_usb_config_start` | 功能未能确认；可见对 SUB42、bw\_debug 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002715e） |
+| [0x269d4](0x269d4.c) | `hw_usb_config_cback` | 功能未能确认；可见对 bw\_debug、userial\_vendor\_usb\_ioctl 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00026eaa） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x270f4](0x270f4.c) | `hw_usb_config_start` | 功能未能确认；可见对 SUB42、bw\_debug 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002715e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x271b8](0x271b8.c) | `FUN_000271b8` | 功能未能确认；可见对 bw\_debug、userial\_send\_cmd\_to\_controller 的调用。 | 待确认 | — |
 | [0x272ec](0x272ec.c) | `FUN_000272ec` | 功能未能确认；可见对 fopen、\_\_errno\_location 的调用。 | 待确认 | — |
 | [0x275ac](0x275ac.c) | `rtkbt_heartbeat_cmpl_cback` | 功能未能确认；可见对 bw\_debug、usleep 的调用。 | 待确认 | — |
@@ -536,8 +536,8 @@
 | [0x282d0](0x282d0.c) | `hci_open_firmware_log_file_rtk` | 功能未能确认；可见对 bw\_debug、time 的调用。 | 待确认 | — |
 | [0x28404](0x28404.c) | `hci_log_firmware_debug_packet_rtk` | 功能未能确认；可见对 time、localtime 的调用。 | 待确认 | — |
 | [0x2849c](0x2849c.c) | `hci_close_firmware_log_file` | 功能未能确认；可见对 close 的调用。 | 待确认 | — |
-| [0x284b8](0x284b8.c) | `FUN_000284b8` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000284e8） |
-| [0x28730](0x28730.c) | `FUN_00028730` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028770） |
+| [0x284b8](0x284b8.c) | `FUN_000284b8` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000284e8） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x28730](0x28730.c) | `FUN_00028730` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028770） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
 | [0x289e0](0x289e0.c) | `FUN_000289e0` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
 | [0x28a1c](0x28a1c.c) | `FUN_00028a1c` | 功能未能确认；可见计算前导零位数、检测 32 位加法进位的操作。 | 待确认 | — |
 | [0x28b30](0x28b30.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

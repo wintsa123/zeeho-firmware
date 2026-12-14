@@ -12576,7 +12576,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x02d4769c）"
+      "flow_review": "跳转目标未完全恢复（0x02d4769c）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text NDS32，入口 slti45 a0,0x8。核对 NDS32 长短指令边界"
     },
     {
       "address": "0x2d4836c",
@@ -22403,7 +22405,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x02d74330）"
+      "flow_review": "跳转目标未完全恢复（0x02d74330）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text NDS32，入口 lbi333 a1,[a0 + 0x0]。核对 NDS32 长短指令边界"
     },
     {
       "address": "0x2d743f0",
@@ -39641,7 +39645,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x02ddb944）"
+      "flow_review": "跳转目标未完全恢复（0x02ddb944）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text NDS32，入口 subi45 a0,0x1。核对 NDS32 长短指令边界"
     },
     {
       "address": "0x2ddbb44",
@@ -45495,7 +45501,9 @@
       "control_flow_warning": true,
       "status": "written",
       "reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属",
-      "flow_review": "指令边界重叠（0x02e06654）"
+      "flow_review": "指令边界重叠（0x02e06654）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text NDS32，入口 lbi333 a3,[a1 + 0x0]。从分支源核对重叠指令"
     },
     {
       "address": "0x2e065f8",
@@ -46840,7 +46848,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x02e0c588）"
+      "flow_review": "跳转目标未完全恢复（0x02e0c588）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text NDS32，入口 slti45 a2,0x7。核对 NDS32 长短指令边界"
     },
     {
       "address": "0x2e0c874",
@@ -50351,7 +50361,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x02e22aa6）"
+      "flow_review": "跳转目标未完全恢复（0x02e22aa6）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text NDS32，入口 btgl a0,a0,0x12。核对 NDS32 长短指令边界"
     },
     {
       "address": "0x2e22bbc",
@@ -50405,7 +50417,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x02e22c6c）"
+      "flow_review": "跳转目标未完全恢复（0x02e22c6c）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text NDS32，入口 btgl a0,a0,0x1b。核对 NDS32 长短指令边界"
     },
     {
       "address": "0x2e22cb4",
@@ -50631,7 +50645,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x02e241ae）"
+      "flow_review": "跳转目标未完全恢复（0x02e241ae）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text NDS32，入口 btgl a0,a0,0x1a。核对 NDS32 长短指令边界"
     },
     {
       "address": "0x2e241f8",
@@ -50704,7 +50720,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x02e24300）"
+      "flow_review": "跳转目标未完全恢复（0x02e24300）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text NDS32，入口 btgl a0,a0,0x13。核对 NDS32 长短指令边界"
     },
     {
       "address": "0x2e24364",
@@ -51127,7 +51145,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x02e2544e）"
+      "flow_review": "跳转目标未完全恢复（0x02e2544e）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text NDS32，入口 btgl a0,a0,0x18。核对 NDS32 长短指令边界"
     },
     {
       "address": "0x2e257b8",
@@ -51263,7 +51283,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x02e259be）"
+      "flow_review": "跳转目标未完全恢复（0x02e259be）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text NDS32，入口 btgl a0,a0,0x14。核对 NDS32 长短指令边界"
     },
     {
       "address": "0x2e25aa8",
@@ -51371,7 +51393,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x02e25c7c）"
+      "flow_review": "跳转目标未完全恢复（0x02e25c7c）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text NDS32，入口 btgl a0,a0,0x16。核对 NDS32 长短指令边界"
     },
     {
       "address": "0x2e25d64",
@@ -51557,7 +51581,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x02e26504）"
+      "flow_review": "跳转目标未完全恢复（0x02e26504）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text NDS32，入口 slti45 a1,0x7。核对 NDS32 长短指令边界"
     },
     {
       "address": "0x2e26c80",
@@ -51568,7 +51594,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x02e26ca0）"
+      "flow_review": "跳转目标未完全恢复（0x02e26ca0）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text NDS32，入口 slti45 a0,0x4。核对 NDS32 长短指令边界"
     },
     {
       "address": "0x2e270f8",
@@ -57564,7 +57592,9 @@
       "control_flow_warning": true,
       "status": "written",
       "reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属",
-      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x02e362b0、0x02e337a0）"
+      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x02e362b0、0x02e337a0）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text NDS32，入口 push25 s8,0x40。从分支源核对重叠指令"
     },
     {
       "address": "0x2e32e28",
@@ -60236,7 +60266,9 @@
       "control_flow_warning": true,
       "status": "written",
       "reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属",
-      "flow_review": "指令边界重叠（0x02e51fa2）"
+      "flow_review": "指令边界重叠（0x02e51fa2）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text NDS32，入口 lbi333 a1,[a0 + 0x0]。从分支源核对重叠指令"
     },
     {
       "address": "0x2e42b5c",
@@ -64398,7 +64430,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x02e5d496）"
+      "flow_review": "跳转目标未完全恢复（0x02e5d496）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text NDS32，入口 slti45 a0,0x7。核对 NDS32 长短指令边界"
     },
     {
       "address": "0x2e5d548",
@@ -64652,7 +64686,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x02e5e60c）"
+      "flow_review": "跳转目标未完全恢复（0x02e5e60c）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text NDS32，入口 subi333 a1,a0,0x1。核对 NDS32 长短指令边界"
     },
     {
       "address": "0x2e5e66c",
@@ -71061,7 +71097,9 @@
       "control_flow_warning": true,
       "status": "written",
       "reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属",
-      "flow_review": "指令边界重叠（0x02ede986）"
+      "flow_review": "指令边界重叠（0x02ede986）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text NDS32，入口 push25 s4,0x80。从分支源核对重叠指令"
     },
     {
       "address": "0x2eea514",
@@ -71202,7 +71240,9 @@
       "control_flow_warning": true,
       "status": "written",
       "reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属",
-      "flow_review": "指令边界重叠（0x02f1c240）"
+      "flow_review": "指令边界重叠（0x02f1c240）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text NDS32，入口 push25 s4,0x80。从分支源核对重叠指令"
     },
     {
       "address": "0x2f1be9e",
@@ -71267,7 +71307,9 @@
       "control_flow_warning": true,
       "status": "written",
       "reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属",
-      "flow_review": "指令边界重叠（0x02f30148）"
+      "flow_review": "指令边界重叠（0x02f30148）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text NDS32，入口 push25 s4,0x80。从分支源核对重叠指令"
     },
     {
       "address": "0x2f30022",

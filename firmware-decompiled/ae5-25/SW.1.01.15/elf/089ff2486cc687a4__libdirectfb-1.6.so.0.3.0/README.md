@@ -14,7 +14,7 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · CreateState、CoreGraphicsStateClient\_Flush、CoreGraphicsStateClient\_ReleaseSource。以下功能依据静态注释推断。
+共享库 · CreateState、CoreGraphicsStateClient\_Flush、CoreGraphicsStateClient\_ReleaseSource。以下功能依据静态注释推断。
 
 - [0x3825c](functions/0x3825c.c) 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x33674 尾跳到 dfb\_graphics\_state\_create，本件目标 0x4e840。伪代码可能省略透传参数。
 - [0x3c37c](functions/0x3c37c.c) 从首参数 +0xc 取出转发对象，保留 r1 至 r3，经 0x338e0 尾跳到 CoreGraphicsState\_Flush，本件目标 0x3aa7c。伪代码可能省略透传参数。
@@ -29,3 +29,5 @@
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `089ff2486cc687a4` 和地址查找待复核项。

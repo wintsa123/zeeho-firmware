@@ -879,7 +879,7 @@
 | [0x3090c](0x3090c.c) | `FUN_0003090c` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x30930](0x30930.c) | `FUN_00030930` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x3095c](0x3095c.c) | `FUN_0003095c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x30990](0x30990.c) | `_FINI_0` | ELF 退出清理，0x7f0f4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x30490 调用 \_\_cxa\_finalize，再调用 0x30930 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x30990](0x30990.c) | `_FINI_0` | ELF 退出清理，0x7f0f4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x30490 调用 \_\_cxa\_finalize，再调用 0x30930 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x309d0](0x309d0.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x309d4](0x309d4.c) | `FUN_000309d4` | 功能未能确认；可见对 strlen、std::\_\_cxx11::string::\_M\_create 的调用。 | 待确认 | — |
 | [0x30a28](0x30a28.c) | `QString::~QString` | 析构 QString 对象。 | 已注释 | — |
@@ -1036,7 +1036,7 @@
 | [0x3afb0](0x3afb0.c) | `DisplayControlPrivate::setSecondDisplayVideoSource` | DisplayControlPrivate：设置 SecondDisplayVideoSource。 | 已注释 | — |
 | [0x3b0e0](0x3b0e0.c) | `DisplayControl::startSecondDisplay` | DisplayControl：启动 SecondDisplay。 | 已注释 | — |
 | [0x3b0e8](0x3b0e8.c) | `DisplayControlPrivate::aspectRatioMode` | 功能未能确认；可见对 aspectFromDisplayToQt、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x3b19c](0x3b19c.c) | `DisplayControl::aspectRatioMode` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2f2b0 尾跳到 DisplayControlPrivate::aspectRatioMode() const，本件目标 0x3b0e8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3b19c](0x3b19c.c) | `DisplayControl::aspectRatioMode` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2f2b0 尾跳到 DisplayControlPrivate::aspectRatioMode() const，本件目标 0x3b0e8。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x3b1a4](0x3b1a4.c) | `DisplayControlPrivate::setAspectRatioMode` | DisplayControlPrivate：设置 AspectRatioMode。 | 已注释 | — |
 | [0x3b2bc](0x3b2bc.c) | `DisplayControl::setAspectRatioMode` | DisplayControl：设置 AspectRatioMode。 | 已注释 | — |
 | [0x3b2c4](0x3b2c4.c) | `DisplayControlPrivate::setMainDisplayVideoBlack` | DisplayControlPrivate：设置 MainDisplayVideoBlack。 | 已注释 | — |
@@ -1170,9 +1170,9 @@
 | [0x3f990](0x3f990.c) | `PlatformControl::startVerifyChecksum` | PlatformControl：启动 VerifyChecksum。 | 已注释 | — |
 | [0x3f998](0x3f998.c) | `ChecksumVerifyThread::run` | 功能未能确认；ChecksumVerifyThread run 中可见建立信号连接，间接调用目标待核。 | 待确认 | — |
 | [0x3fb24](0x3fb24.c) | `PlatformControlPrivate::softWareReset` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x3fbbc](0x3fbbc.c) | `PlatformControl::softWareReset` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2f650 尾跳到 PlatformControlPrivate::softWareReset()，本件目标 0x3fb24。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3fbbc](0x3fbbc.c) | `PlatformControl::softWareReset` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2f650 尾跳到 PlatformControlPrivate::softWareReset()，本件目标 0x3fb24。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x3fbc4](0x3fbc4.c) | `PlatformControlPrivate::getDimmerLevel` | PlatformControlPrivate：读取 DimmerLevel。 | 已注释 | — |
-| [0x3fc70](0x3fc70.c) | `PlatformControl::getDimmerLevel` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2eb90 尾跳到 PlatformControlPrivate::getDimmerLevel()，本件目标 0x3fbc4。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3fc70](0x3fc70.c) | `PlatformControl::getDimmerLevel` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2eb90 尾跳到 PlatformControlPrivate::getDimmerLevel()，本件目标 0x3fbc4。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x3fc78](0x3fc78.c) | `AutoPrint::AutoPrint` | 构造 AutoPrint 对象。 | 已注释 | — |
 | [0x3fda8](0x3fda8.c) | `AutoPrint::~AutoPrint` | 析构 AutoPrint 对象。 | 已注释 | — |
 | [0x3fe84](0x3fe84.c) | `PlatformControlPrivate::getPlatformMacID` | 功能未能确认；可见对 AutoPrint::AutoPrint、sprintf 的调用。 | 待确认 | — |
@@ -1180,7 +1180,7 @@
 | [0x40060](0x40060.c) | `PlatformControlPrivate::getPlatformMacName` | 功能未能确认；可见对 AutoPrint::AutoPrint、QMetaObject::tr 的调用。 | 待确认 | — |
 | [0x40240](0x40240.c) | `PlatformControl::getPlatformMacName` | PlatformControl：读取 PlatformMacName。 | 已注释 | — |
 | [0x40250](0x40250.c) | `PlatformControlPrivate::Stop_Animation_Logo` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x402f4](0x402f4.c) | `PlatformControl::Stop_Animation_Logo` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2e918 尾跳到 PlatformControlPrivate::Stop\_Animation\_Logo()，本件目标 0x40250。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x402f4](0x402f4.c) | `PlatformControl::Stop_Animation_Logo` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2e918 尾跳到 PlatformControlPrivate::Stop\_Animation\_Logo()，本件目标 0x40250。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x402fc](0x402fc.c) | `PlatformControl::getUserUpdateData` | PlatformControl：读取 UserUpdateData。 | 已注释 | — |
 | [0x40530](0x40530.c) | `VendorDataControl::saveVendorDataString` | VendorDataControl：保存 VendorDataString。 | 已注释 | — |
 | [0x405f4](0x405f4.c) | `VendorDataControl::saveLanguageData` | VendorDataControl：保存 LanguageData。 | 已注释 | — |
@@ -1260,9 +1260,9 @@
 | [0x4254c](0x4254c.c) | `AudioControl::setBackEarphone` | AudioControl：设置 BackEarphone。 | 已注释 | — |
 | [0x42560](0x42560.c) | `AudioControl::muteBackEarphone` | 功能未能确认；可见对 AudioControlPrivate::muteAudio 的调用。 | 待确认 | — |
 | [0x42570](0x42570.c) | `AudioControlPrivate::getStreamTypeList` | 功能未能确认；可见对 std::\_\_cxx11::string::\_M\_dispose、audio::SPAudioSetting::createVolume 的调用。 | 待确认 | — |
-| [0x426d4](0x426d4.c) | `AudioControl::getStreamTypeList` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2eacc 尾跳到 AudioControlPrivate::getStreamTypeList(std::vector&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, std::allocator&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; &gt; &gt;&amp;)，本件目标 0x42570。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x426d4](0x426d4.c) | `AudioControl::getStreamTypeList` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2eacc 尾跳到 AudioControlPrivate::getStreamTypeList(std::vector&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, std::allocator&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; &gt; &gt;&amp;)，本件目标 0x42570。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x426e0](0x426e0.c) | `AudioControlPrivate::getVolumeByStreamType` | 功能未能确认；可见对 audio::SPAudioSetting::createVolume、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x42924](0x42924.c) | `AudioControl::getVolumeByStreamType` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2e55c 尾跳到 AudioControlPrivate::getVolumeByStreamType(char const\*, unsigned char&amp;)，本件目标 0x426e0。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x42924](0x42924.c) | `AudioControl::getVolumeByStreamType` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2e55c 尾跳到 AudioControlPrivate::getVolumeByStreamType(char const\*, unsigned char&amp;)，本件目标 0x426e0。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x4292c](0x4292c.c) | `AudioControlPrivate::setVolumeByStreamType` | AudioControlPrivate：设置 VolumeByStreamType。 | 已注释 | — |
 | [0x42b64](0x42b64.c) | `AudioControl::setVolumeByStreamType` | AudioControl：设置 VolumeByStreamType。 | 已注释 | — |
 | [0x42b6c](0x42b6c.c) | `AudioControlPrivate::initTracksVolumes` | AudioControlPrivate：初始化 TracksVolumes。 | 已注释 | — |
@@ -1276,11 +1276,11 @@
 | [0x43bd8](0x43bd8.c) | `AudioControlPrivate::getRealAlterNumber` | AudioControlPrivate：读取 RealAlterNumber。 | 已注释 | — |
 | [0x43fe0](0x43fe0.c) | `AudioControl::getRealActivedAlterNumber` | AudioControl：读取 RealActivedAlterNumber。 | 已注释 | — |
 | [0x4403c](0x4403c.c) | `AudioControlPrivate::getActiveTracksName` | AudioControlPrivate：读取 ActiveTracksName。 | 已注释 | — |
-| [0x442ec](0x442ec.c) | `AudioControl::getActiveTracksName` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2f954 尾跳到 AudioControlPrivate::getActiveTracksName(AudioControl::AudioTag, std::vector&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, std::allocator&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; &gt; &gt;&amp;)，本件目标 0x4403c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x442ec](0x442ec.c) | `AudioControl::getActiveTracksName` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2f954 尾跳到 AudioControlPrivate::getActiveTracksName(AudioControl::AudioTag, std::vector&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, std::allocator&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; &gt; &gt;&amp;)，本件目标 0x4403c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x442f4](0x442f4.c) | `AudioControlPrivate::getTrackStreamType` | AudioControlPrivate：读取 TrackStreamType。 | 已注释 | — |
-| [0x44634](0x44634.c) | `AudioControl::getTrackStreamType` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2e590 尾跳到 AudioControlPrivate::getTrackStreamType(AudioControl::AudioTag, char const\*, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp;)，本件目标 0x442f4。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x44634](0x44634.c) | `AudioControl::getTrackStreamType` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2e590 尾跳到 AudioControlPrivate::getTrackStreamType(AudioControl::AudioTag, char const\*, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp;)，本件目标 0x442f4。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x4463c](0x4463c.c) | `AudioControlPrivate::changeAlterVolume` | 功能未能确认；可见对 audio::SPAudioSetting::createVolume、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x4482c](0x4482c.c) | `AudioControl::changeAlterStepVolume` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2e7c4 尾跳到 AudioControlPrivate::changeAlterVolume(bool, unsigned char, unsigned char&amp;)，本件目标 0x4463c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x4482c](0x4482c.c) | `AudioControl::changeAlterStepVolume` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2e7c4 尾跳到 AudioControlPrivate::changeAlterVolume(bool, unsigned char, unsigned char&amp;)，本件目标 0x4463c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x44834](0x44834.c) | `AudioControlPrivate::setEqValue` | AudioControlPrivate：设置 EqValue。 | 已注释 | — |
 | [0x44a2c](0x44a2c.c) | `AudioControlPrivate::setDACGainControl` | AudioControlPrivate：设置 DACGainControl。 | 已注释 | — |
 | [0x44cb8](0x44cb8.c) | `AudioControlPrivate::setEqValue16` | AudioControlPrivate：设置 EqValue16。 | 已注释 | — |
@@ -1326,23 +1326,23 @@
 | [0x488a4](0x488a4.c) | `AudioControl::setMicLeftRightSwitch` | AudioControl：设置 MicLeftRightSwitch。 | 已注释 | — |
 | [0x489a8](0x489a8.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)()>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0x489c8](0x489c8.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)()>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
-| [0x489da](0x489da.c) | `FUN_000489da` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000489e0） |
-| [0x489e4](0x489e4.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)()>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x000489e6） |
+| [0x489da](0x489da.c) | `FUN_000489da` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000489e0） .text Thumb，入口 cbz r0, #0x489e2。核对间接跳转目标及返回寄存器 |
+| [0x489e4](0x489e4.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)()>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x000489e6） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x489e8](0x489e8.c) | `SocketManager::SocketManager` | 构造 SocketManager 对象。 | 已注释 | — |
 | [0x48a60](0x48a60.c) | `SocketManager::sendCmd` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x48a64](0x48a64.c) | `SocketManager::initConnect` | SocketManager：初始化 Connect。 | 已注释 | — |
 | [0x490f4](0x490f4.c) | `apis::socket_l::SocketClient::clientClose` | 将 (SocketClient)0x0 写入 this\[0x34\]。 | 已注释 | — |
 | [0x490fc](0x490fc.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(apis::socket_l::SocketClient*),apis::socket_l::SocketClient*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0x4911c](0x4911c.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(apis::socket_l::SocketClient*),apis::socket_l::SocketClient*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
-| [0x4912e](0x4912e.c) | `FUN_0004912e` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00049134） |
-| [0x49138](0x49138.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(apis::socket_l::SocketClient*),apis::socket_l::SocketClient*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004913c） |
+| [0x4912e](0x4912e.c) | `FUN_0004912e` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00049134） .text Thumb，入口 cbz r0, #0x49136。核对间接跳转目标及返回寄存器 |
+| [0x49138](0x49138.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(apis::socket_l::SocketClient*),apis::socket_l::SocketClient*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004913c） .text Thumb，入口 ldrd r0, r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x4913e](0x4913e.c) | `std::thread::~thread` | 析构 thread 对象。 | 已注释 | — |
 | [0x4914a](0x4914a.c) | `apis::socket_l::SocketClient::proHead` | 功能未能确认。 | 待确认 | — |
 | [0x49182](0x49182.c) | `apis::socket_l::SocketClient::requestMsg` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
 | [0x49244](0x49244.c) | `std::thread::thread<void(&)(apis::socket_l::SocketClient*),apis::socket_l::SocketClient*,void>` | 构造 thread 对象。 | 已注释 | — |
 | [0x492a0](0x492a0.c) | `apis::socket_l::SocketClient::phoneService` | 功能未能确认；可见对 std::thread::detach、thread 的调用。 | 待确认 | — |
 | [0x492dc](0x492dc.c) | `apis::socket_l::SocketClient::clientConnect` | 功能未能确认；可见对 std::thread::detach、thread 的调用。 | 待确认 | — |
-| [0x49318](0x49318.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | \_Sp\_counted\_base：释放一次共享引用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00049374） |
+| [0x49318](0x49318.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | \_Sp\_counted\_base：释放一次共享引用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00049374） .text Thumb，入口 ldr r3, \[pc, #0x6c\]。核对间接跳转目标及返回寄存器 |
 | [0x49390](0x49390.c) | `apis::socket_l::SocketClient::SocketClient` | 构造 SocketClient 对象。 | 已注释 | — |
 | [0x49410](0x49410.c) | `apis::socket_l::SocketClient::setDataRectObserver` | SocketClient：设置 DataRectObserver。 | 已注释 | — |
 | [0x49460](0x49460.c) | `apis::socket_l::SocketClient::~SocketClient` | 析构 SocketClient 对象。 | 已注释 | — |
@@ -1360,11 +1360,11 @@
 | [0x4a68c](0x4a68c.c) | `std::_Sp_counted_ptr_inplace<apis::socket_l::CmdObserver,std::allocator<apis::socket_l::CmdObserver>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr\_inplace：查询对象的删除器。 | 已注释 | — |
 | [0x4a6c4](0x4a6c4.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(apis::socket_l::CmdSocketClient*),apis::socket_l::CmdSocketClient*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0x4a6e4](0x4a6e4.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(apis::socket_l::CmdSocketClient*),apis::socket_l::CmdSocketClient*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
-| [0x4a6f6](0x4a6f6.c) | `FUN_0004a6f6` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004a6fc） |
+| [0x4a6f6](0x4a6f6.c) | `FUN_0004a6f6` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004a6fc） .text Thumb，入口 cbz r0, #0x4a6fe。核对间接跳转目标及返回寄存器 |
 | [0x4a700](0x4a700.c) | `FUN_0004a700` | 功能未能确认；可见对 std::\_\_throw\_logic\_error、getenv 的调用。 | 待确认 | — |
 | [0x4a754](0x4a754.c) | `FUN_0004a754` | 功能未能确认；可见对 getenv 的调用。 | 待确认 | — |
-| [0x4a778](0x4a778.c) | `QtPrivate::QSlotObject<void(apis::socket_l::CmdSocketClient::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004a7a8） |
-| [0x4a7d4](0x4a7d4.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(apis::socket_l::CmdSocketClient*),apis::socket_l::CmdSocketClient*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004a7d8） |
+| [0x4a778](0x4a778.c) | `QtPrivate::QSlotObject<void(apis::socket_l::CmdSocketClient::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004a7a8） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x4a7d4](0x4a7d4.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(apis::socket_l::CmdSocketClient*),apis::socket_l::CmdSocketClient*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004a7d8） .text Thumb，入口 ldrd r0, r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x4a7da](0x4a7da.c) | `apis::socket_l::CmdSocketClient::stopVerifyAckTimer` | CmdSocketClient：停止 VerifyAckTimer。 | 已注释 | — |
 | [0x4a7ec](0x4a7ec.c) | `apis::socket_l::CmdSocketClient::stopWallPaperVerifyAckTimer` | CmdSocketClient：停止 WallPaperVerifyAckTimer。 | 已注释 | — |
 | [0x4a7fe](0x4a7fe.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
@@ -1391,7 +1391,7 @@
 | [0x4b69c](0x4b69c.c) | `apis::socket_l::CmdSocketClient::wirteOtaData` | 功能未能确认；可见对 CARRY4、\_\_aeabi\_uldivmod 的调用。 | 待确认 | — |
 | [0x4b840](0x4b840.c) | `apis::socket_l::CmdSocketClient::startOta` | CmdSocketClient：启动 Ota。 | 已注释 | — |
 | [0x4b8f8](0x4b8f8.c) | `apis::socket_l::CmdSocketClient::wifiDisconnectedHandle` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4b9b8](0x4b9b8.c) | `apis::socket_l::CmdObserver::disconectedHandle` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x2dd38 尾跳到 apis::socket\_l::CmdSocketClient::wifiDisconnectedHandle()，本件目标 0x4b8f8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x4b9b8](0x4b9b8.c) | `apis::socket_l::CmdObserver::disconectedHandle` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x2dd38 尾跳到 apis::socket\_l::CmdSocketClient::wifiDisconnectedHandle()，本件目标 0x4b8f8。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x4b9c0](0x4b9c0.c) | `apis::socket_l::CmdSocketClient::md5_file` | 功能未能确认；可见对 std::ifstream::ifstream、MD5\_Init 的调用。 | 待确认 | — |
 | [0x4bb44](0x4bb44.c) | `apis::socket_l::CmdSocketClient::get_directory_size_fts` | CmdSocketClient：读取 directory\_size\_fts。 | 已注释 | — |
 | [0x4bc24](0x4bc24.c) | `apis::socket_l::CmdSocketClient::checkWallpaperStorage` | CmdSocketClient：检查 WallpaperStorage。 | 已注释 | — |
@@ -1424,9 +1424,9 @@
 | [0x4f9fc](0x4f9fc.c) | `std::_Sp_counted_ptr_inplace<apis::socket_l::CmdSocketClient,std::allocator<apis::socket_l::CmdSocketClient>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace` | 析构 \_Sp\_counted\_ptr\_inplace 对象。 | 已注释 | — |
 | [0x4f9fe](0x4f9fe.c) | `std::_Sp_counted_ptr_inplace<apis::socket_l::CmdSocketClient,std::allocator<apis::socket_l::CmdSocketClient>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace` | 析构 \_Sp\_counted\_ptr\_inplace 对象。 | 已注释 | — |
 | [0x4fa0c](0x4fa0c.c) | `std::_Sp_counted_ptr_inplace<apis::socket_l::CmdSocketClient,std::allocator<apis::socket_l::CmdSocketClient>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr\_inplace：查询对象的删除器。 | 已注释 | — |
-| [0x4fa44](0x4fa44.c) | `std::_Sp_counted_ptr_inplace<apis::socket_l::CmdSocketClient,std::allocator<apis::socket_l::CmdSocketClient>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004fa4a） |
+| [0x4fa44](0x4fa44.c) | `std::_Sp_counted_ptr_inplace<apis::socket_l::CmdSocketClient,std::allocator<apis::socket_l::CmdSocketClient>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004fa4a） .text Thumb，入口 ldr r3, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x4fa4c](0x4fa4c.c) | `std::_Sp_counted_ptr_inplace<apis::socket_l::CmdSocketClient,std::allocator<apis::socket_l::CmdSocketClient>,(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_ptr\_inplace：销毁受管理的对象或存储。 | 已注释 | — |
-| [0x4fa50](0x4fa50.c) | `apis::socket_l::LinkPhoneManager::disConnectPhone` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004fa58） |
+| [0x4fa50](0x4fa50.c) | `apis::socket_l::LinkPhoneManager::disConnectPhone` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004fa58） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x4fa5c](0x4fa5c.c) | `apis::socket_l::LinkPhoneManager::stopPhoneVerifyAckTimer` | LinkPhoneManager：停止 PhoneVerifyAckTimer。 | 已注释 | — |
 | [0x4fa8c](0x4fa8c.c) | `apis::socket_l::LinkPhoneManager::LinkPhoneManager` | 构造 LinkPhoneManager 对象。 | 已注释 | — |
 | [0x4fac2](0x4fac2.c) | `std::__shared_ptr<apis::socket_l::CmdSocketClient,(__gnu_cxx::_Lock_policy)2>::operator=` | \_\_shared\_ptr：执行赋值操作。 | 已注释 | — |
@@ -1569,18 +1569,18 @@
 | [0x565cc](0x565cc.c) | `WifiStaListener::~WifiStaListener` | 析构 WifiStaListener 对象。 | 已注释 | — |
 | [0x565d8](0x565d8.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
 | [0x565ee](0x565ee.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Create` | 为 Qt 元类型实例创建存储并初始化。 | 已注释 | — |
-| [0x56622](0x56622.c) | `QtPrivate::QSlotObject<void(WifiControl::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00056652） |
+| [0x56622](0x56622.c) | `QtPrivate::QSlotObject<void(WifiControl::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00056652） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
 | [0x5667e](0x5667e.c) | `WifiControl::staScan` | 无线连接接口 staScan 调用 WifiControlPrivate::staScan。 | 已注释 | — |
-| [0x56684](0x56684.c) | `WifiControl::staConnect` | 从首参数 +0x7c 取出转发对象，保留 r1 至 r3，经 0x2deac 尾跳到 WifiControlPrivate::staConnect(std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, WifiControl::WifiEncrypt)，本件目标 0x54c68。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x5668a](0x5668a.c) | `WifiControl::staDisconnect` | 从首参数 +0x7c 取出转发对象，保留 r1 至 r3，经 0x2fb3c 尾跳到 WifiControlPrivate::staDisconnect(std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;)，本件目标 0x54dac。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x56684](0x56684.c) | `WifiControl::staConnect` | 从首参数 +0x7c 取出转发对象，保留 r1 至 r3，经 0x2deac 尾跳到 WifiControlPrivate::staConnect(std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, WifiControl::WifiEncrypt)，本件目标 0x54c68。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x5668a](0x5668a.c) | `WifiControl::staDisconnect` | 从首参数 +0x7c 取出转发对象，保留 r1 至 r3，经 0x2fb3c 尾跳到 WifiControlPrivate::staDisconnect(std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;)，本件目标 0x54dac。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x56690](0x56690.c) | `WifiControl::setWifiStateChanged` | WifiControl：设置 WifiStateChanged。 | 已注释 | — |
-| [0x56694](0x56694.c) | `WifiControl::staIgnoreNetwork` | 从首参数 +0x7c 取出转发对象，保留 r1 至 r3，经 0x2f4c0 尾跳到 WifiControlPrivate::staIgnoreNetwork(std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;)，本件目标 0x54e84。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x56694](0x56694.c) | `WifiControl::staIgnoreNetwork` | 从首参数 +0x7c 取出转发对象，保留 r1 至 r3，经 0x2f4c0 尾跳到 WifiControlPrivate::staIgnoreNetwork(std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;)，本件目标 0x54e84。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x5669a](0x5669a.c) | `WifiControl::find_ssid_exit` | WifiControl：查找 ssid\_exit。 | 已注释 | — |
 | [0x566c2](0x566c2.c) | `WifiControl::change_wifi_info_connect_state` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x566e0](0x566e0.c) | `WifiControl::change_wifi_info_connect_state_byname` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x56710](0x56710.c) | `FUN_00056710` | 功能未能确认；可见对 WifiStaInfo、QListData::dispose 的调用。 | 待确认 | — |
 | [0x56748](0x56748.c) | `QObject::connect<void(QTimer::*)(QTimer::QPrivateSignal),void(WifiControl::*)()>` | 连接 Qt 信号与接收端。 | 已注释 | — |
-| [0x567a4](0x567a4.c) | `QScopedPointerDeleter<WifiControlPrivate>::cleanup` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000567aa） |
+| [0x567a4](0x567a4.c) | `QScopedPointerDeleter<WifiControlPrivate>::cleanup` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000567aa） .text Thumb，入口 cbz r0, #0x567ac。核对间接跳转目标及返回寄存器 |
 | [0x567ae](0x567ae.c) | `QMapData<std::__cxx11::string,WifiControl::WifiType>::createNode` | QMapData：创建 Node。 | 已注释 | — |
 | [0x567f2](0x567f2.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QList<WifiControl::WifiStaInfo>,true>::Destruct` | 执行 Qt 元类型实例的析构处理。 | 已注释 | — |
 | [0x567f6](0x567f6.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QList<WifiControl::WifiStaInfo>,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |

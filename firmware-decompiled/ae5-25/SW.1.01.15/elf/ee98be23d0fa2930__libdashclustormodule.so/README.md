@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,326 · 未确认 223 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
+正文 1,326 · 未确认 217 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
 
 原件路径 `filesystems/spapp/lib/module/libdashclustormodule.so`
 
@@ -16,16 +16,18 @@
 
 仪表事件与模块通知。以下功能依据静态注释推断。
 
-- [0x279ec](functions/0x279ec.c) ELF 退出清理，0x68f6c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x27684 调用 \_\_cxa\_finalize，再调用 0x2798c 并将该字节置 1。
-- [0x27a30](functions/0x27a30.c) Module：读取 ModuleObj。
-- [0x27a34](functions/0x27a34.c) 原样返回传入的 param\_1。
+- [0x28d00](functions/0x28d00.c) 仪表插件首次初始化分配 0x500 字节模块，建立共享控制块，替换 +0x10、+0x14 的对象和引用。已有实例时跳过分配。
+- [0x29320](functions/0x29320.c) 把手机信号强度字节写入仪表对象 +0x11，再发出 m\_signal\_mbtSignal。
+- [0x2b190](functions/0x2b190.c) 经 +0x4cc 的电话接口设置系统音量。输入不超过 3 时原样传递，4 至 16 加 2，更高值封顶为 18。接口为空时跳过。
 
 ## 调用线索
 
-[0x279ec](functions/0x279ec.c) → [0x2798c](functions/0x2798c.c) · [0x2566c](functions/0x2566c.c) → [0x27968](functions/0x27968.c) · [0x27cdc](functions/0x27cdc.c) → [0x27cd2](functions/0x27cd2.c) · [0x27ce2](functions/0x27ce2.c) → [0x27cd2](functions/0x27cd2.c) · [0x27cfe](functions/0x27cfe.c) → [0x27cf6](functions/0x27cf6.c)
+[0x2566c](functions/0x2566c.c) → [0x27968](functions/0x27968.c) · [0x279ec](functions/0x279ec.c) → [0x2798c](functions/0x2798c.c) · [0x27cdc](functions/0x27cdc.c) → [0x27cd2](functions/0x27cd2.c) · [0x27ce2](functions/0x27ce2.c) → [0x27cd2](functions/0x27cd2.c) · [0x27cfe](functions/0x27cfe.c) → [0x27cf6](functions/0x27cf6.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `ee98be23d0fa2930` 和地址查找待复核项。

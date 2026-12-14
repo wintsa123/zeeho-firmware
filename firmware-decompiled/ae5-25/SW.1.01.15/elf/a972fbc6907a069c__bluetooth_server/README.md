@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\_FINI\_0、\~sp。以下功能依据静态注释推断。
+用户态程序 · entry、\~sp。以下功能依据静态注释推断。
 
 - [0x115e4](functions/0x115e4.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x11688](functions/0x11688.c) ELF 退出清理，0x230f8 标记非零时直接返回，否则调用 0x11638 并将该字节置 1。
 - [0x1181c](functions/0x1181c.c) 析构 sp 对象。
+- [0x11836](functions/0x11836.c) 析构 sp 对象。
 
 ## 调用线索
 
-[0x11688](functions/0x11688.c) → [0x11638](functions/0x11638.c) · [0x1115c](functions/0x1115c.c) → [0x11614](functions/0x11614.c) · [0x11350](functions/0x11350.c) → [0x1186c](functions/0x1186c.c) · [0x119dc](functions/0x119dc.c) → [0x1115c](functions/0x1115c.c)
+[0x1115c](functions/0x1115c.c) → [0x11614](functions/0x11614.c) · [0x11350](functions/0x11350.c) → [0x1186c](functions/0x1186c.c) · [0x11688](functions/0x11688.c) → [0x11638](functions/0x11638.c) · [0x119dc](functions/0x119dc.c) → [0x1115c](functions/0x1115c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `a972fbc6907a069c` 和地址查找待复核项。

@@ -16,16 +16,18 @@
 
 Netlink 通信。以下功能依据静态注释推断。
 
-- [0x26b9c](functions/0x26b9c.c) ELF 退出清理，0x72bb4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x24e90 调用 \_\_cxa\_finalize，再调用 0x26b3c 并将该字节置 1。
-- [0x26218](functions/0x26218.c) 将调用转交给 nl\_cache\_mngt\_unregister。
 - [0x26c9c](functions/0x26c9c.c) 将调用转交给 nl\_object\_alloc。
+- [0x26ca8](functions/0x26ca8.c) 将调用转交给 nl\_object\_put，不传入参数。
+- [0x26d60](functions/0x26d60.c) 将调用转交给 nl\_cache\_alloc。
 
 ## 调用线索
 
-[0x26b9c](functions/0x26b9c.c) → [0x26b3c](functions/0x26b3c.c) · [0x24cdc](functions/0x24cdc.c) → [0x26b18](functions/0x26b18.c) · [0x2732c](functions/0x2732c.c) → [0x272b4](functions/0x272b4.c) · [0x27364](functions/0x27364.c) → [0x272b4](functions/0x272b4.c) · [0x2739c](functions/0x2739c.c) → [0x272b4](functions/0x272b4.c)
+[0x24cdc](functions/0x24cdc.c) → [0x26b18](functions/0x26b18.c) · [0x26b9c](functions/0x26b9c.c) → [0x26b3c](functions/0x26b3c.c) · [0x2732c](functions/0x2732c.c) → [0x272b4](functions/0x272b4.c) · [0x27364](functions/0x27364.c) → [0x272b4](functions/0x272b4.c) · [0x2739c](functions/0x2739c.c) → [0x272b4](functions/0x272b4.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `1de00ca88227b880` 和地址查找待复核项。

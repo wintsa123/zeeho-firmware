@@ -6,7 +6,7 @@
 
 正文 1,321 · 未确认 968 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 13 · 已解释 0 · 剩余疑点 13
 
-建议从 0x21978 → 0x2e878 → 0x2f420 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x2e878 → 0x2f420 → 0x2f4a4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -350,7 +350,7 @@
 | [0x218f4](0x218f4.c) | `FUN_000218f4` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x21918](0x21918.c) | `FUN_00021918` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x21944](0x21944.c) | `FUN_00021944` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x21978](0x21978.c) | `_FINI_0` | ELF 退出清理，0xec26c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1e888 调用 \_\_cxa\_finalize，再调用 0x21918 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x21978](0x21978.c) | `_FINI_0` | ELF 退出清理，0xec26c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1e888 调用 \_\_cxa\_finalize，再调用 0x21918 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x219b8](0x219b8.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x219f4](0x219f4.c) | `FUN_000219f4` | 功能未能确认；可见对 avio\_read、avio\_feof 的调用。 | 待确认 | — |
 | [0x21bf0](0x21bf0.c) | `FUN_00021bf0` | 功能未能确认；可见对 avio\_skip、avio\_rl32 的调用。 | 待确认 | — |
@@ -403,7 +403,7 @@
 | [0x2d22c](0x2d22c.c) | `avio_enum_protocols` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | — |
 | [0x2d25c](0x2d25c.c) | `FUN_0002d25c` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x1c 处的操作。 | 待确认 | — |
 | [0x2d27c](0x2d27c.c) | `FUN_0002d27c` | 功能未能确认；可见对 av\_log、av\_strstart 的调用。 | 待确认 | — |
-| [0x2d508](0x2d508.c) | `ffurl_seek` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002d51e） |
+| [0x2d508](0x2d508.c) | `ffurl_seek` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002d51e） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x2d530](0x2d530.c) | `FUN_0002d530` | 功能未能确认；可见对 strcmp、ffurl\_seek 的调用。 | 待确认 | — |
 | [0x2d5a8](0x2d5a8.c) | `FUN_0002d5a8` | 功能未能确认；可见对 av\_opt\_free、av\_freep 的调用。 | 待确认 | — |
 | [0x2d5f4](0x2d5f4.c) | `ffurl_close` | 功能未能确认；函数体调用了 FUN\_0002d5a8。 | 待确认 | — |
@@ -411,9 +411,9 @@
 | [0x2d654](0x2d654.c) | `avio_find_protocol_name` | 功能未能确认；函数体调用了 FUN\_0002d17c。 | 待确认 | — |
 | [0x2d660](0x2d660.c) | `avio_check` | 功能未能确认；可见对 ffurl\_close 的调用。 | 待确认 | — |
 | [0x2d6a0](0x2d6a0.c) | `ffurl_size` | 功能未能确认；可见对 ffurl\_seek 的调用。 | 待确认 | — |
-| [0x2d71c](0x2d71c.c) | `FUN_0002d71c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002d722） |
-| [0x2d72c](0x2d72c.c) | `FUN_0002d72c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002d73c） |
-| [0x2d788](0x2d788.c) | `FUN_0002d788` | 功能未能确认；可见调用方 ffurl\_write。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002d790） |
+| [0x2d71c](0x2d71c.c) | `FUN_0002d71c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002d722） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x2d72c](0x2d72c.c) | `FUN_0002d72c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002d73c） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x2d788](0x2d788.c) | `FUN_0002d788` | 功能未能确认；可见调用方 ffurl\_write。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002d790） .text Thumb，入口 cbz r0, #0x2d792。核对间接跳转目标及返回寄存器 |
 | [0x2d798](0x2d798.c) | `ffurl_write` | 功能未能确认；可见对 SBORROW4、av\_gettime\_relative 的调用。 | 待确认 | — |
 | [0x2d894](0x2d894.c) | `FUN_0002d894` | 功能未能确认；可见对 av\_gettime\_relative、SBORROW4 的调用。 | 待确认 | — |
 | [0x2d948](0x2d948.c) | `ffurl_read_complete` | 功能未能确认；可见对 av\_gettime\_relative、CARRY4 的调用。 | 待确认 | — |
@@ -471,7 +471,7 @@
 | [0x2f434](0x2f434.c) | `avio_close` | 功能未能确认；可见对 avio\_flush、av\_freep 的调用。 | 待确认 | — |
 | [0x2f494](0x2f494.c) | `avio_closep` | 功能未能确认；可见对 avio\_close 的调用。 | 待确认 | — |
 | [0x2f4a4](0x2f4a4.c) | `avio_printf` | 调用 strlen 计算字符串长度。 | 已注释 | — |
-| [0x2f4ec](0x2f4ec.c) | `avio_pause` | 功能未能确认；通过 param\_1 + 0x50 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002f4f2） |
+| [0x2f4ec](0x2f4ec.c) | `avio_pause` | 功能未能确认；通过 param\_1 + 0x50 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002f4f2） .text Thumb，入口 ldr r3, \[r0, #0x50\]。核对间接跳转目标及返回寄存器 |
 | [0x2f4fc](0x2f4fc.c) | `avio_seek_time` | 功能未能确认；通过 param\_1 + 0x54 处的函数指针间接调用。 | 待确认 | — |
 | [0x2f578](0x2f578.c) | `avio_read_to_bprint` | 功能未能确认；可见对 avio\_read、av\_bprint\_append\_data 的调用。 | 待确认 | — |
 | [0x2f5e4](0x2f5e4.c) | `avio_open_dyn_buf` | 功能未能确认；可见对 av\_mallocz、avio\_alloc\_context 的调用。 | 待确认 | — |
@@ -764,7 +764,7 @@
 | [0x62b28](0x62b28.c) | `FUN_00062b28` | 功能未能确认；可见对 av\_log、abort 的调用。 | 待确认 | — |
 | [0x62d10](0x62d10.c) | `FUN_00062d10` | 功能未能确认；可见对 av\_init\_packet、av\_log 的调用。 | 待确认 | — |
 | [0x62ef4](0x62ef4.c) | `FUN_00062ef4` | 功能未能确认；可见对 VectorShiftRight、avio\_seek 的调用。 | 待确认 | — |
-| [0x6309c](0x6309c.c) | `FUN_0006309c` | 功能未能确认；可见对 av\_crc\_get\_table、av\_crc 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000630d0） |
+| [0x6309c](0x6309c.c) | `FUN_0006309c` | 功能未能确认；可见对 av\_crc\_get\_table、av\_crc 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000630d0） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x63138](0x63138.c) | `FUN_00063138` | 功能未能确认；检查条件 param\_2 &lt; 4。 | 待确认 | — |
 | [0x631e4](0x631e4.c) | `FUN_000631e4` | 功能未能确认；检查条件 param\_2 &lt; 4。 | 待确认 | — |
 | [0x63290](0x63290.c) | `FUN_00063290` | 功能未能确认；检查条件 param\_2 &lt; 4。 | 待确认 | — |
@@ -805,7 +805,7 @@
 | [0x69794](0x69794.c) | `FUN_00069794` | 功能未能确认；可见对 memcpy、av\_rescale\_q 的调用。 | 待确认 | — |
 | [0x69868](0x69868.c) | `av_write_uncoded_frame` | 功能未能确认；可见对 av\_log、abort 的调用。 | 待确认 | — |
 | [0x698f0](0x698f0.c) | `av_interleaved_write_uncoded_frame` | 功能未能确认；可见对 av\_log、abort 的调用。 | 待确认 | — |
-| [0x69978](0x69978.c) | `av_write_uncoded_frame_query` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00069990） |
+| [0x69978](0x69978.c) | `av_write_uncoded_frame_query` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00069990） .text Thumb，入口 ldr r2, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x699f0](0x699f0.c) | `FUN_000699f0` | 功能未能确认；可见对 av\_index\_search\_timestamp 的调用。 | 待确认 | — |
 | [0x69a40](0x69a40.c) | `FUN_00069a40` | 功能未能确认；可见对 avio\_seek、avio\_skip 的调用。 | 待确认 | — |
 | [0x69b28](0x69b28.c) | `FUN_00069b28` | 功能未能确认；可见对 av\_malloc、avio\_get\_str 的调用。 | 待确认 | — |
@@ -1254,8 +1254,8 @@
 | [0xa1878](0xa1878.c) | `FUN_000a1878` | 功能未能确认；可见对 av\_rescale\_q 的调用。 | 待确认 | — |
 | [0xa1928](0xa1928.c) | `avformat_find_stream_info` | 功能未能确认；可见对 avio\_seek、VectorShiftRight 的调用。 | 待确认 | — |
 | [0xa32e8](0xa32e8.c) | `av_find_best_stream` | 功能未能确认；可见对 av\_find\_program\_from\_stream、avcodec\_find\_decoder 的调用。 | 待确认 | — |
-| [0xa34b0](0xa34b0.c) | `av_read_play` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a34b6） |
-| [0xa34c8](0xa34c8.c) | `av_read_pause` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a34ce） |
+| [0xa34b0](0xa34b0.c) | `av_read_play` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a34b6） .text Thumb，入口 ldr r2, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0xa34c8](0xa34c8.c) | `av_read_pause` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a34ce） .text Thumb，入口 ldr r2, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0xa34e0](0xa34e0.c) | `FUN_000a34e0` | 功能未能确认；可见对 av\_log、abort 的调用。 | 待确认 | — |
 | [0xa360c](0xa360c.c) | `avformat_free_context` | 功能未能确认；可见对 av\_opt\_free、av\_dict\_free 的调用。 | 待确认 | — |
 | [0xa3774](0xa3774.c) | `avformat_close_input` | 功能未能确认；可见对 strcmp、av\_free\_packet 的调用。 | 待确认 | — |
@@ -1273,7 +1273,7 @@
 | [0xa4360](0xa4360.c) | `FUN_000a4360` | 功能未能确认；可见对 av\_isspace、strchr 的调用。 | 待确认 | — |
 | [0xa4474](0xa4474.c) | `FUN_000a4474` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0xa44a4](0xa44a4.c) | `FUN_000a44a4` | 功能未能确认；可见对 av\_small\_strptime、av\_timegm 的调用。 | 待确认 | — |
-| [0xa4524](0xa4524.c) | `avformat_query_codec` | 功能未能确认；可见对 av\_codec\_get\_tag 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a4538） |
+| [0xa4524](0xa4524.c) | `avformat_query_codec` | 功能未能确认；可见对 av\_codec\_get\_tag 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a4538） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
 | [0xa457c](0xa457c.c) | `avformat_network_init` | 功能未能确认；可见将 1 写入 DAT\_000ec288 的操作。 | 待确认 | — |
 | [0xa45a4](0xa45a4.c) | `avformat_network_deinit` | 功能未能确认；函数体调用了 FUN\_00070344、FUN\_00070230。 | 待确认 | — |
 | [0xa45b4](0xa45b4.c) | `FUN_000a45b4` | 功能未能确认；可见对 av\_packet\_new\_side\_data 的调用。 | 待确认 | — |
@@ -1325,10 +1325,10 @@
 | [0xac4e4](0xac4e4.c) | `FUN_000ac4e4` | 功能未能确认；可见对 av\_new\_packet、avio\_seek 的调用。 | 待确认 | — |
 | [0xac5d0](0xac5d0.c) | `FUN_000ac5d0` | 功能未能确认；可见对 avformat\_new\_stream、avio\_skip 的调用。 | 待确认 | — |
 | [0xac7f8](0xac7f8.c) | `FUN_000ac7f8` | 功能未能确认；可见对 avio\_r8、\_\_isoc99\_sscanf 的调用。 | 待确认 | — |
-| [0xad060](0xad060.c) | `FUN_000ad060` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000ad090） |
+| [0xad060](0xad060.c) | `FUN_000ad060` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000ad090） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
 | [0xad2bc](0xad2bc.c) | `FUN_000ad2bc` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0xad2d8](0xad2d8.c) | `FUN_000ad2d8` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000ad318） |
-| [0xad2de](0xad2de.c) | `FUN_000ad2de` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000ad318） |
+| [0xad2d8](0xad2d8.c) | `FUN_000ad2d8` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000ad318） .text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段 |
+| [0xad2de](0xad2de.c) | `FUN_000ad2de` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000ad318） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
 | [0xad56c](0xad56c.c) | `FUN_000ad56c` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
 | [0xad894](0xad894.c) | `FUN_000ad894` | 功能未能确认；可见对 CARRY4、LZCOUNT 的调用。 | 待确认 | — |
 | [0xad8a4](0xad8a4.c) | `FUN_000ad8a4` | 功能未能确认；可见对 CARRY4、LZCOUNT 的调用。 | 待确认 | — |

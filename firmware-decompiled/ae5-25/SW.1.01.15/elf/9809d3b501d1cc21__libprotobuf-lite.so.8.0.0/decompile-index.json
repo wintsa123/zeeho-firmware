@@ -2372,7 +2372,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0001c46a）"
+      "flow_review": "跳转目标未完全恢复（0x0001c46a）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x1c470",
@@ -2831,7 +2833,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0001d626）"
+      "flow_review": "跳转目标未完全恢复（0x0001d626）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #8]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x1d630",
@@ -3031,7 +3035,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0001eace）"
+      "flow_review": "跳转目标未完全恢复（0x0001eace）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldrb r2, [r0, #9]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x1eb74",
@@ -3617,7 +3623,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00021048）"
+      "flow_review": "跳转目标未完全恢复（0x00021048）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r0]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x2104c",
@@ -4205,7 +4213,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000220ae）"
+      "flow_review": "跳转目标未完全恢复（0x000220ae）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 lsls r3, r0, #3。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x220b0",
@@ -4229,7 +4239,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0002214c、0x0002215a）"
+      "flow_review": "跳转目标未完全恢复（0x0002214c、0x0002215a）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 lsls r3, r0, #3。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x2215c",
@@ -4360,7 +4372,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0002248c）"
+      "flow_review": "跳转目标未完全恢复（0x0002248c）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x224ac",

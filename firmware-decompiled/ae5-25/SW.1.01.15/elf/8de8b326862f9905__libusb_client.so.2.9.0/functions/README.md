@@ -6,7 +6,7 @@
 
 正文 163 · 未确认 5 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 31 · 已解释 0 · 剩余疑点 31
 
-建议从 0x14030 → 0x14074 → 0x14084 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x14074 → 0x14084 → 0x14098 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -67,75 +67,75 @@
 | [0x13fac](0x13fac.c) | `FUN_00013fac` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x13fd0](0x13fd0.c) | `FUN_00013fd0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x13ffc](0x13ffc.c) | `FUN_00013ffc` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x14030](0x14030.c) | `_FINI_0` | ELF 退出清理，0x2610c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x13e80 调用 \_\_cxa\_finalize，再调用 0x13fd0 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x14030](0x14030.c) | `_FINI_0` | ELF 退出清理，0x2610c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x13e80 调用 \_\_cxa\_finalize，再调用 0x13fd0 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x14070](0x14070.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x14074](0x14074.c) | `usb::UsbManager::startup` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001407e） |
+| [0x14074](0x14074.c) | `usb::UsbManager::startup` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001407e） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x14084](0x14084.c) | `usb::UsbManager::startup` | 将调用转交给 startup，不传入参数。 | 已注释 | — |
-| [0x14098](0x14098.c) | `usb::UsbManager::shutdown` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000140a2） |
+| [0x14098](0x14098.c) | `usb::UsbManager::shutdown` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000140a2） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x140a8](0x140a8.c) | `usb::UsbManager::shutdown` | 将调用转交给 shutdown，不传入参数。 | 已注释 | — |
-| [0x140bc](0x140bc.c) | `usb::UsbManager::configUsbEnumerateScheme` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000140c6） |
+| [0x140bc](0x140bc.c) | `usb::UsbManager::configUsbEnumerateScheme` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000140c6） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x140cc](0x140cc.c) | `usb::UsbManager::configUsbEnumerateScheme` | 将调用转交给 configUsbEnumerateScheme。 | 已注释 | — |
-| [0x140e0](0x140e0.c) | `usb::UsbManager::configHostEnumFeature` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000140ea） |
+| [0x140e0](0x140e0.c) | `usb::UsbManager::configHostEnumFeature` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000140ea） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x140f0](0x140f0.c) | `usb::UsbManager::configHostEnumFeature` | 将调用转交给 configHostEnumFeature。 | 已注释 | — |
-| [0x14104](0x14104.c) | `usb::UsbManager::checkAoaModeSupport` | UsbManager：检查 AoaModeSupport。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001410e） |
+| [0x14104](0x14104.c) | `usb::UsbManager::checkAoaModeSupport` | UsbManager：检查 AoaModeSupport。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001410e） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x14114](0x14114.c) | `usb::UsbManager::checkAoaModeSupport` | UsbManager：检查 AoaModeSupport。 | 已注释 | — |
-| [0x14128](0x14128.c) | `usb::UsbManager::configAoaFeature` | 通过表中偏移 0x34 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014132） |
+| [0x14128](0x14128.c) | `usb::UsbManager::configAoaFeature` | 通过表中偏移 0x34 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014132） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x14138](0x14138.c) | `usb::UsbManager::configAoaFeature` | 将调用转交给 configAoaFeature。 | 已注释 | — |
-| [0x1414c](0x1414c.c) | `usb::UsbManager::aoaModeSwitchFilter` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014156） |
+| [0x1414c](0x1414c.c) | `usb::UsbManager::aoaModeSwitchFilter` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014156） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x1415c](0x1415c.c) | `usb::UsbManager::aoaModeSwitchFilter` | 将调用转交给 aoaModeSwitchFilter。 | 已注释 | — |
-| [0x14170](0x14170.c) | `usb::UsbManager::configAoaTimeoutAction` | 通过表中偏移 0x3c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001417a） |
+| [0x14170](0x14170.c) | `usb::UsbManager::configAoaTimeoutAction` | 通过表中偏移 0x3c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001417a） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x14180](0x14180.c) | `usb::UsbManager::configAoaTimeoutAction` | 将调用转交给 configAoaTimeoutAction。 | 已注释 | — |
-| [0x14194](0x14194.c) | `usb::UsbManager::configAoaEnable` | 通过表中偏移 0x40 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001419e） |
+| [0x14194](0x14194.c) | `usb::UsbManager::configAoaEnable` | 通过表中偏移 0x40 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001419e） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x141a4](0x141a4.c) | `usb::UsbManager::configAoaEnable` | 将调用转交给 configAoaEnable。 | 已注释 | — |
-| [0x141b8](0x141b8.c) | `usb::UsbManager::configAppleFunction` | 通过表中偏移 0x44 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000141c2） |
+| [0x141b8](0x141b8.c) | `usb::UsbManager::configAppleFunction` | 通过表中偏移 0x44 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000141c2） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x141c8](0x141c8.c) | `usb::UsbManager::configAppleFunction` | 将调用转交给 configAppleFunction。 | 已注释 | — |
-| [0x141dc](0x141dc.c) | `usb::UsbManager::configUsbFunction` | 通过表中偏移 0x48 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000141e6） |
+| [0x141dc](0x141dc.c) | `usb::UsbManager::configUsbFunction` | 通过表中偏移 0x48 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000141e6） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x141ec](0x141ec.c) | `usb::UsbManager::configUsbFunction` | 将调用转交给 configUsbFunction。 | 已注释 | — |
-| [0x14200](0x14200.c) | `usb::UsbManager::configAppleIapNodeName` | 通过表中偏移 0x4c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001420a） |
+| [0x14200](0x14200.c) | `usb::UsbManager::configAppleIapNodeName` | 通过表中偏移 0x4c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001420a） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x14210](0x14210.c) | `usb::UsbManager::configAppleIapNodeName` | 将调用转交给 configAppleIapNodeName。 | 已注释 | — |
-| [0x14224](0x14224.c) | `usb::UsbManager::configAppleEanNodeName` | 通过表中偏移 0x50 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001422e） |
+| [0x14224](0x14224.c) | `usb::UsbManager::configAppleEanNodeName` | 通过表中偏移 0x50 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001422e） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x14234](0x14234.c) | `usb::UsbManager::configAppleEanNodeName` | 将调用转交给 configAppleEanNodeName。 | 已注释 | — |
-| [0x14248](0x14248.c) | `usb::UsbManager::configAppleEanStringName` | 通过表中偏移 0x60 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014252） |
+| [0x14248](0x14248.c) | `usb::UsbManager::configAppleEanStringName` | 通过表中偏移 0x60 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014252） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x14258](0x14258.c) | `usb::UsbManager::configAppleEanStringName` | 将调用转交给 configAppleEanStringName。 | 已注释 | — |
-| [0x1426c](0x1426c.c) | `usb::UsbManager::setAutoAppleRoleSwitch` | UsbManager：设置 AutoAppleRoleSwitch。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014276） |
+| [0x1426c](0x1426c.c) | `usb::UsbManager::setAutoAppleRoleSwitch` | UsbManager：设置 AutoAppleRoleSwitch。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014276） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x1427c](0x1427c.c) | `usb::UsbManager::setAutoAppleRoleSwitch` | UsbManager：设置 AutoAppleRoleSwitch。 | 已注释 | — |
-| [0x14290](0x14290.c) | `usb::UsbManager::appleRoleSwitch` | 通过表中偏移 0x58 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001429a） |
+| [0x14290](0x14290.c) | `usb::UsbManager::appleRoleSwitch` | 通过表中偏移 0x58 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001429a） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x142a0](0x142a0.c) | `usb::UsbManager::appleRoleSwitch` | 将调用转交给 appleRoleSwitch。 | 已注释 | — |
-| [0x142b4](0x142b4.c) | `usb::UsbManager::isAppleCarplaySupport` | 通过表中偏移 0x5c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000142be） |
+| [0x142b4](0x142b4.c) | `usb::UsbManager::isAppleCarplaySupport` | 通过表中偏移 0x5c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000142be） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x142c4](0x142c4.c) | `usb::UsbManager::isAppleCarplaySupport` | 将调用转交给 isAppleCarplaySupport。 | 已注释 | — |
-| [0x142d8](0x142d8.c) | `usb::UsbManager::requestHiCarNcmSwitch` | 通过表中偏移 100 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000142ea） |
+| [0x142d8](0x142d8.c) | `usb::UsbManager::requestHiCarNcmSwitch` | 通过表中偏移 100 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000142ea） .text Thumb，入口 ldr r0, \[pc, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x142f0](0x142f0.c) | `usb::UsbManager::requestHiCarNcmSwitch` | 功能未能确认；可见对 requestHiCarNcmSwitch 的调用。 | 待确认 | — |
 | [0x14304](0x14304.c) | `usb::UsbManager::getUsbSerialNumber[abi:cxx11]` | 功能未能确认；通过 \*DAT\_00026140 + 0x68 处的函数指针间接调用。 | 待确认 | — |
 | [0x1431c](0x1431c.c) | `usb::UsbManager::getUsbSerialNumber[abi:cxx11]` | 将调用转交给 getUsbSerialNumber\_abi\_cxx11\_。 | 已注释 | — |
-| [0x14330](0x14330.c) | `usb::UsbManager::reset` | 通过表中偏移 0x70 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001433a） |
+| [0x14330](0x14330.c) | `usb::UsbManager::reset` | 通过表中偏移 0x70 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001433a） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x14340](0x14340.c) | `usb::UsbManager::reset` | 将调用转交给 reset。 | 已注释 | — |
-| [0x14354](0x14354.c) | `usb::UsbManager::power` | 通过表中偏移 0x6c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001435e） |
+| [0x14354](0x14354.c) | `usb::UsbManager::power` | 通过表中偏移 0x6c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001435e） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x14364](0x14364.c) | `usb::UsbManager::power` | 将调用转交给 power。 | 已注释 | — |
-| [0x14378](0x14378.c) | `usb::UsbManager::getUsbDeviceCount` | 通过表中偏移 0x74 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014382） |
+| [0x14378](0x14378.c) | `usb::UsbManager::getUsbDeviceCount` | 通过表中偏移 0x74 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014382） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x14388](0x14388.c) | `usb::UsbManager::getUsbDeviceCount` | 将调用转交给 getUsbDeviceCount，不传入参数。 | 已注释 | — |
 | [0x1439c](0x1439c.c) | `usb::UsbManager::getUsbDevice` | UsbManager：读取 UsbDevice。 | 已注释 | — |
 | [0x143b4](0x143b4.c) | `usb::UsbManager::getUsbDevice` | 将调用转交给 getUsbDevice。 | 已注释 | — |
-| [0x143c8](0x143c8.c) | `usb::UsbManager::usbDeviceIsActived` | 通过表中偏移 0x7c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000143d2） |
+| [0x143c8](0x143c8.c) | `usb::UsbManager::usbDeviceIsActived` | 通过表中偏移 0x7c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000143d2） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x143d8](0x143d8.c) | `usb::UsbManager::usbDeviceIsActived` | 将调用转交给 usbDeviceIsActived。 | 已注释 | — |
 | [0x143ec](0x143ec.c) | `usb::UsbManager::getServerVersion` | UsbManager：读取 ServerVersion。 | 已注释 | — |
 | [0x14408](0x14408.c) | `usb::UsbManager::getServerVersion` | 将调用转交给 getServerVersion。 | 已注释 | — |
-| [0x1441c](0x1441c.c) | `usb::UsbManager::configMessageEvent` | 通过表中偏移 0x84 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014428） |
+| [0x1441c](0x1441c.c) | `usb::UsbManager::configMessageEvent` | 通过表中偏移 0x84 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014428） .text Thumb，入口 ldr r3, \[pc, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x14430](0x14430.c) | `usb::UsbManager::configMessageEvent` | 将调用转交给 configMessageEvent。 | 已注释 | — |
-| [0x14444](0x14444.c) | `usb::UsbManager::setUsbTestMode` | UsbManager：设置 UsbTestMode。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014450） |
+| [0x14444](0x14444.c) | `usb::UsbManager::setUsbTestMode` | UsbManager：设置 UsbTestMode。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014450） .text Thumb，入口 ldr r3, \[pc, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x14458](0x14458.c) | `usb::UsbManager::setUsbTestMode` | UsbManager：设置 UsbTestMode。 | 已注释 | — |
-| [0x1446c](0x1446c.c) | `usb::UsbManager::setUsbBcMode` | UsbManager：设置 UsbBcMode。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014478） |
+| [0x1446c](0x1446c.c) | `usb::UsbManager::setUsbBcMode` | UsbManager：设置 UsbBcMode。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014478） .text Thumb，入口 ldr r3, \[pc, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x14480](0x14480.c) | `usb::UsbManager::setUsbBcMode` | UsbManager：设置 UsbBcMode。 | 已注释 | — |
-| [0x14494](0x14494.c) | `usb::UsbManager::getUsbBcMode` | 通过表中偏移 0x90 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000144a0） |
+| [0x14494](0x14494.c) | `usb::UsbManager::getUsbBcMode` | 通过表中偏移 0x90 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000144a0） .text Thumb，入口 ldr r3, \[pc, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x144a8](0x144a8.c) | `usb::UsbManager::getUsbBcMode` | 将调用转交给 getUsbBcMode。 | 已注释 | — |
-| [0x144bc](0x144bc.c) | `usb::UsbManager::setMaxHubTier` | UsbManager：设置 MaxHubTier。 | 已注释 | unresolved 跳转目标未完全恢复（0x000144c8） |
+| [0x144bc](0x144bc.c) | `usb::UsbManager::setMaxHubTier` | UsbManager：设置 MaxHubTier。 | 已注释 | unresolved 跳转目标未完全恢复（0x000144c8） .text Thumb，入口 ldr r3, \[pc, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x144d0](0x144d0.c) | `usb::UsbManager::setMaxHubTier` | UsbManager：设置 MaxHubTier。 | 已注释 | — |
-| [0x144e4](0x144e4.c) | `usb::UsbManager::addSupportClass` | UsbManager：添加 SupportClass。 | 已注释 | unresolved 跳转目标未完全恢复（0x000144f0） |
+| [0x144e4](0x144e4.c) | `usb::UsbManager::addSupportClass` | UsbManager：添加 SupportClass。 | 已注释 | unresolved 跳转目标未完全恢复（0x000144f0） .text Thumb，入口 ldr r3, \[pc, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x144f8](0x144f8.c) | `usb::UsbManager::addSupportClass` | UsbManager：添加 SupportClass。 | 已注释 | — |
-| [0x1450c](0x1450c.c) | `usb::UsbManager::removeSupportClass` | UsbManager：移除 SupportClass。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014518） |
+| [0x1450c](0x1450c.c) | `usb::UsbManager::removeSupportClass` | UsbManager：移除 SupportClass。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014518） .text Thumb，入口 ldr r3, \[pc, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x14520](0x14520.c) | `usb::UsbManager::removeSupportClass` | UsbManager：移除 SupportClass。 | 已注释 | — |
-| [0x14534](0x14534.c) | `usb::UsbManager::setUsbCertification` | UsbManager：设置 UsbCertification。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014540） |
+| [0x14534](0x14534.c) | `usb::UsbManager::setUsbCertification` | UsbManager：设置 UsbCertification。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014540） .text Thumb，入口 ldr r3, \[pc, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x14548](0x14548.c) | `usb::UsbManager::setUsbCertification` | UsbManager：设置 UsbCertification。 | 已注释 | — |
-| [0x1455c](0x1455c.c) | `usb::UsbManager::getUsbCertificationSetting` | 通过表中偏移 0xa4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014568） |
+| [0x1455c](0x1455c.c) | `usb::UsbManager::getUsbCertificationSetting` | 通过表中偏移 0xa4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00014568） .text Thumb，入口 ldr r3, \[pc, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x14570](0x14570.c) | `usb::UsbManager::getUsbCertificationSetting` | 将调用转交给 getUsbCertificationSetting，不传入参数。 | 已注释 | — |
 | [0x14582](0x14582.c) | `android::sp<usb::IUsbManager>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x1459c](0x1459c.c) | `android::sp<usb::UsbManagerDeathNotifier>::~sp` | 析构 sp 对象。 | 已注释 | — |

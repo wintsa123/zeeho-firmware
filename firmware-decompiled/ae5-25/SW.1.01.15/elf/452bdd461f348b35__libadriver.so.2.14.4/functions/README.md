@@ -6,7 +6,7 @@
 
 正文 514 · 未确认 169 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x18a74 → 0x18ab8 → 0x18abc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x18ab8 → 0x18abc → 0x18ac0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -211,7 +211,7 @@
 | [0x189f0](0x189f0.c) | `FUN_000189f0` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x18a14](0x18a14.c) | `FUN_00018a14` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x18a40](0x18a40.c) | `FUN_00018a40` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x18a74](0x18a74.c) | `_FINI_0` | ELF 退出清理，0x4351c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1878c 调用 \_\_cxa\_finalize，再调用 0x18a14 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x18a74](0x18a74.c) | `_FINI_0` | ELF 退出清理，0x4351c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1878c 调用 \_\_cxa\_finalize，再调用 0x18a14 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x18ab4](0x18ab4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x18ab8](0x18ab8.c) | `SpAdc::getOutTotalSize` | SpAdc：读取 OutTotalSize。 | 已注释 | — |
 | [0x18abc](0x18abc.c) | `SpAdc::getInTotalSize` | SpAdc：读取 InTotalSize。 | 已注释 | — |
@@ -472,7 +472,7 @@
 | [0x2a970](0x2a970.c) | `FUN_0002a970` | 功能未能确认；可见对 audioPrint 的调用。 | 待确认 | — |
 | [0x2a9b0](0x2a9b0.c) | `FUN_0002a9b0` | 功能未能确认；可见对 audioPrint 的调用。 | 待确认 | — |
 | [0x2ab94](0x2ab94.c) | `FUN_0002ab94` | 功能未能确认；可见对 calloc、audioPrint 的调用。 | 待确认 | — |
-| [0x2ace4](0x2ace4.c) | `AudioFileIPCFunction` | 功能未能确认；可见对 audioPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002acfe） |
+| [0x2ace4](0x2ace4.c) | `AudioFileIPCFunction` | 功能未能确认；可见对 audioPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002acfe） .text Thumb，入口 push {lr}。核对间接跳转目标及返回寄存器 |
 | [0x2ad74](0x2ad74.c) | `AudioAutoDump::AudioAutoDump` | 构造 AudioAutoDump 对象。 | 已注释 | — |
 | [0x2ae48](0x2ae48.c) | `AudioAutoDump::suspend` | 调用 pthread\_mutex\_lock 获取互斥锁；调用 pthread\_mutex\_unlock 释放互斥锁。 | 已注释 | — |
 | [0x2ae64](0x2ae64.c) | `AudioAutoDump::resume` | 调用 pthread\_mutex\_lock 获取互斥锁；调用 pthread\_mutex\_unlock 释放互斥锁。 | 已注释 | — |

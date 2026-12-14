@@ -14,7 +14,7 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · cfg80211\_rfkill\_poll、cfg80211\_rfkill\_sync\_work、wiphy\_free。以下功能依据静态注释推断。
+内核模块 · cfg80211\_rfkill\_poll、cfg80211\_rfkill\_sync\_work、wiphy\_free。以下功能依据静态注释推断。
 
 - [0x10024](functions/0x10024.c) 通过表中偏移 0xd0 处的函数指针转发调用。
 - [0x10034](functions/0x10034.c) 直接返回，伪代码中未见其他操作。
@@ -29,3 +29,5 @@
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `e0ed2ceca31a88c9` 和地址查找待复核项。

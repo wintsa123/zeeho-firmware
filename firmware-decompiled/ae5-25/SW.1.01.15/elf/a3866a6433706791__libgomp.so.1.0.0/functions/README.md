@@ -6,7 +6,7 @@
 
 正文 640 · 未确认 431 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 16 · 已解释 0 · 剩余疑点 16
 
-建议从 0x19d3c → 0x1a1c8 → 0x1a1d4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1a1c8 → 0x1a1d4 → 0x1a1e0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -121,12 +121,12 @@
 | [0x17f50](0x17f50.c) | `FUN_00017f50` | 功能未能确认；可见对 \_\_ctype\_b\_loc、\_\_errno\_location 的调用。 | 待确认 | — |
 | [0x182e0](0x182e0.c) | `FUN_000182e0` | 功能未能确认；可见对 getenv、\_\_ctype\_b\_loc 的调用。 | 待确认 | — |
 | [0x183f4](0x183f4.c) | `FUN_000183f4` | 功能未能确认；可见调用方 \_INIT\_1。 | 待确认 | — |
-| [0x18428](0x18428.c) | `_INIT_1` | 功能未能确认；可见对 getenv、\_\_ctype\_b\_loc 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018e36） |
+| [0x18428](0x18428.c) | `_INIT_1` | 功能未能确认；可见对 getenv、\_\_ctype\_b\_loc 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018e36） .text Thumb，入口 ldr.w r0, \[pc, #0xc5c\]。核对间接跳转目标及返回寄存器 |
 | [0x19c90](0x19c90.c) | `_INIT_2` | 功能未能确认；可见对 pthread\_key\_create 的调用。 | 待确认 | — |
 | [0x19cb8](0x19cb8.c) | `FUN_00019cb8` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x19cdc](0x19cdc.c) | `FUN_00019cdc` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x19d08](0x19d08.c) | `FUN_00019d08` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x19d3c](0x19d3c.c) | `_FINI_0` | ELF 退出清理，0x423b0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x17874 调用 \_\_cxa\_finalize，再调用 0x19cdc 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x19d3c](0x19d3c.c) | `_FINI_0` | ELF 退出清理，0x423b0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x17874 调用 \_\_cxa\_finalize，再调用 0x19cdc 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x19d7c](0x19d7c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x19d80](0x19d80.c) | `FUN_00019d80` | 功能未能确认；可见调用方 GOMP\_task。 | 待确认 | — |
 | [0x19d9c](0x19d9c.c) | `FUN_00019d9c` | 功能未能确认；可见分配清零的内存的操作。 | 待确认 | — |
@@ -504,7 +504,7 @@
 | [0x2c2d8](0x2c2d8.c) | `FUN_0002c2d8` | 功能未能确认；根据 param\_1 分派处理分支。 | 待确认 | — |
 | [0x2c328](0x2c328.c) | `FUN_0002c328` | 功能未能确认；检查条件 param\_3 == 0。 | 待确认 | — |
 | [0x2c34c](0x2c34c.c) | `FUN_0002c34c` | 功能未能确认；可见对 \_\_assert\_fail、strcmp 的调用。 | 待确认 | — |
-| [0x2c63c](0x2c63c.c) | `FUN_0002c63c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002c69e） |
+| [0x2c63c](0x2c63c.c) | `FUN_0002c63c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002c69e） .text Thumb，入口 ldr r3, \[pc, #0x128\]。核对间接跳转目标及返回寄存器 |
 | [0x2c78c](0x2c78c.c) | `acc_init` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
 | [0x2c88c](0x2c88c.c) | `acc_shutdown` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
 | [0x2cb28](0x2cb28.c) | `acc_get_num_devices` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
@@ -520,7 +520,7 @@
 | [0x2cfc0](0x2cfc0.c) | `FUN_0002cfc0` | 功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。 | 待确认 | — |
 | [0x2cfdc](0x2cfdc.c) | `FUN_0002cfdc` | 功能未能确认；可见对 coprocessor\_movefromRt、\_\_assert\_fail 的调用。 | 待确认 | — |
 | [0x2d098](0x2d098.c) | `FUN_0002d098` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x2d560](0x2d560.c) | `acc_malloc` | 功能未能确认；可见对 coprocessor\_movefromRt、\_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002d58a） |
+| [0x2d560](0x2d560.c) | `acc_malloc` | 功能未能确认；可见对 coprocessor\_movefromRt、\_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002d58a） .text Thumb，入口 cbz r0, #0x2d58c。核对间接跳转目标及返回寄存器 |
 | [0x2d5bc](0x2d5bc.c) | `acc_memcpy_to_device` | 将调用转交给 FUN\_0002cfdc。 | 已注释 | — |
 | [0x2d5e4](0x2d5e4.c) | `acc_memcpy_to_device_async` | 将调用转交给 FUN\_0002cfdc。 | 已注释 | — |
 | [0x2d60c](0x2d60c.c) | `acc_memcpy_from_device` | 将调用转交给 FUN\_0002cfdc。 | 已注释 | — |
@@ -549,19 +549,19 @@
 | [0x2dcc4](0x2dcc4.c) | `acc_update_self_async` | 功能未能确认；可见对 coprocessor\_movefromRt、ExclusiveAccess 的调用。 | 待确认 | — |
 | [0x2dcd8](0x2dcd8.c) | `FUN_0002dcd8` | 功能未能确认；可见对 coprocessor\_movefromRt、acc\_is\_present 的调用。 | 待确认 | — |
 | [0x2de70](0x2de70.c) | `FUN_0002de70` | 功能未能确认；可见对 coprocessor\_movefromRt、acc\_is\_present 的调用。 | 待确认 | — |
-| [0x2e030](0x2e030.c) | `acc_async_test` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e05c） |
-| [0x2e07c](0x2e07c.c) | `acc_async_test_all` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e090） |
-| [0x2e0a4](0x2e0a4.c) | `acc_async_wait` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e0d0） |
-| [0x2e0f0](0x2e0f0.c) | `acc_wait_async` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e104） |
-| [0x2e118](0x2e118.c) | `acc_wait_all` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e12c） |
-| [0x2e140](0x2e140.c) | `acc_wait_all_async` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e16e） |
-| [0x2e190](0x2e190.c) | `GOMP_PLUGIN_async_unmap_vars` | 功能未能确认；通过 iVar1 + 0x84 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e1b2） |
+| [0x2e030](0x2e030.c) | `acc_async_test` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e05c） .text Thumb，入口 adds r3, r0, #2。核对间接跳转目标及返回寄存器 |
+| [0x2e07c](0x2e07c.c) | `acc_async_test_all` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e090） .text Thumb，入口 ldr r3, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0x2e0a4](0x2e0a4.c) | `acc_async_wait` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e0d0） .text Thumb，入口 adds r3, r0, #2。核对间接跳转目标及返回寄存器 |
+| [0x2e0f0](0x2e0f0.c) | `acc_wait_async` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e104） .text Thumb，入口 ldr r3, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0x2e118](0x2e118.c) | `acc_wait_all` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e12c） .text Thumb，入口 ldr r3, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0x2e140](0x2e140.c) | `acc_wait_all_async` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e16e） .text Thumb，入口 adds r3, r0, #2。核对间接跳转目标及返回寄存器 |
+| [0x2e190](0x2e190.c) | `GOMP_PLUGIN_async_unmap_vars` | 功能未能确认；通过 iVar1 + 0x84 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e1b2） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2e1b4](0x2e1b4.c) | `GOMP_PLUGIN_acc_thread` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x2e1cc](0x2e1cc.c) | `GOMP_PLUGIN_acc_default_dim` | 功能未能确认；函数体调用了 FUN\_00019fd8。 | 待确认 | — |
-| [0x2e1f0](0x2e1f0.c) | `acc_get_current_cuda_device` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e208） |
-| [0x2e214](0x2e214.c) | `acc_get_current_cuda_context` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e22c） |
-| [0x2e238](0x2e238.c) | `acc_get_cuda_stream` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e26c） |
-| [0x2e27c](0x2e27c.c) | `acc_set_cuda_stream` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e2ba） |
+| [0x2e1f0](0x2e1f0.c) | `acc_get_current_cuda_device` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e208） .text Thumb，入口 ldr r3, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0x2e214](0x2e214.c) | `acc_get_current_cuda_context` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e22c） .text Thumb，入口 ldr r3, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0x2e238](0x2e238.c) | `acc_get_cuda_stream` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e26c） .text Thumb，入口 adds r1, r0, #2。核对间接跳转目标及返回寄存器 |
+| [0x2e27c](0x2e27c.c) | `acc_set_cuda_stream` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e2ba） .text Thumb，入口 mvns r2, r0。核对间接跳转目标及返回寄存器 |
 | [0x2e2cc](0x2e2cc.c) | `FUN_0002e2cc` | 功能未能确认；检查条件 param\_2 != 0。 | 待确认 | — |
 | [0x2e31c](0x2e31c.c) | `FUN_0002e31c` | 功能未能确认。 | 待确认 | — |
 | [0x2e3c0](0x2e3c0.c) | `FUN_0002e3c0` | 功能未能确认；可见调用方 GOMP\_taskwait。 | 待确认 | — |
@@ -648,9 +648,9 @@
 | [0x2f8e4](0x2f8e4.c) | `acc_update_self_async_32_h_` | 将调用转交给 acc\_update\_self\_async。 | 已注释 | — |
 | [0x2f908](0x2f908.c) | `acc_update_self_async_64_h_` | 将调用转交给 acc\_update\_self\_async。 | 已注释 | — |
 | [0x2f930](0x2f930.c) | `acc_update_self_async_array_h_` | 功能未能确认；可见对 acc\_update\_self\_async 的调用。 | 待确认 | — |
-| [0x2f990](0x2f990.c) | `FUN_0002f990` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002f9c0） |
+| [0x2f990](0x2f990.c) | `FUN_0002f990` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002f9c0） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
 | [0x2fbec](0x2fbec.c) | `FUN_0002fbec` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0x2fc08](0x2fc08.c) | `FUN_0002fc08` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fc48） |
+| [0x2fc08](0x2fc08.c) | `FUN_0002fc08` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fc48） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
 | [0x2feb8](0x2feb8.c) | `FUN_0002feb8` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
 | [0x2fef4](0x2fef4.c) | `FUN_0002fef4` | 功能未能确认；可见计算前导零位数、检测 32 位加法进位的操作。 | 待确认 | — |
 | [0x30008](0x30008.c) | `FUN_00030008` | 功能未能确认；可见函数指针操作。 | 待确认 | — |

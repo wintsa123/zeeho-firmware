@@ -6,7 +6,7 @@
 
 正文 914 · 未确认 609 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 19 · 已解释 0 · 剩余疑点 19
 
-建议从 0x2cc58 → 0x2cc9c → 0x2cca0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x2cc9c → 0x2cca0 → 0x2cca4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -155,7 +155,7 @@
 | [0x2cbd4](0x2cbd4.c) | `FUN_0002cbd4` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x2cbf8](0x2cbf8.c) | `FUN_0002cbf8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2cc24](0x2cc24.c) | `FUN_0002cc24` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x2cc58](0x2cc58.c) | `_FINI_0` | ELF 退出清理，0x5f31c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x2cb3c 调用 \_\_cxa\_finalize，再调用 0x2cbf8 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x2cc58](0x2cc58.c) | `_FINI_0` | ELF 退出清理，0x5f31c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x2cb3c 调用 \_\_cxa\_finalize，再调用 0x2cbf8 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x2cc98](0x2cc98.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2cc9c](0x2cc9c.c) | `spbt::BTCallbackThread::readyToRun` | 直接返回常量 0。 | 已注释 | — |
 | [0x2cca0](0x2cca0.c) | `android::BpInterface<spbt::IBlueTooth>::onAsBinder` | BpInterface：处理 AsBinder 事件。 | 已注释 | — |
@@ -369,22 +369,22 @@
 | [0x2f940](0x2f940.c) | `android::BnInterface<spbt::IBlueToothCallback>::getInterfaceDescriptor` | 将调用转交给 spbt::IBlueToothCallback::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x2f944](0x2f944.c) | `android::BnInterface<spbt::IBlueToothCallback>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x2f94a](0x2f94a.c) | `FUN_0002f94a` | 功能未能确认；可见对 time、mktime 的调用。 | 待确认 | — |
-| [0x2f990](0x2f990.c) | `spbt::SPBlueToothImpl::BTSrvTest_txInit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002f9a2） |
-| [0x2f9d0](0x2f9d0.c) | `spbt::SPBlueToothImpl::BTSrvTest_rxInit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002f9e2） |
-| [0x2fa10](0x2fa10.c) | `spbt::SPBlueToothImpl::BTSrvTest_vcoInit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fa22） |
-| [0x2fa50](0x2fa50.c) | `spbt::SPBlueToothImpl::BTSrvTest_setHop` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fa62） |
-| [0x2fa90](0x2fa90.c) | `spbt::SPBlueToothImpl::BTSrvTest_setEdrType` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002faa2） |
-| [0x2fad0](0x2fad0.c) | `spbt::SPBlueToothImpl::BTSrvTest_setTransMode` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fae2） |
-| [0x2fb10](0x2fb10.c) | `spbt::SPBlueToothImpl::BTSrvTest_setPattern` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fb22） |
-| [0x2fb50](0x2fb50.c) | `spbt::SPBlueToothImpl::BTSrvTest_sendPackagedCmd` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fb62） |
-| [0x2fb90](0x2fb90.c) | `spbt::SPBlueToothImpl::BTSrvTest_setTxPackageType` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fba2） |
-| [0x2fbd0](0x2fbd0.c) | `spbt::SPBlueToothImpl::BTSrvTest_vcoSwitchHop` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fbe2） |
-| [0x2fc10](0x2fc10.c) | `spbt::SPBlueToothImpl::BTSrvTest_reset` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fc22） |
-| [0x2fc50](0x2fc50.c) | `spbt::SPBlueToothImpl::BTSrvTest_setTxPowerLeavel` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fc62） |
-| [0x2fc90](0x2fc90.c) | `spbt::SPBlueToothImpl::BTSrvTest_pcInit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fca2） |
-| [0x2fcd0](0x2fcd0.c) | `spbt::SPBlueToothImpl::BTSrvTest_setPower` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fce2） |
-| [0x2fd10](0x2fd10.c) | `spbt::SPBlueToothImpl::BTSrvTest_micLoopback` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fd22） |
-| [0x2fd50](0x2fd50.c) | `spbt::SPBlueToothImpl::BTSrvTest_pcDeinit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fd62） |
+| [0x2f990](0x2f990.c) | `spbt::SPBlueToothImpl::BTSrvTest_txInit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002f9a2） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2f9d0](0x2f9d0.c) | `spbt::SPBlueToothImpl::BTSrvTest_rxInit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002f9e2） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2fa10](0x2fa10.c) | `spbt::SPBlueToothImpl::BTSrvTest_vcoInit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fa22） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2fa50](0x2fa50.c) | `spbt::SPBlueToothImpl::BTSrvTest_setHop` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fa62） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2fa90](0x2fa90.c) | `spbt::SPBlueToothImpl::BTSrvTest_setEdrType` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002faa2） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2fad0](0x2fad0.c) | `spbt::SPBlueToothImpl::BTSrvTest_setTransMode` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fae2） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2fb10](0x2fb10.c) | `spbt::SPBlueToothImpl::BTSrvTest_setPattern` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fb22） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2fb50](0x2fb50.c) | `spbt::SPBlueToothImpl::BTSrvTest_sendPackagedCmd` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fb62） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2fb90](0x2fb90.c) | `spbt::SPBlueToothImpl::BTSrvTest_setTxPackageType` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fba2） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2fbd0](0x2fbd0.c) | `spbt::SPBlueToothImpl::BTSrvTest_vcoSwitchHop` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fbe2） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2fc10](0x2fc10.c) | `spbt::SPBlueToothImpl::BTSrvTest_reset` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fc22） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2fc50](0x2fc50.c) | `spbt::SPBlueToothImpl::BTSrvTest_setTxPowerLeavel` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fc62） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2fc90](0x2fc90.c) | `spbt::SPBlueToothImpl::BTSrvTest_pcInit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fca2） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2fcd0](0x2fcd0.c) | `spbt::SPBlueToothImpl::BTSrvTest_setPower` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fce2） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2fd10](0x2fd10.c) | `spbt::SPBlueToothImpl::BTSrvTest_micLoopback` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fd22） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2fd50](0x2fd50.c) | `spbt::SPBlueToothImpl::BTSrvTest_pcDeinit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002fd62） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2fd90](0x2fd90.c) | `spbt::BTCallbackThread::readyToRun` | 直接返回常量 0。 | 已注释 | — |
 | [0x2fd94](0x2fd94.c) | `android::BnInterface<spbt::IBlueToothCallback>::queryLocalInterface` | BnInterface：查询 LocalInterface。 | 已注释 | — |
 | [0x2fdec](0x2fdec.c) | `android::BnInterface<spbt::IBlueToothCallback>::queryLocalInterface` | 将调用转交给 queryLocalInterface。 | 已注释 | — |
@@ -653,9 +653,9 @@
 | [0x38cae](0x38cae.c) | `std::vector<unsigned_char,std::allocator<unsigned_char>>::_M_check_len` | 功能未能确认；可见对 std::\_\_throw\_length\_error、CARRY4 的调用。 | 待确认 | — |
 | [0x38ce4](0x38ce4.c) | `std::vector<unsigned_char,std::allocator<unsigned_char>>::emplace_back<unsigned_char>` | vector：在末尾就地构造元素。 | 已注释 | — |
 | [0x38d60](0x38d60.c) | `spbt::BlueToothCallback::getUUidFromEvent` | BlueToothCallback：读取 UUidFromEvent。 | 已注释 | — |
-| [0x38ee8](0x38ee8.c) | `spbt::BlueToothCallback::BTRfcommCbk` | 功能未能确认；可见对 getUUidFromEvent、\_Vector\_base 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003909c） |
-| [0x390d4](0x390d4.c) | `android::BnInterface<spbt::IBlueToothCallback>::~BnInterface` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003909c） |
-| [0x390dc](0x390dc.c) | `android::BnInterface<spbt::IBlueToothCallback>::~BnInterface` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003909c） |
+| [0x38ee8](0x38ee8.c) | `spbt::BlueToothCallback::BTRfcommCbk` | 功能未能确认；可见对 getUUidFromEvent、\_Vector\_base 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003909c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x390d4](0x390d4.c) | `android::BnInterface<spbt::IBlueToothCallback>::~BnInterface` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003909c） .text Thumb，入口 mov r2, r1。核对间接跳转目标及返回寄存器 |
+| [0x390dc](0x390dc.c) | `android::BnInterface<spbt::IBlueToothCallback>::~BnInterface` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003909c） .text Thumb，入口 movs r2, #0。核对间接跳转目标及返回寄存器 |
 | [0x390e4](0x390e4.c) | `android::BnInterface<spbt::IBlueToothCallback>::~BnInterface` | 析构 BnInterface 对象。 | 已注释 | — |
 | [0x390ea](0x390ea.c) | `android::BnInterface<spbt::IBlueToothCallback>::~BnInterface` | 析构 BnInterface 对象。 | 已注释 | — |
 | [0x390fa](0x390fa.c) | `android::BnInterface<spbt::IBlueToothCallback>::~BnInterface` | 析构 BnInterface 对象。 | 已注释 | — |

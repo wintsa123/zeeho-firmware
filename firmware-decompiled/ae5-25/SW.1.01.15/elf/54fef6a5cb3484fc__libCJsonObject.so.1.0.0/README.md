@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、\_DT\_FINI、entry。以下功能依据静态注释推断。
+共享库 · CJsonObject、operator()。以下功能依据静态注释推断。
 
-- [0x139a4](functions/0x139a4.c) ELF 退出清理，0x2a100 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x13904 调用 \_\_cxa\_finalize，再调用 0x13944 并将该字节置 1。
-- [0x194b4](functions/0x194b4.c) ELF 终止入口，保存 r3、lr 后恢复 r3 并返回，无额外操作。
-- [0x13920](functions/0x13920.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+- [0x14e30](functions/0x14e30.c) 构造 CJsonObject 对象。
+- [0x14e84](functions/0x14e84.c) 构造 CJsonObject 对象。
+- [0x151e4](functions/0x151e4.c) CJsonObject：执行函数调用运算。
 
 ## 调用线索
 
-[0x139a4](functions/0x139a4.c) → [0x13944](functions/0x13944.c) · [0x13690](functions/0x13690.c) → [0x13920](functions/0x13920.c) · [0x13a38](functions/0x13a38.c) → [0x139e8](functions/0x139e8.c) · [0x13ce0](functions/0x13ce0.c) → [0x13a84](functions/0x13a84.c) · [0x13ce0](functions/0x13ce0.c) → [0x139e8](functions/0x139e8.c)
+[0x151e4](functions/0x151e4.c) → [0x149b4](functions/0x149b4.c) · [0x13690](functions/0x13690.c) → [0x13920](functions/0x13920.c) · [0x139a4](functions/0x139a4.c) → [0x13944](functions/0x13944.c) · [0x13a38](functions/0x13a38.c) → [0x139e8](functions/0x139e8.c) · [0x13ce0](functions/0x13ce0.c) → [0x13a84](functions/0x13a84.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `54fef6a5cb3484fc` 和地址查找待复核项。

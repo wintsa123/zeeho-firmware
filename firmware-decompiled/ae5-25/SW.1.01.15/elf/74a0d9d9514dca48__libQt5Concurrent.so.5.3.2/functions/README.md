@@ -6,7 +6,7 @@
 
 正文 82 · 未确认 25 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0x11a1c → 0x11998 → 0x11a76 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x11a76 → 0x11ac4 → 0x11af0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -55,13 +55,13 @@
 | [0x11998](0x11998.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x119bc](0x119bc.c) | `FUN_000119bc` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x119e8](0x119e8.c) | `FUN_000119e8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11a1c](0x11a1c.c) | `_FINI_0` | ELF 退出清理，0x230e8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1196c 调用 \_\_cxa\_finalize，再调用 0x119bc 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x11a1c](0x11a1c.c) | `_FINI_0` | ELF 退出清理，0x230e8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1196c 调用 \_\_cxa\_finalize，再调用 0x119bc 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x11a5c](0x11a5c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11a60](0x11a60.c) | `FUN_00011a60` | 功能未能确认；可见对 QSemaphore::QSemaphore 的调用。 | 待确认 | — |
 | [0x11a76](0x11a76.c) | `QtConcurrent::ThreadEngineBase::ThreadEngineBase` | 构造 ThreadEngineBase 对象。 | 已注释 | — |
 | [0x11ac4](0x11ac4.c) | `QtConcurrent::ThreadEngineBase::~ThreadEngineBase` | 析构 ThreadEngineBase 对象。 | 已注释 | — |
 | [0x11af0](0x11af0.c) | `QtConcurrent::ThreadEngineBase::~ThreadEngineBase` | 析构 ThreadEngineBase 对象。 | 已注释 | — |
-| [0x11b02](0x11b02.c) | `QtConcurrent::ThreadEngineBase::startSingleThreaded` | ThreadEngineBase：启动 SingleThreaded。 | 已注释 | unresolved 跳转目标未完全恢复（0x00011b22） |
+| [0x11b02](0x11b02.c) | `QtConcurrent::ThreadEngineBase::startSingleThreaded` | ThreadEngineBase：启动 SingleThreaded。 | 已注释 | unresolved 跳转目标未完全恢复（0x00011b22） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x11b24](0x11b24.c) | `QtConcurrent::ThreadEngineBase::isCanceled` | 功能未能确认；可见对 QFutureInterfaceBase::isCanceled 的调用。 | 待确认 | — |
 | [0x11b2e](0x11b2e.c) | `QtConcurrent::ThreadEngineBase::waitForResume` | 功能未能确认；可见对 QFutureInterfaceBase::waitForResume 的调用。 | 待确认 | — |
 | [0x11b38](0x11b38.c) | `QtConcurrent::ThreadEngineBase::isProgressReportingEnabled` | ThreadEngineBase：判断是否为 ProgressReportingEnabled。 | 已注释 | — |
@@ -74,7 +74,7 @@
 | [0x11bd6](0x11bd6.c) | `QtConcurrent::ThreadEngineBase::startThreadInternal` | ThreadEngineBase：启动 ThreadInternal。 | 已注释 | — |
 | [0x11c04](0x11c04.c) | `QtConcurrent::ThreadEngineBase::startThread` | ThreadEngineBase：启动 Thread。 | 已注释 | — |
 | [0x11c08](0x11c08.c) | `QtConcurrent::ThreadEngineBase::startThreads` | ThreadEngineBase：启动 Threads。 | 已注释 | — |
-| [0x11c22](0x11c22.c) | `QtConcurrent::ThreadEngineBase::threadExit` | 功能未能确认；函数体调用了 FUN\_00011b88。 | 待确认 | unresolved 跳转目标未完全恢复（0x00011c3c） |
+| [0x11c22](0x11c22.c) | `QtConcurrent::ThreadEngineBase::threadExit` | 功能未能确认；函数体调用了 FUN\_00011b88。 | 待确认 | unresolved 跳转目标未完全恢复（0x00011c3c） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x11c40](0x11c40.c) | `FUN_00011c40` | 功能未能确认；可见对 QSemaphore::acquire 的调用。 | 待确认 | — |
 | [0x11c90](0x11c90.c) | `QtConcurrent::ThreadEngineBase::threadThrottleExit` | 功能未能确认；函数体调用了 FUN\_00011e0c。 | 待确认 | — |
 | [0x11c94](0x11c94.c) | `QtConcurrent::ThreadEngineBase::startBlocking` | ThreadEngineBase：启动 Blocking。 | 已注释 | — |

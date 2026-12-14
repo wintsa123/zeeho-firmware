@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、FT\_Done\_Memory。以下功能依据静态注释推断。
+共享库 · FT\_Done\_Memory、ft\_debug\_init、FT\_Trace\_Get\_Count。以下功能依据静态注释推断。
 
-- [0x1812c](functions/0x1812c.c) ELF 退出清理，0x7641c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x17634 调用 \_\_cxa\_finalize，再调用 0x180cc 并将该字节置 1。
-- [0x180a8](functions/0x180a8.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x18270](functions/0x18270.c) 释放堆内存（free）。
+- [0x18274](functions/0x18274.c) 直接返回，伪代码中未见其他操作。
+- [0x18278](functions/0x18278.c) 直接返回常量 0。
 
 ## 调用线索
 
-[0x1812c](functions/0x1812c.c) → [0x180cc](functions/0x180cc.c) · [0x17550](functions/0x17550.c) → [0x180a8](functions/0x180a8.c) · [0x18600](functions/0x18600.c) → [0x50500](functions/0x50500.c) · [0x18600](functions/0x18600.c) → [0x183b8](functions/0x183b8.c) · [0x186f4](functions/0x186f4.c) → [0x50500](functions/0x50500.c)
+[0x17550](functions/0x17550.c) → [0x180a8](functions/0x180a8.c) · [0x1812c](functions/0x1812c.c) → [0x180cc](functions/0x180cc.c) · [0x18600](functions/0x18600.c) → [0x50500](functions/0x50500.c) · [0x18600](functions/0x18600.c) → [0x183b8](functions/0x183b8.c) · [0x186f4](functions/0x186f4.c) → [0x50500](functions/0x50500.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `cd53f9b9fba4778f` 和地址查找待复核项。

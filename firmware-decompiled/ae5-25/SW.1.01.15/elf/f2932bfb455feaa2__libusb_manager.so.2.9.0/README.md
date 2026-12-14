@@ -16,16 +16,18 @@
 
 USB 服务。以下功能依据静态注释推断。
 
-- [0x16938](functions/0x16938.c) ELF 退出清理，0x2a150 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16898 调用 \_\_cxa\_finalize，再调用 0x168d8 并将该字节置 1。
-- [0x168b4](functions/0x168b4.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x16984](functions/0x16984.c) 将调用转交给 startup。
+- [0x16996](functions/0x16996.c) 通过表中偏移 4 处的函数指针转发调用。
+- [0x1699e](functions/0x1699e.c) 将调用转交给 shutdown。
 
 ## 调用线索
 
-[0x16938](functions/0x16938.c) → [0x168d8](functions/0x168d8.c) · [0x16588](functions/0x16588.c) → [0x168b4](functions/0x168b4.c) · [0x167ac](functions/0x167ac.c) → [0x16ebc](functions/0x16ebc.c) · [0x16828](functions/0x16828.c) → [0x16eec](functions/0x16eec.c) · [0x16ed6](functions/0x16ed6.c) → [0x16ebc](functions/0x16ebc.c)
+[0x16588](functions/0x16588.c) → [0x168b4](functions/0x168b4.c) · [0x167ac](functions/0x167ac.c) → [0x16ebc](functions/0x16ebc.c) · [0x16828](functions/0x16828.c) → [0x16eec](functions/0x16eec.c) · [0x16938](functions/0x16938.c) → [0x168d8](functions/0x168d8.c) · [0x16ed6](functions/0x16ed6.c) → [0x16ebc](functions/0x16ebc.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `f2932bfb455feaa2` 和地址查找待复核项。

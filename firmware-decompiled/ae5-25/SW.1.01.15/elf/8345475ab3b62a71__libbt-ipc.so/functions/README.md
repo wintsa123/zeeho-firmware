@@ -6,7 +6,7 @@
 
 正文 3,028 · 未确认 1,755 · 截断正文 2 · 无正文 0 · 候选 272 · 原始警告 22 · 已解释 0 · 剩余疑点 22
 
-建议从 0x30de4 → 0x30d60 → 0x30e28 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x30e28 → 0x30e34 → 0x30e68 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -1089,16 +1089,16 @@
 | [0x30d60](0x30d60.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x30d84](0x30d84.c) | `FUN_00030d84` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x30db0](0x30db0.c) | `FUN_00030db0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x30de4](0x30de4.c) | `_FINI_0` | ELF 退出清理，0xd80c0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x30c00 调用 \_\_cxa\_finalize，再调用 0x30d84 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x30de4](0x30de4.c) | `_FINI_0` | ELF 退出清理，0xd80c0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x30c00 调用 \_\_cxa\_finalize，再调用 0x30d84 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x30e24](0x30e24.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x30e28](0x30e28.c) | `HAL_Delay_Ms` | 将调用转交给 usleep。 | 已注释 | — |
 | [0x30e34](0x30e34.c) | `HAL_Delay_Us` | 调用 usleep 并返回其结果。 | 已注释 | — |
 | [0x30e38](0x30e38.c) | `HAL_System_Reset` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x30e68](0x30e68.c) | `HAL_Console_SendBytes` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00030e74） |
+| [0x30e68](0x30e68.c) | `HAL_Console_SendBytes` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00030e74） .text Thumb，入口 ldr r3, \[pc, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x30e80](0x30e80.c) | `HAL_Console_SendString` | 调用 strlen 计算字符串长度。 | 已注释 | — |
-| [0x30eac](0x30eac.c) | `HAL_HUART_Init` | 功能未能确认；可见对 get\_host\_control\_instance 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00030ecc） |
+| [0x30eac](0x30eac.c) | `HAL_HUART_Init` | 功能未能确认；可见对 get\_host\_control\_instance 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00030ecc） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x30ed8](0x30ed8.c) | `HAL_BTCHIP_Enable` | 功能未能确认；可见对 HAL\_Delay\_Ms、bt\_chipset\_detect 的调用。 | 待确认 | — |
-| [0x30f10](0x30f10.c) | `HAL_Init` | 功能未能确认；可见对 hal\_get\_nvm\_instance、HAL\_Delay\_Ms 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00030f58） |
+| [0x30f10](0x30f10.c) | `HAL_Init` | 功能未能确认；可见对 hal\_get\_nvm\_instance、HAL\_Delay\_Ms 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00030f58） .text Thumb，入口 ldr r3, \[pc, #0x48\]。核对间接跳转目标及返回寄存器 |
 | [0x31030](0x31030.c) | `FUN_00031030` | 功能未能确认；可见对 tcgetattr、\_\_errno\_location 的调用。 | 待确认 | — |
 | [0x31264](0x31264.c) | `FUN_00031264` | 功能未能确认；可见对 get\_fifo\_instance、bw\_debug 的调用。 | 待确认 | — |
 | [0x31428](0x31428.c) | `FUN_00031428` | 功能未能确认；可见对 clock\_gettime、bw\_debug 的调用。 | 待确认 | — |
@@ -1412,7 +1412,7 @@
 | [0x3c97c](0x3c97c.c) | `cmdQuerySWVer` | 功能未能确认；可见对 get\_global\_config、AT\_INDICATE 的调用。 | 待确认 | — |
 | [0x3c9a8](0x3c9a8.c) | `cmdHFPQueryStatus` | 功能未能确认；可见对 UPRINT、hfp\_sink\_get\_state 的调用。 | 待确认 | — |
 | [0x3cb8c](0x3cb8c.c) | `AT_INDICATE_INIT_COMPLETE` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x3cb90](0x3cb90.c) | `AT_INDICATE_THREAD_DEAD` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003cbe4） |
+| [0x3cb90](0x3cb90.c) | `AT_INDICATE_THREAD_DEAD` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003cbe4） .text Thumb，入口 ldr r3, \[pc, #0x7c\]。核对间接跳转目标及返回寄存器 |
 | [0x3cc50](0x3cc50.c) | `AT_INDICATE_STAT` | 功能未能确认；可见对 bw\_debug、reverse\_bd\_addr 的调用。 | 待确认 | — |
 | [0x3da28](0x3da28.c) | `FUN_0003da28` | 功能未能确认；可见对 bw\_debug、AT\_INDICATE 的调用。 | 待确认 | — |
 | [0x3e324](0x3e324.c) | `AT_INDICATE_CONN_NR` | 功能未能确认；可见对 MessageCancel、MessageSendLater 的调用。 | 待确认 | — |
@@ -1485,7 +1485,7 @@
 | [0x408c4](0x408c4.c) | `app_get_paired_device_supported_profile` | 功能未能确认；可见对 app\_get\_database 的调用。 | 待确认 | — |
 | [0x408f4](0x408f4.c) | `app_check_paired_device_of_addr` | 功能未能确认；可见对 app\_get\_database、memcmp 的调用。 | 待确认 | — |
 | [0x40974](0x40974.c) | `app_next_paired_device_after_addr` | 功能未能确认；可见对 app\_check\_paired\_device\_of\_addr、app\_get\_paired\_device 的调用。 | 待确认 | — |
-| [0x409f0](0x409f0.c) | `app_refresh_paired_list` | 功能未能确认；可见对 get\_bt\_tdl\_instance 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00040a06） |
+| [0x409f0](0x409f0.c) | `app_refresh_paired_list` | 功能未能确认；可见对 get\_bt\_tdl\_instance 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00040a06） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x40a08](0x40a08.c) | `app_start_connector` | 功能未能确认；可见对 mem\_is\_zero、memcmp 的调用。 | 待确认 | — |
 | [0x40ac8](0x40ac8.c) | `app_poweron_reconnet_start` | 功能未能确认；可见对 app\_is\_profile\_enabled、app\_get\_paired\_device 的调用。 | 待确认 | — |
 | [0x40b5c](0x40b5c.c) | `app_stop_connector` | 功能未能确认；可见对 MessageCancel、bw\_debug 的调用。 | 待确认 | — |
@@ -1494,7 +1494,7 @@
 | [0x40d7c](0x40d7c.c) | `app_disconnect_all_profiles` | 功能未能确认；可见对 bw\_debug、app\_stop\_linker 的调用。 | 待确认 | — |
 | [0x40da0](0x40da0.c) | `app_delete_paired_device_of_index` | 功能未能确认；可见对 get\_bt\_tdl\_instance、app\_disconnect\_all\_profiles 的调用。 | 待确认 | — |
 | [0x40e20](0x40e20.c) | `app_delete_paired_device_of_addr` | 功能未能确认；可见对 app\_get\_database、memcmp 的调用。 | 待确认 | — |
-| [0x40e94](0x40e94.c) | `app_send_data_packet` | 功能未能确认；可见对 get\_fifo\_instance 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00040eb8） |
+| [0x40e94](0x40e94.c) | `app_send_data_packet` | 功能未能确认；可见对 get\_fifo\_instance 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00040eb8） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x40ebc](0x40ebc.c) | `app_handle_air_cmd_request` | 功能未能确认；可见对 memcmp、app\_send\_data\_packet 的调用。 | 待确认 | — |
 | [0x40ef4](0x40ef4.c) | `le_advertise_report_handle` | 功能未能确认；可见对 little\_endian\_read\_16、reverse\_bd\_addr 的调用。 | 待确认 | — |
 | [0x412b4](0x412b4.c) | `app_handle_inquiry_scan_result` | 功能未能确认；可见对 AT\_INDICATE\_INQUIRY\_RESULT、reverse\_bd\_addr 的调用。 | 待确认 | — |
@@ -1549,7 +1549,7 @@
 | [0x440c4](0x440c4.c) | `FUN_000440c4` | 功能未能确认；可见对 memcmp、bd\_addr\_to\_str 的调用。 | 待确认 | — |
 | [0x443b8](0x443b8.c) | `FUN_000443b8` | 功能未能确认；可见对 bd\_addr\_to\_str、bw\_debug 的调用。 | 待确认 | — |
 | [0x445dc](0x445dc.c) | `get_bt_tdl_instance` | 读取 bt\_tdl\_instance。 | 已注释 | — |
-| [0x445e8](0x445e8.c) | `FUN_000445e8` | 功能未能确认；可见对 app\_get\_database、get\_bt\_tdl\_instance 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000446c4） |
+| [0x445e8](0x445e8.c) | `FUN_000445e8` | 功能未能确认；可见对 app\_get\_database、get\_bt\_tdl\_instance 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000446c4） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x446d8](0x446d8.c) | `parse_config_file` | 解析 config\_file。 | 已注释 | — |
 | [0x4538c](0x4538c.c) | `FUN_0004538c` | 功能未能确认；可见对 strlen、memcpy 的调用。 | 待确认 | — |
 | [0x45c9c](0x45c9c.c) | `get_global_config` | 读取 global\_config。 | 已注释 | — |
@@ -1564,13 +1564,13 @@
 | [0x45f58](0x45f58.c) | `a2dp_sink_get_connected_device` | 功能未能确认；可见对 a2dp\_sink\_get\_state 的调用。 | 待确认 | — |
 | [0x45f84](0x45f84.c) | `a2dp_sink_service_regiser` | 功能未能确认；可见对 bw\_debug、lib\_avdtp\_unregister\_service 的调用。 | 待确认 | — |
 | [0x45fe4](0x45fe4.c) | `a2dp_sink_set_state` | 功能未能确认；可见对 app\_is\_profile\_enabled、get\_global\_config 的调用。 | 待确认 | — |
-| [0x46424](0x46424.c) | `a2dp_sink_evt_callback` | 功能未能确认；检查函数指针 DAT\_00126510 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046498） |
+| [0x46424](0x46424.c) | `a2dp_sink_evt_callback` | 功能未能确认；检查函数指针 DAT\_00126510 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046498） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x46574](0x46574.c) | `btAPI_A2DP_SNK_Connect` | 功能未能确认；可见对 hfp\_sink\_get\_connected\_device、app\_get\_paired\_device 的调用。 | 待确认 | — |
 | [0x465ec](0x465ec.c) | `a2dp_sink_init` | 功能未能确认；可见对 app\_is\_profile\_enabled、a2dp\_sink\_get\_state 的调用。 | 待确认 | — |
 | [0x46614](0x46614.c) | `a2dp_sink_audio_start` | 功能未能确认；可见对 a2dp\_sink\_get\_state、bw\_debug 的调用。 | 待确认 | — |
 | [0x466bc](0x466bc.c) | `a2dp_decoder_frames_put` | 功能未能确认。 | 待确认 | — |
 | [0x466cc](0x466cc.c) | `a2dp_decoder_frames_get` | 功能未能确认。 | 待确认 | — |
-| [0x466e4](0x466e4.c) | `a2dp_decoder_frames_reset` | 功能未能确认；可见对 get\_fifo\_instance 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046716） |
+| [0x466e4](0x466e4.c) | `a2dp_decoder_frames_reset` | 功能未能确认；可见对 get\_fifo\_instance 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046716） .text Thumb，入口 ldr r3, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
 | [0x4671c](0x4671c.c) | `a2dp_sink_audio_disconnect` | 功能未能确认；可见对 get\_fifo\_instance、bw\_debug 的调用。 | 待确认 | — |
 | [0x46774](0x46774.c) | `a2dp_sink_audio_stop` | 功能未能确认；可见对 MessageCancel、a2dp\_sink\_audio\_disconnect 的调用。 | 待确认 | — |
 | [0x467b0](0x467b0.c) | `a2dp_decoder_frames_count` | 返回表达式 (int)DAT\_0012656c - DAT\_0012656c.\_4\_4\_ 的值。 | 已注释 | — |
@@ -1628,7 +1628,7 @@
 | [0x4909c](0x4909c.c) | `coverart_pull_image` | 功能未能确认；可见对 strcpy、strcat 的调用。 | 待确认 | — |
 | [0x49190](0x49190.c) | `coverart_init` | 功能未能确认；可见对 get\_global\_config、strcpy 的调用。 | 待确认 | — |
 | [0x49228](0x49228.c) | `FUN_00049228` | 功能未能确认；可见对 bw\_debug、get\_bt\_nvm\_database 的调用。 | 待确认 | — |
-| [0x492ac](0x492ac.c) | `hfp_sink_send_sco` | 功能未能确认；可见对 get\_bt\_nvm\_database、get\_fifo\_instance 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00049326） |
+| [0x492ac](0x492ac.c) | `hfp_sink_send_sco` | 功能未能确认；可见对 get\_bt\_nvm\_database、get\_fifo\_instance 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00049326） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x49340](0x49340.c) | `hfp_sink_audio_stop` | 功能未能确认；可见对 MessageCancel、bw\_debug 的调用。 | 待确认 | — |
 | [0x49380](0x49380.c) | `hfp_sink_terminate_ringtone` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
 | [0x493b0](0x493b0.c) | `hfp_sink_audio_start` | 功能未能确认；可见对 hfp\_sink\_terminate\_ringtone、bw\_debug 的调用。 | 待确认 | — |
@@ -1932,7 +1932,7 @@
 | [0x56440](0x56440.c) | `hci_le_connecting_connection` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
 | [0x56478](0x56478.c) | `hci_get_primary_connection` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
 | [0x564a4](0x564a4.c) | `hci_authentication_active_for_handle` | 功能未能确认；可见对 hci\_connection\_for\_handle 的调用。 | 待确认 | — |
-| [0x564bc](0x564bc.c) | `hci_drop_link_key_for_bd_addr` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000564c8） |
+| [0x564bc](0x564bc.c) | `hci_drop_link_key_for_bd_addr` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000564c8） .text Thumb，入口 ldr r3, \[pc, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x564d0](0x564d0.c) | `FUN_000564d0` | 功能未能确认；可见对 bd\_addr\_to\_str、bw\_debug 的调用。 | 待确认 | — |
 | [0x56588](0x56588.c) | `hci_is_le_connection` | 返回表达式 \*(uint \*)(param\_1 + 0xc) &lt; 2 的值。 | 已注释 | — |
 | [0x56594](0x56594.c) | `hci_number_outgoing_packets` | 功能未能确认；可见对 hci\_connection\_for\_handle 的调用。 | 待确认 | — |
@@ -1952,7 +1952,7 @@
 | [0x56a98](0x56a98.c) | `lib_hci_get_transport_status` | 功能未能确认；可见对 hci\_is\_packet\_buffer\_reserved、hci\_can\_send\_command\_packet\_now 的调用。 | 待确认 | — |
 | [0x56b0c](0x56b0c.c) | `hci_max_acl_le_data_packet_length` | 功能未能确认。 | 待确认 | — |
 | [0x56b24](0x56b24.c) | `hci_send_acl_packet` | 功能未能确认；可见对 little\_endian\_read\_16、hci\_can\_send\_prepared\_acl\_packet\_now 的调用。 | 待确认 | — |
-| [0x56b7c](0x56b7c.c) | `hci_send_sco_packet` | 功能未能确认；可见对 get\_bt\_nvm\_database、hci\_is\_packet\_buffer\_reserved 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00056bce） |
+| [0x56b7c](0x56b7c.c) | `hci_send_sco_packet` | 功能未能确认；可见对 get\_bt\_nvm\_database、hci\_is\_packet\_buffer\_reserved 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00056bce） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x56be4](0x56be4.c) | `hci_usable_acl_packet_types` | 返回表达式 \*(undefined2 \*)(DAT\_00159b68 + 0x336) 的值。 | 已注释 | — |
 | [0x56bf4](0x56bf4.c) | `hci_get_outgoing_packet_buffer` | 返回表达式 DAT\_00159b68 + 0x81 的值。 | 已注释 | — |
 | [0x56c04](0x56c04.c) | `hci_extended_sco_link_supported` | 返回表达式 (uint)(int)\*(char \*)(DAT\_00159b68 + 0xf) &gt;&gt; 0x1f 的值。 | 已注释 | — |
@@ -1976,7 +1976,7 @@
 | [0x57298](0x57298.c) | `hci_local_ssp_activated` | 功能未能确认。 | 待确认 | — |
 | [0x572b4](0x572b4.c) | `hci_send_cmd` | 功能未能确认；可见对 hci\_can\_send\_command\_packet\_now、hci\_reserve\_packet\_buffer 的调用。 | 待确认 | — |
 | [0x57324](0x57324.c) | `FUN_00057324` | 功能未能确认；可见对 mem\_is\_zero、memcmp 的调用。 | 待确认 | — |
-| [0x5790c](0x5790c.c) | `hci_send_bccmd_packet` | 功能未能确认；可见对 get\_bt\_nvm\_database、hci\_reserve\_packet\_buffer 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00057960） |
+| [0x5790c](0x5790c.c) | `hci_send_bccmd_packet` | 功能未能确认；可见对 get\_bt\_nvm\_database、hci\_reserve\_packet\_buffer 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00057960） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x57970](0x57970.c) | `hci_remote_esco_supported` | 功能未能确认；可见对 hci\_connection\_for\_handle 的调用。 | 待确认 | — |
 | [0x57980](0x57980.c) | `hci_remote_ssp_supported` | 功能未能确认；可见对 hci\_connection\_for\_handle 的调用。 | 待确认 | — |
 | [0x57994](0x57994.c) | `hci_ssp_supported_on_both_sides` | 功能未能确认；可见对 hci\_local\_ssp\_activated、hci\_remote\_ssp\_supported 的调用。 | 待确认 | — |
@@ -2052,7 +2052,7 @@
 | [0x5dee0](0x5dee0.c) | `FUN_0005dee0` | 功能未能确认；可见对 btMalloc、blueware\_create\_event 的调用。 | 待确认 | — |
 | [0x5df48](0x5df48.c) | `FUN_0005df48` | 功能未能确认；可见对 hci\_can\_send\_acl\_packet\_now、hci\_reserve\_packet\_buffer 的调用。 | 待确认 | — |
 | [0x5df8c](0x5df8c.c) | `FUN_0005df8c` | 功能未能确认；可见对 hci\_can\_send\_acl\_packet\_now、hci\_reserve\_packet\_buffer 的调用。 | 待确认 | — |
-| [0x5dfd0](0x5dfd0.c) | `FUN_0005dfd0` | 功能未能确认；可见对 little\_endian\_read\_16、memcpy 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005e048） |
+| [0x5dfd0](0x5dfd0.c) | `FUN_0005dfd0` | 功能未能确认；可见对 little\_endian\_read\_16、memcpy 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005e048） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x5e08c](0x5e08c.c) | `FUN_0005e08c` | 功能未能确认；可见对 btMalloc、blueware\_create\_event 的调用。 | 待确认 | — |
 | [0x5e0f8](0x5e0f8.c) | `FUN_0005e0f8` | 功能未能确认；可见对 hci\_connection\_for\_handle、little\_endian\_store\_16 的调用。 | 待确认 | — |
 | [0x5e19c](0x5e19c.c) | `FUN_0005e19c` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
@@ -2152,7 +2152,7 @@
 | [0x62dd4](0x62dd4.c) | `sdp_parser_handle_done` | 功能未能确认；可见对 btMalloc、blueware\_create\_event 的调用。 | 待确认 | — |
 | [0x62e9c](0x62e9c.c) | `sdp_parser_handle_chunk` | 功能未能确认；可见对 de\_state\_size、de\_state\_init 的调用。 | 待确认 | — |
 | [0x63010](0x63010.c) | `sdp_parser_init` | 功能未能确认；可见对 de\_state\_init、bw\_debug 的调用。 | 待确认 | — |
-| [0x63098](0x63098.c) | `sdp_client_packet_handler` | 功能未能确认；可见对 bw\_debug、big\_endian\_read\_16 的调用。 | 待确认 | unresolved 间接跳转按调用表示 |
+| [0x63098](0x63098.c) | `sdp_client_packet_handler` | 功能未能确认；可见对 bw\_debug、big\_endian\_read\_16 的调用。 | 待确认 | unresolved 间接跳转按调用表示 .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x637e4](0x637e4.c) | `lib_sdp_client_clean_queue` | 功能未能确认；可见对 bd\_addr\_to\_str、bw\_debug 的调用。 | 待确认 | — |
 | [0x638cc](0x638cc.c) | `sdp_client_query` | 功能未能确认；可见对 bw\_debug、memcmp 的调用。 | 待确认 | — |
 | [0x63cb4](0x63cb4.c) | `lib_sdp_client_query_uuid16` | 功能未能确认；可见对 sdp\_service\_search\_pattern\_for\_uuid16、sdp\_client\_query 的调用。 | 待确认 | — |
@@ -2246,7 +2246,7 @@
 | [0x6a558](0x6a558.c) | `hfp_hf_packet_handler` | 功能未能确认；可见对 get\_hfp\_connection\_context\_for\_rfcomm\_cid、hfp\_private\_handle\_event 的调用。 | 待确认 | — |
 | [0x6a5c4](0x6a5c4.c) | `lib_hfp_hf_general_operations` | 功能未能确认；可见对 mem\_is\_zero、memcmp 的调用。 | 待确认 | — |
 | [0x6a894](0x6a894.c) | `lib_hfp_hf_get_sco_packet_buf` | 将调用转交给 hci\_get\_outgoing\_packet\_buffer，不传入参数。 | 已注释 | — |
-| [0x6a898](0x6a898.c) | `lib_hfp_hf_send_sco_data` | 功能未能确认；可见对 hci\_reserve\_packet\_buffer、get\_bt\_nvm\_database 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00056bce） |
+| [0x6a898](0x6a898.c) | `lib_hfp_hf_send_sco_data` | 功能未能确认；可见对 hci\_reserve\_packet\_buffer、get\_bt\_nvm\_database 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00056bce） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x6a8ac](0x6a8ac.c) | `lib_hfp_hf_register_service` | 将调用转交给 sdp\_create\_rfcomm\_service。 | 已注释 | — |
 | [0x6a8c0](0x6a8c0.c) | `lib_hfp_hf_unregister_service` | 功能未能确认；可见对 sdp\_decreate\_service、rfcomm\_unregister\_service 的调用。 | 待确认 | — |
 | [0x6a8f0](0x6a8f0.c) | `lib_hfp_hf_init` | 功能未能确认；可见对 hci\_add\_event\_handler、rfcomm\_register\_service 的调用。 | 待确认 | — |
@@ -2384,7 +2384,7 @@
 | [0x71bcc](0x71bcc.c) | `lib_le_server_init` | 功能未能确认；可见对 hci\_add\_event\_handler、att\_dispatch\_register\_server 的调用。 | 待确认 | — |
 | [0x71c08](0x71c08.c) | `FUN_00071c08` | 功能未能确认；可见对 l2cap\_max\_le\_mtu、l2cap\_reserve\_packet\_buffer 的调用。 | 待确认 | — |
 | [0x71cac](0x71cac.c) | `FUN_00071cac` | 功能未能确认；检查函数指针 DAT\_00174d2c 是否为空。 | 待确认 | — |
-| [0x71d08](0x71d08.c) | `FUN_00071d08` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00071d74） |
+| [0x71d08](0x71d08.c) | `FUN_00071d08` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00071d74） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x71d80](0x71d80.c) | `FUN_00071d80` | 功能未能确认；检查函数指针 DAT\_00174d2c 是否为空。 | 待确认 | — |
 | [0x71de4](0x71de4.c) | `FUN_00071de4` | 功能未能确认；检查函数指针 DAT\_00174d2c 是否为空。 | 待确认 | — |
 | [0x71e7c](0x71e7c.c) | `FUN_00071e7c` | 功能未能确认；可见对 little\_endian\_read\_16、uuid\_add\_bluetooth\_prefix 的调用。 | 待确认 | — |
@@ -2450,8 +2450,8 @@
 | [0x7580c](0x7580c.c) | `hci_get_h4_transport_instance` | 功能未能确认。 | 待确认 | — |
 | [0x75a00](0x75a00.c) | `FUN_00075a00` | 功能未能确认；可见对 Blueware\_Active\_Thread 的调用。 | 待确认 | — |
 | [0x75a3c](0x75a3c.c) | `FUN_00075a3c` | 功能未能确认；可见对 get\_fifo\_instance、bw\_debug 的调用。 | 待确认 | — |
-| [0x75a84](0x75a84.c) | `FUN_00075a84` | 功能未能确认；可见对 bw\_debug、libMessageCancel 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00075ae8） |
-| [0x75afc](0x75afc.c) | `FUN_00075afc` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00076014） |
+| [0x75a84](0x75a84.c) | `FUN_00075a84` | 功能未能确认；可见对 bw\_debug、libMessageCancel 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00075ae8） .text Thumb，入口 ldr r1, \[pc, #0x64\]。核对间接跳转目标及返回寄存器 |
+| [0x75afc](0x75afc.c) | `FUN_00075afc` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00076014） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x76538](0x76538.c) | `FUN_00076538` | 功能未能确认；可见对 get\_bt\_nvm\_database、transport\_dump\_raw 的调用。 | 待确认 | — |
 | [0x76694](0x76694.c) | `FUN_00076694` | 功能未能确认；可见对 get\_fifo\_instance、bw\_debug 的调用。 | 待确认 | — |
 | [0x77258](0x77258.c) | `hci_get_h5_transport_instance` | 功能未能确认。 | 待确认 | — |
@@ -2506,7 +2506,7 @@
 | [0x7bf50](0x7bf50.c) | `FUN_0007bf50` | 功能未能确认；可见对 func\_0xffd6ff5e、func\_0xffcebf62 的调用。 | 待确认 | — |
 | [0x7bf64](0x7bf64.c) | `coext_deinit` | 功能未能确认；可见对 libMessageCancel 的调用。 | 待确认 | — |
 | [0x7c3f8](0x7c3f8.c) | `FUN_0007c3f8` | 功能未能确认；可见对 read\_folder、bw\_debug 的调用。 | 待确认 | — |
-| [0x7cad2](0x7cad2.c) | `FUN_0007cad2` | 功能未能确认；检查函数指针 DAT\_000d80ac 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007cb1e） |
+| [0x7cad2](0x7cad2.c) | `FUN_0007cad2` | 功能未能确认；检查函数指针 DAT\_000d80ac 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007cb1e） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x7cb50](0x7cb50.c) | `FUN_0007cb50` | 功能未能确认；可见对 bw\_debug、memcpy 的调用。 | 待确认 | — |
 | [0x7cca0](0x7cca0.c) | `hci_get_btchipset_vnd_fd` | 返回全局数据 DAT\_000d8094。 | 已注释 | — |
 | [0x7ccac](0x7ccac.c) | `hci_get_btchipset_vnd_instance` | 返回表达式 &amp;DAT\_000d58e0 的值。 | 已注释 | — |
@@ -2539,7 +2539,7 @@
 | [0x7da80](0x7da80.c) | `OI_CODEC_mSBC_DecoderReset` | 功能未能确认；可见对 OI\_CODEC\_SBC\_DecoderReset 的调用。 | 待确认 | — |
 | [0x7da9c](0x7da9c.c) | `OI_CODEC_SBC_SkipFrame` | 功能未能确认；可见对 OI\_SBC\_ReadHeader、OI\_SBC\_CalculateFrameAndHeaderlen 的调用。 | 待确认 | — |
 | [0x7db4c](0x7db4c.c) | `OI_CODEC_SBC_FrameCount` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | — |
-| [0x7dbdc](0x7dbdc.c) | `OI_SBC_ReadSamplesJoint` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000be4de） |
+| [0x7dbdc](0x7dbdc.c) | `OI_SBC_ReadSamplesJoint` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000be4de） .text Thumb，入口 ldrb r2, \[r0, #9\]。核对非连续块和共享尾段 |
 | [0x7dbf0](0x7dbf0.c) | `internal_DecodeRaw` | 功能未能确认；可见对 OI\_CODEC\_SBC\_CalculateFramelen、OI\_SBC\_ReadScalefactors 的调用。 | 待确认 | — |
 | [0x7dd38](0x7dd38.c) | `OI_CODEC_SBC_DecodeFrame` | 功能未能确认；可见对 OI\_SBC\_ReadHeader、OI\_SBC\_ReadHeader\_mSBC 的调用。 | 待确认 | — |
 | [0x7df00](0x7df00.c) | `lib_sbc_decode_frame` | 功能未能确认；可见对 OI\_CODEC\_SBC\_DecodeFrame 的调用。 | 待确认 | — |
@@ -2555,7 +2555,7 @@
 | [0x7e868](0x7e868.c) | `dct2_8` | 功能未能确认；可见对 default\_mul\_32s\_32s\_hi 的调用。 | 待确认 | — |
 | [0x7e998](0x7e998.c) | `OI_SBC_SynthFrame_80` | 功能未能确认；可见对 shift\_buffer、dct2\_8 的调用。 | 待确认 | — |
 | [0x7ea74](0x7ea74.c) | `default_mul_16s_32s_hi` | 功能未能确认。 | 待确认 | — |
-| [0x7ea88](0x7ea88.c) | `OI_SBC_SynthFrame` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 间接跳转按调用表示 |
+| [0x7ea88](0x7ea88.c) | `OI_SBC_SynthFrame` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 间接跳转按调用表示 .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
 | [0x7eab8](0x7eab8.c) | `SynthWindow40_int32_int32_symmetry_with_sum` | 功能未能确认。 | 待确认 | — |
 | [0x7ecac](0x7ecac.c) | `cosineModulateSynth4` | 功能未能确认；可见对 default\_mul\_16s\_32s\_hi 的调用。 | 待确认 | — |
 | [0x7ed44](0x7ed44.c) | `OI_SBC_SynthFrame_4SB` | 功能未能确认；可见对 shift\_buffer、cosineModulateSynth4 的调用。 | 待确认 | — |

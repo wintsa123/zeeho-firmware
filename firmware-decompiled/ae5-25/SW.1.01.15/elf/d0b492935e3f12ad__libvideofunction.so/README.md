@@ -14,7 +14,7 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · putFrame、getFrame、getDispFbNum。以下功能依据静态注释推断。
+共享库 · putFrame、getFrame、getDispFbNum。以下功能依据静态注释推断。
 
 - [0x13540](functions/0x13540.c) 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x130e8 尾跳到 PE\_VPP\_PutFrame，本件目标 0x15034。伪代码可能省略透传参数。
 - [0x13548](functions/0x13548.c) 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x12f14 尾跳到 PE\_VPP\_GetFrame，本件目标 0x1508c。伪代码可能省略透传参数。
@@ -29,3 +29,5 @@
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `d0b492935e3f12ad` 和地址查找待复核项。

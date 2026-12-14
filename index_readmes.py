@@ -18,13 +18,14 @@ ROLES = {
     'Linux': ('内核初始化、任务和驱动', '0xc07de6e6'),
     'U-Boot': ('引导与硬件初始化', ''), 'eCos': ('实时任务与音频处理', ''),
     'FLASH_DRIVER': ('闪存驱动', ''), 'Launcher': ('应用启动与服务初始化', '0x14c90 0x15c2c'),
-    'libmcucommodule.so': ('MCU 通信及报文分派', '0x4796c 0x63d44'),
-    'libvehiclesignalmodule.so': ('车辆属性映射与持久化', '0x3fe48 0x2db8c'),
+    'libmcucommodule.so': ('MCU 通信及报文分派', '0x4796c 0x470e8 0x63d44'),
+    'libvehiclesignalmodule.so': ('车辆属性映射与持久化', '0x3fe48 0x2db8c 0x303d2'),
     'libdashclustoractivity.so': ('仪表主题、车速和按键显示', '0x100af0 0xf7730 0x17f118'),
-    'libdashclustormodule.so': ('仪表事件与模块通知', ''),
-    'libbluetoothmodule.so': ('蓝牙设备与通话事件', '0x449c4'),
+    'libdashclustormodule.so': ('仪表事件与模块通知', '0x28d00 0x29320 0x2b190'),
+    'ec_manager_service': ('投屏服务的记录复制与回调', '0x12eca 0x12d00 0x12e4c'),
+    'libbluetoothmodule.so': ('蓝牙设备与通话事件', '0x449c4 0x2b6ea 0x3ae5c'),
     'libeasyconnectmodule.so': ('投屏连接与显示', '0x2eec4 0x25aa4'),
-    'libotamodule.so': ('升级状态与进度通知', '0x16f9c'),
+    'libotamodule.so': ('升级状态与进度通知', '0x16f9c 0x16fb4 0x19888'),
 }
 GROUP = {'elf': '应用、系统库和驱动', 'archives': '静态库成员', 'firmware': '主固件',
          'wireless': '无线载荷', 'aicbt': 'AIC 蓝牙补丁', 'realtek': 'Realtek 无线固件'}
@@ -81,7 +82,21 @@ def body_info(path, row, name):
     return note, body.partition('{')[2]
 
 
-def component(c, diag, pages):
+def review_entries(manifest):
+    meta = manifest['entry_review']
+    raw = read(DATA / meta['output'], meta['sha256'])
+    keys = set()
+    retries = 0
+    for row in csv.DictReader(io.StringIO(raw.decode()), delimiter='\t'):
+        key = row['sha256_prefix'], row['address']
+        require(key not in keys and row['next_check'], key)
+        keys.add(key)
+        retries += row['retry'] != '-'
+    require(len(keys) == meta['rows'] and retries == meta['retries'], meta)
+    return keys
+
+
+def component(c, diag, pages, review):
     index = DATA / c['index_file']
     base = index.parent
     folder = base / 'functions'
@@ -104,10 +119,19 @@ def component(c, diag, pages):
     role, priority = ROLES.get(name, ('', ''))
     entry = c['mapping'].get('code_entry') or c['mapping'].get('elf_entry') or c['mapping'].get('entry')
     picks = priority.split()
-    if entry:
-        picks.append(hex(int(str(entry), 0) & ~1))
-    picks += sorted(written, key=lambda a: (not written[a].get('reviewed'), written[a]['block']=='.plt', bool(written[a].get('unconfirmed')),
-                                          written[a]['name'].startswith(('FUN_', '_'))))
+    if entry and int(str(entry), 0):
+        address = int(str(entry), 0)
+        if idx['language'].startswith('ARM'):
+            address &= ~1
+        picks.append(hex(address))
+
+    def reading_order(a):
+        r = written[a]
+        return (r['block'] == '.plt', r['name'] in ('_FINI_0', '_DT_FINI', '_DT_INIT', 'entry'),
+                bool(r.get('candidate')), bool(r.get('unconfirmed')), not r.get('reviewed'),
+                r['name'].startswith(('FUN_', '_')), r['name'] != 'main')
+
+    picks += sorted(written, key=reading_order)
     picks = list(dict.fromkeys(a for a in picks if a in written))[:3]
     names = Counter(r['name'] for r in rows + external)
     unique = {r['name']: a for a, r in written.items() if names[r['name']] == 1}
@@ -116,6 +140,10 @@ def component(c, diag, pages):
     for r in rows + external:
         a, state = r['address'], r['status']
         records = diag.pop((prefix, a), [])
+        key = c['target_sha256'][:16], a
+        if state == 'failed' or r.get('unconfirmed') or r.get('truncated') or r.get('control_flow_warning') or r.get('candidate'):
+            require(key in review, f'缺少入口复核记录 {key}')
+        review.discard(key)
         if state != 'written':
             require(state in ('failed', 'misidentified', 'external') and records and all(x['result'] == state for x in records), (prefix, a))
             if state == 'failed':
@@ -140,6 +168,7 @@ def component(c, diag, pages):
         if a in picks:
             notes[a] = note
         if len(edges) < 6 or a in picks:
+            body = re.sub(r'/\*.*?\*/|//[^\n]*|"(?:\\.|[^"\\])*"', '', body, flags=re.S)
             for symbol in dict.fromkeys(re.findall(r'\b([A-Za-z_]\w*)\s*\(', body)):
                 b = unique.get(symbol)
                 if b and b != a:
@@ -147,8 +176,8 @@ def component(c, diag, pages):
                     if len(edges) >= 6 and a not in picks:
                         break
         status = ['待确认' if r.get('unconfirmed') else '已注释']
-        if r.get('analysis_evidence'):
-            status.append('指令复核')
+        if r.get('analysis_evidence') and not r.get('unconfirmed'):
+            status[0] = '已确认（静态）'
         if r.get('reviewed'):
             status.append('重点复核')
         if cand:
@@ -163,7 +192,8 @@ def component(c, diag, pages):
             control = cell(' '.join(filter(None, [kind, r.get('flow_review') or r.get('reason'), r.get('flow_evidence')])))
         else:
             require(not r.get('flow_review') and not r.get('flow_status'), (prefix, a))
-        listing.append([f'[{a}]({a}.c)', '`' + r.get('qualified_name', r['name']).replace('|', r'\|').replace('`','&#96;') + '`', cell(note), '、'.join(status), control])
+        symbol = r.get('qualified_name', r['name']).replace('|', r'\|').replace('`', '&#96;')
+        listing.append([f'[{a}]({a}.c)', f'`{symbol}`', cell(note), '、'.join(status), control])
     require(not files and sources == Counter(c['body_sources']) and details == Counter(c['body_details']), (base, list(files)[:3], sources, details))
     stats.update(details)
     stats['explained'] = flow['resolved'] + flow['misidentified']
@@ -177,8 +207,11 @@ def component(c, diag, pages):
                 role = category
                 break
     if not role:
-        role = GROUP.get(base.parent.name, '组件') + ' · ' + '、'.join(written[a]['name'] for a in picks if not written[a]['name'].startswith('FUN_'))
-        role = role.rstrip(' ·')
+        category = GROUP[base.parent.name]
+        if c['group'] == 'elf':
+            category = '内核模块' if name.endswith('.ko') else '共享库' if '.so' in name else '用户态程序'
+        hints = [written[a]['name'] for a in picks if not written[a]['name'].startswith(('FUN_', '_'))]
+        role = ' · '.join(filter(None, (category, '、'.join(dict.fromkeys(hints)))))
     title = f"{name} · {idx['language']} · {c['target_sha256'][:12]}"
     def link(a, pre=''):
         return f'[{a}]({pre}{a}.c)'
@@ -205,6 +238,8 @@ def component(c, diag, pages):
                    '## 建议阅读顺序', cell(role) + '。以下功能依据静态注释推断。', '\n'.join(order),
                    '## 调用线索', (calls or '未提取到唯一匹配的本地调用。') + '\n\n仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。',
                    '## 待复核', '在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。']
+    review_path = os.path.relpath(DATA / 'entry-review.tsv', base)
+    pages[base].append(f"在 [入口复查表]({review_path}) 用组件摘要前缀 `{c['target_sha256'][:16]}` 和地址查找待复核项。")
     if name in ('GD32_APP','libmcucommodule.so','libvehiclesignalmodule.so','libdashclustoractivity.so'):
         pages[base].append('[跨组件电量链路与待验证项](../../../../battery-review.md)')
     if missing:
@@ -215,11 +250,13 @@ def component(c, diag, pages):
 def generate():
     m = json.loads((DATA/'decompile-manifest.json').read_bytes())
     diag = diagnostics(m)
+    review = review_entries(m)
     pages, roles = {}, {}
     stats, arches, children = defaultdict(Counter), defaultdict(set), defaultdict(set)
     groups, sources, diff, flow = defaultdict(Counter), Counter(), Counter(), Counter()
+    require(len({c['target_sha256'][:16] for c in m['components']}) == m['component_count'], '组件摘要前缀冲突')
     for c in m['components']:
-        counts, src, states, role, arch = component(c, diag, pages)
+        counts, src, states, role, arch = component(c, diag, pages, review)
         base = (DATA/c['index_file']).parent
         roles[base] = role
         sources.update(src)
@@ -233,6 +270,7 @@ def generate():
                 break
             children[base.parent].add(base)
             base = base.parent
+    require(not review, f'孤立复核项 {list(review)[:3]}')
     require(not diag and len(roles) == m['component_count'], '诊断记录或组件数不匹配')
     require(sources == m['body_sources'] and diff == m['comparison'], '来源或历史记录不匹配')
     def verify(total, expected):
@@ -260,9 +298,10 @@ def generate():
                   '用 `rg -n "待确认|截断|unresolved" -g README.md .` 找到待复核项。']
         if folder == ROOT:
             lines += ['[版本导航](firmware-decompiled/ae5-25/README.md) · [生成与校验工具](index_readmes.py)',
-                      '更新正文、组件索引和总清单的摘要与计数后，在仓库根运行 `python3 index_readmes.py` 更新变化的页面，再运行 `python3 index_readmes.py --check`。']
+                      '[本轮复核结果](firmware-decompiled/review.md) · [电量链路](firmware-decompiled/battery-review.md) · [逐入口复查](firmware-decompiled/entry-review.tsv)',
+                      '更新正文、组件索引、复查记录和总清单的摘要与计数后，在仓库根运行 `python3 index_readmes.py` 更新变化的页面，再运行 `python3 index_readmes.py --check`。']
         if folder == DATA:
-            lines += ['[电量链路复核](battery-review.md)']
+            lines += ['[电量链路复核](battery-review.md) · [静态复核说明](review.md) · [入口和调用线索](entry-review.tsv)']
             lines += ['[组件清单](decompile-manifest.json) · [逐项诊断](function-diagnostics.tsv)',
                       ' · '.join(f'`{k}` {flow[k]:,}' for k in FLOW),
                       '已解释包括 resolved（目标及行为有证据）与 misidentified（证实误识别）。疑点包括 conditional（依赖运行条件）、partial（部分恢复）、unresolved（证据不足，含未标状态）。原始警告保留。',

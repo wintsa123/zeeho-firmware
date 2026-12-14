@@ -6,7 +6,7 @@
 
 正文 217 · 未确认 119 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x1f6b8 → 0x1f634 → 0x1f6fc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1f6fc → 0x1f730 → 0x1f734 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -73,7 +73,7 @@
 | [0x1f634](0x1f634.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1f658](0x1f658.c) | `FUN_0001f658` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1f684](0x1f684.c) | `FUN_0001f684` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1f6b8](0x1f6b8.c) | `_FINI_0` | ELF 退出清理，0x362ec 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1f5f4 调用 \_\_cxa\_finalize，再调用 0x1f658 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x1f6b8](0x1f6b8.c) | `_FINI_0` | ELF 退出清理，0x362ec 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1f5f4 调用 \_\_cxa\_finalize，再调用 0x1f658 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1f6f8](0x1f6f8.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1f6fc](0x1f6fc.c) | `spbt::BlueToothOperationFactory::createOperate` | BlueToothOperationFactory：创建 Operate。 | 已注释 | — |
 | [0x1f730](0x1f730.c) | `android::BnInterface<spbt::IBlueTooth>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |

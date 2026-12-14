@@ -6,7 +6,7 @@
 
 正文 394 · 未确认 47 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0x42096e5c → 0x42096ee0 → 0x42096f24 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x42096e5c → 0x42096f24 → 0x42096f28 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -232,11 +232,11 @@
 | [0x42096e5c](0x42096e5c.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x42096e80](0x42096e80.c) | `FUN_42096e80` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x42096eac](0x42096eac.c) | `FUN_42096eac` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x42096ee0](0x42096ee0.c) | `_FINI_0` | ELF 退出清理，0x420b06c8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x42096dc8 调用 \_\_cxa\_finalize，再调用 0x42096e80 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x42096ee0](0x42096ee0.c) | `_FINI_0` | ELF 退出清理，0x420b06c8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x42096dc8 调用 \_\_cxa\_finalize，再调用 0x42096e80 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x42096f20](0x42096f20.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x42096f24](0x42096f24.c) | `spappframework::Module::getModuleObj` | Module：读取 ModuleObj。 | 已注释 | — |
-| [0x42096f28](0x42096f28.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<InfoModuleImpl,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x42096f30） |
-| [0x42096f34](0x42096f34.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<InfoModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x42096f3c） |
+| [0x42096f28](0x42096f28.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<InfoModuleImpl,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x42096f30） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x42096f34](0x42096f34.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<InfoModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x42096f3c） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x42096f40](0x42096f40.c) | `QString::QString` | 构造 QString 对象。 | 已注释 | — |
 | [0x42096f62](0x42096f62.c) | `QDebug::maybeSpace` | 检查调试流的自动空格标志，启用时追加一个空格并返回当前流。 | 已注释 | — |
 | [0x42096f78](0x42096f78.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：记录解压开始事件并转交 slots_startUnZIP，这一层不执行文件解压。
 // 名称：slots_startUnzip
 // 地址：0x18944
 // 组件：libotamodule.so

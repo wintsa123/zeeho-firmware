@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,985 · 未确认 253 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
+正文 1,985 · 未确认 252 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
 
-建议从 0x4796c → 0x63d44 → 0x416d8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x4796c → 0x470e8 → 0x63d44 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -1050,7 +1050,7 @@
 | [0x2fde0](0x2fde0.c) | `FUN_0002fde0` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x2fe04](0x2fe04.c) | `FUN_0002fe04` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2fe30](0x2fe30.c) | `FUN_0002fe30` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x2fe64](0x2fe64.c) | `_FINI_0` | ELF 退出清理，0x9985c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x2fba8 调用 \_\_cxa\_finalize，再调用 0x2fe04 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x2fe64](0x2fe64.c) | `_FINI_0` | ELF 退出清理，0x9985c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x2fba8 调用 \_\_cxa\_finalize，再调用 0x2fe04 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x2fea4](0x2fea4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2fea8](0x2fea8.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Destruct` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x2feaa](0x2feaa.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Construct` | 在调用方提供的存储中构造 Qt 元类型实例。 | 已注释 | — |
@@ -1062,16 +1062,16 @@
 | [0x2ffa0](0x2ffa0.c) | `QtMetaTypePrivate::QSequentialIterableImpl::moveToEndImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x2ffb2](0x2ffb2.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
 | [0x2ffba](0x2ffba.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::destroy` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
-| [0x2ffc4](0x2ffc4.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002fff4） |
-| [0x30020](0x30020.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int),QtPrivate::List<int>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00030054） |
-| [0x30080](0x30080.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int,int),QtPrivate::List<int,int>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x000300b8） |
-| [0x300e4](0x300e4.c) | `QtPrivate::QSlotObject<void(BaseRule::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00030114） |
+| [0x2ffc4](0x2ffc4.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002fff4） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x30020](0x30020.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int),QtPrivate::List<int>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00030054） .text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段 |
+| [0x30080](0x30080.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int,int),QtPrivate::List<int,int>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x000300b8） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x300e4](0x300e4.c) | `QtPrivate::QSlotObject<void(BaseRule::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00030114） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
 | [0x30140](0x30140.c) | `FUN_00030140` | 将 \*param\_1 + param\_2 写入 \*param\_1。 | 已注释 | — |
 | [0x30148](0x30148.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::advance` | 将调用转交给 FUN\_00030140。 | 已注释 | — |
 | [0x3014e](0x3014e.c) | `QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 功能未能确认；函数体调用了 FUN\_00030140。 | 待确认 | — |
 | [0x30162](0x30162.c) | `QtMetaTypePrivate::QSequentialIterableImpl::moveToBeginImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x30174](0x30174.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Create` | 为 Qt 元类型实例创建存储并初始化。 | 已注释 | — |
-| [0x301c0](0x301c0.c) | `QtPrivate::RefCount::ref` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
+| [0x301c0](0x301c0.c) | `QtPrivate::RefCount::ref` | 尝试获取 Qt 共享引用，计数为零时失败，-1 时直接成功，其余计数用独占访问循环原子加一并返回真。 | 已确认（静态）、重点复核 | — |
 | [0x301e2](0x301e2.c) | `QtPrivate::RefCount::deref` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
 | [0x3020c](0x3020c.c) | `QByteArray::~QByteArray` | 析构 QByteArray 对象。 | 已注释 | — |
 | [0x30226](0x30226.c) | `QString::fromUtf8` | 功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。 | 待确认 | — |
@@ -1234,7 +1234,7 @@
 | [0x3ff60](0x3ff60.c) | `DialogControl::slots_customizeKeyFeedbackTimeout` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
 | [0x40078](0x40078.c) | `DialogControl::slots_sound_update` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
 | [0x401ec](0x401ec.c) | `DialogControl::slots_CustomDialog` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x40328](0x40328.c) | `Rule1::closeCurrentDialog` | Rule1：关闭 CurrentDialog。 | 已注释 | unresolved 跳转目标未完全恢复（0x00040330） |
+| [0x40328](0x40328.c) | `Rule1::closeCurrentDialog` | Rule1：关闭 CurrentDialog。 | 已注释 | unresolved 跳转目标未完全恢复（0x00040330） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x40332](0x40332.c) | `Rule1::dialogTime` | 直接返回常量 1000。 | 已注释 | — |
 | [0x40338](0x40338.c) | `Rule1::changePriority` | 功能未能确认；可见将 2 写入 param\_1 偏移 4 处的操作。 | 待确认 | — |
 | [0x40354](0x40354.c) | `Rule1::~Rule1` | 析构 Rule1 对象。 | 已注释 | — |
@@ -1248,7 +1248,7 @@
 | [0x40530](0x40530.c) | `QList<DIALOG_INFO>::append` | QList：在末尾追加内容。 | 已注释 | — |
 | [0x40598](0x40598.c) | `Rule1::reassignDialog` | 功能未能确认；可见对 DialogControl::showDialog、append 的调用。 | 待确认 | — |
 | [0x405fc](0x405fc.c) | `Rule1::dialogTimeOver` | 功能未能确认；Rule1 dialogTimeOver 中可见停止定时器。 | 待确认 | — |
-| [0x406f8](0x406f8.c) | `Rule2::closeCurrentDialog` | Rule2：关闭 CurrentDialog。 | 已注释 | unresolved 跳转目标未完全恢复（0x000406fc） |
+| [0x406f8](0x406f8.c) | `Rule2::closeCurrentDialog` | Rule2：关闭 CurrentDialog。 | 已注释 | unresolved 跳转目标未完全恢复（0x000406fc） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x40700](0x40700.c) | `Rule2::dialogTime` | 功能未能确认；可见将 3000 写入 DAT\_00099900 的操作。 | 待确认 | — |
 | [0x40748](0x40748.c) | `Rule2::changePriority` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x4074c](0x4074c.c) | `Rule2::~Rule2` | 析构 Rule2 对象。 | 已注释 | — |
@@ -1269,7 +1269,7 @@
 | [0x4112c](0x4112c.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::destroy` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
 | [0x41136](0x41136.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
 | [0x4114c](0x4114c.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Create` | 为 Qt 元类型实例创建存储并初始化。 | 已注释 | — |
-| [0x41180](0x41180.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<MCUCOMModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00041188） |
+| [0x41180](0x41180.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<MCUCOMModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00041188） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x41194](0x41194.c) | `FUN_00041194` | 将 \*param\_1 + param\_2 \* 4 写入 \*param\_1。 | 已注释 | — |
 | [0x4119e](0x4119e.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::advance` | 将调用转交给 FUN\_00041194。 | 已注释 | — |
 | [0x411a4](0x411a4.c) | `QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<int,std::allocator<int>>>` | 功能未能确认；函数体调用了 FUN\_00041194。 | 待确认 | — |
@@ -1456,7 +1456,7 @@
 | [0x47590](0x47590.c) | `MCUCOMModule::checkInt32AndEmitSignalInt` | MCUCOMModule：检查 Int32AndEmitSignalInt。 | 已注释 | — |
 | [0x476a8](0x476a8.c) | `MCUCOMModule::mcucom_rx_vehicle_info2_handle` | 处理车辆信息第二组，按报文字段分派剩余油量、挡位、自动驻车、剩余里程及电压信号。 | 已注释、重点复核 | — |
 | [0x4783c](0x4783c.c) | `MCUCOMModule::checkUint8AndEmitSignalIntWithBit` | MCUCOMModule：检查 Uint8AndEmitSignalIntWithBit。 | 已注释 | — |
-| [0x4796c](0x4796c.c) | `MCUCOMModule::mcucom_rx_power_battery_handle` | 校验动力电池载荷长度为 16 字节，复制到对象 +0x64，取前三字节按电池一、电池二、总电量顺序经 0x470e8 比较再通知。长度不符仅记录日志。 | 已注释、指令复核、重点复核 | — |
+| [0x4796c](0x4796c.c) | `MCUCOMModule::mcucom_rx_power_battery_handle` | 校验动力电池载荷长度为 16 字节，复制到对象 +0x64，取前三字节按电池一、电池二、总电量顺序经 0x470e8 比较再通知。长度不符仅记录日志。 | 已确认（静态）、重点复核 | — |
 | [0x47ab8](0x47ab8.c) | `MCUCOMModule::mcucom_ATE_BATTERY_GET` | 功能未能确认；可见对 at、combinByteToInt 的调用。 | 待确认 | — |
 | [0x48080](0x48080.c) | `MCUCOMModule::mcucom_rx_fault_list_handle` | 处理故障列表，关联位域提取与信号 MCUCOM\_SIGNAL\_FRONT\_TIRE\_PRESSURE\_SENSOR\_FAILURE、MCUCOM\_SIGNAL\_REAR\_TIRE\_PRESSURE\_SENSOR\_FAILURE。 | 已注释 | — |
 | [0x48e84](0x48e84.c) | `MCUCOMModule::mcucom_rx_cruise_shock_level_handle` | 处理巡航与减震等级，关联信号 MCUCOM\_SIGNAL\_CRUISE\_DEST\_SPEED。 | 已注释 | — |

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：记录解压完成事件，转交 slots_finishedUnZIP，由 0x17184 处理停表与完成通知。
 // 名称：slots_finishedUnzip
 // 地址：0x189bc
 // 组件：libotamodule.so

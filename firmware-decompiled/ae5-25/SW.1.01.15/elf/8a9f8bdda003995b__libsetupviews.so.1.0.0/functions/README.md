@@ -6,7 +6,7 @@
 
 正文 3,160 · 未确认 438 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 0 · 剩余疑点 5
 
-建议从 0x64944 → 0x6499c → 0x649a0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x6499c → 0x649a0 → 0x649a4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -1484,7 +1484,7 @@
 | [0x648c0](0x648c0.c) | `FUN_000648c0` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x648e4](0x648e4.c) | `FUN_000648e4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x64910](0x64910.c) | `FUN_00064910` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x64944](0x64944.c) | `_FINI_0` | ELF 退出清理，0x18d730 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x64614 调用 \_\_cxa\_finalize，再调用 0x648e4 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x64944](0x64944.c) | `_FINI_0` | ELF 退出清理，0x18d730 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x64614 调用 \_\_cxa\_finalize，再调用 0x648e4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x64984](0x64984.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x64988](0x64988.c) | `SetupItem::getItemStr` | 功能未能确认。 | 待确认 | — |
 | [0x6499c](0x6499c.c) | `SetupPage::setupSetFunc` | 直接返回常量 1。 | 已注释 | — |
@@ -1535,8 +1535,8 @@
 | [0x65174](0x65174.c) | `QDebug::~QDebug` | 析构 QDebug 对象。 | 已注释 | — |
 | [0x651e4](0x651e4.c) | `SetupPage::SetupPage` | 构造 SetupPage 对象。 | 已注释 | — |
 | [0x652cc](0x652cc.c) | `SetupSystemRoot::getItemStr` | SetupSystemRoot：读取 ItemStr。 | 已注释 | — |
-| [0x65300](0x65300.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<SetupItemWithIcon,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00065308） |
-| [0x6530c](0x6530c.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<SetupPage,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00065314） |
+| [0x65300](0x65300.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<SetupItemWithIcon,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00065308） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x6530c](0x6530c.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<SetupPage,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00065314） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x65318](0x65318.c) | `QString::QString` | 构造 QString 对象。 | 已注释 | — |
 | [0x6533a](0x6533a.c) | `QDebug::maybeSpace` | 检查调试流的自动空格标志，启用时追加一个空格并返回当前流。 | 已注释 | — |
 | [0x6534e](0x6534e.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
@@ -1655,8 +1655,8 @@
 | [0x693e4](0x693e4.c) | `ScaleSetSlider::ScaleSetSlider` | 构造 ScaleSetSlider 对象。 | 已注释 | — |
 | [0x6986c](0x6986c.c) | `SetupListView::initSetWidget` | SetupListView：初始化 SetWidget。 | 已注释 | — |
 | [0x69af8](0x69af8.c) | `SetupListView::SetupListView` | 构造 SetupListView 对象。 | 已注释 | — |
-| [0x69c88](0x69c88.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<SetupItem,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00069c90） |
-| [0x69c94](0x69c94.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QPixmap,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00069c9c） |
+| [0x69c88](0x69c88.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<SetupItem,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00069c90） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x69c94](0x69c94.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QPixmap,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00069c9c） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x69ca0](0x69ca0.c) | `QString::fromUtf8` | 功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。 | 待确认 | — |
 | [0x69cc0](0x69cc0.c) | `QModelIndex::data` | 功能未能确认；可见将 0x80000000 写入 param\_1 偏移 8 处的操作。 | 待确认 | — |
 | [0x69ce2](0x69ce2.c) | `QDebug::QDebug` | 构造 QDebug 对象。 | 已注释 | — |
@@ -3190,4 +3190,4 @@
 | [0xa7a2c](0xa7a2c.c) | `SmartPhoneListView::qt_metacast` | SmartPhoneListView：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0xa7a5c](0xa7a5c.c) | `SmartPhoneListView::qt_metacall` | SmartPhoneListView：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0xa7a98](0xa7a98.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x16ddca](0x16ddca.c) | `FUN_0016ddca` | 功能未能确认；入口落在非执行节 .ARM.extab，可能是元数据，当前正文显式截断。 | 待确认、截断 | unresolved 入口落在非执行节 .ARM.extab，可能是元数据 |
+| [0x16ddca](0x16ddca.c) | `FUN_0016ddca` | 功能未能确认；入口落在非执行节 .ARM.extab，可能是元数据，当前正文显式截断。 | 待确认、截断 | unresolved 入口落在非执行节 .ARM.extab，可能是元数据 .ARM.extab Thumb，入口 push {r0, lr}。比较末端指令与相邻入口 |

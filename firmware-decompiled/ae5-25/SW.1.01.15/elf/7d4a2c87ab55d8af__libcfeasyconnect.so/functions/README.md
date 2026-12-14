@@ -6,7 +6,7 @@
 
 正文 2,650 · 未确认 367 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 43 · 已解释 0 · 剩余疑点 43
 
-建议从 0x48d68 → 0x48df8 → 0x48e1a 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x48df8 → 0x48e1a → 0x48e56 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -1133,7 +1133,7 @@
 | [0x48ce4](0x48ce4.c) | `FUN_00048ce4` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x48d08](0x48d08.c) | `FUN_00048d08` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x48d34](0x48d34.c) | `FUN_00048d34` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x48d68](0x48d68.c) | `_FINI_0` | ELF 退出清理，0xd06f4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x484c4 调用 \_\_cxa\_finalize，再调用 0x48d08 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x48d68](0x48d68.c) | `_FINI_0` | ELF 退出清理，0xd06f4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x484c4 调用 \_\_cxa\_finalize，再调用 0x48d08 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x48da8](0x48da8.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x48dac](0x48dac.c) | `QtPrivate::RefCount::ref` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
 | [0x48dce](0x48dce.c) | `QtPrivate::RefCount::deref` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
@@ -1150,7 +1150,7 @@
 | [0x49194](0x49194.c) | `CfEasyConnectProperty::getDispString` | CfEasyConnectProperty：读取 DispString。 | 已注释 | — |
 | [0x491c8](0x491c8.c) | `CfEasyConnectProperty::~CfEasyConnectProperty` | 析构 CfEasyConnectProperty 对象。 | 已注释 | — |
 | [0x491e8](0x491e8.c) | `CfEasyConnectProperty::~CfEasyConnectProperty` | 析构 CfEasyConnectProperty 对象。 | 已注释 | — |
-| [0x491fa](0x491fa.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<CfEasyConnectProperty,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00049202） |
+| [0x491fa](0x491fa.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<CfEasyConnectProperty,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00049202） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x49206](0x49206.c) | `QDebug::operator<<` | 向调试文本流写入参数，并按自动空格标志决定是否追加分隔空格。 | 已注释 | — |
 | [0x49220](0x49220.c) | `CfEasyConnectActivity::onStart` | 当前伪代码仅见 return 0，未见其他操作，实际返回约定待核。 | 已注释 | — |
 | [0x49224](0x49224.c) | `CfEasyConnectActivity::onStart` | 当前伪代码仅见 return 0，未见其他操作，实际返回约定待核。 | 已注释 | — |
@@ -1225,12 +1225,12 @@
 | [0x4a846](0x4a846.c) | `AbstractDoubleClickDelegate<DashTheme01>::NewTimer` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x4a848](0x4a848.c) | `AbstractDoubleClickDelegate<DashTheme01>::~AbstractDoubleClickDelegate` | 析构 AbstractDoubleClickDelegate 对象。 | 已注释 | — |
 | [0x4a868](0x4a868.c) | `AbstractDoubleClickDelegate<DashTheme01>::~AbstractDoubleClickDelegate` | 析构 AbstractDoubleClickDelegate 对象。 | 已注释 | — |
-| [0x4a87a](0x4a87a.c) | `AbstractDoubleClickDelegate<DashTheme01>::clickEvent` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004a8c6） |
+| [0x4a87a](0x4a87a.c) | `AbstractDoubleClickDelegate<DashTheme01>::clickEvent` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004a8c6） .text Thumb，入口 ldr r3, \[r0\]。核对非连续块和共享尾段 |
 | [0x4a8ca](0x4a8ca.c) | `FUN_0004a8ca` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x4a8e4](0x4a8e4.c) | `FUN_0004a8e4` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x4a8fe](0x4a8fe.c) | `FUN_0004a8fe` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x4a918](0x4a918.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QGraphicsTextItem,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004a920） |
-| [0x4a924](0x4a924.c) | `QtPrivate::QSlotObject<void(DashTheme01::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004a954） |
+| [0x4a918](0x4a918.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QGraphicsTextItem,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004a920） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x4a924](0x4a924.c) | `QtPrivate::QSlotObject<void(DashTheme01::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004a954） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
 | [0x4a980](0x4a980.c) | `FUN_0004a980` | 功能未能确认；可见对 QFont::QFont、QFont::setFamily 的调用。 | 待确认 | — |
 | [0x4a9b4](0x4a9b4.c) | `DashTheme01::SingleDownClick` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x4a9b6](0x4a9b6.c) | `FUN_0004a9b6` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
@@ -1253,7 +1253,7 @@
 | [0x4ac2e](0x4ac2e.c) | `DashTheme01::keyReleaseUp` | 调用 QTimer::stop 停止 Qt 定时器；调用 QTimer::start 启动 Qt 定时器。 | 已注释 | — |
 | [0x4ac4e](0x4ac4e.c) | `DashTheme01::keyPressDown` | 调用 QTimer::stop 停止 Qt 定时器；调用 QTimer::start 启动 Qt 定时器。 | 已注释 | — |
 | [0x4ac6e](0x4ac6e.c) | `DashTheme01::keyReleaseDown` | 调用 QTimer::stop 停止 Qt 定时器；调用 QTimer::start 启动 Qt 定时器。 | 已注释 | — |
-| [0x4ac8e](0x4ac8e.c) | `DashTheme01::updatePromotionAssist` | DashTheme01：更新 PromotionAssist。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004acb2） |
+| [0x4ac8e](0x4ac8e.c) | `DashTheme01::updatePromotionAssist` | DashTheme01：更新 PromotionAssist。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004acb2） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x4acb4](0x4acb4.c) | `DashTheme01::ShowMusic` | DashTheme01 ShowMusic（音乐） 中可见显示图形项、写入图形文本。 | 已注释 | — |
 | [0x4acdc](0x4acdc.c) | `DashTheme01::ShowVolume` | DashTheme01 ShowVolume（音量） 中可见显示图形项。 | 已注释 | — |
 | [0x4ad54](0x4ad54.c) | `DashTheme01::HideVolume` | DashTheme01 HideVolume（音量） 中可见隐藏图形项。 | 已注释 | — |
@@ -1535,15 +1535,15 @@
 | [0x52904](0x52904.c) | `ActiveView::~ActiveView` | 析构 ActiveView 对象。 | 已注释 | — |
 | [0x5290c](0x5290c.c) | `ActiveView::~ActiveView` | 析构 ActiveView 对象。 | 已注释 | — |
 | [0x5291e](0x5291e.c) | `ActiveView::~ActiveView` | 析构 ActiveView 对象。 | 已注释 | — |
-| [0x52924](0x52924.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<GeneralDialog,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005292c） |
-| [0x52930](0x52930.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QGraphicsScene,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00052938） |
-| [0x5293c](0x5293c.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<MyQGraphicsPixmapItem,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00052944） |
-| [0x52948](0x52948.c) | `QtPrivate::QSlotObject<void(BaseDialog::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00052978） |
-| [0x529a4](0x529a4.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int,bool),QtPrivate::List<int,bool>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x000529dc） |
-| [0x52a08](0x52a08.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00052a38） |
-| [0x52a64](0x52a64.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int,int,int,int),QtPrivate::List<int,int,int,int>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00052aa6） |
-| [0x52ad2](0x52ad2.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(bool,bool),QtPrivate::List<bool,bool>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00052b0a） |
-| [0x52b36](0x52b36.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int),QtPrivate::List<int>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00052b6a） |
+| [0x52924](0x52924.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<GeneralDialog,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005292c） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x52930](0x52930.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QGraphicsScene,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00052938） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x5293c](0x5293c.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<MyQGraphicsPixmapItem,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00052944） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x52948](0x52948.c) | `QtPrivate::QSlotObject<void(BaseDialog::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00052978） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x529a4](0x529a4.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int,bool),QtPrivate::List<int,bool>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x000529dc） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x52a08](0x52a08.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00052a38） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x52a64](0x52a64.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int,int,int,int),QtPrivate::List<int,int,int,int>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00052aa6） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x52ad2](0x52ad2.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(bool,bool),QtPrivate::List<bool,bool>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00052b0a） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x52b36](0x52b36.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int),QtPrivate::List<int>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00052b6a） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
 | [0x52b96](0x52b96.c) | `QString::fromUtf8` | 功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。 | 待确认 | — |
 | [0x52bb6](0x52bb6.c) | `QString::arg` | 功能未能确认；可见对 QString::arg 的调用。 | 待确认 | — |
 | [0x52bd6](0x52bd6.c) | `QWidget::setGeometry` | QWidget：设置 Geometry。 | 已注释 | — |
@@ -1629,11 +1629,11 @@
 | [0x59802](0x59802.c) | `DrawSOCBackground::~DrawSOCBackground` | 析构 DrawSOCBackground 对象。 | 已注释 | — |
 | [0x5980a](0x5980a.c) | `DrawSOCBackground::paint` | 功能未能确认；可见对 QPainter::setRenderHint、QColor::setRgb 的调用。 | 待确认 | — |
 | [0x59872](0x59872.c) | `DrawSOCBackground::paint` | 将调用转交给 paint。 | 已注释 | — |
-| [0x5987a](0x5987a.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<DrawSOCBackground,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00059882） |
-| [0x59886](0x59886.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<DrawSOCProgressbar,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005988e） |
-| [0x59892](0x59892.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QLabel,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005989a） |
-| [0x5989e](0x5989e.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<DrawSound,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000598a6） |
-| [0x598aa](0x598aa.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<DrawRadar,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000598b2） |
+| [0x5987a](0x5987a.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<DrawSOCBackground,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00059882） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x59886](0x59886.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<DrawSOCProgressbar,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005988e） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x59892](0x59892.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QLabel,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005989a） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x5989e](0x5989e.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<DrawSound,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000598a6） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x598aa](0x598aa.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<DrawRadar,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000598b2） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x598b6](0x598b6.c) | `QString::operator==` | QString：比较两个值是否相等。 | 已注释 | — |
 | [0x598d8](0x598d8.c) | `QPainter::drawPixmap` | QPainter：绘制 Pixmap。 | 已注释 | — |
 | [0x59926](0x59926.c) | `QDebug::QDebug` | 构造 QDebug 对象。 | 已注释 | — |
@@ -1647,7 +1647,7 @@
 | [0x599b0](0x599b0.c) | `BaseTheme::viewHideWeatherReport` | 基础主题 viewHideWeatherReport（天气） 中可见隐藏图形项。 | 已注释 | — |
 | [0x599ba](0x599ba.c) | `BaseTheme::viewShowSound` | 调用 QTimer::start 启动 Qt 定时器。 | 已注释 | — |
 | [0x599e2](0x599e2.c) | `BaseTheme::viewHideSound` | 调用 QTimer::stop 停止 Qt 定时器。 | 已注释 | — |
-| [0x59a00](0x59a00.c) | `BaseTheme::slots_hideSound` | 通过表中偏移 0x488 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00059a06） |
+| [0x59a00](0x59a00.c) | `BaseTheme::slots_hideSound` | 通过表中偏移 0x488 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00059a06） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x59a08](0x59a08.c) | `BaseTheme::saveItemPos` | BaseTheme：保存 ItemPos。 | 已注释 | — |
 | [0x59a20](0x59a20.c) | `BaseTheme::setItemNewPos` | BaseTheme：设置 ItemNewPos。 | 已注释 | — |
 | [0x59a7c](0x59a7c.c) | `DrawSOCBackground::DrawSOCBackground` | 构造 DrawSOCBackground 对象。 | 已注释 | — |
@@ -1845,8 +1845,8 @@
 | [0x63866](0x63866.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStrInfo_SetIt3,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
 | [0x6386e](0x6386e.c) | `FUN_0006386e` | 功能未能确认；可见对 clock\_gettime 的调用。 | 待确认 | — |
 | [0x63888](0x63888.c) | `FUN_00063888` | 功能未能确认；可见对 std::\_\_throw\_bad\_alloc 的调用。 | 待确认 | — |
-| [0x6389e](0x6389e.c) | `QtPrivate::QSlotObject<void(BaseWidget::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x000638ce） |
-| [0x638fa](0x638fa.c) | `QtPrivate::QSlotObject<void(BaseWidget::*)(bool),QtPrivate::List<bool>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006392e） |
+| [0x6389e](0x6389e.c) | `QtPrivate::QSlotObject<void(BaseWidget::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x000638ce） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x638fa](0x638fa.c) | `QtPrivate::QSlotObject<void(BaseWidget::*)(bool),QtPrivate::List<bool>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006392e） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
 | [0x6395a](0x6395a.c) | `FUN_0006395a` | 将 \*param\_1 + param\_2 \* 4 写入 \*param\_1。 | 已注释 | — |
 | [0x63964](0x63964.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::advance` | 将调用转交给 FUN\_0006395a。 | 已注释 | — |
 | [0x6396a](0x6396a.c) | `QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<int,std::allocator<int>>>` | 功能未能确认；函数体调用了 FUN\_0006395a。 | 待确认 | — |
@@ -1859,8 +1859,8 @@
 | [0x63a10](0x63a10.c) | `QByteArray::reserve` | QByteArray：预留存储容量。 | 已注释 | — |
 | [0x63a4c](0x63a4c.c) | `QString::fromLocal8Bit` | 功能未能确认；可见对 strlen、QString::fromLocal8Bit\_helper 的调用。 | 待确认 | — |
 | [0x63a6c](0x63a6c.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
-| [0x63a80](0x63a80.c) | `BaseWidget::ABS_close_show` | 功能未能确认；仪表主控件 ABS\_close\_show 中可见停止定时器，间接调用目标待核。 | 待确认 | unresolved 跳转目标未完全恢复（0x00063aae） |
-| [0x63ab0](0x63ab0.c) | `BaseWidget::refresh_speed` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00063b22） |
+| [0x63a80](0x63a80.c) | `BaseWidget::ABS_close_show` | 功能未能确认；仪表主控件 ABS\_close\_show 中可见停止定时器，间接调用目标待核。 | 待确认 | unresolved 跳转目标未完全恢复（0x00063aae） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x63ab0](0x63ab0.c) | `BaseWidget::refresh_speed` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00063b22） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x63c7c](0x63c7c.c) | `BaseWidget::viewShowPasswordUi` | 功能未能确认；可见对 QVariant 的调用。 | 待确认 | — |
 | [0x63cb4](0x63cb4.c) | `BaseWidget::initSignals` | BaseWidget：初始化 Signals。 | 已注释 | — |
 | [0x63f00](0x63f00.c) | `BaseWidget::initAteTest` | BaseWidget：初始化 AteTest。 | 已注释 | — |
@@ -1870,31 +1870,31 @@
 | [0x63f7c](0x63f7c.c) | `BaseWidget::button_click_fn` | 仪表主控件 button\_click\_fn 中可见显示控件。 | 已注释 | — |
 | [0x63fae](0x63fae.c) | `BaseWidget::isInterceptClick` | BaseWidget：判断是否为 InterceptClick。 | 已注释 | — |
 | [0x63fb4](0x63fb4.c) | `BaseWidget::isMusicPlayOrCall` | BaseWidget：判断是否为 MusicPlayOrCall。 | 已注释 | — |
-| [0x63fd4](0x63fd4.c) | `BaseWidget::app_phone_level` | 通过表中偏移 0x128 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00063fdc） |
+| [0x63fd4](0x63fd4.c) | `BaseWidget::app_phone_level` | 通过表中偏移 0x128 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00063fdc） .text Thumb，入口 ldr r0, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
 | [0x63fde](0x63fde.c) | `BaseWidget::app_phone_signal` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0x63fe0](0x63fe0.c) | `BaseWidget::appCallidle` | 通过表中偏移 0x124 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00063fe8） |
-| [0x63fea](0x63fea.c) | `BaseWidget::app_helmet_1_level` | 通过表中偏移 0x134 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00063ff2） |
-| [0x63ff4](0x63ff4.c) | `BaseWidget::app_helmet_1_status` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00064004） |
-| [0x64006](0x64006.c) | `BaseWidget::app_helmet_2_level` | 通过表中偏移 0x140 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006400e） |
-| [0x64010](0x64010.c) | `BaseWidget::app_helmet_2_status` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00064020） |
+| [0x63fe0](0x63fe0.c) | `BaseWidget::appCallidle` | 通过表中偏移 0x124 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00063fe8） .text Thumb，入口 ldr r0, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
+| [0x63fea](0x63fea.c) | `BaseWidget::app_helmet_1_level` | 通过表中偏移 0x134 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00063ff2） .text Thumb，入口 ldr r0, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
+| [0x63ff4](0x63ff4.c) | `BaseWidget::app_helmet_1_status` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00064004） .text Thumb，入口 ldr r0, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
+| [0x64006](0x64006.c) | `BaseWidget::app_helmet_2_level` | 通过表中偏移 0x140 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006400e） .text Thumb，入口 ldr r0, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
+| [0x64010](0x64010.c) | `BaseWidget::app_helmet_2_status` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00064020） .text Thumb，入口 ldr r0, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
 | [0x64022](0x64022.c) | `BaseWidget::slots_setItem2_data` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x6402e](0x6402e.c) | `BaseWidget::slots_setItem3_data` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006404a） |
-| [0x6404c](0x6404c.c) | `BaseWidget::signal_indLight` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00064070） |
-| [0x64086](0x64086.c) | `BaseWidget::update_rpm_data` | BaseWidget：更新 rpm\_data。 | 已注释 | unresolved 跳转目标未完全恢复（0x000640fa、0x000640e4） |
+| [0x6402e](0x6402e.c) | `BaseWidget::slots_setItem3_data` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006404a） .text Thumb，入口 sub sp, #0x10。核对间接跳转目标及返回寄存器 |
+| [0x6404c](0x6404c.c) | `BaseWidget::signal_indLight` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00064070） .text Thumb，入口 sub sp, #0x10。核对间接跳转目标及返回寄存器 |
+| [0x64086](0x64086.c) | `BaseWidget::update_rpm_data` | BaseWidget：更新 rpm\_data。 | 已注释 | unresolved 跳转目标未完全恢复（0x000640fa、0x000640e4） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
 | [0x64100](0x64100.c) | `BaseWidget::get_damping` | BaseWidget：读取 damping。 | 已注释 | — |
 | [0x641a4](0x641a4.c) | `BaseWidget::get_rpm` | BaseWidget：读取 rpm。 | 已注释 | — |
-| [0x641c0](0x641c0.c) | `BaseWidget::refresh_rpm` | 功能未能确认；可见对 get\_damping、get\_rpm 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00064230） |
+| [0x641c0](0x641c0.c) | `BaseWidget::refresh_rpm` | 功能未能确认；可见对 get\_damping、get\_rpm 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00064230） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x6424c](0x6424c.c) | `BaseWidget::update_360_camera_info` | BaseWidget：更新 360\_camera\_info。 | 已注释 | — |
-| [0x642cc](0x642cc.c) | `BaseWidget::update_app_iconId_FaultIPK` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000642dc） |
-| [0x642de](0x642de.c) | `BaseWidget::update_side_stand` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000642ee） |
-| [0x642f0](0x642f0.c) | `BaseWidget::update_OFF_ROAD_show` | BaseWidget：更新 OFF\_ROAD\_show。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006433c） |
-| [0x64340](0x64340.c) | `BaseWidget::update_fuel` | BaseWidget：更新 fuel。 | 已注释 | unresolved 跳转目标未完全恢复（0x00064376） |
+| [0x642cc](0x642cc.c) | `BaseWidget::update_app_iconId_FaultIPK` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000642dc） .text Thumb，入口 ldr r0, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
+| [0x642de](0x642de.c) | `BaseWidget::update_side_stand` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000642ee） .text Thumb，入口 ldr r0, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
+| [0x642f0](0x642f0.c) | `BaseWidget::update_OFF_ROAD_show` | BaseWidget：更新 OFF\_ROAD\_show。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006433c） .text Thumb，入口 cmp r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x64340](0x64340.c) | `BaseWidget::update_fuel` | BaseWidget：更新 fuel。 | 已注释 | unresolved 跳转目标未完全恢复（0x00064376） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x64382](0x64382.c) | `BaseWidget::initMenu` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x64384](0x64384.c) | `BaseWidget::slots_lamp_downhill` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x64386](0x64386.c) | `BaseWidget::slots_keyUpLong` | 仪表主控件 slots\_keyUpLong 中可见停止定时器、启动定时器。 | 已注释 | — |
 | [0x643b8](0x643b8.c) | `BaseWidget::slots_keyDownLong` | 仪表主控件 slots\_keyDownLong 中可见停止定时器、启动定时器。 | 已注释 | — |
 | [0x643ec](0x643ec.c) | `BaseWidget::slots_get_bike_type` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0x643ee](0x643ee.c) | `BaseWidget::slots_auto_light` | 通过表中偏移 0x46c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000643f6） |
+| [0x643ee](0x643ee.c) | `BaseWidget::slots_auto_light` | 通过表中偏移 0x46c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000643f6） .text Thumb，入口 ldr r0, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
 | [0x643f8](0x643f8.c) | `BaseWidget::closeAteScreenColor` | BaseWidget：关闭 AteScreenColor。 | 已注释 | — |
 | [0x64404](0x64404.c) | `BaseWidget::getPropertyTireisLearn` | BaseWidget：读取 PropertyTireisLearn。 | 已注释 | — |
 | [0x6445c](0x6445c.c) | `std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::~_Vector_base` | 析构 \_Vector\_base 对象。 | 已注释 | — |
@@ -2167,7 +2167,7 @@
 | [0x7a540](0x7a540.c) | `BaseWidget::update_tire_isLearn` | BaseWidget：更新 tire\_isLearn。 | 已注释 | — |
 | [0x7a6bc](0x7a6bc.c) | `BaseWidget::slot_delayCheckisLearn` | 功能未能确认；仪表主控件 slot\_delayCheckisLearn 中可见停止定时器。 | 待确认 | — |
 | [0x7a850](0x7a850.c) | `BaseWidget::eventFilter` | BaseWidget：过滤 Qt 事件。 | 已注释 | — |
-| [0x7a8c0](0x7a8c0.c) | `QtPrivate::QSlotObject<void(FnClickDialog::*)(_tStrInfo_SetIt2),QtPrivate::List<_tStrInfo_SetIt2>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0007a900） |
+| [0x7a8c0](0x7a8c0.c) | `QtPrivate::QSlotObject<void(FnClickDialog::*)(_tStrInfo_SetIt2),QtPrivate::List<_tStrInfo_SetIt2>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0007a900） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
 | [0x7a92c](0x7a92c.c) | `FnClickDialog::refreshCloseTimer` | 调用 QTimer::stop 停止 Qt 定时器；调用 QTimer::start 启动 Qt 定时器。 | 已注释 | — |
 | [0x7a948](0x7a948.c) | `FnClickDialog::~FnClickDialog` | 析构 FnClickDialog 对象。 | 已注释 | — |
 | [0x7a97c](0x7a97c.c) | `FnClickDialog::~FnClickDialog` | 析构 FnClickDialog 对象。 | 已注释 | — |
@@ -2472,13 +2472,13 @@
 | [0x809bc](0x809bc.c) | `BoardTopBar::metaObject` | BoardTopBar：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x809e4](0x809e4.c) | `DashTheme01DoubleClickDelegate::metaObject` | DashTheme01DoubleClickDelegate：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x80a0c](0x80a0c.c) | `DashTheme01::metaObject` | DashTheme01：返回 Qt 元对象信息。 | 已注释 | — |
-| [0x80a34](0x80a34.c) | `DashTheme01DoubleClickDelegate::slot_oneClick` | 功能未能确认；DashTheme01DoubleClickDelegate slot\_oneClick 中可见停止定时器，间接调用目标待核。 | 待确认 | unresolved 跳转目标未完全恢复（0x00080a60） |
+| [0x80a34](0x80a34.c) | `DashTheme01DoubleClickDelegate::slot_oneClick` | 功能未能确认；DashTheme01DoubleClickDelegate slot\_oneClick 中可见停止定时器，间接调用目标待核。 | 待确认 | unresolved 跳转目标未完全恢复（0x00080a60） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x80a70](0x80a70.c) | `DashTheme01DoubleClickDelegate::qt_metacast` | DashTheme01DoubleClickDelegate：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x80a9c](0x80a9c.c) | `DashTheme01DoubleClickDelegate::NewTimer` | 功能未能确认；可见对 QTimer::QTimer、QObject::connectImpl 的调用。 | 待确认 | — |
 | [0x80b2c](0x80b2c.c) | `DashTheme01DoubleClickDelegate::~DashTheme01DoubleClickDelegate` | 析构 DashTheme01DoubleClickDelegate 对象。 | 已注释 | — |
 | [0x80b4c](0x80b4c.c) | `DashTheme01DoubleClickDelegate::~DashTheme01DoubleClickDelegate` | 析构 DashTheme01DoubleClickDelegate 对象。 | 已注释 | — |
 | [0x80b5e](0x80b5e.c) | `FUN_00080b5e` | 功能未能确认；可见对 QString::QString、QString::arg 的调用。 | 待确认 | — |
-| [0x80b90](0x80b90.c) | `QtPrivate::QSlotObject<void(DashTheme01DoubleClickDelegate::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00080bc0） |
+| [0x80b90](0x80b90.c) | `QtPrivate::QSlotObject<void(DashTheme01DoubleClickDelegate::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00080bc0） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
 | [0x80bee](0x80bee.c) | `DashTheme01DoubleClickDelegate::qt_metacall` | DashTheme01DoubleClickDelegate：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x80c20](0x80c20.c) | `BoardTopBar::~BoardTopBar` | 析构 BoardTopBar 对象。 | 已注释 | — |
 | [0x80c84](0x80c84.c) | `BoardTopBar::~BoardTopBar` | 析构 BoardTopBar 对象。 | 已注释 | — |
@@ -2628,7 +2628,7 @@
 | [0x82758](0x82758.c) | `BaseTheme::sig_updateViewEleLevel` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
 | [0x82788](0x82788.c) | `BaseTheme::sig_click_back` | 发出 BaseTheme 的 sig\_click\_back 信号。 | 已注释 | — |
 | [0x827a8](0x827a8.c) | `BaseTheme::end_check_anim` | 发出 BaseTheme 的 end\_check\_anim 信号。 | 已注释 | — |
-| [0x827c8](0x827c8.c) | `FUN_000827c8` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | unresolved 跳转目标未完全恢复（0x00059a06） |
+| [0x827c8](0x827c8.c) | `FUN_000827c8` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | unresolved 跳转目标未完全恢复（0x00059a06） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x8287c](0x8287c.c) | `BaseTheme::qt_metacast` | BaseTheme：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x828a8](0x828a8.c) | `BaseTheme::qt_metacall` | BaseTheme：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x828e4](0x828e4.c) | `DrawSound::qt_metacast` | DrawSound：根据类型名转换 Qt 对象指针。 | 已注释 | — |

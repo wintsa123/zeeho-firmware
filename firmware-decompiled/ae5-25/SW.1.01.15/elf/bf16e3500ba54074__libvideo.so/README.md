@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、\~ClientDecoder。以下功能依据静态注释推断。
+共享库 · \~ClientDecoder、getVersion。以下功能依据静态注释推断。
 
-- [0x12454](functions/0x12454.c) ELF 退出清理，0x260f4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x123ac 调用 \_\_cxa\_finalize，再调用 0x123f4 并将该字节置 1。
-- [0x123d0](functions/0x123d0.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x12498](functions/0x12498.c) 析构 ClientDecoder 对象。
+- [0x125b0](functions/0x125b0.c) 析构 ClientDecoder 对象。
+- [0x125c4](functions/0x125c4.c) ClientDecoder：读取 Version。
 
 ## 调用线索
 
-[0x12454](functions/0x12454.c) → [0x123f4](functions/0x123f4.c) · [0x12158](functions/0x12158.c) → [0x123d0](functions/0x123d0.c)
+[0x12158](functions/0x12158.c) → [0x123d0](functions/0x123d0.c) · [0x12454](functions/0x12454.c) → [0x123f4](functions/0x123f4.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `bf16e3500ba54074` 和地址查找待复核项。

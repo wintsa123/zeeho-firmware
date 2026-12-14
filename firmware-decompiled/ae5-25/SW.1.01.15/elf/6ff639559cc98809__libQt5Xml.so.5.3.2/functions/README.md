@@ -6,7 +6,7 @@
 
 正文 945 · 未确认 446 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 16 · 已解释 0 · 剩余疑点 16
 
-建议从 0x1c24c → 0x1c1c8 → 0x1c446 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1c446 → 0x1c44c → 0x1c458 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -240,9 +240,9 @@
 | [0x1c1c8](0x1c1c8.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1c1ec](0x1c1ec.c) | `FUN_0001c1ec` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1c218](0x1c218.c) | `FUN_0001c218` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1c24c](0x1c24c.c) | `_FINI_0` | ELF 退出清理，0x3d3e4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1c15c 调用 \_\_cxa\_finalize，再调用 0x1c1ec 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x1c24c](0x1c24c.c) | `_FINI_0` | ELF 退出清理，0x3d3e4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1c15c 调用 \_\_cxa\_finalize，再调用 0x1c1ec 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1c28c](0x1c28c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1c290](0x1c290.c) | `FUN_0001c290` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001c296） |
+| [0x1c290](0x1c290.c) | `FUN_0001c290` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001c296） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1c298](0x1c298.c) | `FUN_0001c298` | 功能未能确认；通过 \*piVar1 + 0x30 处的函数指针间接调用。 | 待确认 | — |
 | [0x1c380](0x1c380.c) | `FUN_0001c380` | 功能未能确认。 | 待确认 | — |
 | [0x1c39e](0x1c39e.c) | `FUN_0001c39e` | 功能未能确认；可见对 endl 的调用。 | 待确认 | — |
@@ -265,9 +265,9 @@
 | [0x1c67a](0x1c67a.c) | `QDomNode::QDomNode` | 构造 QDomNode 对象。 | 已注释 | — |
 | [0x1c680](0x1c680.c) | `QDomNode::operator==` | QDomNode：比较两个值是否相等。 | 已注释 | — |
 | [0x1c68c](0x1c68c.c) | `QDomNode::operator!=` | QDomNode：比较两个值是否不同。 | 已注释 | — |
-| [0x1c698](0x1c698.c) | `QDomNode::setNodeValue` | QDomNode：设置 NodeValue。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001c6a0） |
-| [0x1c6a4](0x1c6a4.c) | `QDomNode::nodeType` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c6ac） |
-| [0x1c6b2](0x1c6b2.c) | `QDomNode::normalize` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c6ba） |
+| [0x1c698](0x1c698.c) | `QDomNode::setNodeValue` | QDomNode：设置 NodeValue。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001c6a0） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1c6a4](0x1c6a4.c) | `QDomNode::nodeType` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c6ac） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1c6b2](0x1c6b2.c) | `QDomNode::normalize` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c6ba） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1c6be](0x1c6be.c) | `QDomNode::hasAttributes` | QDomNode：检查是否具有 Attributes。 | 已注释 | — |
 | [0x1c6e4](0x1c6e4.c) | `QDomNode::hasChildNodes` | QDomNode：检查是否具有 ChildNodes。 | 已注释 | — |
 | [0x1c6f2](0x1c6f2.c) | `QDomNode::isNull` | QDomNode：判断是否为 Null。 | 已注释 | — |
@@ -297,14 +297,14 @@
 | [0x1c850](0x1c850.c) | `QDomDocumentFragment::QDomDocumentFragment` | 构造 QDomDocumentFragment 对象。 | 已注释 | — |
 | [0x1c85c](0x1c85c.c) | `FUN_0001c85c` | 功能未能确认；函数体调用了 FUN\_0001c5ba。 | 待确认 | — |
 | [0x1c8a0](0x1c8a0.c) | `QDomCharacterData::QDomCharacterData` | 构造 QDomCharacterData 对象。 | 已注释 | — |
-| [0x1c8ac](0x1c8ac.c) | `QDomCharacterData::setData` | QDomCharacterData：设置 数据。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001c8b4） |
+| [0x1c8ac](0x1c8ac.c) | `QDomCharacterData::setData` | QDomCharacterData：设置 数据。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001c8b4） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1c8b8](0x1c8b8.c) | `QDomCharacterData::length` | 功能未能确认。 | 待确认 | — |
 | [0x1c8c2](0x1c8c2.c) | `QDomCharacterData::substringData` | 功能未能确认；可见对 QString::mid 的调用。 | 待确认 | — |
 | [0x1c8e8](0x1c8e8.c) | `QDomCharacterData::appendData` | QDomCharacterData：追加 数据。 | 已注释 | — |
 | [0x1c8f4](0x1c8f4.c) | `QDomCharacterData::insertData` | 功能未能确认；可见对 QString::insert 的调用。 | 待确认 | — |
 | [0x1c900](0x1c900.c) | `QDomCharacterData::deleteData` | QDomCharacterData：删除 数据。 | 已注释 | — |
 | [0x1c90c](0x1c90c.c) | `QDomCharacterData::replaceData` | 功能未能确认；可见对 QString::replace 的调用。 | 待确认 | — |
-| [0x1c918](0x1c918.c) | `QDomCharacterData::nodeType` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c6ac） |
+| [0x1c918](0x1c918.c) | `QDomCharacterData::nodeType` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c6ac） .text Thumb，入口 ldr r3, \[r0\]。核对非连续块和共享尾段 |
 | [0x1c924](0x1c924.c) | `FUN_0001c924` | 功能未能确认；可见将 0 写入 param\_1 偏移 0xe 处的操作。 | 待确认 | — |
 | [0x1c950](0x1c950.c) | `FUN_0001c950` | 功能未能确认；函数体调用了 FUN\_0001c5ba。 | 待确认 | — |
 | [0x1c97a](0x1c97a.c) | `QDomAttr::QDomAttr` | 构造 QDomAttr 对象。 | 已注释 | — |
@@ -331,7 +331,7 @@
 | [0x1cc34](0x1cc34.c) | `FUN_0001cc34` | 功能未能确认；函数体调用了 FUN\_0001c538。 | 待确认 | — |
 | [0x1cc64](0x1cc64.c) | `FUN_0001cc64` | 功能未能确认；函数体调用了 FUN\_0001c5ba。 | 待确认 | — |
 | [0x1cc80](0x1cc80.c) | `QDomProcessingInstruction::QDomProcessingInstruction` | 构造 QDomProcessingInstruction 对象。 | 已注释 | — |
-| [0x1cc8c](0x1cc8c.c) | `QDomProcessingInstruction::setData` | QDomProcessingInstruction：设置 数据。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001cc94） |
+| [0x1cc8c](0x1cc8c.c) | `QDomProcessingInstruction::setData` | QDomProcessingInstruction：设置 数据。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001cc94） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1cc98](0x1cc98.c) | `FUN_0001cc98` | 功能未能确认；可见调用方 QDomDocument::documentElement。 | 待确认 | — |
 | [0x1ccae](0x1ccae.c) | `QDomDocument::QDomDocument` | 构造 QDomDocument 对象。 | 已注释 | — |
 | [0x1ccbe](0x1ccbe.c) | `QDomDocument::elementById` | 功能未能确认；可见对 QMessageLogger::warning、QDomElement::QDomElement 的调用。 | 待确认 | — |
@@ -468,7 +468,7 @@
 | [0x1e298](0x1e298.c) | `FUN_0001e298` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x1e2b6](0x1e2b6.c) | `FUN_0001e2b6` | 功能未能确认；函数体调用了 FUN\_0001c538、FUN\_00021b1a。 | 待确认 | — |
 | [0x1e2f8](0x1e2f8.c) | `FUN_0001e2f8` | 功能未能确认；函数体调用了 FUN\_0001e2b6、FUN\_00021b1a。 | 待确认 | — |
-| [0x1e334](0x1e334.c) | `FUN_0001e334` | 功能未能确认；通过 \*param\_1 + 0x18 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e378） |
+| [0x1e334](0x1e334.c) | `FUN_0001e334` | 功能未能确认；通过 \*param\_1 + 0x18 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e378） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1e37a](0x1e37a.c) | `FUN_0001e37a` | 功能未能确认；函数体调用了 FUN\_0001e2b6、FUN\_00021b1a。 | 待确认 | — |
 | [0x1e3b4](0x1e3b4.c) | `FUN_0001e3b4` | 功能未能确认；函数体调用了 FUN\_0001e2f8、FUN\_00021b1a。 | 待确认 | — |
 | [0x1e3f0](0x1e3f0.c) | `FUN_0001e3f0` | 功能未能确认；可见对 QMessageLogger::warning、QString::mid 的调用。 | 待确认 | — |
@@ -484,7 +484,7 @@
 | [0x1e87c](0x1e87c.c) | `FUN_0001e87c` | 功能未能确认；可见将 0 写入 puVar1 偏移 3 处的操作。 | 待确认 | — |
 | [0x1e8f0](0x1e8f0.c) | `FUN_0001e8f0` | 功能未能确认；可见对 endl、QHashData::firstNode 的调用。 | 待确认 | — |
 | [0x1ea40](0x1ea40.c) | `FUN_0001ea40` | 功能未能确认；可见对 endl 的调用。 | 待确认 | — |
-| [0x1ed48](0x1ed48.c) | `QDomNode::save` | 功能未能确认；可见对 isDocument、QTextStream::codec 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001ed7e） |
+| [0x1ed48](0x1ed48.c) | `QDomNode::save` | 功能未能确认；可见对 isDocument、QTextStream::codec 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001ed7e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对非连续块和共享尾段 |
 | [0x1ed84](0x1ed84.c) | `operator<<` | 功能未能确认；可见对 QDomNode::save 的调用。 | 待确认 | — |
 | [0x1ed98](0x1ed98.c) | `FUN_0001ed98` | 功能未能确认；通过 \*piVar2 + 4 处的函数指针间接调用。 | 待确认 | — |
 | [0x1edf4](0x1edf4.c) | `FUN_0001edf4` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
@@ -569,7 +569,7 @@
 | [0x202aa](0x202aa.c) | `FUN_000202aa` | 功能未能确认；可见调用方 QDomNamedNodeMap::removeNamedItem。 | 待确认 | — |
 | [0x202fa](0x202fa.c) | `QDomNamedNodeMap::removeNamedItem` | QDomNamedNodeMap：移除 NamedItem。 | 已注释 | — |
 | [0x2031c](0x2031c.c) | `QDomNamedNodeMap::removeNamedItemNS` | QDomNamedNodeMap：移除 NamedItemNS。 | 已注释 | — |
-| [0x20350](0x20350.c) | `FUN_00020350` | 功能未能确认；通过 \*piVar1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020366） |
+| [0x20350](0x20350.c) | `FUN_00020350` | 功能未能确认；通过 \*piVar1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020366） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2036a](0x2036a.c) | `QDomElement::removeAttribute` | QDomElement：移除 Attribute。 | 已注释 | — |
 | [0x20372](0x20372.c) | `QDomElement::removeAttributeNS` | QDomElement：移除 AttributeNS。 | 已注释 | — |
 | [0x2039e](0x2039e.c) | `FUN_0002039e` | 功能未能确认；可见调用方 QDomElement::removeAttributeNode。 | 待确认 | — |
@@ -577,7 +577,7 @@
 | [0x203e4](0x203e4.c) | `FUN_000203e4` | 功能未能确认；函数体调用了 FUN\_0001dc7c、FUN\_00021c7a。 | 待确认 | — |
 | [0x20426](0x20426.c) | `FUN_00020426` | 功能未能确认；检查条件 param\_2 != 0。 | 待确认 | — |
 | [0x2048a](0x2048a.c) | `QDomNamedNodeMap::setNamedItem` | QDomNamedNodeMap：设置 NamedItem。 | 已注释 | — |
-| [0x204ac](0x204ac.c) | `FUN_000204ac` | 功能未能确认；通过 \*piVar1 + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000204fc） |
+| [0x204ac](0x204ac.c) | `FUN_000204ac` | 功能未能确认；通过 \*piVar1 + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000204fc） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x204fe](0x204fe.c) | `QDomElement::setAttribute` | QDomElement：设置 Attribute。 | 已注释 | — |
 | [0x20506](0x20506.c) | `QDomElement::setAttribute` | QDomElement：设置 Attribute。 | 已注释 | — |
 | [0x20544](0x20544.c) | `QDomElement::setAttribute` | QDomElement：设置 Attribute。 | 已注释 | — |
@@ -683,7 +683,7 @@
 | [0x22284](0x22284.c) | `FUN_00022284` | 功能未能确认；可见对 QHashData::detach\_helper、QHashData::free\_helper 的调用。 | 待确认 | — |
 | [0x222d4](0x222d4.c) | `FUN_000222d4` | 功能未能确认；可见对 QHashData::freeNode、QHashData::rehash 的调用。 | 待确认 | — |
 | [0x2236c](0x2236c.c) | `FUN_0002236c` | 功能未能确认；可见对 QHashData::willGrow、QHashData::allocateNode 的调用。 | 待确认 | — |
-| [0x223c0](0x223c0.c) | `FUN_000223c0` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000223c6） |
+| [0x223c0](0x223c0.c) | `FUN_000223c0` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000223c6） .text Thumb，入口 cbz r0, #0x223c8。核对间接跳转目标及返回寄存器 |
 | [0x223ca](0x223ca.c) | `FUN_000223ca` | 功能未能确认；可见对 QAbstractConcatenable::appendLatin1To 的调用。 | 待确认 | — |
 | [0x223f2](0x223f2.c) | `FUN_000223f2` | 功能未能确认；可见对 QString::reallocData、QString::resize 的调用。 | 待确认 | — |
 | [0x22492](0x22492.c) | `FUN_00022492` | 功能未能确认；可见对 QString::QString 的调用。 | 待确认 | — |
@@ -716,8 +716,8 @@
 | [0x226a8](0x226a8.c) | `QXmlSimpleReader::lexicalHandler` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x8c) 的值。 | 已注释 | — |
 | [0x226b0](0x226b0.c) | `QXmlSimpleReader::setDeclHandler` | QXmlSimpleReader：设置 DeclHandler。 | 已注释 | — |
 | [0x226b8](0x226b8.c) | `QXmlSimpleReader::declHandler` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x90) 的值。 | 已注释 | — |
-| [0x226c0](0x226c0.c) | `QXmlSimpleReader::parse` | 通过表中偏移 0x58 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000226c6） |
-| [0x226c8](0x226c8.c) | `QXmlSimpleReader::parse` | 通过表中偏移 0x58 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000226ce） |
+| [0x226c0](0x226c0.c) | `QXmlSimpleReader::parse` | 通过表中偏移 0x58 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000226c6） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x226c8](0x226c8.c) | `QXmlSimpleReader::parse` | 通过表中偏移 0x58 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000226ce） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x226d0](0x226d0.c) | `QXmlInputSource::setData` | QXmlInputSource：设置 数据。 | 已注释 | — |
 | [0x226f6](0x226f6.c) | `QXmlDefaultHandler::~QXmlDefaultHandler` | 析构 QXmlDefaultHandler 对象。 | 已注释 | — |
 | [0x22708](0x22708.c) | `QXmlDefaultHandler::~QXmlDefaultHandler` | 析构 QXmlDefaultHandler 对象。 | 已注释 | — |
@@ -727,7 +727,7 @@
 | [0x22720](0x22720.c) | `QXmlDefaultHandler::~QXmlDefaultHandler` | 析构 QXmlDefaultHandler 对象。 | 已注释 | — |
 | [0x22726](0x22726.c) | `FUN_00022726` | 功能未能确认；可见对 QChar::category 的调用。 | 待确认 | — |
 | [0x2275c](0x2275c.c) | `FUN_0002275c` | 功能未能确认；可见对 QString::resize、QString::reallocData 的调用。 | 待确认 | — |
-| [0x227ae](0x227ae.c) | `QXmlInputSource::next` | 功能未能确认；可见将 1 写入 iVar3 偏移 0x18 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000227e4） |
+| [0x227ae](0x227ae.c) | `QXmlInputSource::next` | 功能未能确认；可见将 1 写入 iVar3 偏移 0x18 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000227e4） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x2280a](0x2280a.c) | `QXmlDefaultHandler::externalEntityDecl` | 直接返回常量 1。 | 已注释 | — |
 | [0x2280e](0x2280e.c) | `QXmlDefaultHandler::~QXmlDefaultHandler` | 析构 QXmlDefaultHandler 对象。 | 已注释 | — |
 | [0x22812](0x22812.c) | `QXmlDefaultHandler::~QXmlDefaultHandler` | 析构 QXmlDefaultHandler 对象。 | 已注释 | — |
@@ -899,7 +899,7 @@
 | [0x29cb2](0x29cb2.c) | `FUN_00029cb2` | 功能未能确认；可见对 QListData::detach\_grow 的调用。 | 待确认 | — |
 | [0x29d2a](0x29d2a.c) | `FUN_00029d2a` | 功能未能确认；函数体调用了 FUN\_00021daa、FUN\_000231f0。 | 待确认 | — |
 | [0x29d40](0x29d40.c) | `FUN_00029d40` | 功能未能确认；函数体调用了 FUN\_00021daa、FUN\_00023564。 | 待确认 | — |
-| [0x29d56](0x29d56.c) | `FUN_00029d56` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00029d5c） |
+| [0x29d56](0x29d56.c) | `FUN_00029d56` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00029d5c） .text Thumb，入口 cbz r0, #0x29d5e。核对间接跳转目标及返回寄存器 |
 | [0x29d60](0x29d60.c) | `FUN_00029d60` | 功能未能确认；可见对 QArrayData::deallocate 的调用。 | 待确认 | — |
 | [0x29d7a](0x29d7a.c) | `FUN_00029d7a` | 功能未能确认；可见对 QListData::detach 的调用。 | 待确认 | — |
 | [0x29dc4](0x29dc4.c) | `FUN_00029dc4` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |

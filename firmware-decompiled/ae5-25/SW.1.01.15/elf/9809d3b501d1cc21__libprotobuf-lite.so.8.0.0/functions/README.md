@@ -6,7 +6,7 @@
 
 正文 492 · 未确认 227 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
 
-建议从 0x1b948 → 0x1b98c → 0x1b990 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1b98c → 0x1b990 → 0x1b994 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -208,7 +208,7 @@
 | [0x1b8c4](0x1b8c4.c) | `FUN_0001b8c4` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1b8e8](0x1b8e8.c) | `FUN_0001b8e8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1b914](0x1b914.c) | `FUN_0001b914` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1b948](0x1b948.c) | `_FINI_0` | ELF 退出清理，0x373c4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1b85c 调用 \_\_cxa\_finalize，再调用 0x1b8e8 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x1b948](0x1b948.c) | `_FINI_0` | ELF 退出清理，0x373c4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1b85c 调用 \_\_cxa\_finalize，再调用 0x1b8e8 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1b988](0x1b988.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1b98c](0x1b98c.c) | `google::protobuf::internal::NullLogHandler` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1b990](0x1b990.c) | `google::protobuf::FatalException::what` | 读取并返回 this 偏移 0xc 处的字段。 | 已注释 | — |
@@ -249,7 +249,7 @@
 | [0x1c2a8](0x1c2a8.c) | `google::protobuf::ShutdownProtobufLibrary` | 功能未能确认；可见对 GoogleOnceInitImpl、FunctionClosure0 的调用。 | 待确认 | — |
 | [0x1c368](0x1c368.c) | `google::protobuf::internal::OnShutdown` | 功能未能确认；可见对 GoogleOnceInitImpl、FunctionClosure0 的调用。 | 待确认 | — |
 | [0x1c418](0x1c418.c) | `google::protobuf::internal::InitLogSilencerCount` | 功能未能确认；可见对 Mutex::Mutex、GoogleOnceInitImpl 的调用。 | 待确认 | — |
-| [0x1c454](0x1c454.c) | `google::protobuf::internal::FunctionClosure0::Run` | 功能未能确认；通过 this + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c46a） |
+| [0x1c454](0x1c454.c) | `google::protobuf::internal::FunctionClosure0::Run` | 功能未能确认；通过 this + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c46a） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1c470](0x1c470.c) | `std::vector<void(*)(),std::allocator<void(*)()>>::_M_realloc_insert<void(*const&)()>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0x1c548](0x1c548.c) | `google::protobuf::GoogleOnceInitImpl` | 功能未能确认；可见对 sched\_yield 的调用。 | 待确认 | — |
 | [0x1c5d8](0x1c5d8.c) | `google::protobuf::StringAppendV` | 功能未能确认；可见对 vsnprintf、operator\_new\_\_ 的调用。 | 待确认 | — |
@@ -291,7 +291,7 @@
 | [0x1d4ac](0x1d4ac.c) | `google::protobuf::internal::ExtensionSet::GetString` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x1d4e8](0x1d4e8.c) | `google::protobuf::internal::ExtensionSet::GetRepeatedString[abi:cxx11]` | 功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
 | [0x1d568](0x1d568.c) | `google::protobuf::internal::ExtensionSet::MutableRepeatedString[abi:cxx11]` | 功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
-| [0x1d5e8](0x1d5e8.c) | `google::protobuf::internal::ExtensionSet::GetMessage` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001d626） |
+| [0x1d5e8](0x1d5e8.c) | `google::protobuf::internal::ExtensionSet::GetMessage` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001d626） .text Thumb，入口 ldr r3, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x1d630](0x1d630.c) | `google::protobuf::internal::ExtensionSet::GetRepeatedMessage` | 功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
 | [0x1d6b0](0x1d6b0.c) | `google::protobuf::internal::ExtensionSet::MutableRepeatedMessage` | 功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
 | [0x1d730](0x1d730.c) | `google::protobuf::internal::ExtensionSet::RemoveLast` | 功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
@@ -309,7 +309,7 @@
 | [0x1e9a8](0x1e9a8.c) | `google::protobuf::internal::ExtensionSet::ByteSize` | 功能未能确认；可见对 std::\_Rb\_tree\_increment、Extension::ByteSize 的调用。 | 待确认 | — |
 | [0x1e9d4](0x1e9d4.c) | `google::protobuf::internal::ExtensionSet::Extension::GetSize` | 功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
 | [0x1ea4c](0x1ea4c.c) | `google::protobuf::internal::ExtensionSet::ExtensionSize` | 功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
-| [0x1ea88](0x1ea88.c) | `google::protobuf::internal::ExtensionSet::Extension::Free` | 功能未能确认；可见对 operator\_delete\_\_、StringTypeHandlerBase::Delete 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001eace） |
+| [0x1ea88](0x1ea88.c) | `google::protobuf::internal::ExtensionSet::Extension::Free` | 功能未能确认；可见对 operator\_delete\_\_、StringTypeHandlerBase::Delete 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001eace） .text Thumb，入口 ldrb r2, \[r0, #9\]。核对间接跳转目标及返回寄存器 |
 | [0x1eb74](0x1eb74.c) | `google::protobuf::internal::ExtensionSet::~ExtensionSet` | 析构 ExtensionSet 对象。 | 已注释 | — |
 | [0x1eba0](0x1eba0.c) | `google::protobuf::internal::ExtensionSet::ReleaseMessage` | 功能未能确认；可见对 erase 的调用。 | 待确认 | — |
 | [0x1ec04](0x1ec04.c) | `google::protobuf::internal::ExtensionSet::MaybeNewExtension` | 功能未能确认。 | 待确认 | — |
@@ -363,7 +363,7 @@
 | [0x20f50](0x20f50.c) | `FUN_00020f50` | 功能未能确认；可见对 google::protobuf::internal::LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
 | [0x21018](0x21018.c) | `google::protobuf::MessageLite::~MessageLite` | 析构 MessageLite 对象。 | 已注释 | — |
 | [0x2101c](0x2101c.c) | `google::protobuf::MessageLite::~MessageLite` | 析构 MessageLite 对象。 | 已注释 | — |
-| [0x21030](0x21030.c) | `google::protobuf::MessageLite::ParsePartialFromCodedStream` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00021048） |
+| [0x21030](0x21030.c) | `google::protobuf::MessageLite::ParsePartialFromCodedStream` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00021048） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x2104c](0x2104c.c) | `google::protobuf::MessageLite::ParsePartialFromZeroCopyStream` | 功能未能确认；可见对 io::CodedInputStream::Refresh、ParsePartialFromCodedStream 的调用。 | 待确认 | — |
 | [0x210c0](0x210c0.c) | `google::protobuf::MessageLite::ParsePartialFromBoundedZeroCopyStream` | 功能未能确认；可见对 io::CodedInputStream::Refresh、io::CodedInputStream::PushLimit 的调用。 | 待确认 | — |
 | [0x2115c](0x2115c.c) | `google::protobuf::MessageLite::ParsePartialFromString` | 功能未能确认；可见对 CodedInputStream 的调用。 | 待确认 | — |
@@ -417,9 +417,9 @@
 | [0x21f74](0x21f74.c) | `google::protobuf::internal::WireFormatLite::WriteString` | 功能未能确认；可见对 io::CodedOutputStream::WriteVarint32、LogMessage::LogMessage 的调用。 | 待确认 | — |
 | [0x21fe4](0x21fe4.c) | `google::protobuf::internal::WireFormatLite::WriteBytes` | 功能未能确认；可见对 io::CodedOutputStream::WriteVarint32、LogMessage::LogMessage 的调用。 | 待确认 | — |
 | [0x22054](0x22054.c) | `google::protobuf::internal::WireFormatLite::WriteGroup` | 功能未能确认；可见对 io::CodedOutputStream::WriteVarint32 的调用。 | 待确认 | — |
-| [0x22080](0x22080.c) | `google::protobuf::internal::WireFormatLite::WriteMessage` | 功能未能确认；可见对 io::CodedOutputStream::WriteVarint32 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000220ae） |
+| [0x22080](0x22080.c) | `google::protobuf::internal::WireFormatLite::WriteMessage` | 功能未能确认；可见对 io::CodedOutputStream::WriteVarint32 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000220ae） .text Thumb，入口 lsls r3, r0, #3。核对间接跳转目标及返回寄存器 |
 | [0x220b0](0x220b0.c) | `google::protobuf::internal::WireFormatLite::WriteGroupMaybeToArray` | 功能未能确认；可见对 io::CodedOutputStream::WriteVarint32 的调用。 | 待确认 | — |
-| [0x2210c](0x2210c.c) | `google::protobuf::internal::WireFormatLite::WriteMessageMaybeToArray` | 功能未能确认；可见对 io::CodedOutputStream::WriteVarint32 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002214c、0x0002215a） |
+| [0x2210c](0x2210c.c) | `google::protobuf::internal::WireFormatLite::WriteMessageMaybeToArray` | 功能未能确认；可见对 io::CodedOutputStream::WriteVarint32 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002214c、0x0002215a） .text Thumb，入口 lsls r3, r0, #3。核对间接跳转目标及返回寄存器 |
 | [0x2215c](0x2215c.c) | `google::protobuf::internal::WireFormatLite::ReadString` | 功能未能确认；可见对 io::CodedInputStream::ReadVarint32Fallback、io::CodedInputStream::ReadStringFallback 的调用。 | 待确认 | — |
 | [0x221d8](0x221d8.c) | `google::protobuf::internal::WireFormatLite::ReadBytes` | 功能未能确认；可见对 io::CodedInputStream::ReadVarint32Fallback、io::CodedInputStream::ReadStringFallback 的调用。 | 待确认 | — |
 | [0x22254](0x22254.c) | `google::protobuf::internal::FieldSkipper::~FieldSkipper` | 析构 FieldSkipper 对象。 | 已注释 | — |
@@ -431,7 +431,7 @@
 | [0x22380](0x22380.c) | `google::protobuf::io::CodedInputStream::BytesUntilLimit` | 功能未能确认。 | 待确认 | — |
 | [0x223a8](0x223a8.c) | `google::protobuf::io::CodedInputStream::SetTotalBytesLimit` | 功能未能确认；可见将 param\_1 写入 this 偏移 0x24 处的操作。 | 待确认 | — |
 | [0x223ec](0x223ec.c) | `google::protobuf::io::CodedInputStream::PrintTotalBytesLimitError` | 功能未能确认；可见对 internal::LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
-| [0x22444](0x22444.c) | `google::protobuf::io::CodedInputStream::Skip` | 功能未能确认；可见将 0 写入 this 偏移 4 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002248c） |
+| [0x22444](0x22444.c) | `google::protobuf::io::CodedInputStream::Skip` | 功能未能确认；可见将 0 写入 this 偏移 4 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002248c） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
 | [0x224ac](0x224ac.c) | `google::protobuf::io::CodedInputStream::Refresh` | 功能未能确认；可见对 internal::LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
 | [0x2260c](0x2260c.c) | `google::protobuf::io::CodedInputStream::GetDirectBufferPointer` | 功能未能确认；可见对 Refresh 的调用。 | 待确认 | — |
 | [0x22634](0x22634.c) | `google::protobuf::io::CodedInputStream::ReadRaw` | 功能未能确认；可见对 memcpy、Refresh 的调用。 | 待确认 | — |

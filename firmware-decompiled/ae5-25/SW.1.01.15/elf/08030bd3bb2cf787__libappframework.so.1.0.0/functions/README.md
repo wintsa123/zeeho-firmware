@@ -6,7 +6,7 @@
 
 正文 1,131 · 未确认 216 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 21 · 已解释 0 · 剩余疑点 21
 
-建议从 0x41f978e0 → 0x41fa5980 → 0x41f97b34 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x41f978e0 → 0x41fa5980 → 0x41f97b78 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -561,7 +561,7 @@
 | [0x41f97ab0](0x41f97ab0.c) | `FUN_41f97ab0` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x41f97ad4](0x41f97ad4.c) | `FUN_41f97ad4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x41f97b00](0x41f97b00.c) | `FUN_41f97b00` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x41f97b34](0x41f97b34.c) | `_FINI_0` | ELF 退出清理，0x41fbe214 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x41f97818 调用 \_\_cxa\_finalize，再调用 0x41f97ad4 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x41f97b34](0x41f97b34.c) | `_FINI_0` | ELF 退出清理，0x41fbe214 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x41f97818 调用 \_\_cxa\_finalize，再调用 0x41f97ad4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x41f97b74](0x41f97b74.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x41f97b78](0x41f97b78.c) | `spappframework::Mutex::Mutex` | 构造 Mutex 对象。 | 已注释 | — |
 | [0x41f97b86](0x41f97b86.c) | `spappframework::Mutex::~Mutex` | 析构 Mutex 对象。 | 已注释 | — |
@@ -579,7 +579,7 @@
 | [0x41f97c52](0x41f97c52.c) | `spappframework::Thread::setPriority` | Thread：设置 Priority。 | 已注释 | — |
 | [0x41f97c74](0x41f97c74.c) | `spappframework::WorkQueueThread::~WorkQueueThread` | 析构 WorkQueueThread 对象。 | 已注释 | — |
 | [0x41f97c94](0x41f97c94.c) | `spappframework::WorkQueueThread::~WorkQueueThread` | 析构 WorkQueueThread 对象。 | 已注释 | — |
-| [0x41f97ca8](0x41f97ca8.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::WorkItem,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41f97cb0） |
+| [0x41f97ca8](0x41f97ca8.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::WorkItem,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41f97cb0） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x41f97cb4](0x41f97cb4.c) | `spappframework::WorkQueue::start` | 功能未能确认；可见对 operator\_new\_\_、Thread::setPriority 的调用。 | 待确认 | — |
 | [0x41f97d48](0x41f97d48.c) | `spappframework::WorkQueue::shutdown` | 功能未能确认；可见对 QSemaphore::release、Thread::join 的调用。 | 待确认 | — |
 | [0x41f97dbc](0x41f97dbc.c) | `QBasicAtomicOps<4>::ref<int>` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
@@ -619,10 +619,10 @@
 | [0x41f9840a](0x41f9840a.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Create` | 功能未能确认；可见对 operator\_new 的调用。 | 待确认 | — |
 | [0x41f98424](0x41f98424.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Delete` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
 | [0x41f9842e](0x41f9842e.c) | `FUN_41f9842e` | 功能未能确认；检查条件 param\_2 == 1。 | 待确认 | — |
-| [0x41f98440](0x41f98440.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleManagerImpl,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41f98448） |
-| [0x41f9844c](0x41f9844c.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::Module,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41f98454） |
-| [0x41f98458](0x41f98458.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QPluginLoader,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41f98460） |
-| [0x41f98464](0x41f98464.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QTimer,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41f9846c） |
+| [0x41f98440](0x41f98440.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleManagerImpl,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41f98448） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x41f9844c](0x41f9844c.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::Module,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41f98454） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x41f98458](0x41f98458.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QPluginLoader,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41f98460） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x41f98464](0x41f98464.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QTimer,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41f9846c） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x41f98470](0x41f98470.c) | `QString::toLocal8Bit` | 功能未能确认；可见对 QString::toLocal8Bit\_helper 的调用。 | 待确认 | — |
 | [0x41f98484](0x41f98484.c) | `QString::fromUtf8` | 功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。 | 待确认 | — |
 | [0x41f984a4](0x41f984a4.c) | `QString::QString` | 构造 QString 对象。 | 已注释 | — |
@@ -764,17 +764,17 @@
 | [0x41f9d96a](0x41f9d96a.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ACTIVITY_STATE,true>::Delete` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
 | [0x41f9d974](0x41f9d974.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ACTIVITY_STATE,true>::Create` | 功能未能确认；可见对 operator\_new 的调用。 | 待确认 | — |
 | [0x41f9d98e](0x41f9d98e.c) | `FUN_41f9d98e` | 返回表达式 param\_1 + \*(int \*)(param\_1 + 0xc) + \*(int \*)(param\_1 + 4) \* 4 的值。 | 已注释 | — |
-| [0x41f9d99a](0x41f9d99a.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<EventPrivateData,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41f9d9a2） |
-| [0x41f9d9a6](0x41f9d9a6.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::Activity,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41f9d9ae） |
-| [0x41f9d9b2](0x41f9d9b2.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ActivityManagerImpl,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41f9d9ba） |
-| [0x41f9d9be](0x41f9d9be.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::Animation,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41f9d9c6） |
-| [0x41f9d9ca](0x41f9d9ca.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::activityRuningInfo,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41f9d9d2） |
+| [0x41f9d99a](0x41f9d99a.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<EventPrivateData,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41f9d9a2） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x41f9d9a6](0x41f9d9a6.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::Activity,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41f9d9ae） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x41f9d9b2](0x41f9d9b2.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ActivityManagerImpl,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41f9d9ba） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x41f9d9be](0x41f9d9be.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::Animation,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41f9d9c6） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x41f9d9ca](0x41f9d9ca.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::activityRuningInfo,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41f9d9d2） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x41f9d9d6](0x41f9d9d6.c) | `spappframework::ActivityManager::~ActivityManager` | 析构 ActivityManager 对象。 | 已注释 | — |
 | [0x41f9d9d8](0x41f9d9d8.c) | `spappframework::ActivityManager::~ActivityManager` | 析构 ActivityManager 对象。 | 已注释 | — |
 | [0x41f9d9ec](0x41f9d9ec.c) | `spappframework::ActivityManagerImpl::initObject` | ActivityManagerImpl：初始化 Object。 | 已注释 | — |
 | [0x41f9d9f0](0x41f9d9f0.c) | `spappframework::ActivityManagerImpl::initObject` | ActivityManagerImpl：初始化 Object。 | 已注释 | — |
 | [0x41f9d9f4](0x41f9d9f4.c) | `spappframework::ActivityManagerImpl::setDefaultActivity` | ActivityManagerImpl：设置 DefaultActivity。 | 已注释 | — |
-| [0x41f9d9fa](0x41f9d9fa.c) | `spappframework::ActivityManagerImpl::checkCurAnimation` | ActivityManagerImpl：检查 CurAnimation。 | 已注释 | unresolved 跳转目标未完全恢复（0x41fa597c） |
+| [0x41f9d9fa](0x41f9d9fa.c) | `spappframework::ActivityManagerImpl::checkCurAnimation` | ActivityManagerImpl：检查 CurAnimation。 | 已注释 | unresolved 跳转目标未完全恢复（0x41fa597c） .text Thumb，入口 push {r4, lr}。核对非连续块和共享尾段 |
 | [0x41f9da12](0x41f9da12.c) | `QForeachContainer<QHash<QString,QSharedPointer<spappframework::Activity>>>::condition` | 功能未能确认。 | 待确认 | — |
 | [0x41f9da2a](0x41f9da2a.c) | `spappframework::ActivityManagerImpl::getMainActivity` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
 | [0x41f9da4c](0x41f9da4c.c) | `FUN_41f9da4c` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
@@ -908,7 +908,7 @@
 | [0x41fa2a3c](0x41fa2a3c.c) | `spappframework::ActivityDispInfo::~ActivityDispInfo` | 析构 ActivityDispInfo 对象。 | 已注释 | — |
 | [0x41fa2a50](0x41fa2a50.c) | `spappframework::ActivityProperty::~ActivityProperty` | 析构 ActivityProperty 对象。 | 已注释 | — |
 | [0x41fa2b28](0x41fa2b28.c) | `spappframework::ActivityProperty::~ActivityProperty` | 析构 ActivityProperty 对象。 | 已注释 | — |
-| [0x41fa2b3c](0x41fa2b3c.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ServiceManagerImpl,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa2b44） |
+| [0x41fa2b3c](0x41fa2b3c.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ServiceManagerImpl,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa2b44） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x41fa2b48](0x41fa2b48.c) | `spappframework::ServiceManagerImpl::ServiceManagerImpl` | 构造 ServiceManagerImpl 对象。 | 已注释 | — |
 | [0x41fa2b6c](0x41fa2b6c.c) | `spappframework::ServiceManagerImpl::~ServiceManagerImpl` | 析构 ServiceManagerImpl 对象。 | 已注释 | — |
 | [0x41fa2b8c](0x41fa2b8c.c) | `spappframework::ServiceManagerImpl::~ServiceManagerImpl` | 析构 ServiceManagerImpl 对象。 | 已注释 | — |
@@ -990,8 +990,8 @@
 | [0x41fa4908](0x41fa4908.c) | `spappframework::ImplicitRule::getTarget` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
 | [0x41fa4918](0x41fa4918.c) | `spappframework::ImplicitRule::getValue` | ImplicitRule：读取 值。 | 已注释 | — |
 | [0x41fa491c](0x41fa491c.c) | `spappframework::ImplicitRule::getParam` | ImplicitRule：读取 Param。 | 已注释 | — |
-| [0x41fa4920](0x41fa4920.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QWidget,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa4928） |
-| [0x41fa492c](0x41fa492c.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QObject,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa4934） |
+| [0x41fa4920](0x41fa4920.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QWidget,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa4928） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x41fa492c](0x41fa492c.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QObject,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa4934） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x41fa4938](0x41fa4938.c) | `spappframework::UIManager::isRightDrive` | UIManager：判断是否为 RightDrive。 | 已注释 | — |
 | [0x41fa494c](0x41fa494c.c) | `spappframework::UIManagerIpml::getUIHerarchy` | UIManagerIpml：读取 UIHerarchy。 | 已注释 | — |
 | [0x41fa496c](0x41fa496c.c) | `spappframework::UIManagerIpml::getDesktopRect` | 功能未能确认。 | 待确认 | — |
@@ -1015,7 +1015,7 @@
 | [0x41fa4dd0](0x41fa4dd0.c) | `spappframework::UIManager::setRightDrive` | UIManager：设置 RightDrive。 | 已注释 | — |
 | [0x41fa4e14](0x41fa4e14.c) | `spappframework::UIManager::getMainAreaRect` | 功能未能确认；可见对 UIManagerIpml::self、UIManagerIpml::getMainAreaRect 的调用。 | 待确认 | — |
 | [0x41fa4e4e](0x41fa4e4e.c) | `spappframework::UIManager::getNotifyManagerObj` | UIManager：读取 NotifyManagerObj。 | 已注释 | — |
-| [0x41fa4e7a](0x41fa4e7a.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::Notify,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa4e82） |
+| [0x41fa4e7a](0x41fa4e7a.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::Notify,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa4e82） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 
 <a id="range-1000"></a>
 
@@ -1063,16 +1063,16 @@
 | [0x41fa57f4](0x41fa57f4.c) | `spappframework::NotifyManager::customEvent` | 功能未能确认；可见对 SysEvent::getPriData、NotifyManagerPrivate::notifyProcess 的调用。 | 待确认 | — |
 | [0x41fa583c](0x41fa583c.c) | `spappframework::Notify::~Notify` | 析构 Notify 对象。 | 已注释 | — |
 | [0x41fa5884](0x41fa5884.c) | `spappframework::Notify::~Notify` | 析构 Notify 对象。 | 已注释 | — |
-| [0x41fa5898](0x41fa5898.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::AnimationPrivate,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa58a0） |
-| [0x41fa58a4](0x41fa58a4.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<AnimationAction,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa58ac） |
+| [0x41fa5898](0x41fa5898.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::AnimationPrivate,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa58a0） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x41fa58a4](0x41fa58a4.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<AnimationAction,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa58ac） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x41fa58b0](0x41fa58b0.c) | `FUN_41fa58b0` | 功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::setQObjectShared、SUB41 的调用。 | 待确认 | — |
 | [0x41fa58e8](0x41fa58e8.c) | `spappframework::Animation::setDispRect` | Animation：设置 DispRect。 | 已注释 | — |
 | [0x41fa5908](0x41fa5908.c) | `spappframework::AnimationPrivate::AnimationPrivate` | 构造 AnimationPrivate 对象。 | 已注释 | — |
-| [0x41fa594c](0x41fa594c.c) | `spappframework::AnimationPrivate::start` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa596a） |
+| [0x41fa594c](0x41fa594c.c) | `spappframework::AnimationPrivate::start` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa596a） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41fa596e](0x41fa596e.c) | `spappframework::Animation::start` | 功能未能确认；可见对 AnimationPrivate::start 的调用。 | 待确认 | — |
-| [0x41fa5974](0x41fa5974.c) | `spappframework::AnimationPrivate::stop` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa597c） |
-| [0x41fa5980](0x41fa5980.c) | `spappframework::Animation::stop` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x41f9612c 尾跳到 spappframework::AnimationPrivate::stop()，本件目标 0x41fa5974。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x41fa5986](0x41fa5986.c) | `spappframework::AnimationPrivate::isRunning` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa598e） |
+| [0x41fa5974](0x41fa5974.c) | `spappframework::AnimationPrivate::stop` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa597c） .text Thumb，入口 ldr r0, \[r0, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x41fa5980](0x41fa5980.c) | `spappframework::Animation::stop` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x41f9612c 尾跳到 spappframework::AnimationPrivate::stop()，本件目标 0x41fa5974。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x41fa5986](0x41fa5986.c) | `spappframework::AnimationPrivate::isRunning` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa598e） .text Thumb，入口 ldr r0, \[r0, #0x20\]。核对间接跳转目标及返回寄存器 |
 | [0x41fa5992](0x41fa5992.c) | `spappframework::Animation::isRunning` | 将调用转交给 AnimationPrivate::isRunning。 | 已注释 | — |
 | [0x41fa5998](0x41fa5998.c) | `spappframework::AnimationPrivate::getAniAction` | AnimationPrivate：读取 AniAction。 | 已注释 | — |
 | [0x41fa59e2](0x41fa59e2.c) | `FUN_41fa59e2` | 功能未能确认；可见调用方 spappframework::AnimationPrivate::setAnimationInfo。 | 待确认 | — |

@@ -6,7 +6,7 @@
 
 正文 669 · 未确认 480 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 0 · 剩余疑点 5
 
-建议从 0x1472c → 0x146a8 → 0x186c8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x186c8 → 0x225ac → 0x22bf0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -123,7 +123,7 @@
 | [0x146a8](0x146a8.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x146cc](0x146cc.c) | `FUN_000146cc` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x146f8](0x146f8.c) | `FUN_000146f8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1472c](0x1472c.c) | `_FINI_0` | ELF 退出清理，0x57c40 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x14674 调用 \_\_cxa\_finalize，再调用 0x146cc 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x1472c](0x1472c.c) | `_FINI_0` | ELF 退出清理，0x57c40 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x14674 调用 \_\_cxa\_finalize，再调用 0x146cc 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1476c](0x1476c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x14770](0x14770.c) | `FUN_00014770` | 功能未能确认；根据 param\_1 分派处理分支。 | 待确认 | — |
 | [0x148bc](0x148bc.c) | `FUN_000148bc` | 功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。 | 待确认 | — |
@@ -263,7 +263,7 @@
 | [0x1b494](0x1b494.c) | `__sanitizer_acquire_crash_state` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
 | [0x1b4bc](0x1b4bc.c) | `__sanitizer_install_malloc_and_free_hooks` | 功能未能确认；可见返回表达式 iVar1 + 1。 | 待确认 | — |
 | [0x1b544](0x1b544.c) | `FUN_0001b544` | 功能未能确认；检查函数指针 DAT\_000c2a88 是否为空。 | 待确认 | — |
-| [0x1b86c](0x1b86c.c) | `__sanitizer_sandbox_on_notify` | 功能未能确认；检查函数指针 DAT\_000c2a8c 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001b87e） |
+| [0x1b86c](0x1b86c.c) | `__sanitizer_sandbox_on_notify` | 功能未能确认；检查函数指针 DAT\_000c2a8c 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001b87e） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1b888](0x1b888.c) | `FUN_0001b888` | 功能未能确认；可见调用方 \_\_sanitizer\_dump\_coverage。 | 待确认 | — |
 | [0x1b95c](0x1b95c.c) | `FUN_0001b95c` | 功能未能确认；可见将 param\_1 写入 DAT\_000c2a90 的操作。 | 待确认 | — |
 | [0x1b990](0x1b990.c) | `__sanitizer_cov_trace_pc_guard` | 功能未能确认；检查条件 \*param\_1 == 0。 | 待确认 | — |
@@ -322,7 +322,7 @@
 | [0x1f45c](0x1f45c.c) | `FUN_0001f45c` | 功能未能确认；函数体调用了 FUN\_00023d34、FUN\_0002a4d0。 | 待确认 | — |
 | [0x1f470](0x1f470.c) | `FUN_0001f470` | 功能未能确认；检查条件 param\_2 != 10。 | 待确认 | — |
 | [0x1f4a4](0x1f4a4.c) | `FUN_0001f4a4` | 功能未能确认；函数体调用了 FUN\_0001f470。 | 待确认 | — |
-| [0x1f4c8](0x1f4c8.c) | `FUN_0001f4c8` | 功能未能确认；函数体调用了 FUN\_0001f9a0、FUN\_0002a528。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f50a） |
+| [0x1f4c8](0x1f4c8.c) | `FUN_0001f4c8` | 功能未能确认；函数体调用了 FUN\_0001f9a0、FUN\_0002a528。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f50a） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x1f554](0x1f554.c) | `FUN_0001f554` | 功能未能确认；可见将 0 写入 puVar2 偏移 2 处的操作。 | 待确认 | — |
 | [0x1f65c](0x1f65c.c) | `FUN_0001f65c` | 功能未能确认；可见将 1 写入 DAT\_000c2abc 的操作。 | 待确认 | — |
 | [0x1f724](0x1f724.c) | `FUN_0001f724` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 8 处的操作。 | 待确认 | — |
@@ -562,7 +562,7 @@
 | [0x2a4d0](0x2a4d0.c) | `FUN_0002a4d0` | 功能未能确认；检查函数指针 DAT\_004c3124 是否为空。 | 待确认 | — |
 | [0x2a528](0x2a528.c) | `FUN_0002a528` | 功能未能确认；检查函数指针 DAT\_004c3128 是否为空。 | 待确认 | — |
 | [0x2a5a0](0x2a5a0.c) | `__sanitizer_set_death_callback` | 将 param\_1 写入 DAT\_004c3124。 | 已注释 | — |
-| [0x2a6e4](0x2a6e4.c) | `FUN_0002a6e4` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002a718） |
+| [0x2a6e4](0x2a6e4.c) | `FUN_0002a6e4` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002a718） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2a9c4](0x2a9c4.c) | `FUN_0002a9c4` | 功能未能确认；可见将 param\_3 写入 piVar1 偏移 0x1a 处的操作。 | 待确认 | — |
 | [0x2ab98](0x2ab98.c) | `FUN_0002ab98` | 功能未能确认；函数体调用了 FUN\_00020828、FUN\_00020898。 | 待确认 | — |
 | [0x2abe8](0x2abe8.c) | `FUN_0002abe8` | 功能未能确认；函数体调用了 FUN\_000208ec。 | 待确认 | — |
@@ -593,7 +593,7 @@
 | [0x2d124](0x2d124.c) | `FUN_0002d124` | 功能未能确认；可见对 DataMemoryBarrier、\_\_asan\_internal\_memset 的调用。 | 待确认 | — |
 | [0x2de40](0x2de40.c) | `__asan_backtrace_dwarf_add` | 功能未能确认；可见对 \_\_asan\_internal\_memset、VectorShiftRight 的调用。 | 待确认 | — |
 | [0x2e440](0x2e440.c) | `FUN_0002e440` | 功能未能确认；可见对 DataMemoryBarrier、getpid 的调用。 | 待确认 | — |
-| [0x2e56c](0x2e56c.c) | `__asan_backtrace_pcinfo` | 功能未能确认；通过 param\_1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e59a） |
+| [0x2e56c](0x2e56c.c) | `__asan_backtrace_pcinfo` | 功能未能确认；通过 param\_1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e59a） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2e5a4](0x2e5a4.c) | `__asan_backtrace_syminfo` | 功能未能确认；通过 param\_1 + 0x14 处的函数指针间接调用。 | 待确认 | — |
 | [0x2e5dc](0x2e5dc.c) | `__asan_backtrace_open` | 功能未能确认；可见对 open、\_\_errno\_location 的调用。 | 待确认 | — |
 | [0x2e640](0x2e640.c) | `__asan_backtrace_close` | 功能未能确认；可见对 close、\_\_errno\_location 的调用。 | 待确认 | — |
@@ -676,7 +676,7 @@
 | [0x38070](0x38070.c) | `__asan_backtrace_uncompress_zdebug` | 功能未能确认；可见对 \_\_asan\_backtrace\_alloc、\_\_asan\_internal\_memcmp 的调用。 | 待确认 | — |
 | [0x380f8](0x380f8.c) | `__asan_backtrace_initialize` | 功能未能确认；可见对 dl\_iterate\_phdr、DataMemoryBarrier 的调用。 | 待确认 | — |
 | [0x3820c](0x3820c.c) | `__asan_backtrace_get_view` | 功能未能确认；可见对 getpagesize、\_\_aeabi\_uidivmod 的调用。 | 待确认 | — |
-| [0x382ac](0x382ac.c) | `__asan_backtrace_release_view` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000382d4） |
+| [0x382ac](0x382ac.c) | `__asan_backtrace_release_view` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000382d4） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x382dc](0x382dc.c) | `FUN_000382dc` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 0x24 处的操作。 | 待确认 | — |
 | [0x38328](0x38328.c) | `__asan_backtrace_free` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
 | [0x3839c](0x3839c.c) | `__asan_backtrace_alloc` | 功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。 | 待确认 | — |

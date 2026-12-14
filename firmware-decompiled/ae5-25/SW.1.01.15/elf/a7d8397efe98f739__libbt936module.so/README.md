@@ -16,16 +16,18 @@
 
 蓝牙服务。以下功能依据静态注释推断。
 
-- [0x16718](functions/0x16718.c) ELF 退出清理，0x3238c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16640 调用 \_\_cxa\_finalize，再调用 0x166b8 并将该字节置 1。
-- [0x16694](functions/0x16694.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x1675c](functions/0x1675c.c) Module：读取 ModuleObj。
+- [0x16760](functions/0x16760.c) 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。
+- [0x1678c](functions/0x1678c.c) 构造 QString 对象。
 
 ## 调用线索
 
-[0x16718](functions/0x16718.c) → [0x166b8](functions/0x166b8.c) · [0x15e30](functions/0x15e30.c) → [0x16694](functions/0x16694.c) · [0x16a78](functions/0x16a78.c) → [0x16a52](functions/0x16a52.c) · [0x16ac2](functions/0x16ac2.c) → [0x16a52](functions/0x16a52.c) · [0x16ad2](functions/0x16ad2.c) → [0x16a52](functions/0x16a52.c)
+[0x15e30](functions/0x15e30.c) → [0x16694](functions/0x16694.c) · [0x16718](functions/0x16718.c) → [0x166b8](functions/0x166b8.c) · [0x16a78](functions/0x16a78.c) → [0x16a52](functions/0x16a52.c) · [0x16ac2](functions/0x16ac2.c) → [0x16a52](functions/0x16a52.c) · [0x16ad2](functions/0x16ad2.c) → [0x16a52](functions/0x16a52.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `a7d8397efe98f739` 和地址查找待复核项。

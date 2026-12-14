@@ -9,7 +9,7 @@
     "external": 150,
     "entries": 1513,
     "functions": 1363,
-    "unconfirmed": 234,
+    "unconfirmed": 233,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -7042,7 +7042,9 @@
       "sha256": "ce6217a07996f7cdba307b57ace4fbe9410ac98048b9831650ca1176223119c9",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0002b0da）"
+      "flow_review": "跳转目标未完全恢复（0x0002b0da）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x2b0de",
@@ -7064,7 +7066,9 @@
       "sha256": "460ddc7af6c82b6c1881be438bc828f07143e319e1430cf84c4e8e76299e4f64",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0002b0ea）"
+      "flow_review": "跳转目标未完全恢复（0x0002b0ea）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x2b0ee",
@@ -7086,7 +7090,9 @@
       "sha256": "338ee7e3b1550e1396149c664d0a862989df4ede10957b786da523c2494be28c",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0002b0fa）"
+      "flow_review": "跳转目标未完全恢复（0x0002b0fa）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x2b0fe",
@@ -7108,7 +7114,9 @@
       "sha256": "b2e7993f719e1fa18be6559b5d1c75bc8909c5adac1ae59e076ddfa0a23119e6",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0002b10a）"
+      "flow_review": "跳转目标未完全恢复（0x0002b10a）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x2b10e",
@@ -7379,7 +7387,9 @@
       "sha256": "0c4b732508ae468a59750838531d2a5a102a02431f21bcce8b19e8ab41c86308",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0002b28c）"
+      "flow_review": "跳转目标未完全恢复（0x0002b28c）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x2b290",
@@ -7391,7 +7401,9 @@
       "sha256": "aa6ea327ec6d0dc9d9a797c8ed682a23af18d940d8f676c8a079a03119983157",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0002b298）"
+      "flow_review": "跳转目标未完全恢复（0x0002b298）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x2b29c",
@@ -7403,7 +7415,9 @@
       "sha256": "45fad00ea4990ef5c9276ffcb5e1b368a524dadf635afb8e6d8140ee1ba18623",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0002b2a4）"
+      "flow_review": "跳转目标未完全恢复（0x0002b2a4）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x2b2a8",
@@ -7415,7 +7429,9 @@
       "sha256": "6213ded19181d7476bdc4a8759b25b07436e7c8a1310ab46903e83efbf491ac5",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0002b2b0）"
+      "flow_review": "跳转目标未完全恢复（0x0002b2b0）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x2b2b4",
@@ -7427,7 +7443,9 @@
       "sha256": "8f6ff5aedcbb5d86d1bf464bc808496721a6a6c9372cc543f5c7946cdfd920e8",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0002b2bc）"
+      "flow_review": "跳转目标未完全恢复（0x0002b2bc）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x2b2c0",
@@ -10733,7 +10751,9 @@
       "sha256": "d8e909c6a927ababddd9434c37204a49dfbb10278f1e744c621d4e5fb6ef9051",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00035454）"
+      "flow_review": "跳转目标未完全恢复（0x00035454）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x6c]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x35470",
@@ -11050,7 +11070,9 @@
       "sha256": "f20d6a143c666800d1ff8348360b7fee162da3f0d3cbd26f3c5293734c5d4c13",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000368ac）"
+      "flow_review": "跳转目标未完全恢复（0x000368ac）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x368b0",
@@ -11062,7 +11084,9 @@
       "sha256": "8134d0be273376a266243a0c86c29a076d8b1931deb1f9dd3baca0646512b30c",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000368b8）"
+      "flow_review": "跳转目标未完全恢复（0x000368b8）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x368bc",
@@ -11074,7 +11098,9 @@
       "sha256": "1e7f9d1652775082a5c9e45344fd2c5549ed34d5102c6aa9d89e6c4f0b6f8e14",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000368c4）"
+      "flow_review": "跳转目标未完全恢复（0x000368c4）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x368c8",
@@ -11086,7 +11112,9 @@
       "sha256": "fdcf5abc414a7c147c7e60d4b452ebf2b62be8190ecc7514e9c350fc9759017e",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000368d0）"
+      "flow_review": "跳转目标未完全恢复（0x000368d0）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x368d4",
@@ -11098,7 +11126,9 @@
       "sha256": "82a902a9fe505ca85cddae12bf6c561793ff42a147bd1e5114d25b8b11b208b2",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000368dc）"
+      "flow_review": "跳转目标未完全恢复（0x000368dc）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x368e0",
@@ -11110,7 +11140,9 @@
       "sha256": "e32bcae15866df1b7d7dade07e4596f3352105ef8a5b98b12f6a9f530a884f35",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000368e8）"
+      "flow_review": "跳转目标未完全恢复（0x000368e8）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x368ec",
@@ -11343,7 +11375,9 @@
       "sha256": "a668f481b7e8cf31a03546084bf27dc013e64da253b4596f47cfa882689cc6e1",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00036b3a）"
+      "flow_review": "跳转目标未完全恢复（0x00036b3a）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x36b48",
@@ -11458,7 +11492,9 @@
       "sha256": "ea398a4ed7233fc3ebb48d4cc20c4247b02989ce747463d928215985b8648cd8",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00036c10）"
+      "flow_review": "跳转目标未完全恢复（0x00036c10）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x10]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x36c1c",
@@ -12350,9 +12386,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_StartDiscovery",
       "relative_path": "functions/0x3ae5c.c",
-      "sha256": "aaedfe8be2089ad298dc56e78039ee3bc28e63176475db6cfa3c5f17cf74bab5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7da45025516a3687160225926468e812af42228e59abaf39c83fbe197b1ce100",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3aecc 加载槽位，0x3aece 间接调用，0x3aed2 检查 r0"
     },
     {
       "address": "0x3af74",

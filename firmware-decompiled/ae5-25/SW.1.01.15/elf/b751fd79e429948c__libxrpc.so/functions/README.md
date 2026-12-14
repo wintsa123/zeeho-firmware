@@ -6,7 +6,7 @@
 
 正文 156 · 未确认 30 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0x131c4 → 0x13140 → 0x13208 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x13208 → 0x132ac → 0x132c0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -88,7 +88,7 @@
 | [0x13140](0x13140.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x13164](0x13164.c) | `FUN_00013164` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x13190](0x13190.c) | `FUN_00013190` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x131c4](0x131c4.c) | `_FINI_0` | ELF 退出清理，0x28168 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x13134 调用 \_\_cxa\_finalize，再调用 0x13164 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x131c4](0x131c4.c) | `_FINI_0` | ELF 退出清理，0x28168 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x13134 调用 \_\_cxa\_finalize，再调用 0x13164 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x13204](0x13204.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x13208](0x13208.c) | `ASyncTransformor::~ASyncTransformor` | 析构 ASyncTransformor 对象。 | 已注释 | — |
 | [0x132ac](0x132ac.c) | `ASyncTransformor::~ASyncTransformor` | 析构 ASyncTransformor 对象。 | 已注释 | — |
@@ -97,7 +97,7 @@
 | [0x13498](0x13498.c) | `ASyncTransformor::dequeue` | 功能未能确认；可见对 XOSAL::Mutex::lock、std::\_\_detail::\_List\_node\_base::\_M\_unhook 的调用。 | 待确认 | — |
 | [0x134f0](0x134f0.c) | `ASyncTransformor::threadLoop` | 功能未能确认；可见对 XOSAL::Semaphore::wait、XOSAL::Thread::exitPending 的调用。 | 待确认 | — |
 | [0x13540](0x13540.c) | `Callee::~Callee` | 析构 Callee 对象。 | 已注释 | — |
-| [0x13544](0x13544.c) | `Callee::transform` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00013550） |
+| [0x13544](0x13544.c) | `Callee::transform` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00013550） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x13554](0x13554.c) | `Callee::transform` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x135a0](0x135a0.c) | `Callee::~Callee` | 析构 Callee 对象。 | 已注释 | — |
 | [0x135b0](0x135b0.c) | `Callee::transform` | 功能未能确认；可见对 LogPrint、exit 的调用。 | 待确认 | — |
@@ -151,7 +151,7 @@
 | [0x14e04](0x14e04.c) | `XOSAL::RemoteCall::callFuncId` | 功能未能确认；可见对 rcalloc、call 的调用。 | 待确认 | — |
 | [0x14e98](0x14e98.c) | `XOSAL::RemoteCall::allocParameter` | 功能未能确认；可见对 XOSAL::Mutex::lock、Parameter::Parameter 的调用。 | 待确认 | — |
 | [0x14f1c](0x14f1c.c) | `XOSAL::RemoteCall::trigger` | 功能未能确认；可见对 LogPrint、Parameter::data 的调用。 | 待确认 | — |
-| [0x1511c](0x1511c.c) | `XOSAL::RemoteCall::freeParameter` | 功能未能确认；可见对 Parameter::memory、XOSAL::Mutex::unlock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015146） |
+| [0x1511c](0x1511c.c) | `XOSAL::RemoteCall::freeParameter` | 功能未能确认；可见对 Parameter::memory、XOSAL::Mutex::unlock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015146） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x15170](0x15170.c) | `TransCaller::TransCaller` | 构造 TransCaller 对象。 | 已注释 | — |
 | [0x15298](0x15298.c) | `TransCaller::run` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x152a0](0x152a0.c) | `TransCaller::stall` | 功能未能确认；可见函数指针操作。 | 待确认 | — |

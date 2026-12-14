@@ -15856,7 +15856,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "指令边界重叠（0x000a5c0c）"
+      "flow_review": "指令边界重叠（0x000a5c0c）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x104]。从分支源核对重叠指令"
     },
     {
       "address": "0xa5c54",
@@ -16117,7 +16119,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000a8796）"
+      "flow_review": "跳转目标未完全恢复（0x000a8796）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0xa87a0",
@@ -16329,7 +16333,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000ab1ac）"
+      "flow_review": "跳转目标未完全恢复（0x000ab1ac）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0xab1b4",

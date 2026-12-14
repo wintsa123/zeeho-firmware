@@ -520,7 +520,9 @@
       "sha256": "e82af73d860cd5baa81fe0dbdda6eca424c48e1b4988a7956967455c6e05f6e7",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00011dfa）"
+      "flow_review": "跳转目标未完全恢复（0x00011dfa）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x6c]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x11e14",

@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、Node。以下功能依据静态注释推断。
+共享库 · Node。以下功能依据静态注释推断。
 
-- [0x15da4](functions/0x15da4.c) ELF 退出清理，0x29260 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x15cec 调用 \_\_cxa\_finalize，再调用 0x15d44 并将该字节置 1。
-- [0x15d20](functions/0x15d20.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x15de8](functions/0x15de8.c) 构造 Node 对象。
+- [0x15e08](functions/0x15e08.c) 构造 Node 对象。
+- [0x15e28](functions/0x15e28.c) 构造 Node 对象。
 
 ## 调用线索
 
-[0x15da4](functions/0x15da4.c) → [0x15d44](functions/0x15d44.c) · [0x15690](functions/0x15690.c) → [0x15d20](functions/0x15d20.c) · [0x16218](functions/0x16218.c) → [0x16040](functions/0x16040.c) · [0x16238](functions/0x16238.c) → [0x16040](functions/0x16040.c) · [0x163ec](functions/0x163ec.c) → [0x162c4](functions/0x162c4.c)
+[0x15690](functions/0x15690.c) → [0x15d20](functions/0x15d20.c) · [0x15da4](functions/0x15da4.c) → [0x15d44](functions/0x15d44.c) · [0x16218](functions/0x16218.c) → [0x16040](functions/0x16040.c) · [0x16238](functions/0x16238.c) → [0x16040](functions/0x16040.c) · [0x163ec](functions/0x163ec.c) → [0x162c4](functions/0x162c4.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `26efb4a3cdbdbe25` 和地址查找待复核项。

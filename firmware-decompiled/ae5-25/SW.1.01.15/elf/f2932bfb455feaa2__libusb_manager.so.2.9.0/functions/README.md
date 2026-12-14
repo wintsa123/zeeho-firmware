@@ -6,7 +6,7 @@
 
 正文 258 · 未确认 19 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 32 · 已解释 0 · 剩余疑点 32
 
-建议从 0x16938 → 0x168b4 → 0x16984 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x16984 → 0x16996 → 0x1699e 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -80,71 +80,71 @@
 | [0x168b4](0x168b4.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x168d8](0x168d8.c) | `FUN_000168d8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x16904](0x16904.c) | `FUN_00016904` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x16938](0x16938.c) | `_FINI_0` | ELF 退出清理，0x2a150 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16898 调用 \_\_cxa\_finalize，再调用 0x168d8 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x16938](0x16938.c) | `_FINI_0` | ELF 退出清理，0x2a150 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16898 调用 \_\_cxa\_finalize，再调用 0x168d8 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x16978](0x16978.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1697c](0x1697c.c) | `sp_usb::SPUsbManagerImpl::startup` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016982） |
+| [0x1697c](0x1697c.c) | `sp_usb::SPUsbManagerImpl::startup` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016982） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16984](0x16984.c) | `sp_usb::SPUsbManagerImpl::startup` | 将调用转交给 startup。 | 已注释 | — |
-| [0x16996](0x16996.c) | `sp_usb::SPUsbManagerImpl::shutdown` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001699c） |
+| [0x16996](0x16996.c) | `sp_usb::SPUsbManagerImpl::shutdown` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001699c） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x1699e](0x1699e.c) | `sp_usb::SPUsbManagerImpl::shutdown` | 将调用转交给 shutdown。 | 已注释 | — |
-| [0x169b0](0x169b0.c) | `sp_usb::SPUsbManagerImpl::configUsbEnumerateScheme` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000169b6） |
+| [0x169b0](0x169b0.c) | `sp_usb::SPUsbManagerImpl::configUsbEnumerateScheme` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000169b6） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x169b8](0x169b8.c) | `sp_usb::SPUsbManagerImpl::configUsbEnumerateScheme` | 将调用转交给 configUsbEnumerateScheme。 | 已注释 | — |
-| [0x169ca](0x169ca.c) | `sp_usb::SPUsbManagerImpl::configHostEnumFeature` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000169d0） |
+| [0x169ca](0x169ca.c) | `sp_usb::SPUsbManagerImpl::configHostEnumFeature` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000169d0） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x169d2](0x169d2.c) | `sp_usb::SPUsbManagerImpl::configHostEnumFeature` | 将调用转交给 configHostEnumFeature。 | 已注释 | — |
-| [0x169e4](0x169e4.c) | `sp_usb::SPUsbManagerImpl::checkAoaModeSupport` | SPUsbManagerImpl：检查 AoaModeSupport。 | 已注释 | unresolved 跳转目标未完全恢复（0x000169ea） |
+| [0x169e4](0x169e4.c) | `sp_usb::SPUsbManagerImpl::checkAoaModeSupport` | SPUsbManagerImpl：检查 AoaModeSupport。 | 已注释 | unresolved 跳转目标未完全恢复（0x000169ea） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x169ec](0x169ec.c) | `sp_usb::SPUsbManagerImpl::checkAoaModeSupport` | SPUsbManagerImpl：检查 AoaModeSupport。 | 已注释 | — |
-| [0x169fe](0x169fe.c) | `sp_usb::SPUsbManagerImpl::configAoaFeature` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016a04） |
+| [0x169fe](0x169fe.c) | `sp_usb::SPUsbManagerImpl::configAoaFeature` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016a04） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16a06](0x16a06.c) | `sp_usb::SPUsbManagerImpl::configAoaFeature` | 将调用转交给 configAoaFeature。 | 已注释 | — |
-| [0x16a18](0x16a18.c) | `sp_usb::SPUsbManagerImpl::configAoaTimeoutAction` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016a1e） |
+| [0x16a18](0x16a18.c) | `sp_usb::SPUsbManagerImpl::configAoaTimeoutAction` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016a1e） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16a20](0x16a20.c) | `sp_usb::SPUsbManagerImpl::configAoaTimeoutAction` | 将调用转交给 configAoaTimeoutAction。 | 已注释 | — |
-| [0x16a32](0x16a32.c) | `sp_usb::SPUsbManagerImpl::configAoaEnable` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016a38） |
+| [0x16a32](0x16a32.c) | `sp_usb::SPUsbManagerImpl::configAoaEnable` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016a38） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16a3a](0x16a3a.c) | `sp_usb::SPUsbManagerImpl::configAoaEnable` | 将调用转交给 configAoaEnable。 | 已注释 | — |
-| [0x16a4c](0x16a4c.c) | `sp_usb::SPUsbManagerImpl::aoaModeSwitchFilter` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016a52） |
+| [0x16a4c](0x16a4c.c) | `sp_usb::SPUsbManagerImpl::aoaModeSwitchFilter` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016a52） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16a54](0x16a54.c) | `sp_usb::SPUsbManagerImpl::aoaModeSwitchFilter` | 将调用转交给 aoaModeSwitchFilter。 | 已注释 | — |
-| [0x16a66](0x16a66.c) | `sp_usb::SPUsbManagerImpl::configAppleFunction` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016a6c） |
+| [0x16a66](0x16a66.c) | `sp_usb::SPUsbManagerImpl::configAppleFunction` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016a6c） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16a6e](0x16a6e.c) | `sp_usb::SPUsbManagerImpl::configAppleFunction` | 将调用转交给 configAppleFunction。 | 已注释 | — |
-| [0x16a80](0x16a80.c) | `sp_usb::SPUsbManagerImpl::configUsbFunction` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016a86） |
+| [0x16a80](0x16a80.c) | `sp_usb::SPUsbManagerImpl::configUsbFunction` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016a86） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16a88](0x16a88.c) | `sp_usb::SPUsbManagerImpl::configUsbFunction` | 将调用转交给 configUsbFunction。 | 已注释 | — |
-| [0x16a9a](0x16a9a.c) | `sp_usb::SPUsbManagerImpl::configAppleIapNodeName` | 通过表中偏移 0x34 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016aa0） |
+| [0x16a9a](0x16a9a.c) | `sp_usb::SPUsbManagerImpl::configAppleIapNodeName` | 通过表中偏移 0x34 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016aa0） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16aa2](0x16aa2.c) | `sp_usb::SPUsbManagerImpl::configAppleIapNodeName` | 将调用转交给 configAppleIapNodeName。 | 已注释 | — |
-| [0x16ab4](0x16ab4.c) | `sp_usb::SPUsbManagerImpl::configAppleEanNodeName` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016aba） |
+| [0x16ab4](0x16ab4.c) | `sp_usb::SPUsbManagerImpl::configAppleEanNodeName` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016aba） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16abc](0x16abc.c) | `sp_usb::SPUsbManagerImpl::configAppleEanNodeName` | 将调用转交给 configAppleEanNodeName。 | 已注释 | — |
-| [0x16ace](0x16ace.c) | `sp_usb::SPUsbManagerImpl::configAppleEanStringName` | 通过表中偏移 0x48 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016ad4） |
+| [0x16ace](0x16ace.c) | `sp_usb::SPUsbManagerImpl::configAppleEanStringName` | 通过表中偏移 0x48 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016ad4） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16ad6](0x16ad6.c) | `sp_usb::SPUsbManagerImpl::configAppleEanStringName` | 将调用转交给 configAppleEanStringName。 | 已注释 | — |
-| [0x16ae8](0x16ae8.c) | `sp_usb::SPUsbManagerImpl::setAutoAppleRoleSwitch` | SPUsbManagerImpl：设置 AutoAppleRoleSwitch。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016aee） |
+| [0x16ae8](0x16ae8.c) | `sp_usb::SPUsbManagerImpl::setAutoAppleRoleSwitch` | SPUsbManagerImpl：设置 AutoAppleRoleSwitch。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016aee） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16af0](0x16af0.c) | `sp_usb::SPUsbManagerImpl::setAutoAppleRoleSwitch` | SPUsbManagerImpl：设置 AutoAppleRoleSwitch。 | 已注释 | — |
-| [0x16b02](0x16b02.c) | `sp_usb::SPUsbManagerImpl::appleRoleSwitch` | 通过表中偏移 0x40 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016b08） |
+| [0x16b02](0x16b02.c) | `sp_usb::SPUsbManagerImpl::appleRoleSwitch` | 通过表中偏移 0x40 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016b08） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16b0a](0x16b0a.c) | `sp_usb::SPUsbManagerImpl::appleRoleSwitch` | 将调用转交给 appleRoleSwitch。 | 已注释 | — |
-| [0x16b1c](0x16b1c.c) | `sp_usb::SPUsbManagerImpl::isAppleCarplaySupport` | 通过表中偏移 0x44 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016b22） |
+| [0x16b1c](0x16b1c.c) | `sp_usb::SPUsbManagerImpl::isAppleCarplaySupport` | 通过表中偏移 0x44 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016b22） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16b24](0x16b24.c) | `sp_usb::SPUsbManagerImpl::isAppleCarplaySupport` | 将调用转交给 isAppleCarplaySupport。 | 已注释 | — |
-| [0x16b36](0x16b36.c) | `sp_usb::SPUsbManagerImpl::requestHiCarNcmSwitch` | 通过表中偏移 0x4c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016b44） |
+| [0x16b36](0x16b36.c) | `sp_usb::SPUsbManagerImpl::requestHiCarNcmSwitch` | 通过表中偏移 0x4c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016b44） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16b46](0x16b46.c) | `sp_usb::SPUsbManagerImpl::requestHiCarNcmSwitch` | 功能未能确认；可见对 requestHiCarNcmSwitch 的调用。 | 待确认 | — |
 | [0x16b58](0x16b58.c) | `sp_usb::SPUsbManagerImpl::getUsbSerialNumber[abi:cxx11]` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x16b68](0x16b68.c) | `sp_usb::SPUsbManagerImpl::getUsbSerialNumber[abi:cxx11]` | 将调用转交给 getUsbSerialNumber\_abi\_cxx11\_。 | 已注释 | — |
-| [0x16b7a](0x16b7a.c) | `sp_usb::SPUsbManagerImpl::reset` | 通过表中偏移 0x58 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016b80） |
+| [0x16b7a](0x16b7a.c) | `sp_usb::SPUsbManagerImpl::reset` | 通过表中偏移 0x58 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016b80） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16b82](0x16b82.c) | `sp_usb::SPUsbManagerImpl::reset` | 将调用转交给 reset。 | 已注释 | — |
-| [0x16b94](0x16b94.c) | `sp_usb::SPUsbManagerImpl::power` | 通过表中偏移 0x54 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016b9a） |
+| [0x16b94](0x16b94.c) | `sp_usb::SPUsbManagerImpl::power` | 通过表中偏移 0x54 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016b9a） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16b9c](0x16b9c.c) | `sp_usb::SPUsbManagerImpl::power` | 将调用转交给 power。 | 已注释 | — |
-| [0x16bae](0x16bae.c) | `sp_usb::SPUsbManagerImpl::getUsbDeviceCount` | 通过表中偏移 0x5c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016bb4） |
+| [0x16bae](0x16bae.c) | `sp_usb::SPUsbManagerImpl::getUsbDeviceCount` | 通过表中偏移 0x5c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016bb4） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16bb6](0x16bb6.c) | `sp_usb::SPUsbManagerImpl::getUsbDeviceCount` | 将调用转交给 getUsbDeviceCount。 | 已注释 | — |
-| [0x16bc8](0x16bc8.c) | `sp_usb::SPUsbManagerImpl::setUsbTestMode` | SPUsbManagerImpl：设置 UsbTestMode。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016bce） |
+| [0x16bc8](0x16bc8.c) | `sp_usb::SPUsbManagerImpl::setUsbTestMode` | SPUsbManagerImpl：设置 UsbTestMode。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016bce） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16bd0](0x16bd0.c) | `sp_usb::SPUsbManagerImpl::setUsbTestMode` | SPUsbManagerImpl：设置 UsbTestMode。 | 已注释 | — |
-| [0x16be2](0x16be2.c) | `sp_usb::SPUsbManagerImpl::setUsbBcMode` | SPUsbManagerImpl：设置 UsbBcMode。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016be8） |
+| [0x16be2](0x16be2.c) | `sp_usb::SPUsbManagerImpl::setUsbBcMode` | SPUsbManagerImpl：设置 UsbBcMode。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016be8） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16bea](0x16bea.c) | `sp_usb::SPUsbManagerImpl::setUsbBcMode` | SPUsbManagerImpl：设置 UsbBcMode。 | 已注释 | — |
-| [0x16bfc](0x16bfc.c) | `sp_usb::SPUsbManagerImpl::getUsbBcMode` | 通过表中偏移 0x78 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016c02） |
+| [0x16bfc](0x16bfc.c) | `sp_usb::SPUsbManagerImpl::getUsbBcMode` | 通过表中偏移 0x78 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016c02） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16c04](0x16c04.c) | `sp_usb::SPUsbManagerImpl::getUsbBcMode` | 将调用转交给 getUsbBcMode。 | 已注释 | — |
-| [0x16c16](0x16c16.c) | `sp_usb::SPUsbManagerImpl::setMaxHubTier` | SPUsbManagerImpl：设置 MaxHubTier。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016c1c） |
+| [0x16c16](0x16c16.c) | `sp_usb::SPUsbManagerImpl::setMaxHubTier` | SPUsbManagerImpl：设置 MaxHubTier。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016c1c） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16c1e](0x16c1e.c) | `sp_usb::SPUsbManagerImpl::setMaxHubTier` | SPUsbManagerImpl：设置 MaxHubTier。 | 已注释 | — |
-| [0x16c30](0x16c30.c) | `sp_usb::SPUsbManagerImpl::addSupportClass` | SPUsbManagerImpl：添加 SupportClass。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016c38） |
+| [0x16c30](0x16c30.c) | `sp_usb::SPUsbManagerImpl::addSupportClass` | SPUsbManagerImpl：添加 SupportClass。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016c38） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16c3a](0x16c3a.c) | `sp_usb::SPUsbManagerImpl::addSupportClass` | SPUsbManagerImpl：添加 SupportClass。 | 已注释 | — |
-| [0x16c4c](0x16c4c.c) | `sp_usb::SPUsbManagerImpl::removeSupportClass` | SPUsbManagerImpl：移除 SupportClass。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016c54） |
+| [0x16c4c](0x16c4c.c) | `sp_usb::SPUsbManagerImpl::removeSupportClass` | SPUsbManagerImpl：移除 SupportClass。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016c54） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16c56](0x16c56.c) | `sp_usb::SPUsbManagerImpl::removeSupportClass` | SPUsbManagerImpl：移除 SupportClass。 | 已注释 | — |
-| [0x16c68](0x16c68.c) | `sp_usb::SPUsbManagerImpl::setUsbCertification` | SPUsbManagerImpl：设置 UsbCertification。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016c70） |
+| [0x16c68](0x16c68.c) | `sp_usb::SPUsbManagerImpl::setUsbCertification` | SPUsbManagerImpl：设置 UsbCertification。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016c70） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16c72](0x16c72.c) | `sp_usb::SPUsbManagerImpl::setUsbCertification` | SPUsbManagerImpl：设置 UsbCertification。 | 已注释 | — |
-| [0x16c84](0x16c84.c) | `sp_usb::SPUsbManagerImpl::getUsbCertificationSetting` | 通过表中偏移 0x8c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016c8c） |
+| [0x16c84](0x16c84.c) | `sp_usb::SPUsbManagerImpl::getUsbCertificationSetting` | 通过表中偏移 0x8c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016c8c） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16c8e](0x16c8e.c) | `sp_usb::SPUsbManagerImpl::getUsbCertificationSetting` | 将调用转交给 getUsbCertificationSetting。 | 已注释 | — |
-| [0x16ca0](0x16ca0.c) | `sp_usb::SPUsbManagerImpl::usbDeviceIsActived` | 通过表中偏移 100 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016ca6） |
+| [0x16ca0](0x16ca0.c) | `sp_usb::SPUsbManagerImpl::usbDeviceIsActived` | 通过表中偏移 100 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016ca6） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16ca8](0x16ca8.c) | `sp_usb::SPUsbManagerImpl::usbDeviceIsActived` | 将调用转交给 usbDeviceIsActived。 | 已注释 | — |
-| [0x16cba](0x16cba.c) | `sp_usb::SPUsbManagerImpl::configMessageEvent` | 通过表中偏移 0x6c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016cc0） |
+| [0x16cba](0x16cba.c) | `sp_usb::SPUsbManagerImpl::configMessageEvent` | 通过表中偏移 0x6c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016cc0） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16cc2](0x16cc2.c) | `sp_usb::SPUsbManagerImpl::configMessageEvent` | 将调用转交给 configMessageEvent。 | 已注释 | — |
 | [0x16cd4](0x16cd4.c) | `sp_usb::SPUsbManagerImpl::getVersion` | 功能未能确认；可见对 String8 的调用。 | 待确认 | — |
 | [0x16d10](0x16d10.c) | `sp_usb::SPUsbManagerImpl::getVersion` | 将调用转交给 getVersion。 | 已注释 | — |
@@ -161,7 +161,7 @@
 | [0x16eec](0x16eec.c) | `sp_usb::SPUsbHostCallBack::SPUsbHostCallBack` | 构造 SPUsbHostCallBack 对象。 | 已注释 | — |
 | [0x16f04](0x16f04.c) | `sp_usb::SPUsbHostCallBack::~SPUsbHostCallBack` | 析构 SPUsbHostCallBack 对象。 | 已注释 | — |
 | [0x16f06](0x16f06.c) | `sp_usb::SPUsbHostCallBack::~SPUsbHostCallBack` | 析构 SPUsbHostCallBack 对象。 | 已注释 | — |
-| [0x16f1c](0x16f1c.c) | `sp_usb::SPUsbManager::ReleaseInstance` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016f6c） |
+| [0x16f1c](0x16f1c.c) | `sp_usb::SPUsbManager::ReleaseInstance` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016f6c） .text Thumb，入口 ldr r3, \[pc, #0x50\]。核对间接跳转目标及返回寄存器 |
 | [0x16f94](0x16f94.c) | `android::sp<usb::UsbHostNotifierItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x16fb0](0x16fb0.c) | `sp_usb::SPUsbManagerImpl::RegisterCallback` | 功能未能确认；可见对 \_\_assert\_fail、SPUsbHostCallbackWapper::SPUsbHostCallbackWapper 的调用。 | 待确认 | — |
 | [0x17080](0x17080.c) | `sp_usb::SPUsbManagerImpl::RegisterCallback` | 将调用转交给 RegisterCallback。 | 已注释 | — |

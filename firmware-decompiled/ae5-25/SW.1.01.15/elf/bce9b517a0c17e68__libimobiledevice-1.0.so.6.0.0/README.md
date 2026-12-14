@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、idevice\_set\_debug\_level、idevice\_connection\_disable\_ssl。以下功能依据静态注释推断。
+共享库 · idevice\_set\_debug\_level、idevice\_connection\_disable\_ssl、service\_receive。以下功能依据静态注释推断。
 
-- [0x1794c](functions/0x1794c.c) ELF 退出清理，0x37498 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1782c 调用 \_\_cxa\_finalize，再调用 0x178ec 并将该字节置 1。
 - [0x17c20](functions/0x17c20.c) 直接返回，伪代码中未见其他操作。
 - [0x182cc](functions/0x182cc.c) 将调用转交给 idevice\_connection\_disable\_bypass\_ssl。
+- [0x183ec](functions/0x183ec.c) 将调用转交给 service\_receive\_with\_timeout，不传入参数。
 
 ## 调用线索
 
-[0x1794c](functions/0x1794c.c) → [0x178ec](functions/0x178ec.c) · [0x16bb8](functions/0x16bb8.c) → [0x178c8](functions/0x178c8.c) · [0x17cd8](functions/0x17cd8.c) → [0x21f88](functions/0x21f88.c) · [0x17cd8](functions/0x17cd8.c) → [0x22348](functions/0x22348.c) · [0x17dd0](functions/0x17dd0.c) → [0x22ba0](functions/0x22ba0.c)
+[0x16bb8](functions/0x16bb8.c) → [0x178c8](functions/0x178c8.c) · [0x1794c](functions/0x1794c.c) → [0x178ec](functions/0x178ec.c) · [0x17cd8](functions/0x17cd8.c) → [0x21f88](functions/0x21f88.c) · [0x17cd8](functions/0x17cd8.c) → [0x22348](functions/0x22348.c) · [0x17dd0](functions/0x17dd0.c) → [0x22ba0](functions/0x22ba0.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `bce9b517a0c17e68` 和地址查找待复核项。

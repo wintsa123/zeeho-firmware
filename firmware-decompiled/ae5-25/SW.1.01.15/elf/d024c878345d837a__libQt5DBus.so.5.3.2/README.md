@@ -16,16 +16,18 @@
 
 Qt 框架。以下功能依据静态注释推断。
 
-- [0x21da0](functions/0x21da0.c) ELF 退出清理，0x58fe0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x21bf8 调用 \_\_cxa\_finalize，再调用 0x21d40 并将该字节置 1。
-- [0x21d00](functions/0x21d00.c) 将调用转交给 \_\_aeabi\_atexit。
 - [0x21e9e](functions/0x21e9e.c) 直接返回，伪代码中未见其他操作。
+- [0x21ffe](functions/0x21ffe.c) QDBusConnection：注销 Object。
+- [0x22046](functions/0x22046.c) QDBusConnection：判断是否为 Connected。
 
 ## 调用线索
 
-[0x21da0](functions/0x21da0.c) → [0x21d40](functions/0x21d40.c) · [0x1fea8](functions/0x1fea8.c) → [0x21d1c](functions/0x21d1c.c) · [0x20630](functions/0x20630.c) → [0x2f1e0](functions/0x2f1e0.c) · [0x20924](functions/0x20924.c) → [0x40d00](functions/0x40d00.c) · [0x209b0](functions/0x209b0.c) → [0x3f584](functions/0x3f584.c)
+[0x21ffe](functions/0x21ffe.c) → [0x267a8](functions/0x267a8.c) · [0x1fea8](functions/0x1fea8.c) → [0x21d1c](functions/0x21d1c.c) · [0x20630](functions/0x20630.c) → [0x2f1e0](functions/0x2f1e0.c) · [0x20924](functions/0x20924.c) → [0x40d00](functions/0x40d00.c) · [0x209b0](functions/0x209b0.c) → [0x3f584](functions/0x3f584.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `d024c878345d837a` 和地址查找待复核项。

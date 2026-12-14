@@ -15160,7 +15160,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00065308）"
+      "flow_review": "跳转目标未完全恢复（0x00065308）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x6530c",
@@ -15173,7 +15175,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00065314）"
+      "flow_review": "跳转目标未完全恢复（0x00065314）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x65318",
@@ -16395,7 +16399,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00069c90）"
+      "flow_review": "跳转目标未完全恢复（0x00069c90）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x69c94",
@@ -16408,7 +16414,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00069c9c）"
+      "flow_review": "跳转目标未完全恢复（0x00069c9c）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x69ca0",
@@ -31915,7 +31923,9 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "入口落在非执行节 .ARM.extab，可能是元数据",
-      "reason": "入口落在非执行节 .ARM.extab，可能是元数据"
+      "reason": "入口落在非执行节 .ARM.extab，可能是元数据",
+      "flow_status": "unresolved",
+      "flow_evidence": ".ARM.extab Thumb，入口 push {r0, lr}。比较末端指令与相邻入口"
     }
   ]
 }

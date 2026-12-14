@@ -6,7 +6,7 @@
 
 正文 217 · 未确认 17 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
-建议从 0x1625c → 0x161d8 → 0x163d0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x163d0 → 0x163d4 → 0x1665c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -90,12 +90,12 @@
 | [0x161d8](0x161d8.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x161fc](0x161fc.c) | `FUN_000161fc` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x16228](0x16228.c) | `FUN_00016228` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1625c](0x1625c.c) | `_FINI_0` | ELF 退出清理，0x2a1b8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x161a8 调用 \_\_cxa\_finalize，再调用 0x161fc 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x1625c](0x1625c.c) | `_FINI_0` | ELF 退出清理，0x2a1b8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x161a8 调用 \_\_cxa\_finalize，再调用 0x161fc 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1629c](0x1629c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x162a0](0x162a0.c) | `network::VendorSpecificConfig::toString[abi:cxx11]` | 功能未能确认；可见对 std::\_\_cxx11::string::\_S\_copy\_chars、sprintf 的调用。 | 待确认 | — |
 | [0x163d0](0x163d0.c) | `network::WMSItemCommon::type` | 直接返回常量 2。 | 已注释 | — |
 | [0x163d4](0x163d4.c) | `network::WMSItemConfig::type` | 直接返回常量 3。 | 已注释 | — |
-| [0x163d8](0x163d8.c) | `network::WMSItemCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016434） |
+| [0x163d8](0x163d8.c) | `network::WMSItemCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016434） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x16436](0x16436.c) | `network::WMSItemConfig::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x1657c](0x1657c.c) | `network::WMSItemCommon::deserialization` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x1665c](0x1665c.c) | `accessory::ServiceItem::~ServiceItem` | 析构 ServiceItem 对象。 | 已注释 | — |
@@ -122,8 +122,8 @@
 | [0x16c0c](0x16c0c.c) | `network::WMSItemCommon::~WMSItemCommon` | 析构 WMSItemCommon 对象。 | 已注释 | — |
 | [0x16c14](0x16c14.c) | `network::WMSNotifyCommon::type` | 直接返回常量 2。 | 已注释 | — |
 | [0x16c18](0x16c18.c) | `network::WMSNotifyP2pDevice::type` | 直接返回常量 3。 | 已注释 | — |
-| [0x16c1c](0x16c1c.c) | `network::WMSNotifyCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016c6c） |
-| [0x16c6e](0x16c6e.c) | `network::WMSNotifyP2pDevice::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016cf8） |
+| [0x16c1c](0x16c1c.c) | `network::WMSNotifyCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016c6c） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x16c6e](0x16c6e.c) | `network::WMSNotifyP2pDevice::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016cf8） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x16cfa](0x16cfa.c) | `network::WMSNotifyCommon::deserialization` | 功能未能确认；可见对 std::\_\_cxx11::string::assign 的调用。 | 待确认 | — |
 | [0x16d72](0x16d72.c) | `network::WMSNotifyP2pDevice::deserialization` | 功能未能确认；可见对 std::\_\_cxx11::string::assign 的调用。 | 待确认 | — |
 | [0x16e88](0x16e88.c) | `accessory::ServiceNotify::~ServiceNotify` | 析构 ServiceNotify 对象。 | 已注释 | — |
@@ -225,7 +225,7 @@
 | [0x17f68](0x17f68.c) | `network::WMServiceNotifyFactory::~WMServiceNotifyFactory` | 析构 WMServiceNotifyFactory 对象。 | 已注释 | — |
 | [0x17f78](0x17f78.c) | `network::WMServiceNotifyFactory::~WMServiceNotifyFactory` | 析构 WMServiceNotifyFactory 对象。 | 已注释 | — |
 | [0x17f80](0x17f80.c) | `network::WMSReplyCommon::type` | 直接返回常量 2。 | 已注释 | — |
-| [0x17f84](0x17f84.c) | `network::WMSReplyCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00017fc0） |
+| [0x17f84](0x17f84.c) | `network::WMSReplyCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00017fc0） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x17fc2](0x17fc2.c) | `network::WMSReplyCommon::deserialization` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x18084](0x18084.c) | `network::WMSReplyCommon::~WMSReplyCommon` | 析构 WMSReplyCommon 对象。 | 已注释 | — |
 | [0x1808c](0x1808c.c) | `network::WMSReplyCommon::~WMSReplyCommon` | 析构 WMSReplyCommon 对象。 | 已注释 | — |

@@ -954,7 +954,9 @@
       "sha256": "cc67bea9180bac8e0ec7ce79939aa715493691f6a74b6252a2a34c62d04e47f2",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0001669a）"
+      "flow_review": "跳转目标未完全恢复（0x0001669a）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r1]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x1669c",
@@ -978,7 +980,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000166be）"
+      "flow_review": "跳转目标未完全恢复（0x000166be）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r1]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x166c0",
@@ -1001,7 +1005,9 @@
       "sha256": "78dddac27ad6d2ad4eb49156b343e07b54f41ee13aad112b184e191ef084932e",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000166dc）"
+      "flow_review": "跳转目标未完全恢复（0x000166dc）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r1]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x166de",
@@ -1024,7 +1030,9 @@
       "sha256": "01b76e591771c61b6fee8660ece2b829bb55dbb01b5d3902676f82924db85213",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000166fe）"
+      "flow_review": "跳转目标未完全恢复（0x000166fe）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r1]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x16700",
@@ -1047,7 +1055,9 @@
       "sha256": "a2460e717d2d66f5324f9fb212a34e63c00ba00200a21a92e06ba01bba5e7442",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0001671c）"
+      "flow_review": "跳转目标未完全恢复（0x0001671c）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r1]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x1671e",
@@ -1071,7 +1081,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0001676c）"
+      "flow_review": "跳转目标未完全恢复（0x0001676c）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r1]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x16770",
@@ -1084,7 +1096,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00016794）"
+      "flow_review": "跳转目标未完全恢复（0x00016794）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r1]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x16798",
@@ -1097,7 +1111,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000167ba）"
+      "flow_review": "跳转目标未完全恢复（0x000167ba）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r1]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x167be",
@@ -1354,7 +1370,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000169c8）"
+      "flow_review": "跳转目标未完全恢复（0x000169c8）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r1]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x169d8",
@@ -1367,7 +1385,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00016a18）"
+      "flow_review": "跳转目标未完全恢复（0x00016a18）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r1]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x16a28",
@@ -1380,7 +1400,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00016a66）"
+      "flow_review": "跳转目标未完全恢复（0x00016a66）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r1]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x16a78",

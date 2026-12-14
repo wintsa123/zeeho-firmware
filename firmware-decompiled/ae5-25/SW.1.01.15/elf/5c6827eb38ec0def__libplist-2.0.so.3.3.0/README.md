@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、plist\_to\_xml\_free、plist\_to\_bin\_free。以下功能依据静态注释推断。
+共享库 · plist\_to\_xml\_free、plist\_to\_bin\_free、plist\_new\_dict。以下功能依据静态注释推断。
 
-- [0x11c18](functions/0x11c18.c) ELF 退出清理，0x2a144 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x11920 调用 \_\_cxa\_finalize，再调用 0x11bb8 并将该字节置 1。
 - [0x146ac](functions/0x146ac.c) 释放堆内存（free）。
 - [0x16b94](functions/0x16b94.c) 释放堆内存（free）。
+- [0x16ee8](functions/0x16ee8.c) 调用 calloc 分配清零的内存。
 
 ## 调用线索
 
-[0x11c18](functions/0x11c18.c) → [0x11bb8](functions/0x11bb8.c) · [0x118a0](functions/0x118a0.c) → [0x11b94](functions/0x11b94.c) · [0x11eb0](functions/0x11eb0.c) → [0x11e7c](functions/0x11e7c.c) · [0x1252c](functions/0x1252c.c) → [0x18834](functions/0x18834.c) · [0x126bc](functions/0x126bc.c) → [0x18834](functions/0x18834.c)
+[0x16ee8](functions/0x16ee8.c) → [0x18254](functions/0x18254.c) · [0x118a0](functions/0x118a0.c) → [0x11b94](functions/0x11b94.c) · [0x11c18](functions/0x11c18.c) → [0x11bb8](functions/0x11bb8.c) · [0x11eb0](functions/0x11eb0.c) → [0x11e7c](functions/0x11e7c.c) · [0x1252c](functions/0x1252c.c) → [0x18834](functions/0x18834.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `5c6827eb38ec0def` 和地址查找待复核项。

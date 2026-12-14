@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、Condition、\~Condition。以下功能依据静态注释推断。
+共享库 · Condition、\~Condition、wait。以下功能依据静态注释推断。
 
-- [0x13940](functions/0x13940.c) ELF 退出清理，0x2a214 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x13858 调用 \_\_cxa\_finalize，再调用 0x138e0 并将该字节置 1。
 - [0x13984](functions/0x13984.c) 构造 Condition 对象。
 - [0x139dc](functions/0x139dc.c) 析构 Condition 对象。
+- [0x139f0](functions/0x139f0.c) 调用 pthread\_cond\_wait 等待条件变量。
 
 ## 调用线索
 
-[0x13940](functions/0x13940.c) → [0x138e0](functions/0x138e0.c) · [0x132e0](functions/0x132e0.c) → [0x138bc](functions/0x138bc.c) · [0x15f74](functions/0x15f74.c) → [0x15ee8](functions/0x15ee8.c)
+[0x132e0](functions/0x132e0.c) → [0x138bc](functions/0x138bc.c) · [0x13940](functions/0x13940.c) → [0x138e0](functions/0x138e0.c) · [0x15f74](functions/0x15f74.c) → [0x15ee8](functions/0x15ee8.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `1b9fb38e55434e79` 和地址查找待复核项。

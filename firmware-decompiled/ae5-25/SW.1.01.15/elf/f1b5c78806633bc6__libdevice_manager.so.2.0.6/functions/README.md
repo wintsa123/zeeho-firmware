@@ -6,7 +6,7 @@
 
 正文 154 · 未确认 23 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
-建议从 0x1456c → 0x144e8 → 0x145b8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x145b8 → 0x145ca → 0x145d2 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -84,11 +84,11 @@
 | [0x144e8](0x144e8.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1450c](0x1450c.c) | `FUN_0001450c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x14538](0x14538.c) | `FUN_00014538` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1456c](0x1456c.c) | `_FINI_0` | ELF 退出清理，0x27150 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x144dc 调用 \_\_cxa\_finalize，再调用 0x1450c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x1456c](0x1456c.c) | `_FINI_0` | ELF 退出清理，0x27150 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x144dc 调用 \_\_cxa\_finalize，再调用 0x1450c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x145ac](0x145ac.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x145b0](0x145b0.c) | `sp_device::SPDeviceManagerImpl::startup` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000145b6） |
+| [0x145b0](0x145b0.c) | `sp_device::SPDeviceManagerImpl::startup` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000145b6） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x145b8](0x145b8.c) | `sp_device::SPDeviceManagerImpl::startup` | 将调用转交给 startup。 | 已注释 | — |
-| [0x145ca](0x145ca.c) | `sp_device::SPDeviceManagerImpl::shutdown` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000145d0） |
+| [0x145ca](0x145ca.c) | `sp_device::SPDeviceManagerImpl::shutdown` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000145d0） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x145d2](0x145d2.c) | `sp_device::SPDeviceManagerImpl::shutdown` | 将调用转交给 shutdown。 | 已注释 | — |
 | [0x145e4](0x145e4.c) | `android::Vector<android::sp<device::DeviceItf>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x145f4](0x145f4.c) | `sp_device::SPDeviceManagerImpl::getVersion` | 功能未能确认；可见对 String8 的调用。 | 待确认 | — |
@@ -106,7 +106,7 @@
 | [0x147e4](0x147e4.c) | `sp_device::SPDeviceManagerCallback::SPDeviceManagerCallback` | 构造 SPDeviceManagerCallback 对象。 | 已注释 | — |
 | [0x147fc](0x147fc.c) | `sp_device::SPDeviceManagerCallback::~SPDeviceManagerCallback` | 析构 SPDeviceManagerCallback 对象。 | 已注释 | — |
 | [0x147fe](0x147fe.c) | `sp_device::SPDeviceManagerCallback::~SPDeviceManagerCallback` | 析构 SPDeviceManagerCallback 对象。 | 已注释 | — |
-| [0x14814](0x14814.c) | `sp_device::SPDeviceManager::ReleaseInstance` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014862） |
+| [0x14814](0x14814.c) | `sp_device::SPDeviceManager::ReleaseInstance` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014862） .text Thumb，入口 ldr r3, \[pc, #0x4c\]。核对间接跳转目标及返回寄存器 |
 | [0x14888](0x14888.c) | `android::sp<device::DeviceManagerNotifierItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x148a4](0x148a4.c) | `sp_device::SPDeviceManagerImpl::RegisterCallback` | 功能未能确认；可见对 \_\_assert\_fail、android::RefBase::incStrong 的调用。 | 待确认 | — |
 | [0x14974](0x14974.c) | `sp_device::SPDeviceManagerImpl::RegisterCallback` | 将调用转交给 RegisterCallback。 | 已注释 | — |

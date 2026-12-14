@@ -6,7 +6,7 @@
 
 正文 41 · 未确认 10 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 6 · 已解释 0 · 剩余疑点 6
 
-建议从 0x10dac → 0x10d28 → 0x11384 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x11384 → 0x113a4 → 0x113c4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -40,20 +40,20 @@
 | [0x10d28](0x10d28.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x10d4c](0x10d4c.c) | `FUN_00010d4c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10d78](0x10d78.c) | `FUN_00010d78` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x10dac](0x10dac.c) | `_FINI_0` | ELF 退出清理，0x23074 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10d1c 调用 \_\_cxa\_finalize，再调用 0x10d4c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x10dac](0x10dac.c) | `_FINI_0` | ELF 退出清理，0x23074 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10d1c 调用 \_\_cxa\_finalize，再调用 0x10d4c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x10dec](0x10dec.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10df0](0x10df0.c) | `audio::SPAudioRecord::create` | 功能未能确认；可见对 audioPrint、strcmp 的调用。 | 待确认 | — |
-| [0x11074](0x11074.c) | `audio::SPAudioRecord::destroy` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001107a） |
+| [0x11074](0x11074.c) | `audio::SPAudioRecord::destroy` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001107a） .text Thumb，入口 cbz r0, #0x1107c。核对间接跳转目标及返回寄存器 |
 | [0x11080](0x11080.c) | `audio::SPAudioRecord::create` | 功能未能确认；可见对 audioPrint、strcmp 的调用。 | 待确认 | — |
 | [0x11384](0x11384.c) | `audio::SPAudioSetting::createMixer` | SPAudioSetting：创建 Mixer。 | 已注释 | — |
 | [0x113a4](0x113a4.c) | `audio::SPAudioSetting::createVolume` | SPAudioSetting：创建 音量。 | 已注释 | — |
 | [0x113c4](0x113c4.c) | `audio::SPAudioSetting::createSource` | SPAudioSetting：创建 来源。 | 已注释 | — |
 | [0x113e4](0x113e4.c) | `audio::SPAudioSetting::createApp` | SPAudioSetting：创建 App。 | 已注释 | — |
-| [0x11404](0x11404.c) | `audio::SPAudioSetting::destroy` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001140a） |
-| [0x11410](0x11410.c) | `audio::SPAudioSetting::destroy` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00011418） |
-| [0x1141c](0x1141c.c) | `audio::SPAudioSetting::destroy` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00011424） |
-| [0x11428](0x11428.c) | `audio::SPAudioSetting::destroy` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00011430） |
-| [0x11434](0x11434.c) | `audio::SPAudioTrack::destroy` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001143a） |
+| [0x11404](0x11404.c) | `audio::SPAudioSetting::destroy` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001140a） .text Thumb，入口 cbz r0, #0x1140c。核对间接跳转目标及返回寄存器 |
+| [0x11410](0x11410.c) | `audio::SPAudioSetting::destroy` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00011418） .text Thumb，入口 cbz r0, #0x1141a。核对间接跳转目标及返回寄存器 |
+| [0x1141c](0x1141c.c) | `audio::SPAudioSetting::destroy` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00011424） .text Thumb，入口 cbz r0, #0x11426。核对间接跳转目标及返回寄存器 |
+| [0x11428](0x11428.c) | `audio::SPAudioSetting::destroy` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00011430） .text Thumb，入口 cbz r0, #0x11432。核对间接跳转目标及返回寄存器 |
+| [0x11434](0x11434.c) | `audio::SPAudioTrack::destroy` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001143a） .text Thumb，入口 cbz r0, #0x1143c。核对间接跳转目标及返回寄存器 |
 | [0x11440](0x11440.c) | `audio::SPAudioTrack::create` | 功能未能确认；可见对 audioPrint、strcmp 的调用。 | 待确认 | — |
 | [0x11724](0x11724.c) | `audio::SPAudioTrack::create` | 功能未能确认；可见对 audioPrint、strcmp 的调用。 | 待确认 | — |
 | [0x11ac0](0x11ac0.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

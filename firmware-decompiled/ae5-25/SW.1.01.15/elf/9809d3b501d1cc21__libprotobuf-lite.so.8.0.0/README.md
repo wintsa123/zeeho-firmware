@@ -16,16 +16,18 @@
 
 Protobuf 消息编解码。以下功能依据静态注释推断。
 
-- [0x1b948](functions/0x1b948.c) ELF 退出清理，0x373c4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1b85c 调用 \_\_cxa\_finalize，再调用 0x1b8e8 并将该字节置 1。
 - [0x1b98c](functions/0x1b98c.c) 直接返回，伪代码中未见其他操作。
 - [0x1b990](functions/0x1b990.c) 读取并返回 this 偏移 0xc 处的字段。
+- [0x1b994](functions/0x1b994.c) 调用 fprintf 向文件流写入格式化内容；调用 fflush 刷新流缓冲区。
 
 ## 调用线索
 
-[0x1b948](functions/0x1b948.c) → [0x1b8e8](functions/0x1b8e8.c) · [0x1af04](functions/0x1af04.c) → [0x1b8c4](functions/0x1b8c4.c) · [0x1b094](functions/0x1b094.c) → [0x2389c](functions/0x2389c.c) · [0x1b11c](functions/0x1b11c.c) → [0x2380c](functions/0x2380c.c) · [0x1b548](functions/0x1b548.c) → [0x239d8](functions/0x239d8.c)
+[0x1af04](functions/0x1af04.c) → [0x1b8c4](functions/0x1b8c4.c) · [0x1b094](functions/0x1b094.c) → [0x2389c](functions/0x2389c.c) · [0x1b11c](functions/0x1b11c.c) → [0x2380c](functions/0x2380c.c) · [0x1b548](functions/0x1b548.c) → [0x239d8](functions/0x239d8.c) · [0x1b594](functions/0x1b594.c) → [0x23864](functions/0x23864.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `9809d3b501d1cc21` 和地址查找待复核项。

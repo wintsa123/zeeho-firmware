@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、tjAlloc。以下功能依据静态注释推断。
+共享库 · tjAlloc、TJBUFSIZEYUV、tjEncodeYUV2。以下功能依据静态注释推断。
 
-- [0x11714](functions/0x11714.c) ELF 退出清理，0x62298 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x114c0 调用 \_\_cxa\_finalize，再调用 0x116b4 并将该字节置 1。
-- [0x11690](functions/0x11690.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x3f520](functions/0x3f520.c) 分配堆内存 并返回调用结果。
+- [0x3f7c4](functions/0x3f7c4.c) 将调用转交给 tjBufSizeYUV，不传入参数。
+- [0x40594](functions/0x40594.c) 将调用转交给 tjEncodeYUV3，不传入参数。
 
 ## 调用线索
 
-[0x11714](functions/0x11714.c) → [0x116b4](functions/0x116b4.c) · [0x11468](functions/0x11468.c) → [0x11690](functions/0x11690.c) · [0x11758](functions/0x11758.c) → [0x3ca8c](functions/0x3ca8c.c) · [0x1186c](functions/0x1186c.c) → [0x1eee0](functions/0x1eee0.c) · [0x11a04](functions/0x11a04.c) → [0x11808](functions/0x11808.c)
+[0x11468](functions/0x11468.c) → [0x11690](functions/0x11690.c) · [0x11714](functions/0x11714.c) → [0x116b4](functions/0x116b4.c) · [0x11758](functions/0x11758.c) → [0x3ca8c](functions/0x3ca8c.c) · [0x1186c](functions/0x1186c.c) → [0x1eee0](functions/0x1eee0.c) · [0x11a04](functions/0x11a04.c) → [0x11808](functions/0x11808.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `ead73ac29f3515b8` 和地址查找待复核项。

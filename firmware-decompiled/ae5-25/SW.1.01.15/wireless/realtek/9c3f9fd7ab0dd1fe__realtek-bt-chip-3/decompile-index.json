@@ -23,7 +23,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80113d50",
@@ -34,7 +36,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80113dd8",
@@ -45,7 +49,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80113e50",
@@ -56,7 +62,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80113ea4）"
+      "flow_review": "跳转目标未完全恢复（0x80113ea4）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80113ed4",
@@ -67,7 +75,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80113f80",
@@ -78,7 +88,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80113fe4",
@@ -89,7 +101,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x801140a8）"
+      "flow_review": "跳转目标未完全恢复（0x801140a8）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x50。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80114118",
@@ -100,7 +114,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011413c）"
+      "flow_review": "跳转目标未完全恢复（0x8011413c）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011416c",
@@ -111,7 +127,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801141f4",
@@ -122,7 +140,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80114208",
@@ -133,7 +153,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80114236）"
+      "flow_review": "跳转目标未完全恢复（0x80114236）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801142f8",
@@ -144,7 +166,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011432c",
@@ -155,7 +179,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011437c",
@@ -166,7 +192,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801143a4",
@@ -177,7 +205,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80114400",
@@ -188,7 +218,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011442c",
@@ -199,7 +231,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x38。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801144ac",
@@ -210,7 +244,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80114510",
@@ -221,7 +257,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80114554",
@@ -232,7 +270,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801145b4",
@@ -243,7 +283,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x801145f8）"
+      "flow_review": "跳转目标未完全恢复（0x801145f8）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801146ac",
@@ -254,7 +296,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801146c0",
@@ -265,7 +309,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801146d8",
@@ -276,7 +322,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80114714）"
+      "flow_review": "跳转目标未完全恢复（0x80114714）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80114730",
@@ -287,7 +335,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011479c）"
+      "flow_review": "跳转目标未完全恢复（0x8011479c）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801147c8",
@@ -298,7 +348,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80114818",
@@ -309,7 +361,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80114932）"
+      "flow_review": "跳转目标未完全恢复（0x80114932）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0xa8。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80114a6c",
@@ -320,7 +374,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x60。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80114cc4",
@@ -331,7 +387,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80114cdc",
@@ -342,7 +400,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80114d1a）"
+      "flow_review": "跳转目标未完全恢复（0x80114d1a）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80114d30",
@@ -353,7 +413,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80114db0",
@@ -364,7 +426,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80114e02）"
+      "flow_review": "跳转目标未完全恢复（0x80114e02）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80114e48",
@@ -375,7 +439,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80114e78）"
+      "flow_review": "跳转目标未完全恢复（0x80114e78）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x270。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80115094",
@@ -386,7 +452,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801150d8",
@@ -397,7 +465,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011511c",
@@ -408,7 +478,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80115352）"
+      "flow_review": "跳转目标未完全恢复（0x80115352）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x68。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80115390",
@@ -419,7 +491,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80115458",
@@ -430,7 +504,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x70。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801156c0",
@@ -441,7 +517,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80115750",
@@ -452,7 +530,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80115770",
@@ -463,7 +543,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801157a8",
@@ -474,7 +556,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80115938",
@@ -485,7 +569,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80115978",
@@ -496,7 +582,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x801159b4）"
+      "flow_review": "跳转目标未完全恢复（0x801159b4）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x38。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80115c18",
@@ -507,7 +595,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80115c80",
@@ -518,7 +608,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80115cc4",
@@ -529,7 +621,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80115ce8）"
+      "flow_review": "跳转目标未完全恢复（0x80115ce8）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80115d00",
@@ -540,7 +634,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80115d90",
@@ -551,7 +647,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80115dd8）"
+      "flow_review": "跳转目标未完全恢复（0x80115dd8）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80115df4",
@@ -562,7 +660,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80115e6c",
@@ -573,7 +673,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80115e9e）"
+      "flow_review": "跳转目标未完全恢复（0x80115e9e）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80115eb4",
@@ -584,7 +686,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80115f20",
@@ -595,7 +699,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80115fce",
@@ -606,7 +712,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80115ff0",
@@ -617,7 +725,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80116038",
@@ -628,7 +738,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80116086）"
+      "flow_review": "跳转目标未完全恢复（0x80116086）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801160a0",
@@ -639,7 +751,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801160c8",
@@ -650,7 +764,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80116128",
@@ -661,7 +777,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x801162ce）"
+      "flow_review": "跳转目标未完全恢复（0x801162ce）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x178。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011631c",
@@ -672,7 +790,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80116330",
@@ -683,7 +803,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80116354",
@@ -694,7 +816,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x48。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011645c",
@@ -705,7 +829,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x38。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801164c4",
@@ -716,7 +842,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011651e",
@@ -727,7 +855,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80116540",
@@ -738,7 +868,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80116610）"
+      "flow_review": "跳转目标未完全恢复（0x80116610）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x40。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80116680",
@@ -758,7 +890,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80116754",
@@ -769,7 +903,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x38。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801169d4",
@@ -780,7 +916,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 lw v1,0x74(pc)。核对非连续块和共享尾段"
     },
     {
       "address": "0x801169dc",
@@ -791,7 +929,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80116a6c",
@@ -802,7 +942,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 lw v0,0x44(pc)。核对非连续块和共享尾段"
     },
     {
       "address": "0x80116a74",
@@ -813,7 +955,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80116ac0",
@@ -824,7 +968,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80116b1a）"
+      "flow_review": "跳转目标未完全恢复（0x80116b1a）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80116b3c",
@@ -835,7 +981,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 lhu v0,0x8(a0)。核对非连续块和共享尾段"
     },
     {
       "address": "0x80116b42",
@@ -846,7 +994,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80116c50",
@@ -857,7 +1007,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80116c74",
@@ -877,7 +1029,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80116d98）"
+      "flow_review": "跳转目标未完全恢复（0x80116d98）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80116dac",
@@ -888,7 +1042,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80116e38",
@@ -908,7 +1064,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80116f7c",
@@ -919,7 +1077,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x38。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80116fdc",
@@ -930,7 +1090,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80117084）"
+      "flow_review": "跳转目标未完全恢复（0x80117084）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x48。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801170d8",
@@ -941,7 +1103,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80117124",
@@ -952,7 +1116,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011716c）"
+      "flow_review": "跳转目标未完全恢复（0x8011716c）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80117198",
@@ -963,7 +1129,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801172d4",
@@ -974,7 +1142,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80117322）"
+      "flow_review": "跳转目标未完全恢复（0x80117322）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011735c",
@@ -985,7 +1155,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011754c）"
+      "flow_review": "跳转目标未完全恢复（0x8011754c）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x40。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80117764",
@@ -996,7 +1168,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011779e）"
+      "flow_review": "跳转目标未完全恢复（0x8011779e）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801178e8",
@@ -1007,7 +1181,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 lw v0,0x20(pc)。核对非连续块和共享尾段"
     },
     {
       "address": "0x801178f0",
@@ -1018,7 +1194,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80117914",
@@ -1029,7 +1207,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011792e）"
+      "flow_review": "跳转目标未完全恢复（0x8011792e）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80117944",
@@ -1040,7 +1220,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80117968",
@@ -1051,7 +1233,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x40。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80117a50",
@@ -1062,7 +1246,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80117a7e）"
+      "flow_review": "跳转目标未完全恢复（0x80117a7e）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x38。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80117bc4",
@@ -1091,7 +1277,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80117c86）"
+      "flow_review": "跳转目标未完全恢复（0x80117c86）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x58。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80117d14",
@@ -1102,7 +1290,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80117d42）"
+      "flow_review": "跳转目标未完全恢复（0x80117d42）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80117d7c",
@@ -1113,7 +1303,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80117efc",
@@ -1124,7 +1316,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80117f14",
@@ -1135,7 +1329,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80117fd2）"
+      "flow_review": "跳转目标未完全恢复（0x80117fd2）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80118008",
@@ -1146,7 +1342,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80118020",
@@ -1156,7 +1354,9 @@
       "sha256": "5487bf9dba32fd658548c102854e3935db1935b7230eb495975b77a5f693c76e",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80118060",
@@ -1167,7 +1367,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80118108）"
+      "flow_review": "跳转目标未完全恢复（0x80118108）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x50。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801182c8",
@@ -1187,7 +1389,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80118360",
@@ -1198,7 +1402,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80118384",
@@ -1209,7 +1415,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80118398",
@@ -1220,7 +1428,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x70。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011842c",
@@ -1231,7 +1441,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80118566）"
+      "flow_review": "跳转目标未完全恢复（0x80118566）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x58。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011864c",
@@ -1242,7 +1454,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011883a）"
+      "flow_review": "跳转目标未完全恢复（0x8011883a）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x38。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80118918",
@@ -1253,7 +1467,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80118942）"
+      "flow_review": "跳转目标未完全恢复（0x80118942）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x48。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80118a94",
@@ -1264,7 +1480,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80118b74",
@@ -1275,7 +1493,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80118cd6）"
+      "flow_review": "跳转目标未完全恢复（0x80118cd6）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x58。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80118dc4",
@@ -1286,7 +1506,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80118dd8",
@@ -1297,7 +1519,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80118dec",
@@ -1308,7 +1532,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80118e30",
@@ -1319,7 +1545,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80118e60）"
+      "flow_review": "跳转目标未完全恢复（0x80118e60）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x38。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80118f9c",
@@ -1330,7 +1558,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80118fdc）"
+      "flow_review": "跳转目标未完全恢复（0x80118fdc）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x40。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80119340",
@@ -1341,7 +1571,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801193d0",
@@ -1352,7 +1584,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801193f8",
@@ -1363,7 +1597,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80119458）"
+      "flow_review": "跳转目标未完全恢复（0x80119458）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x40。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80119598",
@@ -1374,7 +1610,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011962e）"
+      "flow_review": "跳转目标未完全恢复（0x8011962e）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80119654",
@@ -1385,7 +1623,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80119684",
@@ -1396,7 +1636,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80119716",
@@ -1407,7 +1649,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011977c）"
+      "flow_review": "跳转目标未完全恢复（0x8011977c）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801197ac",
@@ -1418,7 +1662,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801197dc",
@@ -1429,7 +1675,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801198a8",
@@ -1440,7 +1688,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80119918",
@@ -1451,7 +1701,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80119974）"
+      "flow_review": "跳转目标未完全恢复（0x80119974）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80119994",
@@ -1462,7 +1714,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x801199a8",
@@ -1473,7 +1727,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80119a04",
@@ -1484,7 +1740,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80119aec",
@@ -1495,7 +1753,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80119b3a）"
+      "flow_review": "跳转目标未完全恢复（0x80119b3a）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80119b48",
@@ -1506,7 +1766,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80119b94）"
+      "flow_review": "跳转目标未完全恢复（0x80119b94）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80119ba0",
@@ -1526,7 +1788,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80119c22）"
+      "flow_review": "跳转目标未完全恢复（0x80119c22）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80119c30",
@@ -1537,7 +1801,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x80119c48）"
+      "flow_review": "跳转目标未完全恢复（0x80119c48）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80119c68",
@@ -1548,7 +1814,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80119d60",
@@ -1559,7 +1827,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80119d9c",
@@ -1570,7 +1840,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80119dd4",
@@ -1581,7 +1853,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80119df4",
@@ -1592,7 +1866,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80119e50",
@@ -1612,7 +1888,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x80119fc4",
@@ -1623,7 +1901,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011a06a）"
+      "flow_review": "跳转目标未完全恢复（0x8011a06a）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011a08c",
@@ -1634,7 +1914,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011a0a4）"
+      "flow_review": "跳转目标未完全恢复（0x8011a0a4）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011a0b4",
@@ -1654,7 +1936,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011a0ee）"
+      "flow_review": "跳转目标未完全恢复（0x8011a0ee）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011a258",
@@ -1665,7 +1949,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011a2ba）"
+      "flow_review": "跳转目标未完全恢复（0x8011a2ba）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011a2e0",
@@ -1676,7 +1962,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x48。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011a3c0",
@@ -1687,7 +1975,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011a3ec",
@@ -1707,7 +1997,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011a430",
@@ -1727,7 +2019,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011a47c",
@@ -1738,7 +2032,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011a4aa）"
+      "flow_review": "跳转目标未完全恢复（0x8011a4aa）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x38。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011a54c",
@@ -1749,7 +2045,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011a574",
@@ -1760,7 +2058,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 lw v0,0x74(pc)。核对非连续块和共享尾段"
     },
     {
       "address": "0x8011a580",
@@ -1771,7 +2071,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x38。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011a60c",
@@ -1782,7 +2084,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011a64c",
@@ -1811,7 +2115,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011a7d8",
@@ -1831,7 +2137,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011a8f8",
@@ -1842,7 +2150,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011a90c",
@@ -1853,7 +2163,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011a920",
@@ -1864,7 +2176,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011a97e）"
+      "flow_review": "跳转目标未完全恢复（0x8011a97e）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011a994",
@@ -1884,7 +2198,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011aa04",
@@ -1895,7 +2211,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011aa96",
@@ -1906,7 +2224,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011aad0",
@@ -1917,7 +2237,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x40。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011ab88",
@@ -1928,7 +2250,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x48。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011acb4",
@@ -1939,7 +2263,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011ace8）"
+      "flow_review": "跳转目标未完全恢复（0x8011ace8）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011ad18",
@@ -1950,7 +2276,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011add8",
@@ -1961,7 +2289,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011adf0）"
+      "flow_review": "跳转目标未完全恢复（0x8011adf0）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011ae00",
@@ -1972,7 +2302,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011ae98",
@@ -1983,7 +2315,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011aedc",
@@ -1994,7 +2328,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011af20",
@@ -2005,7 +2341,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011af4c）"
+      "flow_review": "跳转目标未完全恢复（0x8011af4c）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011af70",
@@ -2016,7 +2354,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011afa8",
@@ -2027,7 +2367,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011b026）"
+      "flow_review": "跳转目标未完全恢复（0x8011b026）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x38。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011b0d8",
@@ -2038,7 +2380,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011b126）"
+      "flow_review": "跳转目标未完全恢复（0x8011b126）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011b138",
@@ -2049,7 +2393,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011b20e）"
+      "flow_review": "跳转目标未完全恢复（0x8011b20e）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x38。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011b258",
@@ -2060,7 +2406,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011b34c",
@@ -2071,7 +2419,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011b37c",
@@ -2082,7 +2432,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011b3a8）"
+      "flow_review": "跳转目标未完全恢复（0x8011b3a8）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x50。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011b474",
@@ -2093,7 +2445,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011b4c8",
@@ -2104,7 +2458,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011b4f6）"
+      "flow_review": "跳转目标未完全恢复（0x8011b4f6）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011b510",
@@ -2115,7 +2471,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011b55e）"
+      "flow_review": "跳转目标未完全恢复（0x8011b55e）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x40。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011b5d8",
@@ -2126,7 +2484,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011b646）"
+      "flow_review": "跳转目标未完全恢复（0x8011b646）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011b6a4",
@@ -2137,7 +2497,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011b6e4",
@@ -2148,7 +2510,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011b738",
@@ -2159,7 +2523,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011b75e）"
+      "flow_review": "跳转目标未完全恢复（0x8011b75e）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x38。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011b8f2",
@@ -2170,7 +2536,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011b926",
@@ -2181,7 +2549,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011b960",
@@ -2192,7 +2562,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011b9d0",
@@ -2203,7 +2575,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011ba24）"
+      "flow_review": "跳转目标未完全恢复（0x8011ba24）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011ba60",
@@ -2231,7 +2605,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x48。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011bc74",
@@ -2242,7 +2618,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011bcb4",
@@ -2253,7 +2631,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x48。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011be68",
@@ -2273,7 +2653,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011bed8",
@@ -2284,7 +2666,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011bf06）"
+      "flow_review": "跳转目标未完全恢复（0x8011bf06）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011c000",
@@ -2304,7 +2688,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011c0b4）"
+      "flow_review": "跳转目标未完全恢复（0x8011c0b4）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x40。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011c150",
@@ -2315,7 +2701,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011c17c",
@@ -2326,7 +2714,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011c19c",
@@ -2337,7 +2727,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011c1f8",
@@ -2348,7 +2740,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011c240",
@@ -2359,7 +2753,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011c270",
@@ -2370,7 +2766,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011c2da）"
+      "flow_review": "跳转目标未完全恢复（0x8011c2da）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011c33c",
@@ -2381,7 +2779,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011c398",
@@ -2392,7 +2792,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x40。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011c51c",
@@ -2403,7 +2805,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011c578",
@@ -2414,7 +2818,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011c592）"
+      "flow_review": "跳转目标未完全恢复（0x8011c592）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011c5ac",
@@ -2425,7 +2831,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011c65c",
@@ -2436,7 +2844,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011c6e8",
@@ -2447,7 +2857,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011c70c",
@@ -2458,7 +2870,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011c7fc",
@@ -2469,7 +2883,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011c852）"
+      "flow_review": "跳转目标未完全恢复（0x8011c852）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011c8f0",
@@ -2480,7 +2896,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011c962）"
+      "flow_review": "跳转目标未完全恢复（0x8011c962）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011c974",
@@ -2491,7 +2909,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011c98a）"
+      "flow_review": "跳转目标未完全恢复（0x8011c98a）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011c9a4",
@@ -2502,7 +2922,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011caf4",
@@ -2513,7 +2935,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x48。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011cbe8",
@@ -2524,7 +2948,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011cc62）"
+      "flow_review": "跳转目标未完全恢复（0x8011cc62）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011ccdc",
@@ -2534,7 +2960,9 @@
       "sha256": "51e91b58bdbdcdda9658c40ce69e63b110aa7e1a3f47a4186c15095701793649",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011ccf8",
@@ -2545,7 +2973,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011cd18",
@@ -2565,7 +2995,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x58。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011ce30",
@@ -2576,7 +3008,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011ce7c）"
+      "flow_review": "跳转目标未完全恢复（0x8011ce7c）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011ce90",
@@ -2587,7 +3021,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x38。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011cfe0",
@@ -2598,7 +3034,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011d004",
@@ -2609,7 +3047,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011d040",
@@ -2620,7 +3060,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011d0ac",
@@ -2631,7 +3073,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011d118",
@@ -2642,7 +3086,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011d190",
@@ -2653,7 +3099,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011d1e4）"
+      "flow_review": "跳转目标未完全恢复（0x8011d1e4）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011d204",
@@ -2681,7 +3129,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011d2aa）"
+      "flow_review": "跳转目标未完全恢复（0x8011d2aa）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011d2c8",
@@ -2701,7 +3151,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011d3bc",
@@ -2712,7 +3164,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0xa0。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011d454",
@@ -2723,7 +3177,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011d4da）"
+      "flow_review": "跳转目标未完全恢复（0x8011d4da）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011d55c",
@@ -2734,7 +3190,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011d5ac）"
+      "flow_review": "跳转目标未完全恢复（0x8011d5ac）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x38。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011d638",
@@ -2745,7 +3203,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011d650",
@@ -2756,7 +3216,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011d6e0）"
+      "flow_review": "跳转目标未完全恢复（0x8011d6e0）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x58。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011d8c0",
@@ -2767,7 +3229,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011d8d2）"
+      "flow_review": "跳转目标未完全恢复（0x8011d8d2）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011d8f4",
@@ -2778,7 +3242,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011d9f0）"
+      "flow_review": "跳转目标未完全恢复（0x8011d9f0）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x50。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011dad8",
@@ -2798,7 +3264,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x8011db66）"
+      "flow_review": "跳转目标未完全恢复（0x8011db66）",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011dbf0",
@@ -2809,7 +3277,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x40。核对 MIPS16 回调与延迟槽"
     },
     {
       "address": "0x8011ded4",
@@ -2820,7 +3290,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 cmpi a0,0x2。核对非连续块和共享尾段"
     },
     {
       "address": "0x8011deea",
@@ -2831,7 +3303,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "间接跳转按返回表示"
+      "flow_review": "间接跳转按返回表示",
+      "flow_status": "unresolved",
+      "flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽"
     }
   ]
 }

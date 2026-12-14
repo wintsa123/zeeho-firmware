@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、setHolderName。以下功能依据静态注释推断。
+共享库 · setHolderName、taked。以下功能依据静态注释推断。
 
-- [0x20d08](functions/0x20d08.c) ELF 退出清理，0x3a3a4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x20bc4 调用 \_\_cxa\_finalize，再调用 0x20ca8 并将该字节置 1。
-- [0x20bf4](functions/0x20bf4.c) 将调用转交给 \_\_aeabi\_atexit。
 - [0x20d56](functions/0x20d56.c) CResourceHolder：设置 HolderName。
+- [0x20d5c](functions/0x20d5c.c) CResourceHolder：设置 HolderName。
+- [0x20d84](functions/0x20d84.c) 将调用转交给 taked。
 
 ## 调用线索
 
-[0x20d08](functions/0x20d08.c) → [0x20ca8](functions/0x20ca8.c) · [0x20348](functions/0x20348.c) → [0x20c84](functions/0x20c84.c) · [0x22592](functions/0x22592.c) → [0x22570](functions/0x22570.c) · [0x22704](functions/0x22704.c) → [0x22570](functions/0x22570.c) · [0x22a88](functions/0x22a88.c) → [0x22570](functions/0x22570.c)
+[0x20348](functions/0x20348.c) → [0x20c84](functions/0x20c84.c) · [0x20d08](functions/0x20d08.c) → [0x20ca8](functions/0x20ca8.c) · [0x22592](functions/0x22592.c) → [0x22570](functions/0x22570.c) · [0x22704](functions/0x22704.c) → [0x22570](functions/0x22570.c) · [0x22a88](functions/0x22a88.c) → [0x22570](functions/0x22570.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `e91125b7fb7f477c` 和地址查找待复核项。

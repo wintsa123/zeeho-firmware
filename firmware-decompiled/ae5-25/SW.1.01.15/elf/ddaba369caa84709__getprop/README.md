@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT。以下功能依据静态注释推断。
+用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x106bc](functions/0x106bc.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x10760](functions/0x10760.c) ELF 退出清理，0x21054 标记非零时直接返回，否则调用 0x10710 并将该字节置 1。
-- [0x10568](functions/0x10568.c) 将调用转交给 FUN\_000106ec，不传入参数。
+- [0x106ec](functions/0x106ec.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+- [0x10710](functions/0x10710.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 
-[0x10568](functions/0x10568.c) → [0x106ec](functions/0x106ec.c) · [0x10760](functions/0x10760.c) → [0x10710](functions/0x10710.c) · [0x10644](functions/0x10644.c) → [0x10864](functions/0x10864.c) · [0x10644](functions/0x10644.c) → [0x1083e](functions/0x1083e.c) · [0x10824](functions/0x10824.c) → [0x1078e](functions/0x1078e.c)
+[0x10568](functions/0x10568.c) → [0x106ec](functions/0x106ec.c) · [0x10644](functions/0x10644.c) → [0x10864](functions/0x10864.c) · [0x10644](functions/0x10644.c) → [0x1083e](functions/0x1083e.c) · [0x10760](functions/0x10760.c) → [0x10710](functions/0x10710.c) · [0x10824](functions/0x10824.c) → [0x1078e](functions/0x1078e.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `ddaba369caa84709` 和地址查找待复核项。

@@ -6,7 +6,7 @@
 
 正文 1,326 · 未确认 595 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 16 · 已解释 0 · 剩余疑点 16
 
-建议从 0x37168 → 0x371ac → 0x371b0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x371ac → 0x371b0 → 0x371cc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -378,7 +378,7 @@
 | [0x370e4](0x370e4.c) | `FUN_000370e4` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x37108](0x37108.c) | `FUN_00037108` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x37134](0x37134.c) | `FUN_00037134` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x37168](0x37168.c) | `_FINI_0` | ELF 退出清理，0x6b7d4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x36f50 调用 \_\_cxa\_finalize，再调用 0x37108 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x37168](0x37168.c) | `_FINI_0` | ELF 退出清理，0x6b7d4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x36f50 调用 \_\_cxa\_finalize，再调用 0x37108 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x371a8](0x371a8.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x371ac](0x371ac.c) | `spbt::BnBlueToothDataReceiver::sendData` | 当前实现仅执行 Thumb BX LR，直接返回，未见业务操作。伪代码返回值的类型与含义待核。 | 已注释 | — |
 | [0x371b0](0x371b0.c) | `spbt::IBlueToothDataReceiver::getInterfaceDescriptor` | IBlueToothDataReceiver：读取 InterfaceDescriptor。 | 已注释 | — |
@@ -760,14 +760,14 @@
 | [0x3eb44](0x3eb44.c) | `BTPhone_deinit` | 功能未能确认；可见对 \_\_android\_log\_print、BT\_GL\_Free 的调用。 | 待确认 | — |
 | [0x3ebfc](0x3ebfc.c) | `BTPhone_create` | 功能未能确认；可见对 \_\_android\_log\_print、BT\_GL\_MutexLock 的调用。 | 待确认 | — |
 | [0x3ecb4](0x3ecb4.c) | `BTPhone_destroy` | 功能未能确认；可见对 \_\_android\_log\_print、BTPhone\_sm\_deinit 的调用。 | 待确认 | — |
-| [0x3ed34](0x3ed34.c) | `spbt::BtPhoneCallStatus::BTConnectionCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003ed88） |
+| [0x3ed34](0x3ed34.c) | `spbt::BtPhoneCallStatus::BTConnectionCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003ed88） .text Thumb，入口 push.w {r0, r1, r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x3eda8](0x3eda8.c) | `BTPhone_updateCallState` | 功能未能确认；可见对 \_\_android\_log\_print、BTPhone\_sm\_do\_sm 的调用。 | 待确认 | — |
 | [0x3edfc](0x3edfc.c) | `BTPhone_updateCievCallStatusChange` | 功能未能确认；可见对 \_\_android\_log\_print、BTPhone\_sm\_do\_sm 的调用。 | 待确认 | — |
 | [0x3ef08](0x3ef08.c) | `BTPhone_updateCievCallSetupStatusChange` | 功能未能确认；可见对 \_\_android\_log\_print、BTPhone\_sm\_do\_sm 的调用。 | 待确认 | — |
 | [0x3f030](0x3f030.c) | `BTPhone_updateCievCallHeldStatusChange` | 功能未能确认；可见对 \_\_android\_log\_print、BTPhone\_sm\_do\_sm 的调用。 | 待确认 | — |
 | [0x3f160](0x3f160.c) | `BTPhone_updateClcc` | 功能未能确认；可见对 \_\_android\_log\_print、BT\_GL\_MutexLock 的调用。 | 待确认 | — |
 | [0x3f22c](0x3f22c.c) | `BTPhone_updateClccFinished` | 功能未能确认；可见对 \_\_android\_log\_print、bt\_phone\_send\_mgr\_msg 的调用。 | 待确认 | — |
-| [0x3f278](0x3f278.c) | `spbt::BtPhoneCallStatus::BTPhoneDataCbk` | 功能未能确认；可见对 \_\_android\_log\_print、BTPhone\_updateCievCallStatusChange 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003f2ec） |
+| [0x3f278](0x3f278.c) | `spbt::BtPhoneCallStatus::BTPhoneDataCbk` | 功能未能确认；可见对 \_\_android\_log\_print、BTPhone\_updateCievCallStatusChange 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003f2ec） .text Thumb，入口 push.w {r0, r1, r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x3f398](0x3f398.c) | `BTPhone_dump` | 功能未能确认；可见对 BT\_GL\_MutexLock、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x3f45c](0x3f45c.c) | `BTPhone_isProgressing` | 功能未能确认；可见对 BTPhone\_sm\_getState 的调用。 | 待确认 | — |
 | [0x3f474](0x3f474.c) | `BTPhone_isProcessing` | 功能未能确认；可见对 BTPhone\_sm\_getState 的调用。 | 待确认 | — |
@@ -781,7 +781,7 @@
 | [0x3f70c](0x3f70c.c) | `BTPhone_getDeviceCallInfo` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x3f72c](0x3f72c.c) | `std::__cxx11::string::_M_construct<char_const*>` | string：构造内部数据。 | 已注释 | — |
 | [0x3f774](0x3f774.c) | `BTPhone_init` | 功能未能确认；可见对 \_\_android\_log\_print、BT\_GL\_Malloc 的调用。 | 待确认 | — |
-| [0x3f8f0](0x3f8f0.c) | `spbt::BtPhoneCallStatus::BTServiceCbk` | 功能未能确认；可见对 BTPhone\_init、BTPhone\_deinit 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003f926） |
+| [0x3f8f0](0x3f8f0.c) | `spbt::BtPhoneCallStatus::BTServiceCbk` | 功能未能确认；可见对 BTPhone\_init、BTPhone\_deinit 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003f926） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x3f938](0x3f938.c) | `spbt::IBlueToothCallback::getInterfaceDescriptor` | IBlueToothCallback：读取 InterfaceDescriptor。 | 已注释 | — |
 | [0x3f954](0x3f954.c) | `android::BpInterface<spbt::IBlueToothCallback>::onAsBinder` | BpInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x3f958](0x3f958.c) | `spbt::BpBlueToothCallback::BTGattCbk` | 将调用转交给 \_\_android\_log\_print。 | 已注释 | — |
@@ -855,19 +855,19 @@
 | [0x41814](0x41814.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>::_M_emplace_unique<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>,int>>` | 功能未能确认；可见对 std::\_Rb\_tree\_decrement、\_Vector\_base 的调用。 | 待确认 | — |
 | [0x418d6](0x418d6.c) | `spbt::RfcommFilterEventHandler::btRfcommMgr_bondCallBack` | 功能未能确认；可见对 push\_back、vector 的调用。 | 待确认 | — |
 | [0x41960](0x41960.c) | `FUN_00041960` | 功能未能确认；可见对 memcmp、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x41a10](0x41a10.c) | `spbt::BtRemoveBond::BTServiceCbk` | 功能未能确认；可见对 memcmp、\_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041ab4） |
+| [0x41a10](0x41a10.c) | `spbt::BtRemoveBond::BTServiceCbk` | 功能未能确认；可见对 memcmp、\_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041ab4） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41b30](0x41b30.c) | `spbt::BtRemoveBond::btSrv_removeBond` | 功能未能确认；可见对 memcmp、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x41c8c](0x41c8c.c) | `spbt::BtRemoveBond::setMaxPairedDevice` | BtRemoveBond：设置 MaxPairedDevice。 | 已注释 | — |
 | [0x41d00](0x41d00.c) | `spbt::BtRemoveBond::isBtBondedRemoving` | BtRemoveBond：判断是否为 BtBondedRemoving。 | 已注释 | — |
 | [0x41d04](0x41d04.c) | `spbt::BtRemoveBond::setBtBondedRemovingStatus` | BtRemoveBond：设置 BtBondedRemovingStatus。 | 已注释 | — |
-| [0x41d08](0x41d08.c) | `spbt::BtRemoveBond::BTConnectionCbk` | 功能未能确认；可见对 ProfileConnectManager::getInstance、ProfileConnectManager::isNoneProfileConnected 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041da2） |
-| [0x41dd4](0x41dd4.c) | `spbt::BtRemoveBond::BTRfcommCbk` | 功能未能确认；可见对 ProfileConnectManager::getInstance、ProfileConnectManager::isNoneProfileConnected 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041e6a） |
+| [0x41d08](0x41d08.c) | `spbt::BtRemoveBond::BTConnectionCbk` | 功能未能确认；可见对 ProfileConnectManager::getInstance、ProfileConnectManager::isNoneProfileConnected 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041da2） .text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41dd4](0x41dd4.c) | `spbt::BtRemoveBond::BTRfcommCbk` | 功能未能确认；可见对 ProfileConnectManager::getInstance、ProfileConnectManager::isNoneProfileConnected 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041e6a） .text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41e9c](0x41e9c.c) | `spbt::PreTreatmentEvent::BTRfcommCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
 | [0x41fbc](0x41fbc.c) | `FUN_00041fbc` | 功能未能确认；根据 param\_1 分派处理分支。 | 待确认 | — |
 | [0x42020](0x42020.c) | `FUN_00042020` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
 | [0x42080](0x42080.c) | `spbt::BtDenyListEventHadnlder::BTConnectionCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
 | [0x421e8](0x421e8.c) | `spbt::BtDenyListEventHadnlder::BTRfcommCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x42368](0x42368.c) | `spbt::BtDenyListEventHadnlder::BTServiceCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000423e4） |
+| [0x42368](0x42368.c) | `spbt::BtDenyListEventHadnlder::BTServiceCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000423e4） .text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
 | [0x42408](0x42408.c) | `spbt::BtDenyListEventHadnlder::setAllProfileDisconnectDevice` | BtDenyListEventHadnlder：设置 AllProfileDisconnectDevice。 | 已注释 | — |
 | [0x4250c](0x4250c.c) | `spbt::BtDenyListEventHadnlder::isAllProfileDisconnectDevice` | 将调用转交给 FUN\_00042020。 | 已注释 | — |
 | [0x42520](0x42520.c) | `spbt::BtDenyListEventHadnlder::setMaxPairDevice` | BtDenyListEventHadnlder：设置 MaxPairDevice。 | 已注释 | — |
@@ -885,7 +885,7 @@
 | [0x42b64](0x42b64.c) | `spbt::BtDenyListEventHadnlder::getDenyConnection` | 功能未能确认；可见对 \_Rb\_tree、\_Vector\_base 的调用。 | 待确认 | — |
 | [0x42c5c](0x42c5c.c) | `spbt::BtDenyListEventHadnlder::cleanDenyConnection` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
 | [0x42df0](0x42df0.c) | `spbt::BtDenyListEventHadnlder::setDenyConnection` | BtDenyListEventHadnlder：设置 DenyConnection。 | 已注释 | — |
-| [0x42f10](0x42f10.c) | `spbt::BtScanTimeout::BTServiceCbk` | 功能未能确认；可见对 BlueTooth::DeleteTimer、BlueTooth::AddTimer 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042fd2） |
+| [0x42f10](0x42f10.c) | `spbt::BtScanTimeout::BTServiceCbk` | 功能未能确认；可见对 BlueTooth::DeleteTimer、BlueTooth::AddTimer 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042fd2） .text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x430c0](0x430c0.c) | `spbt::BtScanTimeout::btSrv_setDiscoverableTimeout` | 功能未能确认；可见对 BlueTooth::DeleteTimer、BlueTooth::AddTimer 的调用。 | 待确认 | — |
 | [0x431c4](0x431c4.c) | `spbt::BtScanTimeout::btSrv_getDiscoverableTimeout` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
 | [0x4320c](0x4320c.c) | `FUN_0004320c` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
@@ -901,10 +901,10 @@
 | [0x43bc4](0x43bc4.c) | `spbt::AutoConnectDevice::isDeviceInRecordConnectedDeviceList` | AutoConnectDevice：判断是否为 DeviceInRecordConnectedDeviceList。 | 已注释 | — |
 | [0x43c28](0x43c28.c) | `spbt::AutoConnectDevice::connectFisrtDevice` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
 | [0x43e0c](0x43e0c.c) | `spbt::AutoConnectDevice::btSrv_startAutoConnection` | 功能未能确认；可见对 \_\_android\_log\_print、isDeviceConnectNumberFull 的调用。 | 待确认 | — |
-| [0x43f38](0x43f38.c) | `spbt::AutoConnectDevice::BTServiceCbk` | 功能未能确认；可见对 btSrv\_startAutoConnection、memcmp 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00043f7c） |
+| [0x43f38](0x43f38.c) | `spbt::AutoConnectDevice::BTServiceCbk` | 功能未能确认；可见对 btSrv\_startAutoConnection、memcmp 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00043f7c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x43fe0](0x43fe0.c) | `spbt::AutoConnectDevice::debugList` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
 | [0x440d8](0x440d8.c) | `std::vector<spbt::_BTAddr,std::allocator<spbt::_BTAddr>>::_M_realloc_insert<spbt::_BTAddr_const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
-| [0x44188](0x44188.c) | `spbt::AutoConnectDevice::BTConnectionCbk` | 功能未能确认；可见对 memcmp、isDeviceConnectNumberFull 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00044248） |
+| [0x44188](0x44188.c) | `spbt::AutoConnectDevice::BTConnectionCbk` | 功能未能确认；可见对 memcmp、isDeviceConnectNumberFull 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00044248） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x442a4](0x442a4.c) | `FUN_000442a4` | 功能未能确认；可见调用方 spbt::ProfileConnectManager::isNoneProfileConnected。 | 待确认 | — |
 | [0x442cc](0x442cc.c) | `FUN_000442cc` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | — |
 | [0x442fc](0x442fc.c) | `FUN_000442fc` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
@@ -959,7 +959,7 @@
 | [0x45d18](0x45d18.c) | `spbt::BlueToothCallbackQueue::postEventBTServiceCbk` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、memmove 的调用。 | 待确认 | — |
 | [0x45eb8](0x45eb8.c) | `spbt::AutoConnectDroppedDevice::connectDroppedDeviceProcess` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
 | [0x45fc0](0x45fc0.c) | `FUN_00045fc0` | 功能未能确认；可见对 \_\_android\_log\_print、DataMemoryBarrier 的调用。 | 待确认 | — |
-| [0x46058](0x46058.c) | `spbt::AutoConnectDroppedDevice::stopAutoConnectDroppedDevice` | AutoConnectDroppedDevice：停止 AutoConnectDroppedDevice。 | 已注释 | unresolved 跳转目标未完全恢复（0x000460be） |
+| [0x46058](0x46058.c) | `spbt::AutoConnectDroppedDevice::stopAutoConnectDroppedDevice` | AutoConnectDroppedDevice：停止 AutoConnectDroppedDevice。 | 已注释 | unresolved 跳转目标未完全恢复（0x000460be） .text Thumb，入口 push.w {r0, r1, r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x460f0](0x460f0.c) | `spbt::AutoConnectDroppedDevice::btSrv_stopDroppedAutoConnection` | 功能未能确认；可见对 \_\_android\_log\_print、stopAutoConnectDroppedDevice 的调用。 | 待确认 | — |
 | [0x4612c](0x4612c.c) | `spbt::AutoConnectDroppedDevice::BTServiceCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
 | [0x463c4](0x463c4.c) | `FUN_000463c4` | 功能未能确认；可见对 std::\_Rb\_tree\_increment 的调用。 | 待确认 | — |
@@ -1000,13 +1000,13 @@
 | [0x47570](0x47570.c) | `spbt::BlueToothCallBackHandle::setMicMuteStatus` | BlueToothCallBackHandle：设置 MicMuteStatus。 | 已注释 | — |
 | [0x475a4](0x475a4.c) | `spbt::BlueToothCallBackHandle::getMicMuteStatus` | BlueToothCallBackHandle：读取 MicMuteStatus。 | 已注释 | — |
 | [0x475dc](0x475dc.c) | `spbt::BlueToothCallBackHandle::BTServiceCbkHandle` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、btAddrIsExistInVec 的调用。 | 待确认 | — |
-| [0x476b0](0x476b0.c) | `spbt::BlueToothCallBackHandle::BTServiceCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00047710） |
+| [0x476b0](0x476b0.c) | `spbt::BlueToothCallBackHandle::BTServiceCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00047710） .text Thumb，入口 push.w {r0, r1, r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x47730](0x47730.c) | `spbt::BTUTF8CharCheck::isUTF8_2_HEAD` | BTUTF8CharCheck：判断是否为 UTF8\_2\_HEAD。 | 已注释 | — |
 | [0x47740](0x47740.c) | `spbt::BTUTF8CharCheck::isUTF8_3_HEAD` | BTUTF8CharCheck：判断是否为 UTF8\_3\_HEAD。 | 已注释 | — |
 | [0x47750](0x47750.c) | `spbt::BTUTF8CharCheck::isUTF8_4_HEAD` | BTUTF8CharCheck：判断是否为 UTF8\_4\_HEAD。 | 已注释 | — |
 | [0x47760](0x47760.c) | `spbt::BTUTF8CharCheck::checkLastUTF8HeadInChar` | BTUTF8CharCheck：检查 LastUTF8HeadInChar。 | 已注释 | — |
 | [0x477f8](0x477f8.c) | `spbt::BTUTF8CharCheck::changeUTF8CharEndToValid` | 功能未能确认；可见对 checkLastUTF8HeadInChar、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x47890](0x47890.c) | `spbt::BTUTF8CharCheck::BTAudioCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00047924） |
+| [0x47890](0x47890.c) | `spbt::BTUTF8CharCheck::BTAudioCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00047924） .text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x47b68](0x47b68.c) | `spbt::IBlueTooth::getInterfaceDescriptor` | IBlueTooth：读取 InterfaceDescriptor。 | 已注释 | — |
 | [0x47b84](0x47b84.c) | `android::BpInterface<spbt::IBlueTooth>::onAsBinder` | BpInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x47b88](0x47b88.c) | `spbt::BpBlueTooth::bleStopAdv` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
@@ -1272,8 +1272,8 @@
 | [0x4da04](0x4da04.c) | `spbt::BlueToothDataReceiverItf::~BlueToothDataReceiverItf` | 析构 BlueToothDataReceiverItf 对象。 | 已注释 | — |
 | [0x4da18](0x4da18.c) | `spbt::BlueToothDataReceiverItf::~BlueToothDataReceiverItf` | 析构 BlueToothDataReceiverItf 对象。 | 已注释 | — |
 | [0x4da28](0x4da28.c) | `spbt::BlueToothRfcommDataReceiver::processRfcommData` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4da94](0x4da94.c) | `spbt::BlueToothRfcommDataReceiver::processRfcommConnect` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004db00） |
-| [0x4db28](0x4db28.c) | `spbt::BlueToothRfcommDataReceiver::processRfcommDisconnect` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004db94） |
+| [0x4da94](0x4da94.c) | `spbt::BlueToothRfcommDataReceiver::processRfcommConnect` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004db00） .text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x4db28](0x4db28.c) | `spbt::BlueToothRfcommDataReceiver::processRfcommDisconnect` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004db94） .text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x4dc00](0x4dc00.c) | `spbt::BlueToothDataReceiverItf::~BlueToothDataReceiverItf` | 析构 BlueToothDataReceiverItf 对象。 | 已注释 | — |
 | [0x4dc08](0x4dc08.c) | `spbt::BlueToothRfcommDataReceiver::BlueToothRfcommDataReceiver` | 构造 BlueToothRfcommDataReceiver 对象。 | 已注释 | — |
 | [0x4dc2c](0x4dc2c.c) | `spbt::BlueToothRfcommDataReceiver::BlueToothRfcommDataReceiver` | 构造 BlueToothRfcommDataReceiver 对象。 | 已注释 | — |
@@ -1282,7 +1282,7 @@
 | [0x4dcce](0x4dcce.c) | `spbt::BlueToothRfcommDataReceiver::~BlueToothRfcommDataReceiver` | 析构 BlueToothRfcommDataReceiver 对象。 | 已注释 | — |
 | [0x4dce2](0x4dce2.c) | `spbt::BlueToothRfcommDataReceiver::~BlueToothRfcommDataReceiver` | 析构 BlueToothRfcommDataReceiver 对象。 | 已注释 | — |
 | [0x4dcf4](0x4dcf4.c) | `spbt::BlueToothRfcommDataReceiver::~BlueToothRfcommDataReceiver` | 析构 BlueToothRfcommDataReceiver 对象。 | 已注释 | — |
-| [0x4dcfc](0x4dcfc.c) | `spbt::BlueToothDataReceiverServer::disconnectRfcommReceiver` | 通过表中偏移 0x2a0 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004dd04） |
+| [0x4dcfc](0x4dcfc.c) | `spbt::BlueToothDataReceiverServer::disconnectRfcommReceiver` | 通过表中偏移 0x2a0 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004dd04） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x4dd06](0x4dd06.c) | `android::sp<spbt::IBlueTooth>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x4dd6c](0x4dd6c.c) | `spbt::BlueToothDataReceiverServer::~BlueToothDataReceiverServer` | 析构 BlueToothDataReceiverServer 对象。 | 已注释 | — |
 | [0x4dd74](0x4dd74.c) | `spbt::BlueToothDataReceiverServer::~BlueToothDataReceiverServer` | 析构 BlueToothDataReceiverServer 对象。 | 已注释 | — |

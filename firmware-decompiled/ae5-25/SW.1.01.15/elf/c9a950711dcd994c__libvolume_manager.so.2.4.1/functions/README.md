@@ -6,7 +6,7 @@
 
 正文 112 · 未确认 10 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 0 · 剩余疑点 5
 
-建议从 0x12fcc → 0x12f48 → 0x13018 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x13018 → 0x1302a → 0x13032 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -62,15 +62,15 @@
 | [0x12f48](0x12f48.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x12f6c](0x12f6c.c) | `FUN_00012f6c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x12f98](0x12f98.c) | `FUN_00012f98` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x12fcc](0x12fcc.c) | `_FINI_0` | ELF 退出清理，0x250e4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x12f3c 调用 \_\_cxa\_finalize，再调用 0x12f6c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x12fcc](0x12fcc.c) | `_FINI_0` | ELF 退出清理，0x250e4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x12f3c 调用 \_\_cxa\_finalize，再调用 0x12f6c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1300c](0x1300c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x13010](0x13010.c) | `sp_volume::SPVolumeManagerImpl::startup` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00013016） |
+| [0x13010](0x13010.c) | `sp_volume::SPVolumeManagerImpl::startup` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00013016） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x13018](0x13018.c) | `sp_volume::SPVolumeManagerImpl::startup` | 将调用转交给 startup。 | 已注释 | — |
-| [0x1302a](0x1302a.c) | `sp_volume::SPVolumeManagerImpl::shutdown` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00013030） |
+| [0x1302a](0x1302a.c) | `sp_volume::SPVolumeManagerImpl::shutdown` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00013030） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x13032](0x13032.c) | `sp_volume::SPVolumeManagerImpl::shutdown` | 将调用转交给 shutdown。 | 已注释 | — |
-| [0x13044](0x13044.c) | `sp_volume::SPVolumeManagerImpl::getVolumeCount` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001304a） |
+| [0x13044](0x13044.c) | `sp_volume::SPVolumeManagerImpl::getVolumeCount` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001304a） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x1304c](0x1304c.c) | `sp_volume::SPVolumeManagerImpl::getVolumeCount` | 将调用转交给 getVolumeCount。 | 已注释 | — |
-| [0x1305e](0x1305e.c) | `sp_volume::SPVolumeManagerImpl::setConfigFile` | SPVolumeManagerImpl：设置 ConfigFile。 | 已注释 | unresolved 跳转目标未完全恢复（0x00013064） |
+| [0x1305e](0x1305e.c) | `sp_volume::SPVolumeManagerImpl::setConfigFile` | SPVolumeManagerImpl：设置 ConfigFile。 | 已注释 | unresolved 跳转目标未完全恢复（0x00013064） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x13066](0x13066.c) | `sp_volume::SPVolumeManagerImpl::setConfigFile` | SPVolumeManagerImpl：设置 ConfigFile。 | 已注释 | — |
 | [0x13078](0x13078.c) | `sp_volume::SPVolumeManagerImpl::getVersion` | 功能未能确认；可见对 String8 的调用。 | 待确认 | — |
 | [0x130b4](0x130b4.c) | `sp_volume::SPVolumeManagerImpl::getVersion` | 将调用转交给 getVersion。 | 已注释 | — |
@@ -82,7 +82,7 @@
 | [0x131cc](0x131cc.c) | `sp_volume::SPVolumeManagerCallback::SPVolumeManagerCallback` | 构造 SPVolumeManagerCallback 对象。 | 已注释 | — |
 | [0x131e4](0x131e4.c) | `sp_volume::SPVolumeManagerCallback::~SPVolumeManagerCallback` | 析构 SPVolumeManagerCallback 对象。 | 已注释 | — |
 | [0x131e6](0x131e6.c) | `sp_volume::SPVolumeManagerCallback::~SPVolumeManagerCallback` | 析构 SPVolumeManagerCallback 对象。 | 已注释 | — |
-| [0x131fc](0x131fc.c) | `sp_volume::SPVolumeManager::ReleaseInstance` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001324a） |
+| [0x131fc](0x131fc.c) | `sp_volume::SPVolumeManager::ReleaseInstance` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001324a） .text Thumb，入口 ldr r3, \[pc, #0x4c\]。核对间接跳转目标及返回寄存器 |
 | [0x13270](0x13270.c) | `android::sp<volume::VolumeManagerNotifierItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x1328c](0x1328c.c) | `sp_volume::SPVolumeManagerImpl::RegisterCallback` | 功能未能确认；可见对 \_\_assert\_fail、android::RefBase::incStrong 的调用。 | 待确认 | — |
 | [0x1335c](0x1335c.c) | `sp_volume::SPVolumeManagerImpl::RegisterCallback` | 将调用转交给 RegisterCallback。 | 已注释 | — |

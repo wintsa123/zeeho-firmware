@@ -16,16 +16,18 @@
 
 音视频处理。以下功能依据静态注释推断。
 
-- [0x18cd4](functions/0x18cd4.c) ELF 退出清理，0x5a1c8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1787c 调用 \_\_cxa\_finalize，再调用 0x18c74 并将该字节置 1。
 - [0x186f8](functions/0x186f8.c) 调用 memset 按字节填充内存。
 - [0x18e8c](functions/0x18e8c.c) 将调用转交给 av\_mallocz。
+- [0x198d0](functions/0x198d0.c) 读取并返回 param\_1 偏移 8 处的字段。
 
 ## 调用线索
 
-[0x18cd4](functions/0x18cd4.c) → [0x18c74](functions/0x18c74.c) · [0x18e8c](functions/0x18e8c.c) → [0x2490c](functions/0x2490c.c) · [0x17800](functions/0x17800.c) → [0x18c50](functions/0x18c50.c) · [0x17ba0](functions/0x17ba0.c) → [0x1a300](functions/0x1a300.c) · [0x18568](functions/0x18568.c) → [0x17c54](functions/0x17c54.c)
+[0x18e8c](functions/0x18e8c.c) → [0x2490c](functions/0x2490c.c) · [0x17800](functions/0x17800.c) → [0x18c50](functions/0x18c50.c) · [0x17ba0](functions/0x17ba0.c) → [0x1a300](functions/0x1a300.c) · [0x18568](functions/0x18568.c) → [0x17c54](functions/0x17c54.c) · [0x18668](functions/0x18668.c) → [0x2490c](functions/0x2490c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `67e4701ad9daac62` 和地址查找待复核项。

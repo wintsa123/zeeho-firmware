@@ -14,7 +14,7 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · TXTRecordGetLength、TXTRecordGetBytesPtr、get\_uint32。以下功能依据静态注释推断。
+共享库 · TXTRecordGetLength、TXTRecordGetBytesPtr、get\_uint32。以下功能依据静态注释推断。
 
 - [0x1133c](functions/0x1133c.c) 读取并返回 param\_1 偏移 6 处的字段。
 - [0x11340](functions/0x11340.c) 读取并返回 param\_1 指向的值。
@@ -29,3 +29,5 @@
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `4c2b951076cfd473` 和地址查找待复核项。

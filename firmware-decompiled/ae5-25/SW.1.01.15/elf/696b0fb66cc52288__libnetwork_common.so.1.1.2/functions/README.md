@@ -6,7 +6,7 @@
 
 正文 171 · 未确认 12 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
-建议从 0x14f64 → 0x14ee0 → 0x14fa8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x14fa8 → 0x150ac → 0x150b4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -70,10 +70,10 @@
 | [0x14ee0](0x14ee0.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x14f04](0x14f04.c) | `FUN_00014f04` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x14f30](0x14f30.c) | `FUN_00014f30` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x14f64](0x14f64.c) | `_FINI_0` | ELF 退出清理，0x28158 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x14ebc 调用 \_\_cxa\_finalize，再调用 0x14f04 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x14f64](0x14f64.c) | `_FINI_0` | ELF 退出清理，0x28158 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x14ebc 调用 \_\_cxa\_finalize，再调用 0x14f04 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x14fa4](0x14fa4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x14fa8](0x14fa8.c) | `network::NMSItemManagerCommon::type` | 直接返回常量 2。 | 已注释 | — |
-| [0x14fac](0x14fac.c) | `network::NMSItemManagerCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014ff4） |
+| [0x14fac](0x14fac.c) | `network::NMSItemManagerCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014ff4） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x14ff6](0x14ff6.c) | `network::NMSItemManagerCommon::deserialization` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x150ac](0x150ac.c) | `accessory::ServiceItem::~ServiceItem` | 析构 ServiceItem 对象。 | 已注释 | — |
 | [0x150b4](0x150b4.c) | `accessory::ServiceItem::~ServiceItem` | 析构 ServiceItem 对象。 | 已注释 | — |
@@ -91,7 +91,7 @@
 | [0x15218](0x15218.c) | `network::NMSItemManagerCommon::~NMSItemManagerCommon` | 析构 NMSItemManagerCommon 对象。 | 已注释 | — |
 | [0x15228](0x15228.c) | `network::NMSItemManagerCommon::~NMSItemManagerCommon` | 析构 NMSItemManagerCommon 对象。 | 已注释 | — |
 | [0x15230](0x15230.c) | `network::NMSNotifyManagerCommon::type` | 直接返回常量 0x82。 | 已注释 | — |
-| [0x15234](0x15234.c) | `network::NMSNotifyManagerCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015264） |
+| [0x15234](0x15234.c) | `network::NMSNotifyManagerCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015264） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x15266](0x15266.c) | `network::NMSNotifyManagerCommon::deserialization` | 功能未能确认；可见对 std::\_\_cxx11::string::assign 的调用。 | 待确认 | — |
 | [0x152f8](0x152f8.c) | `accessory::ServiceNotify::~ServiceNotify` | 析构 ServiceNotify 对象。 | 已注释 | — |
 | [0x15300](0x15300.c) | `accessory::ServiceNotify::~ServiceNotify` | 析构 ServiceNotify 对象。 | 已注释 | — |
@@ -179,7 +179,7 @@
 | [0x15ff8](0x15ff8.c) | `network::NMServiceNotifyFactory::~NMServiceNotifyFactory` | 析构 NMServiceNotifyFactory 对象。 | 已注释 | — |
 | [0x16008](0x16008.c) | `network::NMServiceNotifyFactory::~NMServiceNotifyFactory` | 析构 NMServiceNotifyFactory 对象。 | 已注释 | — |
 | [0x16010](0x16010.c) | `network::NMSReplyCommon::type` | 直接返回常量 1。 | 已注释 | — |
-| [0x16014](0x16014.c) | `network::NMSReplyCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016050） |
+| [0x16014](0x16014.c) | `network::NMSReplyCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016050） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x16054](0x16054.c) | `network::NMSReplyCommon::deserialization` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x16124](0x16124.c) | `network::NMSReplyCommon::~NMSReplyCommon` | 析构 NMSReplyCommon 对象。 | 已注释 | — |
 | [0x1612c](0x1612c.c) | `network::NMSReplyCommon::~NMSReplyCommon` | 析构 NMSReplyCommon 对象。 | 已注释 | — |

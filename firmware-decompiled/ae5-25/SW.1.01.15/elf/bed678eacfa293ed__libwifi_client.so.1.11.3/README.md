@@ -16,16 +16,18 @@
 
 无线网络。以下功能依据静态注释推断。
 
-- [0x15704](functions/0x15704.c) ELF 退出清理，0x2b158 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x15638 调用 \_\_cxa\_finalize，再调用 0x156a4 并将该字节置 1。
 - [0x15754](functions/0x15754.c) 析构 sp 对象。
 - [0x157fc](functions/0x157fc.c) 析构 ServiceItem 对象。
+- [0x15804](functions/0x15804.c) 析构 ServiceItem 对象。
 
 ## 调用线索
 
-[0x15704](functions/0x15704.c) → [0x156a4](functions/0x156a4.c) · [0x15380](functions/0x15380.c) → [0x15680](functions/0x15680.c) · [0x15aa8](functions/0x15aa8.c) → [0x1578c](functions/0x1578c.c) · [0x15ab2](functions/0x15ab2.c) → [0x1578c](functions/0x1578c.c) · [0x15cd0](functions/0x15cd0.c) → [0x15b90](functions/0x15b90.c)
+[0x15380](functions/0x15380.c) → [0x15680](functions/0x15680.c) · [0x15704](functions/0x15704.c) → [0x156a4](functions/0x156a4.c) · [0x15aa8](functions/0x15aa8.c) → [0x1578c](functions/0x1578c.c) · [0x15ab2](functions/0x15ab2.c) → [0x1578c](functions/0x1578c.c) · [0x15cd0](functions/0x15cd0.c) → [0x15b90](functions/0x15b90.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `bed678eacfa293ed` 和地址查找待复核项。

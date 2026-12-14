@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：记录下载进度并把输入直接传给手机端进度信号。此处没有换算或封顶操作。
 // 名称：slots_downloadProgress
 // 地址：0x185f4
 // 组件：libotamodule.so

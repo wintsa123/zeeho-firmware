@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、getInterfaceDescriptor、onAsBinder。以下功能依据静态注释推断。
+共享库 · getInterfaceDescriptor、onAsBinder。以下功能依据静态注释推断。
 
-- [0x29c38](functions/0x29c38.c) ELF 退出清理，0x5250c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x29ab8 调用 \_\_cxa\_finalize，再调用 0x29bd8 并将该字节置 1。
 - [0x29c7c](functions/0x29c7c.c) IDiscPlayerCallback：读取 InterfaceDescriptor。
 - [0x29c98](functions/0x29c98.c) BpInterface：处理 AsBinder 事件。
+- [0x29c9c](functions/0x29c9c.c) BnInterface：处理 AsBinder 事件。
 
 ## 调用线索
 
-[0x29c38](functions/0x29c38.c) → [0x29bd8](functions/0x29bd8.c) · [0x28a10](functions/0x28a10.c) → [0x29bb4](functions/0x29bb4.c) · [0x37930](functions/0x37930.c) → [0x37918](functions/0x37918.c) · [0x379ec](functions/0x379ec.c) → [0x37918](functions/0x37918.c) · [0x37a1c](functions/0x37a1c.c) → [0x37918](functions/0x37918.c)
+[0x28a10](functions/0x28a10.c) → [0x29bb4](functions/0x29bb4.c) · [0x29c38](functions/0x29c38.c) → [0x29bd8](functions/0x29bd8.c) · [0x37930](functions/0x37930.c) → [0x37918](functions/0x37918.c) · [0x379ec](functions/0x379ec.c) → [0x37918](functions/0x37918.c) · [0x37a1c](functions/0x37a1c.c) → [0x37918](functions/0x37918.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `dd463cce63d23d26` 和地址查找待复核项。

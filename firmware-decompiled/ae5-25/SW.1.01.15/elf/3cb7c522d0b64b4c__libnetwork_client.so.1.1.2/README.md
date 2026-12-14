@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、\~sp、setNetworkMsgListener。以下功能依据静态注释推断。
+共享库 · \~sp、setNetworkMsgListener。以下功能依据静态注释推断。
 
-- [0x14264](functions/0x14264.c) ELF 退出清理，0x2713c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x14198 调用 \_\_cxa\_finalize，再调用 0x14204 并将该字节置 1。
 - [0x142b4](functions/0x142b4.c) 析构 sp 对象。
 - [0x14470](functions/0x14470.c) NetworkManager：设置 NetworkMsgListener。
+- [0x144f8](functions/0x144f8.c) NetworkManager：设置 NetworkMsgListener。
 
 ## 调用线索
 
-[0x14264](functions/0x14264.c) → [0x14204](functions/0x14204.c) · [0x14470](functions/0x14470.c) → [0x14330](functions/0x14330.c) · [0x14470](functions/0x14470.c) → [0x14414](functions/0x14414.c) · [0x13eec](functions/0x13eec.c) → [0x141e0](functions/0x141e0.c) · [0x1474c](functions/0x1474c.c) → [0x142ea](functions/0x142ea.c)
+[0x14470](functions/0x14470.c) → [0x14330](functions/0x14330.c) · [0x14470](functions/0x14470.c) → [0x14414](functions/0x14414.c) · [0x13eec](functions/0x13eec.c) → [0x141e0](functions/0x141e0.c) · [0x14264](functions/0x14264.c) → [0x14204](functions/0x14204.c) · [0x1474c](functions/0x1474c.c) → [0x142ea](functions/0x142ea.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `3cb7c522d0b64b4c` 和地址查找待复核项。

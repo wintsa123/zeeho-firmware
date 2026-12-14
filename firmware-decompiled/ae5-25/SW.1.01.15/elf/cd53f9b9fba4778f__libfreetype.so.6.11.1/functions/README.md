@@ -6,7 +6,7 @@
 
 正文 988 · 未确认 744 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 40 · 已解释 0 · 剩余疑点 40
 
-建议从 0x1812c → 0x180a8 → 0x18270 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x18270 → 0x18274 → 0x18278 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -237,7 +237,7 @@
 | [0x180a8](0x180a8.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x180cc](0x180cc.c) | `FUN_000180cc` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x180f8](0x180f8.c) | `FUN_000180f8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1812c](0x1812c.c) | `_FINI_0` | ELF 退出清理，0x7641c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x17634 调用 \_\_cxa\_finalize，再调用 0x180cc 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x1812c](0x1812c.c) | `_FINI_0` | ELF 退出清理，0x7641c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x17634 调用 \_\_cxa\_finalize，再调用 0x180cc 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1816c](0x1816c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x18170](0x18170.c) | `FUN_00018170` | 调用 fclose 关闭文件流。 | 已注释 | — |
 | [0x18184](0x18184.c) | `FUN_00018184` | 功能未能确认；可见对 fseek、fread 的调用。 | 待确认 | — |
@@ -283,39 +283,39 @@
 | [0x18d78](0x18d78.c) | `ft_synthesize_vertical_metrics` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 0x1c 处的操作。 | 待确认 | — |
 | [0x18dc8](0x18dc8.c) | `FT_Select_Metrics` | 功能未能确认；可见对 FT\_DivFix、FT\_MulFix 的调用。 | 待确认 | — |
 | [0x18e34](0x18e34.c) | `FT_Request_Metrics` | 功能未能确认；可见对 FT\_DivFix、FT\_MulDiv 的调用。 | 待确认 | — |
-| [0x19000](0x19000.c) | `FT_Select_Size` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019024） |
+| [0x19000](0x19000.c) | `FT_Select_Size` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019024） .text Thumb，入口 cbz r0, #0x19036。核对间接跳转目标及返回寄存器 |
 | [0x1903c](0x1903c.c) | `FT_Request_Size` | 功能未能确认；可见对 FT\_Request\_Metrics、FT\_Match\_Size 的调用。 | 待确认 | — |
 | [0x1909c](0x1909c.c) | `FT_Set_Char_Size` | 功能未能确认；可见对 FT\_Request\_Size 的调用。 | 待确认 | — |
 | [0x190f8](0x190f8.c) | `FT_Set_Pixel_Sizes` | 功能未能确认；可见对 FT\_Request\_Size 的调用。 | 待确认 | — |
 | [0x19144](0x19144.c) | `FT_Get_Kerning` | 功能未能确认；可见对 FT\_MulFix、FT\_MulDiv 的调用。 | 待确认 | — |
-| [0x191d8](0x191d8.c) | `FT_Get_Track_Kerning` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001920a） |
+| [0x191d8](0x191d8.c) | `FT_Get_Track_Kerning` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001920a） .text Thumb，入口 cbz r0, #0x19212。核对间接跳转目标及返回寄存器 |
 | [0x19220](0x19220.c) | `FT_Select_Charmap` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
 | [0x19270](0x19270.c) | `FT_Get_Charmap_Index` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x192a8](0x192a8.c) | `FT_Get_Char_Index` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000192b2） |
+| [0x192a8](0x192a8.c) | `FT_Get_Char_Index` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000192b2） .text Thumb，入口 cbz r0, #0x192b4。核对间接跳转目标及返回寄存器 |
 | [0x192b8](0x192b8.c) | `FT_Get_Next_Char` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
 | [0x192fc](0x192fc.c) | `FT_Get_First_Char` | 功能未能确认；可见对 FT\_Get\_Char\_Index、FT\_Get\_Next\_Char 的调用。 | 待确认 | — |
-| [0x19338](0x19338.c) | `FT_Get_Name_Index` | 功能未能确认；可见将 0xfffffffe 写入 iVar4 偏移 0x24 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001935e） |
-| [0x19390](0x19390.c) | `FT_Get_Glyph_Name` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000193d0） |
-| [0x19410](0x19410.c) | `FT_Get_Postscript_Name` | 功能未能确认；可见将 0xfffffffe 写入 iVar4 偏移 0x1c 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001942c） |
-| [0x19460](0x19460.c) | `FT_Get_Sfnt_Table` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019488） |
-| [0x19498](0x19498.c) | `FT_Load_Sfnt_Table` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000194d4） |
+| [0x19338](0x19338.c) | `FT_Get_Name_Index` | 功能未能确认；可见将 0xfffffffe 写入 iVar4 偏移 0x24 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001935e） .text Thumb，入口 cbz r0, #0x1937e。核对间接跳转目标及返回寄存器 |
+| [0x19390](0x19390.c) | `FT_Get_Glyph_Name` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000193d0） .text Thumb，入口 cmp r2, #0。核对间接跳转目标及返回寄存器 |
+| [0x19410](0x19410.c) | `FT_Get_Postscript_Name` | 功能未能确认；可见将 0xfffffffe 写入 iVar4 偏移 0x1c 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001942c） .text Thumb，入口 cbz r0, #0x19458。核对间接跳转目标及返回寄存器 |
+| [0x19460](0x19460.c) | `FT_Get_Sfnt_Table` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019488） .text Thumb，入口 cbz r0, #0x1948e。核对间接跳转目标及返回寄存器 |
+| [0x19498](0x19498.c) | `FT_Load_Sfnt_Table` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000194d4） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x194e8](0x194e8.c) | `FT_Sfnt_Table_Info` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
 | [0x19538](0x19538.c) | `FT_Get_CMap_Language_ID` | 功能未能确认；检查条件 \*param\_1 != 0。 | 待确认 | — |
 | [0x19574](0x19574.c) | `FT_Get_CMap_Format` | 功能未能确认；检查条件 \*param\_1 != 0。 | 待确认 | — |
 | [0x195b0](0x195b0.c) | `FT_Set_Charmap` | 功能未能确认；可见对 FT\_Get\_CMap\_Format 的调用。 | 待确认 | — |
 | [0x195f0](0x195f0.c) | `FUN_000195f0` | 功能未能确认；可见对 FT\_Get\_CMap\_Format 的调用。 | 待确认 | — |
-| [0x19620](0x19620.c) | `FT_Face_GetCharVariantIndex` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019668） |
+| [0x19620](0x19620.c) | `FT_Face_GetCharVariantIndex` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019668） .text Thumb，入口 cbz r0, #0x19642。核对间接跳转目标及返回寄存器 |
 | [0x1966c](0x1966c.c) | `FT_Face_GetCharVariantIsDefault` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x19698](0x19698.c) | `FT_Face_GetVariantSelectors` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x000196b2） |
-| [0x196bc](0x196bc.c) | `FT_Face_GetVariantsOfChar` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x000196da） |
-| [0x196e4](0x196e4.c) | `FT_Face_GetCharsOfVariant` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019702） |
+| [0x19698](0x19698.c) | `FT_Face_GetVariantSelectors` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x000196b2） .text Thumb，入口 cbz r0, #0x196b8。核对间接跳转目标及返回寄存器 |
+| [0x196bc](0x196bc.c) | `FT_Face_GetVariantsOfChar` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x000196da） .text Thumb，入口 cbz r0, #0x196e0。核对间接跳转目标及返回寄存器 |
+| [0x196e4](0x196e4.c) | `FT_Face_GetCharsOfVariant` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019702） .text Thumb，入口 cbz r0, #0x19708。核对间接跳转目标及返回寄存器 |
 | [0x1970c](0x1970c.c) | `FT_Activate_Size` | 功能未能确认；可见将 param\_1 写入 iVar1 偏移 0x58 处的操作。 | 待确认 | — |
 | [0x19720](0x19720.c) | `FT_Lookup_Renderer` | 功能未能确认；检查条件 param\_1 != 0。 | 待确认 | — |
 | [0x1975c](0x1975c.c) | `FT_Get_Renderer` | 将调用转交给 FT\_Lookup\_Renderer。 | 已注释 | — |
 | [0x19764](0x19764.c) | `FT_Get_Module` | 功能未能确认；可见比较两个字符串的操作。 | 待确认 | — |
 | [0x197a8](0x197a8.c) | `FT_Get_Module_Interface` | 功能未能确认；可见对 FT\_Get\_Module 的调用。 | 待确认 | — |
 | [0x197b8](0x197b8.c) | `ft_module_get_service` | 功能未能确认；通过 \*param\_1 + 0x20 处的函数指针间接调用。 | 待确认 | — |
-| [0x19800](0x19800.c) | `ft_property_do` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001987c） |
+| [0x19800](0x19800.c) | `ft_property_do` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001987c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x198a0](0x198a0.c) | `FT_Property_Set` | 将调用转交给 ft\_property\_do，不传入参数。 | 已注释 | — |
 | [0x198b0](0x198b0.c) | `FT_Property_Get` | 将调用转交给 ft\_property\_do，不传入参数。 | 已注释 | — |
 | [0x198c0](0x198c0.c) | `FT_Reference_Library` | 功能未能确认。 | 待确认 | — |
@@ -334,7 +334,7 @@
 | [0x19ec8](0x19ec8.c) | `FT_Outline_Get_Orientation` | 功能未能确认；可见对 FT\_Outline\_Get\_CBox、FT\_MSB 的调用。 | 待确认 | — |
 | [0x19f94](0x19f94.c) | `FT_Get_Sfnt_Name_Count` | 功能未能确认。 | 待确认 | — |
 | [0x19fa8](0x19fa8.c) | `FT_Stream_OpenMemory` | 功能未能确认。 | 待确认 | — |
-| [0x19fb8](0x19fb8.c) | `FT_Stream_Close` | 功能未能确认；通过 param\_1 + 0x18 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019fbe） |
+| [0x19fb8](0x19fb8.c) | `FT_Stream_Close` | 功能未能确认；通过 param\_1 + 0x18 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019fbe） .text Thumb，入口 cbz r0, #0x19fc0。核对间接跳转目标及返回寄存器 |
 | [0x19fc4](0x19fc4.c) | `FT_Stream_Seek` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 8 处的操作。 | 待确认 | — |
 | [0x19fe8](0x19fe8.c) | `FT_Raccess_Guess` | 功能未能确认；可见对 FT\_Stream\_Seek 的调用。 | 待确认 | — |
 | [0x1a05c](0x1a05c.c) | `FT_Stream_Skip` | 功能未能确认；可见对 FT\_Stream\_Seek 的调用。 | 待确认 | — |
@@ -375,7 +375,7 @@
 | [0x1aa00](0x1aa00.c) | `ft_mem_alloc` | 功能未能确认；可见对 ft\_mem\_qalloc 的调用。 | 待确认 | — |
 | [0x1aa3c](0x1aa3c.c) | `FT_GlyphLoader_New` | 功能未能确认；可见对 ft\_mem\_alloc 的调用。 | 待确认 | — |
 | [0x1aa5c](0x1aa5c.c) | `FUN_0001aa5c` | 功能未能确认；可见对 strlen、ft\_mem\_alloc 的调用。 | 待确认 | — |
-| [0x1abd8](0x1abd8.c) | `ft_mem_free` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001abdc） |
+| [0x1abd8](0x1abd8.c) | `ft_mem_free` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001abdc） .text Thumb，入口 cbz r1, #0x1abde。核对间接跳转目标及返回寄存器 |
 | [0x1abe0](0x1abe0.c) | `FT_GlyphLoader_Reset` | 功能未能确认；可见对 ft\_mem\_free、FT\_GlyphLoader\_Rewind 的调用。 | 待确认 | — |
 | [0x1ac2c](0x1ac2c.c) | `FT_GlyphLoader_Done` | 功能未能确认；可见对 FT\_GlyphLoader\_Reset、ft\_mem\_free 的调用。 | 待确认 | — |
 | [0x1ac48](0x1ac48.c) | `FT_Stream_New` | 功能未能确认；可见对 ft\_mem\_alloc、FT\_Stream\_OpenMemory 的调用。 | 待确认 | — |
@@ -454,7 +454,7 @@
 | [0x1d814](0x1d814.c) | `FUN_0001d814` | 功能未能确认；可见对 FT\_MulDiv 的调用。 | 待确认 | — |
 | [0x1d888](0x1d888.c) | `FT_Outline_Get_BBox` | 功能未能确认；可见对 FT\_Outline\_Decompose 的调用。 | 待确认 | — |
 | [0x1d9c0](0x1d9c0.c) | `FT_Get_BDF_Charset_ID` | 功能未能确认；检查条件 param\_1 != 0。 | 待确认 | — |
-| [0x1da08](0x1da08.c) | `FT_Get_BDF_Property` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001da34） |
+| [0x1da08](0x1da08.c) | `FT_Get_BDF_Property` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001da34） .text Thumb，入口 movs r3, #0。核对间接跳转目标及返回寄存器 |
 | [0x1da44](0x1da44.c) | `FT_Bitmap_New` | 功能未能确认。 | 待确认 | — |
 | [0x1da54](0x1da54.c) | `FT_Bitmap_Copy` | 功能未能确认；可见对 ft\_mem\_qalloc、ft\_mem\_qrealloc 的调用。 | 待确认 | — |
 | [0x1daf4](0x1daf4.c) | `ft_gray_for_premultiplied_srgb_bgra` | 功能未能确认；可见对 FT\_MulDiv 的调用。 | 待确认 | — |
@@ -477,9 +477,9 @@
 | [0x1e750](0x1e750.c) | `FT_Glyph_Copy` | 功能未能确认；可见对 FT\_Done\_Glyph 的调用。 | 待确认 | — |
 | [0x1e7b4](0x1e7b4.c) | `FT_Get_Glyph` | 功能未能确认；可见对 FT\_Lookup\_Renderer、FT\_Done\_Glyph 的调用。 | 待确认 | — |
 | [0x1e858](0x1e858.c) | `FT_Glyph_To_Bitmap` | 功能未能确认；可见对 FT\_Render\_Glyph\_Internal、FT\_Glyph\_Transform 的调用。 | 待确认 | — |
-| [0x1e9b4](0x1e9b4.c) | `FT_TrueTypeGX_Validate` | 功能未能确认；可见对 ft\_module\_get\_service 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e9e2） |
+| [0x1e9b4](0x1e9b4.c) | `FT_TrueTypeGX_Validate` | 功能未能确认；可见对 ft\_module\_get\_service 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e9e2） .text Thumb，入口 cbz r0, #0x1e9f0。核对间接跳转目标及返回寄存器 |
 | [0x1e9f8](0x1e9f8.c) | `FT_TrueTypeGX_Free` | 功能未能确认；可见对 ft\_mem\_free 的调用。 | 待确认 | — |
-| [0x1ea04](0x1ea04.c) | `FT_ClassicKern_Validate` | 功能未能确认；可见对 ft\_module\_get\_service 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001ea28） |
+| [0x1ea04](0x1ea04.c) | `FT_ClassicKern_Validate` | 功能未能确认；可见对 ft\_module\_get\_service 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001ea28） .text Thumb，入口 cbz r0, #0x1ea32。核对间接跳转目标及返回寄存器 |
 | [0x1ea3c](0x1ea3c.c) | `FT_ClassicKern_Free` | 功能未能确认；可见对 ft\_mem\_free 的调用。 | 待确认 | — |
 | [0x1ea40](0x1ea40.c) | `FT_Library_SetLcdFilterWeights` | 直接返回常量 7。 | 已注释 | — |
 | [0x1ea44](0x1ea44.c) | `FT_Library_SetLcdFilter` | 直接返回常量 7。 | 已注释 | — |
@@ -490,16 +490,16 @@
 | [0x1eb54](0x1eb54.c) | `FT_Set_Var_Design_Coordinates` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
 | [0x1eb90](0x1eb90.c) | `FT_Set_MM_Blend_Coordinates` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
 | [0x1ebcc](0x1ebcc.c) | `FT_Set_Var_Blend_Coordinates` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x1ebd0](0x1ebd0.c) | `FT_OpenType_Validate` | 功能未能确认；可见对 ft\_module\_get\_service 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001ec32） |
+| [0x1ebd0](0x1ebd0.c) | `FT_OpenType_Validate` | 功能未能确认；可见对 ft\_module\_get\_service 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001ec32） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1ec4c](0x1ec4c.c) | `FT_OpenType_Free` | 功能未能确认；可见对 ft\_mem\_free 的调用。 | 待确认 | — |
 | [0x1ec58](0x1ec58.c) | `FUN_0001ec58` | 功能未能确认；可见对 FT\_Stream\_EnterFrame、FT\_Stream\_ExitFrame 的调用。 | 待确认 | — |
 | [0x1ecf4](0x1ecf4.c) | `FUN_0001ecf4` | 功能未能确认；可见对 FT\_Stream\_Seek 的调用。 | 待确认 | — |
 | [0x1ed7c](0x1ed7c.c) | `FT_Face_CheckTrueTypePatents` | 功能未能确认；可见对 FT\_Stream\_Seek、FT\_Stream\_ReadUShort 的调用。 | 待确认 | — |
 | [0x1eebc](0x1eebc.c) | `FT_Face_SetUnpatentedHinting` | 直接返回常量 0。 | 已注释 | — |
 | [0x1eec0](0x1eec0.c) | `FUN_0001eec0` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x1ef00](0x1ef00.c) | `FT_Get_PFR_Metrics` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001ef2c） |
-| [0x1ef6c](0x1ef6c.c) | `FT_Get_PFR_Kerning` | 功能未能确认；可见对 FT\_Get\_Kerning 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001ef94） |
-| [0x1efac](0x1efac.c) | `FT_Get_PFR_Advance` | 功能未能确认；通过 iVar1 + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001efc6） |
+| [0x1ef00](0x1ef00.c) | `FT_Get_PFR_Metrics` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001ef2c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1ef6c](0x1ef6c.c) | `FT_Get_PFR_Kerning` | 功能未能确认；可见对 FT\_Get\_Kerning 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001ef94） .text Thumb，入口 cbz r0, #0x1ef96。核对间接跳转目标及返回寄存器 |
+| [0x1efac](0x1efac.c) | `FT_Get_PFR_Advance` | 功能未能确认；通过 iVar1 + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001efc6） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1efcc](0x1efcc.c) | `FUN_0001efcc` | 功能未能确认；可见将 0 写入 param\_1 偏移 4 处的操作。 | 待确认 | — |
 | [0x1f084](0x1f084.c) | `FUN_0001f084` | 功能未能确认；可见将 1 写入 param\_1 偏移 7 处的操作。 | 待确认 | — |
 | [0x1f0f0](0x1f0f0.c) | `FUN_0001f0f0` | 功能未能确认；可见对 ft\_mem\_realloc 的调用。 | 待确认 | — |
@@ -532,12 +532,12 @@
 | [0x20ac0](0x20ac0.c) | `FT_Glyph_StrokeBorder` | 功能未能确认；可见对 FT\_Glyph\_Copy、FT\_Outline\_GetOutsideBorder 的调用。 | 待确认 | — |
 | [0x20b88](0x20b88.c) | `FT_GlyphSlot_Oblique` | 功能未能确认；可见对 FT\_Outline\_Transform 的调用。 | 待确认 | — |
 | [0x20bbc](0x20bbc.c) | `FT_GlyphSlot_Embolden` | 功能未能确认；可见对 FT\_Outline\_EmboldenXY、FT\_GlyphSlot\_Own\_Bitmap 的调用。 | 待确认 | — |
-| [0x20c98](0x20c98.c) | `FT_Get_PS_Font_Info` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020cbc） |
-| [0x20ccc](0x20ccc.c) | `FT_Has_PS_Glyph_Names` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020cec） |
-| [0x20cfc](0x20cfc.c) | `FT_Get_PS_Font_Private` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020d20） |
-| [0x20d30](0x20d30.c) | `FT_Get_PS_Font_Value` | 功能未能确认；检查条件 param\_1 != 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020d6e） |
-| [0x20d7c](0x20d7c.c) | `FT_Get_WinFNT_Header` | 功能未能确认；可见将 0xfffffffe 写入 iVar4 偏移 0x2c 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020d9a） |
-| [0x20dd0](0x20dd0.c) | `FT_Get_X11_Font_Format` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020dde） |
+| [0x20c98](0x20c98.c) | `FT_Get_PS_Font_Info` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020cbc） .text Thumb，入口 cbz r0, #0x20cc2。核对间接跳转目标及返回寄存器 |
+| [0x20ccc](0x20ccc.c) | `FT_Has_PS_Glyph_Names` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020cec） .text Thumb，入口 cbz r0, #0x20cf2。核对间接跳转目标及返回寄存器 |
+| [0x20cfc](0x20cfc.c) | `FT_Get_PS_Font_Private` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020d20） .text Thumb，入口 cbz r0, #0x20d26。核对间接跳转目标及返回寄存器 |
+| [0x20d30](0x20d30.c) | `FT_Get_PS_Font_Value` | 功能未能确认；检查条件 param\_1 != 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020d6e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x20d7c](0x20d7c.c) | `FT_Get_WinFNT_Header` | 功能未能确认；可见将 0xfffffffe 写入 iVar4 偏移 0x2c 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020d9a） .text Thumb，入口 cbz r0, #0x20dc6。核对间接跳转目标及返回寄存器 |
+| [0x20dd0](0x20dd0.c) | `FT_Get_X11_Font_Format` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020dde） .text Thumb，入口 cbz r0, #0x20de0。核对间接跳转目标及返回寄存器 |
 | [0x20e04](0x20e04.c) | `FUN_00020e04` | 功能未能确认。 | 待确认 | — |
 | [0x20e98](0x20e98.c) | `FUN_00020e98` | 功能未能确认；可见将 1 写入 param\_1 偏移 0x10 处的操作。 | 待确认 | — |
 | [0x20fe0](0x20fe0.c) | `FUN_00020fe0` | 功能未能确认；检查 param\_3 与掩码 0xf 按位与的结果是否为零。 | 待确认 | — |
@@ -567,7 +567,7 @@
 | [0x2214c](0x2214c.c) | `FUN_0002214c` | 功能未能确认；可见对 FT\_GlyphLoader\_CheckSubGlyphs、FT\_Stream\_Pos 的调用。 | 待确认 | — |
 | [0x222f4](0x222f4.c) | `FUN_000222f4` | 功能未能确认；可见比较两个字符串的操作。 | 待确认 | — |
 | [0x2233c](0x2233c.c) | `FUN_0002233c` | 功能未能确认；可见对 FT\_Stream\_Pos、FT\_Stream\_ReadFields 的调用。 | 待确认 | — |
-| [0x226d4](0x226d4.c) | `FUN_000226d4` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000226ec） |
+| [0x226d4](0x226d4.c) | `FUN_000226d4` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000226ec） .text Thumb，入口 push {r4, r5, r6, r7}。核对间接跳转目标及返回寄存器 |
 | [0x2272c](0x2272c.c) | `FUN_0002272c` | 功能未能确认；可见对 FT\_Stream\_Pos、FT\_Stream\_Seek 的调用。 | 待确认 | — |
 | [0x2283c](0x2283c.c) | `FUN_0002283c` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
 | [0x22a9c](0x22a9c.c) | `FUN_00022a9c` | 功能未能确认；可见将 0x8a 写入 param\_1 偏移 0xc 处的操作。 | 待确认 | — |
@@ -587,7 +587,7 @@
 | [0x25134](0x25134.c) | `FUN_00025134` | 功能未能确认；可见将 0x81 写入 param\_1 偏移 0xc 处的操作。 | 待确认 | — |
 | [0x251f0](0x251f0.c) | `FUN_000251f0` | 功能未能确认；可见对 FT\_Hypot、FT\_DivFix 的调用。 | 待确认 | — |
 | [0x25240](0x25240.c) | `FUN_00025240` | 功能未能确认；可见将 0x86 写入 param\_1 偏移 0xc 处的操作。 | 待确认 | — |
-| [0x252a8](0x252a8.c) | `FUN_000252a8` | 功能未能确认；可见对 ft\_service\_list\_lookup、FT\_Get\_Module 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000252e6） |
+| [0x252a8](0x252a8.c) | `FUN_000252a8` | 功能未能确认；可见对 ft\_service\_list\_lookup、FT\_Get\_Module 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000252e6） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x252f0](0x252f0.c) | `FUN_000252f0` | 功能未能确认；可见对 ft\_mem\_realloc、memcpy 的调用。 | 待确认 | — |
 | [0x25c54](0x25c54.c) | `FUN_00025c54` | 功能未能确认；可见将 0x86 写入 param\_1 偏移 0xc 处的操作。 | 待确认 | — |
 | [0x25e50](0x25e50.c) | `FUN_00025e50` | 功能未能确认；可见将 0x86 写入 param\_1 偏移 0xc 处的操作。 | 待确认 | — |
@@ -619,7 +619,7 @@
 | [0x2a6b0](0x2a6b0.c) | `FUN_0002a6b0` | 功能未能确认；可见对 FT\_MulDiv 的调用。 | 待确认 | — |
 | [0x2a778](0x2a778.c) | `FUN_0002a778` | 功能未能确认；可见对 FT\_MulDiv 的调用。 | 待确认 | — |
 | [0x2a7f4](0x2a7f4.c) | `FUN_0002a7f4` | 功能未能确认；可见对 ft\_mem\_strcpyn 的调用。 | 待确认 | — |
-| [0x2a86c](0x2a86c.c) | `FUN_0002a86c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002a88e） |
+| [0x2a86c](0x2a86c.c) | `FUN_0002a86c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002a88e） .text Thumb，入口 ldr r3, \[r0, #0x60\]。核对间接跳转目标及返回寄存器 |
 | [0x2a898](0x2a898.c) | `FUN_0002a898` | 功能未能确认；可见对 FT\_Request\_Metrics 的调用。 | 待确认 | — |
 | [0x2a8c8](0x2a8c8.c) | `FUN_0002a8c8` | 功能未能确认；函数体调用了 FUN\_0002a86c。 | 待确认 | — |
 | [0x2a970](0x2a970.c) | `FUN_0002a970` | 功能未能确认；可见对 ft\_mem\_alloc、FT\_Stream\_EnterFrame 的调用。 | 待确认 | — |
@@ -638,7 +638,7 @@
 | [0x2c3bc](0x2c3bc.c) | `FUN_0002c3bc` | 功能未能确认；可见对 ft\_mem\_realloc 的调用。 | 待确认 | — |
 | [0x2c440](0x2c440.c) | `FUN_0002c440` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
 | [0x2c48c](0x2c48c.c) | `FUN_0002c48c` | 功能未能确认；可见对 FT\_Stream\_ReleaseFrame、ft\_mem\_free 的调用。 | 待确认 | — |
-| [0x2c4b8](0x2c4b8.c) | `FUN_0002c4b8` | 功能未能确认；可见对 FT\_Get\_Module、ft\_module\_get\_service 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002c50a） |
+| [0x2c4b8](0x2c4b8.c) | `FUN_0002c4b8` | 功能未能确认；可见对 FT\_Get\_Module、ft\_module\_get\_service 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002c50a） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2c520](0x2c520.c) | `FUN_0002c520` | 功能未能确认；可见对 ft\_module\_get\_service、strcmp 的调用。 | 待确认 | — |
 | [0x2c590](0x2c590.c) | `FUN_0002c590` | 功能未能确认；可见对 ft\_mem\_realloc、FT\_Stream\_Seek 的调用。 | 待确认 | — |
 | [0x2c7cc](0x2c7cc.c) | `FUN_0002c7cc` | 功能未能确认；可见返回表达式 uVar1 - 0x8b。 | 待确认 | — |
@@ -646,7 +646,7 @@
 | [0x2c8e4](0x2c8e4.c) | `FUN_0002c8e4` | 功能未能确认；可见返回表达式 iVar2 &gt;&gt; 0x10。 | 待确认 | — |
 | [0x2c908](0x2c908.c) | `FUN_0002c908` | 功能未能确认；根据 iVar5 分派处理分支。 | 待确认 | — |
 | [0x2cb34](0x2cb34.c) | `FUN_0002cb34` | 功能未能确认；可见对 FT\_DivFix 的调用。 | 待确认 | — |
-| [0x2ccb0](0x2ccb0.c) | `FUN_0002ccb0` | 功能未能确认；检查条件 param\_2 != 0xffff。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002ccc8） |
+| [0x2ccb0](0x2ccb0.c) | `FUN_0002ccb0` | 功能未能确认；检查条件 param\_2 != 0xffff。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002ccc8） .text Thumb，入口 movw r3, #0xffff。核对间接跳转目标及返回寄存器 |
 | [0x2cd58](0x2cd58.c) | `FUN_0002cd58` | 功能未能确认；可见对 ft\_mem\_alloc 的调用。 | 待确认 | — |
 | [0x2ce30](0x2ce30.c) | `FUN_0002ce30` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x2ce94](0x2ce94.c) | `FUN_0002ce94` | 功能未能确认。 | 待确认 | — |
@@ -656,7 +656,7 @@
 | [0x2d03c](0x2d03c.c) | `FUN_0002d03c` | 功能未能确认。 | 待确认 | — |
 | [0x2d04c](0x2d04c.c) | `FUN_0002d04c` | 功能未能确认；可见返回表达式 iVar2 &lt;&lt; 0x10。 | 待确认 | — |
 | [0x2d0a0](0x2d0a0.c) | `FUN_0002d0a0` | 功能未能确认；可见返回表达式 iVar1 &lt;&lt; 0x10。 | 待确认 | — |
-| [0x2d0f0](0x2d0f0.c) | `FUN_0002d0f0` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002d116） |
+| [0x2d0f0](0x2d0f0.c) | `FUN_0002d0f0` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002d116） .text Thumb，入口 ldr r3, \[r0, #0x60\]。核对间接跳转目标及返回寄存器 |
 | [0x2d120](0x2d120.c) | `FUN_0002d120` | 功能未能确认；可见对 FT\_Select\_Metrics、FT\_MulDiv 的调用。 | 待确认 | — |
 | [0x2d2d0](0x2d2d0.c) | `FUN_0002d2d0` | 功能未能确认；可见对 ft\_mem\_alloc 的调用。 | 待确认 | — |
 | [0x2d378](0x2d378.c) | `FUN_0002d378` | 功能未能确认。 | 待确认 | — |
@@ -698,7 +698,7 @@
 | [0x326d4](0x326d4.c) | `FUN_000326d4` | 功能未能确认；可见对 FT\_RoundFix、FT\_Outline\_Transform 的调用。 | 待确认 | — |
 | [0x32a98](0x32a98.c) | `FUN_00032a98` | 功能未能确认；可见对 FT\_DivFix 的调用。 | 待确认 | — |
 | [0x32b48](0x32b48.c) | `FUN_00032b48` | 功能未能确认；可见对 ft\_mem\_realloc 的调用。 | 待确认 | — |
-| [0x32bac](0x32bac.c) | `FUN_00032bac` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00032bce） |
+| [0x32bac](0x32bac.c) | `FUN_00032bac` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00032bce） .text Thumb，入口 ldr r3, \[r0, #0x60\]。核对间接跳转目标及返回寄存器 |
 | [0x32bd8](0x32bd8.c) | `FUN_00032bd8` | 功能未能确认；可见对 FT\_Request\_Metrics 的调用。 | 待确认 | — |
 | [0x32c00](0x32c00.c) | `FUN_00032c00` | 功能未能确认；函数体调用了 FUN\_00032bac。 | 待确认 | — |
 | [0x33824](0x33824.c) | `FUN_00033824` | 功能未能确认；可见对 FT\_Stream\_Seek、FT\_Stream\_EnterFrame 的调用。 | 待确认 | — |
@@ -814,7 +814,7 @@
 | [0x40118](0x40118.c) | `FUN_00040118` | 功能未能确认；可见对 FT\_Stream\_OpenMemory、png\_create\_read\_struct 的调用。 | 待确认 | — |
 | [0x403b8](0x403b8.c) | `FUN_000403b8` | 功能未能确认；函数体调用了 FUN\_00040118。 | 待确认 | — |
 | [0x40404](0x40404.c) | `FUN_00040404` | 功能未能确认；可见对 FT\_Stream\_Pos、FT\_Bitmap\_New 的调用。 | 待确认 | — |
-| [0x40760](0x40760.c) | `FUN_00040760` | 功能未能确认；可见对 png\_get\_io\_ptr、FT\_Stream\_EnterFrame 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00040b72、0x00040922） |
+| [0x40760](0x40760.c) | `FUN_00040760` | 功能未能确认；可见对 png\_get\_io\_ptr、FT\_Stream\_EnterFrame 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00040b72、0x00040922） .text Thumb，入口 push {r3, r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
 | [0x40e6c](0x40e6c.c) | `FUN_00040e6c` | 功能未能确认；函数体调用了 FUN\_00050288。 | 待确认 | — |
 | [0x40fbc](0x40fbc.c) | `FUN_00040fbc` | 功能未能确认；可见将 0 写入 uVar12 偏移 0x14 处的操作。 | 待确认 | — |
 | [0x41128](0x41128.c) | `FUN_00041128` | 功能未能确认；检查条件 param\_2 &lt; 1。 | 待确认 | — |
@@ -896,7 +896,7 @@
 | [0x4aaec](0x4aaec.c) | `FUN_0004aaec` | 功能未能确认；可见调用方 FTC\_Manager\_RemoveFaceID。 | 待确认 | — |
 | [0x4abdc](0x4abdc.c) | `FUN_0004abdc` | 功能未能确认；可见对 FT\_Done\_Face 的调用。 | 待确认 | — |
 | [0x4ac00](0x4ac00.c) | `FUN_0004ac00` | 功能未能确认；可见对 ft\_mem\_realloc 的调用。 | 待确认 | — |
-| [0x4ad38](0x4ad38.c) | `FUN_0004ad38` | 功能未能确认；可见将 0 写入 param\_2 偏移 8 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004adc6） |
+| [0x4ad38](0x4ad38.c) | `FUN_0004ad38` | 功能未能确认；可见将 0 写入 param\_2 偏移 8 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004adc6） .text Thumb，入口 ldrh r3, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x4adc8](0x4adc8.c) | `FUN_0004adc8` | 功能未能确认；可见调用方 FTC\_Manager\_Reset。 | 待确认 | — |
 | [0x4ae10](0x4ae10.c) | `FUN_0004ae10` | 功能未能确认；可见对 ft\_mem\_free 的调用。 | 待确认 | — |
 | [0x4aecc](0x4aecc.c) | `FUN_0004aecc` | 功能未能确认；可见调用方 FTC\_ImageCache\_New。 | 待确认 | — |
@@ -998,9 +998,9 @@
 | [0x4ff08](0x4ff08.c) | `FUN_0004ff08` | 功能未能确认；检查 bVar2 与掩码 0x7f 按位与的结果是否为零。 | 待确认 | — |
 | [0x4ffc8](0x4ffc8.c) | `FUN_0004ffc8` | 功能未能确认；检查条件 \*param\_1 == 0x75。 | 待确认 | — |
 | [0x500b4](0x500b4.c) | `FUN_000500b4` | 功能未能确认；可见对 ft\_mem\_realloc、strcmp 的调用。 | 待确认 | — |
-| [0x50288](0x50288.c) | `FUN_00050288` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000502b8） |
+| [0x50288](0x50288.c) | `FUN_00050288` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000502b8） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
 | [0x504e4](0x504e4.c) | `FUN_000504e4` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0x50500](0x50500.c) | `FUN_00050500` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00050540） |
-| [0x50506](0x50506.c) | `FUN_00050506` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00050540） |
+| [0x50500](0x50500.c) | `FUN_00050500` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00050540） .text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段 |
+| [0x50506](0x50506.c) | `FUN_00050506` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00050540） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x50794](0x50794.c) | `FUN_00050794` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
 | [0x507bc](0x507bc.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

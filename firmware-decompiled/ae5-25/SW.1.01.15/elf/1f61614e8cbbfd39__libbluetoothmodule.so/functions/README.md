@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,363 · 未确认 234 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 89 · 已解释 0 · 剩余疑点 89
+正文 1,363 · 未确认 233 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 89 · 已解释 0 · 剩余疑点 89
 
-建议从 0x449c4 → 0x2b690 → 0x2b696 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x449c4 → 0x2b6ea → 0x3ae5c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -625,7 +625,7 @@
 | [0x2afb4](0x2afb4.c) | `FUN_0002afb4` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x2afd8](0x2afd8.c) | `FUN_0002afd8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2b004](0x2b004.c) | `FUN_0002b004` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x2b038](0x2b038.c) | `_FINI_0` | ELF 退出清理，0x69da8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x2ae9c 调用 \_\_cxa\_finalize，再调用 0x2afd8 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x2b038](0x2b038.c) | `_FINI_0` | ELF 退出清理，0x69da8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x2ae9c 调用 \_\_cxa\_finalize，再调用 0x2afd8 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x2b078](0x2b078.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2b07c](0x2b07c.c) | `spappframework::Module::getModuleObj` | Module：读取 ModuleObj。 | 已注释 | — |
 | [0x2b080](0x2b080.c) | `BtScreenTransferProgram::untaked` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -648,13 +648,13 @@
 | [0x2b0cc](0x2b0cc.c) | `std::_Sp_counted_ptr<BtAudioTransferProgram*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr` | 析构 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x2b0ce](0x2b0ce.c) | `std::_Sp_counted_ptr<BtPhoneTransferProgram*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr` | 析构 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x2b0d0](0x2b0d0.c) | `BtAudioRearTransferProgram::~BtAudioRearTransferProgram` | 析构 BtAudioRearTransferProgram 对象。 | 已注释 | — |
-| [0x2b0d2](0x2b0d2.c) | `std::_Sp_counted_ptr<BtScreenTransferProgram*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002b0da） |
+| [0x2b0d2](0x2b0d2.c) | `std::_Sp_counted_ptr<BtScreenTransferProgram*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002b0da） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x2b0de](0x2b0de.c) | `std::_Sp_counted_ptr<BtScreenTransferProgram*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr：查询对象的删除器。 | 已注释 | — |
-| [0x2b0e2](0x2b0e2.c) | `std::_Sp_counted_ptr<BtUiTransferProgram*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002b0ea） |
+| [0x2b0e2](0x2b0e2.c) | `std::_Sp_counted_ptr<BtUiTransferProgram*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002b0ea） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x2b0ee](0x2b0ee.c) | `std::_Sp_counted_ptr<BtUiTransferProgram*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr：查询对象的删除器。 | 已注释 | — |
-| [0x2b0f2](0x2b0f2.c) | `std::_Sp_counted_ptr<BtAudioTransferProgram*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002b0fa） |
+| [0x2b0f2](0x2b0f2.c) | `std::_Sp_counted_ptr<BtAudioTransferProgram*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002b0fa） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x2b0fe](0x2b0fe.c) | `std::_Sp_counted_ptr<BtAudioTransferProgram*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr：查询对象的删除器。 | 已注释 | — |
-| [0x2b102](0x2b102.c) | `std::_Sp_counted_ptr<BtPhoneTransferProgram*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002b10a） |
+| [0x2b102](0x2b102.c) | `std::_Sp_counted_ptr<BtPhoneTransferProgram*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002b10a） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x2b10e](0x2b10e.c) | `std::_Sp_counted_ptr<BtPhoneTransferProgram*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr：查询对象的删除器。 | 已注释 | — |
 | [0x2b112](0x2b112.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<BtProfileType,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
 | [0x2b11a](0x2b11a.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<BtConnState,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
@@ -681,11 +681,11 @@
 | [0x2b22e](0x2b22e.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<_BTAddr,true>::Create` | 为 Qt 元类型实例创建存储并初始化。 | 已注释 | — |
 | [0x2b24e](0x2b24e.c) | `FUN_0002b24e` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
 | [0x2b27e](0x2b27e.c) | `FUN_0002b27e` | 执行内存屏障（DataMemoryBarrier）。 | 已注释 | — |
-| [0x2b284](0x2b284.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<BlueToothModuleImpl,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002b28c） |
-| [0x2b290](0x2b290.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<SysEvent,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002b298） |
-| [0x2b29c](0x2b29c.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<BlueToothModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002b2a4） |
-| [0x2b2a8](0x2b2a8.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<DeviceListBluetooth,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002b2b0） |
-| [0x2b2b4](0x2b2b4.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<BtPhoneModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002b2bc） |
+| [0x2b284](0x2b284.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<BlueToothModuleImpl,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002b28c） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x2b290](0x2b290.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<SysEvent,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002b298） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x2b29c](0x2b29c.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<BlueToothModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002b2a4） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x2b2a8](0x2b2a8.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<DeviceListBluetooth,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002b2b0） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x2b2b4](0x2b2b4.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<BtPhoneModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002b2bc） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x2b2c0](0x2b2c0.c) | `FUN_0002b2c0` | 功能未能确认；可见对 strlen、std::\_\_cxx11::string::\_M\_create 的调用。 | 待确认 | — |
 | [0x2b306](0x2b306.c) | `QByteArray::data` | QByteArray：获取底层数据的指针。 | 已注释 | — |
 | [0x2b340](0x2b340.c) | `QString::toLocal8Bit` | 功能未能确认；可见对 QString::toLocal8Bit\_helper 的调用。 | 待确认 | — |
@@ -704,106 +704,106 @@
 | [0x2b600](0x2b600.c) | `BlueToothModule::initPhoneHistoryData` | BlueToothModule：初始化 PhoneHistoryData。 | 已注释 | — |
 | [0x2b644](0x2b644.c) | `BlueToothModule::initPhoneBookData` | BlueToothModule：初始化 PhoneBookData。 | 已注释 | — |
 | [0x2b68c](0x2b68c.c) | `BlueToothModule::final` | 直接返回常量 0。 | 已注释 | — |
-| [0x2b690](0x2b690.c) | `BlueToothModule::btDisConnectProfileHfp` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29fd4 尾跳到 BlueToothModuleImpl::BTIMPL\_Disconnect\_Profile\_Hfp(void\*)，本件目标 0x39c58。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b696](0x2b696.c) | `BlueToothModule::btDisConnectProfilePbap` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2ae80 尾跳到 BlueToothModuleImpl::BTIMPL\_Disconnect\_Profile\_Pbapc(void\*)，本件目标 0x39d98。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b69c](0x2b69c.c) | `BlueToothModule::btDisConnectAllByAddr` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x292b0 尾跳到 BlueToothModuleImpl::BTIMPL\_Disconnect\_Profile\_All(void\*)，本件目标 0x39ed8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b6a2](0x2b6a2.c) | `BlueToothModule::btstartAutoConnectionAddr` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29a10 尾跳到 BlueToothModuleImpl::BTIMPL\_StartAutoConnectionAddr(void\*)，本件目标 0x3a648。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x2b690](0x2b690.c) | `BlueToothModule::btDisConnectProfileHfp` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29fd4 尾跳到 BlueToothModuleImpl::BTIMPL\_Disconnect\_Profile\_Hfp(void\*)，本件目标 0x39c58。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b696](0x2b696.c) | `BlueToothModule::btDisConnectProfilePbap` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2ae80 尾跳到 BlueToothModuleImpl::BTIMPL\_Disconnect\_Profile\_Pbapc(void\*)，本件目标 0x39d98。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b69c](0x2b69c.c) | `BlueToothModule::btDisConnectAllByAddr` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x292b0 尾跳到 BlueToothModuleImpl::BTIMPL\_Disconnect\_Profile\_All(void\*)，本件目标 0x39ed8。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b6a2](0x2b6a2.c) | `BlueToothModule::btstartAutoConnectionAddr` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29a10 尾跳到 BlueToothModuleImpl::BTIMPL\_StartAutoConnectionAddr(void\*)，本件目标 0x3a648。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x2b6a8](0x2b6a8.c) | `BlueToothModule::btDisConnectProfileA2dp` | 蓝牙模块接口 btDisConnectProfileA2dp 调用 BlueToothModuleImpl::BTIMPL\_Disconnect\_Profile\_A2dpsink。 | 已注释 | — |
-| [0x2b6ae](0x2b6ae.c) | `BlueToothModule::btDisConnectProfileSpp` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a270 尾跳到 BlueToothModuleImpl::BTIMPL\_Disconnect\_Profile\_Spp(void\*)，本件目标 0x3a158。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b6b4](0x2b6b4.c) | `BlueToothModule::btDisConnectProfileHid` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29c10 尾跳到 BlueToothModuleImpl::BTIMPL\_Disconnect\_Profile\_Hid(void\*)，本件目标 0x3a298。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b6ba](0x2b6ba.c) | `BlueToothModule::btStartAutoConnection` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x292c0 尾跳到 BlueToothModuleImpl::BTIMPL\_StartAutoConnection()，本件目标 0x3a3d8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x2b6ae](0x2b6ae.c) | `BlueToothModule::btDisConnectProfileSpp` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a270 尾跳到 BlueToothModuleImpl::BTIMPL\_Disconnect\_Profile\_Spp(void\*)，本件目标 0x3a158。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b6b4](0x2b6b4.c) | `BlueToothModule::btDisConnectProfileHid` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29c10 尾跳到 BlueToothModuleImpl::BTIMPL\_Disconnect\_Profile\_Hid(void\*)，本件目标 0x3a298。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b6ba](0x2b6ba.c) | `BlueToothModule::btStartAutoConnection` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x292c0 尾跳到 BlueToothModuleImpl::BTIMPL\_StartAutoConnection()，本件目标 0x3a3d8。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x2b6c0](0x2b6c0.c) | `BlueToothModule::btStopAutoConnection` | 将调用转交给 BlueToothModuleImpl::BTIMPL\_StopAutoConnection，不传入参数。 | 已注释 | — |
-| [0x2b6c6](0x2b6c6.c) | `BlueToothModule::btSetScanModeNone` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29f8c 尾跳到 BlueToothModuleImpl::BTIMPL\_SetScanModeNone()，本件目标 0x3a784。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x2b6c6](0x2b6c6.c) | `BlueToothModule::btSetScanModeNone` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29f8c 尾跳到 BlueToothModuleImpl::BTIMPL\_SetScanModeNone()，本件目标 0x3a784。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x2b6cc](0x2b6cc.c) | `BlueToothModule::btSetScanModeConnectable` | 将调用转交给 BlueToothModuleImpl::BTIMPL\_SetScanModeConnectable，不传入参数。 | 已注释 | — |
 | [0x2b6d2](0x2b6d2.c) | `BlueToothModule::btSetScanModeDiscoverable` | 将调用转交给 BlueToothModuleImpl::BTIMPL\_SetScanModeDiscoverable，不传入参数。 | 已注释 | — |
-| [0x2b6d8](0x2b6d8.c) | `BlueToothModule::btGetScanMode` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29bf4 尾跳到 BlueToothModuleImpl::BTIMPL\_GetScanMode()，本件目标 0x3ab2c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b6de](0x2b6de.c) | `BlueToothModule::btIsDiscovering` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29858 尾跳到 BlueToothModuleImpl::BTIMPL\_IsDiscovering()，本件目标 0x3ac94。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b6e4](0x2b6e4.c) | `BlueToothModule::btCancelDiscovery` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29678 尾跳到 BlueToothModuleImpl::BTIMPL\_CancelDiscovery()，本件目标 0x3ad44。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b6ea](0x2b6ea.c) | `BlueToothModule::btStartDiscovery` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a448 尾跳到 BlueToothModuleImpl::BTIMPL\_StartDiscovery()，本件目标 0x3ae5c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b6f0](0x2b6f0.c) | `BlueToothModule::IsBtServiceEable` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x295fc 尾跳到 BlueToothModuleImpl::BTIMPL\_IsBtServiceEable()，本件目标 0x3af74。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b6f6](0x2b6f6.c) | `BlueToothModule::btCreateBond` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29b9c 尾跳到 BlueToothModuleImpl::BTIMPL\_CreateBond(void\*)，本件目标 0x3b02c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b6fc](0x2b6fc.c) | `BlueToothModule::btGetRemoteDeviceState` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2913c 尾跳到 BlueToothModuleImpl::BTIMPL\_GetDeviceState(void\*)，本件目标 0x3b148。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b702](0x2b702.c) | `BlueToothModule::btRemoveBond` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a4b0 尾跳到 BlueToothModuleImpl::BTIMPL\_RemoveBond(void\*)，本件目标 0x3b264。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b708](0x2b708.c) | `BlueToothModule::btGetHfpConnectionState` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2add4 尾跳到 BlueToothModuleImpl::BTIMPL\_GetHfpConnectionState(void\*)，本件目标 0x3b420。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b70e](0x2b70e.c) | `BlueToothModule::btGetA2dpConnectionState` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a320 尾跳到 BlueToothModuleImpl::BTIMPL\_GetA2dpConnectionState(void\*)，本件目标 0x3b4e8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b714](0x2b714.c) | `BlueToothModule::btGetPbapConnectionState` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x299cc 尾跳到 BlueToothModuleImpl::BTIMPL\_GetPbapConnectionState(void\*)，本件目标 0x3b5b0。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b71a](0x2b71a.c) | `BlueToothModule::btGetSppConnectionState` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a4a0 尾跳到 BlueToothModuleImpl::BTIMPL\_GetSppConnectionState(void\*)，本件目标 0x3b678。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x2b6d8](0x2b6d8.c) | `BlueToothModule::btGetScanMode` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29bf4 尾跳到 BlueToothModuleImpl::BTIMPL\_GetScanMode()，本件目标 0x3ab2c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b6de](0x2b6de.c) | `BlueToothModule::btIsDiscovering` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29858 尾跳到 BlueToothModuleImpl::BTIMPL\_IsDiscovering()，本件目标 0x3ac94。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b6e4](0x2b6e4.c) | `BlueToothModule::btCancelDiscovery` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29678 尾跳到 BlueToothModuleImpl::BTIMPL\_CancelDiscovery()，本件目标 0x3ad44。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b6ea](0x2b6ea.c) | `BlueToothModule::btStartDiscovery` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a448 尾跳到 BlueToothModuleImpl::BTIMPL\_StartDiscovery()，本件目标 0x3ae5c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b6f0](0x2b6f0.c) | `BlueToothModule::IsBtServiceEable` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x295fc 尾跳到 BlueToothModuleImpl::BTIMPL\_IsBtServiceEable()，本件目标 0x3af74。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b6f6](0x2b6f6.c) | `BlueToothModule::btCreateBond` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29b9c 尾跳到 BlueToothModuleImpl::BTIMPL\_CreateBond(void\*)，本件目标 0x3b02c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b6fc](0x2b6fc.c) | `BlueToothModule::btGetRemoteDeviceState` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2913c 尾跳到 BlueToothModuleImpl::BTIMPL\_GetDeviceState(void\*)，本件目标 0x3b148。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b702](0x2b702.c) | `BlueToothModule::btRemoveBond` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a4b0 尾跳到 BlueToothModuleImpl::BTIMPL\_RemoveBond(void\*)，本件目标 0x3b264。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b708](0x2b708.c) | `BlueToothModule::btGetHfpConnectionState` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2add4 尾跳到 BlueToothModuleImpl::BTIMPL\_GetHfpConnectionState(void\*)，本件目标 0x3b420。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b70e](0x2b70e.c) | `BlueToothModule::btGetA2dpConnectionState` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a320 尾跳到 BlueToothModuleImpl::BTIMPL\_GetA2dpConnectionState(void\*)，本件目标 0x3b4e8。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b714](0x2b714.c) | `BlueToothModule::btGetPbapConnectionState` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x299cc 尾跳到 BlueToothModuleImpl::BTIMPL\_GetPbapConnectionState(void\*)，本件目标 0x3b5b0。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b71a](0x2b71a.c) | `BlueToothModule::btGetSppConnectionState` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a4a0 尾跳到 BlueToothModuleImpl::BTIMPL\_GetSppConnectionState(void\*)，本件目标 0x3b678。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x2b720](0x2b720.c) | `BlueToothModule::btGetHidConnectionState` | 蓝牙模块接口 btGetHidConnectionState 调用 BlueToothModuleImpl::BTIMPL\_GetHidConnectionState。 | 已注释 | — |
 | [0x2b726](0x2b726.c) | `BlueToothModule::btSetDenyConnection` | 蓝牙模块接口 btSetDenyConnection 调用 BlueToothModuleImpl::BTIMPL\_SetDenyConnection。 | 已注释 | — |
 | [0x2b72c](0x2b72c.c) | `BlueToothModule::btClearDenyConnection` | 将调用转交给 BlueToothModuleImpl::BTIMPL\_ClearDenyConnection。 | 已注释 | — |
-| [0x2b732](0x2b732.c) | `BlueToothModule::BTSrv_setPairingConfirmation` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29fac 尾跳到 BlueToothModuleImpl::BTSrv\_setPairingConfirmation(\_BTAddr\*, bool)，本件目标 0x40008。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x2b732](0x2b732.c) | `BlueToothModule::BTSrv_setPairingConfirmation` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29fac 尾跳到 BlueToothModuleImpl::BTSrv\_setPairingConfirmation(\_BTAddr\*, bool)，本件目标 0x40008。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x2b738](0x2b738.c) | `BlueToothModule::btGetLocalName` | 将调用转交给 BlueToothModuleImpl::BTIMPL\_GetLocalName。 | 已注释 | — |
 | [0x2b73e](0x2b73e.c) | `BlueToothModule::btGetLocalAddress` | 蓝牙模块接口 btGetLocalAddress 调用 BlueToothModuleImpl::BTIMPL\_GetLocalAddr。 | 已注释 | — |
-| [0x2b744](0x2b744.c) | `BlueToothModule::btGetVersion` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x299e8 尾跳到 BlueToothModuleImpl::BTIMPL\_GetVersion(unsigned char\*, int)，本件目标 0x36c00。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x2b744](0x2b744.c) | `BlueToothModule::btGetVersion` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x299e8 尾跳到 BlueToothModuleImpl::BTIMPL\_GetVersion(unsigned char\*, int)，本件目标 0x36c00。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x2b74a](0x2b74a.c) | `BlueToothModule::btGetStateOn` | 蓝牙模块接口 btGetStateOn 调用 BlueToothModuleImpl::BTIMPL\_GetState。 | 已注释 | — |
 | [0x2b75e](0x2b75e.c) | `BlueToothModule::btGetBondedDevicelist` | 蓝牙模块接口 btGetBondedDevicelist 调用 BlueToothModuleImpl::BTIMPL\_GetBondedDeviceList。 | 已注释 | — |
 | [0x2b764](0x2b764.c) | `BlueToothModule::btSetState` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x2b770](0x2b770.c) | `BlueToothModule::btSetServiceEnable` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29104 尾跳到 BlueToothModuleImpl::BTIMPL\_SetServiceEnable()，本件目标 0x3c8d0。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b776](0x2b776.c) | `BlueToothModule::btSetServiceDisable` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a084 尾跳到 BlueToothModuleImpl::BTIMPL\_SetServiceDisable()，本件目标 0x3c9e8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x2b770](0x2b770.c) | `BlueToothModule::btSetServiceEnable` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29104 尾跳到 BlueToothModuleImpl::BTIMPL\_SetServiceEnable()，本件目标 0x3c8d0。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b776](0x2b776.c) | `BlueToothModule::btSetServiceDisable` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a084 尾跳到 BlueToothModuleImpl::BTIMPL\_SetServiceDisable()，本件目标 0x3c9e8。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x2b77c](0x2b77c.c) | `BlueToothModule::btAllowAudioDsp` | 将调用转交给 BlueToothModuleImpl::BTIMPL\_AllowAudioDsp，不传入参数。 | 已注释 | — |
 | [0x2b782](0x2b782.c) | `BlueToothModule::setAutoAcceptParingReq` | BlueToothModule：设置 AutoAcceptParingReq。 | 已注释 | — |
 | [0x2b788](0x2b788.c) | `BlueToothModule::isAutoAcceptParingReq` | BlueToothModule：判断是否为 AutoAcceptParingReq。 | 已注释 | — |
-| [0x2b78e](0x2b78e.c) | `BlueToothModule::btDisallowAudioDsp` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2ace0 尾跳到 BlueToothModuleImpl::BTIMPL\_DisallowAudioDsp()，本件目标 0x36b78。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b794](0x2b794.c) | `BlueToothModule::btAllowHfpDsp` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a84c 尾跳到 BlueToothModuleImpl::BTIMPL\_AllowHfpDsp()，本件目标 0x36b7c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b79a](0x2b79a.c) | `BlueToothModule::btDisallowHfpDsp` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a8dc 尾跳到 BlueToothModuleImpl::BTIMPL\_DisallowHfpDsp()，本件目标 0x36b80。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b7a0](0x2b7a0.c) | `BlueToothModule::btGetDeviceUuid` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2993c 尾跳到 BlueToothModuleImpl::BTIMPL\_GetDeviceUuid(void\*, \_BtSrvUuid\*)，本件目标 0x3cb00。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x2b78e](0x2b78e.c) | `BlueToothModule::btDisallowAudioDsp` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2ace0 尾跳到 BlueToothModuleImpl::BTIMPL\_DisallowAudioDsp()，本件目标 0x36b78。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b794](0x2b794.c) | `BlueToothModule::btAllowHfpDsp` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a84c 尾跳到 BlueToothModuleImpl::BTIMPL\_AllowHfpDsp()，本件目标 0x36b7c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b79a](0x2b79a.c) | `BlueToothModule::btDisallowHfpDsp` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a8dc 尾跳到 BlueToothModuleImpl::BTIMPL\_DisallowHfpDsp()，本件目标 0x36b80。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b7a0](0x2b7a0.c) | `BlueToothModule::btGetDeviceUuid` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2993c 尾跳到 BlueToothModuleImpl::BTIMPL\_GetDeviceUuid(void\*, \_BtSrvUuid\*)，本件目标 0x3cb00。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x2b7a6](0x2b7a6.c) | `BlueToothModule::btRegHidDescriptor` | 功能未能确认；可见对 QByteArray::data、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x2b7c6](0x2b7c6.c) | `BlueToothModule::btUnregHidDescriptor` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x298c8 尾跳到 BlueToothModuleImpl::BTIMPL\_UnregHidDescriptor()，本件目标 0x3cd5c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x2b7c6](0x2b7c6.c) | `BlueToothModule::btUnregHidDescriptor` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x298c8 尾跳到 BlueToothModuleImpl::BTIMPL\_UnregHidDescriptor()，本件目标 0x3cd5c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x2b7cc](0x2b7cc.c) | `BlueToothModule::btRegSpHidDescriptor` | 功能未能确认；蓝牙模块接口 btRegSpHidDescriptor 通过 LAB\_0002a0f0 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x2b7d4](0x2b7d4.c) | `BlueToothModule::btPhoneIsCallProgressing` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2abf4 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_isCallProgressing()，本件目标 0x3d040。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b7da](0x2b7da.c) | `BlueToothModule::btPhoneIsPhonebookDownloading` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29bd4 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_isPhonebookDownloading()，本件目标 0x3d0f4。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b7e0](0x2b7e0.c) | `BlueToothModule::btPhoneIsHistoryDownloading` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a988 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_isHistoryDownloading()，本件目标 0x3d1a8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b7e6](0x2b7e6.c) | `BlueToothModule::btPhoneGetIncomingCallPhone` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x297fc 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_getIncomingCallPhone()，本件目标 0x3d25c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b7ec](0x2b7ec.c) | `BlueToothModule::btPhoneGetOutgoingCallPhone` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29d6c 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_getOutgoingCallPhone()，本件目标 0x3d320。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b7f2](0x2b7f2.c) | `BlueToothModule::btPhoneGetProgressCallPhone` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2940c 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_getProgressCallPhone()，本件目标 0x3d3e4。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b7f8](0x2b7f8.c) | `BlueToothModule::btPhoneGetIncomingCallNum` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2992c 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_getIncomingCallNum(void\*, char\*)，本件目标 0x3d4a8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b7fe](0x2b7fe.c) | `BlueToothModule::btPhoneGetOutgoingCallNum` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a068 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_getOutgoingCallNum(void\*, char\*)，本件目标 0x3d6a8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b804](0x2b804.c) | `BlueToothModule::btPhoneGetProgressingCallNum` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29b80 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_getProgressingCallNum(void\*, char\*)，本件目标 0x3d86c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b80a](0x2b80a.c) | `BlueToothModule::btPhoneGetHoldCallNum` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a564 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_getHoldCallCallNum(void\*, char\*)，本件目标 0x3da08。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b810](0x2b810.c) | `BlueToothModule::btPhoneDial` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2aa08 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_dial(void\*, char\*)，本件目标 0x3dba4。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b816](0x2b816.c) | `BlueToothModule::btPhonePressDtmf` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2ac88 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_PressDtmf(void\*, char)，本件目标 0x3dccc。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b81c](0x2b81c.c) | `BlueToothModule::btPhoneAcceptCall` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29dc4 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_acceptCall(void\*)，本件目标 0x3ddf4。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b822](0x2b822.c) | `BlueToothModule::btPhoneRejectCall` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a7ac 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_rejectCall(void\*)，本件目标 0x3df10。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b828](0x2b828.c) | `BlueToothModule::btPhoneHangupCall` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29120 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_hangupCall(void\*)，本件目标 0x3e04c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b82e](0x2b82e.c) | `BlueToothModule::btPhoneHoldCall` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a548 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_holdCall(void\*)，本件目标 0x3e188。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b834](0x2b834.c) | `BlueToothModule::btPhoneActivateVoiceRecognition` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a174 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_activateVoiceRecognition(void\*)，本件目标 0x3e2c4。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b83a](0x2b83a.c) | `BlueToothModule::btPhoneDeactivateVoiceRecognition` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a724 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_deactivateVoiceRecognition(void\*)，本件目标 0x3e400。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b840](0x2b840.c) | `BlueToothModule::btPhonegetScoSamplingRate` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2ad60 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_getScoSamplingRate(void\*, spbt::BTScoSampleRate\*)，本件目标 0x3eed8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b846](0x2b846.c) | `BlueToothModule::btPhoneToggleHandsfree` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a5a4 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_toggleHandsfree(void\*)，本件目标 0x3e53c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b84c](0x2b84c.c) | `BlueToothModule::btPhoneIsMicMute` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29b24 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_isMicMute()，本件目标 0x3e7b4。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b852](0x2b852.c) | `BlueToothModule::btPhoneSetRingtone` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x296d0 尾跳到 BlueToothModuleImpl::setUserRingtone()，本件目标 0x3e868。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b858](0x2b858.c) | `BlueToothModule::btPhoneClearRingtone` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29bac 尾跳到 BlueToothModuleImpl::clearUserRingtone()，本件目标 0x36b84。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b85e](0x2b85e.c) | `BlueToothModule::btPhonesetPlayRingtoneMode` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a4d8 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_setPlayRingtoneMode(BTCallPlayRingtoneModeType)，本件目标 0x3eab0。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b864](0x2b864.c) | `BlueToothModule::btPhonebookCancelLoading` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a1a8 尾跳到 BlueToothModuleImpl::BTPhonebookIMPL\_cancelloading(void\*)，本件目标 0x3ec90。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x2b7d4](0x2b7d4.c) | `BlueToothModule::btPhoneIsCallProgressing` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2abf4 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_isCallProgressing()，本件目标 0x3d040。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b7da](0x2b7da.c) | `BlueToothModule::btPhoneIsPhonebookDownloading` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29bd4 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_isPhonebookDownloading()，本件目标 0x3d0f4。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b7e0](0x2b7e0.c) | `BlueToothModule::btPhoneIsHistoryDownloading` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a988 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_isHistoryDownloading()，本件目标 0x3d1a8。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b7e6](0x2b7e6.c) | `BlueToothModule::btPhoneGetIncomingCallPhone` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x297fc 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_getIncomingCallPhone()，本件目标 0x3d25c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b7ec](0x2b7ec.c) | `BlueToothModule::btPhoneGetOutgoingCallPhone` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29d6c 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_getOutgoingCallPhone()，本件目标 0x3d320。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b7f2](0x2b7f2.c) | `BlueToothModule::btPhoneGetProgressCallPhone` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2940c 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_getProgressCallPhone()，本件目标 0x3d3e4。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b7f8](0x2b7f8.c) | `BlueToothModule::btPhoneGetIncomingCallNum` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2992c 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_getIncomingCallNum(void\*, char\*)，本件目标 0x3d4a8。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b7fe](0x2b7fe.c) | `BlueToothModule::btPhoneGetOutgoingCallNum` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a068 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_getOutgoingCallNum(void\*, char\*)，本件目标 0x3d6a8。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b804](0x2b804.c) | `BlueToothModule::btPhoneGetProgressingCallNum` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29b80 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_getProgressingCallNum(void\*, char\*)，本件目标 0x3d86c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b80a](0x2b80a.c) | `BlueToothModule::btPhoneGetHoldCallNum` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a564 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_getHoldCallCallNum(void\*, char\*)，本件目标 0x3da08。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b810](0x2b810.c) | `BlueToothModule::btPhoneDial` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2aa08 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_dial(void\*, char\*)，本件目标 0x3dba4。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b816](0x2b816.c) | `BlueToothModule::btPhonePressDtmf` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2ac88 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_PressDtmf(void\*, char)，本件目标 0x3dccc。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b81c](0x2b81c.c) | `BlueToothModule::btPhoneAcceptCall` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29dc4 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_acceptCall(void\*)，本件目标 0x3ddf4。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b822](0x2b822.c) | `BlueToothModule::btPhoneRejectCall` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a7ac 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_rejectCall(void\*)，本件目标 0x3df10。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b828](0x2b828.c) | `BlueToothModule::btPhoneHangupCall` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29120 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_hangupCall(void\*)，本件目标 0x3e04c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b82e](0x2b82e.c) | `BlueToothModule::btPhoneHoldCall` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a548 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_holdCall(void\*)，本件目标 0x3e188。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b834](0x2b834.c) | `BlueToothModule::btPhoneActivateVoiceRecognition` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a174 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_activateVoiceRecognition(void\*)，本件目标 0x3e2c4。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b83a](0x2b83a.c) | `BlueToothModule::btPhoneDeactivateVoiceRecognition` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a724 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_deactivateVoiceRecognition(void\*)，本件目标 0x3e400。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b840](0x2b840.c) | `BlueToothModule::btPhonegetScoSamplingRate` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2ad60 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_getScoSamplingRate(void\*, spbt::BTScoSampleRate\*)，本件目标 0x3eed8。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b846](0x2b846.c) | `BlueToothModule::btPhoneToggleHandsfree` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a5a4 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_toggleHandsfree(void\*)，本件目标 0x3e53c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b84c](0x2b84c.c) | `BlueToothModule::btPhoneIsMicMute` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29b24 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_isMicMute()，本件目标 0x3e7b4。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b852](0x2b852.c) | `BlueToothModule::btPhoneSetRingtone` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x296d0 尾跳到 BlueToothModuleImpl::setUserRingtone()，本件目标 0x3e868。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b858](0x2b858.c) | `BlueToothModule::btPhoneClearRingtone` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29bac 尾跳到 BlueToothModuleImpl::clearUserRingtone()，本件目标 0x36b84。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b85e](0x2b85e.c) | `BlueToothModule::btPhonesetPlayRingtoneMode` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a4d8 尾跳到 BlueToothModuleImpl::BTPhoneIMPL\_setPlayRingtoneMode(BTCallPlayRingtoneModeType)，本件目标 0x3eab0。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b864](0x2b864.c) | `BlueToothModule::btPhonebookCancelLoading` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a1a8 尾跳到 BlueToothModuleImpl::BTPhonebookIMPL\_cancelloading(void\*)，本件目标 0x3ec90。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x2b86a](0x2b86a.c) | `BlueToothModule::btAutoConnectionAddr` | 将调用转交给 btstartAutoConnectionAddr。 | 已注释 | — |
 | [0x2b86e](0x2b86e.c) | `BlueToothModule::btPhonebookClean` | 调用 memset 按字节填充内存。 | 已注释 | — |
 | [0x2b88a](0x2b88a.c) | `BlueToothModule::btPhonebookLoadPhoneBookData` | 功能未能确认；可见对 btPhonebookClean、QMessageLogger::debug 的调用。 | 待确认 | — |
 | [0x2b8a4](0x2b8a4.c) | `BlueToothModule::btPhoneHistoryClean` | 调用 memset 按字节填充内存。 | 已注释 | — |
 | [0x2b8c0](0x2b8c0.c) | `BlueToothModule::btPhonebookLoadHistoryLogData` | 蓝牙模块接口 btPhonebookLoadHistoryLogData 调用 BlueToothModuleImpl::BTPhonebookIMPL\_loadHistoryLogData。 | 已注释 | — |
-| [0x2b8e2](0x2b8e2.c) | `BlueToothModule::btAudioPlayControl` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a7f0 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_PlayControl(void\*, BtModuleAduioControlCommand)，本件目标 0x3f174。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b8e8](0x2b8e8.c) | `BlueToothModule::btAudioGetAudioStatus` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2ae00 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_getAudioStatus(void\*)，本件目标 0x3f374。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b8ee](0x2b8ee.c) | `BlueToothModule::btAudioIsAvrcp14BrowsingChanelSupported` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2aab0 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_isAvrcp14BrowsingChanelSupported(void\*)，本件目标 0x36b88。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b8f4](0x2b8f4.c) | `BlueToothModule::btAudioGetAvrcpVersion` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29b14 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_getAvrcpVersion(void\*, unsigned short\*)，本件目标 0x36bb4。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b8fa](0x2b8fa.c) | `BlueToothModule::btAudioListPlayerSettingRepeatValidValues` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2ae70 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_listPlayerSettingRepeatValidValues(void\*, unsigned int\*)，本件目标 0x36bd8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b900](0x2b900.c) | `BlueToothModule::btAudioGetAvrcpPlayStatus` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29288 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_getAvrcpPlayStatus(void\*)，本件目标 0x3f430。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b906](0x2b906.c) | `BlueToothModule::btAudioGetAvrcpPlayerAppSettingValue` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x299a4 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_getAvrcpPlayerAppSettingValue(void\*)，本件目标 0x3f4e4。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b90c](0x2b90c.c) | `BlueToothModule::btAudioGetAvrcpMusicInfo` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a7bc 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_getAvrcpMusicInfo(void\*)，本件目标 0x3f598。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b912](0x2b912.c) | `BlueToothModule::btAudioDoNextGroup` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a0c4 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_doNextGroup(void\*)，本件目标 0x3f64c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b918](0x2b918.c) | `BlueToothModule::btAudioDoPreviousGroup` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29f9c 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_doPreviousGroup(void\*)，本件目标 0x3f700。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x2b8e2](0x2b8e2.c) | `BlueToothModule::btAudioPlayControl` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a7f0 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_PlayControl(void\*, BtModuleAduioControlCommand)，本件目标 0x3f174。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b8e8](0x2b8e8.c) | `BlueToothModule::btAudioGetAudioStatus` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2ae00 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_getAudioStatus(void\*)，本件目标 0x3f374。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b8ee](0x2b8ee.c) | `BlueToothModule::btAudioIsAvrcp14BrowsingChanelSupported` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2aab0 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_isAvrcp14BrowsingChanelSupported(void\*)，本件目标 0x36b88。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b8f4](0x2b8f4.c) | `BlueToothModule::btAudioGetAvrcpVersion` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29b14 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_getAvrcpVersion(void\*, unsigned short\*)，本件目标 0x36bb4。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b8fa](0x2b8fa.c) | `BlueToothModule::btAudioListPlayerSettingRepeatValidValues` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2ae70 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_listPlayerSettingRepeatValidValues(void\*, unsigned int\*)，本件目标 0x36bd8。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b900](0x2b900.c) | `BlueToothModule::btAudioGetAvrcpPlayStatus` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29288 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_getAvrcpPlayStatus(void\*)，本件目标 0x3f430。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b906](0x2b906.c) | `BlueToothModule::btAudioGetAvrcpPlayerAppSettingValue` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x299a4 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_getAvrcpPlayerAppSettingValue(void\*)，本件目标 0x3f4e4。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b90c](0x2b90c.c) | `BlueToothModule::btAudioGetAvrcpMusicInfo` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a7bc 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_getAvrcpMusicInfo(void\*)，本件目标 0x3f598。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b912](0x2b912.c) | `BlueToothModule::btAudioDoNextGroup` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a0c4 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_doNextGroup(void\*)，本件目标 0x3f64c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b918](0x2b918.c) | `BlueToothModule::btAudioDoPreviousGroup` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29f9c 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_doPreviousGroup(void\*)，本件目标 0x3f700。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x2b91e](0x2b91e.c) | `BlueToothModule::btAudioGetPlayerInfo` | 功能未能确认；蓝牙模块接口 btAudioGetPlayerInfo 通过 LAB\_00029528 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x2b92a](0x2b92a.c) | `BlueToothModule::btAudioSetCurrentPlayer` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2af5c 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_setCurrentPlayer(void\*, unsigned short)，本件目标 0x3f878。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b930](0x2b930.c) | `BlueToothModule::btAudioDoFolderUp` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29730 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_doFolderUp(void\*, unsigned short)，本件目标 0x3f930。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x2b92a](0x2b92a.c) | `BlueToothModule::btAudioSetCurrentPlayer` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2af5c 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_setCurrentPlayer(void\*, unsigned short)，本件目标 0x3f878。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b930](0x2b930.c) | `BlueToothModule::btAudioDoFolderUp` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29730 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_doFolderUp(void\*, unsigned short)，本件目标 0x3f930。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x2b936](0x2b936.c) | `BlueToothModule::btAudioDoFolderDown` | 功能未能确认；蓝牙模块接口 btAudioDoFolderDown 通过 LAB\_0002939c 间接转交，实际处理方法待核。 | 待确认 | — |
 | [0x2b948](0x2b948.c) | `BlueToothModule::btAudioGetFolderInfo` | 蓝牙模块接口 btAudioGetFolderInfo 调用 BlueToothModuleImpl::BTAudioIMPL\_getFolderInfo。 | 已注释 | — |
 | [0x2b978](0x2b978.c) | `BlueToothModule::btAudioDoPlayMedia` | 功能未能确认；蓝牙模块接口 btAudioDoPlayMedia 通过 LAB\_00029370 间接转交，实际处理方法待核。 | 待确认 | — |
 | [0x2b98a](0x2b98a.c) | `BlueToothModule::btAudioDoAddMediaToNowPlayingList` | 功能未能确认；蓝牙模块接口 btAudioDoAddMediaToNowPlayingList 通过 LAB\_0002ab40 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x2b99c](0x2b99c.c) | `BlueToothModule::btAudioDoSearchSong` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2ac2c 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_doSearchSong(void\*, char\*, unsigned short)，本件目标 0x3fd10。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b9a2](0x2b9a2.c) | `BlueToothModule::btAudioGetNowPlayingInfo` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x296ec 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_getNowPlayingInfo(void\*, unsigned int, unsigned int)，本件目标 0x3fdd4。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b9a8](0x2b9a8.c) | `BlueToothModule::btAudioSetAbsoluteVolume` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2914c 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_SetAbsoluteVolume(\_BTAddr\*, unsigned char)，本件目标 0x3fe98。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x2b9ae](0x2b9ae.c) | `BlueToothModule::btAudioIsDeviceAudioOccupied` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x293e4 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_isDeviceAudioOccupied(\_BTAddr\*, bool\*)，本件目标 0x3ff50。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x2b99c](0x2b99c.c) | `BlueToothModule::btAudioDoSearchSong` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2ac2c 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_doSearchSong(void\*, char\*, unsigned short)，本件目标 0x3fd10。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b9a2](0x2b9a2.c) | `BlueToothModule::btAudioGetNowPlayingInfo` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x296ec 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_getNowPlayingInfo(void\*, unsigned int, unsigned int)，本件目标 0x3fdd4。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b9a8](0x2b9a8.c) | `BlueToothModule::btAudioSetAbsoluteVolume` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2914c 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_SetAbsoluteVolume(\_BTAddr\*, unsigned char)，本件目标 0x3fe98。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x2b9ae](0x2b9ae.c) | `BlueToothModule::btAudioIsDeviceAudioOccupied` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x293e4 尾跳到 BlueToothModuleImpl::BTAudioIMPL\_isDeviceAudioOccupied(\_BTAddr\*, bool\*)，本件目标 0x3ff50。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x2b9b4](0x2b9b4.c) | `BlueToothModule::btChangeArrayToBtAddr` | 功能未能确认；可见对 QByteArray::data 的调用。 | 待确认 | — |
 | [0x2b9d0](0x2b9d0.c) | `BlueToothModule::setCPCallState` | BlueToothModule：设置 CPCallState。 | 已注释 | — |
-| [0x2b9fc](0x2b9fc.c) | `BlueToothModule::bleGattResponseToAppResult` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2ac54 尾跳到 BlueToothModuleImpl::ResponseToAppResult(unsigned char)，本件目标 0x38e88。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x2b9fc](0x2b9fc.c) | `BlueToothModule::bleGattResponseToAppResult` | 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2ac54 尾跳到 BlueToothModuleImpl::ResponseToAppResult(unsigned char)，本件目标 0x38e88。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x2ba02](0x2ba02.c) | `BlueToothModule::GetAutoConfirmState` | 返回表达式 this\[0xc5\] 的值。 | 已注释 | — |
 | [0x2ba08](0x2ba08.c) | `BlueToothModulePlugin::final` | 功能未能确认；可见对 BlueToothModule::final 的调用。 | 待确认 | — |
 | [0x2ba16](0x2ba16.c) | `BlueToothModulePlugin::getModuleObj` | BlueToothModulePlugin：读取 ModuleObj。 | 已注释 | — |
@@ -992,7 +992,7 @@
 | [0x352c8](0x352c8.c) | `BtPhoneModule::timerEvent` | BtPhoneModule：处理定时器事件。 | 已注释 | — |
 | [0x3531c](0x3531c.c) | `qRegisterMetaType<BtCallEvent>` | 按规范化类型名向 Qt 元类型系统注册类型，取得信号和槽传参使用的类型编号。 | 已注释 | — |
 | [0x353d0](0x353d0.c) | `QSharedPointer<BtCallStatusConText>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
-| [0x353f8](0x353f8.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | \_Sp\_counted\_base：释放一次共享引用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00035454） |
+| [0x353f8](0x353f8.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | \_Sp\_counted\_base：释放一次共享引用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00035454） .text Thumb，入口 ldr r3, \[pc, #0x6c\]。核对间接跳转目标及返回寄存器 |
 | [0x35470](0x35470.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<BtCallStatusConText,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见对 \_M\_release 的调用。 | 待确认 | — |
 | [0x3548c](0x3548c.c) | `BtCallStatusConText::setCurretStatus` | BtCallStatusConText：设置 CurretStatus。 | 已注释 | — |
 | [0x354e4](0x354e4.c) | `BtPhoneModule::clearCallNumberList` | BtPhoneModule：清除 CallNumberList。 | 已注释 | — |
@@ -1027,12 +1027,12 @@
 | [0x36872](0x36872.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::destroy` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
 | [0x3687c](0x3687c.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::assign` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x36892](0x36892.c) | `QtMetaTypePrivate::QSequentialIterableImpl::moveToEndImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x368a4](0x368a4.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<btServiceConCbk,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000368ac） |
-| [0x368b0](0x368b0.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<btServicePhonebookCbk,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000368b8） |
-| [0x368bc](0x368bc.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<btServiceaAudioCbk,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000368c4） |
-| [0x368c8](0x368c8.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<btServicePhoneCbk,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000368d0） |
-| [0x368d4](0x368d4.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<btServiceGattCbk,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000368dc） |
-| [0x368e0](0x368e0.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<btServiceRfcommCbk,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000368e8） |
+| [0x368a4](0x368a4.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<btServiceConCbk,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000368ac） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x368b0](0x368b0.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<btServicePhonebookCbk,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000368b8） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x368bc](0x368bc.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<btServiceaAudioCbk,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000368c4） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x368c8](0x368c8.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<btServicePhoneCbk,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000368d0） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x368d4](0x368d4.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<btServiceGattCbk,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000368dc） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x368e0](0x368e0.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<btServiceRfcommCbk,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000368e8） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x368ec](0x368ec.c) | `FUN_000368ec` | 将 \*param\_1 + param\_2 写入 \*param\_1。 | 已注释 | — |
 | [0x368f4](0x368f4.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::advance` | 将调用转交给 FUN\_000368ec。 | 已注释 | — |
 | [0x368fa](0x368fa.c) | `QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 功能未能确认；函数体调用了 FUN\_000368ec。 | 待确认 | — |
@@ -1055,7 +1055,7 @@
 | [0x36af0](0x36af0.c) | `btServiceConCbk::~btServiceConCbk` | 析构 btServiceConCbk 对象。 | 已注释 | — |
 | [0x36af8](0x36af8.c) | `btServiceConCbk::~btServiceConCbk` | 析构 btServiceConCbk 对象。 | 已注释 | — |
 | [0x36b0a](0x36b0a.c) | `btServiceConCbk::~btServiceConCbk` | 析构 btServiceConCbk 对象。 | 已注释 | — |
-| [0x36b14](0x36b14.c) | `BlueToothModuleImpl::resetConfig` | BlueToothModuleImpl：重置 Config。 | 已注释 | unresolved 跳转目标未完全恢复（0x00036b3a） |
+| [0x36b14](0x36b14.c) | `BlueToothModuleImpl::resetConfig` | BlueToothModuleImpl：重置 Config。 | 已注释 | unresolved 跳转目标未完全恢复（0x00036b3a） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x36b48](0x36b48.c) | `BlueToothModuleImpl::resetAddr` | BlueToothModuleImpl：重置 Addr。 | 已注释 | — |
 | [0x36b70](0x36b70.c) | `BlueToothModuleImpl::getConfig` | BlueToothModuleImpl：读取 Config。 | 已注释 | — |
 | [0x36b74](0x36b74.c) | `BlueToothModuleImpl::BTIMPL_AllowAudioDsp` | 直接返回常量 0。 | 已注释 | — |
@@ -1066,7 +1066,7 @@
 | [0x36b88](0x36b88.c) | `BlueToothModuleImpl::BTAudioIMPL_isAvrcp14BrowsingChanelSupported` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x36bb4](0x36bb4.c) | `BlueToothModuleImpl::BTAudioIMPL_getAvrcpVersion` | 功能未能确认；通过 \*spbluetooth + 0x1e0 处的函数指针间接调用。 | 待确认 | — |
 | [0x36bd8](0x36bd8.c) | `BlueToothModuleImpl::BTAudioIMPL_listPlayerSettingRepeatValidValues` | 功能未能确认；通过 \*spbluetooth + 0x1e4 处的函数指针间接调用。 | 待确认 | — |
-| [0x36c00](0x36c00.c) | `BlueToothModuleImpl::BTIMPL_GetVersion` | 通过表中偏移 0xe8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00036c10） |
+| [0x36c00](0x36c00.c) | `BlueToothModuleImpl::BTIMPL_GetVersion` | 通过表中偏移 0xe8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00036c10） .text Thumb，入口 ldr r3, \[pc, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x36c1c](0x36c1c.c) | `std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::~_Vector_base` | 析构 \_Vector\_base 对象。 | 已注释 | — |
 | [0x36c2c](0x36c2c.c) | `std::vector<unsigned_char,std::allocator<unsigned_char>>::~vector` | 析构 vector 对象。 | 已注释 | — |
 | [0x36c38](0x36c38.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Destruct` | 执行 Qt 元类型实例的析构处理。 | 已注释 | — |
@@ -1152,7 +1152,7 @@
 | [0x3abe4](0x3abe4.c) | `BlueToothModuleImpl::BTIMPL_GetState` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
 | [0x3ac94](0x3ac94.c) | `BlueToothModuleImpl::BTIMPL_IsDiscovering` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
 | [0x3ad44](0x3ad44.c) | `BlueToothModuleImpl::BTIMPL_CancelDiscovery` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x3ae5c](0x3ae5c.c) | `BlueToothModuleImpl::BTIMPL_StartDiscovery` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x3ae5c](0x3ae5c.c) | `BlueToothModuleImpl::BTIMPL_StartDiscovery` | 接收 0x2b6ea 经 0x2a448 转发的蓝牙发现请求，调用 spbluetooth 的 +0x4c 方法。底层非零时记录错误并返回真，零时返回假。 | 已确认（静态）、重点复核 | — |
 | [0x3af74](0x3af74.c) | `BlueToothModuleImpl::BTIMPL_IsBtServiceEable` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
 | [0x3b02c](0x3b02c.c) | `BlueToothModuleImpl::BTIMPL_CreateBond` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
 | [0x3b148](0x3b148.c) | `BlueToothModuleImpl::BTIMPL_GetDeviceState` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |

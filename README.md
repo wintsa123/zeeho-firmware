@@ -2,7 +2,7 @@
 
 # AE5i 原厂固件，仅供学习，不做任何买卖。
 
-正文 358,781 · 未确认 160,934 · 截断正文 397 · 无正文 165 · 候选 3,398 · 原始警告 6,386 · 已解释 1 · 剩余疑点 6,385
+正文 358,781 · 未确认 160,919 · 截断正文 397 · 无正文 165 · 候选 3,398 · 原始警告 6,386 · 已解释 1 · 剩余疑点 6,385
 
 AE5i · SW.1.01.15 · ARM:LE:32:Cortex、ARM:LE:32:v7、ARM:LE:32:v8、MIPS:LE:32:16e、NDS32:LE:32:default
 
@@ -12,10 +12,12 @@ AE5i · SW.1.01.15 · ARM:LE:32:Cortex、ARM:LE:32:v7、ARM:LE:32:v8、MIPS:LE:3
 
 | 目录 | 职责或入口线索 | 正文 | 未确认 | 截断正文 | 无正文 | 候选 | 原始警告 | 已解释 | 剩余疑点 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [firmware-decompiled](firmware-decompiled/README.md) | 原厂反编译 | 358781 | 160934 | 397 | 165 | 3398 | 6386 | 1 | 6385 |
+| [firmware-decompiled](firmware-decompiled/README.md) | 原厂反编译 | 358781 | 160919 | 397 | 165 | 3398 | 6386 | 1 | 6385 |
 
 用 `rg -n "待确认|截断|unresolved" -g README.md .` 找到待复核项。
 
 [版本导航](firmware-decompiled/ae5-25/README.md) · [生成与校验工具](index_readmes.py)
 
-更新正文、组件索引和总清单的摘要与计数后，在仓库根运行 `python3 index_readmes.py` 更新变化的页面，再运行 `python3 index_readmes.py --check`。
+[本轮复核结果](firmware-decompiled/review.md) · [电量链路](firmware-decompiled/battery-review.md) · [逐入口复查](firmware-decompiled/entry-review.tsv)
+
+更新正文、组件索引、复查记录和总清单的摘要与计数后，在仓库根运行 `python3 index_readmes.py` 更新变化的页面，再运行 `python3 index_readmes.py --check`。

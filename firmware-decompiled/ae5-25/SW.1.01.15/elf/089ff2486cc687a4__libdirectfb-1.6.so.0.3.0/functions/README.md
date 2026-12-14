@@ -1218,7 +1218,7 @@
 | [0x33c80](0x33c80.c) | `FUN_00033c80` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x33ca4](0x33ca4.c) | `FUN_00033ca4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x33cd0](0x33cd0.c) | `FUN_00033cd0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x33d04](0x33d04.c) | `_FINI_0` | ELF 退出清理，0xc0ba8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x33a94 调用 \_\_cxa\_finalize，再调用 0x33ca4 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x33d04](0x33d04.c) | `_FINI_0` | ELF 退出清理，0xc0ba8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x33a94 调用 \_\_cxa\_finalize，再调用 0x33ca4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x33d44](0x33d44.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x33d6c](0x33d6c.c) | `FUN_00033d6c` | 功能未能确认；可见对 fusion\_reactor\_detach、fusion\_ref\_down 的调用。 | 待确认 | — |
 | [0x33dbc](0x33dbc.c) | `FUN_00033dbc` | 功能未能确认；可见对 CoreDFB\_GetSurface、direct\_calloc 的调用。 | 待确认 | — |
@@ -1294,7 +1294,7 @@
 | [0x38218](0x38218.c) | `FUN_00038218` | 功能未能确认；可见对 DirectFB::CoreDFBDispatch\_\_Dispatch 的调用。 | 待确认 | — |
 | [0x38240](0x38240.c) | `DirectFB::ICore_Real::Register` | 功能未能确认；可见对 Core\_GetIdentity、fusion\_get\_fusionee\_path 的调用。 | 待确认 | — |
 | [0x38254](0x38254.c) | `DirectFB::ICore_Real::CreatePalette` | 将调用转交给 dfb\_palette\_create。 | 已注释 | — |
-| [0x3825c](0x3825c.c) | `DirectFB::ICore_Real::CreateState` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x33674 尾跳到 dfb\_graphics\_state\_create，本件目标 0x4e840。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3825c](0x3825c.c) | `DirectFB::ICore_Real::CreateState` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x33674 尾跳到 dfb\_graphics\_state\_create，本件目标 0x4e840。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x38264](0x38264.c) | `DirectFB::ICore_Real::WaitIdle` | 将调用转交给 dfb\_gfxcard\_sync，不传入参数。 | 已注释 | — |
 | [0x38268](0x38268.c) | `DirectFB::ICore_Real::CreateImageProvider` | 功能未能确认；可见对 direct\_calloc、direct\_messages\_warn 的调用。 | 待确认 | — |
 | [0x38320](0x38320.c) | `DirectFB::ICore_Real::AllowSurface` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
@@ -1428,11 +1428,11 @@
 | [0x3c27c](0x3c27c.c) | `DirectFB::IGraphicsState_Real::Flush` | 功能未能确认；可见对 dfb\_gfxcard\_flush 的调用。 | 待确认 | — |
 | [0x3c2c0](0x3c2c0.c) | `CoreGraphicsStateClient_Init` | 功能未能确认；可见对 CoreDFB\_CreateState、direct\_mutex\_lock 的调用。 | 待确认 | — |
 | [0x3c30c](0x3c30c.c) | `CoreGraphicsStateClient_Deinit` | 功能未能确认；可见对 fusion\_ref\_down、direct\_mutex\_lock 的调用。 | 待确认 | — |
-| [0x3c37c](0x3c37c.c) | `CoreGraphicsStateClient_Flush` | 从首参数 +0xc 取出转发对象，保留 r1 至 r3，经 0x338e0 尾跳到 CoreGraphicsState\_Flush，本件目标 0x3aa7c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3c37c](0x3c37c.c) | `CoreGraphicsStateClient_Flush` | 从首参数 +0xc 取出转发对象，保留 r1 至 r3，经 0x338e0 尾跳到 CoreGraphicsState\_Flush，本件目标 0x3aa7c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x3c384](0x3c384.c) | `CoreGraphicsStateClient_FlushAll` | 功能未能确认；可见对 direct\_mutex\_lock、CoreGraphicsStateClient\_Flush 的调用。 | 待确认 | — |
 | [0x3c3bc](0x3c3bc.c) | `CoreGraphicsStateClient_FlushAllDst` | 功能未能确认；可见对 direct\_mutex\_lock、CoreGraphicsStateClient\_Flush 的调用。 | 待确认 | — |
-| [0x3c408](0x3c408.c) | `CoreGraphicsStateClient_ReleaseSource` | 从首参数 +0xc 取出转发对象，保留 r1 至 r3，经 0x300c4 尾跳到 CoreGraphicsState\_ReleaseSource，本件目标 0x3aad8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x3c410](0x3c410.c) | `CoreGraphicsStateClient_SetColorAndIndex` | 从首参数 +0xc 取出转发对象，保留 r1 至 r3，经 0x3220c 尾跳到 CoreGraphicsState\_SetColorAndIndex，本件目标 0x3a0b8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3c408](0x3c408.c) | `CoreGraphicsStateClient_ReleaseSource` | 从首参数 +0xc 取出转发对象，保留 r1 至 r3，经 0x300c4 尾跳到 CoreGraphicsState\_ReleaseSource，本件目标 0x3aad8。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x3c410](0x3c410.c) | `CoreGraphicsStateClient_SetColorAndIndex` | 从首参数 +0xc 取出转发对象，保留 r1 至 r3，经 0x3220c 尾跳到 CoreGraphicsState\_SetColorAndIndex，本件目标 0x3a0b8。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x3c418](0x3c418.c) | `CoreGraphicsStateClient_SetState` | 功能未能确认；可见对 CoreGraphicsState\_SetDrawingFlags、CoreGraphicsState\_SetBlittingFlags 的调用。 | 待确认 | — |
 | [0x3c5d4](0x3c5d4.c) | `CoreGraphicsStateClient_Update` | 功能未能确认；可见对 CoreGraphicsStateClient\_SetState 的调用。 | 待确认 | — |
 | [0x3c694](0x3c694.c) | `CoreGraphicsStateClient_DrawRectangles` | 功能未能确认；可见对 dfb\_core\_is\_master、CoreGraphicsStateClient\_Update 的调用。 | 待确认 | — |
@@ -1457,9 +1457,9 @@
 | [0x3ce90](0x3ce90.c) | `CoreInputDevice_Deinit_Dispatch` | 将调用转交给 fusion\_call\_destroy，不传入参数。 | 已注释 | — |
 | [0x3ce94](0x3ce94.c) | `DirectFB::CoreInputDeviceDispatch__Dispatch` | 功能未能确认；可见对 Core\_PushIdentity、IInputDevice\_Real::ReloadKeymap 的调用。 | 待确认 | — |
 | [0x3cf34](0x3cf34.c) | `FUN_0003cf34` | 功能未能确认；可见对 DirectFB::CoreInputDeviceDispatch\_\_Dispatch 的调用。 | 待确认 | — |
-| [0x3cf5c](0x3cf5c.c) | `DirectFB::IInputDevice_Real::SetKeymapEntry` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31a58 尾跳到 dfb\_input\_device\_set\_keymap\_entry，本件目标 0x5047c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x3cf64](0x3cf64.c) | `DirectFB::IInputDevice_Real::ReloadKeymap` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x332b0 尾跳到 dfb\_input\_device\_reload\_keymap，本件目标 0x504c0。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x3cf6c](0x3cf6c.c) | `DirectFB::IInputDevice_Real::SetConfiguration` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x30ab0 尾跳到 dfb\_input\_device\_set\_configuration，本件目标 0x50588。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3cf5c](0x3cf5c.c) | `DirectFB::IInputDevice_Real::SetKeymapEntry` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31a58 尾跳到 dfb\_input\_device\_set\_keymap\_entry，本件目标 0x5047c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x3cf64](0x3cf64.c) | `DirectFB::IInputDevice_Real::ReloadKeymap` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x332b0 尾跳到 dfb\_input\_device\_reload\_keymap，本件目标 0x504c0。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x3cf6c](0x3cf6c.c) | `DirectFB::IInputDevice_Real::SetConfiguration` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x30ab0 尾跳到 dfb\_input\_device\_set\_configuration，本件目标 0x50588。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x3cf74](0x3cf74.c) | `DirectFB::ILayer_Requestor::ActivateContext` | 功能未能确认；可见对 fusion\_call\_execute3、direct\_messages\_derror 的调用。 | 待确认 | — |
 | [0x3cfec](0x3cfec.c) | `DirectFB::ILayer_Requestor::GetCurrentOutputField` | 功能未能确认；可见对 fusion\_call\_execute3、direct\_messages\_derror 的调用。 | 待确认 | — |
 | [0x3d06c](0x3d06c.c) | `DirectFB::ILayer_Requestor::SetLevel` | 功能未能确认；可见对 fusion\_call\_execute3、direct\_messages\_derror 的调用。 | 待确认 | — |
@@ -1477,10 +1477,10 @@
 | [0x3d528](0x3d528.c) | `DirectFB::CoreLayerDispatch__Dispatch` | 功能未能确认；可见对 Core\_PushIdentity、ILayer\_Real::CreateContext 的调用。 | 待确认 | — |
 | [0x3d6d8](0x3d6d8.c) | `FUN_0003d6d8` | 功能未能确认；可见对 DirectFB::CoreLayerDispatch\_\_Dispatch 的调用。 | 待确认 | — |
 | [0x3d700](0x3d700.c) | `DirectFB::ILayer_Real::CreateContext` | 将调用转交给 dfb\_layer\_create\_context。 | 已注释 | — |
-| [0x3d70c](0x3d70c.c) | `DirectFB::ILayer_Real::GetPrimaryContext` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x32680 尾跳到 dfb\_layer\_get\_primary\_context，本件目标 0x52a90。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3d70c](0x3d70c.c) | `DirectFB::ILayer_Real::GetPrimaryContext` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x32680 尾跳到 dfb\_layer\_get\_primary\_context，本件目标 0x52a90。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x3d714](0x3d714.c) | `DirectFB::ILayer_Real::ActivateContext` | 将调用转交给 dfb\_layer\_activate\_context。 | 已注释 | — |
-| [0x3d71c](0x3d71c.c) | `DirectFB::ILayer_Real::GetCurrentOutputField` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x334e8 尾跳到 dfb\_layer\_get\_current\_output\_field，本件目标 0x52c80。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x3d724](0x3d724.c) | `DirectFB::ILayer_Real::SetLevel` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x310c0 尾跳到 dfb\_layer\_set\_level，本件目标 0x52cc0。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3d71c](0x3d71c.c) | `DirectFB::ILayer_Real::GetCurrentOutputField` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x334e8 尾跳到 dfb\_layer\_get\_current\_output\_field，本件目标 0x52c80。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x3d724](0x3d724.c) | `DirectFB::ILayer_Real::SetLevel` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x310c0 尾跳到 dfb\_layer\_set\_level，本件目标 0x52cc0。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x3d72c](0x3d72c.c) | `DirectFB::ILayer_Real::WaitVSync` | 将调用转交给 dfb\_layer\_wait\_vsync。 | 已注释 | — |
 | [0x3d734](0x3d734.c) | `DirectFB::ILayerContext_Requestor::TestConfiguration` | 功能未能确认；可见对 fusion\_call\_execute3、direct\_messages\_derror 的调用。 | 待确认 | — |
 | [0x3d7e0](0x3d7e0.c) | `DirectFB::ILayerContext_Requestor::SetConfiguration` | 功能未能确认；可见对 fusion\_call\_execute3、direct\_messages\_derror 的调用。 | 待确认 | — |
@@ -1523,20 +1523,20 @@
 | [0x3e8ac](0x3e8ac.c) | `DirectFB::CoreLayerContextDispatch__Dispatch` | 功能未能确认；可见对 Core\_PushIdentity、ILayerContext\_Real::GetPrimaryRegion 的调用。 | 待确认 | — |
 | [0x3eadc](0x3eadc.c) | `FUN_0003eadc` | 功能未能确认；可见对 DirectFB::CoreLayerContextDispatch\_\_Dispatch 的调用。 | 待确认 | — |
 | [0x3eb20](0x3eb20.c) | `DirectFB::ILayerContext_Real::GetPrimaryRegion` | 将调用转交给 dfb\_layer\_context\_get\_primary\_region。 | 已注释 | — |
-| [0x3eb28](0x3eb28.c) | `DirectFB::ILayerContext_Real::TestConfiguration` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x30adc 尾跳到 dfb\_layer\_context\_test\_configuration，本件目标 0x5171c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3eb28](0x3eb28.c) | `DirectFB::ILayerContext_Real::TestConfiguration` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x30adc 尾跳到 dfb\_layer\_context\_test\_configuration，本件目标 0x5171c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x3eb30](0x3eb30.c) | `DirectFB::ILayerContext_Real::SetConfiguration` | 将调用转交给 dfb\_layer\_context\_set\_configuration。 | 已注释 | — |
 | [0x3eb38](0x3eb38.c) | `DirectFB::ILayerContext_Real::SetSrcColorKey` | 功能未能确认；可见对 dfb\_layer\_context\_set\_src\_colorkey 的调用。 | 待确认 | — |
 | [0x3eb50](0x3eb50.c) | `DirectFB::ILayerContext_Real::SetDstColorKey` | 功能未能确认；可见对 dfb\_layer\_context\_set\_dst\_colorkey 的调用。 | 待确认 | — |
-| [0x3eb68](0x3eb68.c) | `DirectFB::ILayerContext_Real::SetSourceRectangle` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x310f8 尾跳到 dfb\_layer\_context\_set\_sourcerectangle，本件目标 0x518b8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x3eb70](0x3eb70.c) | `DirectFB::ILayerContext_Real::SetScreenLocation` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x33008 尾跳到 dfb\_layer\_context\_set\_screenlocation，本件目标 0x5198c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x3eb78](0x3eb78.c) | `DirectFB::ILayerContext_Real::SetScreenRectangle` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x328f8 尾跳到 dfb\_layer\_context\_set\_screenrectangle，本件目标 0x51a00。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3eb68](0x3eb68.c) | `DirectFB::ILayerContext_Real::SetSourceRectangle` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x310f8 尾跳到 dfb\_layer\_context\_set\_sourcerectangle，本件目标 0x518b8。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x3eb70](0x3eb70.c) | `DirectFB::ILayerContext_Real::SetScreenLocation` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x33008 尾跳到 dfb\_layer\_context\_set\_screenlocation，本件目标 0x5198c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x3eb78](0x3eb78.c) | `DirectFB::ILayerContext_Real::SetScreenRectangle` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x328f8 尾跳到 dfb\_layer\_context\_set\_screenrectangle，本件目标 0x51a00。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x3eb80](0x3eb80.c) | `DirectFB::ILayerContext_Real::SetScreenPosition` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x3eb8c](0x3eb8c.c) | `DirectFB::ILayerContext_Real::SetOpacity` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2ffb8 尾跳到 dfb\_layer\_context\_set\_opacity，本件目标 0x51ae4。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x3eb94](0x3eb94.c) | `DirectFB::ILayerContext_Real::SetRotation` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31470 尾跳到 dfb\_layer\_context\_set\_rotation，本件目标 0x51b4c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x3eb9c](0x3eb9c.c) | `DirectFB::ILayerContext_Real::SetColorAdjustment` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x30a90 尾跳到 dfb\_layer\_context\_set\_coloradjustment，本件目标 0x51240。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x3eba4](0x3eba4.c) | `DirectFB::ILayerContext_Real::SetStereoDepth` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x335c0 尾跳到 dfb\_layer\_context\_set\_stereo\_depth，本件目标 0x512e8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x3ebac](0x3ebac.c) | `DirectFB::ILayerContext_Real::SetFieldParity` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x3241c 尾跳到 dfb\_layer\_context\_set\_field\_parity，本件目标 0x51b90。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x3ebb4](0x3ebb4.c) | `DirectFB::ILayerContext_Real::SetClipRegions` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x30488 尾跳到 dfb\_layer\_context\_set\_clip\_regions，本件目标 0x51be0。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3eb8c](0x3eb8c.c) | `DirectFB::ILayerContext_Real::SetOpacity` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2ffb8 尾跳到 dfb\_layer\_context\_set\_opacity，本件目标 0x51ae4。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x3eb94](0x3eb94.c) | `DirectFB::ILayerContext_Real::SetRotation` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31470 尾跳到 dfb\_layer\_context\_set\_rotation，本件目标 0x51b4c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x3eb9c](0x3eb9c.c) | `DirectFB::ILayerContext_Real::SetColorAdjustment` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x30a90 尾跳到 dfb\_layer\_context\_set\_coloradjustment，本件目标 0x51240。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x3eba4](0x3eba4.c) | `DirectFB::ILayerContext_Real::SetStereoDepth` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x335c0 尾跳到 dfb\_layer\_context\_set\_stereo\_depth，本件目标 0x512e8。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x3ebac](0x3ebac.c) | `DirectFB::ILayerContext_Real::SetFieldParity` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x3241c 尾跳到 dfb\_layer\_context\_set\_field\_parity，本件目标 0x51b90。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x3ebb4](0x3ebb4.c) | `DirectFB::ILayerContext_Real::SetClipRegions` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x30488 尾跳到 dfb\_layer\_context\_set\_clip\_regions，本件目标 0x51be0。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x3ebbc](0x3ebbc.c) | `DirectFB::ILayerContext_Real::CreateWindow` | 功能未能确认；可见对 dfb\_core\_get\_window、Core\_GetIdentity 的调用。 | 待确认 | — |
 | [0x3ec58](0x3ec58.c) | `DirectFB::ILayerContext_Real::FindWindow` | 功能未能确认；可见对 dfb\_layer\_context\_find\_window 的调用。 | 待确认 | — |
 | [0x3ec74](0x3ec74.c) | `DirectFB::ILayerContext_Real::FindWindowByResourceID` | 功能未能确认；可见对 dfb\_layer\_context\_lock、dfb\_wm\_enum\_windows 的调用。 | 待确认 | — |
@@ -1551,7 +1551,7 @@
 | [0x3f01c](0x3f01c.c) | `DirectFB::CoreLayerRegionDispatch__Dispatch` | 功能未能确认；可见对 Core\_PushIdentity、ILayerRegion\_Real::FlipUpdate 的调用。 | 待确认 | — |
 | [0x3f148](0x3f148.c) | `FUN_0003f148` | 功能未能确认；可见对 DirectFB::CoreLayerRegionDispatch\_\_Dispatch 的调用。 | 待确认 | — |
 | [0x3f170](0x3f170.c) | `DirectFB::ILayerRegion_Real::GetSurface` | 将调用转交给 dfb\_layer\_region\_get\_surface。 | 已注释 | — |
-| [0x3f178](0x3f178.c) | `DirectFB::ILayerRegion_Real::FlipUpdate` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31c08 尾跳到 dfb\_layer\_region\_flip\_update，本件目标 0x53a78。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3f178](0x3f178.c) | `DirectFB::ILayerRegion_Real::FlipUpdate` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31c08 尾跳到 dfb\_layer\_region\_flip\_update，本件目标 0x53a78。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x3f180](0x3f180.c) | `DirectFB::ILayerRegion_Real::FlipUpdateStereo` | 将调用转交给 dfb\_layer\_region\_flip\_update\_stereo。 | 已注释 | — |
 | [0x3f188](0x3f188.c) | `DirectFB::IPalette_Requestor::SetEntries` | 功能未能确认；可见对 direct\_malloc、direct\_messages\_warn 的调用。 | 待确认 | — |
 | [0x3f288](0x3f288.c) | `DirectFB::IPalette_Requestor::SetEntriesYUV` | 功能未能确认；可见对 direct\_malloc、direct\_messages\_warn 的调用。 | 待确认 | — |
@@ -1589,15 +1589,15 @@
 | [0x401b8](0x401b8.c) | `CoreScreen_Deinit_Dispatch` | 将调用转交给 fusion\_call\_destroy，不传入参数。 | 已注释 | — |
 | [0x401bc](0x401bc.c) | `DirectFB::CoreScreenDispatch__Dispatch` | 功能未能确认；可见对 Core\_PushIdentity、IScreen\_Real::SetPowerMode 的调用。 | 待确认 | — |
 | [0x4038c](0x4038c.c) | `FUN_0004038c` | 功能未能确认；可见对 DirectFB::CoreScreenDispatch\_\_Dispatch 的调用。 | 待确认 | — |
-| [0x403b4](0x403b4.c) | `DirectFB::IScreen_Real::SetPowerMode` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x32394 尾跳到 dfb\_screen\_set\_powermode，本件目标 0x55344。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x403bc](0x403bc.c) | `DirectFB::IScreen_Real::WaitVSync` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x30ff0 尾跳到 dfb\_screen\_wait\_vsync，本件目标 0x55364。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x403b4](0x403b4.c) | `DirectFB::IScreen_Real::SetPowerMode` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x32394 尾跳到 dfb\_screen\_set\_powermode，本件目标 0x55344。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x403bc](0x403bc.c) | `DirectFB::IScreen_Real::WaitVSync` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x30ff0 尾跳到 dfb\_screen\_wait\_vsync，本件目标 0x55364。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x403c4](0x403c4.c) | `DirectFB::IScreen_Real::GetVSyncCount` | 功能未能确认；可见对 dfb\_screen\_get\_vsync\_count 的调用。 | 待确认 | — |
-| [0x403e0](0x403e0.c) | `DirectFB::IScreen_Real::TestMixerConfig` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31ad4 尾跳到 dfb\_screen\_test\_mixer\_config，本件目标 0x553ec。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x403e8](0x403e8.c) | `DirectFB::IScreen_Real::SetMixerConfig` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x30498 尾跳到 dfb\_screen\_set\_mixer\_config，本件目标 0x55414。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x403f0](0x403f0.c) | `DirectFB::IScreen_Real::TestEncoderConfig` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x33964 尾跳到 dfb\_screen\_test\_encoder\_config，本件目标 0x554c0。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x403f8](0x403f8.c) | `DirectFB::IScreen_Real::SetEncoderConfig` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31dcc 尾跳到 dfb\_screen\_set\_encoder\_config，本件目标 0x554e8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x40400](0x40400.c) | `DirectFB::IScreen_Real::TestOutputConfig` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x33364 尾跳到 dfb\_screen\_test\_output\_config，本件目标 0x55590。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x40408](0x40408.c) | `DirectFB::IScreen_Real::SetOutputConfig` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x327c4 尾跳到 dfb\_screen\_set\_output\_config，本件目标 0x555b8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x403e0](0x403e0.c) | `DirectFB::IScreen_Real::TestMixerConfig` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31ad4 尾跳到 dfb\_screen\_test\_mixer\_config，本件目标 0x553ec。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x403e8](0x403e8.c) | `DirectFB::IScreen_Real::SetMixerConfig` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x30498 尾跳到 dfb\_screen\_set\_mixer\_config，本件目标 0x55414。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x403f0](0x403f0.c) | `DirectFB::IScreen_Real::TestEncoderConfig` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x33964 尾跳到 dfb\_screen\_test\_encoder\_config，本件目标 0x554c0。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x403f8](0x403f8.c) | `DirectFB::IScreen_Real::SetEncoderConfig` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31dcc 尾跳到 dfb\_screen\_set\_encoder\_config，本件目标 0x554e8。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x40400](0x40400.c) | `DirectFB::IScreen_Real::TestOutputConfig` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x33364 尾跳到 dfb\_screen\_test\_output\_config，本件目标 0x55590。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x40408](0x40408.c) | `DirectFB::IScreen_Real::SetOutputConfig` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x327c4 尾跳到 dfb\_screen\_set\_output\_config，本件目标 0x555b8。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x40410](0x40410.c) | `DirectFB::IScreen_Real::GetScreenSize` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x40418](0x40418.c) | `DirectFB::IScreen_Real::GetLayerDimension` | 将调用转交给 dfb\_screen\_get\_layer\_dimension。 | 已注释 | — |
 | [0x40420](0x40420.c) | `DirectFB::ISurface_Requestor::SetConfig` | 功能未能确认；可见对 memcpy、fusion\_call\_execute3 的调用。 | 待确认 | — |
@@ -1635,7 +1635,7 @@
 | [0x4168c](0x4168c.c) | `DirectFB::ISurface_Real::GetPalette` | 功能未能确认；可见对 fusion\_ref\_up 的调用。 | 待确认 | — |
 | [0x416b8](0x416b8.c) | `DirectFB::ISurface_Real::SetPalette` | 将调用转交给 dfb\_surface\_set\_palette。 | 已注释 | — |
 | [0x416c0](0x416c0.c) | `DirectFB::ISurface_Real::SetAlphaRamp` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x416d4](0x416d4.c) | `DirectFB::ISurface_Real::SetField` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2ff9c 尾跳到 dfb\_surface\_set\_field，本件目标 0x58e50。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x416d4](0x416d4.c) | `DirectFB::ISurface_Real::SetField` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2ff9c 尾跳到 dfb\_surface\_set\_field，本件目标 0x58e50。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x416dc](0x416dc.c) | `FUN_000416dc` | 功能未能确认；可见对 fusion\_ref\_stat、dfb\_gfxcard\_flush\_texture\_cache 的调用。 | 待确认 | — |
 | [0x4177c](0x4177c.c) | `DirectFB::ISurface_Real::PreLockBuffer` | 功能未能确认；可见对 fusion\_skirmish\_prevail、fusion\_skirmish\_dismiss 的调用。 | 待确认 | — |
 | [0x418a0](0x418a0.c) | `DirectFB::ISurface_Real::PreLockBuffer2` | 功能未能确认；可见对 fusion\_skirmish\_prevail、fusion\_skirmish\_dismiss 的调用。 | 待确认 | — |
@@ -1714,31 +1714,31 @@
 | [0x43ad8](0x43ad8.c) | `DirectFB::CoreWindowDispatch__Dispatch` | 功能未能确认；可见对 Core\_PushIdentity、IWindow\_Real::Repaint 的调用。 | 待确认 | — |
 | [0x43f98](0x43f98.c) | `FUN_00043f98` | 功能未能确认；可见对 DirectFB::CoreWindowDispatch\_\_Dispatch 的调用。 | 待确认 | — |
 | [0x43fc0](0x43fc0.c) | `DirectFB::IWindow_Real::AllowFocus` | 功能未能确认。 | 待确认 | — |
-| [0x43fe0](0x43fe0.c) | `DirectFB::IWindow_Real::Repaint` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x308c8 尾跳到 dfb\_window\_repaint，本件目标 0x5e110。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x43fe0](0x43fe0.c) | `DirectFB::IWindow_Real::Repaint` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x308c8 尾跳到 dfb\_window\_repaint，本件目标 0x5e110。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x43fe8](0x43fe8.c) | `DirectFB::IWindow_Real::Restack` | 功能未能确认；可见对 dfb\_windowstack\_lock、dfb\_windowstack\_unlock 的调用。 | 待确认 | — |
 | [0x4403c](0x4403c.c) | `DirectFB::IWindow_Real::SetConfig` | 功能未能确认；可见对 dfb\_core\_get\_window、Core\_GetIdentity 的调用。 | 待确认 | — |
-| [0x440c0](0x440c0.c) | `DirectFB::IWindow_Real::Bind` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x314d0 尾跳到 dfb\_window\_bind，本件目标 0x5dbc8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x440c0](0x440c0.c) | `DirectFB::IWindow_Real::Bind` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x314d0 尾跳到 dfb\_window\_bind，本件目标 0x5dbc8。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x440c8](0x440c8.c) | `DirectFB::IWindow_Real::Unbind` | 将调用转交给 dfb\_window\_unbind。 | 已注释 | — |
-| [0x440d0](0x440d0.c) | `DirectFB::IWindow_Real::RequestFocus` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x332f4 尾跳到 dfb\_window\_request\_focus，本件目标 0x5e520。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x440d8](0x440d8.c) | `DirectFB::IWindow_Real::ChangeGrab` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x3248c 尾跳到 dfb\_window\_change\_grab，本件目标 0x5dff0。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x440e0](0x440e0.c) | `DirectFB::IWindow_Real::GrabKey` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x30b6c 尾跳到 dfb\_window\_grab\_key，本件目标 0x5e050。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x440e8](0x440e8.c) | `DirectFB::IWindow_Real::UngrabKey` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31ce8 尾跳到 dfb\_window\_ungrab\_key，本件目标 0x5e0b0。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x440d0](0x440d0.c) | `DirectFB::IWindow_Real::RequestFocus` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x332f4 尾跳到 dfb\_window\_request\_focus，本件目标 0x5e520。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x440d8](0x440d8.c) | `DirectFB::IWindow_Real::ChangeGrab` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x3248c 尾跳到 dfb\_window\_change\_grab，本件目标 0x5dff0。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x440e0](0x440e0.c) | `DirectFB::IWindow_Real::GrabKey` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x30b6c 尾跳到 dfb\_window\_grab\_key，本件目标 0x5e050。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x440e8](0x440e8.c) | `DirectFB::IWindow_Real::UngrabKey` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31ce8 尾跳到 dfb\_window\_ungrab\_key，本件目标 0x5e0b0。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x440f0](0x440f0.c) | `DirectFB::IWindow_Real::Move` | 将调用转交给 dfb\_window\_move。 | 已注释 | — |
 | [0x440f8](0x440f8.c) | `DirectFB::IWindow_Real::MoveTo` | 功能未能确认；可见对 dfb\_windowstack\_lock、dfb\_wm\_get\_insets 的调用。 | 待确认 | — |
 | [0x4413c](0x4413c.c) | `DirectFB::IWindow_Real::Resize` | 功能未能确认；可见对 dfb\_windowstack\_lock、dfb\_wm\_get\_insets 的调用。 | 待确认 | — |
 | [0x44184](0x44184.c) | `DirectFB::IWindow_Real::Destroy` | 功能未能确认；可见对 dfb\_window\_destroy 的调用。 | 待确认 | — |
 | [0x44190](0x44190.c) | `DirectFB::IWindow_Real::BeginUpdates` | 功能未能确认；可见对 dfb\_windowstack\_lock、dfb\_wm\_begin\_updates 的调用。 | 待确认 | — |
 | [0x441b8](0x441b8.c) | `DirectFB::IWindow_Real::SetCursorPosition` | 功能未能确认；可见对 dfb\_windowstack\_lock、dfb\_wm\_set\_cursor\_position 的调用。 | 待确认 | — |
-| [0x441e4](0x441e4.c) | `DirectFB::IWindow_Real::ChangeEvents` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x3149c 尾跳到 dfb\_window\_change\_events，本件目标 0x5df10。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x441ec](0x441ec.c) | `DirectFB::IWindow_Real::ChangeOptions` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x328ac 尾跳到 dfb\_window\_change\_options，本件目标 0x5ddf8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x441e4](0x441e4.c) | `DirectFB::IWindow_Real::ChangeEvents` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x3149c 尾跳到 dfb\_window\_change\_events，本件目标 0x5df10。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x441ec](0x441ec.c) | `DirectFB::IWindow_Real::ChangeOptions` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x328ac 尾跳到 dfb\_window\_change\_options，本件目标 0x5ddf8。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x441f4](0x441f4.c) | `DirectFB::IWindow_Real::SetColor` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x441fc](0x441fc.c) | `DirectFB::IWindow_Real::SetColorKey` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2fcb0 尾跳到 dfb\_window\_set\_colorkey，本件目标 0x5dd38。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x44204](0x44204.c) | `DirectFB::IWindow_Real::SetOpaque` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x32264 尾跳到 dfb\_window\_set\_opaque，本件目标 0x5de6c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x441fc](0x441fc.c) | `DirectFB::IWindow_Real::SetColorKey` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2fcb0 尾跳到 dfb\_window\_set\_colorkey，本件目标 0x5dd38。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x44204](0x44204.c) | `DirectFB::IWindow_Real::SetOpaque` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x32264 尾跳到 dfb\_window\_set\_opaque，本件目标 0x5de6c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x4420c](0x4420c.c) | `DirectFB::IWindow_Real::SetOpacity` | 将调用转交给 dfb\_window\_set\_opacity。 | 已注释 | — |
-| [0x44214](0x44214.c) | `DirectFB::IWindow_Real::SetStacking` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31214 尾跳到 dfb\_window\_change\_stacking，本件目标 0x5d598。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x44214](0x44214.c) | `DirectFB::IWindow_Real::SetStacking` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31214 尾跳到 dfb\_window\_change\_stacking，本件目标 0x5d598。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x4421c](0x4421c.c) | `DirectFB::IWindow_Real::SetBounds` | 功能未能确认；可见对 dfb\_window\_set\_bounds 的调用。 | 待确认 | — |
-| [0x44234](0x44234.c) | `DirectFB::IWindow_Real::SetKeySelection` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x324b8 尾跳到 dfb\_window\_set\_key\_selection，本件目标 0x5df84。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x4423c](0x4423c.c) | `DirectFB::IWindow_Real::SetRotation` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31980 尾跳到 dfb\_window\_set\_rotation，本件目标 0x5e578。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x44234](0x44234.c) | `DirectFB::IWindow_Real::SetKeySelection` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x324b8 尾跳到 dfb\_window\_set\_key\_selection，本件目标 0x5df84。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x4423c](0x4423c.c) | `DirectFB::IWindow_Real::SetRotation` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31980 尾跳到 dfb\_window\_set\_rotation，本件目标 0x5e578。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x44244](0x44244.c) | `DirectFB::IWindow_Real::GetSurface` | 功能未能确认；可见对 fusion\_ref\_up 的调用。 | 待确认 | — |
 | [0x44270](0x44270.c) | `DirectFB::IWindow_Real::SetCursorShape` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x4427c](0x4427c.c) | `DirectFB::IWindow_Real::GetInsets` | 功能未能确认；可见对 dfb\_layer\_context\_lock、dfb\_wm\_get\_insets 的调用。 | 待确认 | — |
@@ -1771,14 +1771,14 @@
 | [0x44e50](0x44e50.c) | `DirectFB::IWindowStack_Real::RepaintAll` | 将调用转交给 dfb\_windowstack\_repaint\_all。 | 已注释 | — |
 | [0x44e58](0x44e58.c) | `DirectFB::IWindowStack_Real::CursorEnable` | 将调用转交给 dfb\_windowstack\_cursor\_enable。 | 已注释 | — |
 | [0x44e64](0x44e64.c) | `DirectFB::IWindowStack_Real::CursorSetShape` | 功能未能确认；可见对 dfb\_windowstack\_cursor\_set\_shape 的调用。 | 待确认 | — |
-| [0x44e70](0x44e70.c) | `DirectFB::IWindowStack_Real::CursorSetOpacity` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x3160c 尾跳到 dfb\_windowstack\_cursor\_set\_opacity，本件目标 0x5f18c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x44e78](0x44e78.c) | `DirectFB::IWindowStack_Real::CursorSetAcceleration` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2fed8 尾跳到 dfb\_windowstack\_cursor\_set\_acceleration，本件目标 0x5f34c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x44e70](0x44e70.c) | `DirectFB::IWindowStack_Real::CursorSetOpacity` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x3160c 尾跳到 dfb\_windowstack\_cursor\_set\_opacity，本件目标 0x5f18c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x44e78](0x44e78.c) | `DirectFB::IWindowStack_Real::CursorSetAcceleration` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2fed8 尾跳到 dfb\_windowstack\_cursor\_set\_acceleration，本件目标 0x5f34c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x44e80](0x44e80.c) | `DirectFB::IWindowStack_Real::CursorWarp` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x44e8c](0x44e8c.c) | `DirectFB::IWindowStack_Real::CursorGetPosition` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x44e94](0x44e94.c) | `DirectFB::IWindowStack_Real::BackgroundSetMode` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2fe80 尾跳到 dfb\_windowstack\_set\_background\_mode，本件目标 0x5ee24。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x44e9c](0x44e9c.c) | `DirectFB::IWindowStack_Real::BackgroundSetImage` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x32c20 尾跳到 dfb\_windowstack\_set\_background\_image，本件目标 0x5ee78。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x44ea4](0x44ea4.c) | `DirectFB::IWindowStack_Real::BackgroundSetColor` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x33168 尾跳到 dfb\_windowstack\_set\_background\_color，本件目标 0x5ef08。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x44eac](0x44eac.c) | `DirectFB::IWindowStack_Real::BackgroundSetColorIndex` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x33890 尾跳到 dfb\_windowstack\_set\_background\_color\_index，本件目标 0x5ef6c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x44e94](0x44e94.c) | `DirectFB::IWindowStack_Real::BackgroundSetMode` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2fe80 尾跳到 dfb\_windowstack\_set\_background\_mode，本件目标 0x5ee24。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x44e9c](0x44e9c.c) | `DirectFB::IWindowStack_Real::BackgroundSetImage` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x32c20 尾跳到 dfb\_windowstack\_set\_background\_image，本件目标 0x5ee78。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x44ea4](0x44ea4.c) | `DirectFB::IWindowStack_Real::BackgroundSetColor` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x33168 尾跳到 dfb\_windowstack\_set\_background\_color，本件目标 0x5ef08。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x44eac](0x44eac.c) | `DirectFB::IWindowStack_Real::BackgroundSetColorIndex` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x33890 尾跳到 dfb\_windowstack\_set\_background\_color\_index，本件目标 0x5ef6c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x44ec4](0x44ec4.c) | `FUN_00044ec4` | 功能未能确认；可见对 fusion\_skirmish\_destroy、fusion\_shfree 的调用。 | 待确认 | — |
 | [0x44ee8](0x44ee8.c) | `FUN_00044ee8` | 功能未能确认；可见对 dfb\_core\_shmpool、dfb\_core\_world 的调用。 | 待确认 | — |
 | [0x44f2c](0x44f2c.c) | `dfb_clipboard_set` | 功能未能确认；可见对 fusion\_shstrdup、direct\_messages\_warn 的调用。 | 待确认 | — |
@@ -1840,10 +1840,10 @@
 | [0x46a74](0x46a74.c) | `Core_Resource_DisposeIdentity` | 功能未能确认；可见对 direct\_hash\_lookup、direct\_log\_domain\_check 的调用。 | 待确认 | — |
 | [0x46af4](0x46af4.c) | `Core_Resource_GetClient` | 功能未能确认；可见对 direct\_hash\_lookup 的调用。 | 待确认 | — |
 | [0x46b18](0x46b18.c) | `Core_Resource_CheckSurface` | 功能未能确认；可见对 Core\_GetIdentity、Core\_Resource\_GetClient 的调用。 | 待确认 | — |
-| [0x46b78](0x46b78.c) | `Core_Resource_CheckSurfaceUpdate` | 功能未能确认；可见对 Core\_Resource\_GetClient 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046ba6） |
-| [0x46bc0](0x46bc0.c) | `Core_Resource_AddSurface` | 功能未能确认；可见对 Core\_Resource\_GetClient 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046bea） |
-| [0x46c04](0x46c04.c) | `Core_Resource_RemoveSurface` | 功能未能确认；可见对 Core\_Resource\_GetClient 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046c2e） |
-| [0x46c48](0x46c48.c) | `Core_Resource_UpdateSurface` | 功能未能确认；可见对 Core\_Resource\_GetClient 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046c76） |
+| [0x46b78](0x46b78.c) | `Core_Resource_CheckSurfaceUpdate` | 功能未能确认；可见对 Core\_Resource\_GetClient 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046ba6） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x46bc0](0x46bc0.c) | `Core_Resource_AddSurface` | 功能未能确认；可见对 Core\_Resource\_GetClient 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046bea） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x46c04](0x46c04.c) | `Core_Resource_RemoveSurface` | 功能未能确认；可见对 Core\_Resource\_GetClient 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046c2e） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x46c48](0x46c48.c) | `Core_Resource_UpdateSurface` | 功能未能确认；可见对 Core\_Resource\_GetClient 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046c76） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x46c90](0x46c90.c) | `Core_Resource_GetSlave` | 功能未能确认；可见对 direct\_hash\_lookup 的调用。 | 待确认 | — |
 | [0x46cb4](0x46cb4.c) | `Core_Resource_AddCleanup` | 功能未能确认；可见对 direct\_hash\_lookup、direct\_calloc 的调用。 | 待确认 | — |
 | [0x46d50](0x46d50.c) | `Core_Resource_DisposeCleanup` | 功能未能确认；可见对 direct\_hash\_lookup、direct\_free 的调用。 | 待确认 | — |
@@ -1874,8 +1874,8 @@
 | [0x47940](0x47940.c) | `dfb_font_destroy` | 功能未能确认；可见对 dfb\_font\_dispose、direct\_hash\_destroy 的调用。 | 待确认 | — |
 | [0x47998](0x47998.c) | `dfb_font_get_glyph_data` | 功能未能确认；可见对 direct\_hash\_lookup、direct\_calloc 的调用。 | 待确认 | — |
 | [0x47c34](0x47c34.c) | `dfb_font_register_encoding` | 功能未能确认；可见对 direct\_calloc、direct\_messages\_warn 的调用。 | 待确认 | — |
-| [0x47d38](0x47d38.c) | `dfb_font_decode_text` | 功能未能确认；检查条件 param\_2 != 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00047d74、0x00047d94） |
-| [0x47f14](0x47f14.c) | `dfb_font_decode_character` | 功能未能确认；检查条件 param\_2 != 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00047f4c、0x00047f32） |
+| [0x47d38](0x47d38.c) | `dfb_font_decode_text` | 功能未能确认；检查条件 param\_2 != 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00047d74、0x00047d94） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x47f14](0x47f14.c) | `dfb_font_decode_character` | 功能未能确认；检查条件 param\_2 != 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00047f4c、0x00047f32） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
 | [0x48140](0x48140.c) | `FUN_00048140` | 功能未能确认；可见对 direct\_messages\_info、direct\_messages\_derror 的调用。 | 待确认 | — |
 | [0x48200](0x48200.c) | `FUN_00048200` | 功能未能确认；可见对 \_\_aeabi\_idivmod、gFillRectangle 的调用。 | 待确认 | — |
 | [0x483bc](0x483bc.c) | `FUN_000483bc` | 功能未能确认；可见对 dfb\_clip\_blit\_flipped\_rotated 的调用。 | 待确认 | — |
@@ -1891,11 +1891,11 @@
 | [0x490c4](0x490c4.c) | `FUN_000490c4` | 功能未能确认；可见对 dfb\_gfxcard\_unlock 的调用。 | 待确认 | — |
 | [0x490d0](0x490d0.c) | `FUN_000490d0` | 功能未能确认；可见对 dfb\_gfxcard\_unlock、dfb\_surface\_unlock\_buffer 的调用。 | 待确认 | — |
 | [0x4917c](0x4917c.c) | `dfb_gfxcard_flush` | 功能未能确认；可见对 fusion\_skirmish\_prevail、fusion\_skirmish\_dismiss 的调用。 | 待确认 | — |
-| [0x491c8](0x491c8.c) | `dfb_gfxcard_start_drawing` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000491d4） |
-| [0x491d8](0x491d8.c) | `dfb_gfxcard_stop_drawing` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000491e4） |
+| [0x491c8](0x491c8.c) | `dfb_gfxcard_start_drawing` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000491d4） .text Thumb，入口 ldr.w r3, \[r0, #0xc8\]。核对间接跳转目标及返回寄存器 |
+| [0x491d8](0x491d8.c) | `dfb_gfxcard_stop_drawing` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000491e4） .text Thumb，入口 ldr.w r3, \[r0, #0xcc\]。核对间接跳转目标及返回寄存器 |
 | [0x491e8](0x491e8.c) | `dfb_gfxcard_state_check` | 功能未能确认；可见对 direct\_messages\_bug、\_\_aeabi\_uidivmod 的调用。 | 待确认 | — |
-| [0x494dc](0x494dc.c) | `dfb_gfxcard_state_init` | 功能未能确认；通过 card + 0xd8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00049506） |
-| [0x4951c](0x4951c.c) | `dfb_gfxcard_state_destroy` | 功能未能确认；通过 card + 0xdc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00049546） |
+| [0x494dc](0x494dc.c) | `dfb_gfxcard_state_init` | 功能未能确认；通过 card + 0xd8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00049506） .text Thumb，入口 ldr r1, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0x4951c](0x4951c.c) | `dfb_gfxcard_state_destroy` | 功能未能确认；通过 card + 0xdc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00049546） .text Thumb，入口 ldr r1, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
 | [0x4955c](0x4955c.c) | `dfb_gfxcard_fillrectangles` | 功能未能确认；可见对 dfb\_gfxcard\_start\_drawing、\_\_aeabi\_idiv 的调用。 | 待确认 | — |
 | [0x49db4](0x49db4.c) | `dfb_gfxcard_drawrectangle` | 功能未能确认；可见对 dfb\_gfxcard\_start\_drawing、gAcquire 的调用。 | 待确认 | — |
 | [0x4a3b8](0x4a3b8.c) | `dfb_gfxcard_drawlines` | 功能未能确认；可见对 dfb\_gfxcard\_start\_drawing、dfb\_clip\_line 的调用。 | 待确认 | — |
@@ -1918,11 +1918,11 @@
 | [0x4e29c](0x4e29c.c) | `dfb_gfxcard_sync` | 功能未能确认；可见对 dfb\_gfxcard\_lock、dfb\_gfxcard\_unlock 的调用。 | 待确认 | — |
 | [0x4e2c8](0x4e2c8.c) | `dfb_gfxcard_invalidate_state` | 功能未能确认。 | 待确认 | — |
 | [0x4e2e4](0x4e2e4.c) | `dfb_gfxcard_wait_serial` | 功能未能确认；可见对 dfb\_gfxcard\_lock、dfb\_gfxcard\_unlock 的调用。 | 待确认 | — |
-| [0x4e37c](0x4e37c.c) | `dfb_gfxcard_flush_texture_cache` | 功能未能确认；通过 card + 0x78 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004e39a） |
-| [0x4e3ac](0x4e3ac.c) | `dfb_gfxcard_flush_read_cache` | 功能未能确认；通过 card + 0x7c 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004e3ca） |
-| [0x4e3dc](0x4e3dc.c) | `dfb_gfxcard_after_set_var` | 功能未能确认；通过 card + 0x68 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004e3fa） |
-| [0x4e40c](0x4e40c.c) | `dfb_gfxcard_surface_enter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004e436） |
-| [0x4e448](0x4e448.c) | `dfb_gfxcard_surface_leave` | 功能未能确认；通过 card + 0x84 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004e472） |
+| [0x4e37c](0x4e37c.c) | `dfb_gfxcard_flush_texture_cache` | 功能未能确认；通过 card + 0x78 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004e39a） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x4e3ac](0x4e3ac.c) | `dfb_gfxcard_flush_read_cache` | 功能未能确认；通过 card + 0x7c 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004e3ca） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x4e3dc](0x4e3dc.c) | `dfb_gfxcard_after_set_var` | 功能未能确认；通过 card + 0x68 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004e3fa） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x4e40c](0x4e40c.c) | `dfb_gfxcard_surface_enter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004e436） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x4e448](0x4e448.c) | `dfb_gfxcard_surface_leave` | 功能未能确认；通过 card + 0x84 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004e472） .text Thumb，入口 ldr r1, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
 | [0x4e488](0x4e488.c) | `dfb_gfxcard_adjust_heap_offset` | 直接返回常量 0。 | 已注释 | — |
 | [0x4e48c](0x4e48c.c) | `dfb_gfxcard_get_capabilities` | 功能未能确认。 | 待确认 | — |
 | [0x4e4b0](0x4e4b0.c) | `dfb_gfxcard_get_device_info` | 复制指定字节数的内存（memcpy）。 | 已注释 | — |
@@ -1978,7 +1978,7 @@
 | [0x504bc](0x504bc.c) | `dfb_input_device_load_keymap` | 功能未能确认；可见对 fopen、\_\_errno\_location 的调用。 | 待确认 | — |
 | [0x504c0](0x504c0.c) | `dfb_input_device_reload_keymap` | 功能未能确认；可见对 direct\_messages\_info 的调用。 | 待确认 | — |
 | [0x50570](0x50570.c) | `dfb_input_device_get_state` | 功能未能确认。 | 待确认 | — |
-| [0x50588](0x50588.c) | `dfb_input_device_set_configuration` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005059c） |
+| [0x50588](0x50588.c) | `dfb_input_device_set_configuration` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005059c） .text Thumb，入口 mov r2, r1。核对间接跳转目标及返回寄存器 |
 | [0x505ac](0x505ac.c) | `dfb_input_create_device` | 功能未能确认；可见对 dfb\_core\_shmpool、direct\_messages\_error 的调用。 | 待确认 | — |
 | [0x50910](0x50910.c) | `dfb_input_remove_device` | 功能未能确认；可见对 dfb\_core\_shmpool、CoreInputHub\_RemoveDevice 的调用。 | 待确认 | — |
 | [0x50a4c](0x50a4c.c) | `CoreInputHub_Create` | 直接返回常量 0x192fa3ad。 | 已注释 | — |
@@ -2039,10 +2039,10 @@
 | [0x529d8](0x529d8.c) | `dfb_layer_activate_context` | 功能未能确认；可见对 fusion\_skirmish\_prevail、dfb\_layer\_context\_lock 的调用。 | 待确认 | — |
 | [0x52a90](0x52a90.c) | `dfb_layer_get_primary_context` | 功能未能确认；可见对 fusion\_skirmish\_prevail、fusion\_skirmish\_dismiss 的调用。 | 待确认 | — |
 | [0x52b9c](0x52b9c.c) | `dfb_layer_remove_context` | 功能未能确认；可见对 fusion\_skirmish\_prevail、dfb\_layer\_context\_lock 的调用。 | 待确认 | — |
-| [0x52c80](0x52c80.c) | `dfb_layer_get_current_output_field` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00052c92） |
-| [0x52ca0](0x52ca0.c) | `dfb_layer_get_level` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00052cb2） |
-| [0x52cc0](0x52cc0.c) | `dfb_layer_set_level` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00052cd2） |
-| [0x52ce0](0x52ce0.c) | `dfb_layer_wait_vsync` | 从首参数 +0xc 取出转发对象，保留 r1 至 r3，经 0x30ff0 尾跳到 dfb\_screen\_wait\_vsync，本件目标 0x55364。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x52c80](0x52c80.c) | `dfb_layer_get_current_output_field` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00052c92） .text Thumb，入口 ldr r2, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
+| [0x52ca0](0x52ca0.c) | `dfb_layer_get_level` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00052cb2） .text Thumb，入口 ldr r2, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
+| [0x52cc0](0x52cc0.c) | `dfb_layer_set_level` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00052cd2） .text Thumb，入口 ldr r2, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
+| [0x52ce0](0x52ce0.c) | `dfb_layer_wait_vsync` | 从首参数 +0xc 取出转发对象，保留 r1 至 r3，经 0x30ff0 尾跳到 dfb\_screen\_wait\_vsync，本件目标 0x55364。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x52ce8](0x52ce8.c) | `dfb_layer_get_source_info` | 功能未能确认。 | 待确认 | — |
 | [0x52d0c](0x52d0c.c) | `FUN_00052d0c` | 功能未能确认；可见对 dfb\_layer\_at、fusion\_vector\_remove 的调用。 | 待确认 | — |
 | [0x52dd0](0x52dd0.c) | `FUN_00052dd0` | 功能未能确认；可见对 fusion\_skirmish\_prevail、\_\_aeabi\_uidivmod 的调用。 | 待确认 | — |
@@ -2098,9 +2098,9 @@
 | [0x55314](0x55314.c) | `dfb_screen_get_info` | 功能未能确认。 | 待确认 | — |
 | [0x5533c](0x5533c.c) | `dfb_screen_suspend` | 直接返回常量 0。 | 已注释 | — |
 | [0x55340](0x55340.c) | `dfb_screen_resume` | 直接返回常量 0。 | 已注释 | — |
-| [0x55344](0x55344.c) | `dfb_screen_set_powermode` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00055356） |
-| [0x55364](0x55364.c) | `dfb_screen_wait_vsync` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00055376） |
-| [0x55388](0x55388.c) | `dfb_screen_get_vsync_count` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005539a） |
+| [0x55344](0x55344.c) | `dfb_screen_set_powermode` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00055356） .text Thumb，入口 ldr r2, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x55364](0x55364.c) | `dfb_screen_wait_vsync` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00055376） .text Thumb，入口 ldr r2, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x55388](0x55388.c) | `dfb_screen_get_vsync_count` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005539a） .text Thumb，入口 ldr r2, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x553a8](0x553a8.c) | `dfb_screen_get_mixer_info` | 功能未能确认。 | 待确认 | — |
 | [0x553cc](0x553cc.c) | `dfb_screen_get_mixer_config` | 功能未能确认。 | 待确认 | — |
 | [0x553ec](0x553ec.c) | `dfb_screen_test_mixer_config` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
@@ -2228,29 +2228,29 @@
 | [0x5c558](0x5c558.c) | `dfb_surface_pool_bridge_leave` | 功能未能确认；函数体调用了 FUN\_0005c054。 | 待确认 | — |
 | [0x5c580](0x5c580.c) | `dfb_surface_pool_bridges_enumerate` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x5c5c4](0x5c5c4.c) | `dfb_surface_pool_bridges_transfer` | 功能未能确认；可见对 fusion\_shcalloc、direct\_messages\_warn 的调用。 | 待确认 | — |
-| [0x5c774](0x5c774.c) | `FUN_0005c774` | 调用 memcpy 复制指定字节数的内存。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005c79c） |
+| [0x5c774](0x5c774.c) | `FUN_0005c774` | 调用 memcpy 复制指定字节数的内存。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005c79c） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x5c8e4](0x5c8e4.c) | `dfb_system_lookup` | 功能未能确认；可见对 direct\_modules\_explore\_directory、direct\_messages\_error 的调用。 | 待确认 | — |
 | [0x5c9b4](0x5c9b4.c) | `dfb_system_type` | 返回全局数据 DAT\_000c0dc4。 | 已注释 | — |
 | [0x5c9c0](0x5c9c0.c) | `dfb_system_caps` | 返回全局数据 DAT\_000c0dc8。 | 已注释 | — |
 | [0x5c9cc](0x5c9cc.c) | `dfb_system_data` | 返回全局数据 DAT\_000c0ef8。 | 已注释 | — |
-| [0x5c9dc](0x5c9dc.c) | `dfb_system_map_mmio` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005c9e6） |
-| [0x5c9ec](0x5c9ec.c) | `dfb_system_unmap_mmio` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005c9f6） |
-| [0x5c9fc](0x5c9fc.c) | `dfb_system_get_accelerator` | 通过表中偏移 0x34 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ca06） |
-| [0x5ca0c](0x5ca0c.c) | `dfb_system_modes` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ca16） |
-| [0x5ca1c](0x5ca1c.c) | `dfb_system_current_mode` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ca26） |
-| [0x5ca2c](0x5ca2c.c) | `dfb_system_thread_init` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ca36） |
-| [0x5ca3c](0x5ca3c.c) | `dfb_system_input_filter` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ca46） |
-| [0x5ca4c](0x5ca4c.c) | `dfb_system_video_memory_physical` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ca56） |
-| [0x5ca5c](0x5ca5c.c) | `dfb_system_video_memory_virtual` | 通过表中偏移 0x3c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ca66） |
-| [0x5ca6c](0x5ca6c.c) | `dfb_system_videoram_length` | 通过表中偏移 0x40 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ca76） |
-| [0x5ca7c](0x5ca7c.c) | `dfb_system_aux_memory_physical` | 通过表中偏移 0x44 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ca86） |
-| [0x5ca8c](0x5ca8c.c) | `dfb_system_aux_memory_virtual` | 通过表中偏移 0x48 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ca96） |
-| [0x5ca9c](0x5ca9c.c) | `dfb_system_auxram_length` | 通过表中偏移 0x4c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005caa6） |
+| [0x5c9dc](0x5c9dc.c) | `dfb_system_map_mmio` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005c9e6） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x5c9ec](0x5c9ec.c) | `dfb_system_unmap_mmio` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005c9f6） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x5c9fc](0x5c9fc.c) | `dfb_system_get_accelerator` | 通过表中偏移 0x34 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ca06） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x5ca0c](0x5ca0c.c) | `dfb_system_modes` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ca16） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x5ca1c](0x5ca1c.c) | `dfb_system_current_mode` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ca26） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x5ca2c](0x5ca2c.c) | `dfb_system_thread_init` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ca36） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x5ca3c](0x5ca3c.c) | `dfb_system_input_filter` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ca46） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x5ca4c](0x5ca4c.c) | `dfb_system_video_memory_physical` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ca56） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x5ca5c](0x5ca5c.c) | `dfb_system_video_memory_virtual` | 通过表中偏移 0x3c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ca66） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x5ca6c](0x5ca6c.c) | `dfb_system_videoram_length` | 通过表中偏移 0x40 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ca76） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x5ca7c](0x5ca7c.c) | `dfb_system_aux_memory_physical` | 通过表中偏移 0x44 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ca86） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x5ca8c](0x5ca8c.c) | `dfb_system_aux_memory_virtual` | 通过表中偏移 0x48 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ca96） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x5ca9c](0x5ca9c.c) | `dfb_system_auxram_length` | 通过表中偏移 0x4c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005caa6） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x5caac](0x5caac.c) | `dfb_system_get_busid` | 功能未能确认；通过 DAT\_000c0efc + 0x50 处的函数指针间接调用。 | 待确认 | — |
 | [0x5caec](0x5caec.c) | `dfb_system_get_deviceid` | 功能未能确认；通过 DAT\_000c0efc + 0x54 处的函数指针间接调用。 | 待确认 | — |
-| [0x5cb20](0x5cb20.c) | `dfb_system_surface_data_size` | 通过表中偏移 0x58 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005cb2a） |
-| [0x5cb30](0x5cb30.c) | `dfb_system_surface_data_init` | 通过表中偏移 0x5c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005cb3a） |
-| [0x5cb40](0x5cb40.c) | `dfb_system_surface_data_destroy` | 通过表中偏移 0x60 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005cb4a） |
+| [0x5cb20](0x5cb20.c) | `dfb_system_surface_data_size` | 通过表中偏移 0x58 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005cb2a） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x5cb30](0x5cb30.c) | `dfb_system_surface_data_init` | 通过表中偏移 0x5c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005cb3a） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x5cb40](0x5cb40.c) | `dfb_system_surface_data_destroy` | 通过表中偏移 0x60 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005cb4a） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x5cb50](0x5cb50.c) | `FUN_0005cb50` | 功能未能确认；可见对 dfb\_wm\_set\_window\_config 的调用。 | 待确认 | — |
 | [0x5cb94](0x5cb94.c) | `dfb_window_pool_create` | 将调用转交给 fusion\_object\_pool\_create。 | 已注释 | — |
 | [0x5cbc0](0x5cbc0.c) | `dfb_window_create` | 功能未能确认；可见对 dfb\_windowstack\_lock、dfb\_layer\_at 的调用。 | 待确认 | — |
@@ -2325,19 +2325,19 @@
 | [0x5fbac](0x5fbac.c) | `dfb_wm_dispatch_WindowRestack` | 功能未能确认；可见对 dfb\_wm\_dispatch 的调用。 | 待确认 | — |
 | [0x5fbc8](0x5fbc8.c) | `dfb_wm_dispatch_WindowFocus` | 功能未能确认；可见对 dfb\_wm\_dispatch 的调用。 | 待确认 | — |
 | [0x5fbe4](0x5fbe4.c) | `dfb_wm_get_info` | 复制指定字节数的内存（memcpy）。 | 已注释 | — |
-| [0x5fbfc](0x5fbfc.c) | `dfb_wm_post_init` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005fc0e） |
+| [0x5fbfc](0x5fbfc.c) | `dfb_wm_post_init` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005fc0e） .text Thumb，入口 ldr r2, \[pc, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x5fc14](0x5fc14.c) | `dfb_wm_init_stack` | 功能未能确认；可见对 fusion\_shfree、fusion\_shcalloc 的调用。 | 待确认 | — |
 | [0x5fd18](0x5fd18.c) | `dfb_wm_set_active` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | — |
-| [0x5fd88](0x5fd88.c) | `dfb_wm_close_stack` | 功能未能确认；可见对 dfb\_wm\_set\_active 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005fdd8） |
+| [0x5fd88](0x5fd88.c) | `dfb_wm_close_stack` | 功能未能确认；可见对 dfb\_wm\_set\_active 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005fdd8） .text Thumb，入口 ldr.w r3, \[r0, #0xb4\]。核对间接跳转目标及返回寄存器 |
 | [0x5fdf8](0x5fdf8.c) | `dfb_wm_close_all_stacks` | 功能未能确认；可见对 fusion\_ref\_up、dfb\_layer\_context\_lock 的调用。 | 待确认 | — |
 | [0x5fe40](0x5fe40.c) | `dfb_wm_resize_stack` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x5fe68](0x5fe68.c) | `dfb_wm_process_input` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005fe82） |
-| [0x5fe88](0x5fe88.c) | `dfb_wm_flush_keys` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005fe9e） |
+| [0x5fe68](0x5fe68.c) | `dfb_wm_process_input` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005fe82） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x5fe88](0x5fe88.c) | `dfb_wm_flush_keys` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005fe9e） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
 | [0x5fea4](0x5fea4.c) | `dfb_wm_window_at` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x5fed0](0x5fed0.c) | `dfb_wm_window_lookup` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x5fef8](0x5fef8.c) | `dfb_wm_enum_windows` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x5ff20](0x5ff20.c) | `dfb_wm_attach` | 功能未能确认；可见对 fusion\_reactor\_attach\_channel、dfb\_windowstack\_lock 的调用。 | 待确认 | — |
-| [0x5ffe0](0x5ffe0.c) | `dfb_wm_get_insets` | 通过表中偏移 0x50 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ffea） |
+| [0x5ffe0](0x5ffe0.c) | `dfb_wm_get_insets` | 通过表中偏移 0x50 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005ffea） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x5fff0](0x5fff0.c) | `dfb_wm_preconfigure_window` | 功能未能确认；可见对 fusion\_shcalloc、direct\_messages\_warn 的调用。 | 待确认 | — |
 | [0x600e0](0x600e0.c) | `dfb_wm_add_window` | 功能未能确认；可见对 fusion\_shfree 的调用。 | 待确认 | — |
 | [0x60128](0x60128.c) | `dfb_wm_remove_window` | 功能未能确认；可见对 fusion\_shfree 的调用。 | 待确认 | — |
@@ -2346,14 +2346,14 @@
 | [0x601d0](0x601d0.c) | `dfb_wm_remove_window_property` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x60200](0x60200.c) | `dfb_wm_set_window_config` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x60228](0x60228.c) | `dfb_wm_restack_window` | 功能未能确认；检查条件 param\_2 != 0。 | 待确认 | — |
-| [0x60258](0x60258.c) | `dfb_wm_grab` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00060272） |
-| [0x60278](0x60278.c) | `dfb_wm_ungrab` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00060292） |
-| [0x60298](0x60298.c) | `dfb_wm_request_focus` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000602ae） |
-| [0x602b4](0x602b4.c) | `dfb_wm_begin_updates` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000602ce） |
+| [0x60258](0x60258.c) | `dfb_wm_grab` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00060272） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x60278](0x60278.c) | `dfb_wm_ungrab` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00060292） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x60298](0x60298.c) | `dfb_wm_request_focus` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000602ae） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x602b4](0x602b4.c) | `dfb_wm_begin_updates` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000602ce） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x602d4](0x602d4.c) | `dfb_wm_set_cursor_position` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x602fc](0x602fc.c) | `dfb_wm_update_stack` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x60324](0x60324.c) | `dfb_wm_update_window` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x60350](0x60350.c) | `dfb_wm_update_cursor` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00060380） |
+| [0x60350](0x60350.c) | `dfb_wm_update_cursor` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00060380） .text Thumb，入口 ldr r2, \[pc, #0x34\]。核对间接跳转目标及返回寄存器 |
 | [0x60498](0x60498.c) | `FUN_00060498` | 功能未能确认；检查条件 \*param\_1 == 0。 | 待确认 | — |
 | [0x604fc](0x604fc.c) | `FUN_000604fc` | 功能未能确认；可见对 UnsignedSaturate、UnsignedDoesSaturate 的调用。 | 待确认 | — |
 | [0x6059c](0x6059c.c) | `FUN_0006059c` | 功能未能确认；可见对 dfb\_palette\_search 的调用。 | 待确认 | — |
@@ -2378,7 +2378,7 @@
 | [0x64008](0x64008.c) | `FUN_00064008` | 功能未能确认；可见对 CoreSurface\_SetAlphaRamp 的调用。 | 待确认 | — |
 | [0x640a0](0x640a0.c) | `FUN_000640a0` | 功能未能确认；可见对 CoreSurface\_GetPalette、direct\_calloc 的调用。 | 待确认 | — |
 | [0x64284](0x64284.c) | `FUN_00064284` | 功能未能确认；可见对 dfb\_surface\_dump\_buffer2、direct\_messages\_once 的调用。 | 待确认 | — |
-| [0x6434c](0x6434c.c) | `IDirectFBSurface_Destruct` | 功能未能确认；可见对 fusion\_ref\_down、CoreDFB\_WaitIdle 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00064482） |
+| [0x6434c](0x6434c.c) | `IDirectFBSurface_Destruct` | 功能未能确认；可见对 fusion\_ref\_down、CoreDFB\_WaitIdle 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00064482） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x64500](0x64500.c) | `IDirectFBSurface_Construct` | 功能未能确认；可见对 direct\_calloc、fusion\_ref\_up 的调用。 | 待确认 | — |
 | [0x64d10](0x64d10.c) | `IDirectFBSurface_StopAll` | 功能未能确认；可见对 IDirectFBSurface\_StopAll、dfb\_gfxcard\_stop\_drawing 的调用。 | 待确认 | — |
 | [0x64da4](0x64da4.c) | `IDirectFBSurface_WaitForBackBuffer` | 功能未能确认；可见对 direct\_mutex\_lock、pthread\_cond\_wait 的调用。 | 待确认 | — |
@@ -2455,17 +2455,17 @@
 | [0x6be04](0x6be04.c) | `DataBuffer_Deinit_Dispatch` | 将调用转交给 fusion\_call\_destroy，不传入参数。 | 已注释 | — |
 | [0x6be08](0x6be08.c) | `DirectFB::DataBufferDispatch__Dispatch` | 功能未能确认；可见对 Core\_PushIdentity、IDataBuffer\_Real::Flush 的调用。 | 待确认 | — |
 | [0x6bf74](0x6bf74.c) | `FUN_0006bf74` | 功能未能确认；可见对 DirectFB::DataBufferDispatch\_\_Dispatch 的调用。 | 待确认 | — |
-| [0x6bf9c](0x6bf9c.c) | `DirectFB::IDataBuffer_Real::Flush` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006bfa0） |
-| [0x6bfa4](0x6bfa4.c) | `DirectFB::IDataBuffer_Real::Finish` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006bfa8） |
-| [0x6bfac](0x6bfac.c) | `DirectFB::IDataBuffer_Real::SeekTo` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006bfb2） |
+| [0x6bf9c](0x6bf9c.c) | `DirectFB::IDataBuffer_Real::Flush` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006bfa0） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x6bfa4](0x6bfa4.c) | `DirectFB::IDataBuffer_Real::Finish` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006bfa8） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x6bfac](0x6bfac.c) | `DirectFB::IDataBuffer_Real::SeekTo` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006bfb2） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x6bfb4](0x6bfb4.c) | `DirectFB::IDataBuffer_Real::GetPosition` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x6bfd0](0x6bfd0.c) | `DirectFB::IDataBuffer_Real::GetLength` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x6bfec](0x6bfec.c) | `DirectFB::IDataBuffer_Real::WaitForData` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006bff2） |
-| [0x6bff4](0x6bff4.c) | `DirectFB::IDataBuffer_Real::WaitForDataWithTimeout` | 功能未能确认；可见对 \_\_aeabi\_uldivmod 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006c032） |
-| [0x6c034](0x6c034.c) | `DirectFB::IDataBuffer_Real::GetData` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006c040） |
-| [0x6c044](0x6c044.c) | `DirectFB::IDataBuffer_Real::PeekData` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006c056） |
-| [0x6c058](0x6c058.c) | `DirectFB::IDataBuffer_Real::HasData` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006c05c） |
-| [0x6c060](0x6c060.c) | `DirectFB::IDataBuffer_Real::PutData` | 通过表中偏移 0x3c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006c064） |
+| [0x6bfec](0x6bfec.c) | `DirectFB::IDataBuffer_Real::WaitForData` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006bff2） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x6bff4](0x6bff4.c) | `DirectFB::IDataBuffer_Real::WaitForDataWithTimeout` | 功能未能确认；可见对 \_\_aeabi\_uldivmod 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006c032） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x6c034](0x6c034.c) | `DirectFB::IDataBuffer_Real::GetData` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006c040） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x6c044](0x6c044.c) | `DirectFB::IDataBuffer_Real::PeekData` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006c056） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x6c058](0x6c058.c) | `DirectFB::IDataBuffer_Real::HasData` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006c05c） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x6c060](0x6c060.c) | `DirectFB::IDataBuffer_Real::PutData` | 通过表中偏移 0x3c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006c064） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x6c068](0x6c068.c) | `DirectFB::IImageProvider_Requestor::Dispose` | 功能未能确认；可见对 fusion\_call\_execute3、direct\_messages\_derror 的调用。 | 待确认 | — |
 | [0x6c0d8](0x6c0d8.c) | `DirectFB::IImageProvider_Requestor::GetSurfaceDescription` | 功能未能确认；可见对 fusion\_call\_execute3、direct\_messages\_derror 的调用。 | 待确认 | — |
 | [0x6c168](0x6c168.c) | `DirectFB::IImageProvider_Requestor::GetImageDescription` | 功能未能确认；可见对 fusion\_call\_execute3、direct\_messages\_derror 的调用。 | 待确认 | — |
@@ -2478,8 +2478,8 @@
 | [0x6c35c](0x6c35c.c) | `ImageProvider_Deinit_Dispatch` | 将调用转交给 fusion\_call\_destroy，不传入参数。 | 已注释 | — |
 | [0x6c360](0x6c360.c) | `DirectFB::ImageProviderDispatch__Dispatch` | 功能未能确认；可见对 Core\_PushIdentity、IImageProvider\_Real::Dispose 的调用。 | 待确认 | — |
 | [0x6c4cc](0x6c4cc.c) | `FUN_0006c4cc` | 功能未能确认；可见对 DirectFB::ImageProviderDispatch\_\_Dispatch 的调用。 | 待确认 | — |
-| [0x6c4f4](0x6c4f4.c) | `DirectFB::IImageProvider_Real::GetSurfaceDescription` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006c4fa） |
-| [0x6c4fc](0x6c4fc.c) | `DirectFB::IImageProvider_Real::GetImageDescription` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006c502） |
+| [0x6c4f4](0x6c4f4.c) | `DirectFB::IImageProvider_Real::GetSurfaceDescription` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006c4fa） .text Thumb，入口 ldr r3, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x6c4fc](0x6c4fc.c) | `DirectFB::IImageProvider_Real::GetImageDescription` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006c502） .text Thumb，入口 ldr r3, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x6c504](0x6c504.c) | `FUN_0006c504` | 功能未能确认；可见对 ImageProvider\_Deinit\_Dispatch、direct\_free 的调用。 | 待确认 | — |
 | [0x6c518](0x6c518.c) | `DirectFB::IImageProvider_Real::RenderTo` | 功能未能确认；可见对 direct\_calloc、direct\_messages\_warn 的调用。 | 待确认 | — |
 | [0x6c5a8](0x6c5a8.c) | `ImageProviderDispatch_Create` | 功能未能确认；可见对 direct\_calloc、direct\_messages\_warn 的调用。 | 待确认 | — |
@@ -2515,7 +2515,7 @@
 | [0x6f09c](0x6f09c.c) | `IDirectFBEventBuffer_AttachSurface` | 功能未能确认；可见对 direct\_calloc、fusion\_ref\_up 的调用。 | 待确认 | — |
 | [0x6f1b0](0x6f1b0.c) | `IDirectFBEventBuffer_DetachSurface` | 功能未能确认；可见对 fusion\_reactor\_detach、fusion\_ref\_down 的调用。 | 待确认 | — |
 | [0x6f240](0x6f240.c) | `FUN_0006f240` | 功能未能确认；可见调用方 dfb\_scale\_linear\_32。 | 待确认 | — |
-| [0x6f360](0x6f360.c) | `FUN_0006f360` | 功能未能确认；可见对 direct\_messages\_once、dfb\_palette\_search 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fd28） |
+| [0x6f360](0x6f360.c) | `FUN_0006f360` | 功能未能确认；可见对 direct\_messages\_once、dfb\_palette\_search 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fd28） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x70c68](0x70c68.c) | `FUN_00070c68` | 功能未能确认；可见对 NAN、direct\_malloc 的调用。 | 待确认 | — |
 | [0x710c0](0x710c0.c) | `dfb_copy_buffer_32` | 功能未能确认；检查 uVar12 与掩码 1 按位与的结果是否为零。 | 待确认 | — |
 | [0x71740](0x71740.c) | `dfb_scale_linear_32` | 功能未能确认；可见对 dfb\_copy\_buffer\_32、dfb\_clip\_stretchblit 的调用。 | 待确认 | — |
@@ -2681,8 +2681,8 @@
 | [0x91400](0x91400.c) | `FUN_00091400` | 功能未能确认；可见对 dfb\_palette\_search 的调用。 | 待确认 | — |
 | [0x95d98](0x95d98.c) | `FUN_00095d98` | 功能未能确认；可见对 dfb\_surface\_unlock\_buffer 的调用。 | 待确认 | — |
 | [0x95e70](0x95e70.c) | `FUN_00095e70` | 功能未能确认；可见对 memset 的调用。 | 待确认 | — |
-| [0x9600c](0x9600c.c) | `FUN_0009600c` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00096082） |
-| [0x960a0](0x960a0.c) | `FUN_000960a0` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00096126） |
+| [0x9600c](0x9600c.c) | `FUN_0009600c` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00096082） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x960a0](0x960a0.c) | `FUN_000960a0` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00096126） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x9627c](0x9627c.c) | `gGetDriverInfo` | 功能未能确认；可见对 builtin\_strncpy 的调用。 | 待确认 | — |
 | [0x962b8](0x962b8.c) | `gGetDeviceInfo` | 功能未能确认；可见对 builtin\_strncpy 的调用。 | 待确认 | — |
 | [0x962f0](0x962f0.c) | `gAcquire` | 功能未能确认；可见对 Core\_PushIdentity、dfb\_surface\_lock\_buffer2 的调用。 | 待确认 | — |

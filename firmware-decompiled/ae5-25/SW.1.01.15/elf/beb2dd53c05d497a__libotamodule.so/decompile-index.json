@@ -9,7 +9,7 @@
     "external": 116,
     "entries": 493,
     "functions": 377,
-    "unconfirmed": 30,
+    "unconfirmed": 26,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -2310,7 +2310,9 @@
       "sha256": "551feffb0b759a50922e8530fb262a37a3d87d611b39e7c9e70fcf044ee15411",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00016fec）"
+      "flow_review": "跳转目标未完全恢复（0x00016fec）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x16ff0",
@@ -2322,7 +2324,9 @@
       "sha256": "d9064fda22267e4c22c412177b1da79b8a97854014344738b2fd7032a7464d8d",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00017020）"
+      "flow_review": "跳转目标未完全恢复（0x00017020）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x1704c",
@@ -2973,9 +2977,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::slots_downloadProgress",
       "relative_path": "functions/0x185f4.c",
-      "sha256": "78e930d4bdcc17e88ea77b5f45cd62da5cd580560a7d63555d3cbefb923566db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d08bdd31de92c5cda34d9db6baf98b108b3a180f11dc475986df958aefab33c2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x18642 清理日志后在 0x1864a 调用 0x16c6c"
     },
     {
       "address": "0x18674",
@@ -3025,9 +3030,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::slots_startUnzip",
       "relative_path": "functions/0x18944.c",
-      "sha256": "e747243d2b727e99b8d20c3730d7d51eec17b549ce5fc42f7c1e2d97a3341072",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "95c21bf2ef0c5850bb656acd4ea0413bc511b49f281dd4762926c94c64bafcef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x18992 通过 0x16ca8 转发"
     },
     {
       "address": "0x189bc",
@@ -3036,9 +3042,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::slots_finishedUnzip",
       "relative_path": "functions/0x189bc.c",
-      "sha256": "7851a09fb291aff6068525830f98cb7d78fb0050046d64d6833a3c3b431654a5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eabcd245130619b69a05cfb92274169ebef887ca5c39c0783c3b42210d7d3e37",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x18a12 调用 0x169bc 的 PLT 入口"
     },
     {
       "address": "0x18a3c",
@@ -3162,9 +3169,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::bt960DFUProgress",
       "relative_path": "functions/0x19888.c",
-      "sha256": "eab0c3323427f7984c600c3b44a1b2a27192412feda2d3ca008f67cb0f0714c1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1632901fe200e0a2340176a873e161c34b8e5e11941afd3660352f12b27b7b25",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x198de 比较 100，0x19922 检查 -1，0x1996c 和 0x19978 分别发结束和进度"
     },
     {
       "address": "0x199d4",

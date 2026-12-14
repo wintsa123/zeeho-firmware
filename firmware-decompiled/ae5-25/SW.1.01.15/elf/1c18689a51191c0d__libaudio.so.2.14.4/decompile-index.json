@@ -293,7 +293,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0001107a）"
+      "flow_review": "跳转目标未完全恢复（0x0001107a）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 cbz r0, #0x1107c。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x11080",
@@ -357,7 +359,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0001140a）"
+      "flow_review": "跳转目标未完全恢复（0x0001140a）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 cbz r0, #0x1140c。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x11410",
@@ -370,7 +374,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00011418）"
+      "flow_review": "跳转目标未完全恢复（0x00011418）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 cbz r0, #0x1141a。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x1141c",
@@ -383,7 +389,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00011424）"
+      "flow_review": "跳转目标未完全恢复（0x00011424）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 cbz r0, #0x11426。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x11428",
@@ -396,7 +404,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00011430）"
+      "flow_review": "跳转目标未完全恢复（0x00011430）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 cbz r0, #0x11432。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x11434",
@@ -409,7 +419,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0001143a）"
+      "flow_review": "跳转目标未完全恢复（0x0001143a）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 cbz r0, #0x1143c。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x11440",

@@ -6,7 +6,7 @@
 
 正文 196 · 未确认 37 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x14260 → 0x141dc → 0x142a4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x142a4 → 0x142a8 → 0x142d8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -128,10 +128,10 @@
 | [0x141dc](0x141dc.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x14200](0x14200.c) | `FUN_00014200` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1422c](0x1422c.c) | `FUN_0001422c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x14260](0x14260.c) | `_FINI_0` | ELF 退出清理，0x29274 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x14184 调用 \_\_cxa\_finalize，再调用 0x14200 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x14260](0x14260.c) | `_FINI_0` | ELF 退出清理，0x29274 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x14184 调用 \_\_cxa\_finalize，再调用 0x14200 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x142a0](0x142a0.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x142a4](0x142a4.c) | `spappframework::Module::getModuleObj` | Module：读取 ModuleObj。 | 已注释 | — |
-| [0x142a8](0x142a8.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<PowerManagerModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000142b0） |
+| [0x142a8](0x142a8.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<PowerManagerModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000142b0） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x142b4](0x142b4.c) | `FUN_000142b4` | 功能未能确认；可见对 std::\_\_cxx11::string::\_S\_copy\_chars 的调用。 | 待确认 | — |
 | [0x142d8](0x142d8.c) | `QDebug::maybeSpace` | 检查调试流的自动空格标志，启用时追加一个空格并返回当前流。 | 已注释 | — |
 | [0x142ec](0x142ec.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |

@@ -14,7 +14,7 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · ehci\_port\_handed\_over、show\_usb\_role、ehci\_relinquish\_port。以下功能依据静态注释推断。
+内核模块 · ehci\_port\_handed\_over、show\_usb\_role、ehci\_relinquish\_port。以下功能依据静态注释推断。
 
 - [0x101cc](functions/0x101cc.c) 调用 DataSynchronizationBarrier 执行数据同步屏障。
 - [0x10440](functions/0x10440.c) 当前伪代码仅见 return 0，未见其他操作，实际返回约定待核。
@@ -29,3 +29,5 @@
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `a3983565e13126e5` 和地址查找待复核项。

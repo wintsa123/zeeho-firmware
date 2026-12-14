@@ -412,7 +412,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0001210e）"
+      "flow_review": "跳转目标未完全恢复（0x0001210e）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #4]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x12110",
@@ -424,7 +426,9 @@
       "sha256": "1330a100562b4dbce3387a35c4ca702bd9073cfc5a43b330b10a69486281de85",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00012116）"
+      "flow_review": "跳转目标未完全恢复（0x00012116）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #4]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x12118",
@@ -436,7 +440,9 @@
       "sha256": "7af447d5753832db2ce998c7b1f5b757bfee739c140acfa035f8dd6fe841af16",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0001211e）"
+      "flow_review": "跳转目标未完全恢复（0x0001211e）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #4]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x12120",

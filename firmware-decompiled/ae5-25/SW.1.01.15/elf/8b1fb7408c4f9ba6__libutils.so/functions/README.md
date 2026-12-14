@@ -6,7 +6,7 @@
 
 正文 624 · 未确认 194 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
 
-建议从 0x1b9cc → 0x1bb3c → 0x1bb54 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1bb3c → 0x1bb54 → 0x1bb58 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -260,9 +260,9 @@
 | [0x1b948](0x1b948.c) | `FUN_0001b948` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1b96c](0x1b96c.c) | `FUN_0001b96c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1b998](0x1b998.c) | `FUN_0001b998` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1b9cc](0x1b9cc.c) | `_FINI_0` | ELF 退出清理，0x334a0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1b898 调用 \_\_cxa\_finalize，再调用 0x1b96c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x1b9cc](0x1b9cc.c) | `_FINI_0` | ELF 退出清理，0x334a0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1b898 调用 \_\_cxa\_finalize，再调用 0x1b96c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1ba0c](0x1ba0c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1ba10](0x1ba10.c) | `android::PrefixPrinter::printLine` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001ba28） |
+| [0x1ba10](0x1ba10.c) | `android::PrefixPrinter::printLine` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001ba28） .text Thumb，入口 mov r2, r0。核对间接跳转目标及返回寄存器 |
 | [0x1ba30](0x1ba30.c) | `android::Printer::printFormatLine` | 功能未能确认；可见对 vasprintf、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x1baa4](0x1baa4.c) | `android::FdPrinter::printLine` | 功能未能确认；可见对 \_\_android\_log\_print、dprintf 的调用。 | 待确认 | — |
 | [0x1baf0](0x1baf0.c) | `android::String8Printer::printLine` | 功能未能确认；可见对 String8::append、\_\_android\_log\_print 的调用。 | 待确认 | — |
@@ -291,9 +291,9 @@
 | [0x1be30](0x1be30.c) | `android::RefBase::getStrongCount` | RefBase：读取 StrongCount。 | 已注释 | — |
 | [0x1be36](0x1be36.c) | `android::RefBase::weakref_type::refBase` | 读取并返回 this 偏移 8 处的字段。 | 已注释 | — |
 | [0x1be3a](0x1be3a.c) | `android::RefBase::weakref_type::incWeak` | 将调用转交给 android\_atomic\_inc。 | 已注释 | — |
-| [0x1be40](0x1be40.c) | `android::RefBase::incStrong` | 功能未能确认；可见对 weakref\_type::incWeak、android\_atomic\_inc 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001be6a） |
-| [0x1be6e](0x1be6e.c) | `android::RefBase::forceIncStrong` | 功能未能确认；可见对 weakref\_type::incWeak、android\_atomic\_inc 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001be9a） |
-| [0x1be9e](0x1be9e.c) | `android::RefBase::weakref_type::decWeak` | 功能未能确认；可见对 android\_atomic\_dec 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001bec8） |
+| [0x1be40](0x1be40.c) | `android::RefBase::incStrong` | 功能未能确认；可见对 weakref\_type::incWeak、android\_atomic\_inc 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001be6a） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1be6e](0x1be6e.c) | `android::RefBase::forceIncStrong` | 功能未能确认；可见对 weakref\_type::incWeak、android\_atomic\_inc 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001be9a） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1be9e](0x1be9e.c) | `android::RefBase::weakref_type::decWeak` | 功能未能确认；可见对 android\_atomic\_dec 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001bec8） .text Thumb，入口 push {r4, r5, r6, lr}。核对非连续块和共享尾段 |
 | [0x1bee8](0x1bee8.c) | `android::RefBase::decStrong` | 功能未能确认；可见对 android\_atomic\_dec、weakref\_type::decWeak 的调用。 | 待确认 | — |
 | [0x1bf1e](0x1bf1e.c) | `android::RefBase::weakref_type::attemptIncStrong` | 功能未能确认；可见对 incWeak、android\_atomic\_inc 的调用。 | 待确认 | — |
 | [0x1bfb0](0x1bfb0.c) | `android::RefBase::weakref_type::attemptIncWeak` | 功能未能确认；可见对 android\_atomic\_release\_cas 的调用。 | 待确认 | — |
@@ -405,9 +405,9 @@
 | [0x1d08e](0x1d08e.c) | `android::Mutex::lock` | 调用 pthread\_mutex\_lock 获取互斥锁。 | 已注释 | — |
 | [0x1d098](0x1d098.c) | `android::Thread::requestExit` | 功能未能确认；可见对 Mutex::lock、Autolock 的调用。 | 待确认 | — |
 | [0x1d0b4](0x1d0b4.c) | `androidSetThreadName` | 功能未能确认；可见对 prctl 的调用。 | 待确认 | — |
-| [0x1d0f4](0x1d0f4.c) | `thread_data_t::trampoline` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001d136） |
+| [0x1d0f4](0x1d0f4.c) | `thread_data_t::trampoline` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001d136） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1d138](0x1d138.c) | `androidGetThreadId` | 调用 pthread\_self 并返回其结果。 | 已注释 | — |
-| [0x1d13c](0x1d13c.c) | `androidCreateThreadEtc` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_0003349c 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001d14a） |
+| [0x1d13c](0x1d13c.c) | `androidCreateThreadEtc` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_0003349c 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001d14a） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x1d150](0x1d150.c) | `androidCreateThread` | 功能未能确认；可见对 androidCreateThreadEtc 的调用。 | 待确认 | — |
 | [0x1d170](0x1d170.c) | `androidCreateThreadGetID` | 功能未能确认；可见对 androidCreateThreadEtc 的调用。 | 待确认 | — |
 | [0x1d190](0x1d190.c) | `androidSetCreateThreadFunc` | 将 param\_1 写入 DAT\_0003349c。 | 已注释 | — |
@@ -465,12 +465,12 @@
 | [0x1de50](0x1de50.c) | `android::VectorImpl::capacity` | 功能未能确认；可见对 \_\_aeabi\_uidiv 的调用。 | 待确认 | — |
 | [0x1de64](0x1de64.c) | `android::VectorImpl::itemLocation` | 功能未能确认；可见对 capacity 的调用。 | 待确认 | — |
 | [0x1de82](0x1de82.c) | `android::VectorImpl::itemSize` | 读取并返回 this 偏移 0x10 处的字段。 | 已注释 | — |
-| [0x1de86](0x1de86.c) | `android::VectorImpl::_do_construct` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001de96） |
-| [0x1de9e](0x1de9e.c) | `android::VectorImpl::_do_destroy` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001deae） |
+| [0x1de86](0x1de86.c) | `android::VectorImpl::_do_construct` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001de96） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x1de9e](0x1de9e.c) | `android::VectorImpl::_do_destroy` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001deae） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x1deb6](0x1deb6.c) | `android::VectorImpl::release_storage` | 功能未能确认；可见对 SharedBuffer::release、\_do\_destroy 的调用。 | 待确认 | — |
 | [0x1dee4](0x1dee4.c) | `android::VectorImpl::operator=` | VectorImpl：执行赋值操作。 | 已注释 | — |
 | [0x1df38](0x1df38.c) | `android::VectorImpl::finish_vector` | 功能未能确认；可见对 release\_storage 的调用。 | 待确认 | — |
-| [0x1df48](0x1df48.c) | `android::VectorImpl::_do_copy` | 功能未能确认；可见对 itemSize、memcpy 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001df62） |
+| [0x1df48](0x1df48.c) | `android::VectorImpl::_do_copy` | 功能未能确认；可见对 itemSize、memcpy 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001df62） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对非连续块和共享尾段 |
 | [0x1df78](0x1df78.c) | `android::VectorImpl::editArrayImpl` | 功能未能确认；可见对 SharedBuffer::attemptEdit、capacity 的调用。 | 待确认 | — |
 | [0x1dfb4](0x1dfb4.c) | `android::VectorImpl::editItemLocation` | 功能未能确认；可见对 capacity、editArrayImpl 的调用。 | 待确认 | — |
 | [0x1dfd8](0x1dfd8.c) | `android::VectorImpl::sort` | 功能未能确认；可见对 editArrayImpl、\_do\_destroy 的调用。 | 待确认 | — |
@@ -516,7 +516,7 @@
 | [0x1e684](0x1e684.c) | `android::Vector<android::sysprop_change_callback_info>::~Vector` | 析构 Vector 对象。 | 已注释 | — |
 | [0x1e698](0x1e698.c) | `android::add_sysprop_change_callback` | android：添加 sysprop\_change\_callback。 | 已注释 | — |
 | [0x1e740](0x1e740.c) | `android::report_sysprop_change` | 功能未能确认；可见对 VectorImpl::VectorImpl、Vector 的调用。 | 待确认 | — |
-| [0x1e7bc](0x1e7bc.c) | `android::SimpleLooperCallback::handleEvent` | SimpleLooperCallback：处理 Event。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e7ce） |
+| [0x1e7bc](0x1e7bc.c) | `android::SimpleLooperCallback::handleEvent` | SimpleLooperCallback：处理 Event。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e7ce） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x1e7d0](0x1e7d0.c) | `android::Vector<android::Looper::Response>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x1e7e0](0x1e7e0.c) | `android::SortedVector<android::key_value_pair_t<int,android::Looper::Request>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x1e7f0](0x1e7f0.c) | `android::Vector<android::Looper::MessageEnvelope>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |

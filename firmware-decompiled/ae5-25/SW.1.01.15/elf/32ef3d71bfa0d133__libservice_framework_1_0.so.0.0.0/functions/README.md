@@ -6,7 +6,7 @@
 
 正文 546 · 未确认 59 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
-建议从 0x2165c → 0x216a0 → 0x216ba 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x216a0 → 0x216ba → 0x21700 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -207,13 +207,13 @@
 | [0x215d8](0x215d8.c) | `FUN_000215d8` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x215fc](0x215fc.c) | `FUN_000215fc` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x21628](0x21628.c) | `FUN_00021628` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x2165c](0x2165c.c) | `_FINI_0` | ELF 退出清理，0x3a408 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x21424 调用 \_\_cxa\_finalize，再调用 0x215fc 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x2165c](0x2165c.c) | `_FINI_0` | ELF 退出清理，0x3a408 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x21424 调用 \_\_cxa\_finalize，再调用 0x215fc 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x2169c](0x2169c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x216a0](0x216a0.c) | `android::sp<accessory::ServiceAnnouncer>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x216ba](0x216ba.c) | `android::Mutex::~Mutex` | 析构 Mutex 对象。 | 已注释 | — |
 | [0x216c6](0x216c6.c) | `FUN_000216c6` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
-| [0x216f4](0x216f4.c) | `accessory::ServiceAnnouncer::publish` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000216fc） |
-| [0x21700](0x21700.c) | `accessory::ServiceAnnouncer::startServices` | ServiceAnnouncer：启动 Services。 | 已注释 | unresolved 跳转目标未完全恢复（0x00021708） |
+| [0x216f4](0x216f4.c) | `accessory::ServiceAnnouncer::publish` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000216fc） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x21700](0x21700.c) | `accessory::ServiceAnnouncer::startServices` | ServiceAnnouncer：启动 Services。 | 已注释 | unresolved 跳转目标未完全恢复（0x00021708） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x2170c](0x2170c.c) | `android::sp<accessory::ServiceAnnouncerBase>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x21728](0x21728.c) | `accessory::ServiceAnnouncer::ServiceAnnouncer` | 构造 ServiceAnnouncer 对象。 | 已注释 | — |
 | [0x2178c](0x2178c.c) | `accessory::ServiceAnnouncer::self` | 功能未能确认；可见对 ServiceAnnouncer、android::RefBase::incStrong 的调用。 | 待确认 | — |
@@ -251,7 +251,7 @@
 | [0x21ca0](0x21ca0.c) | `accessory::DeserializationContentUtilBinder::~DeserializationContentUtilBinder` | 析构 DeserializationContentUtilBinder 对象。 | 已注释 | — |
 | [0x21cb0](0x21cb0.c) | `accessory::DeserializationContentUtilBinder::~DeserializationContentUtilBinder` | 析构 DeserializationContentUtilBinder 对象。 | 已注释 | — |
 | [0x21cb8](0x21cb8.c) | `accessory::INotifierShell::getInterfaceDescriptor` | INotifierShell：读取 InterfaceDescriptor。 | 已注释 | — |
-| [0x21cd4](0x21cd4.c) | `accessory::BnNotifierShell::sendNotify` | BnNotifierShell：发送 Notify。 | 已注释 | unresolved 跳转目标未完全恢复（0x00021cdc） |
+| [0x21cd4](0x21cd4.c) | `accessory::BnNotifierShell::sendNotify` | BnNotifierShell：发送 Notify。 | 已注释 | unresolved 跳转目标未完全恢复（0x00021cdc） .text Thumb，入口 ldr r0, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
 | [0x21ce0](0x21ce0.c) | `accessory::BnNotifierShell::sendNotify` | BnNotifierShell：发送 Notify。 | 已注释 | — |
 | [0x21ce8](0x21ce8.c) | `android::BnInterface<accessory::INotifierShell>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x21cec](0x21cec.c) | `android::BnInterface<accessory::INotifierShell>::getInterfaceDescriptor` | 将调用转交给 accessory::INotifierShell::getInterfaceDescriptor，不传入参数。 | 已注释 | — |

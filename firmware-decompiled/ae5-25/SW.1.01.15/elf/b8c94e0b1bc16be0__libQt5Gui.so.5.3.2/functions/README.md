@@ -2918,7 +2918,7 @@
 | [0x41acd534](0x41acd534.c) | `FUN_41acd534` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x41acd558](0x41acd558.c) | `FUN_41acd558` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x41acd584](0x41acd584.c) | `FUN_41acd584` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x41acd5b8](0x41acd5b8.c) | `_FINI_0` | ELF 退出清理，0x41bfa6b8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x41accdb0 调用 \_\_cxa\_finalize，再调用 0x41acd558 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x41acd5b8](0x41acd5b8.c) | `_FINI_0` | ELF 退出清理，0x41bfa6b8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x41accdb0 调用 \_\_cxa\_finalize，再调用 0x41acd558 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x41acd5f8](0x41acd5f8.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x41acd5fc](0x41acd5fc.c) | `FUN_41acd5fc` | 功能未能确认；可见对 VectorUnzip、VectorShiftNarrowRight 的调用。 | 待确认 | — |
 | [0x41ad51c4](0x41ad51c4.c) | `FUN_41ad51c4` | 功能未能确认；可见对 VectorMultiply、VectorShiftNarrowRight 的调用。 | 待确认 | — |
@@ -2926,7 +2926,7 @@
 | [0x41ad53f0](0x41ad53f0.c) | `QImage::convertToFormat` | QImage：转换 ToFormat。 | 已注释 | — |
 | [0x41ad53fc](0x41ad53fc.c) | `QImage::mirrored` | 功能未能确认；可见对 mirrored\_helper 的调用。 | 待确认 | — |
 | [0x41ad5408](0x41ad5408.c) | `QImage::rgbSwapped` | 功能未能确认；可见对 rgbSwapped\_helper 的调用。 | 待确认 | — |
-| [0x41ad5414](0x41ad5414.c) | `FUN_41ad5414` | 功能未能确认；可见调用方 QAccessible::cleanup。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ad5424） |
+| [0x41ad5414](0x41ad5414.c) | `FUN_41ad5414` | 功能未能确认；可见调用方 QAccessible::cleanup。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ad5424） .text Thumb，入口 ldr r3, \[pc, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x41ad5430](0x41ad5430.c) | `QAccessibleInterface::relations` | 功能未能确认。 | 待确认 | — |
 | [0x41ad5444](0x41ad5444.c) | `QAccessibleInterface::focusChild` | 直接返回常量 0。 | 已注释 | — |
 | [0x41ad5448](0x41ad5448.c) | `QAccessibleInterface::window` | 直接返回常量 0。 | 已注释 | — |
@@ -2944,7 +2944,7 @@
 | [0x41ad5a88](0x41ad5a88.c) | `QAccessibleActionInterface::localizedActionName` | 功能未能确认；可见对 QString::toLocal8Bit\_helper、QCoreApplication::translate 的调用。 | 待确认 | — |
 | [0x41ad5adc](0x41ad5adc.c) | `FUN_41ad5adc` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
 | [0x41ad5b08](0x41ad5b08.c) | `FUN_41ad5b08` | 功能未能确认；可见对 DataMemoryBarrier、QString::fromLatin1\_helper 的调用。 | 待确认 | — |
-| [0x41ad5b98](0x41ad5b98.c) | `QAccessible::cleanup` | 功能未能确认；通过 \*piVar1 + 0x14 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ad5ba8） |
+| [0x41ad5b98](0x41ad5b98.c) | `QAccessible::cleanup` | 功能未能确认；通过 \*piVar1 + 0x14 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ad5ba8） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41ad5bac](0x41ad5bac.c) | `QAccessible::installUpdateHandler` | 功能未能确认。 | 待确认 | — |
 | [0x41ad5bc4](0x41ad5bc4.c) | `QAccessible::installRootObjectHandler` | 功能未能确认。 | 待确认 | — |
 | [0x41ad5bdc](0x41ad5bdc.c) | `QAccessible::registerAccessibleInterface` | QAccessible：注册 AccessibleInterface。 | 已注释 | — |
@@ -2952,7 +2952,7 @@
 | [0x41ad5c10](0x41ad5c10.c) | `QAccessible::uniqueId` | 功能未能确认；可见对 QAccessibleCache::instance、QAccessibleCache::insert 的调用。 | 待确认 | — |
 | [0x41ad5c54](0x41ad5c54.c) | `QAccessible::accessibleInterface` | 功能未能确认；可见对 QAccessibleCache::instance、\_\_aeabi\_uidivmod 的调用。 | 待确认 | — |
 | [0x41ad5c9e](0x41ad5c9e.c) | `QAccessible::isActive` | QAccessible：判断是否为 Active。 | 已注释 | — |
-| [0x41ad5caa](0x41ad5caa.c) | `QAccessible::setRootObject` | QAccessible：设置 RootObject。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ad5cbe、0x41ad5cd0） |
+| [0x41ad5caa](0x41ad5caa.c) | `QAccessible::setRootObject` | QAccessible：设置 RootObject。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ad5cbe、0x41ad5cd0） .text Thumb，入口 ldr r3, \[pc, #0x28\]。核对间接跳转目标及返回寄存器 |
 | [0x41ad5cdc](0x41ad5cdc.c) | `QAccessible::qAccessibleTextBoundaryHelper` | 功能未能确认；可见对 QTextCursor::QTextCursor、QTextCursor::movePosition 的调用。 | 待确认 | — |
 | [0x41ad5e36](0x41ad5e36.c) | `QAccessibleInterface::~QAccessibleInterface` | 析构 QAccessibleInterface 对象。 | 已注释 | — |
 | [0x41ad5e38](0x41ad5e38.c) | `QAccessibleInterface::~QAccessibleInterface` | 析构 QAccessibleInterface 对象。 | 已注释 | — |
@@ -2969,7 +2969,7 @@
 | [0x41ad5fc0](0x41ad5fc0.c) | `QAccessible::removeFactory` | QAccessible：移除 Factory。 | 已注释 | — |
 | [0x41ad5fd4](0x41ad5fd4.c) | `QAccessible::installFactory` | 功能未能确认；可见对 qAddPostRoutine、QListData::append 的调用。 | 待确认 | — |
 | [0x41ad6040](0x41ad6040.c) | `QAccessible::queryAccessibleInterface` | QAccessible：查询 AccessibleInterface。 | 已注释 | — |
-| [0x41ad61f4](0x41ad61f4.c) | `QAccessible::updateAccessibility` | QAccessible：更新 Accessibility。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ad6236、0x41ad6248） |
+| [0x41ad61f4](0x41ad61f4.c) | `QAccessible::updateAccessibility` | QAccessible：更新 Accessibility。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ad6236、0x41ad6248） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41ad6254](0x41ad6254.c) | `QAccessibleEvent::uniqueId` | 功能未能确认；可见对 QAccessible::queryAccessibleInterface、QAccessibleCache::instance 的调用。 | 待确认 | — |
 | [0x41ad6282](0x41ad6282.c) | `FUN_41ad6282` | 功能未能确认；可见对 QFactoryLoader 的调用。 | 待确认 | — |
 | [0x41ad62a4](0x41ad62a4.c) | `QAccessibleEvent::accessibleInterface` | 功能未能确认；可见对 QAccessible::accessibleInterface、QAccessible::queryAccessibleInterface 的调用。 | 待确认 | — |
@@ -2985,7 +2985,7 @@
 | [0x41ad6b1e](0x41ad6b1e.c) | `FUN_41ad6b1e` | 功能未能确认；可见调用方 QAccessibleEvent::accessibleInterface。 | 待确认 | — |
 | [0x41ad6b32](0x41ad6b32.c) | `FUN_41ad6b32` | 功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。 | 待确认 | — |
 | [0x41ad6b6c](0x41ad6b6c.c) | `FUN_41ad6b6c` | 功能未能确认；可见调用方 QPaintBuffer::commandDescription。 | 待确认 | — |
-| [0x41ad6b90](0x41ad6b90.c) | `FUN_41ad6b90` | 通过表中偏移 0x50 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ad6b96） |
+| [0x41ad6b90](0x41ad6b90.c) | `FUN_41ad6b90` | 通过表中偏移 0x50 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ad6b96） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x41ad6b98](0x41ad6b98.c) | `FUN_41ad6b98` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
 | [0x41ad6bae](0x41ad6bae.c) | `FUN_41ad6bae` | 功能未能确认；可见对 QListData::detach、QListData::dispose 的调用。 | 待确认 | — |
 | [0x41ad6c60](0x41ad6c60.c) | `FUN_41ad6c60` | 功能未能确认；可见对 QListData::detach\_grow 的调用。 | 待确认 | — |
@@ -3018,7 +3018,7 @@
 | [0x41ad7532](0x41ad7532.c) | `QAccessibleObject::isValid` | QAccessibleObject：判断是否为 Valid。 | 已注释 | — |
 | [0x41ad754e](0x41ad754e.c) | `QAccessibleObject::object` | 功能未能确认。 | 待确认 | — |
 | [0x41ad755c](0x41ad755c.c) | `QAccessibleObject::childAt` | 功能未能确认；可见对 QRect::contains、SUB41 的调用。 | 待确认 | — |
-| [0x41ad75b0](0x41ad75b0.c) | `QAccessibleApplication::focusChild` | 功能未能确认；可见对 QGuiApplication::focusWindow 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ad75c0） |
+| [0x41ad75b0](0x41ad75b0.c) | `QAccessibleApplication::focusChild` | 功能未能确认；可见对 QGuiApplication::focusWindow 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ad75c0） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41ad75c4](0x41ad75c4.c) | `QAccessibleApplication::text` | 读取 QAccessibleApplication 的文本。 | 已注释 | — |
 | [0x41ad75f0](0x41ad75f0.c) | `QAccessibleApplication::state` | 功能未能确认。 | 待确认 | — |
 | [0x41ad75fa](0x41ad75fa.c) | `QAccessibleObject::~QAccessibleObject` | 析构 QAccessibleObject 对象。 | 已注释 | — |
@@ -3243,7 +3243,7 @@
 | [0x41adabf2](0x41adabf2.c) | `QPlatformInputContext::isAnimating` | QPlatformInputContext：判断是否为 Animating。 | 已注释 | — |
 | [0x41adabf6](0x41adabf6.c) | `QPlatformInputContext::hideInputPanel` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x41adabf8](0x41adabf8.c) | `QPlatformInputContext::update` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x41adabfa](0x41adabfa.c) | `QPlatformInputContext::invokeAction` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x41adac00） |
+| [0x41adabfa](0x41adabfa.c) | `QPlatformInputContext::invokeAction` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x41adac00） .text Thumb，入口 cbnz r1, #0x41adac02。核对间接跳转目标及返回寄存器 |
 | [0x41adac04](0x41adac04.c) | `QPlatformInputContext::filterEvent` | 直接返回常量 0。 | 已注释 | — |
 | [0x41adac08](0x41adac08.c) | `QPlatformInputContext::keyboardRect` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x41adac24](0x41adac24.c) | `QPlatformInputContext::emitKeyboardRectChanged` | 发出 QPlatformInputContext 的 emitKeyboardRectChanged 信号。 | 已注释 | — |
@@ -3330,7 +3330,7 @@
 | [0x41adbb20](0x41adbb20.c) | `QPlatformIntegrationPlugin::~QPlatformIntegrationPlugin` | 析构 QPlatformIntegrationPlugin 对象。 | 已注释 | — |
 | [0x41adbb40](0x41adbb40.c) | `QPlatformIntegrationPlugin::~QPlatformIntegrationPlugin` | 析构 QPlatformIntegrationPlugin 对象。 | 已注释 | — |
 | [0x41adbb52](0x41adbb52.c) | `QPlatformIntegrationPlugin::create` | 直接返回常量 0。 | 已注释 | — |
-| [0x41adbb56](0x41adbb56.c) | `QPlatformIntegrationPlugin::create` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41adbb5a） |
+| [0x41adbb56](0x41adbb56.c) | `QPlatformIntegrationPlugin::create` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41adbb5a） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x41adbb5c](0x41adbb5c.c) | `QPlatformTheme::usePlatformNativeDialog` | 直接返回常量 0。 | 已注释 | — |
 | [0x41adbb60](0x41adbb60.c) | `QPlatformTheme::createPlatformDialogHelper` | 当前伪代码仅见 return 0，未见其他操作，实际返回约定待核。 | 已注释 | — |
 | [0x41adbb64](0x41adbb64.c) | `QPlatformTheme::font` | 读取 QPlatformTheme 的字体。 | 已注释 | — |
@@ -3459,20 +3459,20 @@
 | [0x41addb74](0x41addb74.c) | `QSessionManager::~QSessionManager` | 析构 QSessionManager 对象。 | 已注释 | — |
 | [0x41addb86](0x41addb86.c) | `QSessionManager::sessionId` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x41addb98](0x41addb98.c) | `QSessionManager::sessionKey` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x41addbaa](0x41addbaa.c) | `QSessionManager::allowsInteraction` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addbb2） |
-| [0x41addbb4](0x41addbb4.c) | `QSessionManager::allowsErrorInteraction` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addbbc） |
-| [0x41addbbe](0x41addbbe.c) | `QSessionManager::release` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addbc6） |
-| [0x41addbc8](0x41addbc8.c) | `QSessionManager::cancel` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addbd0） |
-| [0x41addbd2](0x41addbd2.c) | `QSessionManager::setRestartHint` | QSessionManager：设置 RestartHint。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addbda） |
-| [0x41addbdc](0x41addbdc.c) | `QSessionManager::restartHint` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addbe4） |
-| [0x41addbe6](0x41addbe6.c) | `QSessionManager::setRestartCommand` | QSessionManager：设置 RestartCommand。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addbee） |
+| [0x41addbaa](0x41addbaa.c) | `QSessionManager::allowsInteraction` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addbb2） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41addbb4](0x41addbb4.c) | `QSessionManager::allowsErrorInteraction` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addbbc） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41addbbe](0x41addbbe.c) | `QSessionManager::release` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addbc6） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41addbc8](0x41addbc8.c) | `QSessionManager::cancel` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addbd0） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41addbd2](0x41addbd2.c) | `QSessionManager::setRestartHint` | QSessionManager：设置 RestartHint。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addbda） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41addbdc](0x41addbdc.c) | `QSessionManager::restartHint` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addbe4） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41addbe6](0x41addbe6.c) | `QSessionManager::setRestartCommand` | QSessionManager：设置 RestartCommand。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addbee） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x41addbf0](0x41addbf0.c) | `QSessionManager::restartCommand` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x41addc02](0x41addc02.c) | `QSessionManager::setDiscardCommand` | QSessionManager：设置 DiscardCommand。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addc0a） |
+| [0x41addc02](0x41addc02.c) | `QSessionManager::setDiscardCommand` | QSessionManager：设置 DiscardCommand。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addc0a） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x41addc0c](0x41addc0c.c) | `QSessionManager::discardCommand` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x41addc1e](0x41addc1e.c) | `QSessionManager::setManagerProperty` | QSessionManager：设置 ManagerProperty。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addc26） |
-| [0x41addc28](0x41addc28.c) | `QSessionManager::setManagerProperty` | QSessionManager：设置 ManagerProperty。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addc30） |
-| [0x41addc32](0x41addc32.c) | `QSessionManager::isPhase2` | 通过表中偏移 0x40 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addc3a） |
-| [0x41addc3c](0x41addc3c.c) | `QSessionManager::requestPhase2` | 通过表中偏移 0x44 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addc44） |
+| [0x41addc1e](0x41addc1e.c) | `QSessionManager::setManagerProperty` | QSessionManager：设置 ManagerProperty。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addc26） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41addc28](0x41addc28.c) | `QSessionManager::setManagerProperty` | QSessionManager：设置 ManagerProperty。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addc30） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41addc32](0x41addc32.c) | `QSessionManager::isPhase2` | 通过表中偏移 0x40 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addc3a） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41addc3c](0x41addc3c.c) | `QSessionManager::requestPhase2` | 通过表中偏移 0x44 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41addc44） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x41addc48](0x41addc48.c) | `FUN_41addc48` | 功能未能确认；可见对 QWindow::QWindow、QPixmap::QPixmap 的调用。 | 待确认 | — |
 | [0x41addccc](0x41addccc.c) | `FUN_41addccc` | 功能未能确认；可见对 QWindow::geometry、QRegion::QRegion 的调用。 | 待确认 | — |
 | [0x41addd70](0x41addd70.c) | `FUN_41addd70` | 功能未能确认；可见调用方 QBasicDrag::startDrag。 | 待确认 | — |
@@ -3557,7 +3557,7 @@
 | [0x41adea98](0x41adea98.c) | `QGuiApplicationPrivate::notifyActiveWindowChange` | QGuiApplicationPrivate：通知 ActiveWindowChange。 | 已注释 | — |
 | [0x41adea9a](0x41adea9a.c) | `FUN_41adea9a` | 功能未能确认；可见对 QPalette 的调用。 | 待确认 | — |
 | [0x41adeac4](0x41adeac4.c) | `FUN_41adeac4` | 功能未能确认；可见对 QFont 的调用。 | 待确认 | — |
-| [0x41adeaec](0x41adeaec.c) | `FUN_41adeaec` | 功能未能确认；可见对 QWindow::screen、QScreen::handle 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41adeb10） |
+| [0x41adeaec](0x41adeaec.c) | `FUN_41adeaec` | 功能未能确认；可见对 QWindow::screen、QScreen::handle 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41adeb10） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41adeb14](0x41adeb14.c) | `QGuiApplication::metaObject` | QGuiApplication：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x41adeb3c](0x41adeb3c.c) | `QGuiApplication::fontDatabaseChanged` | 发出 QGuiApplication 的 fontDatabaseChanged 信号。 | 已注释 | — |
 | [0x41adeb5c](0x41adeb5c.c) | `QGuiApplication::screenAdded` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
@@ -3581,15 +3581,15 @@
 | [0x41adefe4](0x41adefe4.c) | `QGuiApplication::setApplicationDisplayName` | QGuiApplication：设置 ApplicationDisplayName。 | 已注释 | — |
 | [0x41adf01c](0x41adf01c.c) | `QGuiApplicationPrivate::synthesizeMouseFromTouchEventsEnabled` | 功能未能确认；可见对 QCoreApplication::testAttribute、QVariant::toBool 的调用。 | 待确认 | — |
 | [0x41adf05c](0x41adf05c.c) | `QGuiApplication::focusWindow` | 功能未能确认。 | 待确认 | — |
-| [0x41adf070](0x41adf070.c) | `QGuiApplication::focusObject` | 功能未能确认；可见对 focusWindow 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41adf084） |
+| [0x41adf070](0x41adf070.c) | `QGuiApplication::focusObject` | 功能未能确认；可见对 focusWindow 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41adf084） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41adf088](0x41adf088.c) | `QGuiApplication::primaryScreen` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x41adf0ac](0x41adf0ac.c) | `QGuiApplication::keyboardModifiers` | 功能未能确认。 | 待确认 | — |
-| [0x41adf0c0](0x41adf0c0.c) | `QGuiApplication::queryKeyboardModifiers` | 通过表中偏移 0x48 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41adf0ce） |
+| [0x41adf0c0](0x41adf0c0.c) | `QGuiApplication::queryKeyboardModifiers` | 通过表中偏移 0x48 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41adf0ce） .text Thumb，入口 ldr r3, \[pc, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x41adf0d8](0x41adf0d8.c) | `QGuiApplication::mouseButtons` | 功能未能确认。 | 待确认 | — |
-| [0x41adf0ec](0x41adf0ec.c) | `QGuiApplication::platformNativeInterface` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41adf0fc） |
+| [0x41adf0ec](0x41adf0ec.c) | `QGuiApplication::platformNativeInterface` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41adf0fc） .text Thumb，入口 ldr r3, \[pc, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x41adf108](0x41adf108.c) | `QGuiApplication::exec` | 运行 Qt 图形事件循环。 | 已注释 | — |
-| [0x41adf128](0x41adf128.c) | `QGuiApplicationPrivate::sendQWindowEventToQPlatformWindow` | QGuiApplicationPrivate：发送 QWindowEventToQPlatformWindow。 | 已注释 | unresolved 跳转目标未完全恢复（0x41adf144） |
-| [0x41adf148](0x41adf148.c) | `QGuiApplicationPrivate::processNativeEvent` | 通过表中偏移 0x80 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41adf156） |
+| [0x41adf128](0x41adf128.c) | `QGuiApplicationPrivate::sendQWindowEventToQPlatformWindow` | QGuiApplicationPrivate：发送 QWindowEventToQPlatformWindow。 | 已注释 | unresolved 跳转目标未完全恢复（0x41adf144） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41adf148](0x41adf148.c) | `QGuiApplicationPrivate::processNativeEvent` | 通过表中偏移 0x80 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41adf156） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x41adf158](0x41adf158.c) | `QGuiApplicationPrivate::processWheelEvent` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x41adf15a](0x41adf15a.c) | `qHash` | 返回表达式 \*(int \*)(param\_1 + 4) + \*(int \*)param\_1 的值。 | 已注释 | — |
 | [0x41adf162](0x41adf162.c) | `operator==` | 功能未能确认。 | 待确认 | — |
@@ -3599,7 +3599,7 @@
 | [0x41adf240](0x41adf240.c) | `QGuiApplication::font` | 功能未能确认；可见对 QMutex::lock、QFont::QFont 的调用。 | 待确认 | — |
 | [0x41adf284](0x41adf284.c) | `QGuiApplication::setFont` | QGuiApplication：设置 字体。 | 已注释 | — |
 | [0x41adf2e8](0x41adf2e8.c) | `QGuiApplication::windowIcon` | 功能未能确认；可见对 QIcon::QIcon 的调用。 | 待确认 | — |
-| [0x41adf310](0x41adf310.c) | `QGuiApplication::setWindowIcon` | QGuiApplication：设置 WindowIcon。 | 已注释 | unresolved 跳转目标未完全恢复（0x41adf356） |
+| [0x41adf310](0x41adf310.c) | `QGuiApplication::setWindowIcon` | QGuiApplication：设置 WindowIcon。 | 已注释 | unresolved 跳转目标未完全恢复（0x41adf356） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41adf370](0x41adf370.c) | `QGuiApplication::setQuitOnLastWindowClosed` | QGuiApplication：设置 QuitOnLastWindowClosed。 | 已注释 | — |
 | [0x41adf374](0x41adf374.c) | `QGuiApplication::quitOnLastWindowClosed` | 将调用转交给 QCoreApplication::isQuitLockEnabled，不传入参数。 | 已注释 | — |
 | [0x41adf378](0x41adf378.c) | `QGuiApplicationPrivate::emitLastWindowClosed` | 发出 QGuiApplicationPrivate 的 emitLastWindowClosed 信号。 | 已注释 | — |
@@ -3611,7 +3611,7 @@
 | [0x41adf3e0](0x41adf3e0.c) | `QGuiApplication::sync` | 功能未能确认；可见对 QCoreApplication::processEvents、QWindowSystemInterface::flushWindowSystemEvents 的调用。 | 待确认 | — |
 | [0x41adf420](0x41adf420.c) | `QGuiApplicationPrivate::commitData` | 功能未能确认；可见对 QGuiApplication::commitDataRequest、QSessionManager::allowsInteraction 的调用。 | 待确认 | — |
 | [0x41adf452](0x41adf452.c) | `QGuiApplicationPrivate::saveState` | QGuiApplicationPrivate：保存 状态。 | 已注释 | — |
-| [0x41adf46c](0x41adf46c.c) | `QGuiApplication::setLayoutDirection` | QGuiApplication：设置 LayoutDirection。 | 已注释 | unresolved 跳转目标未完全恢复（0x41adf48a） |
+| [0x41adf46c](0x41adf46c.c) | `QGuiApplication::setLayoutDirection` | QGuiApplication：设置 LayoutDirection。 | 已注释 | unresolved 跳转目标未完全恢复（0x41adf48a） .text Thumb，入口 ldr r2, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
 | [0x41adf49c](0x41adf49c.c) | `QGuiApplication::layoutDirection` | 返回全局数据 DAT\_41bfa898。 | 已注释 | — |
 | [0x41adf4a8](0x41adf4a8.c) | `QGuiApplication::styleHints` | 功能未能确认；可见对 QStyleHints::QStyleHints 的调用。 | 待确认 | — |
 | [0x41adf4dc](0x41adf4dc.c) | `QGuiApplication::setDesktopSettingsAware` | QGuiApplication：设置 DesktopSettingsAware。 | 已注释 | — |
@@ -3660,7 +3660,7 @@
 | [0x41ae0140](0x41ae0140.c) | `QGuiApplication::changeOverrideCursor` | 功能未能确认；可见对 setOverrideCursor 的调用。 | 待确认 | — |
 | [0x41ae0174](0x41ae0174.c) | `QGuiApplicationPrivate::createPlatformIntegration` | QGuiApplicationPrivate：创建 PlatformIntegration。 | 已注释 | — |
 | [0x41ae08b0](0x41ae08b0.c) | `QGuiApplicationPrivate::createEventDispatcher` | QGuiApplicationPrivate：创建 EventDispatcher。 | 已注释 | — |
-| [0x41ae08e0](0x41ae08e0.c) | `QGuiApplicationPrivate::eventDispatcherReady` | 功能未能确认；可见对 createPlatformIntegration 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ae08fc） |
+| [0x41ae08e0](0x41ae08e0.c) | `QGuiApplicationPrivate::eventDispatcherReady` | 功能未能确认；可见对 createPlatformIntegration 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ae08fc） .text Thumb，入口 ldr r3, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x41ae0908](0x41ae0908.c) | `FUN_41ae0908` | 功能未能确认；可见对 qt\_window\_private、QEvent::QEvent 的调用。 | 待确认 | — |
 | [0x41ae09a2](0x41ae09a2.c) | `QGuiApplicationPrivate::updateBlockedStatus` | QGuiApplicationPrivate：更新 BlockedStatus。 | 已注释 | — |
 | [0x41ae09e4](0x41ae09e4.c) | `QGuiApplicationPrivate::hideModalWindow` | QGuiApplicationPrivate：隐藏 ModalWindow。 | 已注释 | — |
@@ -3822,10 +3822,10 @@
 | [0x41ae4994](0x41ae4994.c) | `QWindow::flags` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x44) 的值。 | 已注释 | — |
 | [0x41ae499a](0x41ae499a.c) | `QWindow::type` | 返回表达式 \*(undefined1 \*)(\*(int \*)(this + 4) + 0x44) 的值。 | 已注释 | — |
 | [0x41ae49a2](0x41ae49a2.c) | `QWindow::setTitle` | QWindow：设置 标题。 | 已注释 | — |
-| [0x41ae49ec](0x41ae49ec.c) | `QWindow::setFilePath` | QWindow：设置 FilePath。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ae4a08） |
+| [0x41ae49ec](0x41ae49ec.c) | `QWindow::setFilePath` | QWindow：设置 FilePath。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ae4a08） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41ae4a0c](0x41ae4a0c.c) | `QWindow::icon` | 功能未能确认；可见对 QIcon::isNull、QIcon::QIcon 的调用。 | 待确认 | — |
-| [0x41ae4a30](0x41ae4a30.c) | `QWindow::raise` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ae4a3a） |
-| [0x41ae4a3e](0x41ae4a3e.c) | `QWindow::lower` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ae4a48） |
+| [0x41ae4a30](0x41ae4a30.c) | `QWindow::raise` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ae4a3a） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41ae4a3e](0x41ae4a3e.c) | `QWindow::lower` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ae4a48） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x41ae4a4c](0x41ae4a4c.c) | `QWindow::setOpacity` | QWindow：设置 不透明度。 | 已注释 | — |
 | [0x41ae4a8e](0x41ae4a8e.c) | `QWindow::opacity` | 读取 QWindow 的不透明度。 | 已注释 | — |
 | [0x41ae4a96](0x41ae4a96.c) | `QWindow::setMask` | QWindow：设置 Mask。 | 已注释 | — |
@@ -3833,7 +3833,7 @@
 | [0x41ae4ac6](0x41ae4ac6.c) | `QWindow::isExposed` | QWindow：判断是否为 Exposed。 | 已注释 | — |
 | [0x41ae4ace](0x41ae4ace.c) | `QWindow::reportContentOrientationChange` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
 | [0x41ae4afa](0x41ae4afa.c) | `QWindow::contentOrientation` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x88) 的值。 | 已注释 | — |
-| [0x41ae4b02](0x41ae4b02.c) | `QWindow::devicePixelRatio` | 功能未能确认；可见对 QGuiApplication::devicePixelRatio 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ae4b1a） |
+| [0x41ae4b02](0x41ae4b02.c) | `QWindow::devicePixelRatio` | 功能未能确认；可见对 QGuiApplication::devicePixelRatio 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ae4b1a） .text Thumb，入口 ldr r2, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x41ae4b24](0x41ae4b24.c) | `QWindow::windowState` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x74) 的值。 | 已注释 | — |
 | [0x41ae4b2a](0x41ae4b2a.c) | `QWindow::transientParent` | 功能未能确认。 | 待确认 | — |
 | [0x41ae4b3c](0x41ae4b3c.c) | `QWindow::isAncestorOf` | QWindow：判断是否为 AncestorOf。 | 已注释 | — |
@@ -3848,10 +3848,10 @@
 | [0x41ae4ce0](0x41ae4ce0.c) | `QWindow::setMaximumSize` | QWindow：设置 MaximumSize。 | 已注释 | — |
 | [0x41ae4d48](0x41ae4d48.c) | `QWindow::setMaximumWidth` | QWindow：设置 MaximumWidth。 | 已注释 | — |
 | [0x41ae4d66](0x41ae4d66.c) | `QWindow::setMaximumHeight` | QWindow：设置 MaximumHeight。 | 已注释 | — |
-| [0x41ae4d84](0x41ae4d84.c) | `QWindow::setBaseSize` | QWindow：设置 BaseSize。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ae4dbe） |
-| [0x41ae4dc2](0x41ae4dc2.c) | `QWindow::setSizeIncrement` | QWindow：设置 SizeIncrement。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ae4dfc） |
+| [0x41ae4d84](0x41ae4d84.c) | `QWindow::setBaseSize` | QWindow：设置 BaseSize。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ae4dbe） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41ae4dc2](0x41ae4dc2.c) | `QWindow::setSizeIncrement` | QWindow：设置 SizeIncrement。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ae4dfc） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41ae4e00](0x41ae4e00.c) | `QWindow::geometry` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x41ae4e1e](0x41ae4e1e.c) | `QWindow::setGeometry` | QWindow：设置 Geometry。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ae4e7a） |
+| [0x41ae4e1e](0x41ae4e1e.c) | `QWindow::setGeometry` | QWindow：设置 Geometry。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ae4e7a） .text Thumb，入口 push.w {r0, r1, r2, r3, r4, r5, r6, r7, r8, lr}。核对非连续块和共享尾段 |
 | [0x41ae4ed8](0x41ae4ed8.c) | `QWindow::setX` | QWindow：设置 X。 | 已注释 | — |
 | [0x41ae4f1a](0x41ae4f1a.c) | `QWindow::setY` | QWindow：设置 Y。 | 已注释 | — |
 | [0x41ae4f5c](0x41ae4f5c.c) | `QWindow::setGeometry` | QWindow：设置 Geometry。 | 已注释 | — |
@@ -3866,17 +3866,17 @@
 | [0x41ae5154](0x41ae5154.c) | `QWindow::setWidth` | QWindow：设置 宽度。 | 已注释 | — |
 | [0x41ae5178](0x41ae5178.c) | `QWindow::setHeight` | QWindow：设置 高度。 | 已注释 | — |
 | [0x41ae519c](0x41ae519c.c) | `QWindow::handle` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x4c) 的值。 | 已注释 | — |
-| [0x41ae51a2](0x41ae51a2.c) | `QWindow::setKeyboardGrabEnabled` | QWindow：设置 KeyboardGrabEnabled。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ae51ba） |
-| [0x41ae51c8](0x41ae51c8.c) | `QWindow::setMouseGrabEnabled` | QWindow：设置 MouseGrabEnabled。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ae51e0） |
+| [0x41ae51a2](0x41ae51a2.c) | `QWindow::setKeyboardGrabEnabled` | QWindow：设置 KeyboardGrabEnabled。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ae51ba） .text Thumb，入口 ldr r3, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0x41ae51c8](0x41ae51c8.c) | `QWindow::setMouseGrabEnabled` | QWindow：设置 MouseGrabEnabled。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ae51e0） .text Thumb，入口 ldr r3, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x41ae51f0](0x41ae51f0.c) | `QWindow::screen` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0xc4) 的值。 | 已注释 | — |
 | [0x41ae51f8](0x41ae51f8.c) | `QWindow::mapToGlobal` | 功能未能确认；通过 \*piVar1 + 0x4c 处的函数指针间接调用。 | 待确认 | — |
 | [0x41ae523c](0x41ae523c.c) | `QWindow::mapFromGlobal` | 功能未能确认；通过 \*piVar1 + 0x4c 处的函数指针间接调用。 | 待确认 | — |
 | [0x41ae5280](0x41ae5280.c) | `qt_window_private` | 读取并返回 param\_1 偏移 4 处的字段。 | 已注释 | — |
 | [0x41ae5284](0x41ae5284.c) | `QWindowPrivate::topLevelWindow` | 功能未能确认；可见对 QWindow::parent、QWindow::transientParent 的调用。 | 待确认 | — |
 | [0x41ae52a2](0x41ae52a2.c) | `QWindow::alert` | 功能未能确认；可见对 QTimer::singleShot 的调用。 | 待确认 | — |
-| [0x41ae52e8](0x41ae52e8.c) | `QWindowPrivate::_q_clearAlert` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ae5308） |
+| [0x41ae52e8](0x41ae52e8.c) | `QWindowPrivate::_q_clearAlert` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ae5308） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41ae530c](0x41ae530c.c) | `QWindow::cursor` | 功能未能确认；可见对 QCursor::QCursor 的调用。 | 待确认 | — |
-| [0x41ae531c](0x41ae531c.c) | `QWindowPrivate::applyCursor` | 功能未能确认；可见对 QScreen::handle、QGuiApplication::overrideCursor 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ae5356） |
+| [0x41ae531c](0x41ae531c.c) | `QWindowPrivate::applyCursor` | 功能未能确认；可见对 QScreen::handle、QGuiApplication::overrideCursor 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ae5356） .text Thumb，入口 ldr r3, \[r0, #0x4c\]。核对间接跳转目标及返回寄存器 |
 | [0x41ae535a](0x41ae535a.c) | `QWindow::title` | 功能未能确认；函数体调用了 FUN\_41ad6a76。 | 待确认 | — |
 | [0x41ae536c](0x41ae536c.c) | `QWindow::filePath` | 功能未能确认；函数体调用了 FUN\_41ad6a76。 | 待确认 | — |
 | [0x41ae537e](0x41ae537e.c) | `QWindowPrivate::maybeQuitOnLastWindowClosed` | 功能未能确认；可见对 QGuiApplication::quitOnLastWindowClosed、QWindow::parent 的调用。 | 待确认 | — |
@@ -3910,7 +3910,7 @@
 | [0x41ae5c7c](0x41ae5c7c.c) | `QWindow::showNormal` | QWindow：显示 Normal。 | 已注释 | — |
 | [0x41ae5c92](0x41ae5c92.c) | `QWindow::show` | 功能未能确认；可见对 setWindowState、setVisible 的调用。 | 待确认 | — |
 | [0x41ae5cd8](0x41ae5cd8.c) | `QWindow::setVisibility` | QWindow：设置 Visibility。 | 已注释 | — |
-| [0x41ae5d00](0x41ae5d00.c) | `FUN_41ae5d00` | 由 QWindow::qt\_metacall（0x41ae63c0）转入，按元方法编号分派调用，支持按信号指针反查编号。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ae4a3a、0x41ae4a48） |
+| [0x41ae5d00](0x41ae5d00.c) | `FUN_41ae5d00` | 由 QWindow::qt\_metacall（0x41ae63c0）转入，按元方法编号分派调用，支持按信号指针反查编号。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ae4a3a、0x41ae4a48） .text Thumb，入口 push {r3, r4, r5, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41ae60c8](0x41ae60c8.c) | `QWindow::setTransientParent` | QWindow：设置 TransientParent。 | 已注释 | — |
 | [0x41ae6168](0x41ae6168.c) | `QWindow::fromWinId` | 功能未能确认；可见对 QMessageLogger::warning、QWindow 的调用。 | 待确认 | — |
 | [0x41ae621c](0x41ae621c.c) | `QWindow::event` | 功能未能确认；可见对 windowStateChanged、QWindowPrivate::updateVisibility 的调用。 | 待确认 | — |
@@ -4127,7 +4127,7 @@
 | [0x41ae9080](0x41ae9080.c) | `QHideEvent::QHideEvent` | 构造 QHideEvent 对象。 | 已注释 | — |
 | [0x41ae90a4](0x41ae90a4.c) | `QShowEvent::QShowEvent` | 构造 QShowEvent 对象。 | 已注释 | — |
 | [0x41ae90c8](0x41ae90c8.c) | `QFileOpenEvent::QFileOpenEvent` | 构造 QFileOpenEvent 对象。 | 已注释 | — |
-| [0x41ae9100](0x41ae9100.c) | `QFileOpenEvent::openFile` | QFileOpenEvent：打开 File。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ae911c） |
+| [0x41ae9100](0x41ae9100.c) | `QFileOpenEvent::openFile` | QFileOpenEvent：打开 File。 | 已注释 | unresolved 跳转目标未完全恢复（0x41ae911c） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41ae911e](0x41ae911e.c) | `QToolBarChangeEvent::QToolBarChangeEvent` | 构造 QToolBarChangeEvent 对象。 | 已注释 | — |
 | [0x41ae914c](0x41ae914c.c) | `QWindowStateChangeEvent::QWindowStateChangeEvent` | 构造 QWindowStateChangeEvent 对象。 | 已注释 | — |
 | [0x41ae9178](0x41ae9178.c) | `QWindowStateChangeEvent::isOverride` | QWindowStateChangeEvent：判断是否为 Override。 | 已注释 | — |
@@ -4227,27 +4227,27 @@
 | [0x41aea8f4](0x41aea8f4.c) | `QInputMethod::animatingChanged` | 发出 QInputMethod 的 animatingChanged 信号。 | 已注释 | — |
 | [0x41aea914](0x41aea914.c) | `QInputMethod::localeChanged` | 发出 QInputMethod 的 localeChanged 信号。 | 已注释 | — |
 | [0x41aea934](0x41aea934.c) | `QInputMethod::inputDirectionChanged` | 发出 QInputMethod 的 inputDirectionChanged 信号。 | 已注释 | — |
-| [0x41aea964](0x41aea964.c) | `FUN_41aea964` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aea974） |
+| [0x41aea964](0x41aea964.c) | `FUN_41aea964` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aea974） .text Thumb，入口 ldr r3, \[pc, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x41aea980](0x41aea980.c) | `QInputMethod::QInputMethod` | 构造 QInputMethod 对象。 | 已注释 | — |
 | [0x41aea9d8](0x41aea9d8.c) | `QInputMethod::inputItemTransform` | 功能未能确认；可见对 QMatrix::QMatrix 的调用。 | 待确认 | — |
 | [0x41aeaa10](0x41aeaa10.c) | `QInputMethod::setInputItemTransform` | QInputMethod：设置 InputItemTransform。 | 已注释 | — |
 | [0x41aeaa36](0x41aeaa36.c) | `QInputMethod::inputItemRectangle` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x6c) 的值。 | 已注释 | — |
 | [0x41aeaa5a](0x41aeaa5a.c) | `QInputMethod::setInputItemRectangle` | QInputMethod：设置 InputItemRectangle。 | 已注释 | — |
-| [0x41aeaa68](0x41aeaa68.c) | `QInputMethod::keyboardRectangle` | 功能未能确认；通过 \*piVar1 + 0x48 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aeaa80） |
-| [0x41aeaa9c](0x41aeaa9c.c) | `QInputMethod::show` | 功能未能确认；通过 \*piVar1 + 0x50 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aeaab0） |
-| [0x41aeaab4](0x41aeaab4.c) | `QInputMethod::hide` | 功能未能确认；通过 \*piVar1 + 0x54 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aeaac8） |
-| [0x41aeaacc](0x41aeaacc.c) | `QInputMethod::isVisible` | 功能未能确认；通过 \*piVar1 + 0x58 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aeaae0） |
-| [0x41aeaae4](0x41aeaae4.c) | `QInputMethod::setVisible` | QInputMethod：设置 可见性。 | 已注释 | unresolved 跳转目标未完全恢复（0x41aeaac8、0x41aeaab0） |
-| [0x41aeaaee](0x41aeaaee.c) | `QInputMethod::isAnimating` | 功能未能确认；通过 \*piVar1 + 0x4c 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aeab02） |
+| [0x41aeaa68](0x41aeaa68.c) | `QInputMethod::keyboardRectangle` | 功能未能确认；通过 \*piVar1 + 0x48 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aeaa80） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41aeaa9c](0x41aeaa9c.c) | `QInputMethod::show` | 功能未能确认；通过 \*piVar1 + 0x50 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aeaab0） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41aeaab4](0x41aeaab4.c) | `QInputMethod::hide` | 功能未能确认；通过 \*piVar1 + 0x54 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aeaac8） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41aeaacc](0x41aeaacc.c) | `QInputMethod::isVisible` | 功能未能确认；通过 \*piVar1 + 0x58 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aeaae0） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41aeaae4](0x41aeaae4.c) | `QInputMethod::setVisible` | QInputMethod：设置 可见性。 | 已注释 | unresolved 跳转目标未完全恢复（0x41aeaac8、0x41aeaab0） .text Thumb，入口 cbz r1, #0x41aeaaea。核对非连续块和共享尾段 |
+| [0x41aeaaee](0x41aeaaee.c) | `QInputMethod::isAnimating` | 功能未能确认；通过 \*piVar1 + 0x4c 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aeab02） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x41aeab06](0x41aeab06.c) | `QInputMethod::locale` | 功能未能确认；可见对 QLocale::QLocale 的调用。 | 待确认 | — |
-| [0x41aeab2e](0x41aeab2e.c) | `QInputMethod::inputDirection` | 功能未能确认；通过 \*piVar1 + 0x60 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aeab42） |
-| [0x41aeab46](0x41aeab46.c) | `QInputMethod::reset` | 功能未能确认；通过 \*piVar1 + 0x34 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aeab5a） |
-| [0x41aeab5e](0x41aeab5e.c) | `QInputMethod::commit` | 功能未能确认；通过 \*piVar1 + 0x38 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aeab72） |
-| [0x41aeab76](0x41aeab76.c) | `QInputMethod::invokeAction` | 功能未能确认；通过 \*piVar1 + 0x40 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aeab92） |
+| [0x41aeab2e](0x41aeab2e.c) | `QInputMethod::inputDirection` | 功能未能确认；通过 \*piVar1 + 0x60 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aeab42） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41aeab46](0x41aeab46.c) | `QInputMethod::reset` | 功能未能确认；通过 \*piVar1 + 0x34 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aeab5a） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41aeab5e](0x41aeab5e.c) | `QInputMethod::commit` | 功能未能确认；通过 \*piVar1 + 0x38 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aeab72） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41aeab76](0x41aeab76.c) | `QInputMethod::invokeAction` | 功能未能确认；通过 \*piVar1 + 0x40 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aeab92） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x41aeab96](0x41aeab96.c) | `QInputMethod::cursorRectangle` | 功能未能确认；可见对 QGuiApplication::focusObject、QInputMethodQueryEvent::QInputMethodQueryEvent 的调用。 | 待确认 | — |
 | [0x41aeac46](0x41aeac46.c) | `FUN_41aeac46` | 功能未能确认；可见对 QInputMethodQueryEvent::QInputMethodQueryEvent、QCoreApplication::sendEvent 的调用。 | 待确认 | — |
 | [0x41aeac86](0x41aeac86.c) | `QInputMethod::update` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
-| [0x41aeacc2](0x41aeacc2.c) | `FUN_41aeacc2` | 由 QInputMethod::qt\_metacall（0x41aeaf40）转入，按元方法编号分派调用，支持按信号指针反查编号。 | 已注释 | unresolved 跳转目标未完全恢复（0x41aeaab0、0x41aeaac8） |
+| [0x41aeacc2](0x41aeacc2.c) | `FUN_41aeacc2` | 由 QInputMethod::qt\_metacall（0x41aeaf40）转入，按元方法编号分派调用，支持按信号指针反查编号。 | 已注释 | unresolved 跳转目标未完全恢复（0x41aeaab0、0x41aeaac8） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x41aeade4](0x41aeade4.c) | `QInputMethod::queryFocusObject` | QInputMethod：查询 FocusObject。 | 已注释 | — |
 | [0x41aeaf10](0x41aeaf10.c) | `QInputMethod::qt_metacast` | QInputMethod：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x41aeaf40](0x41aeaf40.c) | `QInputMethod::qt_metacall` | QInputMethod：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
@@ -4346,13 +4346,13 @@
 | [0x41aee2cc](0x41aee2cc.c) | `FUN_41aee2cc` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
 | [0x41aee31e](0x41aee31e.c) | `QScreen::handle` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x40) 的值。 | 已注释 | — |
 | [0x41aee324](0x41aee324.c) | `QScreen::name` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x41aee336](0x41aee336.c) | `QScreen::depth` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41aee33e） |
+| [0x41aee336](0x41aee336.c) | `QScreen::depth` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41aee33e） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x41aee340](0x41aee340.c) | `QScreen::size` | 将调用转交给 FUN\_41ae35bc，不传入参数。 | 已注释 | — |
 | [0x41aee350](0x41aee350.c) | `QScreen::logicalDotsPerInchX` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x74) 的值。 | 已注释 | — |
 | [0x41aee358](0x41aee358.c) | `QScreen::logicalDotsPerInchY` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x78) 的值。 | 已注释 | — |
 | [0x41aee360](0x41aee360.c) | `QScreen::logicalDotsPerInch` | 功能未能确认。 | 待确认 | — |
-| [0x41aee378](0x41aee378.c) | `QScreen::devicePixelRatio` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41aee380） |
-| [0x41aee382](0x41aee382.c) | `QScreen::physicalSize` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41aee38e） |
+| [0x41aee378](0x41aee378.c) | `QScreen::devicePixelRatio` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41aee380） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41aee382](0x41aee382.c) | `QScreen::physicalSize` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41aee38e） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x41aee390](0x41aee390.c) | `QScreen::physicalDotsPerInchX` | 功能未能确认；可见对 size、VectorSignedToFloat 的调用。 | 待确认 | — |
 | [0x41aee3c8](0x41aee3c8.c) | `QScreen::physicalDotsPerInchY` | 功能未能确认；可见对 size、VectorSignedToFloat 的调用。 | 待确认 | — |
 | [0x41aee400](0x41aee400.c) | `QScreen::physicalDotsPerInch` | 功能未能确认；可见对 size、physicalSize 的调用。 | 待确认 | — |
@@ -4364,7 +4364,7 @@
 | [0x41aee494](0x41aee494.c) | `QScreen::orientation` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x4c) 的值。 | 已注释 | — |
 | [0x41aee49a](0x41aee49a.c) | `QScreen::refreshRate` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x7c) 的值。 | 已注释 | — |
 | [0x41aee4a2](0x41aee4a2.c) | `QScreen::primaryOrientation` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x50) 的值。 | 已注释 | — |
-| [0x41aee4a8](0x41aee4a8.c) | `QScreen::nativeOrientation` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41aee4b0） |
+| [0x41aee4a8](0x41aee4a8.c) | `QScreen::nativeOrientation` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41aee4b0） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x41aee4b2](0x41aee4b2.c) | `QScreen::angleBetween` | 功能未能确认；可见对 primaryOrientation 的调用。 | 待确认 | — |
 | [0x41aee51c](0x41aee51c.c) | `QScreen::transformBetween` | 功能未能确认；可见对 primaryOrientation、QTransform::QTransform 的调用。 | 待确认 | — |
 | [0x41aee608](0x41aee608.c) | `QScreen::mapBetween` | 功能未能确认；可见对 primaryOrientation 的调用。 | 待确认 | — |
@@ -4563,7 +4563,7 @@
 | [0x41af0594](0x41af0594.c) | `QPlatformSessionManager::setDiscardCommand` | QPlatformSessionManager：设置 DiscardCommand。 | 已注释 | — |
 | [0x41af05ba](0x41af05ba.c) | `QPlatformSessionManager::restartCommand` | 将调用转交给 FUN\_41ada9fe，不传入参数。 | 已注释 | — |
 | [0x41af05c8](0x41af05c8.c) | `QPlatformSessionManager::discardCommand` | 将调用转交给 FUN\_41ada9fe，不传入参数。 | 已注释 | — |
-| [0x41af05d8](0x41af05d8.c) | `QPlatformMenu::createMenuItem` | QPlatformMenu：创建 MenuItem。 | 已注释 | unresolved 跳转目标未完全恢复（0x41af05e6） |
+| [0x41af05d8](0x41af05d8.c) | `QPlatformMenu::createMenuItem` | QPlatformMenu：创建 MenuItem。 | 已注释 | unresolved 跳转目标未完全恢复（0x41af05e6） .text Thumb，入口 ldr r3, \[pc, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x41af05f0](0x41af05f0.c) | `QBitmap::~QBitmap` | 析构 QBitmap 对象。 | 已注释 | — |
 | [0x41af0610](0x41af0610.c) | `QBitmap::~QBitmap` | 析构 QBitmap 对象。 | 已注释 | — |
 | [0x41af0622](0x41af0622.c) | `QBitmap::QBitmap` | 构造 QBitmap 对象。 | 已注释 | — |
@@ -4621,7 +4621,7 @@
 | [0x41af1bec](0x41af1bec.c) | `QImage::bitPlaneCount` | 功能未能确认；根据 uVar1 分派处理分支。 | 待确认 | — |
 | [0x41af1c34](0x41af1c34.c) | `QImage::trueMatrix` | 功能未能确认；可见对 VectorSignedToFloat、QTransform::mapRect 的调用。 | 待确认 | — |
 | [0x41af1cb6](0x41af1cb6.c) | `QImage::trueMatrix` | 功能未能确认；可见对 QTransform::QTransform、trueMatrix 的调用。 | 待确认 | — |
-| [0x41af1cea](0x41af1cea.c) | `QImageData::convertInPlace` | QImageData：转换 InPlace。 | 已注释 | unresolved 跳转目标未完全恢复（0x41af1d10） |
+| [0x41af1cea](0x41af1cea.c) | `QImageData::convertInPlace` | QImageData：转换 InPlace。 | 已注释 | unresolved 跳转目标未完全恢复（0x41af1d10） .text Thumb，入口 push {r4, r5, r6, r7}。核对非连续块和共享尾段 |
 | [0x41af1d38](0x41af1d38.c) | `QImage::convertToFormat_inplace` | QImage：转换 ToFormat\_inplace。 | 已注释 | — |
 | [0x41af1d42](0x41af1d42.c) | `FUN_41af1d42` | 功能未能确认；函数体调用了 FUN\_41ad6a76。 | 待确认 | — |
 | [0x41af1d5e](0x41af1d5e.c) | `QImageData::create` | 功能未能确认；可见对 \_\_aeabi\_uidiv、QImageData 的调用。 | 待确认 | — |
@@ -4810,15 +4810,15 @@
 | [0x41af8eca](0x41af8eca.c) | `QImageReader::setBackgroundColor` | QImageReader：设置 BackgroundColor。 | 已注释 | — |
 | [0x41af8f0c](0x41af8f0c.c) | `QImageReader::backgroundColor` | 功能未能确认；可见对 QColor::invalidate、QVariant::userType 的调用。 | 待确认 | — |
 | [0x41af8f9c](0x41af8f9c.c) | `QImageReader::supportsAnimation` | 功能未能确认；可见对 QVariant::toBool、QVariant 的调用。 | 待确认 | — |
-| [0x41af8fe2](0x41af8fe2.c) | `QImageReader::canRead` | 功能未能确认；函数体调用了 FUN\_41af89a4。 | 待确认 | unresolved 跳转目标未完全恢复（0x41af8ffa） |
-| [0x41af8ffe](0x41af8ffe.c) | `QImageReader::jumpToNextImage` | 功能未能确认；函数体调用了 FUN\_41af89a4。 | 待确认 | unresolved 跳转目标未完全恢复（0x41af9016） |
-| [0x41af901a](0x41af901a.c) | `QImageReader::jumpToImage` | 功能未能确认；函数体调用了 FUN\_41af89a4。 | 待确认 | unresolved 跳转目标未完全恢复（0x41af9036） |
-| [0x41af903a](0x41af903a.c) | `QImageReader::loopCount` | 功能未能确认；函数体调用了 FUN\_41af89a4。 | 待确认 | unresolved 跳转目标未完全恢复（0x41af9052） |
-| [0x41af905a](0x41af905a.c) | `QImageReader::imageCount` | 功能未能确认；函数体调用了 FUN\_41af89a4。 | 待确认 | unresolved 跳转目标未完全恢复（0x41af9072） |
-| [0x41af907a](0x41af907a.c) | `QImageReader::nextImageDelay` | 功能未能确认；函数体调用了 FUN\_41af89a4。 | 待确认 | unresolved 跳转目标未完全恢复（0x41af9092） |
-| [0x41af909a](0x41af909a.c) | `QImageReader::currentImageNumber` | 功能未能确认；函数体调用了 FUN\_41af89a4。 | 待确认 | unresolved 跳转目标未完全恢复（0x41af90b2） |
+| [0x41af8fe2](0x41af8fe2.c) | `QImageReader::canRead` | 功能未能确认；函数体调用了 FUN\_41af89a4。 | 待确认 | unresolved 跳转目标未完全恢复（0x41af8ffa） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41af8ffe](0x41af8ffe.c) | `QImageReader::jumpToNextImage` | 功能未能确认；函数体调用了 FUN\_41af89a4。 | 待确认 | unresolved 跳转目标未完全恢复（0x41af9016） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41af901a](0x41af901a.c) | `QImageReader::jumpToImage` | 功能未能确认；函数体调用了 FUN\_41af89a4。 | 待确认 | unresolved 跳转目标未完全恢复（0x41af9036） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41af903a](0x41af903a.c) | `QImageReader::loopCount` | 功能未能确认；函数体调用了 FUN\_41af89a4。 | 待确认 | unresolved 跳转目标未完全恢复（0x41af9052） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41af905a](0x41af905a.c) | `QImageReader::imageCount` | 功能未能确认；函数体调用了 FUN\_41af89a4。 | 待确认 | unresolved 跳转目标未完全恢复（0x41af9072） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41af907a](0x41af907a.c) | `QImageReader::nextImageDelay` | 功能未能确认；函数体调用了 FUN\_41af89a4。 | 待确认 | unresolved 跳转目标未完全恢复（0x41af9092） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41af909a](0x41af909a.c) | `QImageReader::currentImageNumber` | 功能未能确认；函数体调用了 FUN\_41af89a4。 | 待确认 | unresolved 跳转目标未完全恢复（0x41af90b2） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41af90ba](0x41af90ba.c) | `QImageReader::currentImageRect` | 功能未能确认；函数体调用了 FUN\_41af89a4。 | 待确认 | — |
-| [0x41af90e6](0x41af90e6.c) | `QImageReader::supportsOption` | 功能未能确认；函数体调用了 FUN\_41af89a4。 | 待确认 | unresolved 跳转目标未完全恢复（0x41af9102） |
+| [0x41af90e6](0x41af90e6.c) | `QImageReader::supportsOption` | 功能未能确认；函数体调用了 FUN\_41af89a4。 | 待确认 | unresolved 跳转目标未完全恢复（0x41af9102） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41af9106](0x41af9106.c) | `QImageReader::read` | 功能未能确认；可见对 QMessageLogger::warning、QVariant::QVariant 的调用。 | 待确认 | — |
 | [0x41af94bc](0x41af94bc.c) | `QImageReader::read` | 功能未能确认；可见对 QImage::QImage、read 的调用。 | 待确认 | — |
 | [0x41af9506](0x41af9506.c) | `FUN_41af9506` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
@@ -4872,12 +4872,12 @@
 | [0x41afa7f4](0x41afa7f4.c) | `FUN_41afa7f4` | 功能未能确认；可见对 QIODevice::isOpen、QIODevice::isWritable 的调用。 | 待确认 | — |
 | [0x41afa88c](0x41afa88c.c) | `QImageWriter::canWrite` | 功能未能确认；可见对 QMetaObject::cast、QIODevice::isOpen 的调用。 | 待确认 | — |
 | [0x41afa8e8](0x41afa8e8.c) | `QImageWriter::write` | 功能未能确认；可见对 canWrite、QVariant::QVariant 的调用。 | 待确认 | — |
-| [0x41afaa14](0x41afaa14.c) | `QImageWriter::supportsOption` | 功能未能确认；可见将 2 写入 iVar3 偏移 0x24 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41afaa3e） |
+| [0x41afaa14](0x41afaa14.c) | `QImageWriter::supportsOption` | 功能未能确认；可见将 2 写入 iVar3 偏移 0x24 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41afaa3e） .text Thumb，入口 push {r0, r1, r2, r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41afaa68](0x41afaa68.c) | `FUN_41afaa68` | 功能未能确认；可见对 QHashData::detach\_helper、QHashData::free\_helper 的调用。 | 待确认 | — |
 | [0x41afab24](0x41afab24.c) | `FUN_41afab24` | 功能未能确认；可见调用方 QImageWriter::supportedImageFormats。 | 待确认 | — |
 | [0x41afab38](0x41afab38.c) | `QPixmap::devType` | 直接返回常量 2。 | 已注释 | — |
-| [0x41afab3c](0x41afab3c.c) | `QPixmap::metric` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41afab44） |
-| [0x41afab48](0x41afab48.c) | `QPixmap::paintEngine` | QPixmap：绘制 Engine。 | 已注释 | unresolved 跳转目标未完全恢复（0x41afab50） |
+| [0x41afab3c](0x41afab3c.c) | `QPixmap::metric` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41afab44） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x41afab48](0x41afab48.c) | `QPixmap::paintEngine` | QPixmap：绘制 Engine。 | 已注释 | unresolved 跳转目标未完全恢复（0x41afab50） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x41afab54](0x41afab54.c) | `FUN_41afab54` | 功能未能确认；可见对 QMessageLogger::fatal、QObject::thread 的调用。 | 待确认 | — |
 | [0x41afac10](0x41afac10.c) | `QPixmap::operator.cast.to.QVariant` | 功能未能确认；可见对 QVariant::QVariant 的调用。 | 待确认 | — |
 | [0x41afac20](0x41afac20.c) | `QPixmap::trueMatrix` | 功能未能确认；可见对 QImage::trueMatrix 的调用。 | 待确认 | — |
@@ -4889,12 +4889,12 @@
 | [0x41afac88](0x41afac88.c) | `QPixmap::size` | 功能未能确认。 | 待确认 | — |
 | [0x41afac9a](0x41afac9a.c) | `QPixmap::rect` | 功能未能确认。 | 待确认 | — |
 | [0x41afacbe](0x41afacbe.c) | `QPixmap::depth` | 功能未能确认。 | 待确认 | — |
-| [0x41afacc6](0x41afacc6.c) | `QPixmap::devicePixelRatio` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41afacce） |
+| [0x41afacc6](0x41afacc6.c) | `QPixmap::devicePixelRatio` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41afacce） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x41afacd6](0x41afacd6.c) | `QPixmap::fill` | 功能未能确认；可见对 QMessageLogger::warning 的调用。 | 待确认 | — |
 | [0x41afad14](0x41afad14.c) | `QPixmap::cacheKey` | 功能未能确认；可见对 isNull 的调用。 | 待确认 | — |
 | [0x41afad4a](0x41afad4a.c) | `QPixmap::isDetached` | QPixmap：判断是否为 Detached。 | 已注释 | — |
-| [0x41afad58](0x41afad58.c) | `QPixmap::hasAlpha` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41afad60） |
-| [0x41afad64](0x41afad64.c) | `QPixmap::hasAlphaChannel` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41afad60） |
+| [0x41afad58](0x41afad58.c) | `QPixmap::hasAlpha` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41afad60） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x41afad64](0x41afad64.c) | `QPixmap::hasAlphaChannel` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41afad60） .text Thumb，入口 b #0x41afad58。核对间接跳转目标及返回寄存器 |
 | [0x41afad66](0x41afad66.c) | `QPixmap::defaultDepth` | 功能未能确认；可见对 QGuiApplication::primaryScreen、QScreen::depth 的调用。 | 待确认 | — |
 | [0x41afad74](0x41afad74.c) | `QPixmap::grabWindow` | 功能未能确认；可见对 QMessageLogger::warning、QGuiApplication::primaryScreen 的调用。 | 待确认 | — |
 | [0x41afadd8](0x41afadd8.c) | `QPixmap::handle` | 读取并返回 this 偏移 0xc 处的字段。 | 已注释 | — |
@@ -4925,7 +4925,7 @@
 | [0x41afb70a](0x41afb70a.c) | `QPixmap::scaled` | 功能未能确认；可见对 isNull、size 的调用。 | 待确认 | — |
 | [0x41afb82c](0x41afb82c.c) | `QPixmap::detach` | 功能未能确认；可见对 handle、QImage::detach 的调用。 | 待确认 | — |
 | [0x41afb892](0x41afb892.c) | `QPixmap::setMask` | QPixmap：设置 Mask。 | 已注释 | — |
-| [0x41afba98](0x41afba98.c) | `QPixmap::setDevicePixelRatio` | QPixmap：设置 DevicePixelRatio。 | 已注释 | unresolved 跳转目标未完全恢复（0x41afbac2） |
+| [0x41afba98](0x41afba98.c) | `QPixmap::setDevicePixelRatio` | QPixmap：设置 DevicePixelRatio。 | 已注释 | unresolved 跳转目标未完全恢复（0x41afbac2） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41afbaca](0x41afbaca.c) | `QPixmap::fill` | 功能未能确认；可见对 isNull、QColor::alpha 的调用。 | 待确认 | — |
 | [0x41afbb6c](0x41afbb6c.c) | `QPixmap::operator=` | QPixmap：执行赋值操作。 | 已注释 | — |
 | [0x41afbc08](0x41afbc08.c) | `QPixmap::scroll` | 功能未能确认；可见对 isNull、rect 的调用。 | 待确认 | — |
@@ -4944,7 +4944,7 @@
 | [0x41afc314](0x41afc314.c) | `FUN_41afc314` | 功能未能确认；检查条件 param\_2 != 0。 | 待确认 | — |
 | [0x41afc346](0x41afc346.c) | `FUN_41afc346` | 功能未能确认；通过 \*piVar2 + 4 处的函数指针间接调用。 | 待确认 | — |
 | [0x41afc37a](0x41afc37a.c) | `FUN_41afc37a` | 功能未能确认；可见调用方 QPixmap::\~QPixmap。 | 待确认 | — |
-| [0x41afc398](0x41afc398.c) | `FUN_41afc398` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41afc39e） |
+| [0x41afc398](0x41afc398.c) | `FUN_41afc398` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41afc39e） .text Thumb，入口 cbz r0, #0x41afc3a0。核对间接跳转目标及返回寄存器 |
 | [0x41afc3a4](0x41afc3a4.c) | `FUN_41afc3a4` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x41afc40c](0x41afc40c.c) | `FUN_41afc40c` | 功能未能确认；可见对 QString::QString、QAbstractConcatenable::appendLatin1To 的调用。 | 待确认 | — |
 | [0x41afc504](0x41afc504.c) | `FUN_41afc504` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
@@ -5007,14 +5007,14 @@
 | [0x41afd328](0x41afd328.c) | `FUN_41afd328` | 功能未能确认；可见将 0 写入 iVar6 偏移 0x18 处的操作。 | 待确认 | — |
 | [0x41afd37e](0x41afd37e.c) | `FUN_41afd37e` | 功能未能确认；可见对 QHashData::rehash、QHashData::allocateNode 的调用。 | 待确认 | — |
 | [0x41afd412](0x41afd412.c) | `FUN_41afd412` | 功能未能确认；可见对 Key、QHashData::freeNode 的调用。 | 待确认 | — |
-| [0x41afd48c](0x41afd48c.c) | `FUN_41afd48c` | 功能未能确认；通过 \*piVar4 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41afd4d2） |
+| [0x41afd48c](0x41afd48c.c) | `FUN_41afd48c` | 功能未能确认；通过 \*piVar4 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41afd4d2） .text Thumb，入口 ldr r2, \[r1, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x41afd4d6](0x41afd4d6.c) | `FUN_41afd4d6` | 功能未能确认；可见调用方 QPixmapCache::setCacheLimit。 | 待确认 | — |
 | [0x41afd4f4](0x41afd4f4.c) | `FUN_41afd4f4` | 功能未能确认；可见调用方 QPixmapCache::remove。 | 待确认 | — |
 | [0x41afd526](0x41afd526.c) | `FUN_41afd526` | 功能未能确认；检查条件 param\_1\[1\] == 0。 | 待确认 | — |
 | [0x41afd590](0x41afd590.c) | `FUN_41afd590` | 功能未能确认；可见对 QListData::detach\_grow 的调用。 | 待确认 | — |
 | [0x41afd608](0x41afd608.c) | `FUN_41afd608` | 功能未能确认；可见对 QListData::realloc、QListData::detach 的调用。 | 待确认 | — |
 | [0x41afd6bc](0x41afd6bc.c) | `FUN_41afd6bc` | 功能未能确认；可见对 QListData::detach\_grow、QPixmap 的调用。 | 待确认 | — |
-| [0x41afd768](0x41afd768.c) | `QPlatformPixmap::createCompatiblePlatformPixmap` | QPlatformPixmap：创建 CompatiblePlatformPixmap。 | 已注释 | unresolved 跳转目标未完全恢复（0x41afd77a） |
+| [0x41afd768](0x41afd768.c) | `QPlatformPixmap::createCompatiblePlatformPixmap` | QPlatformPixmap：创建 CompatiblePlatformPixmap。 | 已注释 | unresolved 跳转目标未完全恢复（0x41afd77a） .text Thumb，入口 ldr r3, \[pc, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x41afd784](0x41afd784.c) | `QPlatformPixmap::scroll` | 直接返回常量 0。 | 已注释 | — |
 | [0x41afd788](0x41afd788.c) | `QPlatformPixmap::buffer` | 直接返回常量 0。 | 已注释 | — |
 | [0x41afd78c](0x41afd78c.c) | `QPlatformPixmap::fromImageReader` | 功能未能确认；可见对 QImageReader::read、QImage 的调用。 | 待确认 | — |
@@ -5129,10 +5129,10 @@
 | [0x41aff6c8](0x41aff6c8.c) | `QBlittablePlatformPixmap::hasAlphaChannel` | 功能未能确认；可见对 blittable、QBlittable::lock 的调用。 | 待确认 | — |
 | [0x41aff6da](0x41aff6da.c) | `QBlittablePlatformPixmap::fill` | 功能未能确认；可见对 blittable、QBlittable::capabilities 的调用。 | 待确认 | — |
 | [0x41aff834](0x41aff834.c) | `QBlittablePlatformPixmap::fromImage` | 功能未能确认；可见对 QImage::hasAlphaChannel、QImage::devicePixelRatio 的调用。 | 待确认 | — |
-| [0x41aff914](0x41aff914.c) | `FUN_41aff914` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aff91a） |
-| [0x41aff91e](0x41aff91e.c) | `FUN_41aff91e` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aff924） |
+| [0x41aff914](0x41aff914.c) | `FUN_41aff914` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aff91a） .text Thumb，入口 cbz r0, #0x41aff91c。核对间接跳转目标及返回寄存器 |
+| [0x41aff91e](0x41aff91e.c) | `FUN_41aff91e` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aff924） .text Thumb，入口 cbz r0, #0x41aff926。核对间接跳转目标及返回寄存器 |
 | [0x41aff928](0x41aff928.c) | `FUN_41aff928` | 功能未能确认；可见对 QImage::QImage 的调用。 | 待确认 | — |
-| [0x41aff934](0x41aff934.c) | `FUN_41aff934` | 功能未能确认；可见对 QGuiApplication::primaryScreen、QScreen::handle 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aff94c） |
+| [0x41aff934](0x41aff934.c) | `FUN_41aff934` | 功能未能确认；可见对 QGuiApplication::primaryScreen、QScreen::handle 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41aff94c） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41aff950](0x41aff950.c) | `FUN_41aff950` | 功能未能确认；可见对 QImage 的调用。 | 待确认 | — |
 | [0x41aff95c](0x41aff95c.c) | `FUN_41aff95c` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
 | [0x41aff97a](0x41aff97a.c) | `FUN_41aff97a` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
@@ -5161,7 +5161,7 @@
 | [0x41affd16](0x41affd16.c) | `FUN_41affd16` | 功能未能确认；函数体调用了 FUN\_41affccc。 | 待确认 | — |
 | [0x41affd8c](0x41affd8c.c) | `FUN_41affd8c` | 功能未能确认；可见对 QListData::detach、QListData::dispose 的调用。 | 待确认 | — |
 | [0x41affdd6](0x41affdd6.c) | `FUN_41affdd6` | 功能未能确认；可见调用方 QImagePixmapCleanupHooks::removeImageHook。 | 待确认 | — |
-| [0x41affe4c](0x41affe4c.c) | `FUN_41affe4c` | 功能未能确认；可见对 QCoreApplication::testAttribute、QGuiApplication::devicePixelRatio 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ae4b1a） |
+| [0x41affe4c](0x41affe4c.c) | `FUN_41affe4c` | 功能未能确认；可见对 QCoreApplication::testAttribute、QGuiApplication::devicePixelRatio 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ae4b1a） .text Thumb，入口 push {r3, r4, r5, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41affe84](0x41affe84.c) | `FUN_41affe84` | 返回表达式 param\_1 + \*(int \*)(param\_1 + 4) \* 0x2c + \*(int \*)(param\_1 + 0xc) 的值。 | 已注释 | — |
 | [0x41affe92](0x41affe92.c) | `FUN_41affe92` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
 | [0x41affec4](0x41affec4.c) | `FUN_41affec4` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
@@ -5193,7 +5193,7 @@
 | [0x41b004de](0x41b004de.c) | `QIcon::~QIcon` | 析构 QIcon 对象。 | 已注释 | — |
 | [0x41b00502](0x41b00502.c) | `QIcon::operator=` | QIcon：执行赋值操作。 | 已注释 | — |
 | [0x41b00536](0x41b00536.c) | `QIcon::detach` | 功能未能确认；可见对 operator\_new、operator\_delete 的调用。 | 待确认 | — |
-| [0x41b00582](0x41b00582.c) | `QIcon::addPixmap` | QIcon：添加 Pixmap。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b005dc） |
+| [0x41b00582](0x41b00582.c) | `QIcon::addPixmap` | QIcon：添加 Pixmap。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b005dc） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41b005f8](0x41b005f8.c) | `QIcon::QIcon` | 构造 QIcon 对象。 | 已注释 | — |
 | [0x41b0060a](0x41b0060a.c) | `QIcon::addFile` | QIcon：添加 File。 | 已注释 | — |
 | [0x41b007f4](0x41b007f4.c) | `QIcon::QIcon` | 构造 QIcon 对象。 | 已注释 | — |
@@ -5373,7 +5373,7 @@
 | [0x41b07770](0x41b07770.c) | `FUN_41b07770` | 功能未能确认；可见对 QMapDataBase::createNode 的调用。 | 待确认 | — |
 | [0x41b077dc](0x41b077dc.c) | `FUN_41b077dc` | 功能未能确认；可见对 QMapDataBase::createData、QMapDataBase::recalcMostLeftNode 的调用。 | 待确认 | — |
 | [0x41b07826](0x41b07826.c) | `FUN_41b07826` | 功能未能确认；可见对 QMapDataBase::createNode、SUB41 的调用。 | 待确认 | — |
-| [0x41b07886](0x41b07886.c) | `FUN_41b07886` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b078ee） |
+| [0x41b07886](0x41b07886.c) | `FUN_41b07886` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b078ee） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41b0795c](0x41b0795c.c) | `FUN_41b0795c` | 功能未能确认；可见对 png\_get\_io\_ptr、QIODevice::write 的调用。 | 待确认 | — |
 | [0x41b07a6c](0x41b07a6c.c) | `FUN_41b07a6c` | 功能未能确认；可见对 png\_get\_IHDR、png\_get\_channels 的调用。 | 待确认 | — |
 | [0x41b07b6c](0x41b07b6c.c) | `FUN_41b07b6c` | 功能未能确认；可见对 QImageIOHandler::QImageIOHandler 的调用。 | 待确认 | — |
@@ -5590,23 +5590,23 @@
 | [0x41b0d138](0x41b0d138.c) | `QFontEngineMulti::recalcAdvances` | 功能未能确认；通过 \*piVar1 + 0x30 处的函数指针间接调用。 | 待确认 | — |
 | [0x41b0d20e](0x41b0d20e.c) | `QFontEngineMulti::doKerning` | 功能未能确认；通过 \*piVar1 + 0x34 处的函数指针间接调用。 | 待确认 | — |
 | [0x41b0d2e4](0x41b0d2e4.c) | `QFontEngineMulti::boundingBox` | 功能未能确认；通过 \*piVar1 + 0x70 处的函数指针间接调用。 | 待确认 | — |
-| [0x41b0d304](0x41b0d304.c) | `QFontEngineMulti::ascent` | 功能未能确认；通过 \*piVar1 + 0x78 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d314） |
-| [0x41b0d316](0x41b0d316.c) | `QFontEngineMulti::descent` | 功能未能确认；通过 \*piVar1 + 0x7c 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d326） |
-| [0x41b0d328](0x41b0d328.c) | `QFontEngineMulti::leading` | 功能未能确认；通过 \*piVar1 + 0x80 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d33a） |
-| [0x41b0d33c](0x41b0d33c.c) | `QFontEngineMulti::xHeight` | 功能未能确认；通过 \*piVar1 + 0x84 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d34e） |
-| [0x41b0d350](0x41b0d350.c) | `QFontEngineMulti::averageCharWidth` | 功能未能确认；通过 \*piVar1 + 0x88 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d362） |
-| [0x41b0d364](0x41b0d364.c) | `QFontEngineMulti::lineThickness` | 功能未能确认；通过 \*piVar1 + 0x8c 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d376） |
-| [0x41b0d378](0x41b0d378.c) | `QFontEngineMulti::underlinePosition` | 功能未能确认；通过 \*piVar1 + 0x90 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d38a） |
-| [0x41b0d38c](0x41b0d38c.c) | `QFontEngineMulti::maxCharWidth` | 功能未能确认；通过 \*piVar1 + 0x94 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d39e） |
-| [0x41b0d3a0](0x41b0d3a0.c) | `QFontEngineMulti::minLeftBearing` | 功能未能确认；通过 \*piVar1 + 0x98 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d3b2） |
-| [0x41b0d3b4](0x41b0d3b4.c) | `QFontEngineMulti::minRightBearing` | 功能未能确认；通过 \*piVar1 + 0x9c 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d3c6） |
+| [0x41b0d304](0x41b0d304.c) | `QFontEngineMulti::ascent` | 功能未能确认；通过 \*piVar1 + 0x78 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d314） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41b0d316](0x41b0d316.c) | `QFontEngineMulti::descent` | 功能未能确认；通过 \*piVar1 + 0x7c 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d326） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41b0d328](0x41b0d328.c) | `QFontEngineMulti::leading` | 功能未能确认；通过 \*piVar1 + 0x80 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d33a） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41b0d33c](0x41b0d33c.c) | `QFontEngineMulti::xHeight` | 功能未能确认；通过 \*piVar1 + 0x84 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d34e） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41b0d350](0x41b0d350.c) | `QFontEngineMulti::averageCharWidth` | 功能未能确认；通过 \*piVar1 + 0x88 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d362） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41b0d364](0x41b0d364.c) | `QFontEngineMulti::lineThickness` | 功能未能确认；通过 \*piVar1 + 0x8c 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d376） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41b0d378](0x41b0d378.c) | `QFontEngineMulti::underlinePosition` | 功能未能确认；通过 \*piVar1 + 0x90 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d38a） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41b0d38c](0x41b0d38c.c) | `QFontEngineMulti::maxCharWidth` | 功能未能确认；通过 \*piVar1 + 0x94 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d39e） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41b0d3a0](0x41b0d3a0.c) | `QFontEngineMulti::minLeftBearing` | 功能未能确认；通过 \*piVar1 + 0x98 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d3b2） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41b0d3b4](0x41b0d3b4.c) | `QFontEngineMulti::minRightBearing` | 功能未能确认；通过 \*piVar1 + 0x9c 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d3c6） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41b0d3c8](0x41b0d3c8.c) | `QFontEngineMulti::alphaMapForGlyph` | 功能未能确认；通过 \*piVar1 + 0x40 处的函数指针间接调用。 | 待确认 | — |
 | [0x41b0d3e8](0x41b0d3e8.c) | `QFontEngineMulti::alphaMapForGlyph` | 功能未能确认；通过 \*piVar1 + 0x44 处的函数指针间接调用。 | 待确认 | — |
 | [0x41b0d40c](0x41b0d40c.c) | `QFontEngineMulti::alphaMapForGlyph` | 功能未能确认；通过 \*piVar1 + 0x48 处的函数指针间接调用。 | 待确认 | — |
 | [0x41b0d430](0x41b0d430.c) | `QFontEngineMulti::alphaMapForGlyph` | 功能未能确认；通过 \*piVar1 + 0x4c 处的函数指针间接调用。 | 待确认 | — |
 | [0x41b0d45a](0x41b0d45a.c) | `QFontEngineMulti::alphaRGBMapForGlyph` | 功能未能确认；通过 \*piVar1 + 0x50 处的函数指针间接调用。 | 待确认 | — |
 | [0x41b0d484](0x41b0d484.c) | `QFontEngineMulti::glyphIndex` | 功能未能确认；通过 \*piVar1 + 0x28 处的函数指针间接调用。 | 待确认 | — |
-| [0x41b0d51e](0x41b0d51e.c) | `QFontEngineMulti::getGlyphBearings` | 功能未能确认；通过 \*piVar2 + 0xa0 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d56c） |
+| [0x41b0d51e](0x41b0d51e.c) | `QFontEngineMulti::getGlyphBearings` | 功能未能确认；通过 \*piVar2 + 0xa0 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b0d56c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41b0d56e](0x41b0d56e.c) | `FUN_41b0d56e` | 功能未能确认；检查 param\_6 与掩码 4 按位与的结果是否为零。 | 待确认 | — |
 | [0x41b0d5d4](0x41b0d5d4.c) | `QFontEngineMulti::stringToCMap` | 功能未能确认；通过 \*piVar1 + 0x2c 处的函数指针间接调用。 | 待确认 | — |
 | [0x41b0d754](0x41b0d754.c) | `FUN_41b0d754` | 功能未能确认；可见对 QChar::mirroredChar 的调用。 | 待确认 | — |
@@ -5768,9 +5768,9 @@
 | [0x41b12c6c](0x41b12c6c.c) | `QFontMetricsF::height` | 读取 QFontMetricsF 的高度。 | 已注释 | — |
 | [0x41b12c94](0x41b12c94.c) | `QFontMetricsF::leading` | 功能未能确认；可见对 QFontPrivate::engineForScript、VectorSignedFixedToFloat 的调用。 | 待确认 | — |
 | [0x41b12cb0](0x41b12cb0.c) | `QFontMetricsF::lineSpacing` | 功能未能确认；可见对 QFontPrivate::engineForScript、VectorSignedFixedToFloat 的调用。 | 待确认 | — |
-| [0x41b12ce4](0x41b12ce4.c) | `QFontMetricsF::minLeftBearing` | 功能未能确认；可见对 QFontPrivate::engineForScript 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b12cf8） |
-| [0x41b12cfa](0x41b12cfa.c) | `QFontMetricsF::minRightBearing` | 功能未能确认；可见对 QFontPrivate::engineForScript 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b12d0e） |
-| [0x41b12d10](0x41b12d10.c) | `QFontMetricsF::maxWidth` | 功能未能确认；可见对 QFontPrivate::engineForScript 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b12d24） |
+| [0x41b12ce4](0x41b12ce4.c) | `QFontMetricsF::minLeftBearing` | 功能未能确认；可见对 QFontPrivate::engineForScript 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b12cf8） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41b12cfa](0x41b12cfa.c) | `QFontMetricsF::minRightBearing` | 功能未能确认；可见对 QFontPrivate::engineForScript 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b12d0e） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41b12d10](0x41b12d10.c) | `QFontMetricsF::maxWidth` | 功能未能确认；可见对 QFontPrivate::engineForScript 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b12d24） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41b12d26](0x41b12d26.c) | `QFontMetricsF::xHeight` | 功能未能确认；可见对 QFontPrivate::engineForScript、QFontPrivate::smallCapsFontPrivate 的调用。 | 待确认 | — |
 | [0x41b12d78](0x41b12d78.c) | `QFontMetricsF::averageCharWidth` | 功能未能确认；可见对 QFontPrivate::engineForScript、VectorSignedFixedToFloat 的调用。 | 待确认 | — |
 | [0x41b12d94](0x41b12d94.c) | `QFontMetricsF::inFontUcs4` | 功能未能确认；可见对 QChar::script、QFontPrivate::engineForScript 的调用。 | 待确认 | — |
@@ -5804,7 +5804,7 @@
 | [0x41b13550](0x41b13550.c) | `QFontMetrics::elidedText` | 功能未能确认；可见对 QString::indexOf、QString::mid 的调用。 | 待确认 | — |
 | [0x41b13688](0x41b13688.c) | `QFontMetricsF::elidedText` | 功能未能确认；可见对 QString::indexOf、QString::mid 的调用。 | 待确认 | — |
 | [0x41b137c0](0x41b137c0.c) | `FUN_41b137c0` | 功能未能确认；可见对 QChar::category 的调用。 | 待确认 | — |
-| [0x41b137e4](0x41b137e4.c) | `FUN_41b137e4` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b137ea） |
+| [0x41b137e4](0x41b137e4.c) | `FUN_41b137e4` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b137ea） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x41b137ec](0x41b137ec.c) | `FUN_41b137ec` | 功能未能确认；可见对 LayoutData、QTextEngine 的调用。 | 待确认 | — |
 | [0x41b13800](0x41b13800.c) | `FUN_41b13800` | 功能未能确认；可见调用方 QFontDatabase::font。 | 待确认 | — |
 | [0x41b138a0](0x41b138a0.c) | `FUN_41b138a0` | 功能未能确认；可见对 QMutex 的调用。 | 待确认 | — |
@@ -5822,7 +5822,7 @@
 | [0x41b14026](0x41b14026.c) | `FUN_41b14026` | 功能未能确认；可见对 QString::compare、\_\_aeabi\_uidiv 的调用。 | 待确认 | — |
 | [0x41b141d6](0x41b141d6.c) | `FUN_41b141d6` | 功能未能确认；可见调整已分配内存的大小的操作。 | 待确认 | — |
 | [0x41b14298](0x41b14298.c) | `FUN_41b14298` | 功能未能确认；可见对 QString::compare、QtPrivate::QStringList\_contains 的调用。 | 待确认 | — |
-| [0x41b142bc](0x41b142bc.c) | `FUN_41b142bc` | 功能未能确认；通过 \*piVar1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b142e0） |
+| [0x41b142bc](0x41b142bc.c) | `FUN_41b142bc` | 功能未能确认；通过 \*piVar1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b142e0） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41b142ec](0x41b142ec.c) | `qt_script_for_writing_system` | 返回表达式 (&amp;DAT\_41bcc660)\[param\_1\] 的值。 | 已注释 | — |
 | [0x41b142fc](0x41b142fc.c) | `thunk_FUN_41b13978` | 功能未能确认；可见对 DataMemoryBarrier、QMutex::QMutex 的调用。 | 待确认 | — |
 | [0x41b14300](0x41b14300.c) | `QFontDatabase::standardSizes` | 功能未能确认；通过 \*piVar1 + 0x40 处的函数指针间接调用。 | 待确认 | — |
@@ -5970,7 +5970,7 @@
 | [0x41b194d6](0x41b194d6.c) | `QTextEngine::validate` | 功能未能确认；可见对 LayoutData::LayoutData、QTextBlock::text 的调用。 | 待确认 | — |
 | [0x41b19564](0x41b19564.c) | `QTextEngine::LayoutData::~LayoutData` | 析构 LayoutData 对象。 | 已注释 | — |
 | [0x41b1958c](0x41b1958c.c) | `QTextEngine::clearDecorations` | QTextEngine：清除 Decorations。 | 已注释 | — |
-| [0x41b195cc](0x41b195cc.c) | `FUN_41b195cc` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b195e4） |
+| [0x41b195cc](0x41b195cc.c) | `FUN_41b195cc` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b195e4） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41b195e8](0x41b195e8.c) | `QTextEngine::resetFontEngineCache` | QTextEngine：重置 FontEngineCache。 | 已注释 | — |
 | [0x41b1960a](0x41b1960a.c) | `QTextEngine::~QTextEngine` | 析构 QTextEngine 对象。 | 已注释 | — |
 | [0x41b1967e](0x41b1967e.c) | `QTextEngine::indexAdditionalFormats` | 功能未能确认；可见对 QFont::QFont、QListData::detach 的调用。 | 待确认 | — |
@@ -6176,7 +6176,7 @@
 | [0x41b227b8](0x41b227b8.c) | `FUN_41b227b8` | 功能未能确认；可见调用方 QTextLine::draw。 | 待确认 | — |
 | [0x41b227d0](0x41b227d0.c) | `FUN_41b227d0` | 功能未能确认；可见调用方 QTextLine::layout\_helper。 | 待确认 | — |
 | [0x41b22822](0x41b22822.c) | `FUN_41b22822` | 功能未能确认；可见调用方 QTextLine::cursorToX。 | 待确认 | — |
-| [0x41b2283e](0x41b2283e.c) | `FUN_41b2283e` | 功能未能确认；通过 \*param\_1 + 0xcc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b22858） |
+| [0x41b2283e](0x41b2283e.c) | `FUN_41b2283e` | 功能未能确认；通过 \*param\_1 + 0xcc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b22858） .text Thumb，入口 ldr.w r3, \[r0, #0x88\]。核对间接跳转目标及返回寄存器 |
 | [0x41b2285c](0x41b2285c.c) | `FUN_41b2285c` | 功能未能确认；可见调用方 QTextLine::xToCursor。 | 待确认 | — |
 | [0x41b22866](0x41b22866.c) | `FUN_41b22866` | 功能未能确认；可见调用方 QTextLine::draw。 | 待确认 | — |
 | [0x41b2287c](0x41b2287c.c) | `FUN_41b2287c` | 功能未能确认；可见调用方 QTextLine::draw。 | 待确认 | — |
@@ -6491,18 +6491,18 @@
 | [0x41b28174](0x41b28174.c) | `QTextDocument::maximumBlockCount` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0xf4) 的值。 | 已注释 | — |
 | [0x41b2817c](0x41b2817c.c) | `QTextDocument::setMaximumBlockCount` | QTextDocument：设置 MaximumBlockCount。 | 已注释 | — |
 | [0x41b28196](0x41b28196.c) | `QTextDocument::defaultTextOption` | 功能未能确认；可见对 QTextOption::QTextOption 的调用。 | 待确认 | — |
-| [0x41b281a6](0x41b281a6.c) | `QTextDocument::setDefaultTextOption` | QTextDocument：设置 DefaultTextOption。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b281d0） |
+| [0x41b281a6](0x41b281a6.c) | `QTextDocument::setDefaultTextOption` | QTextDocument：设置 DefaultTextOption。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b281d0） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41b281d4](0x41b281d4.c) | `QTextDocument::baseUrl` | 功能未能确认；可见对 QUrl::QUrl 的调用。 | 待确认 | — |
 | [0x41b281e6](0x41b281e6.c) | `QTextDocument::setBaseUrl` | QTextDocument：设置 BaseUrl。 | 已注释 | — |
 | [0x41b2822a](0x41b2822a.c) | `QTextDocument::defaultCursorMoveStyle` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0xd0) 的值。 | 已注释 | — |
 | [0x41b28232](0x41b28232.c) | `QTextDocument::setDefaultCursorMoveStyle` | QTextDocument：设置 DefaultCursorMoveStyle。 | 已注释 | — |
 | [0x41b2823a](0x41b2823a.c) | `QTextDocument::markContentsDirty` | 功能未能确认；可见将 0xffffffff 写入 iVar2 偏移 0x6c 处的操作。 | 待确认 | — |
-| [0x41b28266](0x41b28266.c) | `QTextDocument::setUseDesignMetrics` | QTextDocument：设置 UseDesignMetrics。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b2829a） |
+| [0x41b28266](0x41b28266.c) | `QTextDocument::setUseDesignMetrics` | QTextDocument：设置 UseDesignMetrics。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b2829a） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x41b2829e](0x41b2829e.c) | `QTextDocument::useDesignMetrics` | 返回表达式 (\*(byte \*)(\*(int \*)(this + 4) + 0xbd) &amp; 0x1f) &gt;&gt; 4 的值。 | 已注释 | — |
 | [0x41b282aa](0x41b282aa.c) | `QTextDocument::textWidth` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0xfc) 的值。 | 已注释 | — |
 | [0x41b282b2](0x41b282b2.c) | `QTextDocument::documentMargin` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x110) 的值。 | 已注释 | — |
 | [0x41b282ba](0x41b282ba.c) | `QTextDocument::indentWidth` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x10c) 的值。 | 已注释 | — |
-| [0x41b282c2](0x41b282c2.c) | `QTextDocument::setIndentWidth` | QTextDocument：设置 IndentWidth。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b282f4） |
+| [0x41b282c2](0x41b282c2.c) | `QTextDocument::setIndentWidth` | QTextDocument：设置 IndentWidth。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b282f4） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x41b282f8](0x41b282f8.c) | `QTextDocument::blockCount` | 返回表达式 \*(undefined4 \*)(\*(int \*)(\*(int \*)(this + 4) + 0x9c) + 0xc) 的值。 | 已注释 | — |
 | [0x41b28302](0x41b28302.c) | `QTextDocument::lineCount` | 功能未能确认。 | 待确认 | — |
 | [0x41b28334](0x41b28334.c) | `QTextDocument::characterCount` | 将调用转交给 FUN\_41b2c6f0。 | 已注释 | — |
@@ -6514,7 +6514,7 @@
 | [0x41b28390](0x41b28390.c) | `QTextDocument::setDocumentLayout` | QTextDocument：设置 DocumentLayout。 | 已注释 | — |
 | [0x41b28396](0x41b28396.c) | `QTextDocument::documentLayout` | 功能未能确认；可见对 QTextDocumentLayout::QTextDocumentLayout 的调用。 | 待确认 | — |
 | [0x41b283be](0x41b283be.c) | `QTextDocument::idealWidth` | 功能未能确认；可见对 documentLayout、QMetaObject::cast 的调用。 | 待确认 | — |
-| [0x41b283f8](0x41b283f8.c) | `QTextDocument::size` | 功能未能确认；可见对 documentLayout 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b28408） |
+| [0x41b283f8](0x41b283f8.c) | `QTextDocument::size` | 功能未能确认；可见对 documentLayout 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b28408） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41b2840a](0x41b2840a.c) | `QTextDocument::setMetaInformation` | QTextDocument：设置 MetaInformation。 | 已注释 | — |
 | [0x41b28426](0x41b28426.c) | `QTextDocument::toPlainText` | 功能未能确认；函数体调用了 FUN\_41b2dd60、FUN\_41b172fc。 | 待确认 | — |
 | [0x41b2847a](0x41b2847a.c) | `QTextDocument::setPlainText` | QTextDocument：设置 PlainText。 | 已注释 | — |
@@ -6524,11 +6524,11 @@
 | [0x41b28540](0x41b28540.c) | `QTextDocument::setDocumentMargin` | QTextDocument：设置 DocumentMargin。 | 已注释 | — |
 | [0x41b285aa](0x41b285aa.c) | `QTextDocument::object` | 将调用转交给 FUN\_41b2e57c。 | 已注释 | — |
 | [0x41b285b0](0x41b285b0.c) | `QTextDocument::objectForFormat` | 将调用转交给 FUN\_41b2f046。 | 已注释 | — |
-| [0x41b285b6](0x41b285b6.c) | `QTextDocument::setPageSize` | QTextDocument：设置 PageSize。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b285e2） |
+| [0x41b285b6](0x41b285b6.c) | `QTextDocument::setPageSize` | QTextDocument：设置 PageSize。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b285e2） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x41b285e6](0x41b285e6.c) | `QTextDocument::setTextWidth` | QTextDocument：设置 TextWidth。 | 已注释 | — |
 | [0x41b28600](0x41b28600.c) | `QTextDocument::pageSize` | 返回表达式 \*(undefined8 \*)(\*(int \*)(this + 4) + 0xfc) 的值。 | 已注释 | — |
-| [0x41b2861a](0x41b2861a.c) | `QTextDocument::pageCount` | 功能未能确认；可见对 documentLayout 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b28628） |
-| [0x41b2862a](0x41b2862a.c) | `QTextDocument::setDefaultFont` | QTextDocument：设置 DefaultFont。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b28654） |
+| [0x41b2861a](0x41b2861a.c) | `QTextDocument::pageCount` | 功能未能确认；可见对 documentLayout 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b28628） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41b2862a](0x41b2862a.c) | `QTextDocument::setDefaultFont` | QTextDocument：设置 DefaultFont。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b28654） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41b28658](0x41b28658.c) | `QTextDocument::defaultFont` | 功能未能确认；可见对 QFont::QFont 的调用。 | 待确认 | — |
 | [0x41b28668](0x41b28668.c) | `QTextDocument::adjustSize` | 功能未能确认；可见对 defaultFont、QFontMetrics::QFontMetrics 的调用。 | 待确认 | — |
 | [0x41b2876c](0x41b2876c.c) | `FUN_41b2876c` | 功能未能确认；可见对 QTextCharFormat::QTextCharFormat、QTextDocument::defaultFont 的调用。 | 待确认 | — |
@@ -7169,7 +7169,7 @@
 | [0x41b43092](0x41b43092.c) | `QTextImageHandler::drawObject` | QTextImageHandler：绘制 Object。 | 已注释 | — |
 | [0x41b43138](0x41b43138.c) | `QTextImageHandler::drawObject` | QTextImageHandler：绘制 Object。 | 已注释 | — |
 | [0x41b43140](0x41b43140.c) | `FUN_41b43140` | 功能未能确认；可见对 VectorSignedToFloat 的调用。 | 待确认 | — |
-| [0x41b43178](0x41b43178.c) | `FUN_41b43178` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b4317e） |
+| [0x41b43178](0x41b43178.c) | `FUN_41b43178` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b4317e） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x41b43180](0x41b43180.c) | `FUN_41b43180` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
 | [0x41b4319e](0x41b4319e.c) | `FUN_41b4319e` | 将 \*param\_1 + param\_2 \* 4 写入 \*param\_1。 | 已注释 | — |
 | [0x41b431a8](0x41b431a8.c) | `QTextTable::QTextTable` | 构造 QTextTable 对象。 | 已注释 | — |
@@ -7566,7 +7566,7 @@
 | [0x41b4fa88](0x41b4fa88.c) | `QRawFont::xHeight` | 功能未能确认；可见对 VectorSignedFixedToFloat 的调用。 | 待确认 | — |
 | [0x41b4faac](0x41b4faac.c) | `QRawFont::leading` | 功能未能确认；可见对 VectorSignedFixedToFloat 的调用。 | 待确认 | — |
 | [0x41b4fad0](0x41b4fad0.c) | `QRawFont::averageCharWidth` | 功能未能确认；可见对 VectorSignedFixedToFloat 的调用。 | 待确认 | — |
-| [0x41b4faf4](0x41b4faf4.c) | `QRawFont::maxCharWidth` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b4fb00） |
+| [0x41b4faf4](0x41b4faf4.c) | `QRawFont::maxCharWidth` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b4fb00） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x41b4fb0c](0x41b4fb0c.c) | `QRawFont::pixelSize` | 功能未能确认。 | 待确认 | — |
 | [0x41b4fb24](0x41b4fb24.c) | `QRawFont::unitsPerEm` | 功能未能确认；可见对 VectorSignedFixedToFloat 的调用。 | 待确认 | — |
 | [0x41b4fb48](0x41b4fb48.c) | `QRawFont::lineThickness` | 功能未能确认；可见对 VectorSignedFixedToFloat 的调用。 | 待确认 | — |
@@ -7591,7 +7591,7 @@
 | [0x41b4fe9a](0x41b4fe9a.c) | `QRawFont::~QRawFont` | 析构 QRawFont 对象。 | 已注释 | — |
 | [0x41b4febe](0x41b4febe.c) | `QRawFont::loadFromData` | QRawFont：加载 FromData。 | 已注释 | — |
 | [0x41b4fef8](0x41b4fef8.c) | `QRawFont::QRawFont` | 构造 QRawFont 对象。 | 已注释 | — |
-| [0x41b4ff36](0x41b4ff36.c) | `QRawFont::setPixelSize` | QRawFont：设置 PixelSize。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b4ffdc） |
+| [0x41b4ff36](0x41b4ff36.c) | `QRawFont::setPixelSize` | QRawFont：设置 PixelSize。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b4ffdc） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x41b4ffe8](0x41b4ffe8.c) | `QRawFont::glyphIndexesForString` | 功能未能确认；可见对 QArrayData::allocate 的调用。 | 待确认 | — |
 | [0x41b5007c](0x41b5007c.c) | `QRawFont::supportedWritingSystems` | 功能未能确认；可见对 fontTable、QByteArray::reallocData 的调用。 | 待确认 | — |
 | [0x41b50168](0x41b50168.c) | `QRawFont::loadFromFile` | QRawFont：加载 FromFile。 | 已注释 | — |
@@ -7703,7 +7703,7 @@
 | [0x41b53aa4](0x41b53aa4.c) | `QFontEngineQPA::alphaMapForGlyph` | 功能未能确认；可见对 findGlyph、QImage::QImage 的调用。 | 待确认 | — |
 | [0x41b53b08](0x41b53b08.c) | `QFontEngineQPA::verifyHeader` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x41b53b9c](0x41b53b9c.c) | `QFontEngineQPA::isValid` | QFontEngineQPA：判断是否为 Valid。 | 已注释 | — |
-| [0x41b53bc8](0x41b53bc8.c) | `FUN_41b53bc8` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b53c5e） |
+| [0x41b53bc8](0x41b53bc8.c) | `FUN_41b53bc8` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b53c5e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41b53c60](0x41b53c60.c) | `FUN_41b53c60` | 功能未能确认；可见对 QIODevice::write 的调用。 | 待确认 | — |
 | [0x41b53ff8](0x41b53ff8.c) | `QFontEngineMultiQPA::ensureFallbackFamiliesQueried` | 功能未能确认；通过 \*in\_r0 + 200 处的函数指针间接调用。 | 待确认 | — |
 | [0x41b54058](0x41b54058.c) | `QFontEngineQPA::extractHeaderField` | 功能未能确认；可见对 QString::fromUtf8\_helper、QVariant::QVariant 的调用。 | 待确认 | — |
@@ -7771,15 +7771,15 @@
 | [0x41b55638](0x41b55638.c) | `FUN_41b55638` | 功能未能确认；可见对 memcpy、QArrayData::deallocate 的调用。 | 待确认 | — |
 | [0x41b556ec](0x41b556ec.c) | `QRawFontPrivate::platformCleanUp` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x41b556ee](0x41b556ee.c) | `QRawFontPrivate::platformLoadFromData` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
-| [0x41b55744](0x41b55744.c) | `QBackingStore::paintDevice` | QBackingStore：绘制 Device。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b5574c） |
+| [0x41b55744](0x41b55744.c) | `QBackingStore::paintDevice` | QBackingStore：绘制 Device。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b5574c） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x41b5574e](0x41b5574e.c) | `QBackingStore::QBackingStore` | 构造 QBackingStore 对象。 | 已注释 | — |
 | [0x41b55790](0x41b55790.c) | `QBackingStore::~QBackingStore` | 析构 QBackingStore 对象。 | 已注释 | — |
 | [0x41b557b6](0x41b557b6.c) | `QBackingStore::window` | 返回表达式 \*\*(undefined4 \*\*)this 的值。 | 已注释 | — |
-| [0x41b557bc](0x41b557bc.c) | `QBackingStore::beginPaint` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b557c4） |
-| [0x41b557c6](0x41b557c6.c) | `QBackingStore::endPaint` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b557ce） |
-| [0x41b557d0](0x41b557d0.c) | `QBackingStore::resize` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b557f4） |
+| [0x41b557bc](0x41b557bc.c) | `QBackingStore::beginPaint` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b557c4） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x41b557c6](0x41b557c6.c) | `QBackingStore::endPaint` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b557ce） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x41b557d0](0x41b557d0.c) | `QBackingStore::resize` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b557f4） .text Thumb，入口 ldr r2, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x41b557f6](0x41b557f6.c) | `QBackingStore::size` | 功能未能确认。 | 待确认 | — |
-| [0x41b55806](0x41b55806.c) | `QBackingStore::scroll` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b55816） |
+| [0x41b55806](0x41b55806.c) | `QBackingStore::scroll` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b55816） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x41b55818](0x41b55818.c) | `QBackingStore::setStaticContents` | QBackingStore：设置 StaticContents。 | 已注释 | — |
 | [0x41b55820](0x41b55820.c) | `QBackingStore::staticContents` | 功能未能确认；可见对 QRegion::QRegion 的调用。 | 待确认 | — |
 | [0x41b55830](0x41b55830.c) | `QBackingStore::hasStaticContents` | QBackingStore：检查是否具有 StaticContents。 | 已注释 | — |
@@ -8076,7 +8076,7 @@
 | [0x41b651f8](0x41b651f8.c) | `FUN_41b651f8` | 功能未能确认；可见对 QTransform::map 的调用。 | 待确认 | — |
 | [0x41b6525a](0x41b6525a.c) | `FUN_41b6525a` | 功能未能确认；可见对 QTransform::map、QPen::dashOffset 的调用。 | 待确认 | — |
 | [0x41b65344](0x41b65344.c) | `FUN_41b65344` | 功能未能确认；可见将 0xffffffff 写入 param\_5 偏移 0x868 处的操作。 | 待确认 | — |
-| [0x41b65510](0x41b65510.c) | `FUN_41b65510` | 功能未能确认；通过 param\_1 + 0x34 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b6568a） |
+| [0x41b65510](0x41b65510.c) | `FUN_41b65510` | 功能未能确认；通过 param\_1 + 0x34 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b6568a） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41b6568c](0x41b6568c.c) | `FUN_41b6568c` | 功能未能确认；函数体调用了 FUN\_41b65510。 | 待确认 | — |
 | [0x41b656c0](0x41b656c0.c) | `FUN_41b656c0` | 功能未能确认；可见对 QTransform::map、QPen::dashOffset 的调用。 | 待确认 | — |
 | [0x41b65adc](0x41b65adc.c) | `FUN_41b65adc` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
@@ -8176,7 +8176,7 @@
 | [0x41b6f3fe](0x41b6f3fe.c) | `FUN_41b6f3fe` | 功能未能确认；可见对 VectorSignedToFloat、\_\_aeabi\_idivmod 的调用。 | 待确认 | — |
 | [0x41b6f7a4](0x41b6f7a4.c) | `FUN_41b6f7a4` | 功能未能确认；可见对 VectorFloatToSignedFixed 的调用。 | 待确认 | — |
 | [0x41b6fd0c](0x41b6fd0c.c) | `FUN_41b6fd0c` | 功能未能确认；可见对 VectorSignedToFloat、VectorFloatToSignedFixed 的调用。 | 待确认 | — |
-| [0x41b7028c](0x41b7028c.c) | `FUN_41b7028c` | 功能未能确认；可见对 VectorSignedToFloat、VectorFloatToSignedFixed 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b7049a） |
+| [0x41b7028c](0x41b7028c.c) | `FUN_41b7028c` | 功能未能确认；可见对 VectorSignedToFloat、VectorFloatToSignedFixed 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b7049a） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41b704a6](0x41b704a6.c) | `FUN_41b704a6` | 功能未能确认；函数体调用了 FUN\_41b670ec。 | 待确认 | — |
 | [0x41b704c8](0x41b704c8.c) | `FUN_41b704c8` | 功能未能确认；函数体调用了 FUN\_41b670dc。 | 待确认 | — |
 | [0x41b70544](0x41b70544.c) | `FUN_41b70544` | 功能未能确认。 | 待确认 | — |
@@ -8190,13 +8190,13 @@
 | [0x41b70a46](0x41b70a46.c) | `FUN_41b70a46` | 功能未能确认；可见对 software\_udf、QPen::style 的调用。 | 待确认 | — |
 | [0x41b70b98](0x41b70b98.c) | `FUN_41b70b98` | 功能未能确认；可见对 QPaintEngineEx::QPaintEngineEx 的调用。 | 待确认 | — |
 | [0x41b70bb8](0x41b70bb8.c) | `FUN_41b70bb8` | 功能未能确认；可见对 QVectorPath 的调用。 | 待确认 | — |
-| [0x41b70c24](0x41b70c24.c) | `FUN_41b70c24` | 功能未能确认；可见对 software\_udf、QPixmap::isQBitmap 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b70c5e） |
-| [0x41b70c66](0x41b70c66.c) | `FUN_41b70c66` | 功能未能确认；可见对 software\_udf、QPixmap::isQBitmap 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b70ca0） |
+| [0x41b70c24](0x41b70c24.c) | `FUN_41b70c24` | 功能未能确认；可见对 software\_udf、QPixmap::isQBitmap 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b70c5e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41b70c66](0x41b70c66.c) | `FUN_41b70c66` | 功能未能确认；可见对 software\_udf、QPixmap::isQBitmap 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b70ca0） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41b70ca8](0x41b70ca8.c) | `FUN_41b70ca8` | 功能未能确认；可见对 software\_udf、VectorSignedToFloat 的调用。 | 待确认 | — |
 | [0x41b70edc](0x41b70edc.c) | `FUN_41b70edc` | 功能未能确认；可见对 QPaintEngine 的调用。 | 待确认 | — |
 | [0x41b70efc](0x41b70efc.c) | `FUN_41b70efc` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x41b70f0e](0x41b70f0e.c) | `FUN_41b70f0e` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b70f14） |
-| [0x41b70f16](0x41b70f16.c) | `FUN_41b70f16` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b70f1c） |
+| [0x41b70f0e](0x41b70f0e.c) | `FUN_41b70f0e` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b70f14） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x41b70f16](0x41b70f16.c) | `FUN_41b70f16` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b70f1c） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x41b70f20](0x41b70f20.c) | `FUN_41b70f20` | 功能未能确认；可见对 VectorSignedToFloat、powf 的调用。 | 待确认 | — |
 | [0x41b70f84](0x41b70f84.c) | `FUN_41b70f84` | 功能未能确认；可见对 VectorSignedToFloat、powf 的调用。 | 待确认 | — |
 | [0x41b71024](0x41b71024.c) | `FUN_41b71024` | 功能未能确认；可见将 0 写入 param\_1 偏移 0xc14 处的操作。 | 待确认 | — |
@@ -8299,16 +8299,16 @@
 | [0x41b7611a](0x41b7611a.c) | `QPagedPaintDevice::pageSize` | 功能未能确认；可见对 QPageLayout::pageSize、QPageSize::id 的调用。 | 待确认 | — |
 | [0x41b7613c](0x41b7613c.c) | `QPagedPaintDevice::pageSizeMM` | 功能未能确认；可见对 QPageLayout::pageSize、QPageSize::size 的调用。 | 待确认 | — |
 | [0x41b7616e](0x41b7616e.c) | `QPagedPaintDevice::margins` | 将调用转交给 QPageLayout::margins。 | 已注释 | — |
-| [0x41b7618e](0x41b7618e.c) | `QPagedPaintDevice::setPageLayout` | QPagedPaintDevice：设置 PageLayout。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b76194） |
-| [0x41b76196](0x41b76196.c) | `QPagedPaintDevice::setPageSize` | QPagedPaintDevice：设置 PageSize。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b7619c） |
-| [0x41b7619e](0x41b7619e.c) | `QPagedPaintDevice::setPageOrientation` | QPagedPaintDevice：设置 PageOrientation。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b761a4） |
-| [0x41b761a6](0x41b761a6.c) | `QPagedPaintDevice::setPageMargins` | QPagedPaintDevice：设置 PageMargins。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b761ac） |
-| [0x41b761ae](0x41b761ae.c) | `QPagedPaintDevice::setPageMargins` | QPagedPaintDevice：设置 PageMargins。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b761b4） |
+| [0x41b7618e](0x41b7618e.c) | `QPagedPaintDevice::setPageLayout` | QPagedPaintDevice：设置 PageLayout。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b76194） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x41b76196](0x41b76196.c) | `QPagedPaintDevice::setPageSize` | QPagedPaintDevice：设置 PageSize。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b7619c） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x41b7619e](0x41b7619e.c) | `QPagedPaintDevice::setPageOrientation` | QPagedPaintDevice：设置 PageOrientation。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b761a4） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x41b761a6](0x41b761a6.c) | `QPagedPaintDevice::setPageMargins` | QPagedPaintDevice：设置 PageMargins。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b761ac） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x41b761ae](0x41b761ae.c) | `QPagedPaintDevice::setPageMargins` | QPagedPaintDevice：设置 PageMargins。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b761b4） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x41b761b6](0x41b761b6.c) | `QPagedPaintDevice::pageLayout` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x41b761c6](0x41b761c6.c) | `QPagedPaintDevice::devicePageLayout` | 功能未能确认；可见对 QPageLayout::QPageLayout 的调用。 | 待确认 | — |
 | [0x41b761d6](0x41b761d6.c) | `QPagedPaintDevice::devicePageLayout` | 返回表达式 \*(int \*)(this + 0xc) + 4 的值。 | 已注释 | — |
 | [0x41b761dc](0x41b761dc.c) | `FUN_41b761dc` | 功能未能确认。 | 待确认 | — |
-| [0x41b76242](0x41b76242.c) | `FUN_41b76242` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b7625e） |
+| [0x41b76242](0x41b76242.c) | `FUN_41b76242` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b7625e） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41b762cc](0x41b762cc.c) | `FUN_41b762cc` | 功能未能确认；可见对 QPageLayout 的调用。 | 待确认 | — |
 | [0x41b762f0](0x41b762f0.c) | `FUN_41b762f0` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x41b76302](0x41b76302.c) | `FUN_41b76302` | 功能未能确认；可见对 QPageLayout::setUnits、QPageLayout::setMargins 的调用。 | 待确认 | — |
@@ -8433,7 +8433,7 @@
 | [0x41b79b70](0x41b79b70.c) | `QPaintDevice::QPaintDevice` | 构造 QPaintDevice 对象。 | 已注释 | — |
 | [0x41b79b8c](0x41b79b8c.c) | `QPaintDevice::~QPaintDevice` | 析构 QPaintDevice 对象。 | 已注释 | — |
 | [0x41b79be4](0x41b79be4.c) | `QPaintDevice::~QPaintDevice` | 析构 QPaintDevice 对象。 | 已注释 | — |
-| [0x41b79bf6](0x41b79bf6.c) | `qt_paint_device_metric` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b79bfa） |
+| [0x41b79bf6](0x41b79bf6.c) | `qt_paint_device_metric` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b79bfa） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x41b79bfc](0x41b79bfc.c) | `FUN_41b79bfc` | 功能未能确认；可见调用方 QPaintEngine::drawImage。 | 待确认 | — |
 | [0x41b79c54](0x41b79c54.c) | `QPaintEngine::drawPoints` | QPaintEngine：绘制 Points。 | 已注释 | — |
 | [0x41b79cb4](0x41b79cb4.c) | `QPaintEngine::drawEllipse` | QPaintEngine：绘制 Ellipse。 | 已注释 | — |
@@ -8451,7 +8451,7 @@
 | [0x41b7a100](0x41b7a100.c) | `QTextItem::renderFlags` | 读取并返回 this 偏移 0xc 处的字段。 | 已注释 | — |
 | [0x41b7a104](0x41b7a104.c) | `QTextItem::text` | 功能未能确认；可见对 QString::QString 的调用。 | 待确认 | — |
 | [0x41b7a114](0x41b7a114.c) | `QTextItem::font` | 功能未能确认；可见对 QGuiApplication::font、QFont::QFont 的调用。 | 待确认 | — |
-| [0x41b7a12a](0x41b7a12a.c) | `QPaintEngine::syncState` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b7a148） |
+| [0x41b7a12a](0x41b7a12a.c) | `QPaintEngine::syncState` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b7a148） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x41b7a14c](0x41b7a14c.c) | `FUN_41b7a14c` | 功能未能确认；可见对 QPainter::QPainter、QPainter::drawPixmap 的调用。 | 待确认 | — |
 | [0x41b7a234](0x41b7a234.c) | `FUN_41b7a234` | 功能未能确认；可见对 NAN、QPixmap::height 的调用。 | 待确认 | — |
 | [0x41b7a32a](0x41b7a32a.c) | `QPaintEngine::QPaintEngine` | 构造 QPaintEngine 对象。 | 已注释 | — |
@@ -8463,7 +8463,7 @@
 | [0x41b7a526](0x41b7a526.c) | `QPaintEngine::drawTextItem` | QPaintEngine：绘制 TextItem。 | 已注释 | — |
 | [0x41b7a604](0x41b7a604.c) | `QPaintEngine::setPaintDevice` | QPaintEngine：设置 PaintDevice。 | 已注释 | — |
 | [0x41b7a60a](0x41b7a60a.c) | `QPaintEngine::paintDevice` | QPaintEngine：绘制 Device。 | 已注释 | — |
-| [0x41b7a610](0x41b7a610.c) | `QPaintEngine::setSystemClip` | QPaintEngine：设置 SystemClip。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b7a634） |
+| [0x41b7a610](0x41b7a610.c) | `QPaintEngine::setSystemClip` | QPaintEngine：设置 SystemClip。 | 已注释 | unresolved 跳转目标未完全恢复（0x41b7a634） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41b7a638](0x41b7a638.c) | `QPaintEngine::systemClip` | 功能未能确认；可见对 QRegion::QRegion 的调用。 | 待确认 | — |
 | [0x41b7a648](0x41b7a648.c) | `QPaintEngine::setSystemRect` | QPaintEngine：设置 SystemRect。 | 已注释 | — |
 | [0x41b7a698](0x41b7a698.c) | `QPaintEngine::systemRect` | 功能未能确认。 | 待确认 | — |
@@ -8507,7 +8507,7 @@
 | [0x41b7bb26](0x41b7bb26.c) | `QPaintEngineEx::drawPolygon` | QPaintEngineEx：绘制 Polygon。 | 已注释 | — |
 | [0x41b7bbc4](0x41b7bbc4.c) | `qtVectorPathForPath` | 功能未能确认；可见对 operator\_new 的调用。 | 待确认 | — |
 | [0x41b7bcac](0x41b7bcac.c) | `QPaintEngineEx::clip` | 功能未能确认；可见对 QPainterPath::isEmpty、qtVectorPathForPath 的调用。 | 待确认 | — |
-| [0x41b7bcf4](0x41b7bcf4.c) | `QPaintEngineEx::drawPath` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b7bd16） |
+| [0x41b7bcf4](0x41b7bcf4.c) | `QPaintEngineEx::drawPath` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b7bd16） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41b7bd1a](0x41b7bd1a.c) | `QPaintEngineEx::drawStaticTextItem` | QPaintEngineEx：绘制 StaticTextItem。 | 已注释 | — |
 | [0x41b7bdd8](0x41b7bdd8.c) | `QPaintEngineEx::clip` | 功能未能确认；可见对 QRegion::rectCount、QRegion::boundingRect 的调用。 | 待确认 | — |
 | [0x41b7bfa0](0x41b7bfa0.c) | `QPaintEngineExPrivate::replayClipOperations` | 功能未能确认；可见对 QPaintEngine::painter、QVectorPath 的调用。 | 待确认 | — |
@@ -8598,13 +8598,13 @@
 | [0x41b7e21c](0x41b7e21c.c) | `FUN_41b7e21c` | 功能未能确认；可见对 VectorFloatToSignedFixed 的调用。 | 待确认 | — |
 | [0x41b7e324](0x41b7e324.c) | `QRasterPaintEngine::coordinateOffset` | 功能未能确认；可见将 0 写入 this 偏移 4 处的操作。 | 待确认 | — |
 | [0x41b7e32c](0x41b7e32c.c) | `FUN_41b7e32c` | 功能未能确认。 | 待确认 | — |
-| [0x41b7e3ca](0x41b7e3ca.c) | `FUN_41b7e3ca` | 功能未能确认；通过 param\_3 + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b7e3ea） |
+| [0x41b7e3ca](0x41b7e3ca.c) | `FUN_41b7e3ca` | 功能未能确认；通过 param\_3 + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b7e3ea） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41b7e3ee](0x41b7e3ee.c) | `FUN_41b7e3ee` | 功能未能确认；检查条件 param\_3 != 0。 | 待确认 | — |
 | [0x41b7e53c](0x41b7e53c.c) | `FUN_41b7e53c` | 功能未能确认；函数体调用了 FUN\_41b75424。 | 待确认 | — |
 | [0x41b7e566](0x41b7e566.c) | `QRasterPaintEngine::setState` | QRasterPaintEngine：设置 状态。 | 已注释 | — |
 | [0x41b7e57c](0x41b7e57c.c) | `QRasterPaintEngine::requiresPretransformedGlyphPositions` | 功能未能确认；可见对 QTransform::type 的调用。 | 待确认 | — |
 | [0x41b7e59e](0x41b7e59e.c) | `QRasterPaintEngine::shouldDrawCachedGlyphs` | 功能未能确认；可见对 QTransform::type 的调用。 | 待确认 | — |
-| [0x41b7e5dc](0x41b7e5dc.c) | `FUN_41b7e5dc` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b7e5e2） |
+| [0x41b7e5dc](0x41b7e5dc.c) | `FUN_41b7e5dc` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b7e5e2） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
 | [0x41b7e5e4](0x41b7e5e4.c) | `FUN_41b7e5e4` | 功能未能确认；可见对 DataMemoryBarrier、QMutex::QMutex 的调用。 | 待确认 | — |
 | [0x41b7e660](0x41b7e660.c) | `QRasterPaintEngine::~QRasterPaintEngine` | 析构 QRasterPaintEngine 对象。 | 已注释 | — |
 | [0x41b7e6a4](0x41b7e6a4.c) | `QRasterPaintEngine::~QRasterPaintEngine` | 析构 QRasterPaintEngine 对象。 | 已注释 | — |
@@ -8623,7 +8623,7 @@
 | [0x41b7eba8](0x41b7eba8.c) | `QRasterPaintEngine::updateOutlineMapper` | QRasterPaintEngine：更新 OutlineMapper。 | 已注释 | — |
 | [0x41b7ec26](0x41b7ec26.c) | `QRasterPaintEngine::updateMatrix` | QRasterPaintEngine：更新 Matrix。 | 已注释 | — |
 | [0x41b7ed04](0x41b7ed04.c) | `QRasterPaintEngine::updateRasterState` | QRasterPaintEngine：更新 RasterState。 | 已注释 | — |
-| [0x41b7ed6c](0x41b7ed6c.c) | `FUN_41b7ed6c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b7ee86） |
+| [0x41b7ed6c](0x41b7ed6c.c) | `FUN_41b7ed6c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b7ee86） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41b7ee8e](0x41b7ee8e.c) | `QRasterPaintEngine::toNormalizedFillRect` | 功能未能确认；函数体调用了 FUN\_41b7defe、FUN\_41ad8038。 | 待确认 | — |
 | [0x41b7ef28](0x41b7ef28.c) | `FUN_41b7ef28` | 功能未能确认；可见对 QTransform::map 的调用。 | 待确认 | — |
 | [0x41b7ef82](0x41b7ef82.c) | `QRasterPaintEngine::rasterBuffer` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 0x10) + 0x120) 的值。 | 已注释 | — |
@@ -8717,7 +8717,7 @@
 | [0x41b851c2](0x41b851c2.c) | `FUN_41b851c2` | 功能未能确认；可见对 QRectF::normalized、QRectF::toAlignedRect 的调用。 | 待确认 | — |
 | [0x41b851f8](0x41b851f8.c) | `QVectorPath::isRect<float>` | QVectorPath：判断是否为 Rect。 | 已注释 | — |
 | [0x41b85294](0x41b85294.c) | `FUN_41b85294` | 功能未能确认；可见调用方 QRasterPaintEngine::init。 | 待确认 | — |
-| [0x41b852ce](0x41b852ce.c) | `FUN_41b852ce` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b852d4） |
+| [0x41b852ce](0x41b852ce.c) | `FUN_41b852ce` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b852d4） .text Thumb，入口 cbz r0, #0x41b852d6。核对间接跳转目标及返回寄存器 |
 | [0x41b852d8](0x41b852d8.c) | `FUN_41b852d8` | 功能未能确认；可见调用方 QRasterPaintEngine::init。 | 待确认 | — |
 | [0x41b852ee](0x41b852ee.c) | `FUN_41b852ee` | 功能未能确认；可见调用方 QRasterPaintEngine::init。 | 待确认 | — |
 | [0x41b85304](0x41b85304.c) | `FUN_41b85304` | 功能未能确认；可见对 QArrayData::allocate、memcpy 的调用。 | 待确认 | — |
@@ -9266,7 +9266,7 @@
 | [0x41b9a6e0](0x41b9a6e0.c) | `FUN_41b9a6e0` | 功能未能确认；检查条件 param\_6 &lt; 1。 | 待确认 | — |
 | [0x41b9a79e](0x41b9a79e.c) | `FUN_41b9a79e` | 功能未能确认。 | 待确认 | — |
 | [0x41b9a7e8](0x41b9a7e8.c) | `FUN_41b9a7e8` | 功能未能确认；可见对 floorf 的调用。 | 待确认 | — |
-| [0x41b9a834](0x41b9a834.c) | `FUN_41b9a834` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b9a83a） |
+| [0x41b9a834](0x41b9a834.c) | `FUN_41b9a834` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41b9a83a） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
 | [0x41b9a83c](0x41b9a83c.c) | `FUN_41b9a83c` | 功能未能确认。 | 待确认 | — |
 | [0x41b9a852](0x41b9a852.c) | `FUN_41b9a852` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
 | [0x41b9a8a2](0x41b9a8a2.c) | `FUN_41b9a8a2` | 功能未能确认；检查条件 param\_2\[2\] != 0。 | 待确认 | — |
@@ -9436,14 +9436,14 @@
 | [0x41ba1c94](0x41ba1c94.c) | `QStroker::processCurrentSubpath` | 功能未能确认；可见对 joinPoints 的调用。 | 待确认 | — |
 | [0x41ba1cee](0x41ba1cee.c) | `QDashStroker::patternForStyle` | 功能未能确认；根据 param\_2 分派处理分支。 | 待确认 | — |
 | [0x41ba1d80](0x41ba1d80.c) | `QDashStroker::begin` | 功能未能确认；可见将 param\_1 写入 this 偏移 0x28 处的操作。 | 待确认 | — |
-| [0x41ba1d9c](0x41ba1d9c.c) | `QDashStroker::end` | 功能未能确认；可见对 QStrokerOps::end 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ba1db0） |
+| [0x41ba1d9c](0x41ba1d9c.c) | `QDashStroker::end` | 功能未能确认；可见对 QStrokerOps::end 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ba1db0） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41ba1db4](0x41ba1db4.c) | `FUN_41ba1db4` | 功能未能确认；函数体调用了 FUN\_41ba0618。 | 待确认 | — |
 | [0x41ba1dd8](0x41ba1dd8.c) | `FUN_41ba1dd8` | 功能未能确认。 | 待确认 | — |
 | [0x41ba1e1a](0x41ba1e1a.c) | `QTransform::isIdentity` | QTransform：判断是否为 Identity。 | 已注释 | — |
 | [0x41ba1e3a](0x41ba1e3a.c) | `FUN_41ba1e3a` | 功能未能确认；函数体调用了 FUN\_41ba0618。 | 待确认 | — |
-| [0x41ba1e5e](0x41ba1e5e.c) | `FUN_41ba1e5e` | 功能未能确认；可见将 param\_1 写入 param\_3 偏移 0x48 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ba1e72） |
-| [0x41ba1e74](0x41ba1e74.c) | `FUN_41ba1e74` | 功能未能确认；可见将 param\_1 写入 param\_3 偏移 0x48 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ba1e88） |
-| [0x41ba1e8a](0x41ba1e8a.c) | `FUN_41ba1e8a` | 功能未能确认；可见将 param\_1 写入 param\_7 偏移 0x50 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ba1ec6） |
+| [0x41ba1e5e](0x41ba1e5e.c) | `FUN_41ba1e5e` | 功能未能确认；可见将 param\_1 写入 param\_3 偏移 0x48 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ba1e72） .text Thumb，入口 ldr r3, \[r0, #0x48\]。核对间接跳转目标及返回寄存器 |
+| [0x41ba1e74](0x41ba1e74.c) | `FUN_41ba1e74` | 功能未能确认；可见将 param\_1 写入 param\_3 偏移 0x48 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ba1e88） .text Thumb，入口 ldr r3, \[r0, #0x48\]。核对间接跳转目标及返回寄存器 |
+| [0x41ba1e8a](0x41ba1e8a.c) | `FUN_41ba1e8a` | 功能未能确认；可见将 param\_1 写入 param\_7 偏移 0x50 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41ba1ec6） .text Thumb，入口 vcmp.f32 s2, s4。核对间接跳转目标及返回寄存器 |
 | [0x41ba1edc](0x41ba1edc.c) | `FUN_41ba1edc` | 功能未能确认；函数体调用了 FUN\_41ba1db4。 | 待确认 | — |
 | [0x41ba1f32](0x41ba1f32.c) | `FUN_41ba1f32` | 功能未能确认。 | 待确认 | — |
 | [0x41ba1f50](0x41ba1f50.c) | `FUN_41ba1f50` | 功能未能确认；可见对 QMessageLogger::warning 的调用。 | 待确认 | — |
@@ -9740,8 +9740,8 @@
 | [0x41bb1958](0x41bb1958.c) | `QIntValidator::~QIntValidator` | 析构 QIntValidator 对象。 | 已注释 | — |
 | [0x41bb1978](0x41bb1978.c) | `QIntValidator::~QIntValidator` | 析构 QIntValidator 对象。 | 已注释 | — |
 | [0x41bb198a](0x41bb198a.c) | `QIntValidator::setRange` | QIntValidator：设置 Range。 | 已注释 | — |
-| [0x41bb19c2](0x41bb19c2.c) | `QIntValidator::setBottom` | QIntValidator：设置 Bottom。 | 已注释 | unresolved 跳转目标未完全恢复（0x41bb19d0） |
-| [0x41bb19d2](0x41bb19d2.c) | `QIntValidator::setTop` | QIntValidator：设置 Top。 | 已注释 | unresolved 跳转目标未完全恢复（0x41bb19e2） |
+| [0x41bb19c2](0x41bb19c2.c) | `QIntValidator::setBottom` | QIntValidator：设置 Bottom。 | 已注释 | unresolved 跳转目标未完全恢复（0x41bb19d0） .text Thumb，入口 ldr r2, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x41bb19d2](0x41bb19d2.c) | `QIntValidator::setTop` | QIntValidator：设置 Top。 | 已注释 | unresolved 跳转目标未完全恢复（0x41bb19e2） .text Thumb，入口 mov r2, r1。核对间接跳转目标及返回寄存器 |
 | [0x41bb19e4](0x41bb19e4.c) | `QValidator::QValidator` | 构造 QValidator 对象。 | 已注释 | — |
 | [0x41bb1a04](0x41bb1a04.c) | `QValidator::QValidator` | 构造 QValidator 对象。 | 已注释 | — |
 | [0x41bb1a24](0x41bb1a24.c) | `QDoubleValidator::QDoubleValidator` | 构造 QDoubleValidator 对象。 | 已注释 | — |
@@ -9749,9 +9749,9 @@
 | [0x41bb1aec](0x41bb1aec.c) | `QDoubleValidator::~QDoubleValidator` | 析构 QDoubleValidator 对象。 | 已注释 | — |
 | [0x41bb1b0c](0x41bb1b0c.c) | `QDoubleValidator::~QDoubleValidator` | 析构 QDoubleValidator 对象。 | 已注释 | — |
 | [0x41bb1b1e](0x41bb1b1e.c) | `QDoubleValidator::setRange` | QDoubleValidator：设置 Range。 | 已注释 | — |
-| [0x41bb1b8e](0x41bb1b8e.c) | `QDoubleValidator::setBottom` | QDoubleValidator：设置 Bottom。 | 已注释 | unresolved 跳转目标未完全恢复（0x41bb1b98） |
-| [0x41bb1b9a](0x41bb1b9a.c) | `QDoubleValidator::setTop` | QDoubleValidator：设置 Top。 | 已注释 | unresolved 跳转目标未完全恢复（0x41bb1ba8） |
-| [0x41bb1baa](0x41bb1baa.c) | `QDoubleValidator::setDecimals` | QDoubleValidator：设置 Decimals。 | 已注释 | unresolved 跳转目标未完全恢复（0x41bb1bb6） |
+| [0x41bb1b8e](0x41bb1b8e.c) | `QDoubleValidator::setBottom` | QDoubleValidator：设置 Bottom。 | 已注释 | unresolved 跳转目标未完全恢复（0x41bb1b98） .text Thumb，入口 ldr r2, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x41bb1b9a](0x41bb1b9a.c) | `QDoubleValidator::setTop` | QDoubleValidator：设置 Top。 | 已注释 | unresolved 跳转目标未完全恢复（0x41bb1ba8） .text Thumb，入口 ldr r2, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x41bb1baa](0x41bb1baa.c) | `QDoubleValidator::setDecimals` | QDoubleValidator：设置 Decimals。 | 已注释 | unresolved 跳转目标未完全恢复（0x41bb1bb6） .text Thumb，入口 ldr r2, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x41bb1bb8](0x41bb1bb8.c) | `QDoubleValidator::setNotation` | QDoubleValidator：设置 Notation。 | 已注释 | — |
 | [0x41bb1bd6](0x41bb1bd6.c) | `QDoubleValidator::notation` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x44) 的值。 | 已注释 | — |
 | [0x41bb1bdc](0x41bb1bdc.c) | `QRegExpValidator::QRegExpValidator` | 构造 QRegExpValidator 对象。 | 已注释 | — |
@@ -10020,8 +10020,8 @@
 | [0x41bba600](0x41bba600.c) | `QStandardItemModel::~QStandardItemModel` | 析构 QStandardItemModel 对象。 | 已注释 | — |
 | [0x41bba612](0x41bba612.c) | `QStandardItemModel::metaObject` | QStandardItemModel：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x41bba638](0x41bba638.c) | `QStandardItemModel::itemChanged` | 发出 QStandardItemModel 的 itemChanged 信号。 | 已注释 | — |
-| [0x41bba664](0x41bba664.c) | `FUN_41bba664` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41bba668） |
-| [0x41bba66a](0x41bba66a.c) | `FUN_41bba66a` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41bba674） |
+| [0x41bba664](0x41bba664.c) | `FUN_41bba664` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41bba668） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x41bba66a](0x41bba66a.c) | `FUN_41bba66a` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41bba674） .text Thumb，入口 ldr r3, \[r1\]。核对间接跳转目标及返回寄存器 |
 | [0x41bba676](0x41bba676.c) | `FUN_41bba676` | 功能未能确认；可见对 QPersistentModelIndex、QListData::dispose 的调用。 | 待确认 | — |
 | [0x41bba6a2](0x41bba6a2.c) | `FUN_41bba6a2` | 返回表达式 param\_1 + \*(int \*)(param\_1 + 0xc) + \*(int \*)(param\_1 + 4) \* 4 的值。 | 已注释 | — |
 | [0x41bba6ae](0x41bba6ae.c) | `FUN_41bba6ae` | 返回表达式 param\_1 + \*(int \*)(param\_1 + 4) \* 0x18 + \*(int \*)(param\_1 + 0xc) 的值。 | 已注释 | — |
@@ -10038,7 +10038,7 @@
 | [0x41bba8aa](0x41bba8aa.c) | `FUN_41bba8aa` | 功能未能确认；可见对 QHashData::detach\_helper、QHashData::free\_helper 的调用。 | 待确认 | — |
 | [0x41bba920](0x41bba920.c) | `FUN_41bba920` | 调用 QObject::connect 连接 Qt 信号与接收端。 | 已注释 | — |
 | [0x41bba950](0x41bba950.c) | `QStandardItem::QStandardItem` | 构造 QStandardItem 对象。 | 已注释 | — |
-| [0x41bba97c](0x41bba97c.c) | `FUN_41bba97c` | 功能未能确认；可见对 QStandardItem::QStandardItem 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41bba988） |
+| [0x41bba97c](0x41bba97c.c) | `FUN_41bba97c` | 功能未能确认；可见对 QStandardItem::QStandardItem 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41bba988） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41bba99a](0x41bba99a.c) | `QStandardItem::QStandardItem` | 构造 QStandardItem 对象。 | 已注释 | — |
 | [0x41bba9d0](0x41bba9d0.c) | `QStandardItem::QStandardItem` | 构造 QStandardItem 对象。 | 已注释 | — |
 | [0x41bba9ec](0x41bba9ec.c) | `QStandardItem::parent` | 功能未能确认。 | 待确认 | — |
@@ -10202,7 +10202,7 @@
 | [0x41bbdfb2](0x41bbdfb2.c) | `FUN_41bbdfb2` | 功能未能确认；可见对 QListData::append 的调用。 | 待确认 | — |
 | [0x41bbdfd8](0x41bbdfd8.c) | `FUN_41bbdfd8` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
 | [0x41bbe040](0x41bbe040.c) | `FUN_41bbe040` | 功能未能确认；可见调用方 QStandardItemModel::clear。 | 待确认 | — |
-| [0x41bbe074](0x41bbe074.c) | `FUN_41bbe074` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41bbe07a） |
+| [0x41bbe074](0x41bbe074.c) | `FUN_41bbe074` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41bbe07a） .text Thumb，入口 cbz r0, #0x41bbe07c。核对间接跳转目标及返回寄存器 |
 | [0x41bbe080](0x41bbe080.c) | `FUN_41bbe080` | 功能未能确认；可见对 memcpy、QArrayData::deallocate 的调用。 | 待确认 | — |
 | [0x41bbe144](0x41bbe144.c) | `FUN_41bbe144` | 功能未能确认；可见调用方 QStandardItem::insertRows。 | 待确认 | — |
 | [0x41bbe174](0x41bbe174.c) | `FUN_41bbe174` | 功能未能确认；可见调用方 QStandardItemModel::mimeData。 | 待确认 | — |

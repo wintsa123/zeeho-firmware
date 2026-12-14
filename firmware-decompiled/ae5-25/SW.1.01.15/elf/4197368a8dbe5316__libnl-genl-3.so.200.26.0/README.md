@@ -16,16 +16,18 @@
 
 Netlink 通信。以下功能依据静态注释推断。
 
-- [0x11be0](functions/0x11be0.c) ELF 退出清理，0x24300 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x11780 调用 \_\_cxa\_finalize，再调用 0x11b80 并将该字节置 1。
 - [0x1249c](functions/0x1249c.c) 将调用转交给 nl\_object\_put，不传入参数。
 - [0x12688](functions/0x12688.c) 将调用转交给 nlmsg\_data，不传入参数。
+- [0x1268c](functions/0x1268c.c) 返回表达式 \*(int \*)(param\_1 + -0x10) + -0x14 的值。
 
 ## 调用线索
 
-[0x11be0](functions/0x11be0.c) → [0x11b80](functions/0x11b80.c) · [0x11724](functions/0x11724.c) → [0x11b5c](functions/0x11b5c.c) · [0x11cf0](functions/0x11cf0.c) → [0x11c24](functions/0x11c24.c) · [0x11e48](functions/0x11e48.c) → [0x11c24](functions/0x11c24.c) · [0x1211c](functions/0x1211c.c) → [0x11e94](functions/0x11e94.c)
+[0x11724](functions/0x11724.c) → [0x11b5c](functions/0x11b5c.c) · [0x11be0](functions/0x11be0.c) → [0x11b80](functions/0x11b80.c) · [0x11cf0](functions/0x11cf0.c) → [0x11c24](functions/0x11c24.c) · [0x11e48](functions/0x11e48.c) → [0x11c24](functions/0x11c24.c) · [0x1211c](functions/0x1211c.c) → [0x11e94](functions/0x11e94.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `4197368a8dbe5316` 和地址查找待复核项。

@@ -6,7 +6,7 @@
 
 正文 221 · 未确认 17 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 0 · 剩余疑点 5
 
-建议从 0x16370 → 0x162ec → 0x164e4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x164e4 → 0x164e8 → 0x167a8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -92,13 +92,13 @@
 | [0x162ec](0x162ec.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x16310](0x16310.c) | `FUN_00016310` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1633c](0x1633c.c) | `FUN_0001633c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x16370](0x16370.c) | `_FINI_0` | ELF 退出清理，0x2a1c0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x162bc 调用 \_\_cxa\_finalize，再调用 0x16310 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x16370](0x16370.c) | `_FINI_0` | ELF 退出清理，0x2a1c0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x162bc 调用 \_\_cxa\_finalize，再调用 0x16310 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x163b0](0x163b0.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x163b4](0x163b4.c) | `network::VendorSpecificConfig::toString[abi:cxx11]` | 功能未能确认；可见对 std::\_\_cxx11::string::\_S\_copy\_chars、sprintf 的调用。 | 待确认 | — |
 | [0x164e4](0x164e4.c) | `network::WMSItemCommon::type` | 直接返回常量 2。 | 已注释 | — |
 | [0x164e8](0x164e8.c) | `network::WMSItemConfig::type` | 直接返回常量 3。 | 已注释 | — |
-| [0x164ec](0x164ec.c) | `network::WMSItemCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016548） |
-| [0x1654a](0x1654a.c) | `network::WMSItemConfig::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000166c6） |
+| [0x164ec](0x164ec.c) | `network::WMSItemCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016548） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1654a](0x1654a.c) | `network::WMSItemConfig::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000166c6） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x166c8](0x166c8.c) | `network::WMSItemCommon::deserialization` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x167a8](0x167a8.c) | `accessory::ServiceItem::~ServiceItem` | 析构 ServiceItem 对象。 | 已注释 | — |
 | [0x167b0](0x167b0.c) | `accessory::ServiceItem::~ServiceItem` | 析构 ServiceItem 对象。 | 已注释 | — |
@@ -124,8 +124,8 @@
 | [0x16dd0](0x16dd0.c) | `network::WMSItemCommon::~WMSItemCommon` | 析构 WMSItemCommon 对象。 | 已注释 | — |
 | [0x16dd8](0x16dd8.c) | `network::WMSNotifyCommon::type` | 直接返回常量 2。 | 已注释 | — |
 | [0x16ddc](0x16ddc.c) | `network::WMSNotifyP2pDevice::type` | 直接返回常量 3。 | 已注释 | — |
-| [0x16de0](0x16de0.c) | `network::WMSNotifyCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016e30） |
-| [0x16e32](0x16e32.c) | `network::WMSNotifyP2pDevice::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016ebc） |
+| [0x16de0](0x16de0.c) | `network::WMSNotifyCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016e30） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x16e32](0x16e32.c) | `network::WMSNotifyP2pDevice::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016ebc） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x16ebe](0x16ebe.c) | `network::WMSNotifyCommon::deserialization` | 功能未能确认；可见对 std::\_\_cxx11::string::assign 的调用。 | 待确认 | — |
 | [0x16f36](0x16f36.c) | `network::WMSNotifyP2pDevice::deserialization` | 功能未能确认；可见对 std::\_\_cxx11::string::assign 的调用。 | 待确认 | — |
 | [0x1704c](0x1704c.c) | `accessory::ServiceNotify::~ServiceNotify` | 析构 ServiceNotify 对象。 | 已注释 | — |
@@ -229,7 +229,7 @@
 | [0x18228](0x18228.c) | `network::WMServiceNotifyFactory::~WMServiceNotifyFactory` | 析构 WMServiceNotifyFactory 对象。 | 已注释 | — |
 | [0x18238](0x18238.c) | `network::WMServiceNotifyFactory::~WMServiceNotifyFactory` | 析构 WMServiceNotifyFactory 对象。 | 已注释 | — |
 | [0x18240](0x18240.c) | `network::WMSReplyCommon::type` | 直接返回常量 2。 | 已注释 | — |
-| [0x18244](0x18244.c) | `network::WMSReplyCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018280） |
+| [0x18244](0x18244.c) | `network::WMSReplyCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018280） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x18282](0x18282.c) | `network::WMSReplyCommon::deserialization` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x18344](0x18344.c) | `network::WMSReplyCommon::~WMSReplyCommon` | 析构 WMSReplyCommon 对象。 | 已注释 | — |
 | [0x1834c](0x1834c.c) | `network::WMSReplyCommon::~WMSReplyCommon` | 析构 WMSReplyCommon 对象。 | 已注释 | — |

@@ -6,7 +6,7 @@
 
 正文 200 · 未确认 34 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0x13ec0 → 0x13e3c → 0x13f04 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x13f04 → 0x13f44 → 0x13f58 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -146,7 +146,7 @@
 | [0x13e3c](0x13e3c.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x13e60](0x13e60.c) | `FUN_00013e60` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x13e8c](0x13e8c.c) | `FUN_00013e8c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x13ec0](0x13ec0.c) | `_FINI_0` | ELF 退出清理，0x2a254 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x13e18 调用 \_\_cxa\_finalize，再调用 0x13e60 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x13ec0](0x13ec0.c) | `_FINI_0` | ELF 退出清理，0x2a254 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x13e18 调用 \_\_cxa\_finalize，再调用 0x13e60 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x13f00](0x13f00.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x13f04](0x13f04.c) | `playback::FFmpegMetaData::type` | 读取并返回 this 偏移 0x20 处的字段。 | 已注释 | — |
 | [0x13f08](0x13f08.c) | `playback::FFmpegMetaData::bitrate` | 功能未能确认。 | 待确认 | — |
@@ -197,7 +197,7 @@
 | [0x161a4](0x161a4.c) | `playback::PePlayer::setSpeed` | PePlayer：设置 速度。 | 已注释 | — |
 | [0x163b4](0x163b4.c) | `playback::PePlayer::setStream` | PePlayer：设置 Stream。 | 已注释 | — |
 | [0x16560](0x16560.c) | `playback::PePlayer::setProperty` | PePlayer：设置 Property。 | 已注释 | — |
-| [0x16634](0x16634.c) | `playback::PePlayer::ProgressQueueCbk` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016680） |
+| [0x16634](0x16634.c) | `playback::PePlayer::ProgressQueueCbk` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016680） .text Thumb，入口 ldrh r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x166a0](0x166a0.c) | `playback::PePlayer::getProperty` | PePlayer：读取 Property。 | 已注释 | — |
 | [0x166e8](0x166e8.c) | `IPC_INIT_ALL` | 功能未能确认；可见对 IPC\_RegFunc、SOBJ\_Initialize 的调用。 | 待确认 | — |
 | [0x16770](0x16770.c) | `MCF_IPCInit` | 功能未能确认；可见对 IPC\_FunctionCall、LogPrint 的调用。 | 待确认 | — |
@@ -214,5 +214,5 @@
 | [0x171d4](0x171d4.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_realloc_insert<std::__cxx11::string_const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0x173b0](0x173b0.c) | `playback::PePlayer::setSubUrl` | PePlayer：设置 SubUrl。 | 已注释 | — |
 | [0x17d30](0x17d30.c) | `playback::SPMetaData::create` | 功能未能确认；可见对 LogPrint、FFmpegMetaData::FFmpegMetaData 的调用。 | 待确认 | — |
-| [0x17dcc](0x17dcc.c) | `playback::SPMetaData::destroy` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00017e08） |
+| [0x17dcc](0x17dcc.c) | `playback::SPMetaData::destroy` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00017e08） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x17e44](0x17e44.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

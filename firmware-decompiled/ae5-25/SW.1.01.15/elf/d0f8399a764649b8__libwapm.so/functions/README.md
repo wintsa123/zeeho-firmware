@@ -6,7 +6,7 @@
 
 正文 1,413 · 未确认 605 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 19 · 已解释 0 · 剩余疑点 19
 
-建议从 0x263cc → 0x26348 → 0x26410 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x26410 → 0x26434 → 0x2688a 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -498,7 +498,7 @@
 | [0x26348](0x26348.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x2636c](0x2636c.c) | `FUN_0002636c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x26398](0x26398.c) | `FUN_00026398` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x263cc](0x263cc.c) | `_FINI_0` | ELF 退出清理，0x5c8d0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x24d18 调用 \_\_cxa\_finalize，再调用 0x2636c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x263cc](0x263cc.c) | `_FINI_0` | ELF 退出清理，0x5c8d0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x24d18 调用 \_\_cxa\_finalize，再调用 0x2636c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x2640c](0x2640c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x26410](0x26410.c) | `webrtc::Resampler::Resampler` | 构造 Resampler 对象。 | 已注释 | — |
 | [0x26434](0x26434.c) | `webrtc::Resampler::~Resampler` | 析构 Resampler 对象。 | 已注释 | — |
@@ -692,7 +692,7 @@
 | [0x2fbd4](0x2fbd4.c) | `WebRtcAecm_AsymFilt` | 功能未能确认。 | 待确认 | — |
 | [0x2fc06](0x2fc06.c) | `WebRtcAecm_CalcEnergies` | 功能未能确认；可见对 memmove、WebRtcAecm\_AsymFilt 的调用。 | 待确认 | — |
 | [0x2fea4](0x2fea4.c) | `WebRtcAecm_CalcStepSize` | 功能未能确认；可见对 WebRtcSpl\_DivW32W16 的调用。 | 待确认 | — |
-| [0x2fef8](0x2fef8.c) | `WebRtcAecm_UpdateChannel` | 功能未能确认；可见对 WebRtcSpl\_DivW32W16 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00030152） |
+| [0x2fef8](0x2fef8.c) | `WebRtcAecm_UpdateChannel` | 功能未能确认；可见对 WebRtcSpl\_DivW32W16 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00030152） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x3023c](0x3023c.c) | `WebRtcAecm_ProcessBlock` | 功能未能确认；可见对 memcpy、WebRtc\_DelayEstimatorProcessFix 的调用。 | 待确认 | — |
 | [0x309ec](0x309ec.c) | `WebRtcAecm_BufferFarFrame` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
 | [0x30a34](0x30a34.c) | `WebRtcAecm_FetchFarFrame` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
@@ -844,7 +844,7 @@
 | [0x385f0](0x385f0.c) | `webrtc::AudioProcessingImpl::StartDebugRecording` | 功能未能确认；可见对 CriticalSectionScoped::CriticalSectionScoped、CriticalSectionScoped 的调用。 | 待确认 | — |
 | [0x38616](0x38616.c) | `webrtc::AudioProcessingImpl::StopDebugRecording` | 功能未能确认；可见对 CriticalSectionScoped::CriticalSectionScoped、CriticalSectionScoped 的调用。 | 待确认 | — |
 | [0x38630](0x38630.c) | `webrtc::AudioProcessingImpl::ChangeUniqueId` | 功能未能确认；可见对 CriticalSectionScoped::CriticalSectionScoped、CriticalSectionScoped 的调用。 | 待确认 | — |
-| [0x3864e](0x3864e.c) | `webrtc::AudioProcessing::Destroy` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00038654） |
+| [0x3864e](0x3864e.c) | `webrtc::AudioProcessing::Destroy` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00038654） .text Thumb，入口 cbz r0, #0x38656。核对间接跳转目标及返回寄存器 |
 | [0x38658](0x38658.c) | `webrtc::AudioProcessingImpl::crit` | 读取并返回 this 偏移 0x30 处的字段。 | 已注释 | — |
 | [0x3865c](0x3865c.c) | `webrtc::AudioProcessingImpl::split_sample_rate_hz` | 读取并返回 this 偏移 0x40 处的字段。 | 已注释 | — |
 | [0x38660](0x38660.c) | `webrtc::AudioProcessingImpl::was_stream_delay_set` | 返回表达式 this\[0x4c\] 的值。 | 已注释 | — |
@@ -898,7 +898,7 @@
 | [0x38fc6](0x38fc6.c) | `webrtc::EchoCancellationImpl::enable_delay_logging` | EchoCancellationImpl：启用 delay\_logging。 | 已注释 | — |
 | [0x39002](0x39002.c) | `webrtc::EchoCancellationImpl::GetDelayMetrics` | 功能未能确认；可见对 AudioProcessingImpl::crit、CriticalSectionScoped::CriticalSectionScoped 的调用。 | 待确认 | — |
 | [0x39078](0x39078.c) | `webrtc::EchoCancellationImpl::EchoCancellationImpl` | 构造 EchoCancellationImpl 对象。 | 已注释 | — |
-| [0x390c8](0x390c8.c) | `webrtc::EchoCancellationImpl::ProcessRenderAudio` | 功能未能确认；可见对 ProcessingComponent::is\_component\_enabled、AudioBuffer::samples\_per\_split\_channel 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00039172） |
+| [0x390c8](0x390c8.c) | `webrtc::EchoCancellationImpl::ProcessRenderAudio` | 功能未能确认；可见对 ProcessingComponent::is\_component\_enabled、AudioBuffer::samples\_per\_split\_channel 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00039172） .text Thumb，入口 push.w {r0, r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x391a0](0x391a0.c) | `webrtc::EchoCancellationImpl::ProcessCaptureAudio` | 功能未能确认；可见对 ProcessingComponent::is\_component\_enabled、AudioProcessingImpl::was\_stream\_delay\_set 的调用。 | 待确认 | — |
 | [0x39314](0x39314.c) | `webrtc::EchoCancellationImpl::Initialize` | 功能未能确认；可见对 ProcessingComponent::Initialize、ProcessingComponent::is\_component\_enabled 的调用。 | 待确认 | — |
 | [0x39334](0x39334.c) | `webrtc::EchoCancellationImpl::Initialize` | 将调用转交给 Initialize。 | 已注释 | — |
@@ -927,11 +927,11 @@
 | [0x39598](0x39598.c) | `webrtc::EchoControlMobile::echo_path_size_bytes` | 将调用转交给 WebRtcAecm\_echo\_path\_size\_bytes，不传入参数。 | 已注释 | — |
 | [0x3959c](0x3959c.c) | `webrtc::EchoControlMobileImpl::SetEchoPath` | 功能未能确认；可见对 AudioProcessingImpl::crit、CriticalSectionScoped::CriticalSectionScoped 的调用。 | 待确认 | — |
 | [0x395fe](0x395fe.c) | `webrtc::EchoControlMobileImpl::GetEchoPath` | 功能未能确认；可见对 AudioProcessingImpl::crit、CriticalSectionScoped::CriticalSectionScoped 的调用。 | 待确认 | — |
-| [0x3967a](0x3967a.c) | `webrtc::EchoControlMobileImpl::InitializeHandle` | 功能未能确认；可见对 \_\_assert\_fail、WebRtcAecm\_Init 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000396b4） |
+| [0x3967a](0x3967a.c) | `webrtc::EchoControlMobileImpl::InitializeHandle` | 功能未能确认；可见对 \_\_assert\_fail、WebRtcAecm\_Init 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000396b4） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x396dc](0x396dc.c) | `webrtc::EchoControlMobileImpl::InitializeHandle` | 将调用转交给 InitializeHandle。 | 已注释 | — |
 | [0x396e2](0x396e2.c) | `webrtc::EchoControlMobileImpl::EchoControlMobileImpl` | 构造 EchoControlMobileImpl 对象。 | 已注释 | — |
-| [0x39728](0x39728.c) | `webrtc::EchoControlMobileImpl::ProcessRenderAudio` | 功能未能确认；可见对 ProcessingComponent::is\_component\_enabled、AudioBuffer::samples\_per\_split\_channel 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000397d2） |
-| [0x39800](0x39800.c) | `webrtc::EchoControlMobileImpl::ProcessCaptureAudio` | 功能未能确认；可见对 ProcessingComponent::is\_component\_enabled、AudioProcessingImpl::was\_stream\_delay\_set 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000398ec） |
+| [0x39728](0x39728.c) | `webrtc::EchoControlMobileImpl::ProcessRenderAudio` | 功能未能确认；可见对 ProcessingComponent::is\_component\_enabled、AudioBuffer::samples\_per\_split\_channel 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000397d2） .text Thumb，入口 push.w {r0, r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x39800](0x39800.c) | `webrtc::EchoControlMobileImpl::ProcessCaptureAudio` | 功能未能确认；可见对 ProcessingComponent::is\_component\_enabled、AudioProcessingImpl::was\_stream\_delay\_set 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000398ec） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x39924](0x39924.c) | `webrtc::EchoControlMobileImpl::Initialize` | 功能未能确认；可见对 ProcessingComponent::is\_component\_enabled、ProcessingComponent::Initialize 的调用。 | 待确认 | — |
 | [0x39950](0x39950.c) | `webrtc::EchoControlMobileImpl::Initialize` | 将调用转交给 Initialize。 | 已注释 | — |
 | [0x39958](0x39958.c) | `webrtc::GainControlImpl::stream_analog_level` | 读取并返回 this 偏移 0x48 处的字段。 | 已注释 | — |
@@ -942,7 +942,7 @@
 | [0x3996e](0x3996e.c) | `webrtc::GainControlImpl::target_level_dbfs` | 读取并返回 this 偏移 0x34 处的字段。 | 已注释 | — |
 | [0x39972](0x39972.c) | `webrtc::GainControlImpl::compression_gain_db` | 读取并返回 this 偏移 0x38 处的字段。 | 已注释 | — |
 | [0x39976](0x39976.c) | `webrtc::GainControlImpl::is_limiter_enabled` | GainControlImpl：判断是否为 limiter\_enabled。 | 已注释 | — |
-| [0x3997c](0x3997c.c) | `webrtc::GainControlImpl::num_handles_required` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00039982） |
+| [0x3997c](0x3997c.c) | `webrtc::GainControlImpl::num_handles_required` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00039982） .text Thumb，入口 ldr r0, \[r0, #0x20\]。核对间接跳转目标及返回寄存器 |
 | [0x39984](0x39984.c) | `webrtc::GainControlImpl::num_handles_required` | 将调用转交给 num\_handles\_required。 | 已注释 | — |
 | [0x3998a](0x3998a.c) | `webrtc::GainControlImpl::is_enabled` | 将调用转交给 ProcessingComponent::is\_component\_enabled。 | 已注释 | — |
 | [0x39990](0x39990.c) | `webrtc::GainControlImpl::get_version` | GainControlImpl：读取 version。 | 已注释 | — |
@@ -968,7 +968,7 @@
 | [0x39bec](0x39bec.c) | `webrtc::GainControlImpl::set_compression_gain_db` | GainControlImpl：设置 compression\_gain\_db。 | 已注释 | — |
 | [0x39c2e](0x39c2e.c) | `webrtc::GainControlImpl::enable_limiter` | GainControlImpl：启用 limiter。 | 已注释 | — |
 | [0x39c6a](0x39c6a.c) | `webrtc::GainControlImpl::GainControlImpl` | 构造 GainControlImpl 对象。 | 已注释 | — |
-| [0x39cc8](0x39cc8.c) | `webrtc::GainControlImpl::ProcessRenderAudio` | 功能未能确认；可见对 ProcessingComponent::is\_component\_enabled、AudioBuffer::samples\_per\_split\_channel 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00039d54） |
+| [0x39cc8](0x39cc8.c) | `webrtc::GainControlImpl::ProcessRenderAudio` | 功能未能确认；可见对 ProcessingComponent::is\_component\_enabled、AudioBuffer::samples\_per\_split\_channel 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00039d54） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x39d6c](0x39d6c.c) | `webrtc::GainControlImpl::AnalyzeCaptureAudio` | 功能未能确认；可见对 ProcessingComponent::is\_component\_enabled、AudioBuffer::samples\_per\_split\_channel 的调用。 | 待确认 | — |
 | [0x39e94](0x39e94.c) | `webrtc::GainControlImpl::ProcessCaptureAudio` | 功能未能确认；可见对 ProcessingComponent::is\_component\_enabled、AudioBuffer::samples\_per\_split\_channel 的调用。 | 待确认 | — |
 | [0x3a010](0x3a010.c) | `webrtc::GainControlImpl::set_stream_analog_level` | GainControlImpl：设置 stream\_analog\_level。 | 已注释 | — |
@@ -976,7 +976,7 @@
 | [0x3a094](0x3a094.c) | `webrtc::GainControlImpl::Initialize` | 将调用转交给 Initialize。 | 已注释 | — |
 | [0x3a09c](0x3a09c.c) | `std::vector<int,std::allocator<int>>::_M_fill_assign` | 功能未能确认；可见对 std::\_\_throw\_length\_error 的调用。 | 待确认 | — |
 | [0x3a140](0x3a140.c) | `webrtc::HighPassFilterImpl::ConfigureHandle` | 直接返回常量 0。 | 已注释 | — |
-| [0x3a144](0x3a144.c) | `webrtc::HighPassFilterImpl::num_handles_required` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003a14a） |
+| [0x3a144](0x3a144.c) | `webrtc::HighPassFilterImpl::num_handles_required` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003a14a） .text Thumb，入口 ldr r0, \[r0, #0x20\]。核对间接跳转目标及返回寄存器 |
 | [0x3a14c](0x3a14c.c) | `webrtc::HighPassFilterImpl::num_handles_required` | 将调用转交给 num\_handles\_required。 | 已注释 | — |
 | [0x3a152](0x3a152.c) | `webrtc::HighPassFilterImpl::DestroyHandle` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
 | [0x3a162](0x3a162.c) | `webrtc::HighPassFilterImpl::DestroyHandle` | 将调用转交给 DestroyHandle。 | 已注释 | — |
@@ -1026,7 +1026,7 @@
 | [0x3a636](0x3a636.c) | `webrtc::LevelEstimatorImpl::LevelEstimatorImpl` | 构造 LevelEstimatorImpl 对象。 | 已注释 | — |
 | [0x3a670](0x3a670.c) | `webrtc::LevelEstimatorImpl::ProcessStream` | 功能未能确认；可见对 ProcessingComponent::is\_component\_enabled、ProcessingComponent::handle 的调用。 | 待确认 | — |
 | [0x3a75c](0x3a75c.c) | `webrtc::NoiseSuppressionImpl::level` | 读取并返回 this 偏移 0x24 处的字段。 | 已注释 | — |
-| [0x3a760](0x3a760.c) | `webrtc::NoiseSuppressionImpl::num_handles_required` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003a766） |
+| [0x3a760](0x3a760.c) | `webrtc::NoiseSuppressionImpl::num_handles_required` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003a766） .text Thumb，入口 ldr r0, \[r0, #0x20\]。核对间接跳转目标及返回寄存器 |
 | [0x3a768](0x3a768.c) | `webrtc::NoiseSuppressionImpl::num_handles_required` | 将调用转交给 num\_handles\_required。 | 已注释 | — |
 | [0x3a76e](0x3a76e.c) | `webrtc::NoiseSuppressionImpl::~NoiseSuppressionImpl` | 析构 NoiseSuppressionImpl 对象。 | 已注释 | — |
 | [0x3a798](0x3a798.c) | `webrtc::NoiseSuppressionImpl::~NoiseSuppressionImpl` | 析构 NoiseSuppressionImpl 对象。 | 已注释 | — |
@@ -1048,11 +1048,11 @@
 | [0x3a88a](0x3a88a.c) | `webrtc::NoiseSuppressionImpl::Enable` | 功能未能确认；可见对 AudioProcessingImpl::crit、ProcessingComponent::EnableComponent 的调用。 | 待确认 | — |
 | [0x3a8c2](0x3a8c2.c) | `webrtc::NoiseSuppressionImpl::set_level` | NoiseSuppressionImpl：设置 level。 | 已注释 | — |
 | [0x3a904](0x3a904.c) | `webrtc::NoiseSuppressionImpl::NoiseSuppressionImpl` | 构造 NoiseSuppressionImpl 对象。 | 已注释 | — |
-| [0x3a940](0x3a940.c) | `webrtc::NoiseSuppressionImpl::ProcessCaptureAudio` | 功能未能确认；可见对 ProcessingComponent::is\_component\_enabled、AudioBuffer::samples\_per\_split\_channel 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003a9f8） |
+| [0x3a940](0x3a940.c) | `webrtc::NoiseSuppressionImpl::ProcessCaptureAudio` | 功能未能确认；可见对 ProcessingComponent::is\_component\_enabled、AudioBuffer::samples\_per\_split\_channel 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003a9f8） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x3aa20](0x3aa20.c) | `webrtc::SplittingFilterAnalysis` | 将调用转交给 WebRtcSpl\_AnalysisQMF。 | 已注释 | — |
 | [0x3aa24](0x3aa24.c) | `webrtc::SplittingFilterSynthesis` | 将调用转交给 WebRtcSpl\_SynthesisQMF。 | 已注释 | — |
 | [0x3aa28](0x3aa28.c) | `webrtc::ProcessingComponent::Destroy` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x3aa4e](0x3aa4e.c) | `webrtc::ProcessingComponent::Configure` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003aa9e） |
+| [0x3aa4e](0x3aa4e.c) | `webrtc::ProcessingComponent::Configure` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003aa9e） .text Thumb，入口 ldrb r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
 | [0x3aab4](0x3aab4.c) | `webrtc::ProcessingComponent::ProcessingComponent` | 构造 ProcessingComponent 对象。 | 已注释 | — |
 | [0x3aadc](0x3aadc.c) | `webrtc::ProcessingComponent::~ProcessingComponent` | 析构 ProcessingComponent 对象。 | 已注释 | — |
 | [0x3ab24](0x3ab24.c) | `webrtc::ProcessingComponent::~ProcessingComponent` | 析构 ProcessingComponent 对象。 | 已注释 | — |
@@ -1116,10 +1116,10 @@
 | [0x3b42e](0x3b42e.c) | `std::_Rb_tree<int,std::pair<int_const,webrtc::MapItem*>,std::_Select1st<std::pair<int_const,webrtc::MapItem*>>,std::less<int>,std::allocator<std::pair<int_const,webrtc::MapItem*>>>::erase[abi:cxx11]` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x3b452](0x3b452.c) | `std::_Rb_tree<int,std::pair<int_const,webrtc::MapItem*>,std::_Select1st<std::pair<int_const,webrtc::MapItem*>>,std::less<int>,std::allocator<std::pair<int_const,webrtc::MapItem*>>>::_M_get_insert_unique_pos` | 功能未能确认；可见对 std::\_Rb\_tree\_decrement 的调用。 | 待确认 | — |
 | [0x3b4a4](0x3b4a4.c) | `webrtc::RWLockWrapperGeneric::Init` | 直接返回常量 0。 | 已注释 | — |
-| [0x3b4a8](0x3b4a8.c) | `webrtc::RWLockWrapperGeneric::AcquireLockExclusive` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003b4ee） |
-| [0x3b4f0](0x3b4f0.c) | `webrtc::RWLockWrapperGeneric::ReleaseLockExclusive` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003b518） |
-| [0x3b528](0x3b528.c) | `webrtc::RWLockWrapperGeneric::AcquireLockShared` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003b570） |
-| [0x3b572](0x3b572.c) | `webrtc::RWLockWrapperGeneric::ReleaseLockShared` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003b59e） |
+| [0x3b4a8](0x3b4a8.c) | `webrtc::RWLockWrapperGeneric::AcquireLockExclusive` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003b4ee） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x3b4f0](0x3b4f0.c) | `webrtc::RWLockWrapperGeneric::ReleaseLockExclusive` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003b518） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x3b528](0x3b528.c) | `webrtc::RWLockWrapperGeneric::AcquireLockShared` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003b570） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x3b572](0x3b572.c) | `webrtc::RWLockWrapperGeneric::ReleaseLockShared` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003b59e） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x3b5a0](0x3b5a0.c) | `webrtc::RWLockWrapperGeneric::~RWLockWrapperGeneric` | 析构 RWLockWrapperGeneric 对象。 | 已注释 | — |
 | [0x3b5e0](0x3b5e0.c) | `webrtc::RWLockWrapperGeneric::~RWLockWrapperGeneric` | 析构 RWLockWrapperGeneric 对象。 | 已注释 | — |
 | [0x3b5f4](0x3b5f4.c) | `webrtc::RWLockWrapperGeneric::RWLockWrapperGeneric` | 构造 RWLockWrapperGeneric 对象。 | 已注释 | — |
@@ -1426,9 +1426,9 @@
 | [0x436f2](0x436f2.c) | `webrtc::RWLockPosix::ReleaseLockExclusive` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x436f8](0x436f8.c) | `webrtc::RWLockPosix::AcquireLockShared` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x436fe](0x436fe.c) | `webrtc::RWLockPosix::RWLockPosix` | 构造 RWLockPosix 对象。 | 已注释 | — |
-| [0x43730](0x43730.c) | `FUN_00043730` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00043760） |
-| [0x439a8](0x439a8.c) | `FUN_000439a8` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000439e8） |
-| [0x439ae](0x439ae.c) | `FUN_000439ae` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000439e8） |
+| [0x43730](0x43730.c) | `FUN_00043730` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00043760） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x439a8](0x439a8.c) | `FUN_000439a8` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000439e8） .text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段 |
+| [0x439ae](0x439ae.c) | `FUN_000439ae` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000439e8） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x43c3c](0x43c3c.c) | `FUN_00043c3c` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
 | [0x43c58](0x43c58.c) | `FUN_00043c58` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
 | [0x43cf8](0x43cf8.c) | `FUN_00043cf8` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |

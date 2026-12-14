@@ -14,7 +14,7 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、thunk\_FUN\_000138d4、thunk\_FUN\_000138d4。以下功能依据静态注释推断。
+用户态程序 · entry、thunk\_FUN\_000138d4。以下功能依据静态注释推断。
 
 - [0x8904](functions/0x8904.c) 功能未能确认；函数体调用了 FUN\_0000d7ac。
 - [0xe99c](functions/0xe99c.c) 将调用转交给 thunk\_FUN\_000138d4，不传入参数。
@@ -29,3 +29,5 @@
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `15e4b5fa57299def` 和地址查找待复核项。

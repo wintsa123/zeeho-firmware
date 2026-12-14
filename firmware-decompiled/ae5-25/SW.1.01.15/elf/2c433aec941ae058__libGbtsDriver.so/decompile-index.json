@@ -27,7 +27,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "入口落在非执行节 .gnu.version_r，可能是元数据"
+      "flow_review": "入口落在非执行节 .gnu.version_r，可能是元数据",
+      "flow_status": "unresolved",
+      "flow_evidence": ".gnu.version_r Thumb，入口 movs r0, #0x50。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x16110",
@@ -2922,7 +2924,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0001700a）"
+      "flow_review": "跳转目标未完全恢复（0x0001700a）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 add.w r1, r1, r1, lsr #31。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x17020",
@@ -2945,7 +2949,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "存在坏指令警告，无显式停止"
+      "flow_review": "存在坏指令警告，无显式停止",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [pc, #0x1c]。核对非连续块和共享尾段"
     },
     {
       "address": "0x1708c",
@@ -7517,7 +7523,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000363a8）"
+      "flow_review": "跳转目标未完全恢复（0x000363a8）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x365f0",
@@ -7529,7 +7537,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00036630）"
+      "flow_review": "跳转目标未完全恢复（0x00036630）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x368ac",
@@ -7594,7 +7604,9 @@
       "status": "written",
       "reason": "只读数据节候选，归属与模式待确认",
       "control_flow_warning": true,
-      "flow_review": "存在坏指令警告，无显式停止"
+      "flow_review": "存在坏指令警告，无显式停止",
+      "flow_status": "unresolved",
+      "flow_evidence": ".rodata Thumb，入口 asrs r4, r5, #0xf。查找内嵌载荷装载基址与引用"
     },
     {
       "address": "0x3bcca",
@@ -7923,7 +7935,9 @@
       "control_flow_warning": true,
       "status": "written",
       "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
-      "flow_review": "指令边界重叠（0x0007997a）"
+      "flow_review": "指令边界重叠（0x0007997a）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".rodata Thumb，入口 push.w {r0, r4, r5, r6, r7, r8, sb, sl, fp, lr}。查找内嵌载荷装载基址与引用"
     },
     {
       "address": "0x79faa",
@@ -7979,7 +7993,9 @@
       "control_flow_warning": true,
       "status": "written",
       "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
-      "flow_review": "指令边界重叠（0x0007e354）"
+      "flow_review": "指令边界重叠（0x0007e354）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".rodata Thumb，入口 push {r4, r5, r6, r7, lr}。查找内嵌载荷装载基址与引用"
     },
     {
       "address": "0x7edba",
@@ -8060,7 +8076,9 @@
       "control_flow_warning": true,
       "status": "written",
       "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
-      "flow_review": "指令边界重叠（0x000866ca）"
+      "flow_review": "指令边界重叠（0x000866ca）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".rodata Thumb，入口 push {r4, r5, r6, lr}。查找内嵌载荷装载基址与引用"
     },
     {
       "address": "0x861c2",
@@ -8077,7 +8095,9 @@
       "control_flow_warning": true,
       "status": "written",
       "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
-      "flow_review": "指令边界重叠（0x000866ca）"
+      "flow_review": "指令边界重叠（0x000866ca）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".rodata Thumb，入口 muls r5, r1, r5。查找内嵌载荷装载基址与引用"
     },
     {
       "address": "0x863d8",
@@ -8105,7 +8125,9 @@
       "control_flow_warning": true,
       "status": "written",
       "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
-      "flow_review": "指令边界重叠（0x000866ca）"
+      "flow_review": "指令边界重叠（0x000866ca）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".rodata Thumb，入口 ldrb r2, [r2, r7]。查找内嵌载荷装载基址与引用"
     },
     {
       "address": "0x867d6",
@@ -8150,7 +8172,9 @@
       "control_flow_warning": true,
       "status": "written",
       "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
-      "flow_review": "指令边界重叠（0x000890d8）"
+      "flow_review": "指令边界重叠（0x000890d8）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".rodata Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。查找内嵌载荷装载基址与引用"
     },
     {
       "address": "0x8ad88",
@@ -8240,7 +8264,9 @@
       "status": "written",
       "reason": "只读数据节候选，归属与模式待确认",
       "control_flow_warning": true,
-      "flow_review": "存在坏指令警告，无显式停止"
+      "flow_review": "存在坏指令警告，无显式停止",
+      "flow_status": "unresolved",
+      "flow_evidence": ".rodata Thumb，入口 push.w {r2, r3, r4, r5, r6, r7, r8, sb, sl, lr}。查找内嵌载荷装载基址与引用"
     },
     {
       "address": "0x9b782",
@@ -8374,7 +8400,9 @@
       "control_flow_warning": true,
       "status": "written",
       "reason": "只读数据节候选，归属与模式待确认",
-      "flow_review": "指令边界重叠（0x000a8f00）"
+      "flow_review": "指令边界重叠（0x000a8f00）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".rodata Thumb，入口 push.w {r2, r3, r4, r5, r6, r7, r8, lr}。查找内嵌载荷装载基址与引用"
     },
     {
       "address": "0xa9356",
@@ -8492,7 +8520,9 @@
       "status": "written",
       "reason": "只读数据节候选，归属与模式待确认；只读节候选，无法据截断正文确认代码归属",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000b0012）"
+      "flow_review": "跳转目标未完全恢复（0x000b0012）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".rodata ARM，入口 andls pc, sb, r0, lsl #17。查找内嵌载荷装载基址与引用"
     },
     {
       "address": "0xc330a",

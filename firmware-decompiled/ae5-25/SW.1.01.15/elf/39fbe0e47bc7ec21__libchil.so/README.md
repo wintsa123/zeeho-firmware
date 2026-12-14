@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、\_init。以下功能依据静态注释推断。
+共享库。以下功能依据静态注释推断。
 
-- [0x117c4](functions/0x117c4.c) ELF 退出清理，0x1c64c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x116d8 调用 \_\_cxa\_finalize，再调用 0x11714 并将该字节置 1。
-- [0x116f0](functions/0x116f0.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x113a0](functions/0x113a0.c) 调用 entry 并返回其结果。
+- [0x11714](functions/0x11714.c) 直接返回，伪代码中未见其他操作。
+- [0x11fe8](functions/0x11fe8.c) 将调用转交给 FUN\_00011d28。
 
 ## 调用线索
 
-[0x113a0](functions/0x113a0.c) → [0x116f0](functions/0x116f0.c) · [0x117c4](functions/0x117c4.c) → [0x11714](functions/0x11714.c) · [0x11fe8](functions/0x11fe8.c) → [0x11d28](functions/0x11d28.c) · [0x124d4](functions/0x124d4.c) → [0x11a3c](functions/0x11a3c.c) · [0x137e4](functions/0x137e4.c) → [0x1323c](functions/0x1323c.c)
+[0x113a0](functions/0x113a0.c) → [0x116f0](functions/0x116f0.c) · [0x11fe8](functions/0x11fe8.c) → [0x11d28](functions/0x11d28.c) · [0x117c4](functions/0x117c4.c) → [0x11714](functions/0x11714.c) · [0x124d4](functions/0x124d4.c) → [0x11a3c](functions/0x11a3c.c) · [0x137e4](functions/0x137e4.c) → [0x1323c](functions/0x1323c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `39fbe0e47bc7ec21` 和地址查找待复核项。

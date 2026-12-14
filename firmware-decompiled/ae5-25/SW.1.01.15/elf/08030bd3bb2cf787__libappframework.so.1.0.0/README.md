@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、stop、\_FINI\_0。以下功能依据静态注释推断。
+共享库 · entry、stop、Mutex。以下功能依据静态注释推断。
 
 - [0x41f978e0](functions/0x41f978e0.c) 功能未能确认；可见对 QEvent::registerEventType 的调用。
 - [0x41fa5980](functions/0x41fa5980.c) 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x41f9612c 尾跳到 spappframework::AnimationPrivate::stop()，本件目标 0x41fa5974。伪代码可能省略透传参数。
-- [0x41f97b34](functions/0x41f97b34.c) ELF 退出清理，0x41fbe214 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x41f97818 调用 \_\_cxa\_finalize，再调用 0x41f97ad4 并将该字节置 1。
+- [0x41f97b78](functions/0x41f97b78.c) 构造 Mutex 对象。
 
 ## 调用线索
 
-[0x41f97b34](functions/0x41f97b34.c) → [0x41f97ad4](functions/0x41f97ad4.c) · [0x41f95ea4](functions/0x41f95ea4.c) → [0x41f97ab0](functions/0x41f97ab0.c) · [0x41f96d2c](functions/0x41f96d2c.c) → [0x41fa299c](functions/0x41fa299c.c) · [0x41f97474](functions/0x41f97474.c) → [0x41fa4efc](functions/0x41fa4efc.c) · [0x41f97e76](functions/0x41f97e76.c) → [0x41f97dd6](functions/0x41f97dd6.c)
+[0x41f95ea4](functions/0x41f95ea4.c) → [0x41f97ab0](functions/0x41f97ab0.c) · [0x41f96d2c](functions/0x41f96d2c.c) → [0x41fa299c](functions/0x41fa299c.c) · [0x41f97474](functions/0x41f97474.c) → [0x41fa4efc](functions/0x41fa4efc.c) · [0x41f97b34](functions/0x41f97b34.c) → [0x41f97ad4](functions/0x41f97ad4.c) · [0x41f97e76](functions/0x41f97e76.c) → [0x41f97dd6](functions/0x41f97dd6.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `08030bd3bb2cf787` 和地址查找待复核项。

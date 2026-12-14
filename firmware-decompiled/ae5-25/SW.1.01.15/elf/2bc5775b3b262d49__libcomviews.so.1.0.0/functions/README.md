@@ -802,15 +802,15 @@
 | [0x41e94758](0x41e94758.c) | `FUN_41e94758` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x41e9477c](0x41e9477c.c) | `FUN_41e9477c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x41e947a8](0x41e947a8.c) | `FUN_41e947a8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x41e947dc](0x41e947dc.c) | `_FINI_0` | ELF 退出清理，0x41f06f6c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x41e9457c 调用 \_\_cxa\_finalize，再调用 0x41e9477c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x41e947dc](0x41e947dc.c) | `_FINI_0` | ELF 退出清理，0x41f06f6c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x41e9457c 调用 \_\_cxa\_finalize，再调用 0x41e9477c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x41e9481c](0x41e9481c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x41e94820](0x41e94820.c) | `QString::~QString` | 析构 QString 对象。 | 已注释 | — |
 | [0x41e94854](0x41e94854.c) | `QDebug::maybeSpace` | 检查调试流的自动空格标志，启用时追加一个空格并返回当前流。 | 已注释 | — |
 | [0x41e94868](0x41e94868.c) | `QDebug::operator<<` | 功能未能确认；可见对 strlen、QString::fromUtf8\_helper 的调用。 | 待确认 | — |
 | [0x41e948b0](0x41e948b0.c) | `BaseView::BaseView` | 构造 BaseView 对象。 | 已注释 | — |
 | [0x41e94928](0x41e94928.c) | `BaseView::keyPressEvent` | BaseView：处理按键按下事件。 | 已注释 | — |
-| [0x41e9492e](0x41e9492e.c) | `BaseView::keyReleaseEvent` | 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x41e92278 尾跳到 BaseControl::keyReleaseEvent(QKeyEvent\*)，本件目标 0x41e97b30。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x41e94934](0x41e94934.c) | `BaseView::nativeEvent` | 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x41e92f5c 尾跳到 BaseControl::nativeEvent(QByteArray const&amp;, void\*, long\*)，本件目标 0x41e987f0。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x41e9492e](0x41e9492e.c) | `BaseView::keyReleaseEvent` | 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x41e92278 尾跳到 BaseControl::keyReleaseEvent(QKeyEvent\*)，本件目标 0x41e97b30。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x41e94934](0x41e94934.c) | `BaseView::nativeEvent` | 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x41e92f5c 尾跳到 BaseControl::nativeEvent(QByteArray const&amp;, void\*, long\*)，本件目标 0x41e987f0。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x41e9493a](0x41e9493a.c) | `QDebug::~QDebug` | 析构 QDebug 对象。 | 已注释 | — |
 | [0x41e949a8](0x41e949a8.c) | `BaseView::customEvent` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::maybeSpace 的调用。 | 待确认 | — |
 | [0x41e94a58](0x41e94a58.c) | `QString::fromUtf8` | 功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。 | 待确认 | — |
@@ -853,7 +853,7 @@
 | [0x41e966e4](0x41e966e4.c) | `BaseBar::setBarState` | BaseBar：设置 BarState。 | 已注释 | — |
 | [0x41e966f8](0x41e966f8.c) | `BaseBar::BaseBar` | 构造 BaseBar 对象。 | 已注释 | — |
 | [0x41e96cf4](0x41e96cf4.c) | `BaseBar::entryChangedSlot` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x41e96fa4](0x41e96fa4.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<EventPrivateData,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e96fac） |
+| [0x41e96fa4](0x41e96fa4.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<EventPrivateData,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e96fac） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x41e96fb0](0x41e96fb0.c) | `QString::toLocal8Bit` | 功能未能确认；可见对 QString::toLocal8Bit\_helper 的调用。 | 待确认 | — |
 | [0x41e96fc4](0x41e96fc4.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
 | [0x41e96fd8](0x41e96fd8.c) | `BaseControlPrivate::BaseControlPrivate` | 构造 BaseControlPrivate 对象。 | 已注释 | — |
@@ -903,7 +903,7 @@
 | [0x41e9778a](0x41e9778a.c) | `QWeakPointer<QObject>::assign<QObject>` | 功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、internalSet 的调用。 | 待确认 | — |
 | [0x41e977b2](0x41e977b2.c) | `BaseControlPrivate::showReverseView` | BaseControlPrivate：显示 ReverseView。 | 已注释 | — |
 | [0x41e97818](0x41e97818.c) | `BaseControlPrivate::volumeChanged` | 调用 ComVolumeWidget::volumeChanged 处理状态变化。 | 已注释 | — |
-| [0x41e97930](0x41e97930.c) | `BaseControl::volumeChanged` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x41e9252c 尾跳到 BaseControlPrivate::volumeChanged(QString const&amp;, int, bool)，本件目标 0x41e97818。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x41e97930](0x41e97930.c) | `BaseControl::volumeChanged` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x41e9252c 尾跳到 BaseControlPrivate::volumeChanged(QString const&amp;, int, bool)，本件目标 0x41e97818。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x41e97938](0x41e97938.c) | `BaseControl::keyASRProcess` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
 | [0x41e979c4](0x41e979c4.c) | `BaseControl::KeyPowerProcess` | 功能未能确认；可见对 spappframework::ModuleManager::self、QMessageLogger::debug 的调用。 | 待确认 | — |
 | [0x41e97b18](0x41e97b18.c) | `BaseControl::keyPressEvent` | BaseControl：处理按键按下事件。 | 已注释 | — |

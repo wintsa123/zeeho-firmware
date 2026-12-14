@@ -6,7 +6,7 @@
 
 正文 195 · 未确认 77 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
-建议从 0x12084 → 0x12000 → 0x120c8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x120c8 → 0x12178 → 0x121f0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -113,11 +113,11 @@
 | [0x12000](0x12000.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x12024](0x12024.c) | `FUN_00012024` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x12050](0x12050.c) | `FUN_00012050` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x12084](0x12084.c) | `_FINI_0` | ELF 退出清理，0x261d8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x11bcc 调用 \_\_cxa\_finalize，再调用 0x12024 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x12084](0x12084.c) | `_FINI_0` | ELF 退出清理，0x261d8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x11bcc 调用 \_\_cxa\_finalize，再调用 0x12024 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x120c4](0x120c4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x120c8](0x120c8.c) | `nmea_property` | 返回表达式 &amp;DAT\_000261cc 的值。 | 已注释 | — |
 | [0x120d4](0x120d4.c) | `nmea_trace` | 功能未能确认；可见对 nmea\_property、vsnprintf 的调用。 | 待确认 | — |
-| [0x12110](0x12110.c) | `nmea_trace_buff` | 功能未能确认；可见对 nmea\_property 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00012132） |
+| [0x12110](0x12110.c) | `nmea_trace_buff` | 功能未能确认；可见对 nmea\_property 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00012132） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
 | [0x12138](0x12138.c) | `nmea_error` | 功能未能确认；可见对 nmea\_property、vsnprintf 的调用。 | 待确认 | — |
 | [0x12178](0x12178.c) | `nmea_gen_GPGGA` | 将调用转交给 nmea\_printf。 | 已注释 | — |
 | [0x121f0](0x121f0.c) | `nmea_gen_GPGGA_CP` | 将调用转交给 nmea\_printf。 | 已注释 | — |
@@ -149,7 +149,7 @@
 | [0x12c80](0x12c80.c) | `nmea_igen_pos_rmove_loop` | 功能未能确认；可见对 nmea\_random、nmea\_info2pos 的调用。 | 待确认 | — |
 | [0x12d60](0x12d60.c) | `nmea_gen_init` | 功能未能确认；可见对 nmea\_zero\_INFO 的调用。 | 待确认 | — |
 | [0x12db8](0x12db8.c) | `nmea_gen_loop` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x12ddc](0x12ddc.c) | `nmea_gen_reset` | 功能未能确认；通过 param\_1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00012de0） |
+| [0x12ddc](0x12ddc.c) | `nmea_gen_reset` | 功能未能确认；通过 param\_1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00012de0） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x12de8](0x12de8.c) | `nmea_gen_destroy` | 功能未能确认；可见对 nmea\_gen\_destroy 的调用。 | 待确认 | — |
 | [0x12e0c](0x12e0c.c) | `nmea_gen_add` | 功能未能确认；可见将 param\_2 写入 iVar1 偏移 0x14 处的操作。 | 待确认 | — |
 | [0x12e18](0x12e18.c) | `nmea_generate_from` | 功能未能确认；可见对 nmea\_gen\_loop、nmea\_info2GPGGA 的调用。 | 待确认 | — |
@@ -208,6 +208,6 @@
 | [0x14a48](0x14a48.c) | `nmea_atof` | 功能未能确认；可见对 memcpy、strtod 的调用。 | 待确认 | — |
 | [0x14a54](0x14a54.c) | `nmea_printf` | 功能未能确认；可见对 vsnprintf、nmea\_calc\_crc 的调用。 | 待确认 | — |
 | [0x14abc](0x14abc.c) | `nmea_scanf` | 功能未能确认；可见对 \_\_ctype\_b\_loc、nmea\_atoi 的调用。 | 待确认 | — |
-| [0x14d8e](0x14d8e.c) | `FUN_00014d8e` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014dc8） |
+| [0x14d8e](0x14d8e.c) | `FUN_00014d8e` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014dc8） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x1501c](0x1501c.c) | `FUN_0001501c` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
 | [0x15044](0x15044.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

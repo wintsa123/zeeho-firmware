@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、encrypt。以下功能依据静态注释推断。
+共享库 · encrypt、setkey。以下功能依据静态注释推断。
 
-- [0x10a90](functions/0x10a90.c) ELF 退出清理，0x270c4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x108b0 调用 \_\_cxa\_finalize，再调用 0x10a30 并将该字节置 1。
-- [0x10a00](functions/0x10a00.c) 按 Thumb 解码后可见直接调用 abort 终止进程。
 - [0x12dac](functions/0x12dac.c) 将调用转交给 encrypt\_r。
+- [0x12e10](functions/0x12e10.c) 将调用转交给 setkey\_r。
+- [0x10a0c](functions/0x10a0c.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 
 ## 调用线索
 
-[0x10a90](functions/0x10a90.c) → [0x10a30](functions/0x10a30.c) · [0x12dac](functions/0x12dac.c) → [0x12be4](functions/0x12be4.c) · [0x10890](functions/0x10890.c) → [0x10a0c](functions/0x10a0c.c) · [0x10bd0](functions/0x10bd0.c) → [0x10ad4](functions/0x10ad4.c) · [0x10bd0](functions/0x10bd0.c) → [0x10db4](functions/0x10db4.c)
+[0x12dac](functions/0x12dac.c) → [0x12be4](functions/0x12be4.c) · [0x12e10](functions/0x12e10.c) → [0x12dc0](functions/0x12dc0.c) · [0x10890](functions/0x10890.c) → [0x10a0c](functions/0x10a0c.c) · [0x10a90](functions/0x10a90.c) → [0x10a30](functions/0x10a30.c) · [0x10bd0](functions/0x10bd0.c) → [0x10ad4](functions/0x10ad4.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `80e1fc611ceaca25` 和地址查找待复核项。

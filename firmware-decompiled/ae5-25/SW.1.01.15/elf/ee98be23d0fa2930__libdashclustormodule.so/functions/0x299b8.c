@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：记录蓝牙通话转为空闲的事件，释放日志临时对象后发送无参 m_signal_mbtCallIdle。
 // 名称：dashclutorModule_btCallIdle
 // 地址：0x299b8
 // 组件：libdashclustormodule.so

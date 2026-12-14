@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、\_init。以下功能依据静态注释推断。
+共享库。以下功能依据静态注释推断。
 
-- [0x10f20](functions/0x10f20.c) ELF 退出清理，0x19ed4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10e34 调用 \_\_cxa\_finalize，再调用 0x10e70 并将该字节置 1。
-- [0x10e4c](functions/0x10e4c.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x10c70](functions/0x10c70.c) 调用 entry 并返回其结果。
+- [0x10e70](functions/0x10e70.c) 直接返回，伪代码中未见其他操作。
+- [0x119c0](functions/0x119c0.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 
@@ -29,3 +29,5 @@
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `63a7547f5eb4c58e` 和地址查找待复核项。

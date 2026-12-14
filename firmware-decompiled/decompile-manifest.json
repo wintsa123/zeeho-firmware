@@ -11,7 +11,7 @@
     "external": 38034,
     "entries": 397093,
     "functions": 358781,
-    "unconfirmed": 160934,
+    "unconfirmed": 160919,
     "truncated": 561,
     "candidates": 3398,
     "truncated_bodies": 397,
@@ -30,7 +30,7 @@
       "external": 38034,
       "entries": 363137,
       "functions": 324980,
-      "unconfirmed": 134616,
+      "unconfirmed": 134601,
       "truncated": 346,
       "candidates": 3398,
       "truncated_bodies": 229,
@@ -159,7 +159,7 @@
         "input_sha256": "27737bb895b36ce60011e074d79470993d4a27af3f5ccf76b543d290fbb5dacb"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/27737bb895b36ce6__hfsc_la-hfsc.o/decompile-index.json",
-      "index_sha256": "d126bd8e2a592862e021e8d1727e55628330cb476b08bc0b0cdd9b0bdcc46536",
+      "index_sha256": "e2ccacf899fb1200e5c27fc74d1b02a473256118c028ab1c707addac6e5ac72b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/hfsc.a/hfsc_la-hfsc.o.c"
       ],
@@ -215,7 +215,7 @@
         "input_sha256": "3994019f18a84eb9e4280508204dbc91773d3a8f2f056d2c34f9d1347da647f3"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/3994019f18a84eb9__blackhole_la-blackhole.o/decompile-index.json",
-      "index_sha256": "b65fc2f8b2acd8e504842e06d2607cd731c20f4004d9b18e0158319960ecb8df",
+      "index_sha256": "20e9120c89a5b0166b0270d0d79bb9cb5bf453a8d1845b69fbaf0d63fdcf1e48",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/blackhole.a/blackhole_la-blackhole.o.c"
       ],
@@ -270,7 +270,7 @@
         "input_sha256": "4071d921ebc497e1035e3dc96353c6faca604ae7744fe8aad9641de75f928c34"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/4071d921ebc497e1__htb_la-htb.o/decompile-index.json",
-      "index_sha256": "7dc8dd07afcb153ff4fdc0cada87fd8753f2bd68b1c4f4f05f04e9dbbfdca72b",
+      "index_sha256": "5597b326a2b5da5ab956ad8baaaf11fadb9074344b22cc9f9b2b7ff042e835de",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/htb.a/htb_la-htb.o.c"
       ],
@@ -326,7 +326,7 @@
         "input_sha256": "527c58ad27c32f65662a7876b78e67df52dfe7718c67047490c5a850b88c448e"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/527c58ad27c32f65__pfifo_la-pfifo.o/decompile-index.json",
-      "index_sha256": "e11f7ab3f2654e0035e066bedb341cd339dfeabbbf0c8663fdb6e987cb9c6693",
+      "index_sha256": "95a3763c8b527f0b0635cab3edf7de45336567d63dea05cc9d356ae5bc648aa3",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/pfifo.a/pfifo_la-pfifo.o.c"
       ],
@@ -382,7 +382,7 @@
         "input_sha256": "78359a08c9215205e1ba0e0a65b1897400f0822e87fc102155b9bd3413c6cf5f"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/78359a08c9215205__basic_la-basic.o/decompile-index.json",
-      "index_sha256": "3ecd18d838b92ee4fc4d362d079e2058b16685a64f014f6f66ec1995794e9dfe",
+      "index_sha256": "e8d7d406ba88cc2d402eada98225e73ffc7ce0c60ac8e0b8d0eeab8c414f6ca1",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/basic.a/basic_la-basic.o.c"
       ],
@@ -438,7 +438,7 @@
         "input_sha256": "a331d7f8aabe2a6f5d8f2d3ac31572d4e701ab3615c7566bf65ffcecad84d7b8"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/a331d7f8aabe2a6f__bfifo_la-bfifo.o/decompile-index.json",
-      "index_sha256": "40cd47bdd2a64ceea6327ee72afe8b61781a33ff97dadf957788b35a7ab68abc",
+      "index_sha256": "f7f5698c2c1c59f3130a5e754fa62a4173250fb5ff2411aab49ae2b386484790",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/bfifo.a/bfifo_la-bfifo.o.c"
       ],
@@ -494,7 +494,7 @@
         "input_sha256": "affeacff63a2a6333f105d9ed6d48103b425aa543889fddcf89479284811ebac"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/affeacff63a2a633__cgroup_la-cgroup.o/decompile-index.json",
-      "index_sha256": "dfb65b305448f85f6441c789685f2414b4097050853ec7d0487dee6fc15f7620",
+      "index_sha256": "a799166b3e355f12fc4a5fdfcdfa294b4e4bfe764cd5bd8f230a7e4076000e4b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/cgroup.a/cgroup_la-cgroup.o.c"
       ],
@@ -550,7 +550,7 @@
         "input_sha256": "cc7d8847c6c888946d9ee189eaa694504d323ae22554d0359c770816147477f8"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/cc7d8847c6c88894__ingress_la-ingress.o/decompile-index.json",
-      "index_sha256": "91877c714dedd190f0a384fadf49a441c11f161f1ac3e0cccfa73f34168d65fa",
+      "index_sha256": "67751f6a92d8f3ca2426ec1b5d5a035d5c2c3920722e7de1c4006a54db219561",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/ingress.a/ingress_la-ingress.o.c"
       ],
@@ -605,7 +605,7 @@
         "input_sha256": "d173732cc0bfb5149c3a0b8a1020618fe59adc7d518ae3e361d89508ca6940b4"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/d173732cc0bfb514__fq_codel_la-fq_codel.o/decompile-index.json",
-      "index_sha256": "0aa07852463b7842ff1f42c3f5e1c01a2b0cc0d472680720bf0c787478e42bf3",
+      "index_sha256": "a9073d93155beffb0d27a7bcc3ff74151a3701f76beb9464d6c581ada99827f5",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/fq_codel.a/fq_codel_la-fq_codel.o.c"
       ],
@@ -661,7 +661,7 @@
         "input_sha256": "efd5b0f2bb05e90b8a8010fb09e5b7825510281c7ce8870a2f7f193ab6e42c8b"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/efd5b0f2bb05e90b__plug_la-plug.o/decompile-index.json",
-      "index_sha256": "62e795b9f467038fb63159d0a1591e105896cbd67ba40894dc487d583808b45c",
+      "index_sha256": "7fe90c919709aba15696631ff3a6bc9470e8948a2e0a3644427431f2a76c28ab",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/plug.a/plug_la-plug.o.c"
       ],
@@ -744,7 +744,7 @@
         "elf_entry": "0x12849"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0091543f09339a99__ec_manager_service/decompile-index.json",
-      "index_sha256": "d6a3714d402e83dac2858fbebfed7dc0a2c59e81a58b6ed3a26e894479fbf644",
+      "index_sha256": "ee52eed5d341719a44572538c54a48d0a7b4ae62b5afcf56c16fc4dc7dcea36a",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/ec_manager_service.c"
       ],
@@ -828,7 +828,7 @@
         "elf_entry": "0x116fd"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/024be08efb528800__as_track/decompile-index.json",
-      "index_sha256": "c05f4752356509c672de35c576c5c4e072594fd019dd813b3d793bd8a6c81897",
+      "index_sha256": "92fd2bba477a7f6551031e47684ea746f4d1e2322aff8eacbfb2a1ec1c52690c",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/as_track.c"
       ],
@@ -869,7 +869,7 @@
         "elf_entry": "0x6d0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/029cd155f148adf8__linear.so/decompile-index.json",
-      "index_sha256": "90c6c9c196dbef98d948280642d2446b74fae18b9c24a939bff13972933edccc",
+      "index_sha256": "697976a9b82f70b7d8e80a9aa0e98c8bd99d857272401bf5cbb8a2e4841149f1",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/ts/linear.so.c"
       ],
@@ -951,7 +951,7 @@
         "elf_entry": "0x9d38"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/046f2a62b042972d__libqlinuxfb.so/decompile-index.json",
-      "index_sha256": "f6c1133a33b1722315d80a59225380d5a7d0c91aab56f6f144929000b6633301",
+      "index_sha256": "c309caa85116fce2ecb2c04349d9d53d05307a0d70fe1f0bc8ad95f9e05ec331",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/plugins/platforms/libqlinuxfb.so.c"
       ],
@@ -992,7 +992,7 @@
         "elf_entry": "0x42151cb8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/04e9e57f714a87ae__libz.so.1.2.11/decompile-index.json",
-      "index_sha256": "b282809beb98cf8f97a1452ef2f695030e32fc438c795a4130befaf617c76206",
+      "index_sha256": "ffb435739390b42cb24be8fa42bd16d10ec05cfc01a9e3fba54a792b40248888",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libz.so.1.2.11.c"
       ],
@@ -1033,7 +1033,7 @@
         "elf_entry": "0x44770"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0540a84069acf176__libprotobuf.so.8.0.0/decompile-index.json",
-      "index_sha256": "c9fc72a81d8c1e89911a56c9aae08db3e01719e231a29be81d2ac6b94c6e0803",
+      "index_sha256": "811712eeabaafba14532a20cf5b516821064a152b9e04eb1f122c8c659d1460a",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libprotobuf.so.8.0.0.c"
       ],
@@ -1197,7 +1197,7 @@
         "elf_entry": "0x41f978e0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/08030bd3bb2cf787__libappframework.so.1.0.0/decompile-index.json",
-      "index_sha256": "ac2cb3fb3be53f7fd26f8657b876ee49918cb922068a21974302c47466d8035f",
+      "index_sha256": "647ba6459d6023d28cd43a330053aa8103f30220acf28af90558023179c09abc",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/libappframework.so.1.0.0.c"
       ],
@@ -1240,7 +1240,7 @@
         "elf_entry": "0x420f4ed5"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0888314e70ff6a4e__libpthread-2.30.so/decompile-index.json",
-      "index_sha256": "0618951348a322fac44e4a103702e5cd9ba6f3c19b28058991cdfaec8f3da147",
+      "index_sha256": "672268c27260435aeabcc2990b8f88aa198241cad92f5cf3e0cadba2af3c6504",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libpthread-2.30.so.c"
       ],
@@ -1281,7 +1281,7 @@
         "elf_entry": "0x23c00"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/089ff2486cc687a4__libdirectfb-1.6.so.0.3.0/decompile-index.json",
-      "index_sha256": "04f0b1765ec5a2251589c9e75b1c43ded50947a5e6b1bdcd5b4f9a46653b7ea3",
+      "index_sha256": "55034298bf4493e4c0bd48a78ceb2838fa93a8a47a8a7b0624d32b2965b2784f",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libdirectfb-1.6.so.0.3.0.c"
       ],
@@ -1324,7 +1324,7 @@
         "elf_entry": "0x927c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0929d3e9b362a64f__speexenc/decompile-index.json",
-      "index_sha256": "2d72f1c32af81cc57f5b9ae0427b4bf79e83a4ef824d315b6d49c28587813227",
+      "index_sha256": "c4796c2c9f53b1f1159e692cdaf8d4e74d23ebe60028c81c1dc8b21c6d9cbf1e",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/speexenc.c"
       ],
@@ -1447,7 +1447,7 @@
         "elf_entry": "0xda0c8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0b91e9d5c91d2773__libGbtsTask.so/decompile-index.json",
-      "index_sha256": "d74e49977a4f8bbacf56beb003a40a94175d16dd8b674244c816b43960ddeec4",
+      "index_sha256": "fdd3d6b7e30b21f9f4dd53a7d6b9476699b18f7300fd4cf98bdad7f2310b6c5b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libGbtsTask.so.c"
       ],
@@ -1538,7 +1538,7 @@
         "elf_entry": "0x23b8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0bec7735be5e02f1__libresolv-2.30.so/decompile-index.json",
-      "index_sha256": "13a195975290f6e22ad2cafd9969d796fdca347c45c3cc36fea9ea6e64778770",
+      "index_sha256": "59b86d63f7d19a7a4b8d35bbbf83a04b3c2cb19b64b9ab35d82020487ed0a333",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libresolv-2.30.so.c"
       ],
@@ -1579,7 +1579,7 @@
         "elf_entry": "0x27d8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0c9e257ae77c69f9__libdevice_client.so.2.0.6/decompile-index.json",
-      "index_sha256": "62c4449739579aea0026f1a946a96f6603ad9d267e90fbea4bc76cc794830f45",
+      "index_sha256": "c1cc8604430b263ca8fb93f31d1197b994cc20b66aed191e2090655543ae3019",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libdevice_client.so.2.0.6.c"
       ],
@@ -1702,7 +1702,7 @@
         "elf_entry": "0x11bad"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0df5dfdf25780967__wpa_cli/decompile-index.json",
-      "index_sha256": "227d04d8fa8b7007dfaf43d4f782f4ae03e4c0b7e0b9ea1195e0f138ef94e15e",
+      "index_sha256": "3021a3bcba10d5e4389af8c2f682373afb8af0e80ef60b1e3fc79cef4294fbb4",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/wpa_cli.c"
       ],
@@ -1825,7 +1825,7 @@
         "elf_entry": "0x13ce9"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0e89b531df2dc926__as_server/decompile-index.json",
-      "index_sha256": "8125674abc73d7973aac15f16e88d2d6f4b50a7930e79ea4dfbbde9174bad935",
+      "index_sha256": "aa9e89c4bf14d1f464d43d2be998ff7fa384cb8477d5fbed8b84eefbd4a80fcb",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/as_server.c"
       ],
@@ -1948,7 +1948,7 @@
         "elf_entry": "0x8e0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0fc885ea889fdfad__libmemusage.so/decompile-index.json",
-      "index_sha256": "2468561d4aec3e87104a965de9df36fa6ab6a5f50877aefac0491625827a75d0",
+      "index_sha256": "d1d4bbf4ae276b1a003ebe2343db6639065a2d8c29f4231e287419b2a74947d6",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libmemusage.so.c"
       ],
@@ -1989,7 +1989,7 @@
         "elf_entry": "0x422017d0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/116f6538e14a1a6b__librt-2.30.so/decompile-index.json",
-      "index_sha256": "444fbc2e14de56f198bc642a66e40ae4b892649ed5f9379c68d9dd19fc6de086",
+      "index_sha256": "023964e0a8f0e39716783e31ca315b6181bed8eb550c7b83d7844c82a9bbdd53",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/librt-2.30.so.c"
       ],
@@ -2030,7 +2030,7 @@
         "elf_entry": "0xe228"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/11d9088a8e7652ec__libQt5Sql.so.5.3.2/decompile-index.json",
-      "index_sha256": "4e54413453ff0669b70c3c9dc1b0358544c54beba524229bd85a33d5c82711ba",
+      "index_sha256": "2be67222d7c4d91504cbc2cbebb8b53d18717d40f39f8ca9eecd99be9e94a0a8",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/lib/libQt5Sql.so.5.3.2.c"
       ],
@@ -2153,7 +2153,7 @@
         "elf_entry": "0x15e0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/14fce0302e26e64a__libswscale.so.3.1.101/decompile-index.json",
-      "index_sha256": "0d9e42246dc7f525fc7f06583dd427e6bba4d763cb50693657010c6666c2fa4a",
+      "index_sha256": "de5bc9c78d032d40e6710faa313faa1401945acba3b7ffac56b26edcdf1332ef",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libswscale.so.3.1.101.c"
       ],
@@ -2194,7 +2194,7 @@
         "elf_entry": "0x8904"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/15e4b5fa57299def__rtwpriv/decompile-index.json",
-      "index_sha256": "09fa5500135b8d29476dd04c3b8300ccf139296e209cd727b377b026974b5d6e",
+      "index_sha256": "b99cfcec1adde9409d622f6b14f0bedfd19482be56bd8f2bd094bea04fefa74a",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/rtwpriv.c"
       ],
@@ -2233,7 +2233,7 @@
         "elf_entry": "0x1762d"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/17b9863902276a52__networkmanager/decompile-index.json",
-      "index_sha256": "a090663426425106292c24a87b00d8e011a66a20483d53913cc0c2553ce10486",
+      "index_sha256": "0bd294900e0614fe31bb3be391160d5d4b367d944b3876dcabd040cba9fd5bc5",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/networkmanager.c"
       ],
@@ -2438,7 +2438,7 @@
         "elf_entry": "0x108f9"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1a0e18b639765043__dbus-uuidgen/decompile-index.json",
-      "index_sha256": "92be565246fc5e2e103e4064b5323cc7d4e643c1538c9dca4c8981a294c45e81",
+      "index_sha256": "4f9a61205593b2f68d6f509537bd9ce637606d1ba25f444c6d8d739dbae72eea",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/dbus-uuidgen.c"
       ],
@@ -2479,7 +2479,7 @@
         "elf_entry": "0x82a0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1a286136e90f3ebe__libnipcmodule.so/decompile-index.json",
-      "index_sha256": "9e4f8350ffc02a9ea2986e3be64a31aed54e89bb9668357a57fc5f178bac2fe4",
+      "index_sha256": "88a21fbd0eb58829f63bfe2ebea9b501ccc08b51e27f4fddc9d462a92cc7c614",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/default/libnipcmodule.so.c"
       ],
@@ -2684,7 +2684,7 @@
         "elf_entry": "0xd28"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1c18689a51191c0d__libaudio.so.2.14.4/decompile-index.json",
-      "index_sha256": "b7bb837ef76ae68ac8b8fd8aad7774846bbc4bcee51f161a1e5c1ece4e3eb658",
+      "index_sha256": "935d128d3b4f5358d208d3f61259814d398c043f5244757755d9d06cabd37cef",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libaudio.so.2.14.4.c"
       ],
@@ -2725,7 +2725,7 @@
         "elf_entry": "0x18f91"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1d6ce8bd7601fb1b__busybox/decompile-index.json",
-      "index_sha256": "4f1a660dfc6b8efe0a3f130da48bdf8ba4b8ef00b302a4a28034cb194ff4db9c",
+      "index_sha256": "ea24e3a5786c57d2c246524fb29495e1bfa32ae7375297f62f4276804cc200c8",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/bin/busybox.c"
       ],
@@ -2764,7 +2764,7 @@
         "elf_entry": "0x16218"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1de00ca88227b880__libnl-route-3.so.200.26.0/decompile-index.json",
-      "index_sha256": "94d97371fa617d40f009ee6a621c78a11f99e78a1e571ee08d8f3e2e9223b44b",
+      "index_sha256": "5b032a7bc65047155372aab500fcdc8c38a75fe727284f67393a8e156833238e",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnl-route-3.so.200.26.0.c"
       ],
@@ -2808,7 +2808,7 @@
         "elf_entry": "0x8190"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1e1163c7a718ac8d__libcurl.so/decompile-index.json",
-      "index_sha256": "edf317c783101140288285975762fad062404a38a9057b33e6ce6759389d6a44",
+      "index_sha256": "3cb3e55377719385ba7b054c98dbc40c4aba00f7a4a86a8e46e42af41141529b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libcurl.so.c",
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libcurl.so.4.c",
@@ -2933,7 +2933,7 @@
         "elf_entry": "0x10e49"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1f2b0eda0809b234__nandtest/decompile-index.json",
-      "index_sha256": "a30b9fa72f2ac2ee377efa4947204760a05b81578d453427a882b8adaea4389a",
+      "index_sha256": "fb915a5ea189281294c96c8359fe916f3b2ae7be58dda41655113c7a5d8cfd71",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/nandtest.c"
       ],
@@ -2974,7 +2974,7 @@
         "elf_entry": "0x1af78"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1f61614e8cbbfd39__libbluetoothmodule.so/decompile-index.json",
-      "index_sha256": "70c94c2f6210bd6bddc5c00473de8beaae4c104a01abff500f67d2013c6f4e30",
+      "index_sha256": "5bd05c9e0f503d7c0effa9210fc2d4aab2268c5ab16fb3dca1e8f7b8e716bb27",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/libbluetoothmodule.so.c"
       ],
@@ -2991,7 +2991,7 @@
         "external": 150,
         "entries": 1513,
         "functions": 1363,
-        "unconfirmed": 234,
+        "unconfirmed": 233,
         "truncated": 0
       },
       "body_sources": {
@@ -3017,7 +3017,7 @@
         "elf_entry": "0x11da5"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1f940adad25a6a45__nandwrite/decompile-index.json",
-      "index_sha256": "afbe5b53ad240ee160361a65295c1d3d69456594bc6ab2274aefdb3f9b464b79",
+      "index_sha256": "a311fbde850a2c172352427bbe3ea31e4f9245de7c7b11be719b73bcaffd79ac",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/nandwrite.c"
       ],
@@ -3058,7 +3058,7 @@
         "elf_entry": "0xd92c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1fcfc4961812f539__libasclient.so.2.14.4/decompile-index.json",
-      "index_sha256": "47ffb3a0409178bd1083b74210ad3af63910f870b48258be455e17ec8a011781",
+      "index_sha256": "87a3972a5b0995b4f48e0bfd671b8b6d309290b7480a19ba9ec01c9ac05c0dd4",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libasclient.so.2.14.4.c"
       ],
@@ -3099,7 +3099,7 @@
         "elf_entry": "0x71c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1fecc92eb823c8b5__htb.so/decompile-index.json",
-      "index_sha256": "7261b66a2a0d37885112a8497bca25aa3f170af9b20379ab1c78a52e4a4736db",
+      "index_sha256": "4f73de9774b1bf9e88927e3fe70f26fa3cfdc286addd50caab05f11d3022d70d",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnl/cli/qdisc/htb.so.c"
       ],
@@ -3222,7 +3222,7 @@
         "elf_entry": "0x1f18"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2343c311c5c93239__libqevdevmouseplugin.so/decompile-index.json",
-      "index_sha256": "8b2ea11c98601eeca078c8e148fc7cc12ac46031edff50a4332859c13c29f7ee",
+      "index_sha256": "6ce41c80e503357411366f0a93f3c019d5c8bbcc389bfb40bf525cb0da02807b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/plugins/generic/libqevdevmouseplugin.so.c"
       ],
@@ -3304,7 +3304,7 @@
         "elf_entry": "0x3e3c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/239c76bba8e6673b__libplaybackfunction.so/decompile-index.json",
-      "index_sha256": "9a0d36d3dc48c4311c843749522b2ef0c3556c8946944127f0ab3d6dbe601bca",
+      "index_sha256": "5d0f7c9602fd18bc04c37e3e7d271550a1fbda3a8727a3c5532dad0a4fd86dde",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libplaybackfunction.so.c"
       ],
@@ -3427,7 +3427,7 @@
         "elf_entry": "0x2e080"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/248032265badf432__libECSDKFramework.so/decompile-index.json",
-      "index_sha256": "3260160087a143ca95b6267a303e8ca130c3e716d1c48bc1d353427fe6cc4273",
+      "index_sha256": "1b3095590434f16dfd367525f640e17e582bb2d4dd7e8a085da76c57e82a71a4",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libECSDKFramework.so.c"
       ],
@@ -3511,7 +3511,7 @@
         "elf_entry": "0x2000"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/252b5da4d707d8bf__libnmea.so.0.5.3/decompile-index.json",
-      "index_sha256": "00333d7e35a15df0ab817e8bf308d948fe941fb6b38086528103ba3d4a3f1fd4",
+      "index_sha256": "d162541d3a2922ca1d63ecb8974a7040193b5b79126ad3b197e5de050d3795b9",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnmea.so.0.5.3.c"
       ],
@@ -3593,7 +3593,7 @@
         "elf_entry": "0x1878"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2615e619dbfe095f__libidirectfbimageprovider_mpeg2.so/decompile-index.json",
-      "index_sha256": "e5b94fbf9475635e41a90fcd81bb51942849120d1dc16f8b1f69cd48c3d151ba",
+      "index_sha256": "03823cf00e3be0256953045a09126381ac8601fa5ebb7983c5ab1eeb557eddfc",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBImageProvider/libidirectfbimageprovider_mpeg2.so.c"
       ],
@@ -3634,7 +3634,7 @@
         "elf_entry": "0x2618"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/261af8639643712c__libplist.so/decompile-index.json",
-      "index_sha256": "49875b4f84be42ab50880764e1cf2328666cc8e08693449b4be7252f2d99f50e",
+      "index_sha256": "8a43db3f93686613798cf4de3d5b36fd2e0752d1d6d68c91893f9d3019263a14",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libplist.so.c"
       ],
@@ -3675,7 +3675,7 @@
         "elf_entry": "0x5d20"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/26efb4a3cdbdbe25__libplist++-2.0.so.3.3.0/decompile-index.json",
-      "index_sha256": "c2e705b4f46f354989d53cc2d967544101b6816dc9e4a429ed1ffd136cd22483",
+      "index_sha256": "27217944bf4e0946bc5838d027173992856c1c157f6ef9c5fcfae024a335bbf1",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libplist++-2.0.so.3.3.0.c"
       ],
@@ -3883,7 +3883,7 @@
         "elf_entry": "0x605c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2bbe4b92b2fe39d4__libspwifi_manager.so.1.12.4/decompile-index.json",
-      "index_sha256": "8b63099416a1f2613ee381fba693de95493c03d3884efe8806481d80e1755bc6",
+      "index_sha256": "70d481029f7df923a6cf16b857739be47d2a477c7280b76a255a68da786c8b42",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libspwifi_manager.so.1.12.4.c"
       ],
@@ -3924,7 +3924,7 @@
         "elf_entry": "0x41e94708"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2bc5775b3b262d49__libcomviews.so.1.0.0/decompile-index.json",
-      "index_sha256": "99929556a0a8a9816a87d65c349661102269def30c0b1ed836d70f97d14572cc",
+      "index_sha256": "623bff7f8900c5da1a6417ff0f9c00f9e8309ab9f9df808a9fe97830562fcb39",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/libcomviews.so.1.0.0.c"
       ],
@@ -4008,7 +4008,7 @@
         "elf_entry": "0x6f98"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2c433aec941ae058__libGbtsDriver.so/decompile-index.json",
-      "index_sha256": "e2e8b1473eaeec2e2c18a1fa6cc3a403259814c427a7e2d380c0c53a2ac973d4",
+      "index_sha256": "c45d2df5ab20415e29cf5d681b9708e633ffee3209e2db300ab01e6d94d548fa",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libGbtsDriver.so.c"
       ],
@@ -4056,7 +4056,7 @@
         "elf_entry": "0x25f00"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2c74800f19b286b4__libprotoc.so.8.0.0/decompile-index.json",
-      "index_sha256": "eb4d0f3cc4e044cc4092af221d1a5d690659010a14ec05c21d30c51324f98e8e",
+      "index_sha256": "bbdd529a7b347f39f722fc888cba9f68bebf3ab4b5afc8f6ab625b754e322e02",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libprotoc.so.8.0.0.c"
       ],
@@ -4097,7 +4097,7 @@
         "elf_entry": "0xfb0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2c888fac7db72d45__libidirectfbvideoprovider_v4l.so/decompile-index.json",
-      "index_sha256": "971a5e6881b32389bc3bc9c6370aabc45b5edf99bfe86fb11eac58efd11f0dac",
+      "index_sha256": "3751da84301bfc866d2ff37001ff6ff108ac2494d58a3b490c657d8a514516aa",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBVideoProvider/libidirectfbvideoprovider_v4l.so.c"
       ],
@@ -4138,7 +4138,7 @@
         "elf_entry": "0x13189"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2d54e1636b535840__dbus-daemon/decompile-index.json",
-      "index_sha256": "3f0ee0f6a3896365241318dafa3cc3ecb2a5b90d2d09f9ecf49ab4c8eeb6b5bc",
+      "index_sha256": "694e6723480a7c86d67025129f1f396c1ee6d7b00a1c0ae9718171dac8b6826c",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/dbus-daemon.c"
       ],
@@ -4179,7 +4179,7 @@
         "elf_entry": "0x41d88c09"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2d6f32ad9e0a1e64__libc-2.30.so/decompile-index.json",
-      "index_sha256": "fe09bfaec6e47eed6aacad4f333ba034e3bbd3f812c9f2e8c4403e8cb78a7fe1",
+      "index_sha256": "571418c1834366a94ebc6f7aebb43d40ef074ddda88e03a47aef951ca5afa44d",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libc-2.30.so.c"
       ],
@@ -4223,7 +4223,7 @@
         "elf_entry": "0x10959"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2ddcc8bf7ccf928f__nf-ct-events/decompile-index.json",
-      "index_sha256": "62f723aba81982c35ab4f1c968742c1082266e7b0b65005cc5a84f0441f54c9f",
+      "index_sha256": "785b98b8b7a8d2cac622651b1bd847f1d43406bb6f0c6932f2b210dab4e2ea42",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/nf-ct-events.c"
       ],
@@ -4264,7 +4264,7 @@
         "elf_entry": "0x6210"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2e19de13cd7488ce__libservice_framework_2_0.so.1.0.4/decompile-index.json",
-      "index_sha256": "15460e4affa1ad0362e5ad5e49a78de89a02c3eae694d13d6a6cab484dd05493",
+      "index_sha256": "c13836ec821fc27ffa2c3a6aad5c0d7ddb384ddecab2c9278db17688bb61c42f",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libservice_framework_2_0.so.1.0.4.c"
       ],
@@ -4305,7 +4305,7 @@
         "elf_entry": "0x11e8d"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2e6e2eeb6071e8e4__tjbench/decompile-index.json",
-      "index_sha256": "3bbe739006c4818333d147d457185672649a70746303e10a2b2aa75e4152f5a9",
+      "index_sha256": "76f1e011a1343234d39d7f94fb6ef41bf387371df4ee757394498f8f680ba26e",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/tjbench.c"
       ],
@@ -4471,7 +4471,7 @@
         "elf_entry": "0x414d36a8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2f1666e5647a9636__libQt5Core.so.5.3.2/decompile-index.json",
-      "index_sha256": "b13bc2f31f4114c0a0f514804f3af10eb3300ec0bfac53819158bd9c99056105",
+      "index_sha256": "6bd2026691e9b502e160feaf483608d4cfe7cc3b6876c2c3e3330ff5a071fc12",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/lib/libQt5Core.so.5.3.2.c"
       ],
@@ -4636,7 +4636,7 @@
         "elf_entry": "0x10701"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/3253243fba26d3e3__servicemanager/decompile-index.json",
-      "index_sha256": "91bc444b2a410b92917a208820c549df2b3ea15c9bf62cb6bd7960f41eda299e",
+      "index_sha256": "c05e368fa95b184b37391a330e01fbd110a911643f96be021c90058c627324ae",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/servicemanager.c"
       ],
@@ -4677,7 +4677,7 @@
         "elf_entry": "0x11430"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/32ef3d71bfa0d133__libservice_framework_1_0.so.0.0.0/decompile-index.json",
-      "index_sha256": "12f995064442bd6365faa90bfea8611a7425ae6bb89eb0547d3384f3972a7eea",
+      "index_sha256": "939320ebd52a97a3aed0d872c5158c884e952d9aad6e86043df10007aa265383",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libservice_framework_1_0.so.0.0.0.c"
       ],
@@ -4718,7 +4718,7 @@
         "elf_entry": "0x10625"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/34e6e9f491cafa64__thermal/decompile-index.json",
-      "index_sha256": "3f63c6b282c50622a08668f6dd113e16f1c318f1e6dad5aebdf9128250e873e4",
+      "index_sha256": "bc5ef2cebe432930e9b9cbc17d2bb198af2d9ea7bb6d4249593512a741fced15",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/thermal.c"
       ],
@@ -4759,7 +4759,7 @@
         "elf_entry": "0x11ac1"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/35433b606a743863__hostapd_cli/decompile-index.json",
-      "index_sha256": "055245d9186ce134fdb6b703adb7a08f3396413a10d27dd6996c5893f9d0a0c6",
+      "index_sha256": "23f0ee695316d83f1d4ae16cf45ccda2a817a95c3ffe3916c081520fabfb3b22",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/hostapd_cli.c"
       ],
@@ -4841,7 +4841,7 @@
         "elf_entry": "0x2398"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/368694c62d4fd266__libexpat.so.1.6.0/decompile-index.json",
-      "index_sha256": "fd867b3e6a26fd4aa61335b14f95f74d5e5614dfe67b84f50ef42e275f20c1f7",
+      "index_sha256": "d7d9c803d6265f405880524bc0177231006bc8ef3d4cb6a108eb47b9386afdb7",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libexpat.so.1.6.0.c"
       ],
@@ -4923,7 +4923,7 @@
         "elf_entry": "0xe441"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/37a84ae70d966a04__gocsdk/decompile-index.json",
-      "index_sha256": "4538ec3343342d579d06ce6762bd029d3440950009bda1484b8dc5928f0fab81",
+      "index_sha256": "edc99ebafbddcba7c0f9fd829013a27ef7603fc2d290e8afd91400934bd3cd19",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/gocsdk.c"
       ],
@@ -5130,7 +5130,7 @@
         "elf_entry": "0x1860"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/3ab4ceb379a8301b__libspvendordata.so/decompile-index.json",
-      "index_sha256": "7858d7d44d28a07a694f3cff66b61de2bd7438d6a67bb3c98a6e312f8df7993e",
+      "index_sha256": "1dd3df2f01eab0e865ff30708003f633a5921deaaadc7323e5d0ff034c46e715",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libspvendordata.so.c"
       ],
@@ -5171,7 +5171,7 @@
         "elf_entry": "0x42015d98"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/3c2cffa7bbdc85ad__libdbus-1.so.3.8.12/decompile-index.json",
-      "index_sha256": "32e118ae91a5842a65ceffddcb151f13c067ade6bd0c5e4ca7356cb9e60ec31b",
+      "index_sha256": "12950574d1e5a6c40b0ec939b226fb71e0b2690d6e4fae20506e7209027b975b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libdbus-1.so.3.8.12.c"
       ],
@@ -5255,7 +5255,7 @@
         "elf_entry": "0xb80"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/3ca8d9503989fbb4__libmtdev.so/decompile-index.json",
-      "index_sha256": "ad11dfb6a772b07374e2d1f70584be13a7dfcd89dbb8fc43e7d8cc3d6fc2c87a",
+      "index_sha256": "8a486f5dae647c2e066915a25df9de90e591d3255639647d77f447cfdca5e6b7",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libmtdev.so.c",
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libmtdev.so.1.c",
@@ -5341,7 +5341,7 @@
         "elf_entry": "0x10d09"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/3d7a79c2bb9c15fa__procrank/decompile-index.json",
-      "index_sha256": "fae99668c3836d7bd053d4962ac853d4be021541d45c9f38c94fa0b054a9bff6",
+      "index_sha256": "c7e369c31f4878b233f8780e067b34f1198d7f7f0314136ded7df053844ae8c3",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/procrank.c"
       ],
@@ -5382,7 +5382,7 @@
         "elf_entry": "0x2e7c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/3db2092a8e6d3240__libnsl-2.30.so/decompile-index.json",
-      "index_sha256": "7b7b62a9066617f33597c69337c8dd4d515da4b428e2a73cc122167d9b890144",
+      "index_sha256": "a7b8b8f9a3694a48805d2ba4d8a0a88dacd59a11491cbb8c543dc502d7f5877d",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libnsl-2.30.so.c"
       ],
@@ -5423,7 +5423,7 @@
         "elf_entry": "0x62ec"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/3e16c497e0932a48__libwifi_common.so.1.12.4/decompile-index.json",
-      "index_sha256": "34cc4af80dd43c00a07544a231da55ff9af9cb801606f610c4d7e85e67b64bc2",
+      "index_sha256": "3327642b45e9748bcc2f06a78c464cf9ea08f5d627894d47eab4895be2a4d31f",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libwifi_common.so.1.12.4.c"
       ],
@@ -5505,7 +5505,7 @@
         "elf_entry": "0x113d5"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/3e8897ebbe5619a0__flash_erase/decompile-index.json",
-      "index_sha256": "9d49a7e1887058dc82c4f783428091080b54e14e5891d1de56706f0e72c4a049",
+      "index_sha256": "feb6be487ff4fd483a93f2730c13da8fa89451382bd29eeaec863a5cbb0024ad",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/flash_erase.c"
       ],
@@ -5546,7 +5546,7 @@
         "elf_entry": "0xa30c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/404a7a666158e4a8__glib-compile-resources/decompile-index.json",
-      "index_sha256": "ff2a14f6905d55b764b30d84d75de7fdf43e4b37dba2479d4cbe71e51e34c8c4",
+      "index_sha256": "b2262961cd7e757103880359673facc7733edc5e91ecf2cd3846a036e1d916d7",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/glib-compile-resources.c"
       ],
@@ -5710,7 +5710,7 @@
         "elf_entry": "0x18135"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/4244ea8131ae4c2d__device_server/decompile-index.json",
-      "index_sha256": "9b25c249c163d1c9aeb1a45e3581dbfc3832d8069593034889a927f3adf9a929",
+      "index_sha256": "81ad65ca44f8342be08354ca1785deca900aa477b93bc2b23e38d580fb62469b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/device_server.c"
       ],
@@ -5956,7 +5956,7 @@
         "elf_entry": "0x1370"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/44e6278deb53dfc4__libnss_db-2.30.so/decompile-index.json",
-      "index_sha256": "66811401b0e5ba00f3e8ffc1858d0df2a60510d12f3dbafdf134642e2cb38884",
+      "index_sha256": "3c5b2ceeecc72b2ca763088f459d59808fff6b0a69c9d98e14774eb4cde75dd3",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libnss_db-2.30.so.c"
       ],
@@ -5999,7 +5999,7 @@
         "elf_entry": "0x87c8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/452bdd461f348b35__libadriver.so.2.14.4/decompile-index.json",
-      "index_sha256": "2cd0cbbd1113524a033b1f59cd069da59d10b22ab9965a4bc03dda444517010f",
+      "index_sha256": "ea7232245233658037ce4c71a42e3445ee4406445a682f21f97dfd3f53075a04",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libadriver.so.2.14.4.c"
       ],
@@ -6040,7 +6040,7 @@
         "elf_entry": "0x1129d"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/4773f8520017d953__dfbdump/decompile-index.json",
-      "index_sha256": "f809478e51f3964e317e437aba936df31f12c073ed50604f710149588831b526",
+      "index_sha256": "2ee111b9bc3b96dbc6eacec882b166ece03fd5f2176a42cceb9ab8f57d0c7226",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/dfbdump.c"
       ],
@@ -6081,7 +6081,7 @@
         "elf_entry": "0x12250"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/47a827e34496f004__libgfortran.so.5.0.0/decompile-index.json",
-      "index_sha256": "13d89ccbd01a69d0e89c7bc1f527f77494f374555f433ad1c4aba0dc0f859eab",
+      "index_sha256": "336e070f1b2651602416ccbcbbc46879804eab4316e28082a7ae28d93e023891",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libgfortran.so.5.0.0.c"
       ],
@@ -6163,7 +6163,7 @@
         "elf_entry": "0x2c08"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/4816c48856aa21a2__libusb-1.0.so.0.1.0/decompile-index.json",
-      "index_sha256": "77746573041356d8b95131b45ffe50ce1d186a929632f330bd0aa1b23cd78131",
+      "index_sha256": "5c17125e67028bae01f477324c8ffab98185d75b293e80538842bdacd43441a9",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libusb-1.0.so.0.1.0.c"
       ],
@@ -6204,7 +6204,7 @@
         "elf_entry": "0x6d2c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/48b863e989879f05__libmedialibrary.so.2.20.4/decompile-index.json",
-      "index_sha256": "61493f8ae91488b20c56cb901f65bc3054f8a17d103ed469d4d7ddcaa1dd687c",
+      "index_sha256": "07fc2e85d54c354cfc599d596fa944eccdeebc3cb879721393c72697a9007c1e",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libmedialibrary.so.2.20.4.c"
       ],
@@ -6245,7 +6245,7 @@
         "elf_entry": "0x2cd8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/48da0adb70dad696__libqjpeg.so/decompile-index.json",
-      "index_sha256": "c909b15941e7b6eb429ab8830d11d3a1914b67d1842410282e7e92611c0e0d71",
+      "index_sha256": "bdc4520233e87c7f5e91478a9409c7ab03772b05d95582a0272a30e6f6b7b78a",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/plugins/imageformats/libqjpeg.so.c"
       ],
@@ -6409,7 +6409,7 @@
         "elf_entry": "0x1034"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/4c2b951076cfd473__libdns_sd.so.1/decompile-index.json",
-      "index_sha256": "c587aef5855fafd3f02a77a5ac407174fe2d6cae57158085eaead622845341d1",
+      "index_sha256": "be5f5dfb684dfe32cc854456ce56dbae80fe1a6757228459095bcd95f6105e76",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libdns_sd.so.1.c"
       ],
@@ -6573,7 +6573,7 @@
         "elf_entry": "0x26ff0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/4e382c837a1305c4__libbluetooth_service.so/decompile-index.json",
-      "index_sha256": "22512d861a69afe368001982b70376c969b4c84360265e85ee2717a981689a76",
+      "index_sha256": "fcaa0f763812b129f6b4c017009e90220efa152daba972c5cd8353ffc7dae691",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libbluetooth_service.so.c"
       ],
@@ -6655,7 +6655,7 @@
         "elf_entry": "0x112b5"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/5003583ba806d3df__djpeg/decompile-index.json",
-      "index_sha256": "558ea979379c749754e07bef4315c0918d105048bd66cda41b6ebd7b31c4f540",
+      "index_sha256": "12762f4fe9c5b2a1d90ee3882616497abdd0a1d9c68270b52803d82fd3e8ecf2",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/djpeg.c"
       ],
@@ -6696,7 +6696,7 @@
         "elf_entry": "0x46a8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/500e21328f6257d0__libubsan.so.1.0.0/decompile-index.json",
-      "index_sha256": "c3ac1b01a55cbe6dea111c1eccffb162ff887f7c211e91a04b91fa24e8ecceec",
+      "index_sha256": "412384727d34fdf581660302ca85fa25b759124dd3b766bf95f691aed17bdb4b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libubsan.so.1.0.0.c"
       ],
@@ -7024,7 +7024,7 @@
         "elf_entry": "0x5dc0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/5387cca1d159578a__libdirect-1.6.so.0.3.0/decompile-index.json",
-      "index_sha256": "fc78792c31888962207e4f332bed356b305d4112e332f1313681351a979dbbdf",
+      "index_sha256": "e8a12b1443d54ccaf0209fc5cb623a3f977dae26bf5cf4f20e98982b8054530b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libdirect-1.6.so.0.3.0.c"
       ],
@@ -7065,7 +7065,7 @@
         "elf_entry": "0x8b50"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/53a130a6cafe4657__libqoffscreen.so/decompile-index.json",
-      "index_sha256": "539cf49d543d364e610423cecc3e46776b0b68b674bcdf847e5b57f3c5e8ab93",
+      "index_sha256": "1527cdb4e6cc33f6d82515491d8f784e00d97f78c3bc16d76dbb711286deeb31",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/plugins/platforms/libqoffscreen.so.c"
       ],
@@ -7231,7 +7231,7 @@
         "elf_entry": "0x1a22d"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/5679ba03f7a309ec__wpa_supplicant/decompile-index.json",
-      "index_sha256": "17ccc9c79a33931758d55662b5781a60dd716d538d1cc79b55e66da0c968a293",
+      "index_sha256": "4c2b95c8428a324c918c0662f61cd91801f1a5a987be927e2ca2a0f706eafc02",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/wpa_supplicant.c"
       ],
@@ -7313,7 +7313,7 @@
         "elf_entry": "0x21ec"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/58030cce55031241__libqevdevkeyboardplugin.so/decompile-index.json",
-      "index_sha256": "ac9db213ee8253bbf7a040e391606b04bb1c701c2639995626bc6360a1019f00",
+      "index_sha256": "3260c1ca6d99d2dee790cf65c82dcd0b0e8e3026359812fbcd166020922ba94e",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/plugins/generic/libqevdevkeyboardplugin.so.c"
       ],
@@ -7436,7 +7436,7 @@
         "elf_entry": "0x7a40"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/592eee3438ee9631__libqtaudio_magicsound.so.1.0.0/decompile-index.json",
-      "index_sha256": "2bb6915b674d7c95f4f414f3d91e013eed4f826cfc8cfd8e3f4407d72e5dce14",
+      "index_sha256": "6f103861cb4d9efa75efa425d96f0801588a5103c46c95de203dde2aeb49c108",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/plugins/audio/libqtaudio_magicsound.so.1.0.0.c"
       ],
@@ -7518,7 +7518,7 @@
         "elf_entry": "0x117ad"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/5a56c348753a46f6__eggplayer/decompile-index.json",
-      "index_sha256": "6c6600f0e2946bf675e69e9ed1fbd2129c7d52cb00e04d6ac42a4538eea2d26a",
+      "index_sha256": "0f608375f796a0f8dcfc5ddb2663ebfbebab83ec0a8e78bbb69bcfc4f5decd7c",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/eggplayer.c"
       ],
@@ -7600,7 +7600,7 @@
         "elf_entry": "0x4c70"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/5b470b1e6486fd60__libbt_extra.so/decompile-index.json",
-      "index_sha256": "8205d084e1b371c657b179d9b8f0336e25c6ca49032894684f3e6e5e07602d89",
+      "index_sha256": "a86002e1d84c5b7ae41d948ed1a9be82d57421f2d2636cec8154dd6cfa245133",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libbt_extra.so.c"
       ],
@@ -7643,7 +7643,7 @@
         "elf_entry": "0x42096e5c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/5c48e5b437ef8006__libinfomodule.so/decompile-index.json",
-      "index_sha256": "96b079c4d5c5be3dd536edafa20a2935c7fc91aef03c4317d9fdaacfb166b204",
+      "index_sha256": "577364a8dab5c532ca30401dd6c701d94501842818bd039e94c3eb670eb5dcc6",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/default/libinfomodule.so.c"
       ],
@@ -7684,7 +7684,7 @@
         "elf_entry": "0xae28"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/5c5b8521cf710635__libqtaccessiblewidgets.so/decompile-index.json",
-      "index_sha256": "257fbf54ff3b9560c49cf1d25da16da42b0a31e4db233fc53e298919b2a814e9",
+      "index_sha256": "676d20f874615d70599d0267a6f4662eb62837eb068e2f6ed4c8c2e6524c7d5c",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/plugins/accessible/libqtaccessiblewidgets.so.c"
       ],
@@ -7848,7 +7848,7 @@
         "elf_entry": "0x10dc5"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/5ecfb7ff6714eb71__fw_printenv/decompile-index.json",
-      "index_sha256": "d526342fa9add947b3f70f8ebbd821e3f7f831a251e3a169472c285741813f2c",
+      "index_sha256": "c932a8eed42bae45722a0b1720cf2ec2ec4f85c645f264c616b9e96e181611bf",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/sbin/fw_printenv.c"
       ],
@@ -7971,7 +7971,7 @@
         "elf_entry": "0x18758"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/610345bd6aac961f__libusb_common.so.2.9.0/decompile-index.json",
-      "index_sha256": "6268388858703730511a8009db72e4d4eea5ada06d700456c8a05cd079e76bbe",
+      "index_sha256": "3b1a55f85be427e8dfae27b110b59bc5a404331d5283c83f35ea54d3514d92a4",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libusb_common.so.2.9.0.c"
       ],
@@ -8094,7 +8094,7 @@
         "elf_entry": "0x65f8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/62e9ee5e99c2b768__libnl-3.so.200.26.0/decompile-index.json",
-      "index_sha256": "58480312311ef1b3d6c879799575976f4f0eb3ab8cd31a1063dbe768a37555a7",
+      "index_sha256": "b801131b91110b38c4086629aa3fd70c4bb638cddf0a5b9363435159eb4f2ad5",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnl-3.so.200.26.0.c"
       ],
@@ -8258,7 +8258,7 @@
         "elf_entry": "0x9b28"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/656930b3d75bfbea__libqdirectfb.so/decompile-index.json",
-      "index_sha256": "0d31a422b76f67a7ae423211882154897a5079377485b1ea78b4d84bce29cfaf",
+      "index_sha256": "503904293aacea58c478f86fb409c3c1825d42d35fd9a424728629ab474caf7f",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/plugins/platforms/libqdirectfb.so.c"
       ],
@@ -8340,7 +8340,7 @@
         "elf_entry": "0x61d8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/67b71963d486457c__libwifi_common.so.1.11.3/decompile-index.json",
-      "index_sha256": "3d18514c9a113b99afc847a02514e19a5fa474ff29b114968a9eac41b39aba7b",
+      "index_sha256": "d63d89655c1018151af3d585a3b9c978ef4bf3b875a43ea3b80f7ed03c24cab0",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libwifi_common.so.1.11.3.c"
       ],
@@ -8381,7 +8381,7 @@
         "elf_entry": "0x7ba0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/67e4701ad9daac62__libavutil.so.54.15.100/decompile-index.json",
-      "index_sha256": "bc8718fbb18f10abebc47d253c6054af3080c54bd51af3a8f1510ff795696b2a",
+      "index_sha256": "71e8e77803f89dfa84aa80f6dbec52062491f4f44609eac6c605a178f2d0d1d7",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libavutil.so.54.15.100.c"
       ],
@@ -8422,7 +8422,7 @@
         "elf_entry": "0x421c0998"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/684b49f95b700e96__libdl-2.30.so/decompile-index.json",
-      "index_sha256": "2754dc07d82d092ee6adfb0377dfe93589270431ac8fe5eea269c9f6eb58fc5b",
+      "index_sha256": "0df2be80e1533288e275a3277bdd68759ce3399bf3a88ba3765eabd86eb9d49d",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libdl-2.30.so.c"
       ],
@@ -8504,7 +8504,7 @@
         "elf_entry": "0x115b1"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/69047fcda5e5f035__as_spaudiosetting/decompile-index.json",
-      "index_sha256": "86679b4bb4b4df9e90aceba331fb97682c2bcbb46bab7bbde4ebca524fd2eb89",
+      "index_sha256": "7ab89ffd7b95cca3a0069cfabb1eb8612cad028250bf7bc7c493e67ed8337b2c",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/as_spaudiosetting.c"
       ],
@@ -8586,7 +8586,7 @@
         "elf_entry": "0xe8b8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/69364faeb3db107f__libavformat.so.56.15.102/decompile-index.json",
-      "index_sha256": "22675fd0c67625f9a29b5791907b52aa723aa5b302f7583d3506ebc78cac3d1e",
+      "index_sha256": "8233a1aa16a35916a325e90e510016b53d75c8bec9ce392b9ea56f210477511b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libavformat.so.56.15.102.c"
       ],
@@ -8628,7 +8628,7 @@
         "elf_entry": "0x4ee0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/696b0fb66cc52288__libnetwork_common.so.1.1.2/decompile-index.json",
-      "index_sha256": "a702e314eae12fceec5ee53ef85749ddd55dc7eb7334d66fe9cad8e1d87720aa",
+      "index_sha256": "71860fef69a66d2a004ed3f9b6cd8b8b07f03a004158bb2c2f1bbdf959b4e261",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnetwork_common.so.1.1.2.c",
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnetwork_common.so.1.1.3.c"
@@ -8670,7 +8670,7 @@
         "elf_entry": "0x140e9"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/6985dce7a3cb7930__resourcemanager/decompile-index.json",
-      "index_sha256": "c848faa5b949183c0f6dbd1d26c69269b3296f25e3cdf4306b156ff9b88ed5c2",
+      "index_sha256": "49e36267b3d70874035ac21f8ecdd24d474a1cb39b32e13d56a9bbd3ab2da325",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/resourcemanager.c"
       ],
@@ -8834,7 +8834,7 @@
         "elf_entry": "0x2798"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/6cb9992747609823__libvolume_client.so.2.4.1/decompile-index.json",
-      "index_sha256": "ab69b44463e8f33bf571d6957cff44382330b90a604081dc4be69808b1f31179",
+      "index_sha256": "2cfadc98a3a6295f80defdc472b6e4b765564af51de4021194fc209d189f8176",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libvolume_client.so.2.4.1.c"
       ],
@@ -8875,7 +8875,7 @@
         "elf_entry": "0x113a1"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/6de15518796253f4__audioplayer/decompile-index.json",
-      "index_sha256": "86d257a6c61ef99eb71991bf62176b7caefa5138f574657d93e9fa70961be5ee",
+      "index_sha256": "adcc75031a6e352bcbd5efff9ce06a5fc6f13ec37f584ebeceaeda08ee0fdcc3",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/audioplayer.c"
       ],
@@ -8916,7 +8916,7 @@
         "elf_entry": "0x1a70"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/6dfac197282a4c4e__libz.so.1.2.8/decompile-index.json",
-      "index_sha256": "62bdc06697aff86369021a8bf63c7293010270d3701c6cbac2f68f04d0b9c61c",
+      "index_sha256": "e3798842165e5876c37853068f9e0050576aab9e54eb860e535335b00b1d392d",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libz.so.1.2.8.c"
       ],
@@ -9001,7 +9001,7 @@
         "elf_entry": "0xc1c8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/6ff639559cc98809__libQt5Xml.so.5.3.2/decompile-index.json",
-      "index_sha256": "3bce3db37efea443bf0ae48b4b40513e6dd0080807fc945567d2a57842356173",
+      "index_sha256": "b050cf60239ce5fb54357a25765f78c0e41fc9956d58a22c2d8dcba4784f683f",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/lib/libQt5Xml.so.5.3.2.c"
       ],
@@ -9208,7 +9208,7 @@
         "elf_entry": "0x14869"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/742cb7fe2dd7f94e__Launcher/decompile-index.json",
-      "index_sha256": "0af44dc6fab5659aad07810d40e06cc58456ba20da478b8b436a08bb87332bc6",
+      "index_sha256": "14ea00ebf1f6c086c0d2ff104173e34a090df5fbd0d59957142238f310aa628f",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/bin/Launcher.c"
       ],
@@ -9224,7 +9224,7 @@
         "external": 89,
         "entries": 289,
         "functions": 200,
-        "unconfirmed": 22,
+        "unconfirmed": 21,
         "truncated": 0
       },
       "body_sources": {
@@ -9249,7 +9249,7 @@
         "elf_entry": "0x1998"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/74a0d9d9514dca48__libQt5Concurrent.so.5.3.2/decompile-index.json",
-      "index_sha256": "cb8fc5c6655b99629a99f15ea90d2c0c661ac12e51db6c54c809fd9df22c26e0",
+      "index_sha256": "8b0aa59e6267d2644ec2ea35925b367d3c8e4e7055ec8c07a7682caccc4f8409",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/lib/libQt5Concurrent.so.5.3.2.c"
       ],
@@ -9290,7 +9290,7 @@
         "elf_entry": "0x41dc"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/752765ff9e97d0d5__libpowermanagermodule.so/decompile-index.json",
-      "index_sha256": "df781d4dd6dd06fa6d0fc23088a5eb315665e3256b5c65fc21206e7cd697ce7e",
+      "index_sha256": "b08dee97922aca68f2b424f57cde43b48eed5f4419227e2622e371cef7b77af7",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/libpowermanagermodule.so.c"
       ],
@@ -9413,7 +9413,7 @@
         "elf_entry": "0x2e70"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/767b7019d3548cbf__libvideoservice.so/decompile-index.json",
-      "index_sha256": "a79cf50e5c96d343efde76fc045479c7df90fd4aff9557370bb7c3178da658b2",
+      "index_sha256": "f4be52e8fec343bad16af8dbf1ad19ea6572fab13b9aa038560a5047a821c508",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libvideoservice.so.c"
       ],
@@ -9495,7 +9495,7 @@
         "elf_entry": "0x9a8c0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/decompile-index.json",
-      "index_sha256": "c60258e907e95519d57bb163388f9eb564e37a19a1004f52f38c9fc908696de4",
+      "index_sha256": "598fdd0a9db58a6f24a5ab7dcf28c50b8436fed7b0c1c9fbae4506991e3b5e6d",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/activity/default/libdashclustoractivity.so.c"
       ],
@@ -9537,7 +9537,7 @@
         "elf_entry": "0x3540"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/7875e463d45754ee__libfusion-1.6.so.0.3.0/decompile-index.json",
-      "index_sha256": "d85231c42cab5496c7ea94ca37259cbcda7b7774ab7a0740f4adb6473a6207ac",
+      "index_sha256": "7cb3e47b3c6d5fa605deb0eb9a92a09b24d25f9f727793a7bb99ae3a95b6cf46",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libfusion-1.6.so.0.3.0.c"
       ],
@@ -9578,7 +9578,7 @@
         "elf_entry": "0xfa0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/78bff8c253e00050__libidirectfbimageprovider_png.so/decompile-index.json",
-      "index_sha256": "e2fca14ad93916b6a207ac75c01b5342ad41a79d8e9174c4af80aa26963d12d4",
+      "index_sha256": "fecca48c255bd9d5a5a6ebe7d829037c90db5a080d57e64142dbb73bde434c72",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBImageProvider/libidirectfbimageprovider_png.so.c"
       ],
@@ -9619,7 +9619,7 @@
         "elf_entry": "0x421a12a8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/78deb020e57a2caa__liblog.so/decompile-index.json",
-      "index_sha256": "8f8f4002ebe02581bf06eaacec4194cd53e3e62fc9b6e8c79259c9efd5bff780",
+      "index_sha256": "9442c6e7181fd15a44cde8176fa2f5db1d83b04c2067883487c421930df8384e",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/liblog.so.c"
       ],
@@ -9865,7 +9865,7 @@
         "elf_entry": "0x386d0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/7d4a2c87ab55d8af__libcfeasyconnect.so/decompile-index.json",
-      "index_sha256": "59dd443daec3bda58e81b0bc677fce81684349f77a991c74c65da7166becbf8a",
+      "index_sha256": "228a9263618a68073fd62b1ee3206f70773b1a3bf7fa0d71fdbaf4c8818bd4b0",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/activity/libcfeasyconnect.so.c"
       ],
@@ -10195,7 +10195,7 @@
         "elf_entry": "0xdd0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/811bcafd45eca177__libidirectfbfont_ft2.so/decompile-index.json",
-      "index_sha256": "b582c7b39fe2bbee38fe0ffbfddf92708527e1d8f8179e564d2ca3e743bc38a4",
+      "index_sha256": "7a05c932a247e3d94bb82f16fca15dc49a05119c7e48b32fbb38ef75b733ff86",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBFont/libidirectfbfont_ft2.so.c"
       ],
@@ -10277,7 +10277,7 @@
         "elf_entry": "0x14e8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8342156c0f5f4778__libcorkscrew.so/decompile-index.json",
-      "index_sha256": "491cd7b556918d0b52dd2fe55ed051abff703810220e49b8e8923691f1cd2152",
+      "index_sha256": "13a0fefb5c38451f95e84bfe2aab01bd94053585021944d4ac9b993117ab1fa6",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libcorkscrew.so.c"
       ],
@@ -10318,7 +10318,7 @@
         "elf_entry": "0x20d60"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8345475ab3b62a71__libbt-ipc.so/decompile-index.json",
-      "index_sha256": "3b301cea01048d5708b4fa8ab35aaadafd4d4583f7513c90ab05947242a97834",
+      "index_sha256": "51adf3e01d6934c339bfbeac66bf3b81a4bf6a5084aa497516ae1af8776b7491",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/BW2231/libbt-ipc.so.c"
       ],
@@ -10404,7 +10404,7 @@
         "elf_entry": "0x1a4c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/83f07417e6825778__libnss_files-2.30.so/decompile-index.json",
-      "index_sha256": "37af853121436813cb067eaca7d8dc69133acf018bffebb0c68129c2ed1c7f04",
+      "index_sha256": "17e7e51bd00056fa34a0488cae287e7e9cb6ef19db2deec99276a562033df8fc",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libnss_files-2.30.so.c"
       ],
@@ -10445,7 +10445,7 @@
         "elf_entry": "0xa94"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8459f4fc6ee9d591__libts.so.0.7.1/decompile-index.json",
-      "index_sha256": "69c3254b969e077ab8190f43cc531ad98ee0d6db1447fd110c3fdda1c9a24af0",
+      "index_sha256": "5733d35cf9ed6909909bc5e41a9ccb8161809698fffcbdd918fb9f02e0007e6f",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libts.so.0.7.1.c"
       ],
@@ -10486,7 +10486,7 @@
         "elf_entry": "0x17b0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8477e054a7975ecf__libgocdfu.so/decompile-index.json",
-      "index_sha256": "e3c7918fc1e3456af0675c296a6ddcb68a2394be42ba377b9792ea77edc41427",
+      "index_sha256": "1042faca8953b7aac6d6680d6cb70475dee6d2f079b2933b6e3f9c20910b1f96",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libgocdfu.so.c"
       ],
@@ -10527,7 +10527,7 @@
         "elf_entry": "0xf68"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/84a3986b7f067b7f__libthread_db-1.0.so/decompile-index.json",
-      "index_sha256": "c0cf4b092caf4a6335429aa9298a75a4847bf4beac8423f2d0e61cc067a9b078",
+      "index_sha256": "432b6f293fb7742bec673490cb0123028edb2259a6976dcb1bd93f21d8f0267d",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libthread_db-1.0.so.c"
       ],
@@ -10611,7 +10611,7 @@
         "elf_entry": "0x2034"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/86497437fe8df17a__libspchannel.so.2.20.4/decompile-index.json",
-      "index_sha256": "9bf827ec07752ecd22c72538ebf4db87a631d1d64a84e405e65e9df2ac42adc0",
+      "index_sha256": "88967ce53a3c37fbbfb97eb2786e494842d474326cf75273b9c98f3fee6f36cc",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libspchannel.so.2.20.4.c"
       ],
@@ -10652,7 +10652,7 @@
         "elf_entry": "0x36ac"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/868eb91e9d2037cc__libdispap.so/decompile-index.json",
-      "index_sha256": "96e04c4a85e10c72f76ea3658326156de3f8102274292a671a8106c452c4205b",
+      "index_sha256": "79d8c99cbbbaf9aa4e4bb00294496b2cca2d4dc8ef59003e812e760e35e7c8fa",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libdispap.so.c"
       ],
@@ -10941,7 +10941,7 @@
         "elf_entry": "0x420548c0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8a59b35734790d4f__libpng16.so.16.37.0/decompile-index.json",
-      "index_sha256": "9ce66637f02ed3c87e9e90725c5a3274d99d5c890b68a87da01c37a62d7abd37",
+      "index_sha256": "4ddb5e49c8124eab4981a2ad5da55a4cdaf5fdc6cf372896679af632d90e9316",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libpng16.so.16.37.0.c"
       ],
@@ -10982,7 +10982,7 @@
         "elf_entry": "0x54818"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8a9f8bdda003995b__libsetupviews.so.1.0.0/decompile-index.json",
-      "index_sha256": "5f3cae912fb55d7b8550f3d529946a032f892035755046981f4a439adc251325",
+      "index_sha256": "2fb2e1864f2987a0b9abb1dbb6b7519fbb732890a1875e4746001eaf06d54da0",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/libsetupviews.so.1.0.0.c"
       ],
@@ -11064,7 +11064,7 @@
         "elf_entry": "0xb8f0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8b1fb7408c4f9ba6__libutils.so/decompile-index.json",
-      "index_sha256": "2b69ff1ccd048f94739bb6621b8aa785103ccdf60e4c7e4a4448eae5ce847aa9",
+      "index_sha256": "f292a94c908b0b56aca889c2b0bd28becd3899a44a76081f898481e18ad5a810",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libutils.so.c"
       ],
@@ -11105,7 +11105,7 @@
         "elf_entry": "0x1678"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8b3bd96572f06650__libopus.so.0.5.3/decompile-index.json",
-      "index_sha256": "aeb16fa2b3770dbce9035f26bee0d56efcc68fdf82768c13841c6f61d26c359a",
+      "index_sha256": "24b4db43007eb768d610475a4d859effa3111a64e2c7cca2c7cfc84ba0d3aeca",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libopus.so.0.5.3.c"
       ],
@@ -11228,7 +11228,7 @@
         "elf_entry": "0x3e8c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8de8b326862f9905__libusb_client.so.2.9.0/decompile-index.json",
-      "index_sha256": "0df4b397e78f33a501066bb2c23ef26967c732b24661f5f885a619bfeca1c010",
+      "index_sha256": "0400c2aed95b0e48f210f133e8c65e74713ec1ec262b47018268dd589aaa8961",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libusb_client.so.2.9.0.c"
       ],
@@ -11269,7 +11269,7 @@
         "elf_entry": "0x583c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8f07c527f2e7d8f7__libsppfc.so/decompile-index.json",
-      "index_sha256": "db17fb3852f11f766b553dfa50381c3cc5addd06a4ebd83e2fd194714649293f",
+      "index_sha256": "30d27cbb7f309966398ad06a6d93a03bea7f71dc75a2418404129750569c9bc6",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libsppfc.so.c"
       ],
@@ -11310,7 +11310,7 @@
         "elf_entry": "0x10d09"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8f68be288fe2a672__flashcp/decompile-index.json",
-      "index_sha256": "0a4a55cd88861d6b0b08a28b7ec8a70da37afcfeac72d8858e7aa319f9f69daf",
+      "index_sha256": "18567dc48652d9c3d826cadfef39d779798dec9d75d03944c34d29cf9f19f216",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/flashcp.c"
       ],
@@ -11351,7 +11351,7 @@
         "elf_entry": "0x6bb0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8fee5b8d6914b398__libsqlite3.so.0.8.6/decompile-index.json",
-      "index_sha256": "5bf9d3be8c5b22649321f93123856520078bdb5f5c0a6d6c389671c764dc524f",
+      "index_sha256": "92121855c6e64f3c990ed8b6170b2114f7ad81f2e66517239cb26ca66718656e",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libsqlite3.so.0.8.6.c"
       ],
@@ -11437,7 +11437,7 @@
         "elf_entry": "0x35d8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/916698f4f53fd7cb__libplaybackservice.so/decompile-index.json",
-      "index_sha256": "b97f0583c27add32fd073110656647154a55ed2547433c5b76e013fc80bbc358",
+      "index_sha256": "646ae4c389c5d63950312cd354487b926b6ee20d57f3efd53974111148ae1213",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libplaybackservice.so.c"
       ],
@@ -11642,7 +11642,7 @@
         "elf_entry": "0xb890"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/9809d3b501d1cc21__libprotobuf-lite.so.8.0.0/decompile-index.json",
-      "index_sha256": "00bf1e184e5b90b1a496314157b5fc74b326362038da09f4206c7496b2d83475",
+      "index_sha256": "f2c20f2bd6584e8dc9304aa6a80f36603a2d34166efc73276bd79c7fdaea0202",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libprotobuf-lite.so.8.0.0.c"
       ],
@@ -11683,7 +11683,7 @@
         "elf_entry": "0xa10"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/9814e58551d2e694__libbt_pfc.so/decompile-index.json",
-      "index_sha256": "7561e7d56c9f2cf28bf5374feb02a180f39711c471c0d9bfadc9852ef1910c0f",
+      "index_sha256": "11bb261efeb870a535e61965a8c452fa54d7dcc70d4b795563d26ddd855ba224",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libbt_pfc.so.c"
       ],
@@ -11848,7 +11848,7 @@
         "elf_entry": "0x828"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/9a3384a470e75720__libtransport.so.1.0.2/decompile-index.json",
-      "index_sha256": "9fdab426ed88e2a1c2e9d1c9916389be93dd26748789daf68711cc13dd52e353",
+      "index_sha256": "7f3d3b6a69e695e445afd4d36d1d574cfbf34f7405efce1620b0765f8f32f94d",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libtransport.so.1.0.2.c"
       ],
@@ -11889,7 +11889,7 @@
         "elf_entry": "0x1f2c8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/9a6a41a3395570ae__libxml2.so.2.9.4/decompile-index.json",
-      "index_sha256": "c15001a85da7080ac77db99e842631a97b7fc8405c53c1ac02c66e3c61558cf2",
+      "index_sha256": "fcd772f65b5d244a2ec4d2ed579b7be40d107995c990245b444cb196d79b0087",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libxml2.so.2.9.4.c"
       ],
@@ -11971,7 +11971,7 @@
         "elf_entry": "0x12038"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/9ae26c44a36bd774__libssl.so.1.1/decompile-index.json",
-      "index_sha256": "32ef22272880b57f5ebb9dbdc8308d9561091d9fd35085d3bbb0c04d8a225e8b",
+      "index_sha256": "ce662ce44e865ffff7e49bb54173cedf4747b6dbbfe69e45febeae4546a0373e",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libssl.so.1.1.c"
       ],
@@ -12012,7 +12012,7 @@
         "elf_entry": "0x1d6e0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/9b9e4da323b1b4cc__libxml2.so.2.7.8/decompile-index.json",
-      "index_sha256": "518be75454e93b2f2081612efe8b405779709fb451abb6318a79d454f69c0ccb",
+      "index_sha256": "5939e22a2acefe1a55b0dba307e6da259085b13416da64342d32aed98200d3ae",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libxml2.so.2.7.8.c"
       ],
@@ -12135,7 +12135,7 @@
         "elf_entry": "0x19a8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/9c91d945bc30dfdb__libdirectfbwm_default.so/decompile-index.json",
-      "index_sha256": "c9fd08cc581317bc7998b166d6aec25f949dab4efaa27bd398cae45ea65aa3f4",
+      "index_sha256": "641471bc92ca2508e7e215688ac02ef19737fd175e777068fede89a679f5ba09",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/wm/libdirectfbwm_default.so.c"
       ],
@@ -12176,7 +12176,7 @@
         "elf_entry": "0x11111"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/9d295f0e251a7cf7__dfbfx/decompile-index.json",
-      "index_sha256": "56b3dbc1c5130f7f642f8439808b9154b7480bbf15f9727215094a129f45adc4",
+      "index_sha256": "9746a3c3be36193851926b738a895e7e5e88baadea672a8864a6a49f768fba6e",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/dfbfx.c"
       ],
@@ -12340,7 +12340,7 @@
         "elf_entry": "0x2528"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/a0b13ce1304360d3__libfdk-aac.so.2.0.1/decompile-index.json",
-      "index_sha256": "c44fbfd9fe51954f66759ab2db77fe948923a9d9e668e877a9df0fbbdbb93b62",
+      "index_sha256": "b34358babe37bf185f05a32017d26e44d4515783699e2968af068de8ec3bcd63",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libfdk-aac.so.2.0.1.c"
       ],
@@ -12381,7 +12381,7 @@
         "elf_entry": "0x1125d"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/a2cb5ee66a2ff93d__dbus-monitor/decompile-index.json",
-      "index_sha256": "c163ca47d07c6a0eebf496db455f3a928cab6e34ba84a4e6462697dc56f38902",
+      "index_sha256": "e65aa746ea7b7f85768b00c931ce0fbdc23e04d461c046ad76d555882fa85797",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/dbus-monitor.c"
       ],
@@ -12422,7 +12422,7 @@
         "elf_entry": "0x7d70"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/a3866a6433706791__libgomp.so.1.0.0/decompile-index.json",
-      "index_sha256": "1354a4e63a21755603614c7420297e9a513f91e07cbe295818f0b97afca5d24c",
+      "index_sha256": "f7f49139096054751c4f5f68d13b997d45b686a5494c81fb29e43b252b6037d7",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libgomp.so.1.0.0.c"
       ],
@@ -12504,7 +12504,7 @@
         "elf_entry": "0x18a60"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/a4e36ed1d5a8fb76__libbinder.so/decompile-index.json",
-      "index_sha256": "e92ffcc175c778d77ed590b32f2ae3509e0b332b1dab23295d95438133bcbfa2",
+      "index_sha256": "7d6a98b75cb130c7be6bc3994154aed4d819ecf5daf6e29c3f329eb7d9aec9b9",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libbinder.so.c"
       ],
@@ -12545,7 +12545,7 @@
         "elf_entry": "0x1c408"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/a61f742ae43a2b13__libvehiclesignalmodule.so/decompile-index.json",
-      "index_sha256": "72a9f9d35dffddcfffd959dfff774f0dfd6e32c6a6dacff9a5301452ea9d86cd",
+      "index_sha256": "049c6b4bce130a089e4ae7830f84192af6e308827000b76aa092cfb5872dee62",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/libvehiclesignalmodule.so.c"
       ],
@@ -12561,7 +12561,7 @@
         "external": 255,
         "entries": 1414,
         "functions": 1159,
-        "unconfirmed": 228,
+        "unconfirmed": 226,
         "truncated": 0
       },
       "body_sources": {
@@ -12586,7 +12586,7 @@
         "elf_entry": "0x20638"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/decompile-index.json",
-      "index_sha256": "eeb256bc45936e434431beb59cafa203a663866c9e8e79d46c1332726a8cede4",
+      "index_sha256": "668dce2b4bb50dd5392aef622da2949302a7e22e39f255f46ad84ebc90415241",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/libapis.so.1.0.0.c"
       ],
@@ -12670,7 +12670,7 @@
         "elf_entry": "0x6694"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/a7d8397efe98f739__libbt936module.so/decompile-index.json",
-      "index_sha256": "cbb52f0fa99e3b155e41206928e3cf4aec676a716172f01332bbe0cd0b6811c8",
+      "index_sha256": "66057cee0330690ddfa96421964ef9522f180f11bf13428f551988fef23d31ae",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/libbt936module.so.c"
       ],
@@ -12793,7 +12793,7 @@
         "elf_entry": "0x2be8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/a97ec21d73c363a6__libspeasyconnect.so.2.3.16/decompile-index.json",
-      "index_sha256": "46f775cf1c365be9dc2dae1c01cd29f8ea4f3b0269c6f823abc2db7074981f3f",
+      "index_sha256": "d40784dd149b15c460112f32872c7f894dac041afbca00671074e945b05f232b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libspeasyconnect.so.2.3.16.c"
       ],
@@ -12998,7 +12998,7 @@
         "elf_entry": "0x3134"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ac544f5595966a74__libuevent_observer.so.2.0.1/decompile-index.json",
-      "index_sha256": "7c6326409af79859eea87d092a24d836231b3d37dadeb968c98b057275b2f4be",
+      "index_sha256": "c037bd454f3bd57ac9f209926f7cdeffad841bf4f52a21420b74b8ab39e3cfec",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libuevent_observer.so.2.0.1.c"
       ],
@@ -13205,7 +13205,7 @@
         "elf_entry": "0x420cf488"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/b05ce8d43cd0453b__libgcc_s.so.1/decompile-index.json",
-      "index_sha256": "dd73e8cbeecf37fa92b11030be77f97a4e1bf7bf4effb48403189f8fc604a0e0",
+      "index_sha256": "2966f41f61ffc0e2ac4c01ed52fdba0cfc1ed1354b88502c1c2f8f546ee2d4df",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libgcc_s.so.1.c"
       ],
@@ -13246,7 +13246,7 @@
         "elf_entry": "0xda098"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/b0708b8d70f296d4__libECSDK.so/decompile-index.json",
-      "index_sha256": "8ce71cadbd0f0124f43bdf20b572afe2d04afdbedde25642b2a7f9f505a0c143",
+      "index_sha256": "5cc69b8bca5a081d1a9f0d6f43d524af73e9f46816552cdb6fc99fbc18832698",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libECSDK.so.c"
       ],
@@ -13290,7 +13290,7 @@
         "elf_entry": "0x1144d"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/b08c75857dcd12d5__uirender/decompile-index.json",
-      "index_sha256": "21083f489c9bfc7ece60b0462a1835f7d4c15830b3121dc3c0f8d20d1ba33f3a",
+      "index_sha256": "1f2296b8f505344e647c6453f0f746ffc9306c18030840abb24d5fef8a7ccb96",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/uirender.c"
       ],
@@ -13372,7 +13372,7 @@
         "elf_entry": "0x8a78"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/b11f241821a60768__libGAL.so/decompile-index.json",
-      "index_sha256": "f5834229e5d9863707efc8d30dd8f3de708aff2be31e8620f0217514c975b832",
+      "index_sha256": "6abff867a9b4e7abdd8d14d9bfd8c8fe5ecb05d986ef5cede7b2653cddbe1548",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libGAL.so.c"
       ],
@@ -13577,7 +13577,7 @@
         "elf_entry": "0x2aa0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/b3f24538e88a050e__libjpeg.so.62.2.0/decompile-index.json",
-      "index_sha256": "887bf866f1830058bd23aef6739a6555516d99c86982e6cd8f14805e0645ff65",
+      "index_sha256": "c159c1cbc37ce48f6f885ae82c80274691a5c693e2e6e52d7d519ae0a45bb29c",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libjpeg.so.62.2.0.c"
       ],
@@ -13826,7 +13826,7 @@
         "elf_entry": "0x126e5"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/b64546b9b8774309__adbd/decompile-index.json",
-      "index_sha256": "a053db8aaa20c3e3a2000bf56169e0848a59c07def255063c76ca1e7777f118a",
+      "index_sha256": "96c1c8e478a5a21cd35656ad5c2327a1628c4635aee139607230547ce684cdea",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/sbin/adbd.c"
       ],
@@ -13867,7 +13867,7 @@
         "elf_entry": "0x4798"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/b6dfd55f819111ef__libpng16.so.16.2.0/decompile-index.json",
-      "index_sha256": "b5c1f7e7d2b05628c2c7882297aa3389f4d5fad9ab04b108d623103b89288675",
+      "index_sha256": "a26020abcbb28ceba0912b47e2b5dd5e170fc85c2afdc3d333081d2cf07996e8",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libpng16.so.16.2.0.c"
       ],
@@ -13908,7 +13908,7 @@
         "elf_entry": "0x3140"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/b751fd79e429948c__libxrpc.so/decompile-index.json",
-      "index_sha256": "4aff8b589d10b0db1480d5d0ba82191a5c32769bc2a379372171c17e13b775fb",
+      "index_sha256": "3901299c0cd9faa1937ead6ba8e166c516387790d91622b6741771084e72d2f3",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libxrpc.so.c"
       ],
@@ -13949,7 +13949,7 @@
         "elf_entry": "0x5910"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/b764c16a61c513d2__libbt-vendor.so/decompile-index.json",
-      "index_sha256": "175b8db3bb318a7ba66766ab0cafffaea7af0b60231a7c123d3f949d4241f3ed",
+      "index_sha256": "743b03e0b4486908d6dd36093f886ebf303f2e611440d5f7c161464bd2aedece",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libbt-vendor.so.c"
       ],
@@ -14113,7 +14113,7 @@
         "elf_entry": "0x41acd2d8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/b8c94e0b1bc16be0__libQt5Gui.so.5.3.2/decompile-index.json",
-      "index_sha256": "f1e53a354310b8ad6fdde016eb7c5f004fa639d02b7c3ddc991b9f0b7e4b2049",
+      "index_sha256": "3cb4f3ff55ed0c161e9cbff01ece066ae8fd843db5ebbfabb7ac97875a283b38",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/lib/libQt5Gui.so.5.3.2.c"
       ],
@@ -14362,7 +14362,7 @@
         "elf_entry": "0x5358"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/bc1263a6d0ead4f2__libnetlink_detector.so.2.0.9/decompile-index.json",
-      "index_sha256": "c097ebb39902e26dffef753180b11a66385b05e6657b69fbf38cbeef85103103",
+      "index_sha256": "c0a9ff0d57f229c18654baf4b57ff650e2c796e85eefb52b1e92754157c7fc20",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnetlink_detector.so.2.0.9.c",
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnetlink_detector.so.2.1.0.c"
@@ -14486,7 +14486,7 @@
         "elf_entry": "0x11945"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/bdb3758b52a62a02__nanddump/decompile-index.json",
-      "index_sha256": "82748b86a3f13fc0f7ec498acb06ff481baefbb39bd34e6043a2c897cef256b1",
+      "index_sha256": "8a7b85043c7c349db59e273aa89577a58ab8bddd44874cf8d1289a59a466c166",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/nanddump.c"
       ],
@@ -14568,7 +14568,7 @@
         "elf_entry": "0x6df8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/beb2dd53c05d497a__libotamodule.so/decompile-index.json",
-      "index_sha256": "f24aabe8a123db30871568d3b242361f44b05bcececaf9617f13dd54f2f6fbfa",
+      "index_sha256": "f1dd4045430d3a593fd3266924abb2c6cea17523f20b45d8efab4d05ba8d2639",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/libotamodule.so.c"
       ],
@@ -14584,7 +14584,7 @@
         "external": 116,
         "entries": 493,
         "functions": 377,
-        "unconfirmed": 30,
+        "unconfirmed": 26,
         "truncated": 0
       },
       "body_sources": {
@@ -14650,7 +14650,7 @@
         "elf_entry": "0x23d0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/bf16e3500ba54074__libvideo.so/decompile-index.json",
-      "index_sha256": "20387df3d067870583b9f15babf90148c18b274b85c48aa5fdcf881d86abaf45",
+      "index_sha256": "0f1228d576fc2ec482b63a959c8a78d226252e147525b6d24e98e06e4e4c63be",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libvideo.so.c"
       ],
@@ -14691,7 +14691,7 @@
         "elf_entry": "0x113e1"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/c0ad4cecb025755c__neweggplayer/decompile-index.json",
-      "index_sha256": "0b20aa09b5bfd8d15c6c0c15ab4562eff0600a28aeb2fd06b45959cec2790662",
+      "index_sha256": "c1b2af1088d13ee73e33d821197bc4c561d9b44110edd22c565d6829832308b4",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/neweggplayer.c"
       ],
@@ -14732,7 +14732,7 @@
         "elf_entry": "0xa558"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/c0b017a7ed67ea19__gst-play-1.0/decompile-index.json",
-      "index_sha256": "da1319f20fb8a9de36bbfd9499689ef0b9e54d80299142e6deef25c5af1b6816",
+      "index_sha256": "ce650260453f9d23fd5a2707a05bfd88bac5604ca2963740fc00818dcdb117eb",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/gst-play-1.0.c"
       ],
@@ -14814,7 +14814,7 @@
         "elf_entry": "0x10b95"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/c3575462cc8f2ce1__dfbdumpinput/decompile-index.json",
-      "index_sha256": "8dc50e676e968d0f29bf4aea80b5e265e750b4274090cb03487222f1c39af65d",
+      "index_sha256": "dbb38d01543c5b4887efaea5e3de6e7ff76df94e5906e793f94a22bdbbf90a53",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/dfbdumpinput.c"
       ],
@@ -14978,7 +14978,7 @@
         "elf_entry": "0xa358"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/c5a3fe2dd5f6061a__libaiot.so/decompile-index.json",
-      "index_sha256": "c15710cd4fb8f3e5f2ea08ca2ec3a40cdad1b4efb01daf86f866c981abf775cf",
+      "index_sha256": "268bca0b180299125aae5519926e6a904df04906a9bb409a0493c001d045ffa5",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libaiot.so.c"
       ],
@@ -15019,7 +15019,7 @@
         "elf_entry": "0x11015"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/c6998926adf46277__mtdinfo/decompile-index.json",
-      "index_sha256": "bf6a4c5f897d8e764794acb7e55dcb3891bd75c5f8831294129431e53a7edd0f",
+      "index_sha256": "8e6beddb9e848e10b843edba21c2f816592b24a1ca266786d6b38bbc8603f94c",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/mtdinfo.c"
       ],
@@ -15060,7 +15060,7 @@
         "elf_entry": "0x2518"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/c84650758526fcdc__libdirectfb_gal.so/decompile-index.json",
-      "index_sha256": "af00b8fb1a3efe0ca43d301faad1dc81e2b6830e361886db0faf6767ed198093",
+      "index_sha256": "592ca26ee69c02564c2cdb7f10ffb5b4c229429bcc7a2f82b6495c4a768c975b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/gfxdrivers/libdirectfb_gal.so.c"
       ],
@@ -15101,7 +15101,7 @@
         "elf_entry": "0x2f48"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/c9a950711dcd994c__libvolume_manager.so.2.4.1/decompile-index.json",
-      "index_sha256": "949b8a884bf8ea8a463c00d8e04b4fb4815afaed661122b435c0ae9c7b4fc906",
+      "index_sha256": "454fc8f4b19cdfbc037aca39a7ef90079ec3868b5e443590059f0e9919cc4a11",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libvolume_manager.so.2.4.1.c"
       ],
@@ -15183,7 +15183,7 @@
         "elf_entry": "0xf3c0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ca9525c4e73f6467__libavfilter.so.5.2.103/decompile-index.json",
-      "index_sha256": "096402c752a835a9608f5d978fb47cd10a53d936c99d6faf7a1198224bf95026",
+      "index_sha256": "f2528215dad2063df99397990109a6888add708d4e2cc47b007dc3ae7110ae91",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libavfilter.so.5.2.103.c"
       ],
@@ -15306,7 +15306,7 @@
         "elf_entry": "0xf60"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/cc4424c08acab886__libspaccessory_manager.so.2.20.4/decompile-index.json",
-      "index_sha256": "efdce5c4acb44905fe6974b5e4b45226495639f4d5e8bfc7b970d327190cda75",
+      "index_sha256": "e5dfb8244d66a81182c8629919b0408342bf6bb176fe30527433d416938f7501",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libspaccessory_manager.so.2.20.4.c"
       ],
@@ -15347,7 +15347,7 @@
         "elf_entry": "0x80a8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/cd53f9b9fba4778f__libfreetype.so.6.11.1/decompile-index.json",
-      "index_sha256": "4f68492a39463d569897f19714cbfa19d2f20c525e187314ee49f16a20eb78d6",
+      "index_sha256": "676b5d97b6ca34024a8ac429902a58c71ecdf024c426fe8971050289bb9f4f7c",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libfreetype.so.6.11.1.c"
       ],
@@ -15471,7 +15471,7 @@
         "elf_entry": "0x11d00"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d024c878345d837a__libQt5DBus.so.5.3.2/decompile-index.json",
-      "index_sha256": "f64028d60c07d52bf8f6b758bbfc01bb07ef2b00832bcaaff467b07bdf0d9463",
+      "index_sha256": "cee7ab08753d82f73386d47cec7796aa8e53840f54b61987073995dbdce26517",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/lib/libQt5DBus.so.5.3.2.c"
       ],
@@ -15512,7 +15512,7 @@
         "elf_entry": "0xa41c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d0974f5acc886410__gst-discoverer-1.0/decompile-index.json",
-      "index_sha256": "89a839eeb23f21374915aef01a87f18d770e3b0f4f4a0b83542a822f3c7c93af",
+      "index_sha256": "a69e170173000c2ca5e8c60dcae281049229bf6cef4517b27e4b6e5739acb0ca",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/gst-discoverer-1.0.c"
       ],
@@ -15553,7 +15553,7 @@
         "elf_entry": "0x1a3a8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d0a0d17a1e227eaa__libavcodec.so.56.13.100/decompile-index.json",
-      "index_sha256": "d61cb5a5a96ab3c5fe2e4657063fd91ba8c5875ab94865ca333812b12dce159c",
+      "index_sha256": "0abf832635b30c32f490e06525f975c987d1b2c6d4eb2ddd6d21343cf137d2fb",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libavcodec.so.56.13.100.c"
       ],
@@ -15639,7 +15639,7 @@
         "elf_entry": "0x16348"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d0f8399a764649b8__libwapm.so/decompile-index.json",
-      "index_sha256": "54d900c602339b32b12a1ca4cbb3d57355093e2ca2397b6ab42e53405a269071",
+      "index_sha256": "efdddeb7d3a8830e731f66a4cac2103ae9ff942377504a76d85636d42dd4b7a1",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libwapm.so.c"
       ],
@@ -15680,7 +15680,7 @@
         "elf_entry": "0x6020"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d1a97fce8689d359__libbt-ipc.so/decompile-index.json",
-      "index_sha256": "938c1a339340c9071579607ea42afcfa18d6b2a43bc326e9c1776edb768e578c",
+      "index_sha256": "881003462b04fb168a5fb3e8e28b96a5e45413778c09382b7a7176fd4c070ffd",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libbt-ipc.so.c"
       ],
@@ -15762,7 +15762,7 @@
         "elf_entry": "0x10689"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d310870cdea621e2__timestamp/decompile-index.json",
-      "index_sha256": "ee17e72406d7d20c614b96e5cb569e89e9df4bfcd23af88bf91d830bd3cedfd8",
+      "index_sha256": "b6adbe4174c85f0d363f537dd68e56fe18bbb5ba7c68fa344aa60ef45b56382f",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/timestamp.c"
       ],
@@ -15846,7 +15846,7 @@
         "elf_entry": "0x9358"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d3d19c6fe31e9310__speexdec/decompile-index.json",
-      "index_sha256": "1417dd57e029de85aa4743726c6f48113c426313b30bd9f0e8835c717cc34e50",
+      "index_sha256": "8ba792f8ba79ca352f776efaae2a5ed26f83c1856d632ffd452214fba0dd234c",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/speexdec.c"
       ],
@@ -15887,7 +15887,7 @@
         "elf_entry": "0x2638"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d4b78d66072ad675__libdevice_detector_2_0.so.0.0.0/decompile-index.json",
-      "index_sha256": "6053d7b746e3c1888200b14f13a924dbd57b6e5d560eaf39bc502ef7b8a5cd30",
+      "index_sha256": "c178426293e59d77e7587a515affd6c842d93ad57755a0c83de50a46cfcf972d",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libdevice_detector_2_0.so.0.0.0.c"
       ],
@@ -15928,7 +15928,7 @@
         "elf_entry": "0xe98"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d4d6fd6b0e79aa9c__libdirectfb_devmem.so/decompile-index.json",
-      "index_sha256": "6af3f4b20eba47312fd23865ef41201fbae31f44e9931005eda1d05a58a4b548",
+      "index_sha256": "b314d3209e3d22b89c491eb9d7575f750f9f9ec6e57212303a057db960536897",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/systems/libdirectfb_devmem.so.c"
       ],
@@ -16051,7 +16051,7 @@
         "elf_entry": "0x95d8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d881fa359905ed6c__gst-stats-1.0/decompile-index.json",
-      "index_sha256": "b6f3fbd2189cbd4b10f4289d6e30c223b69824297369f5c573bed5e43592621c",
+      "index_sha256": "edf62f5d16622a0233ae18bae94877fd271c74deed08daff90bb398f0f16f74e",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/gst-stats-1.0.c"
       ],
@@ -16215,7 +16215,7 @@
         "elf_entry": "0x41000a00"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d9ca928c857c8a6f__ld-2.30.so/decompile-index.json",
-      "index_sha256": "464f5ceed80ea7583307e87e52997b7c5bd8a39e67ba146aedbe83180e75c920",
+      "index_sha256": "b6b2b41f5fbc1bd677252d0242e799a7b0506fcf94bdc30947a98bc40004342a",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/ld-2.30.so.c"
       ],
@@ -16254,7 +16254,7 @@
         "elf_entry": "0x67b0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/da030de40894a185__librtkvnd.so/decompile-index.json",
-      "index_sha256": "7d6ad483a1436b409c84f3609b008114ec74a70ad1cefbf201a059b9028b84c1",
+      "index_sha256": "63de6936e365bb59774d46a7871f6b4f3b9a76f664429fc85e325eeab5d9624a",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/BW2231/librtkvnd.so.c"
       ],
@@ -16336,7 +16336,7 @@
         "elf_entry": "0xce8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/db9314eb91587c9b__libidirectfbvideoprovider_gif.so/decompile-index.json",
-      "index_sha256": "423665a2767caa50e385d69e2cc11b957c87a243142edc2ad9de1d01122ede24",
+      "index_sha256": "755528d48f7df8406d17b64ff288e15c1795e12ac78dc2a828b9e704d469bf39",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBVideoProvider/libidirectfbvideoprovider_gif.so.c"
       ],
@@ -16377,7 +16377,7 @@
         "elf_entry": "0xd2d8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/dc3e0c47ea19ca89__libdevice_common.so.2.0.6/decompile-index.json",
-      "index_sha256": "99a75a7199b34ffb25135c411aba73767129e8148210acb927dfe25133915a8e",
+      "index_sha256": "86f594a824a29c9d7010803a2e5fdb27c5712cc74c2bac60aa1cb812ae69d274",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libdevice_common.so.2.0.6.c"
       ],
@@ -16459,7 +16459,7 @@
         "elf_entry": "0x11ae1"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/dd01bab74ee17653__dbus-send/decompile-index.json",
-      "index_sha256": "dd7df225e15c5772552e5bfd5155113a82a1616798801bb0ef6a84cf526c9e3a",
+      "index_sha256": "673adc30a6bd5fdb25c8eaa73d0a493a66d4ae57bc76808687db8201f1aaed7c",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/dbus-send.c"
       ],
@@ -16623,7 +16623,7 @@
         "elf_entry": "0x6da0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/df7669cd75e3d203__libprettymediaplayer.so.1.0.0/decompile-index.json",
-      "index_sha256": "5c6adb915da5c6a4ac598bd6a0d196904e9cbb32aa70f6a3020f8a8d8da01c2a",
+      "index_sha256": "d66ea2d4a103bb69f2a9a6c296c358edca205d2814d897e4ca0313ecb76c76ad",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/plugins/mediaservice/libprettymediaplayer.so.1.0.0.c"
       ],
@@ -16746,7 +16746,7 @@
         "elf_entry": "0x1640"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/e2e8e4df31f55554__libswresample.so.1.1.100/decompile-index.json",
-      "index_sha256": "e37596f5eac4b7b20d6befa181774688621635cca521ac25c5f5da4aa1fffce9",
+      "index_sha256": "151960734ae633935038b54770b03a75c1cdc11df075b7afe6d22e1c0e6ca33c",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libswresample.so.1.1.100.c"
       ],
@@ -16910,7 +16910,7 @@
         "elf_entry": "0x1e6c8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/e50ebf498a5bfaac__libasan.so.5.0.0/decompile-index.json",
-      "index_sha256": "64e1987bacbe6e234e22ebc71cb86412eadc468d14fad40f1a467caa095042b7",
+      "index_sha256": "8ef4db6d1777252cf2ee2869ede7c1db534f45b5d9935e6a6f6668129bf07dca",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libasan.so.5.0.0.c"
       ],
@@ -16953,7 +16953,7 @@
         "elf_entry": "0x0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/e55393bc0794a894__8733bs.ko/decompile-index.json",
-      "index_sha256": "a571a46e09c9e08800ccacdf08353713faaa340dccfd414ec191782984d0e2b0",
+      "index_sha256": "7580adcb084596ef5e95e82af324014005ad478ed86f63f17fd36502647252ef",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/drivers/8733bs.ko.c"
       ],
@@ -16994,7 +16994,7 @@
         "elf_entry": "0x12779"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/e6daafef12f83c56__init/decompile-index.json",
-      "index_sha256": "0ed30885d1e7571b2c9f31007292eee70a3ac063e83012d676e6005855c2ceaf",
+      "index_sha256": "1b1eddd28a1db8ca633c02ef7a39e0a066f745e48b320312d8404a986de3bcb9",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/bin/init.c"
       ],
@@ -17076,7 +17076,7 @@
         "elf_entry": "0x10bf4"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/e91125b7fb7f477c__libresourcemanager_client.so/decompile-index.json",
-      "index_sha256": "237c6ae8d73eb52560a2b56f007584109d43af0f1ee5b3c9452fdbf4566f279a",
+      "index_sha256": "9f2705928df99592833a712e66e61248f147c868246e0802d090cfa29d1793e0",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libresourcemanager_client.so.c"
       ],
@@ -17117,7 +17117,7 @@
         "elf_entry": "0x1cb54"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/e924c936f5afb939__libspbluetooth.so/decompile-index.json",
-      "index_sha256": "b7120b49450c1131d4ba4d590e39006e661f20be0b176777dd74c675bdbfeabf",
+      "index_sha256": "cfa4f7f9d797c91dd79b254eb5b78fc92c7f40a7ccab1fc68e66f1044bdb0502",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libspbluetooth.so.c"
       ],
@@ -17158,7 +17158,7 @@
         "elf_entry": "0x11151"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/e9c4c1f99f88c51e__dfblayer/decompile-index.json",
-      "index_sha256": "f2649a779f85d7b366fdbdf3f55afe3049a06d9b4c2e1939392e090b22cc4735",
+      "index_sha256": "9c5ce60ba90600514722c28dec041a76f3be42b9e202161132ffc6bea5a754fc",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/dfblayer.c"
       ],
@@ -17242,7 +17242,7 @@
         "elf_entry": "0x11781"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ea2963047f03c1b8__mdnsd/decompile-index.json",
-      "index_sha256": "a44d709e607f295443c8fd3f50e846d926858cac4add26f70846d45e7e529210",
+      "index_sha256": "ac1ba750a1200cec40a4e5283d84f2fcad9ef8fc22b59b180371fe751524971c",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/mdnsd.c"
       ],
@@ -17324,7 +17324,7 @@
         "elf_entry": "0x1fda8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ea7e5f26677355a8__libmcucommodule.so/decompile-index.json",
-      "index_sha256": "cc42b1ad09da65a61835c576296cb96868dcce94daaf541775c52c5e71584c61",
+      "index_sha256": "90d4547b87581ff69b772b7974b099dea2a70f530473abc584203086d5a48605",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/default/libmcucommodule.so.c"
       ],
@@ -17340,7 +17340,7 @@
         "external": 270,
         "entries": 2255,
         "functions": 1985,
-        "unconfirmed": 253,
+        "unconfirmed": 252,
         "truncated": 0
       },
       "body_sources": {
@@ -17365,7 +17365,7 @@
         "elf_entry": "0x14830"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ea9a04b782eae5c3__libeasyconnectmodule.so/decompile-index.json",
-      "index_sha256": "7ab1fa4cb8597af812bd73d9286e593ac08ea2296afbdbf9c9b1236d4dfacc56",
+      "index_sha256": "b5e3f63d7a6234e49332614de15357102cc5f6eb71c29ae916dbb730407c30b6",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/libeasyconnectmodule.so.c"
       ],
@@ -17408,7 +17408,7 @@
         "elf_entry": "0x1690"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ead73ac29f3515b8__libturbojpeg.so.0.1.0/decompile-index.json",
-      "index_sha256": "562c27e6a975aaf7fa261c3e87b49b7ebe2837a40ad863b5dac9af6be0908985",
+      "index_sha256": "19a4675d966fb61c0047fa9f4019780308d2ba0100274ff4048cc2561106c809",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libturbojpeg.so.0.1.0.c"
       ],
@@ -17449,7 +17449,7 @@
         "elf_entry": "0x8bf4"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ebd278781ca7e1b1__libspfileplayer.so/decompile-index.json",
-      "index_sha256": "6799facfacad88dda943cbdd5667e730f5ad9bf97de0faa55ad1a8c31cf8427d",
+      "index_sha256": "d24201aedf8deec3002c5e93684657b2c461b519a120671e4a46e8d2f39637ed",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libspfileplayer.so.c"
       ],
@@ -17490,7 +17490,7 @@
         "elf_entry": "0x42183490"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ec69f8d3d35fcc12__libcutils.so/decompile-index.json",
-      "index_sha256": "a823fb4cbbfd2b22fc493c7c7d6ba947533d239c407bc919ea8281048fa292d5",
+      "index_sha256": "739d633f904b1a708de4bf523f44f8c0fa42e599e294339112893beec0fdf25b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libcutils.so.c"
       ],
@@ -17572,7 +17572,7 @@
         "elf_entry": "0x4186cec0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ed68d961c125e2e2__libQt5Widgets.so.5.3.2/decompile-index.json",
-      "index_sha256": "1fba3e0e458a587681fea326512c1d9d4570a4f4cadab20507010167b90cf2f3",
+      "index_sha256": "fb6927ef7406de73cbc63e0d591b367209f012e58ec06f9e5f425c96a44a0f16",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/lib/libQt5Widgets.so.5.3.2.c"
       ],
@@ -17654,7 +17654,7 @@
         "elf_entry": "0x11349"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/edcf78b663932825__as_pctool_server/decompile-index.json",
-      "index_sha256": "979a1de4cf4c2d6d27d6b259e35173bfd9f7c58bbe2604c55bf1b903cdbe0634",
+      "index_sha256": "0f6fa445db5bfe06b5cbbd6385d3b69e5627f02c3c4acfe40dc48c0847e8185d",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/as_pctool_server.c"
       ],
@@ -17736,7 +17736,7 @@
         "elf_entry": "0x41fe6728"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ee683ed67e651229__libcomwidgets.so.1.0.0/decompile-index.json",
-      "index_sha256": "4d02bc7f4ff3b55cf3af226d413e25b89425cd9ed08eb32fc2a1be0ed83c448d",
+      "index_sha256": "dafc9dcdd79024fa2f0815d239eda7beb2342e64e65bf8b8b2a7a2d6ea74cb30",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/libcomwidgets.so.1.0.0.c"
       ],
@@ -17777,7 +17777,7 @@
         "elf_entry": "0x17818"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ee98be23d0fa2930__libdashclustormodule.so/decompile-index.json",
-      "index_sha256": "3e2cd3142b29ea7febd8c268ef8506ad79beb58db3018e6610a36a7b01422b43",
+      "index_sha256": "8c25f9035f3b9995d96fb388c840f18dd9beffebb2fe0b3e59ae5c900e07b083",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/libdashclustormodule.so.c"
       ],
@@ -17793,7 +17793,7 @@
         "external": 254,
         "entries": 1580,
         "functions": 1326,
-        "unconfirmed": 223,
+        "unconfirmed": 217,
         "truncated": 0
       },
       "body_sources": {
@@ -17859,7 +17859,7 @@
         "elf_entry": "0x11481"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ef3ff9657fe7377e__mount.exfat-fuse/decompile-index.json",
-      "index_sha256": "aca008e16b28d6e530c16d35fdd657e98fb4fa87d768e273e04c9c56a07360f7",
+      "index_sha256": "df2da3b7d8c66c8f41b36e339850d7b9d8ed440e8941b63327b40ed564e3da3a",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/sbin/mount.exfat-fuse.c"
       ],
@@ -17900,7 +17900,7 @@
         "elf_entry": "0xc4ac"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/efafeff9cf118705__libvolume_common.so.2.4.1/decompile-index.json",
-      "index_sha256": "4b31fca8a0a31895fa9a3c6d69db04fbb6664a2a59e7eb05dd15a2d4ac603626",
+      "index_sha256": "a4412cf37211585e3a9527e421f42b6882d13e0a3dbff592de1099f51d6e0034",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libvolume_common.so.2.4.1.c"
       ],
@@ -17941,7 +17941,7 @@
         "elf_entry": "0x11a0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f066123991d2cd6d__libiwater_default.so/decompile-index.json",
-      "index_sha256": "ccee33db0a6850178b147daca5f3623c5dc987a64a6de40c50d1b10c575b3675",
+      "index_sha256": "91df7cc98dc4a0d773f7e12957c6216308d79323b9b1103c1478e13abbd72930",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IWater/libiwater_default.so.c"
       ],
@@ -17982,7 +17982,7 @@
         "elf_entry": "0x10e39"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f0ea2528ed2ec97d__as_ctrl/decompile-index.json",
-      "index_sha256": "178f4387a36d5c87ef562256a002d2f282f88f943c887ad3814ad07dc7856bca",
+      "index_sha256": "f67067ac09f71463549bd8612fc9d4987289b8afeab2a5fb256ef73169d8d5d5",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/as_ctrl.c"
       ],
@@ -18023,7 +18023,7 @@
         "elf_entry": "0x50000"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f17270f4d02e4ca6__libcrypto.so.1.1/decompile-index.json",
-      "index_sha256": "cf5625b0bcb0257402a2a92e208c494d1869e677cf1c55953eb1d3eb9bc38662",
+      "index_sha256": "f0e312b79698b0558ecf877cba7dc1595dca952c278e9bac48394f0b73060446",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libcrypto.so.1.1.c"
       ],
@@ -18064,7 +18064,7 @@
         "elf_entry": "0x44e8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f1b5c78806633bc6__libdevice_manager.so.2.0.6/decompile-index.json",
-      "index_sha256": "9e2d6e3481bdf12d3c1922cc172063e453c9b5d201c03ca164bfdcd39239ffb5",
+      "index_sha256": "795d325b6e2996eb406616f407c2b5fe50a0bcbf97ae84955e73baef31574fed",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libdevice_manager.so.2.0.6.c"
       ],
@@ -18148,7 +18148,7 @@
         "elf_entry": "0x10b0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f26488b306200f41__libdirectfb_tslib.so/decompile-index.json",
-      "index_sha256": "a33c5a238c35fe1cf141c3a016f2ec1c86fb5116ca1d75386aa8a8379fdca5aa",
+      "index_sha256": "3240f2ec3a6441eb38d62b9d1f414be4abccabbaa0ecd3e2bf30fc6851cf5e35",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/inputdrivers/libdirectfb_tslib.so.c"
       ],
@@ -18189,7 +18189,7 @@
         "elf_entry": "0x68b4"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f2932bfb455feaa2__libusb_manager.so.2.9.0/decompile-index.json",
-      "index_sha256": "fe4a8b548fcf0809cb6691138a437b17d2a496313979649f90905267ea77a4b3",
+      "index_sha256": "e019fd297c1ddafb77e17e12e457d361cb8a2664416c4428933ab74b72efac3a",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libusb_manager.so.2.9.0.c"
       ],
@@ -18353,7 +18353,7 @@
         "elf_entry": "0xa7d4"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f53be739a5fbdfe0__gst-launch-1.0/decompile-index.json",
-      "index_sha256": "03d47a39ab85005e73471056ac709e796b5b20939268d9b6f0dcad197d178fbe",
+      "index_sha256": "5a0bc385b8f92ee5936a5f3827bb53c12a90ed7b7a3844c6546dbb0c41ba910f",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/gst-launch-1.0.c"
       ],
@@ -18394,7 +18394,7 @@
         "elf_entry": "0x18f81"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f6a44225bb1ff486__hostapd/decompile-index.json",
-      "index_sha256": "b80403b20915fdf989e8f728f4fd43c4313ce45a5c1887900566182b1d3d23d5",
+      "index_sha256": "533caf9d7a9c213b727f694887e25fcdd795ef3fbc2b7f5284e8f673fafc8047",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/hostapd.c"
       ],
@@ -18435,7 +18435,7 @@
         "elf_entry": "0x2598"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f6e1bcf33e481278__libdirectfb_fbdev.so/decompile-index.json",
-      "index_sha256": "a696760b10cae3778efae3f866a612973982fd440dbd577905fb387851fb4dfe",
+      "index_sha256": "00e696ee9cf6f93a03044981ccf821c3cb083878d2d705256dfbe86b0140fae8",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/directfb-1.6-0-pure/systems/libdirectfb_fbdev.so.c"
       ],
@@ -18476,7 +18476,7 @@
         "elf_entry": "0x115d1"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f8df3ea69fe8034e__unzip/decompile-index.json",
-      "index_sha256": "9fbb5ca1fc20c23b2b78f428ba7409685bd1e7c28d362e611d70573e9ef59870",
+      "index_sha256": "709a3fedc14742ee4cf870b2aca09df7360c278904f340160ad39a1285411693",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/usr/bin/unzip.c"
       ],
@@ -18517,7 +18517,7 @@
         "elf_entry": "0x1048"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f95f0a3f3cdf2fbe__libhavege.so.1.1.0/decompile-index.json",
-      "index_sha256": "51a8f5719cce141a32bfa1e93f8edaba77fc20d5d5ed56edfe9d0a60b56ba395",
+      "index_sha256": "67b1900c2877b3291d1e12dfae817458073243622d26cc8972bb779a96a9dabb",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libhavege.so.1.1.0.c"
       ],
@@ -18558,7 +18558,7 @@
         "elf_entry": "0xa2f0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/fa1bbbad2dab0db5__glib-compile-schemas/decompile-index.json",
-      "index_sha256": "b895847467a53bbdb10e480d375c10fcc470d48166113bf8613635c9bc9525bb",
+      "index_sha256": "34844606d50ab42e304f68647d75a2b9b6104e01691eb37f738840990246c64b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/glib-compile-schemas.c"
       ],
@@ -18599,7 +18599,7 @@
         "elf_entry": "0x30d8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/fad0e2c74f730bd4__libplayback.so/decompile-index.json",
-      "index_sha256": "ad863146e4ca4fba91126d0e3d7dd0d1bf2955a403aa6a7b8804ff4ee7239507",
+      "index_sha256": "7bd914f974bab906bea0590efaf4e047a7513cbdfbc7381ab3f5ab3b34812d2c",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libplayback.so.c"
       ],
@@ -18640,7 +18640,7 @@
         "elf_entry": "0x3bf8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/fb2d252cc8725d1e__libitm.so.1.0.0/decompile-index.json",
-      "index_sha256": "8aec2edf607c71486ba6ab4c2d703ba5eaeb0053ad0ddb399892b7fa533eea08",
+      "index_sha256": "be255622b84395b9b98a95f0fa39cd60e267d68bfc2acf7062eacfcfe219a734",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libitm.so.1.0.0.c"
       ],
@@ -18683,7 +18683,7 @@
         "elf_entry": "0x5b58"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/febcf5192988d1bc__libspwifi_manager.so.1.11.3/decompile-index.json",
-      "index_sha256": "8c9ec480471c7c5f8d97f94a67d4eead4fa84cb4d766c6fea950bff5d7c618cc",
+      "index_sha256": "e2ca8ea755d2049b75fe367460f9d9b1df9a088135fd1f7b2e3cfdb166d0f22d",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libspwifi_manager.so.1.11.3.c"
       ],
@@ -18724,7 +18724,7 @@
         "elf_entry": "0x41c996e8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ff4a28c5680bc9a4__libstdc++.so.6.0.28/decompile-index.json",
-      "index_sha256": "cee1e2e64774149449752d1c8e1d96d9d81b2b12cfe9929a2e00d04b1b5e0eb8",
+      "index_sha256": "af12d618633766293faaefd74e44cb5cd4774b520a1c47dc178aa0de36bbcbaa",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libstdc++.so.6.0.28.c"
       ],
@@ -18860,7 +18860,7 @@
         "input_sha256": "2116da149c7c941608dd13bb0de1642dacfdd057a3bb4256f4cdd228901fe7d2"
       },
       "index_file": "ae5-25/SW.1.01.15/firmware/ecos/decompile-index.json",
-      "index_sha256": "6e21ed9a9a21832055f67f32d99032a5752a4d8d2c20d3463131b9cf698d70c3",
+      "index_sha256": "1f30131e9be4aec7fa0d4b530ce5a5d74cf35e9facbfa4bc722b9444f3c95cce",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/firmware/ecos.c"
       ],
@@ -19034,7 +19034,7 @@
         "input_sha256": "e1c7ad9b291a3d20b88cfc6fe839cc1dddb67dbc97c08b8e1b901c108284f50b"
       },
       "index_file": "ae5-25/SW.1.01.15/firmware/linux/decompile-index.json",
-      "index_sha256": "306654f429c1e62c9a368998e663ac5c25471f5c050e1ab237d576a8435cdcb2",
+      "index_sha256": "870da822c505b5b5c276b60f11bf9d7a5ff8acd65c1430280e5d7fe8f25a75fc",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/firmware/linux-4.9.217.c"
       ],
@@ -19104,7 +19104,7 @@
         "input_sha256": "5f8e284344190ac83ffc278dca7af5fcd2021838e548505b6f46fc80afe5a63d"
       },
       "index_file": "ae5-25/SW.1.01.15/firmware/uboot/decompile-index.json",
-      "index_sha256": "91fe492821ddbf2d2566000db51746c16623ee0fea46c30691d152e40af04a0e",
+      "index_sha256": "4ae0945e93d23257b6c20efee9979d147d3d7dca3230c7aa0376d7cb85924363",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/firmware/uboot2.c"
       ],
@@ -19499,7 +19499,7 @@
         "input_sha256": "28436af858ba1a40df83d78de758f829fe34efeff5f92fde6ca18e0b776e1ceb"
       },
       "index_file": "ae5-25/SW.1.01.15/wireless/realtek/239889e2ec778333__ccv_array_mp_8733b_fw_nic/decompile-index.json",
-      "index_sha256": "4356eacfe47d9ccc21542dfbca536aa45aae995cdf49eb9147edf435e5d7aeeb",
+      "index_sha256": "792c1a1b980aefbf992c6dbfdecf818b8b2fced03c421cbb7fe3d6a59b91fbc0",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/wireless/realtek/ccv_array_mp_8733b_fw_nic.c"
       ],
@@ -19582,7 +19582,7 @@
         "input_sha256": "e9dff57d0cb99ba2f41af8bd929badedc395bd2db17297a23266f762ef24a7a8"
       },
       "index_file": "ae5-25/SW.1.01.15/wireless/realtek/43cacbf44d01e42b__array_mp_8733b_fw_nic/decompile-index.json",
-      "index_sha256": "8c6fedcf47a82c60f48d70606b63f845269760ebf53812b61c22be249cbfd3ee",
+      "index_sha256": "f24f9af3174a066840c8165c8bcd59cee91c7c57d27f62281d55ae19cda8ae37",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/wireless/realtek/array_mp_8733b_fw_nic.c"
       ],
@@ -19652,7 +19652,7 @@
         "input_sha256": "db71d151f6ca5698e475b8103cdb23ce959e69d6ac3cacea82479fa22bd58d57"
       },
       "index_file": "ae5-25/SW.1.01.15/wireless/realtek/942f6e8efc1394e3__realtek-bt-chip-1/decompile-index.json",
-      "index_sha256": "ffc04c0a4b886895ae44fe2f25bcd008eae0f27419049c74978554a7f6de2c57",
+      "index_sha256": "5bbb90b42a3d7665e6f3c68aff1d7ab1cd3a77392e6dd94c6480ddb66c0dd628",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/wireless/realtek/realtek-bt-chip-1.c"
       ],
@@ -19717,7 +19717,7 @@
         "input_sha256": "54cd34e684006908b918b99fc263a0c7fb99cf4e71e068060a61af4a536e3599"
       },
       "index_file": "ae5-25/SW.1.01.15/wireless/realtek/9c3f9fd7ab0dd1fe__realtek-bt-chip-3/decompile-index.json",
-      "index_sha256": "37ef36e6d97f0187ec5654b43926bf79a0e8e21810e87a3fc8d7f8a72b4e9ff0",
+      "index_sha256": "117e01f373fc8287c4af72581db498e749d7a9297a1f92bc2dc894d61dea880b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/wireless/realtek/realtek-bt-chip-3.c"
       ],
@@ -19805,7 +19805,7 @@
         "input_sha256": "01a8dbcb318bc877c6580e3024db10bbc5819c3fc2de5812a95b2ad7ba12218c"
       },
       "index_file": "ae5-25/SW.1.01.15/wireless/realtek/bf6fc4ce4a284aa8__array_mp_8821c_fw_spic/decompile-index.json",
-      "index_sha256": "f54eb1c5176f1c3672d2462e9bb53e895d7d026d47a16dd1c2e62a92ee0caf5e",
+      "index_sha256": "dd6dd5c67d09c5e9e831145c265046dfbea9f49c275dbc2afba0bfb2460eac42",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/wireless/realtek/array_mp_8821c_fw_spic.c"
       ],
@@ -19898,7 +19898,7 @@
         "input_sha256": "9f1b2a1ee438dcb9b7ada5b16cc8d0f51d3e0a4737bf6cb21c5e17833edfcf6b"
       },
       "index_file": "ae5-25/SW.1.01.15/wireless/realtek/e9f5168408b6ba80__array_mp_8821c_fw_nic/decompile-index.json",
-      "index_sha256": "870dbb5ec4dadf17985671250549392804d9b117812c86d1eba4f642606967ec",
+      "index_sha256": "0254c13ba7a9847f27a96369c38fe11eb46042b071d50796cbf21508b67b9aac",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/wireless/realtek/array_mp_8821c_fw_nic.c"
       ],
@@ -19930,5 +19930,12 @@
         "stops_only": 14
       }
     }
-  ]
+  ],
+  "entry_review": {
+    "output": "entry-review.tsv",
+    "sha256": "57c6024a30dffff255684f70b38d39d3af8989b2233decab5d52076792a58edc",
+    "rows": 162463,
+    "baseline": "04a09b08142dfd478f6b8beeece816d7a11ea18f",
+    "retries": 565
+  }
 }

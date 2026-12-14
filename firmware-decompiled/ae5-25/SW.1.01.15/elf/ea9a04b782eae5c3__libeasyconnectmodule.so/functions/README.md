@@ -333,13 +333,13 @@
 | [0x24868](0x24868.c) | `FUN_00024868` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x2488c](0x2488c.c) | `FUN_0002488c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x248b8](0x248b8.c) | `FUN_000248b8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x248ec](0x248ec.c) | `_FINI_0` | ELF 退出清理，0x596c4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x24074 调用 \_\_cxa\_finalize，再调用 0x2488c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x248ec](0x248ec.c) | `_FINI_0` | ELF 退出清理，0x596c4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x24074 调用 \_\_cxa\_finalize，再调用 0x2488c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x2492c](0x2492c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x24930](0x24930.c) | `spappframework::Module::getModuleObj` | Module：读取 ModuleObj。 | 已注释 | — |
 | [0x24934](0x24934.c) | `logprint` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x2494c](0x2494c.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<EasyConnectModuleImpl,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00024954） |
-| [0x24958](0x24958.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<SysEvent,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00024960） |
-| [0x24964](0x24964.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<EasyConnectModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002496c） |
+| [0x2494c](0x2494c.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<EasyConnectModuleImpl,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00024954） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x24958](0x24958.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<SysEvent,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00024960） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x24964](0x24964.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<EasyConnectModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002496c） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x24970](0x24970.c) | `FUN_00024970` | 功能未能确认；可见对 strlen、std::\_\_cxx11::string::\_M\_create 的调用。 | 待确认 | — |
 | [0x249b6](0x249b6.c) | `QString::toLocal8Bit` | 功能未能确认；可见对 QString::toLocal8Bit\_helper 的调用。 | 待确认 | — |
 | [0x249ca](0x249ca.c) | `QString::QString` | 构造 QString 对象。 | 已注释 | — |
@@ -352,7 +352,7 @@
 | [0x24a72](0x24a72.c) | `QtPrivate::RefCount::ref` | 原子递增引用计数，对零值和静态引用标记 -1 单独处理。 | 已注释 | — |
 | [0x24a88](0x24a88.c) | `QList<QTouchEvent::TouchPoint>::QList` | 构造 QList 对象。 | 已注释 | — |
 | [0x24b10](0x24b10.c) | `FUN_00024b10` | 对传入控制块的前两个 32 位引用计数分别执行原子递增。 | 已注释 | — |
-| [0x24b26](0x24b26.c) | `EasyConnectPlugin::getEasyConnectModule` | 将插件 +0x10 的模块和 +0x14 的控制块复制到返回缓冲。控制块非空时经 0x24b10 增加两项引用计数，r0 返回缓冲首址。 | 已注释、指令复核、重点复核 | — |
+| [0x24b26](0x24b26.c) | `EasyConnectPlugin::getEasyConnectModule` | 将插件 +0x10 的模块和 +0x14 的控制块复制到返回缓冲。控制块非空时经 0x24b10 增加两项引用计数，r0 返回缓冲首址。 | 已确认（静态）、重点复核 | — |
 | [0x24b3e](0x24b3e.c) | `EasyConnectPlugin::getProperty` | 复制模块属性的共享指针到输出区，控制块存在时增加引用。 | 已注释 | — |
 | [0x24b54](0x24b54.c) | `QBasicAtomicOps<4>::deref<int>` | 通过独占访问更新原子值，失败时按循环条件重试，操作为 deref&lt;int&gt;。 | 已注释 | — |
 | [0x24b6e](0x24b6e.c) | `QtPrivate::RefCount::deref` | 原子递减引用计数，对零值和静态引用标记 -1 单独处理。 | 已注释 | — |
@@ -531,14 +531,14 @@
 | [0x284c4](0x284c4.c) | `std::_Sp_counted_ptr_inplace<ToolKitListener,std::allocator<ToolKitListener>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace` | 析构 \_Sp\_counted\_ptr\_inplace 对象。 | 已注释 | — |
 | [0x284d0](0x284d0.c) | `std::_Sp_counted_ptr_inplace<SDKListener,std::allocator<SDKListener>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace` | 析构 \_Sp\_counted\_ptr\_inplace 对象。 | 已注释 | — |
 | [0x284dc](0x284dc.c) | `std::_Sp_counted_ptr_inplace<MirrorListener,std::allocator<MirrorListener>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | — |
-| [0x284e2](0x284e2.c) | `std::_Sp_counted_ptr_inplace<SDKListener,std::allocator<SDKListener>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x000284e8） |
-| [0x284ea](0x284ea.c) | `std::_Sp_counted_ptr_inplace<ToolKitListener,std::allocator<ToolKitListener>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x000284f0） |
-| [0x284f2](0x284f2.c) | `std::_Sp_counted_ptr_inplace<OTAListener,std::allocator<OTAListener>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x000284f8） |
-| [0x284fa](0x284fa.c) | `std::_Sp_counted_ptr_inplace<APPListener,std::allocator<APPListener>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028500） |
-| [0x28502](0x28502.c) | `std::_Sp_counted_ptr_inplace<ECAudioRecoder,std::allocator<ECAudioRecoder>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028508） |
-| [0x2850a](0x2850a.c) | `std::_Sp_counted_ptr_inplace<ECAudioPlayer,std::allocator<ECAudioPlayer>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028510） |
-| [0x28512](0x28512.c) | `std::_Sp_counted_ptr_inplace<ECVideoPlayer,std::allocator<ECVideoPlayer>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028518） |
-| [0x2851a](0x2851a.c) | `std::_Sp_counted_ptr_inplace<EapDevice,std::allocator<EapDevice>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028520） |
+| [0x284e2](0x284e2.c) | `std::_Sp_counted_ptr_inplace<SDKListener,std::allocator<SDKListener>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x000284e8） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x284ea](0x284ea.c) | `std::_Sp_counted_ptr_inplace<ToolKitListener,std::allocator<ToolKitListener>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x000284f0） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x284f2](0x284f2.c) | `std::_Sp_counted_ptr_inplace<OTAListener,std::allocator<OTAListener>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x000284f8） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x284fa](0x284fa.c) | `std::_Sp_counted_ptr_inplace<APPListener,std::allocator<APPListener>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028500） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x28502](0x28502.c) | `std::_Sp_counted_ptr_inplace<ECAudioRecoder,std::allocator<ECAudioRecoder>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028508） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x2850a](0x2850a.c) | `std::_Sp_counted_ptr_inplace<ECAudioPlayer,std::allocator<ECAudioPlayer>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028510） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x28512](0x28512.c) | `std::_Sp_counted_ptr_inplace<ECVideoPlayer,std::allocator<ECVideoPlayer>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028518） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x2851a](0x2851a.c) | `std::_Sp_counted_ptr_inplace<EapDevice,std::allocator<EapDevice>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028520） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x28522](0x28522.c) | `std::_Sp_counted_ptr_inplace<EapDevice,std::allocator<EapDevice>,(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_ptr\_inplace：销毁受管理的对象或存储。 | 已注释 | — |
 | [0x28526](0x28526.c) | `std::_Sp_counted_ptr_inplace<APPListener,std::allocator<APPListener>,(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_ptr\_inplace：销毁受管理的对象或存储。 | 已注释 | — |
 | [0x2852a](0x2852a.c) | `std::_Sp_counted_ptr_inplace<ECAudioRecoder,std::allocator<ECAudioRecoder>,(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_ptr\_inplace：销毁受管理的对象或存储。 | 已注释 | — |
@@ -559,7 +559,7 @@
 | [0x287e8](0x287e8.c) | `easyconnect_service::ECIntegration::openAppPage` | ECIntegration：打开 AppPage。 | 已注释 | — |
 | [0x28868](0x28868.c) | `easyconnect_service::ECIntegration::sendCarStatus` | ECIntegration：发送 CarStatus。 | 已注释 | — |
 | [0x288e8](0x288e8.c) | `easyconnect_service::ECIntegration::enableDownloadPhoneAppHud` | ECIntegration：启用 DownloadPhoneAppHud。 | 已注释 | — |
-| [0x28970](0x28970.c) | `easyconnect_service::ECIntegration::disableDownloadPhoneAppHud` | ECIntegration：禁用 DownloadPhoneAppHud。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028976） |
+| [0x28970](0x28970.c) | `easyconnect_service::ECIntegration::disableDownloadPhoneAppHud` | ECIntegration：禁用 DownloadPhoneAppHud。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028976） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x28978](0x28978.c) | `easyconnect_service::ECIntegration::stopPhoneVR` | ECIntegration：停止 PhoneVR。 | 已注释 | — |
 | [0x289fc](0x289fc.c) | `easyconnect_service::ECIntegration::registerCarCmds` | ECIntegration：注册 CarCmds。 | 已注释 | — |
 | [0x28a84](0x28a84.c) | `easyconnect_service::ECIntegration::sendInputAction` | ECIntegration：发送 InputAction。 | 已注释 | — |
@@ -571,12 +571,12 @@
 | [0x28d9c](0x28d9c.c) | `easyconnect_service::ECIntegration::enableDownloadPhoneAppAudio` | ECIntegration：启用 DownloadPhoneAppAudio。 | 已注释 | — |
 | [0x28e20](0x28e20.c) | `easyconnect_service::ECIntegration::disableDownloadPhoneAppAudio` | ECIntegration：禁用 DownloadPhoneAppAudio。 | 已注释 | — |
 | [0x28ea4](0x28ea4.c) | `easyconnect_service::ECIntegration::enableDownloadSystemAudio` | ECIntegration：启用 DownloadSystemAudio。 | 已注释 | — |
-| [0x28f28](0x28f28.c) | `easyconnect_service::ECIntegration::disableDownloadSystemAudio` | ECIntegration：禁用 DownloadSystemAudio。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028f2e） |
-| [0x28f30](0x28f30.c) | `easyconnect_service::ECIntegration::setAudioCacheTime` | ECIntegration：设置 AudioCacheTime。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028f36） |
-| [0x28f38](0x28f38.c) | `easyconnect_service::ECIntegration::enableAudioDelay` | ECIntegration：启用 AudioDelay。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028f40） |
+| [0x28f28](0x28f28.c) | `easyconnect_service::ECIntegration::disableDownloadSystemAudio` | ECIntegration：禁用 DownloadSystemAudio。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028f2e） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x28f30](0x28f30.c) | `easyconnect_service::ECIntegration::setAudioCacheTime` | ECIntegration：设置 AudioCacheTime。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028f36） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x28f38](0x28f38.c) | `easyconnect_service::ECIntegration::enableAudioDelay` | ECIntegration：启用 AudioDelay。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028f40） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x28f44](0x28f44.c) | `easyconnect_service::ECIntegration::checkOTAUpdate` | ECIntegration：检查 OTAUpdate。 | 已注释 | — |
 | [0x28fcc](0x28fcc.c) | `easyconnect_service::ECIntegration::startOTAUpdate` | ECIntegration：启动 OTAUpdate。 | 已注释 | — |
-| [0x29050](0x29050.c) | `easyconnect_service::ECIntegration::stopOTAUpdate` | ECIntegration：停止 OTAUpdate。 | 已注释 | unresolved 跳转目标未完全恢复（0x00029056） |
+| [0x29050](0x29050.c) | `easyconnect_service::ECIntegration::stopOTAUpdate` | ECIntegration：停止 OTAUpdate。 | 已注释 | unresolved 跳转目标未完全恢复（0x00029056） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x29058](0x29058.c) | `ECSDKFrameWork::ECQRInfo::~ECQRInfo` | 析构 ECQRInfo 对象。 | 已注释 | — |
 | [0x29094](0x29094.c) | `easyconnect_service::ECIntegration::queryTime` | 功能未能确认；可见对 QMessageLogger::debug 的调用。 | 待确认 | — |
 | [0x29118](0x29118.c) | `easyconnect_service::ECIntegration::queryGPS` | 功能未能确认；可见对 QMessageLogger::debug 的调用。 | 待确认 | — |
@@ -634,9 +634,9 @@
 | [0x2ab80](0x2ab80.c) | `std::_Sp_counted_ptr<ECModuleState*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr` | 析构 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x2ab82](0x2ab82.c) | `ECCallBack::~ECCallBack` | 析构 ECCallBack 对象。 | 已注释 | — |
 | [0x2ab84](0x2ab84.c) | `std::_Sp_counted_ptr_inplace<ECCallBack,std::allocator<ECCallBack>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace` | 析构 \_Sp\_counted\_ptr\_inplace 对象。 | 已注释 | — |
-| [0x2ab86](0x2ab86.c) | `std::_Sp_counted_ptr<EasyConnectModuleImpl::MainAudioTransferProgramCbk*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002ab8e） |
+| [0x2ab86](0x2ab86.c) | `std::_Sp_counted_ptr<EasyConnectModuleImpl::MainAudioTransferProgramCbk*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002ab8e） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x2ab92](0x2ab92.c) | `std::_Sp_counted_ptr<EasyConnectModuleImpl::MainAudioTransferProgramCbk*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr：查询对象的删除器。 | 已注释 | — |
-| [0x2ab96](0x2ab96.c) | `std::_Sp_counted_ptr<EasyConnectModuleImpl::ScreenTransferProgramCbk*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002ab9e） |
+| [0x2ab96](0x2ab96.c) | `std::_Sp_counted_ptr<EasyConnectModuleImpl::ScreenTransferProgramCbk*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002ab9e） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x2aba2](0x2aba2.c) | `std::_Sp_counted_ptr<EasyConnectModuleImpl::ScreenTransferProgramCbk*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr：查询对象的删除器。 | 已注释 | — |
 | [0x2aba6](0x2aba6.c) | `std::_Sp_counted_ptr<ECModuleState*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr：查询对象的删除器。 | 已注释 | — |
 | [0x2abaa](0x2abaa.c) | `ECCallBack::~ECCallBack` | 析构 ECCallBack 对象。 | 已注释 | — |
@@ -651,7 +651,7 @@
 | [0x2abfe](0x2abfe.c) | `std::_Sp_counted_ptr_inplace<ECCallBack,std::allocator<ECCallBack>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace` | 析构 \_Sp\_counted\_ptr\_inplace 对象。 | 已注释 | — |
 | [0x2ac0a](0x2ac0a.c) | `std::_Sp_counted_ptr_inplace<ECCallBack,std::allocator<ECCallBack>,(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_ptr\_inplace：销毁受管理的对象或存储。 | 已注释 | — |
 | [0x2ac10](0x2ac10.c) | `std::_Sp_counted_ptr_inplace<ECCallBack,std::allocator<ECCallBack>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr\_inplace：查询对象的删除器。 | 已注释 | — |
-| [0x2ac48](0x2ac48.c) | `std::_Sp_counted_ptr_inplace<ECCallBack,std::allocator<ECCallBack>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002ac4e） |
+| [0x2ac48](0x2ac48.c) | `std::_Sp_counted_ptr_inplace<ECCallBack,std::allocator<ECCallBack>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002ac4e） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x2ac50](0x2ac50.c) | `EasyConnectModuleImpl::setAudioRes` | EasyConnectModuleImpl：设置 AudioRes。 | 已注释 | — |
 | [0x2acbc](0x2acbc.c) | `EasyConnectModuleImpl::unsetAudioRes` | 功能未能确认；可见对 AudioControl::getInstance、AudioControl::setOutputSource 的调用。 | 待确认 | — |
 | [0x2ad0c](0x2ad0c.c) | `EasyConnectModuleImpl::sendbtadress` | 功能未能确认；可见对 QMessageLogger::debug 的调用。 | 待确认 | — |
@@ -727,7 +727,7 @@
 | [0x2ea6c](0x2ea6c.c) | `EasyConnectModuleImpl::Activate_EasyConnctctrl` | 启用时创建 ECCallBack（虚表地址点 0x48cb4），把模块指针保存在回调对象 +4，交给 ECIntegration。关闭时停止镜像、切换活动并调用 realse。 | 已注释、重点复核 | — |
 | [0x2eb68](0x2eb68.c) | `EasyConnectModuleImpl::Entereasyconnect` | 投屏服务 Entereasyconnect 中可见读取资源占用状态、通知活动切换、更新投屏状态，间接调用目标待核。 | 已注释 | — |
 | [0x2ed28](0x2ed28.c) | `EasyConnectModuleImpl::OnECStatusMessageHandler` | 投屏服务 OnECStatusMessageHandler 中可见停止镜像、通知活动切换、更新资源占用状态。 | 已注释 | — |
-| [0x2eebc](0x2eebc.c) | `ECCallBack::OnECStatusMessage` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x23c74 尾跳到 EasyConnectModuleImpl::OnECStatusMessageHandler(ECSDKFrameWork::ECStatusMessage)，本件目标 0x2ed28。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x2eebc](0x2eebc.c) | `ECCallBack::OnECStatusMessage` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x23c74 尾跳到 EasyConnectModuleImpl::OnECStatusMessageHandler(ECSDKFrameWork::ECStatusMessage)，本件目标 0x2ed28。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x2eec4](0x2eec4.c) | `EasyConnectModuleImpl::OnSdkConnectStatusHandler` | 按 SDK 连接状态切换投屏活动状态，在部分分支停止镜像并更新主屏资源，实例为空时记录日志后返回。 | 已注释、重点复核 | — |
 | [0x2f090](0x2f090.c) | `ECCallBack::OnSdkConnectStatus` | 把 SDK 的连接状态和连接类型交给回调对象 +4 所指模块的 OnSdkConnectStatusHandler。 | 已注释、重点复核 | — |
 | [0x2f0e0](0x2f0e0.c) | `EasyConnectModuleImpl::OnLicenseAuthFailHandler` | 投屏服务 OnLicenseAuthFailHandler 中可见更新投屏状态、通知活动切换。 | 已注释 | — |

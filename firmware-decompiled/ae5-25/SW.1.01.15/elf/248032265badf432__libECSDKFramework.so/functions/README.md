@@ -6,7 +6,7 @@
 
 正文 1,860 · 未确认 368 · 截断正文 3 · 无正文 0 · 候选 0 · 原始警告 28 · 已解释 0 · 剩余疑点 28
 
-建议从 0x3e080 → 0x3e2c4 → 0x3e308 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x3e308 → 0x3e334 → 0x3e36c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -678,7 +678,7 @@
 | [0x3e240](0x3e240.c) | `FUN_0003e240` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x3e264](0x3e264.c) | `FUN_0003e264` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x3e290](0x3e290.c) | `FUN_0003e290` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x3e2c4](0x3e2c4.c) | `_FINI_0` | ELF 退出清理，0xa3e90 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x3df24 调用 \_\_cxa\_finalize，再调用 0x3e264 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x3e2c4](0x3e2c4.c) | `_FINI_0` | ELF 退出清理，0xa3e90 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x3df24 调用 \_\_cxa\_finalize，再调用 0x3e264 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x3e304](0x3e304.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x3e308](0x3e308.c) | `ABuffer::ABuffer` | 构造 ABuffer 对象。 | 已注释 | — |
 | [0x3e31c](0x3e31c.c) | `ABuffer::release` | 功能未能确认；可见将 0 写入 this 偏移 4 处的操作。 | 待确认 | — |
@@ -696,14 +696,14 @@
 | [0x3eb74](0x3eb74.c) | `AEvent::findABuffer` | AEvent：查找 ABuffer。 | 已注释 | — |
 | [0x3ec78](0x3ec78.c) | `AEvent::findVariant` | AEvent：查找 Variant。 | 已注释 | — |
 | [0x3ecb4](0x3ecb4.c) | `std::_Sp_counted_ptr<decltype(nullptr),(__gnu_cxx::_Lock_policy)2>::_M_dispose` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x3ecb8](0x3ecb8.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_base：销毁受管理的对象或存储。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003ecbc） |
+| [0x3ecb8](0x3ecb8.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_base：销毁受管理的对象或存储。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003ecbc） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x3ecc0](0x3ecc0.c) | `AEvent::Item::~Item` | 析构 Item 对象。 | 已注释 | — |
 | [0x3ed6c](0x3ed6c.c) | `std::pair<std::__cxx11::string,AEvent::Item>::~pair` | 析构 pair 对象。 | 已注释 | — |
 | [0x3ee28](0x3ee28.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,AEvent::Item>,std::_Select1st<std::pair<std::__cxx11::string_const,AEvent::Item>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,AEvent::Item>>>::_M_erase` | 功能未能确认；可见对 \_M\_erase、DataMemoryBarrier 的调用。 | 待确认 | — |
-| [0x3ef08](0x3ef08.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003ef74、0x0003ef94） |
+| [0x3ef08](0x3ef08.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003ef74、0x0003ef94） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x3efa8](0x3efa8.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,AEvent::Item>,std::_Select1st<std::pair<std::__cxx11::string_const,AEvent::Item>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,AEvent::Item>>>::_M_emplace_unique<std::pair<std::__cxx11::string,AEvent::Item>>` | 功能未能确认；可见对 std::\_Rb\_tree\_decrement、memcmp 的调用。 | 待确认 | — |
 | [0x3f224](0x3f224.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,AEvent::Item>,std::_Select1st<std::pair<std::__cxx11::string_const,AEvent::Item>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,AEvent::Item>>>::find` | \_Rb\_tree：查找指定内容。 | 已注释 | — |
-| [0x3f294](0x3f294.c) | `ECAsyncEventBase::sendECSDKEvent` | ECAsyncEventBase：发送 ECSDKEvent。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003f298） |
+| [0x3f294](0x3f294.c) | `ECAsyncEventBase::sendECSDKEvent` | ECAsyncEventBase：发送 ECSDKEvent。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003f298） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x3f29c](0x3f29c.c) | `ECAsyncEventBase::stopThread` | ECAsyncEventBase：停止 Thread。 | 已注释 | — |
 | [0x3f388](0x3f388.c) | `ECAsyncEventBase::~ECAsyncEventBase` | 析构 ECAsyncEventBase 对象。 | 已注释 | — |
 | [0x3f650](0x3f650.c) | `ECAsyncEventBase::~ECAsyncEventBase` | 析构 ECAsyncEventBase 对象。 | 已注释 | — |
@@ -711,7 +711,7 @@
 | [0x3fa64](0x3fa64.c) | `ECAsyncEventBase::postECSDKEvent` | 功能未能确认；可见对 std::\_\_throw\_system\_error、std::chrono::\_V2::system\_clock::now 的调用。 | 待确认 | — |
 | [0x3fc6c](0x3fc6c.c) | `ECAsyncEventBase::ECAsyncEventBase` | 构造 ECAsyncEventBase 对象。 | 已注释 | — |
 | [0x3fcd8](0x3fcd8.c) | `ECAsyncEventBase::startThread` | ECAsyncEventBase：启动 Thread。 | 已注释 | — |
-| [0x400f4](0x400f4.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(ECAsyncEventBase::*)(),ECAsyncEventBase*>>>::_M_run` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00040110） |
+| [0x400f4](0x400f4.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(ECAsyncEventBase::*)(),ECAsyncEventBase*>>>::_M_run` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00040110） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x40114](0x40114.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(ECAsyncEventBase::*)(),ECAsyncEventBase*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0x40134](0x40134.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(ECAsyncEventBase::*)(),ECAsyncEventBase*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0x4015c](0x4015c.c) | `std::unique_lock<std::mutex>::unlock` | 功能未能确认；可见对 std::\_\_throw\_system\_error 的调用。 | 待确认 | — |
@@ -738,7 +738,7 @@
 | [0x40d7c](0x40d7c.c) | `FUN_00040d7c` | 功能未能确认；可见对 \_M\_get\_insert\_unique\_pos、std::\_Rb\_tree\_decrement 的调用。 | 待确认 | — |
 | [0x40e5c](0x40e5c.c) | `ECSDKFrameWork::ECAudioPlayBuffer::run` | 功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。 | 待确认 | — |
 | [0x41528](0x41528.c) | `std::_Sp_counted_ptr_inplace<AEvent,std::allocator<AEvent>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace` | 析构 \_Sp\_counted\_ptr\_inplace 对象。 | 已注释 | — |
-| [0x4152c](0x4152c.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(ECSDKFrameWork::ECAudioPlayBuffer::*)(),ECSDKFrameWork::ECAudioPlayBuffer*>>>::_M_run` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041548） |
+| [0x4152c](0x4152c.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(ECSDKFrameWork::ECAudioPlayBuffer::*)(),ECSDKFrameWork::ECAudioPlayBuffer*>>>::_M_run` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041548） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x4154c](0x4154c.c) | `std::_Sp_counted_ptr_inplace<AEvent,std::allocator<AEvent>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace` | 析构 \_Sp\_counted\_ptr\_inplace 对象。 | 已注释 | — |
 | [0x41558](0x41558.c) | `std::_Sp_counted_ptr_inplace<AEvent,std::allocator<AEvent>,(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_ptr\_inplace：销毁受管理的对象或存储。 | 已注释 | — |
 | [0x4155c](0x4155c.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(ECSDKFrameWork::ECAudioPlayBuffer::*)(),ECSDKFrameWork::ECAudioPlayBuffer*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
@@ -789,13 +789,13 @@
 | [0x43008](0x43008.c) | `ECSDKFrameWork::ECCallback::~ECCallback` | 析构 ECCallback 对象。 | 已注释 | — |
 | [0x4303c](0x4303c.c) | `ECSDKFrameWork::ECCallback::~ECCallback` | 析构 ECCallback 对象。 | 已注释 | — |
 | [0x43050](0x43050.c) | `ECSDKFrameWork::ECCallback::onMirrorDisconnected` | ECCallback：处理 MirrorDisconnected 事件。 | 已注释 | — |
-| [0x43068](0x43068.c) | `ECSDKFrameWork::ECCallback::onPhoneAudioStart` | ECCallback：处理 PhoneAudioStart 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004307e） |
-| [0x43080](0x43080.c) | `ECSDKFrameWork::ECCallback::onPhoneAudioData` | ECCallback：处理 PhoneAudioData 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004309e） |
-| [0x430a0](0x430a0.c) | `ECSDKFrameWork::ECCallback::onPhoneAudioSetVolume` | ECCallback：处理 PhoneAudioSetVolume 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x000430b6） |
-| [0x430b8](0x430b8.c) | `ECSDKFrameWork::ECCallback::onPhoneAudioStop` | ECCallback：处理 PhoneAudioStop 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x000430ca） |
-| [0x430cc](0x430cc.c) | `ECSDKFrameWork::ECCallback::onPhoneAudioInterrupt` | ECCallback：处理 PhoneAudioInterrupt 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x000430de） |
-| [0x430e0](0x430e0.c) | `ECSDKFrameWork::ECCallback::onStartCarMicRecord` | ECCallback：处理 StartCarMicRecord 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x000430f2） |
-| [0x430f4](0x430f4.c) | `ECSDKFrameWork::ECCallback::onStopCarMicRecord` | ECCallback：处理 StopCarMicRecord 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x00043102） |
+| [0x43068](0x43068.c) | `ECSDKFrameWork::ECCallback::onPhoneAudioStart` | ECCallback：处理 PhoneAudioStart 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004307e） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x43080](0x43080.c) | `ECSDKFrameWork::ECCallback::onPhoneAudioData` | ECCallback：处理 PhoneAudioData 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004309e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x430a0](0x430a0.c) | `ECSDKFrameWork::ECCallback::onPhoneAudioSetVolume` | ECCallback：处理 PhoneAudioSetVolume 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x000430b6） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x430b8](0x430b8.c) | `ECSDKFrameWork::ECCallback::onPhoneAudioStop` | ECCallback：处理 PhoneAudioStop 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x000430ca） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x430cc](0x430cc.c) | `ECSDKFrameWork::ECCallback::onPhoneAudioInterrupt` | ECCallback：处理 PhoneAudioInterrupt 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x000430de） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x430e0](0x430e0.c) | `ECSDKFrameWork::ECCallback::onStartCarMicRecord` | ECCallback：处理 StartCarMicRecord 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x000430f2） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x430f4](0x430f4.c) | `ECSDKFrameWork::ECCallback::onStopCarMicRecord` | ECCallback：处理 StopCarMicRecord 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x00043102） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x43104](0x43104.c) | `FUN_00043104` | 功能未能确认；可见对 std::\_\_throw\_logic\_error、std::\_\_cxx11::string::\_M\_create 的调用。 | 待确认 | — |
 | [0x43168](0x43168.c) | `FUN_00043168` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
 | [0x43190](0x43190.c) | `ECSDKFrameWork::ECCallback::onECFTPConnectStatus` | ECCallback：处理 ECFTPConnectStatus 事件。 | 已注释 | — |
@@ -943,12 +943,12 @@
 | [0x4c5d8](0x4c5d8.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::handleDisablePhoneHUD` | ECSDKAPPManagerImpl：处理 DisablePhoneHUD。 | 已注释 | — |
 | [0x4c604](0x4c604.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::handleInputAction` | ECSDKAPPManagerImpl：处理 InputAction。 | 已注释 | — |
 | [0x4c738](0x4c738.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::handleInputSelection` | ECSDKAPPManagerImpl：处理 InputSelection。 | 已注释 | — |
-| [0x4c86c](0x4c86c.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::handleStopPhoneVR` | ECSDKAPPManagerImpl：处理 StopPhoneVR。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004c88a） |
+| [0x4c86c](0x4c86c.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::handleStopPhoneVR` | ECSDKAPPManagerImpl：处理 StopPhoneVR。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004c88a） .text Thumb，入口 ldr r3, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x4c894](0x4c894.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::handlePlayCarTTS` | ECSDKAPPManagerImpl：处理 PlayCarTTS。 | 已注释 | — |
-| [0x4ca18](0x4ca18.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::handleQueryPageList` | ECSDKAPPManagerImpl：处理 QueryPageList。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004ca38） |
+| [0x4ca18](0x4ca18.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::handleQueryPageList` | ECSDKAPPManagerImpl：处理 QueryPageList。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004ca38） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
 | [0x4ca44](0x4ca44.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::handleQueryPageIcon` | ECSDKAPPManagerImpl：处理 QueryPageIcon。 | 已注释 | — |
-| [0x4cb70](0x4cb70.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::handleQueryWeather` | ECSDKAPPManagerImpl：处理 QueryWeather。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004cb90） |
-| [0x4cb9c](0x4cb9c.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::handleQueryVRTips` | ECSDKAPPManagerImpl：处理 QueryVRTips。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004cbbc） |
+| [0x4cb70](0x4cb70.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::handleQueryWeather` | ECSDKAPPManagerImpl：处理 QueryWeather。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004cb90） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x4cb9c](0x4cb9c.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::handleQueryVRTips` | ECSDKAPPManagerImpl：处理 QueryVRTips。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004cbbc） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
 | [0x4cbc8](0x4cbc8.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::handleUploadNightModeStatus` | ECSDKAPPManagerImpl：处理 UploadNightModeStatus。 | 已注释 | — |
 | [0x4ccd0](0x4ccd0.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::handleRequestPhoneNotification` | ECSDKAPPManagerImpl：处理 RequestPhoneNotification。 | 已注释 | — |
 | [0x4cd90](0x4cd90.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::handleUploadStatistics` | ECSDKAPPManagerImpl：处理 UploadStatistics。 | 已注释 | — |
@@ -981,7 +981,7 @@
 | [0x4feb4](0x4feb4.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::handleRegisterCarCmds` | ECSDKAPPManagerImpl：处理 RegisterCarCmds。 | 已注释 | — |
 | [0x50220](0x50220.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::registerCarCmds` | ECSDKAPPManagerImpl：注册 CarCmds。 | 已注释 | — |
 | [0x5053c](0x5053c.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::handleUploadBTCallData` | 功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | — |
-| [0x50954](0x50954.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::callECSDKEvent` | 功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | unresolved 跳转目标未完全恢复（0x0004c88a、0x0004cbbc） |
+| [0x50954](0x50954.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::callECSDKEvent` | 功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | unresolved 跳转目标未完全恢复（0x0004c88a、0x0004cbbc） .text Thumb，入口 push {r3, r4, r5, lr}。核对非连续块和共享尾段 |
 | [0x50b2c](0x50b2c.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::callECSDKEvent` | 将调用转交给 callECSDKEvent。 | 已注释 | — |
 | [0x50b34](0x50b34.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::uploadBTCallData` | 功能未能确认；可见对 AEvent::AEvent、AEvent::setInt32 的调用。 | 待确认 | — |
 | [0x50e40](0x50e40.c) | `ECBadVarCast::what` | 功能未能确认。 | 待确认 | — |
@@ -1010,12 +1010,12 @@
 | [0x512e4](0x512e4.c) | `ECVariant::Content<std::vector<ECSDKFrameWork::ECCarCmd,std::allocator<ECSDKFrameWork::ECCarCmd>>>::clone` | 功能未能确认；可见对 std::\_\_throw\_bad\_alloc 的调用。 | 待确认 | — |
 | [0x51414](0x51414.c) | `ECSDKFrameWork::ECBTCallData::~ECBTCallData` | 析构 ECBTCallData 对象。 | 已注释 | — |
 | [0x51454](0x51454.c) | `ECVariant::Content<std::vector<ECSDKFrameWork::ECBTCallData,std::allocator<ECSDKFrameWork::ECBTCallData>>>::clone` | 功能未能确认；可见对 std::\_\_throw\_bad\_alloc 的调用。 | 待确认 | — |
-| [0x51594](0x51594.c) | `ECSDKFrameWork::ECSDKAccessDevice::read` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005159c） |
-| [0x515a4](0x515a4.c) | `ECSDKFrameWork::ECSDKAccessDevice::write` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000515ac） |
+| [0x51594](0x51594.c) | `ECSDKFrameWork::ECSDKAccessDevice::read` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005159c） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x515a4](0x515a4.c) | `ECSDKFrameWork::ECSDKAccessDevice::write` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000515ac） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x515b4](0x515b4.c) | `ECSDKFrameWork::ECSDKAccessDevice::close` | 功能未能确认；可见对 ecLog 的调用。 | 待确认 | — |
 | [0x515f8](0x515f8.c) | `ECSDKFrameWork::ECSDKAccessDevice::~ECSDKAccessDevice` | 析构 ECSDKAccessDevice 对象。 | 已注释 | — |
 | [0x51634](0x51634.c) | `ECSDKFrameWork::ECSDKAccessDevice::~ECSDKAccessDevice` | 析构 ECSDKAccessDevice 对象。 | 已注释 | — |
-| [0x51648](0x51648.c) | `ECSDKFrameWork::ECSDKAccessDevice::open` | 功能未能确认；可见对 ecLog 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005166a） |
+| [0x51648](0x51648.c) | `ECSDKFrameWork::ECSDKAccessDevice::open` | 功能未能确认；可见对 ecLog 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005166a） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 
 <a id="range-1000"></a>
 
@@ -1066,7 +1066,7 @@
 | [0x537a8](0x537a8.c) | `ECSDKFrameWork::ECSDKAudioManagerImpl::startListeningRecorderData` | ECSDKAudioManagerImpl：启动 ListeningRecorderData。 | 已注释 | — |
 | [0x538e0](0x538e0.c) | `ECSDKFrameWork::ECSDKAudioManagerImpl::configSEParam` | 功能未能确认；可见对 ecLog、std::\_\_throw\_system\_error 的调用。 | 待确认 | — |
 | [0x53980](0x53980.c) | `ECVariant::Content<ECSDKFrameWork::ECEnabledAppAudio>::~Content` | 析构 Content 对象。 | 已注释 | — |
-| [0x53984](0x53984.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(ECSDKFrameWork::ECSDKAudioManagerImpl::*)(),ECSDKFrameWork::ECSDKAudioManagerImpl*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x000539a0） |
+| [0x53984](0x53984.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(ECSDKFrameWork::ECSDKAudioManagerImpl::*)(),ECSDKFrameWork::ECSDKAudioManagerImpl*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x000539a0） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x539a4](0x539a4.c) | `ECVariant::Content<ECSDKFrameWork::ECEnabledAppAudio>::type` | 功能未能确认。 | 待确认 | — |
 | [0x539b8](0x539b8.c) | `ECVariant::Content<ECSDKFrameWork::ECEnabledAppAudio>::~Content` | 析构 Content 对象。 | 已注释 | — |
 | [0x539c4](0x539c4.c) | `ECVariant::Content<ECSDKFrameWork::ECEnabledAppAudio>::clone` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
@@ -1102,7 +1102,7 @@
 | [0x55cbc](0x55cbc.c) | `ECSDKFrameWork::CallBackEventManager::handleLicenseAuthSuccess` | CallBackEventManager：处理 LicenseAuthSuccess。 | 已注释 | — |
 | [0x55f70](0x55f70.c) | `ECSDKFrameWork::CallBackEventManager::handlePhoneAppInfo` | CallBackEventManager：处理 PhoneAppInfo。 | 已注释 | — |
 | [0x5632c](0x5632c.c) | `ECSDKFrameWork::CallBackEventManager::run` | 功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。 | 待确认 | — |
-| [0x56818](0x56818.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(ECSDKFrameWork::CallBackEventManager::*)(),ECSDKFrameWork::CallBackEventManager*>>>::_M_run` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00056834） |
+| [0x56818](0x56818.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(ECSDKFrameWork::CallBackEventManager::*)(),ECSDKFrameWork::CallBackEventManager*>>>::_M_run` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00056834） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x56838](0x56838.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(ECSDKFrameWork::CallBackEventManager::*)(),ECSDKFrameWork::CallBackEventManager*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0x56858](0x56858.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(ECSDKFrameWork::CallBackEventManager::*)(),ECSDKFrameWork::CallBackEventManager*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0x56880](0x56880.c) | `std::deque<std::shared_ptr<AEvent>,std::allocator<std::shared_ptr<AEvent>>>::~deque` | 析构 deque 对象。 | 已注释 | — |
@@ -1375,7 +1375,7 @@
 | [0x648d4](0x648d4.c) | `ECSDKFrameWork::ECSDKOTAManagerImpl::ECSDKOTAManagerImpl` | 构造 ECSDKOTAManagerImpl 对象。 | 已注释 | — |
 | [0x649b0](0x649b0.c) | `ECSDKFrameWork::ECSDKOTAManagerImpl::handleCheckOTAUpdate` | ECSDKOTAManagerImpl：处理 CheckOTAUpdate。 | 已注释 | — |
 | [0x64b40](0x64b40.c) | `ECSDKFrameWork::ECSDKOTAManagerImpl::handleStartOTAUpdate` | ECSDKOTAManagerImpl：处理 StartOTAUpdate。 | 已注释 | — |
-| [0x64dd4](0x64dd4.c) | `ECSDKFrameWork::ECSDKOTAManagerImpl::handleStopOTAUpdate` | ECSDKOTAManagerImpl：处理 StopOTAUpdate。 | 已注释 | unresolved 跳转目标未完全恢复（0x00064df4） |
+| [0x64dd4](0x64dd4.c) | `ECSDKFrameWork::ECSDKOTAManagerImpl::handleStopOTAUpdate` | ECSDKOTAManagerImpl：处理 StopOTAUpdate。 | 已注释 | unresolved 跳转目标未完全恢复（0x00064df4） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
 | [0x64e00](0x64e00.c) | `ECSDKFrameWork::ECSDKOTAManagerImpl::callECSDKEvent` | 功能未能确认；可见对 AEvent::getEventType、handleStopOTAUpdate 的调用。 | 待确认 | — |
 | [0x64e70](0x64e70.c) | `ECSDKFrameWork::ECSDKOTAManagerImpl::callECSDKEvent` | 将调用转交给 callECSDKEvent。 | 已注释 | — |
 | [0x64e78](0x64e78.c) | `ECSDKFrameWork::ECSDKOTAManagerImpl::initOtaReqFile` | ECSDKOTAManagerImpl：初始化 OtaReqFile。 | 已注释 | — |
@@ -1484,7 +1484,7 @@
 | [0x6ad74](0x6ad74.c) | `ECSDKFrameWork::ICustomDataResponseImpl::getResponse` | ICustomDataResponseImpl：读取 Response。 | 已注释 | — |
 | [0x6ae20](0x6ae20.c) | `ECSDKFrameWork::ICustomDataResponseImpl::onReceive` | ICustomDataResponseImpl：处理 Receive 事件。 | 已注释 | — |
 | [0x6ae68](0x6ae68.c) | `ECSDKFrameWork::ICustomDataResponseImpl::onError` | ICustomDataResponseImpl：处理 Error 事件。 | 已注释 | — |
-| [0x6af24](0x6af24.c) | `ECSDKFrameWork::ICustomDataResponseImpl::onTimeout` | ICustomDataResponseImpl：处理 Timeout 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006af46） |
+| [0x6af24](0x6af24.c) | `ECSDKFrameWork::ICustomDataResponseImpl::onTimeout` | ICustomDataResponseImpl：处理 Timeout 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006af46） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x6af50](0x6af50.c) | `ECSDKFrameWork::ICustomDataResponseImpl::~ICustomDataResponseImpl` | 析构 ICustomDataResponseImpl 对象。 | 已注释 | — |
 | [0x6af74](0x6af74.c) | `ECSDKFrameWork::ICustomDataResponseImpl::~ICustomDataResponseImpl` | 析构 ICustomDataResponseImpl 对象。 | 已注释 | — |
 | [0x6af88](0x6af88.c) | `ECSDKFrameWork::ICustomDataResponseImpl::addResponse` | ICustomDataResponseImpl：添加 Response。 | 已注释 | — |
@@ -1872,12 +1872,12 @@
 | [0x7cdfc](0x7cdfc.c) | `__cxxabiv1::__pointer_type_info::__is_pointer_p` | 直接返回常量 1。 | 已注释 | — |
 | [0x7ce00](0x7ce00.c) | `__cxxabiv1::__pointer_type_info::~__pointer_type_info` | 析构 \_\_pointer\_type\_info 对象。 | 已注释 | — |
 | [0x7ce20](0x7ce20.c) | `__cxxabiv1::__pointer_type_info::~__pointer_type_info` | 析构 \_\_pointer\_type\_info 对象。 | 已注释 | — |
-| [0x7ce34](0x7ce34.c) | `__cxxabiv1::__pointer_type_info::__pointer_catch` | 功能未能确认；检查条件 param\_3 &lt; 2。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007ce58） |
-| [0x7ce88](0x7ce88.c) | `__cxxabiv1::__pbase_type_info::__pointer_catch` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007ce9a） |
+| [0x7ce34](0x7ce34.c) | `__cxxabiv1::__pointer_type_info::__pointer_catch` | 功能未能确认；检查条件 param\_3 &lt; 2。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007ce58） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x7ce88](0x7ce88.c) | `__cxxabiv1::__pbase_type_info::__pointer_catch` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007ce9a） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x7ce9c](0x7ce9c.c) | `__cxxabiv1::__pbase_type_info::~__pbase_type_info` | 析构 \_\_pbase\_type\_info 对象。 | 已注释 | — |
 | [0x7cebc](0x7cebc.c) | `__cxxabiv1::__pbase_type_info::~__pbase_type_info` | 析构 \_\_pbase\_type\_info 对象。 | 已注释 | — |
-| [0x7ced0](0x7ced0.c) | `__cxxabiv1::__pbase_type_info::__do_catch` | 功能未能确认；可见对 decltype、\_\_pbase\_type\_info 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007cf4c） |
+| [0x7ced0](0x7ced0.c) | `__cxxabiv1::__pbase_type_info::__do_catch` | 功能未能确认；可见对 decltype、\_\_pbase\_type\_info 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007cf4c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x7cfc0](0x7cfc0.c) | `__cxxabiv1::__pointer_to_member_type_info::~__pointer_to_member_type_info` | 析构 \_\_pointer\_to\_member\_type\_info 对象。 | 已注释 | — |
 | [0x7cfe0](0x7cfe0.c) | `__cxxabiv1::__pointer_to_member_type_info::~__pointer_to_member_type_info` | 析构 \_\_pointer\_to\_member\_type\_info 对象。 | 已注释 | — |
-| [0x7cff4](0x7cff4.c) | `__cxxabiv1::__pointer_to_member_type_info::__pointer_catch` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007d020） |
+| [0x7cff4](0x7cff4.c) | `__cxxabiv1::__pointer_to_member_type_info::__pointer_catch` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007d020） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x7d024](0x7d024.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

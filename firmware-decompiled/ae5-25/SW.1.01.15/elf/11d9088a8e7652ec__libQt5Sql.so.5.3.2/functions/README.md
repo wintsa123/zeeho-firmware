@@ -6,7 +6,7 @@
 
 正文 1,014 · 未确认 415 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 26 · 已解释 0 · 剩余疑点 26
 
-建议从 0x1e2ac → 0x1e228 → 0x1e330 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1e330 → 0x1e35e → 0x1e376 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -369,11 +369,11 @@
 | [0x1e228](0x1e228.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1e24c](0x1e24c.c) | `FUN_0001e24c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1e278](0x1e278.c) | `FUN_0001e278` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1e2ac](0x1e2ac.c) | `_FINI_0` | ELF 退出清理，0x3d6bc 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1e17c 调用 \_\_cxa\_finalize，再调用 0x1e24c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x1e2ac](0x1e2ac.c) | `_FINI_0` | ELF 退出清理，0x3d6bc 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1e17c 调用 \_\_cxa\_finalize，再调用 0x1e24c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1e2ec](0x1e2ec.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1e2f0](0x1e2f0.c) | `FUN_0001e2f0` | 功能未能确认；函数体调用了 FUN\_0001f348。 | 待确认 | — |
 | [0x1e310](0x1e310.c) | `FUN_0001e310` | 功能未能确认；函数体调用了 FUN\_0001f37c。 | 待确认 | — |
-| [0x1e330](0x1e330.c) | `QSqlQuery::isNull` | QSqlQuery：判断是否为 Null。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e358） |
+| [0x1e330](0x1e330.c) | `QSqlQuery::isNull` | QSqlQuery：判断是否为 Null。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e358） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1e35e](0x1e35e.c) | `QSqlQuery::at` | 将调用转交给 QSqlResult::at。 | 已注释 | — |
 | [0x1e366](0x1e366.c) | `QSqlQuery::lastQuery` | 功能未能确认；可见对 QSqlResult::lastQuery 的调用。 | 待确认 | — |
 | [0x1e376](0x1e376.c) | `QSqlQuery::driver` | 将调用转交给 QSqlResult::driver。 | 已注释 | — |
@@ -382,28 +382,28 @@
 | [0x1e394](0x1e394.c) | `QSqlQuery::isValid` | 将调用转交给 QSqlResult::isValid。 | 已注释 | — |
 | [0x1e39c](0x1e39c.c) | `QSqlQuery::isActive` | 将调用转交给 QSqlResult::isActive。 | 已注释 | — |
 | [0x1e3a4](0x1e3a4.c) | `QSqlQuery::value` | 功能未能确认；可见对 isActive、isValid 的调用。 | 待确认 | — |
-| [0x1e418](0x1e418.c) | `QSqlQuery::size` | 读取 QSqlQuery 的尺寸。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e440） |
-| [0x1e448](0x1e448.c) | `QSqlQuery::numRowsAffected` | 功能未能确认；可见对 isActive 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e45e） |
+| [0x1e418](0x1e418.c) | `QSqlQuery::size` | 读取 QSqlQuery 的尺寸。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e440） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1e448](0x1e448.c) | `QSqlQuery::numRowsAffected` | 功能未能确认；可见对 isActive 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e45e） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1e466](0x1e466.c) | `QSqlQuery::isSelect` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1e46e](0x1e46e.c) | `QSqlQuery::next` | 功能未能确认；可见对 isSelect、isActive 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e4a0） |
-| [0x1e4bc](0x1e4bc.c) | `QSqlQuery::last` | 功能未能确认；可见对 isSelect、isActive 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e4da） |
+| [0x1e46e](0x1e46e.c) | `QSqlQuery::next` | 功能未能确认；可见对 isSelect、isActive 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e4a0） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1e4bc](0x1e4bc.c) | `QSqlQuery::last` | 功能未能确认；可见对 isSelect、isActive 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e4da） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1e4e0](0x1e4e0.c) | `QSqlQuery::isForwardOnly` | 功能未能确认；可见对 QSqlResult::isForwardOnly 的调用。 | 待确认 | — |
 | [0x1e4e8](0x1e4e8.c) | `QSqlQuery::seek` | 功能未能确认；可见对 isSelect、isActive 的调用。 | 待确认 | — |
 | [0x1e624](0x1e624.c) | `QSqlQuery::previous` | 功能未能确认；可见对 isSelect、isActive 的调用。 | 待确认 | — |
 | [0x1e6c0](0x1e6c0.c) | `QSqlQuery::first` | 功能未能确认；可见对 isSelect、isActive 的调用。 | 待确认 | — |
-| [0x1e734](0x1e734.c) | `QSqlQuery::setForwardOnly` | QSqlQuery：设置 ForwardOnly。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e73c） |
+| [0x1e734](0x1e734.c) | `QSqlQuery::setForwardOnly` | QSqlQuery：设置 ForwardOnly。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e73c） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1e73e](0x1e73e.c) | `QSqlQuery::record` | 功能未能确认；可见对 isValid、QSqlRecord::count 的调用。 | 待确认 | — |
-| [0x1e78a](0x1e78a.c) | `QSqlQuery::execBatch` | 通过表中偏移 0x6c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e798） |
-| [0x1e79a](0x1e79a.c) | `QSqlQuery::bindValue` | 通过表中偏移 0x34 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e7aa） |
-| [0x1e7ac](0x1e7ac.c) | `QSqlQuery::bindValue` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e7bc） |
+| [0x1e78a](0x1e78a.c) | `QSqlQuery::execBatch` | 通过表中偏移 0x6c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e798） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1e79a](0x1e79a.c) | `QSqlQuery::bindValue` | 通过表中偏移 0x34 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e7aa） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1e7ac](0x1e7ac.c) | `QSqlQuery::bindValue` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e7bc） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1e7be](0x1e7be.c) | `QSqlQuery::addBindValue` | QSqlQuery：添加 BindValue。 | 已注释 | — |
 | [0x1e7c6](0x1e7c6.c) | `QSqlQuery::boundValue` | 功能未能确认；可见对 QSqlResult::boundValue 的调用。 | 待确认 | — |
 | [0x1e7d6](0x1e7d6.c) | `QSqlQuery::boundValue` | 功能未能确认；可见对 QSqlResult::boundValue 的调用。 | 待确认 | — |
 | [0x1e7e6](0x1e7e6.c) | `QSqlQuery::executedQuery` | 功能未能确认；可见对 QSqlResult::executedQuery 的调用。 | 待确认 | — |
 | [0x1e7f6](0x1e7f6.c) | `QSqlQuery::lastInsertId` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1e808](0x1e808.c) | `QSqlQuery::setNumericalPrecisionPolicy` | QSqlQuery：设置 NumericalPrecisionPolicy。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e810） |
+| [0x1e808](0x1e808.c) | `QSqlQuery::setNumericalPrecisionPolicy` | QSqlQuery：设置 NumericalPrecisionPolicy。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e810） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1e812](0x1e812.c) | `QSqlQuery::numericalPrecisionPolicy` | 功能未能确认；可见对 QSqlResult::numericalPrecisionPolicy 的调用。 | 待确认 | — |
-| [0x1e81a](0x1e81a.c) | `QSqlQuery::nextResult` | 功能未能确认；可见对 isActive 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e830） |
+| [0x1e81a](0x1e81a.c) | `QSqlQuery::nextResult` | 功能未能确认；可见对 isActive 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e830） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1e834](0x1e834.c) | `QSqlQuery::QSqlQuery` | 构造 QSqlQuery 对象。 | 已注释 | — |
 | [0x1e844](0x1e844.c) | `QSqlQuery::exec` | 功能未能确认；可见对 QSqlResult::resetBindCount、QSqlResult::lastError 的调用。 | 待确认 | — |
 | [0x1e8dc](0x1e8dc.c) | `QSqlQuery::finish` | 功能未能确认；可见对 isActive、QSqlError::QSqlError 的调用。 | 待确认 | — |
@@ -451,12 +451,12 @@
 | [0x1f94a](0x1f94a.c) | `QSqlDatabase::QSqlDatabase` | 构造 QSqlDatabase 对象。 | 已注释 | — |
 | [0x1f98c](0x1f98c.c) | `QSqlDatabase::exec` | 功能未能确认；可见对 QSqlQuery::QSqlQuery、QSqlQuery::exec 的调用。 | 待确认 | — |
 | [0x1f9dc](0x1f9dc.c) | `QSqlDatabase::open` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1fa06](0x1fa06.c) | `QSqlDatabase::close` | 通过表中偏移 0x60 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001fa0e） |
-| [0x1fa10](0x1fa10.c) | `QSqlDatabase::isOpen` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001fa18） |
+| [0x1fa06](0x1fa06.c) | `QSqlDatabase::close` | 通过表中偏移 0x60 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001fa0e） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1fa10](0x1fa10.c) | `QSqlDatabase::isOpen` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001fa18） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1fa1a](0x1fa1a.c) | `QSqlDatabase::isOpenError` | 功能未能确认；可见对 QSqlDriver::isOpenError 的调用。 | 待确认 | — |
-| [0x1fa22](0x1fa22.c) | `QSqlDatabase::transaction` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001fa40） |
-| [0x1fa44](0x1fa44.c) | `QSqlDatabase::commit` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001fa62） |
-| [0x1fa66](0x1fa66.c) | `QSqlDatabase::rollback` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001fa84） |
+| [0x1fa22](0x1fa22.c) | `QSqlDatabase::transaction` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001fa40） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1fa44](0x1fa44.c) | `QSqlDatabase::commit` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001fa62） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1fa66](0x1fa66.c) | `QSqlDatabase::rollback` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001fa84） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1fa88](0x1fa88.c) | `QSqlDatabase::port` | 返回表达式 \*(undefined4 \*)(\*(int \*)this + 0x20) 的值。 | 已注释 | — |
 | [0x1fa8e](0x1fa8e.c) | `QSqlDatabase::driver` | 返回表达式 \*(undefined4 \*)(\*(int \*)this + 8) 的值。 | 已注释 | — |
 | [0x1fa94](0x1fa94.c) | `QSqlDatabase::lastError` | 功能未能确认；可见对 QSqlDriver::lastError 的调用。 | 待确认 | — |
@@ -689,8 +689,8 @@
 | [0x232ca](0x232ca.c) | `QSqlResult::~QSqlResult` | 析构 QSqlResult 对象。 | 已注释 | — |
 | [0x232f0](0x232f0.c) | `QSqlResult::~QSqlResult` | 析构 QSqlResult 对象。 | 已注释 | — |
 | [0x23302](0x23302.c) | `QSqlResult::at` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x10) 的值。 | 已注释 | — |
-| [0x23308](0x23308.c) | `QSqlResult::fetchNext` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002331e） |
-| [0x23320](0x23320.c) | `QSqlResult::fetchPrevious` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00023336） |
+| [0x23308](0x23308.c) | `QSqlResult::fetchNext` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002331e） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x23320](0x23320.c) | `QSqlResult::fetchPrevious` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00023336） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x23338](0x23338.c) | `QSqlResult::isValid` | QSqlResult：判断是否为 Valid。 | 已注释 | — |
 | [0x23346](0x23346.c) | `QSqlResult::isActive` | QSqlResult：判断是否为 Active。 | 已注释 | — |
 | [0x2334c](0x2334c.c) | `QSqlResult::isSelect` | QSqlResult：判断是否为 Select。 | 已注释 | — |
@@ -776,10 +776,10 @@
 | [0x24c12](0x24c12.c) | `FUN_00024c12` | 功能未能确认；可见对 QListData::detach 的调用。 | 待确认 | — |
 | [0x24c52](0x24c52.c) | `FUN_00024c52` | 功能未能确认；可见对 QListData::detach\_grow、QListData::dispose 的调用。 | 待确认 | — |
 | [0x24cca](0x24cca.c) | `FUN_00024cca` | 功能未能确认；可见对 QListData::detach、QListData::dispose 的调用。 | 待确认 | — |
-| [0x24d10](0x24d10.c) | `QSqlCachedResult::fetchPrevious` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00024d26） |
+| [0x24d10](0x24d10.c) | `QSqlCachedResult::fetchPrevious` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00024d26） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x24d28](0x24d28.c) | `QSqlCachedResult::data` | 功能未能确认；可见对 QSqlResult::at、QVariant::QVariant 的调用。 | 待确认 | — |
 | [0x24d86](0x24d86.c) | `QSqlCachedResult::isNull` | QSqlCachedResult：判断是否为 Null。 | 已注释 | — |
-| [0x24dd6](0x24dd6.c) | `QSqlCachedResult::fetchLast` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00024df8） |
+| [0x24dd6](0x24dd6.c) | `QSqlCachedResult::fetchLast` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00024df8） .text Thumb，入口 ldr r3, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x24e38](0x24e38.c) | `FUN_00024e38` | 功能未能确认；可见对 QVariant、QArrayData::deallocate 的调用。 | 待确认 | — |
 | [0x24e66](0x24e66.c) | `FUN_00024e66` | 功能未能确认；可见将 0 写入 param\_1 偏移 3 处的操作。 | 待确认 | — |
 | [0x24e84](0x24e84.c) | `FUN_00024e84` | 功能未能确认；可见调用方 QSqlCachedResult::fetch。 | 待确认 | — |
@@ -876,17 +876,17 @@
 | [0x26836](0x26836.c) | `QSqlTableModel::select` | 功能未能确认；可见对 QSqlQueryModel::beginResetModel、QSqlDatabase::QSqlDatabase 的调用。 | 待确认 | — |
 | [0x268dc](0x268dc.c) | `QSqlTableModel::insertRowIntoTable` | 功能未能确认；可见对 QSqlRecord::QSqlRecord、beforeInsert 的调用。 | 待确认 | — |
 | [0x269d4](0x269d4.c) | `QSqlTableModel::editStrategy` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x188) 的值。 | 已注释 | — |
-| [0x269dc](0x269dc.c) | `QSqlTableModel::revertRow` | 功能未能确认；检查条件 param\_1 &lt; 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x000269e6） |
+| [0x269dc](0x269dc.c) | `QSqlTableModel::revertRow` | 功能未能确认；检查条件 param\_1 &lt; 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x000269e6） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
 | [0x269ea](0x269ea.c) | `QSqlTableModel::primaryKey` | 功能未能确认；可见对 QSqlIndex::QSqlIndex 的调用。 | 待确认 | — |
 | [0x269fc](0x269fc.c) | `QSqlTableModel::setPrimaryKey` | QSqlTableModel：设置 PrimaryKey。 | 已注释 | — |
 | [0x26a06](0x26a06.c) | `QSqlTableModel::database` | 功能未能确认；可见对 QSqlDatabase::QSqlDatabase 的调用。 | 待确认 | — |
-| [0x26a18](0x26a18.c) | `QSqlTableModel::sort` | 功能未能确认；通过 \*param\_1 + 0xcc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00026a30） |
+| [0x26a18](0x26a18.c) | `QSqlTableModel::sort` | 功能未能确认；通过 \*param\_1 + 0xcc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00026a30） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x26a32](0x26a32.c) | `QSqlTableModel::setSort` | QSqlTableModel：设置 Sort。 | 已注释 | — |
 | [0x26a3a](0x26a3a.c) | `QSqlTableModel::orderByClause` | 功能未能确认；可见对 QSqlRecord::field、QSqlField::isValid 的调用。 | 待确认 | — |
 | [0x26b54](0x26b54.c) | `QSqlTableModel::fieldIndex` | 将调用转交给 QSqlRecord::indexOf。 | 已注释 | — |
-| [0x26b5c](0x26b5c.c) | `QSqlTableModel::removeColumns` | QSqlTableModel：移除 Columns。 | 已注释 | unresolved 跳转目标未完全恢复（0x00026bb6） |
+| [0x26b5c](0x26b5c.c) | `QSqlTableModel::removeColumns` | QSqlTableModel：移除 Columns。 | 已注释 | unresolved 跳转目标未完全恢复（0x00026bb6） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x26bbc](0x26bbc.c) | `QSqlTableModel::filter` | 功能未能确认；函数体调用了 FUN\_0001f3dc。 | 待确认 | — |
-| [0x26bd0](0x26bd0.c) | `QSqlTableModel::setFilter` | QSqlTableModel：设置 Filter。 | 已注释 | unresolved 跳转目标未完全恢复（0x00026bf4） |
+| [0x26bd0](0x26bd0.c) | `QSqlTableModel::setFilter` | QSqlTableModel：设置 Filter。 | 已注释 | unresolved 跳转目标未完全恢复（0x00026bf4） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x26bf8](0x26bf8.c) | `QSqlTableModel::record` | 功能未能确认；可见对 QSqlQueryModel::record 的调用。 | 待确认 | — |
 | [0x26c04](0x26c04.c) | `QSqlTableModel::primaryValues` | 功能未能确认；可见对 QSqlRecord::isEmpty、QSqlRecord::QSqlRecord 的调用。 | 待确认 | — |
 | [0x26ca8](0x26ca8.c) | `QSqlTableModel::updateRowInTable` | QSqlTableModel：更新 RowInTable。 | 已注释 | — |
@@ -970,7 +970,7 @@
 | [0x29e92](0x29e92.c) | `QSqlRelationalTableModel::setData` | QSqlRelationalTableModel：设置 数据。 | 已注释 | — |
 | [0x29f1e](0x29f1e.c) | `QSqlRelationalTableModel::setRelation` | QSqlRelationalTableModel：设置 Relation。 | 已注释 | — |
 | [0x29f7e](0x29f7e.c) | `QSqlRelationalTableModel::relationModel` | 功能未能确认；函数体调用了 FUN\_0002a910、FUN\_00028cf8。 | 待确认 | — |
-| [0x29fb4](0x29fb4.c) | `QSqlRelationalTableModel::removeColumns` | QSqlRelationalTableModel：移除 Columns。 | 已注释 | unresolved 跳转目标未完全恢复（0x00026bb6） |
+| [0x29fb4](0x29fb4.c) | `QSqlRelationalTableModel::removeColumns` | QSqlRelationalTableModel：移除 Columns。 | 已注释 | unresolved 跳转目标未完全恢复（0x00026bb6） .text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对非连续块和共享尾段 |
 | [0x2a04e](0x2a04e.c) | `FUN_0002a04e` | 功能未能确认；可见调用方 QSqlRelationalTableModel::clear。 | 待确认 | — |
 | [0x2a080](0x2a080.c) | `FUN_0002a080` | 功能未能确认；函数体调用了 FUN\_0002a8e0、FUN\_00028fb6。 | 待确认 | — |
 | [0x2a0ba](0x2a0ba.c) | `QSqlRelationalTableModel::clear` | 功能未能确认；可见对 QSqlTableModel::clear 的调用。 | 待确认 | — |
@@ -1028,7 +1028,7 @@
 | [0x2ace4](0x2ace4.c) | `QSqlTableModel::beforeInsert` | 发出 QSqlTableModel 的 beforeInsert 信号。 | 已注释 | — |
 | [0x2ad10](0x2ad10.c) | `QSqlTableModel::beforeUpdate` | 发出 QSqlTableModel 的 beforeUpdate 信号。 | 已注释 | — |
 | [0x2ad40](0x2ad40.c) | `QSqlTableModel::beforeDelete` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
-| [0x2ad70](0x2ad70.c) | `FUN_0002ad70` | 由 QSqlTableModel::qt\_metacall（0x2ae94）转入，按元方法编号分派调用，支持按信号指针反查编号。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002adf0） |
+| [0x2ad70](0x2ad70.c) | `FUN_0002ad70` | 由 QSqlTableModel::qt\_metacall（0x2ae94）转入，按元方法编号分派调用，支持按信号指针反查编号。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002adf0） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2ae68](0x2ae68.c) | `QSqlTableModel::qt_metacast` | QSqlTableModel：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x2ae94](0x2ae94.c) | `QSqlTableModel::qt_metacall` | QSqlTableModel：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x2aed0](0x2aed0.c) | `QSqlRelationalTableModel::metaObject` | QSqlRelationalTableModel：返回 Qt 元对象信息。 | 已注释 | — |

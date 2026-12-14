@@ -6,7 +6,7 @@
 
 正文 66 · 未确认 10 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
-建议从 0x120b8 → 0x12034 → 0x120fc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x120fc → 0x12100 → 0x12104 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -49,15 +49,15 @@
 | [0x12034](0x12034.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x12058](0x12058.c) | `FUN_00012058` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x12084](0x12084.c) | `FUN_00012084` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x120b8](0x120b8.c) | `_FINI_0` | ELF 退出清理，0x230b8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x12028 调用 \_\_cxa\_finalize，再调用 0x12058 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x120b8](0x120b8.c) | `_FINI_0` | ELF 退出清理，0x230b8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x12028 调用 \_\_cxa\_finalize，再调用 0x12058 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x120f8](0x120f8.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x120fc](0x120fc.c) | `spchannel::SPChannelManagerImpl::RegisterCallback` | 直接返回常量 0。 | 已注释 | — |
 | [0x12100](0x12100.c) | `spchannel::SPChannelManagerImpl::RegisterCallback` | 直接返回常量 0。 | 已注释 | — |
 | [0x12104](0x12104.c) | `spchannel::SPChannelManagerImpl::UnregisterCallback` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x12106](0x12106.c) | `spchannel::SPChannelManagerImpl::UnregisterCallback` | 原样返回传入的 this。 | 已注释 | — |
-| [0x12108](0x12108.c) | `spchannel::SPChannelImpl::read` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001210e） |
-| [0x12110](0x12110.c) | `spchannel::SPChannelImpl::write` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00012116） |
-| [0x12118](0x12118.c) | `spchannel::SPChannelImpl::getChannelId` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001211e） |
+| [0x12108](0x12108.c) | `spchannel::SPChannelImpl::read` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001210e） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x12110](0x12110.c) | `spchannel::SPChannelImpl::write` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00012116） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x12118](0x12118.c) | `spchannel::SPChannelImpl::getChannelId` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001211e） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x12120](0x12120.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_construct` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x12122](0x12122.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_destroy` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x12124](0x12124.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_splat` | 功能未能确认。 | 待确认 | — |

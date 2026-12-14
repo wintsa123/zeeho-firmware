@@ -6,7 +6,7 @@
 
 正文 400 · 未确认 51 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
 
-建议从 0x1c5b0 → 0x1c5f4 → 0x1c640 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1c5f4 → 0x1c640 → 0x1c658 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -150,14 +150,14 @@
 | [0x1c52c](0x1c52c.c) | `FUN_0001c52c` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1c550](0x1c550.c) | `FUN_0001c550` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1c57c](0x1c57c.c) | `FUN_0001c57c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1c5b0](0x1c5b0.c) | `_FINI_0` | ELF 退出清理，0x342b4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1c484 调用 \_\_cxa\_finalize，再调用 0x1c550 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x1c5b0](0x1c5b0.c) | `_FINI_0` | ELF 退出清理，0x342b4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1c484 调用 \_\_cxa\_finalize，再调用 0x1c550 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1c5f0](0x1c5f0.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1c5f4](0x1c5f4.c) | `volume::IVolumeManager::getInterfaceDescriptor` | IVolumeManager：读取 InterfaceDescriptor。 | 已注释 | — |
-| [0x1c610](0x1c610.c) | `volume::BnVolumeManager::startup` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c61e） |
-| [0x1c620](0x1c620.c) | `volume::BnVolumeManager::shutdown` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c62e） |
-| [0x1c630](0x1c630.c) | `volume::BnVolumeManager::getVolumeCount` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c63e） |
+| [0x1c610](0x1c610.c) | `volume::BnVolumeManager::startup` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c61e） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
+| [0x1c620](0x1c620.c) | `volume::BnVolumeManager::shutdown` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c62e） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
+| [0x1c630](0x1c630.c) | `volume::BnVolumeManager::getVolumeCount` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c63e） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
 | [0x1c640](0x1c640.c) | `volume::BnVolumeManager::getVolume` | BnVolumeManager：读取 音量。 | 已注释 | — |
-| [0x1c658](0x1c658.c) | `volume::BnVolumeManager::setConfigFile` | BnVolumeManager：设置 ConfigFile。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001c666） |
+| [0x1c658](0x1c658.c) | `volume::BnVolumeManager::setConfigFile` | BnVolumeManager：设置 ConfigFile。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001c666） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
 | [0x1c668](0x1c668.c) | `volume::BnVolumeManager::getServerVersion` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x1c680](0x1c680.c) | `android::BnInterface<volume::IVolumeManager>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x1c684](0x1c684.c) | `android::BnInterface<volume::IVolumeManager>::getInterfaceDescriptor` | 将调用转交给 volume::IVolumeManager::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
@@ -272,9 +272,9 @@
 | [0x1e0ac](0x1e0ac.c) | `volume::BpVolumeManager::~BpVolumeManager` | 析构 BpVolumeManager 对象。 | 已注释 | — |
 | [0x1e0bc](0x1e0bc.c) | `volume::BpVolumeManager::~BpVolumeManager` | 析构 BpVolumeManager 对象。 | 已注释 | — |
 | [0x1e0c4](0x1e0c4.c) | `volume::IVolumeManagerNotifier::getInterfaceDescriptor` | IVolumeManagerNotifier：读取 InterfaceDescriptor。 | 已注释 | — |
-| [0x1e0e0](0x1e0e0.c) | `volume::BnVolumeManagerNotifier::onEvent` | BnVolumeManagerNotifier：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e0e6） |
-| [0x1e0e8](0x1e0e8.c) | `volume::BnVolumeManagerNotifier::attach` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e0ee） |
-| [0x1e0f0](0x1e0f0.c) | `volume::BnVolumeManagerNotifier::detach` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e0f6） |
+| [0x1e0e0](0x1e0e0.c) | `volume::BnVolumeManagerNotifier::onEvent` | BnVolumeManagerNotifier：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e0e6） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0x1e0e8](0x1e0e8.c) | `volume::BnVolumeManagerNotifier::attach` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e0ee） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0x1e0f0](0x1e0f0.c) | `volume::BnVolumeManagerNotifier::detach` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e0f6） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x1e0f8](0x1e0f8.c) | `android::BnInterface<volume::IVolumeManagerNotifier>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x1e0fc](0x1e0fc.c) | `android::BnInterface<volume::IVolumeManagerNotifier>::getInterfaceDescriptor` | 将调用转交给 volume::IVolumeManagerNotifier::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x1e100](0x1e100.c) | `android::BnInterface<volume::IVolumeManagerNotifier>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
@@ -361,11 +361,11 @@
 | [0x1efa4](0x1efa4.c) | `android::ReferenceMover::move_references<volume::VolumeManagerNotifierItf>` | 调用 memmove 移动可重叠的内存区间。 | 已注释 | — |
 | [0x1efd8](0x1efd8.c) | `android::SortedVector<android::wp<volume::VolumeManagerNotifierItf>>::do_move_backward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x1efe2](0x1efe2.c) | `android::SortedVector<android::wp<volume::VolumeManagerNotifierItf>>::do_move_forward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1efec](0x1efec.c) | `volume::VolumeManagerNotifierWapper::onEvent` | VolumeManagerNotifierWapper：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001eff2） |
+| [0x1efec](0x1efec.c) | `volume::VolumeManagerNotifierWapper::onEvent` | VolumeManagerNotifierWapper：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001eff2） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x1eff4](0x1eff4.c) | `volume::VolumeManagerNotifierWapper::onEvent` | VolumeManagerNotifierWapper：处理 Event 事件。 | 已注释 | — |
-| [0x1f006](0x1f006.c) | `volume::VolumeManagerNotifierWapper::attach` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f00c） |
+| [0x1f006](0x1f006.c) | `volume::VolumeManagerNotifierWapper::attach` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f00c） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x1f00e](0x1f00e.c) | `volume::VolumeManagerNotifierWapper::attach` | 将调用转交给 attach。 | 已注释 | — |
-| [0x1f020](0x1f020.c) | `volume::VolumeManagerNotifierWapper::detach` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f026） |
+| [0x1f020](0x1f020.c) | `volume::VolumeManagerNotifierWapper::detach` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f026） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x1f028](0x1f028.c) | `volume::VolumeManagerNotifierWapper::detach` | 将调用转交给 detach。 | 已注释 | — |
 | [0x1f03a](0x1f03a.c) | `android::sp<volume::IVolumeManagerNotifier>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x1f0d0](0x1f0d0.c) | `volume::VolumeManagerNotifierWapper::~VolumeManagerNotifierWapper` | 析构 VolumeManagerNotifierWapper 对象。 | 已注释 | — |

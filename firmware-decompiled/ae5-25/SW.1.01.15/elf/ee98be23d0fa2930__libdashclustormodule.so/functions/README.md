@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,326 · 未确认 223 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
+正文 1,326 · 未确认 217 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
 
-建议从 0x279ec → 0x27a30 → 0x27a34 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x28d00 → 0x29320 → 0x2b190 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -703,7 +703,7 @@
 | [0x27968](0x27968.c) | `FUN_00027968` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x2798c](0x2798c.c) | `FUN_0002798c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x279b8](0x279b8.c) | `FUN_000279b8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x279ec](0x279ec.c) | `_FINI_0` | ELF 退出清理，0x68f6c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x27684 调用 \_\_cxa\_finalize，再调用 0x2798c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x279ec](0x279ec.c) | `_FINI_0` | ELF 退出清理，0x68f6c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x27684 调用 \_\_cxa\_finalize，再调用 0x2798c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x27a2c](0x27a2c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x27a30](0x27a30.c) | `spappframework::Module::getModuleObj` | Module：读取 ModuleObj。 | 已注释 | — |
 | [0x27a34](0x27a34.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Destruct` | 原样返回传入的 param\_1。 | 已注释 | — |
@@ -723,11 +723,11 @@
 | [0x27bee](0x27bee.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::assign` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x27c04](0x27c04.c) | `QtMetaTypePrivate::QSequentialIterableImpl::moveToBeginImpl<std::vector<int,std::allocator<int>>>` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x27c16](0x27c16.c) | `QtMetaTypePrivate::QSequentialIterableImpl::moveToEndImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x27c28](0x27c28.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<Api_BtPhone,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00027c30） |
-| [0x27c34](0x27c34.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<Api_BtDevice,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00027c3c） |
-| [0x27c40](0x27c40.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<IpcModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00027c48） |
-| [0x27c4c](0x27c4c.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<DashClustorModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00027c54） |
-| [0x27c58](0x27c58.c) | `QtPrivate::QSlotObject<void(DashClustorModule::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00027c8a） |
+| [0x27c28](0x27c28.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<Api_BtPhone,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00027c30） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x27c34](0x27c34.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<Api_BtDevice,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00027c3c） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x27c40](0x27c40.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<IpcModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00027c48） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x27c4c](0x27c4c.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<DashClustorModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00027c54） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x27c58](0x27c58.c) | `QtPrivate::QSlotObject<void(DashClustorModule::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00027c8a） .text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段 |
 | [0x27cb6](0x27cb6.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
 | [0x27cd2](0x27cd2.c) | `FUN_00027cd2` | 将 \*param\_1 + param\_2 \* 4 写入 \*param\_1。 | 已注释 | — |
 | [0x27cdc](0x27cdc.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::advance` | 将调用转交给 FUN\_00027cd2。 | 已注释 | — |
@@ -807,14 +807,14 @@
 | [0x28a5a](0x28a5a.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Create` | 为 Qt 元类型实例创建存储并初始化。 | 已注释 | — |
 | [0x28a8c](0x28a8c.c) | `QDebug::~QDebug` | 析构 QDebug 对象。 | 已注释 | — |
 | [0x28afc](0x28afc.c) | `DashClustorModule::DashClustorModule` | 构造 DashClustorModule 对象。 | 已注释 | — |
-| [0x28d00](0x28d00.c) | `DashClustorPlugin::initial` | 功能未能确认；可见对 DashClustorModule::DashClustorModule、QtSharedPointer::ExternalRefCountData::setQObjectShared 的调用。 | 待确认 | — |
+| [0x28d00](0x28d00.c) | `DashClustorPlugin::initial` | 仪表插件首次初始化分配 0x500 字节模块，建立共享控制块，替换 +0x10、+0x14 的对象和引用。已有实例时跳过分配。 | 已确认（静态）、重点复核 | — |
 | [0x28d5c](0x28d5c.c) | `DashClustorModule::dashclustor_init_device` | 功能未能确认；仪表服务 dashclustor\_init\_device 中可见建立信号连接，间接调用目标待核。 | 待确认 | — |
-| [0x29320](0x29320.c) | `DashClustorModule::dashclutorModule_btphoneSignal` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
-| [0x29408](0x29408.c) | `DashClustorModule::dashclutorModule_btphoneBattery` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
+| [0x29320](0x29320.c) | `DashClustorModule::dashclutorModule_btphoneSignal` | 把手机信号强度字节写入仪表对象 +0x11，再发出 m\_signal\_mbtSignal。 | 已确认（静态）、重点复核 | — |
+| [0x29408](0x29408.c) | `DashClustorModule::dashclutorModule_btphoneBattery` | 把手机电池状态字节保存到仪表对象 +0x12，再发出 m\_signal\_mbtBattStatus。 | 已确认（静态）、重点复核 | — |
 | [0x294f0](0x294f0.c) | `DashClustorModule::dashclutorModule_btCallComing` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
 | [0x29664](0x29664.c) | `DashClustorModule::dashclutorModule_btOutGoing` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
 | [0x298cc](0x298cc.c) | `DashClustorModule::dashclutorModule_btCallProcess` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
-| [0x299b8](0x299b8.c) | `DashClustorModule::dashclutorModule_btCallIdle` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
+| [0x299b8](0x299b8.c) | `DashClustorModule::dashclutorModule_btCallIdle` | 记录蓝牙通话转为空闲的事件，释放日志临时对象后发送无参 m\_signal\_mbtCallIdle。 | 已确认（静态）、重点复核 | — |
 | [0x29a94](0x29a94.c) | `DashClustorModule::dashclutorModule_acceptCall` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
 | [0x29bc4](0x29bc4.c) | `DashClustorModule::dashclutorModule_rejectCall` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
 | [0x29cf4](0x29cf4.c) | `DashClustorModule::dashclutorModule_dial` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
@@ -826,8 +826,8 @@
 | [0x2a388](0x2a388.c) | `DashClustorModule::dashclutorModule_btMusicInfo` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
 | [0x2abc0](0x2abc0.c) | `DashClustorModule::dashclutorModule_btAudioPlayTime` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
 | [0x2acc0](0x2acc0.c) | `DashClustorModule::dashclutorModule_btAudioPlayControl` | 功能未能确认；可见对 Api\_BtPhone::get\_btPhone\_LocalConnectStatus、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x2b190](0x2b190.c) | `DashClustorModule::dashclutorModule_setCurrentVolume` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
-| [0x2b284](0x2b284.c) | `DashClustorModule::dashclutorModule_getCurrentVolume` | 功能未能确认；可见对 Api\_BtPhone::getCurrentVolume、QMessageLogger::debug 的调用。 | 待确认 | — |
+| [0x2b190](0x2b190.c) | `DashClustorModule::dashclutorModule_setCurrentVolume` | 经 +0x4cc 的电话接口设置系统音量。输入不超过 3 时原样传递，4 至 16 加 2，更高值封顶为 18。接口为空时跳过。 | 已确认（静态）、重点复核 | — |
+| [0x2b284](0x2b284.c) | `DashClustorModule::dashclutorModule_getCurrentVolume` | 从电话接口读系统音量。原值小于 4 时直接返回，4 至 18 减 2，超过 18 或接口为空返回 -1。 | 已确认（静态）、重点复核 | — |
 | [0x2b38c](0x2b38c.c) | `DashClustorModule::dashclustorModule_getBtDeviceAddr` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
 | [0x2b470](0x2b470.c) | `DashClustorModule::dashclustorModule_getBtDeviceVersion` | 功能未能确认；可见对 Api\_BtPhone::api\_btphone\_getVersion、QString::fromUtf8 的调用。 | 待确认 | — |
 | [0x2b5a8](0x2b5a8.c) | `DashClustorModule::ate_reqBtDeviceVersion` | 功能未能确认；可见对 dashclustorModule\_getBtDeviceVersion、QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
@@ -907,8 +907,8 @@
 | [0x2f306](0x2f306.c) | `FUN_0002f306` | 调用 operator\_new 分配对象存储空间；调用 memcpy 复制指定字节数的内存。 | 已注释 | — |
 | [0x2f324](0x2f324.c) | `FUN_0002f324` | 调用 operator\_new 分配对象存储空间；调用 memcpy 复制指定字节数的内存。 | 已注释 | — |
 | [0x2f342](0x2f342.c) | `FUN_0002f342` | 执行内存屏障（DataMemoryBarrier）。 | 已注释 | — |
-| [0x2f348](0x2f348.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<BlueToothModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002f350） |
-| [0x2f354](0x2f354.c) | `QtPrivate::QSlotObject<void(Api_BtPhone::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002f386） |
+| [0x2f348](0x2f348.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<BlueToothModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002f350） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x2f354](0x2f354.c) | `QtPrivate::QSlotObject<void(Api_BtPhone::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002f386） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
 | [0x2f3b2](0x2f3b2.c) | `FUN_0002f3b2` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
 | [0x2f3e6](0x2f3e6.c) | `FUN_0002f3e6` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
 | [0x2f418](0x2f418.c) | `FUN_0002f418` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
@@ -1139,9 +1139,9 @@
 | [0x3b73c](0x3b73c.c) | `TTBTGattCbk::~TTBTGattCbk` | 析构 TTBTGattCbk 对象。 | 已注释 | — |
 | [0x3b73e](0x3b73e.c) | `TTBTGattCbk::~TTBTGattCbk` | 析构 TTBTGattCbk 对象。 | 已注释 | — |
 | [0x3b74c](0x3b74c.c) | `FUN_0003b74c` | 功能未能确认；可见对 QMapDataBase::createNode、ExclusiveAccess 的调用。 | 待确认 | — |
-| [0x3b792](0x3b792.c) | `QtPrivate::QSlotObject<void(BleControl::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003b7c4） |
-| [0x3b7f0](0x3b7f0.c) | `QtPrivate::QSlotObject<void(BleControl::*)(unsigned_char),QtPrivate::List<unsigned_char>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003b826） |
-| [0x3b852](0x3b852.c) | `QtPrivate::QSlotObject<void(BleControl::*)(int),QtPrivate::List<int>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003b888） |
+| [0x3b792](0x3b792.c) | `QtPrivate::QSlotObject<void(BleControl::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003b7c4） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x3b7f0](0x3b7f0.c) | `QtPrivate::QSlotObject<void(BleControl::*)(unsigned_char),QtPrivate::List<unsigned_char>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003b826） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x3b852](0x3b852.c) | `QtPrivate::QSlotObject<void(BleControl::*)(int),QtPrivate::List<int>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003b888） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
 | [0x3b8bc](0x3b8bc.c) | `FUN_0003b8bc` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
 | [0x3b8ee](0x3b8ee.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
 | [0x3b904](0x3b904.c) | `checkDevice` | 检查 Device。 | 已注释 | — |

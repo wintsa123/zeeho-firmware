@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VehicleSignalModule::VehicleSignalModule、QtSharedPointer::ExternalRefCountData::setQObjectShared 的调用。
+// 功能：插件首次初始化时分配 24 字节车辆信号对象和 16 字节共享控制块，替换旧引用。对象已存在时直接返回 0。
 // 名称：initial
 // 地址：0x2d770
 // 组件：libvehiclesignalmodule.so

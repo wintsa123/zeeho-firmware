@@ -6,7 +6,7 @@
 
 正文 731 · 未确认 481 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
-建议从 0x140e8 → 0x1418c → 0x17ca6 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x140e8 → 0x17ca6 → 0x17cb4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -170,7 +170,7 @@
 | [0x14118](0x14118.c) | `FUN_00014118` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1413c](0x1413c.c) | `FUN_0001413c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x14160](0x14160.c) | `FUN_00014160` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1418c](0x1418c.c) | `_FINI_0` | ELF 退出清理，0x404c8 标记非零时直接返回，否则调用 0x1413c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x1418c](0x1418c.c) | `_FINI_0` | ELF 退出清理，0x404c8 标记非零时直接返回，否则调用 0x1413c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x141a4](0x141a4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x141ac](0x141ac.c) | `FUN_000141ac` | 功能未能确认；可见对 android::VectorImpl::finish\_vector、SortedVectorImpl 的调用。 | 待确认 | — |
 | [0x141d4](0x141d4.c) | `FUN_000141d4` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
@@ -384,7 +384,7 @@
 | [0x19ff4](0x19ff4.c) | `FUN_00019ff4` | 功能未能确认；可见对 String8 的调用。 | 待确认 | — |
 | [0x1a020](0x1a020.c) | `FUN_0001a020` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x1a032](0x1a032.c) | `FUN_0001a032` | 功能未能确认；可见返回表达式 uVar1 &lt; 5。 | 待确认 | — |
-| [0x1a154](0x1a154.c) | `FUN_0001a154` | 功能未能确认；可见对 std::\_\_throw\_logic\_error、strlen 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a1b6） |
+| [0x1a154](0x1a154.c) | `FUN_0001a154` | 功能未能确认；可见对 std::\_\_throw\_logic\_error、strlen 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a1b6） .text Thumb，入口 push {r0, r1, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1a284](0x1a284.c) | `FUN_0001a284` | 功能未能确认；可见对 android::String8::String8、android::String8::setTo 的调用。 | 待确认 | — |
 | [0x1a2c2](0x1a2c2.c) | `FUN_0001a2c2` | 功能未能确认。 | 待确认 | — |
 | [0x1a2dc](0x1a2dc.c) | `FUN_0001a2dc` | 功能未能确认。 | 待确认 | — |
@@ -410,7 +410,7 @@
 | [0x1aaac](0x1aaac.c) | `FUN_0001aaac` | 功能未能确认；函数体调用了 FUN\_0001aa78。 | 待确认 | — |
 | [0x1aabe](0x1aabe.c) | `FUN_0001aabe` | 功能未能确认；函数体调用了 FUN\_0001aaac。 | 待确认 | — |
 | [0x1aad4](0x1aad4.c) | `FUN_0001aad4` | 功能未能确认；可见对 \_\_dynamic\_cast 的调用。 | 待确认 | — |
-| [0x1ab24](0x1ab24.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | \_Sp\_counted\_base：释放一次共享引用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001ab80） |
+| [0x1ab24](0x1ab24.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | \_Sp\_counted\_base：释放一次共享引用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001ab80） .text Thumb，入口 ldr r3, \[pc, #0x6c\]。核对间接跳转目标及返回寄存器 |
 | [0x1ab9c](0x1ab9c.c) | `FUN_0001ab9c` | 功能未能确认；可见对 \_M\_release 的调用。 | 待确认 | — |
 | [0x1abac](0x1abac.c) | `FUN_0001abac` | 功能未能确认；函数体调用了 FUN\_0001ab9c。 | 待确认 | — |
 | [0x1abd8](0x1abd8.c) | `FUN_0001abd8` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
@@ -673,7 +673,7 @@
 | [0x22c0c](0x22c0c.c) | `FUN_00022c0c` | 功能未能确认；可见对 \_\_dynamic\_cast 的调用。 | 待确认 | — |
 | [0x22c9c](0x22c9c.c) | `FUN_00022c9c` | 功能未能确认；函数体调用了 FUN\_00022a94。 | 待确认 | — |
 | [0x22cb0](0x22cb0.c) | `FUN_00022cb0` | 功能未能确认；函数体调用了 FUN\_000226a0、FUN\_00022c9c。 | 待确认 | — |
-| [0x22d20](0x22d20.c) | `FUN_00022d20` | 功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00022d4e） |
+| [0x22d20](0x22d20.c) | `FUN_00022d20` | 功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00022d4e） .text Thumb，入口 ldr r3, \[pc, #0x38\]。核对间接跳转目标及返回寄存器 |
 | [0x22d64](0x22d64.c) | `FUN_00022d64` | 功能未能确认；检查条件 \*param\_1 != 0。 | 待确认 | — |
 | [0x22d74](0x22d74.c) | `FUN_00022d74` | 功能未能确认；函数体调用了 FUN\_0001ab9c、FUN\_00022d64。 | 待确认 | — |
 | [0x22d94](0x22d94.c) | `FUN_00022d94` | 功能未能确认；可见对 \_\_dynamic\_cast 的调用。 | 待确认 | — |

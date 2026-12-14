@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、ECIntegration。以下功能依据静态注释推断。
+共享库 · ECIntegration、\~ECIntegration、start。以下功能依据静态注释推断。
 
-- [0x4e188](functions/0x4e188.c) ELF 退出清理，0x76380 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x4dfd8 调用 \_\_cxa\_finalize，再调用 0x4e128 并将该字节置 1。
-- [0x4e104](functions/0x4e104.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x4e1f8](functions/0x4e1f8.c) 构造 ECIntegration 对象。
+- [0x4e634](functions/0x4e634.c) 析构 ECIntegration 对象。
+- [0x4e6c6](functions/0x4e6c6.c) 直接返回常量 1。
 
 ## 调用线索
 
-[0x4e188](functions/0x4e188.c) → [0x4e128](functions/0x4e128.c) · [0x4aad8](functions/0x4aad8.c) → [0x4e104](functions/0x4e104.c) · [0x4f5cc](functions/0x4f5cc.c) → [0x4e1cc](functions/0x4e1cc.c) · [0x4f5cc](functions/0x4f5cc.c) → [0x4f580](functions/0x4f580.c) · [0x4f5cc](functions/0x4f5cc.c) → [0x4f51a](functions/0x4f51a.c)
+[0x4aad8](functions/0x4aad8.c) → [0x4e104](functions/0x4e104.c) · [0x4e188](functions/0x4e188.c) → [0x4e128](functions/0x4e128.c) · [0x4f5cc](functions/0x4f5cc.c) → [0x4e1cc](functions/0x4e1cc.c) · [0x4f5cc](functions/0x4f5cc.c) → [0x4f580](functions/0x4f580.c) · [0x4f5cc](functions/0x4f5cc.c) → [0x4f51a](functions/0x4f51a.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `016cef0b4c215833` 和地址查找待复核项。

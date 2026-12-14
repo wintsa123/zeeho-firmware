@@ -16,16 +16,18 @@
 
 蓝牙服务。以下功能依据静态注释推断。
 
-- [0x10610](functions/0x10610.c) ELF 退出清理，0x21048 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10580 调用 \_\_cxa\_finalize，再调用 0x105b0 并将该字节置 1。
-- [0x1058c](functions/0x1058c.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x10664](functions/0x10664.c) 返回全局数据 DAT\_00021044。
+- [0x105b0](functions/0x105b0.c) 直接返回，伪代码中未见其他操作。
+- [0x105dc](functions/0x105dc.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 
-[0x10610](functions/0x10610.c) → [0x105b0](functions/0x105b0.c) · [0x10500](functions/0x10500.c) → [0x1058c](functions/0x1058c.c)
+[0x10500](functions/0x10500.c) → [0x1058c](functions/0x1058c.c) · [0x10610](functions/0x10610.c) → [0x105b0](functions/0x105b0.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `22b34ee35a5ec3a0` 和地址查找待复核项。

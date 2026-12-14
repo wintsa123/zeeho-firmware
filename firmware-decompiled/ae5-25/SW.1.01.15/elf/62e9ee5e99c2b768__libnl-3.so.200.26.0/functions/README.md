@@ -6,7 +6,7 @@
 
 正文 569 · 未确认 279 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
 
-建议从 0x16770 → 0x165f8 → 0x168b4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x168b4 → 0x16b7c → 0x16b80 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -230,7 +230,7 @@
 | [0x166ec](0x166ec.c) | `FUN_000166ec` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x16710](0x16710.c) | `FUN_00016710` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1673c](0x1673c.c) | `FUN_0001673c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x16770](0x16770.c) | `_FINI_0` | ELF 退出清理，0x353dc 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x15bec 调用 \_\_cxa\_finalize，再调用 0x16710 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x16770](0x16770.c) | `_FINI_0` | ELF 退出清理，0x353dc 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x15bec 调用 \_\_cxa\_finalize，再调用 0x16710 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x167b0](0x167b0.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x167b4](0x167b4.c) | `FUN_000167b4` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
 | [0x16810](0x16810.c) | `nl_addr_alloc` | 功能未能确认；可见分配清零的内存的操作。 | 待确认 | — |
@@ -309,7 +309,7 @@
 | [0x17d80](0x17d80.c) | `nla_nest_end_keep_empty` | 功能未能确认；可见对 nlmsg\_tail、nla\_nest\_cancel 的调用。 | 待确认 | — |
 | [0x17d84](0x17d84.c) | `nla_parse_nested` | 功能未能确认；可见对 nla\_data、nla\_len 的调用。 | 待确认 | — |
 | [0x17db4](0x17db4.c) | `nla_is_nested` | 返回表达式 (uint)(int)\*(short \*)(param\_1 + 2) &gt;&gt; 0x1f 的值。 | 已注释 | — |
-| [0x17dbc](0x17dbc.c) | `FUN_00017dbc` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00017e20） |
+| [0x17dbc](0x17dbc.c) | `FUN_00017dbc` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00017e20） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x17e4c](0x17e4c.c) | `FUN_00017e4c` | 功能未能确认；可见对 nl\_hash\_table\_add、\_\_errno\_location 的调用。 | 待确认 | — |
 | [0x17ef4](0x17ef4.c) | `FUN_00017ef4` | 功能未能确认；可见对 \_\_errno\_location、nl\_cb\_clone 的调用。 | 待确认 | — |
 | [0x1801c](0x1801c.c) | `nl_cache_nitems` | 读取并返回 param\_1 偏移 8 处的字段。 | 已注释 | — |
@@ -480,7 +480,7 @@
 | [0x1d6c4](0x1d6c4.c) | `FUN_0001d6c4` | 调用 fprintf 向文件流写入格式化内容。 | 已注释 | — |
 | [0x1d710](0x1d710.c) | `nl_object_alloc` | 功能未能确认；可见对 \_\_assert\_fail、calloc 的调用。 | 待确认 | — |
 | [0x1d7d4](0x1d7d4.c) | `nl_object_alloc_name` | 功能未能确认；可见对 nl\_cache\_ops\_lookup\_safe、nl\_object\_alloc 的调用。 | 待确认 | — |
-| [0x1d804](0x1d804.c) | `nl_object_update` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001d80c） |
+| [0x1d804](0x1d804.c) | `nl_object_update` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001d80c） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x1d81c](0x1d81c.c) | `nl_object_free` | 功能未能确认；可见对 \_\_errno\_location、nl\_cache\_remove 的调用。 | 待确认 | — |
 | [0x1d8f4](0x1d8f4.c) | `nl_object_clone` | 功能未能确认；可见对 nl\_object\_alloc、\_\_assert\_fail 的调用。 | 待确认 | — |
 | [0x1d9fc](0x1d9fc.c) | `nl_object_get` | 功能未能确认；可见对 \_\_errno\_location 的调用。 | 待确认 | — |
@@ -495,15 +495,15 @@
 | [0x1dc40](0x1dc40.c) | `nl_object_diff64` | 功能未能确认；通过 iVar1 + 0x24 处的函数指针间接调用。 | 待确认 | — |
 | [0x1dc74](0x1dc74.c) | `nl_object_diff` | 功能未能确认；可见对 nl\_object\_diff64 的调用。 | 待确认 | — |
 | [0x1dc8c](0x1dc8c.c) | `nl_object_match_filter` | 功能未能确认；可见返回表达式 lVar2 == 0。 | 待确认 | — |
-| [0x1dcc8](0x1dcc8.c) | `nl_object_attrs2str` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001dcde） |
+| [0x1dcc8](0x1dcc8.c) | `nl_object_attrs2str` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001dcde） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1dcf0](0x1dcf0.c) | `nl_object_attr_list` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1dcfc](0x1dcfc.c) | `nl_object_keygen` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001dd0c） |
+| [0x1dcfc](0x1dcfc.c) | `nl_object_keygen` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001dd0c） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1dd18](0x1dd18.c) | `nl_object_get_refcnt` | 读取并返回 param\_1 指向的值。 | 已注释 | — |
 | [0x1dd1c](0x1dd1c.c) | `nl_object_get_cache` | 读取并返回 param\_1 偏移 8 处的字段。 | 已注释 | — |
 | [0x1dd20](0x1dd20.c) | `nl_object_get_type` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
 | [0x1dd7c](0x1dd7c.c) | `nl_object_get_msgtype` | 读取并返回 param\_1 偏移 0x14 处的字段。 | 已注释 | — |
 | [0x1dd80](0x1dd80.c) | `nl_object_get_ops` | 读取并返回 param\_1 偏移 4 处的字段。 | 已注释 | — |
-| [0x1dd84](0x1dd84.c) | `nl_object_get_id_attrs` | 功能未能确认；通过 iVar2 + 0x34 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001dd8c） |
+| [0x1dd84](0x1dd84.c) | `nl_object_get_id_attrs` | 功能未能确认；通过 iVar2 + 0x34 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001dd8c） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x1dd9c](0x1dd9c.c) | `FUN_0001dd9c` | 功能未能确认；可见对 calloc、nl\_cb\_get 的调用。 | 待确认 | — |
 | [0x1ddd4](0x1ddd4.c) | `FUN_0001ddd4` | 功能未能确认；可见对 getpid、pthread\_rwlock\_wrlock 的调用。 | 待确认 | — |
 | [0x1deb8](0x1deb8.c) | `FUN_0001deb8` | 功能未能确认；可见对 \_\_assert\_fail、pthread\_rwlock\_wrlock 的调用。 | 待确认 | — |
@@ -562,7 +562,7 @@
 | [0x1f500](0x1f500.c) | `nl_msec2str` | 功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。 | 待确认 | — |
 | [0x1f67c](0x1f67c.c) | `nl_ip_proto2str` | 功能未能确认；可见对 getprotobynumber、snprintf 的调用。 | 待确认 | — |
 | [0x1f6b8](0x1f6b8.c) | `nl_str2ip_proto` | 功能未能确认；可见对 getprotobyname、strtoul 的调用。 | 待确认 | — |
-| [0x1f6f0](0x1f6f0.c) | `nl_new_line` | 功能未能确认；可见对 strlen、strncat 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f750） |
+| [0x1f6f0](0x1f6f0.c) | `nl_new_line` | 功能未能确认；可见对 strlen、strncat 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f750） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x1f75c](0x1f75c.c) | `nl_dump` | 将调用转交给 FUN\_0001ecc0。 | 已注释 | — |
 | [0x1f778](0x1f778.c) | `nl_dump_line` | 功能未能确认；可见对 nl\_new\_line 的调用。 | 待确认 | — |
 | [0x1f7a0](0x1f7a0.c) | `__trans_list_add` | 功能未能确认；可见分配清零的内存、复制字符串并分配存储空间的操作。 | 待确认 | — |
@@ -579,7 +579,7 @@
 | [0x1fa18](0x1fa18.c) | `nl_str2ether_proto` | 将调用转交给 \_\_str2type。 | 已注释 | — |
 | [0x1fa2c](0x1fa2c.c) | `__list_str2type` | 功能未能确认；可见对 strtoul、strcasecmp 的调用。 | 待确认 | — |
 | [0x1fa8c](0x1fa8c.c) | `__str2flags` | 功能未能确认；可见对 strchr、strlen 的调用。 | 待确认 | — |
-| [0x1fb14](0x1fb14.c) | `FUN_0001fb14` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001fb3a） |
+| [0x1fb14](0x1fb14.c) | `FUN_0001fb14` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001fb3a） .text Thumb，入口 ldr r3, \[r1\]。核对间接跳转目标及返回寄存器 |
 | [0x1fb9c](0x1fb9c.c) | `nl_has_capability` | 功能未能确认。 | 待确认 | — |
 | [0x1fed0](0x1fed0.c) | `FUN_0001fed0` | 功能未能确认；可见对 CARRY4、LZCOUNT 的调用。 | 待确认 | — |
 | [0x1ffdc](0x1ffdc.c) | `FUN_0001ffdc` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |

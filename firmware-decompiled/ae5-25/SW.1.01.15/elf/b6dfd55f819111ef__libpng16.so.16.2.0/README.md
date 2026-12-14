@@ -16,16 +16,18 @@
 
 PNG 图像编解码。以下功能依据静态注释推断。
 
-- [0x1481c](functions/0x1481c.c) ELF 退出清理，0x3c2a0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1409c 调用 \_\_cxa\_finalize，再调用 0x147bc 并将该字节置 1。
-- [0x14798](functions/0x14798.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x1537c](functions/0x1537c.c) 将调用转交给 png\_get\_header\_ver，不传入参数。
+- [0x153ec](functions/0x153ec.c) 直接返回常量 0x296a。
+- [0x18270](functions/0x18270.c) 读取并返回 param\_1 偏移 0x40c 处的字段。
 
 ## 调用线索
 
-[0x1481c](functions/0x1481c.c) → [0x147bc](functions/0x147bc.c) · [0x14034](functions/0x14034.c) → [0x14798](functions/0x14798.c) · [0x14930](functions/0x14930.c) → [0x27150](functions/0x27150.c) · [0x1496c](functions/0x1496c.c) → [0x14860](functions/0x14860.c) · [0x14ab2](functions/0x14ab2.c) → [0x17224](functions/0x17224.c)
+[0x14034](functions/0x14034.c) → [0x14798](functions/0x14798.c) · [0x1481c](functions/0x1481c.c) → [0x147bc](functions/0x147bc.c) · [0x14930](functions/0x14930.c) → [0x27150](functions/0x27150.c) · [0x1496c](functions/0x1496c.c) → [0x14860](functions/0x14860.c) · [0x14ab2](functions/0x14ab2.c) → [0x17224](functions/0x17224.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `b6dfd55f819111ef` 和地址查找待复核项。

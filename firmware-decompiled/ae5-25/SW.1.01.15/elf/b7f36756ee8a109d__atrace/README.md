@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\_FINI\_0、\~Vector。以下功能依据静态注释推断。
+用户态程序 · entry、\~Vector。以下功能依据静态注释推断。
 
 - [0x12d98](functions/0x12d98.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x12e3c](functions/0x12e3c.c) ELF 退出清理，0x261f0 标记非零时直接返回，否则调用 0x12dec 并将该字节置 1。
 - [0x12ea8](functions/0x12ea8.c) 析构 Vector 对象。
+- [0x12ed0](functions/0x12ed0.c) 析构 Vector 对象。
 
 ## 调用线索
 
-[0x12e3c](functions/0x12e3c.c) → [0x12dec](functions/0x12dec.c) · [0x11cd8](functions/0x11cd8.c) → [0x12dc8](functions/0x12dc8.c) · [0x12094](functions/0x12094.c) → [0x12e74](functions/0x12e74.c) · [0x12094](functions/0x12094.c) → [0x13034](functions/0x13034.c) · [0x12094](functions/0x12094.c) → [0x13270](functions/0x13270.c)
+[0x11cd8](functions/0x11cd8.c) → [0x12dc8](functions/0x12dc8.c) · [0x12094](functions/0x12094.c) → [0x12e74](functions/0x12e74.c) · [0x12094](functions/0x12094.c) → [0x13034](functions/0x13034.c) · [0x12094](functions/0x12094.c) → [0x13270](functions/0x13270.c) · [0x12094](functions/0x12094.c) → [0x12f58](functions/0x12f58.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `b7f36756ee8a109d` 和地址查找待复核项。

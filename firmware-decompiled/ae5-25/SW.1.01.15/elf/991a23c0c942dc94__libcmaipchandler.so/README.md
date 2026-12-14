@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、IPC\_CmaCallBk\_Begin\_Handler。以下功能依据静态注释推断。
+共享库 · IPC\_CmaCallBk\_Begin\_Handler、IPC\_CmaCallBk\_End\_Handler、IPC\_CmaCallBk\_DumpMem\_Handler。以下功能依据静态注释推断。
 
-- [0x107fc](functions/0x107fc.c) ELF 退出清理，0x21058 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1076c 调用 \_\_cxa\_finalize，再调用 0x1079c 并将该字节置 1。
-- [0x10778](functions/0x10778.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x10840](functions/0x10840.c) 直接返回常量 0。
+- [0x109f4](functions/0x109f4.c) 直接返回常量 0。
+- [0x10ac4](functions/0x10ac4.c) 调用 printf 向标准输出写入格式化内容。
 
 ## 调用线索
 
-[0x107fc](functions/0x107fc.c) → [0x1079c](functions/0x1079c.c) · [0x106d4](functions/0x106d4.c) → [0x10778](functions/0x10778.c)
+[0x106d4](functions/0x106d4.c) → [0x10778](functions/0x10778.c) · [0x107fc](functions/0x107fc.c) → [0x1079c](functions/0x1079c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `991a23c0c942dc94` 和地址查找待复核项。

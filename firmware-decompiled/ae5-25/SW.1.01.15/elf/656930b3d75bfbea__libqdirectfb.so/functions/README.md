@@ -6,7 +6,7 @@
 
 正文 512 · 未确认 188 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 12 · 已解释 0 · 剩余疑点 12
 
-建议从 0x19bd0 → 0x19c68 → 0x1b216 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x19c68 → 0x1b216 → 0x1dd1c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -288,7 +288,7 @@
 | [0x19b4c](0x19b4c.c) | `FUN_00019b4c` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x19b70](0x19b70.c) | `FUN_00019b70` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x19b9c](0x19b9c.c) | `FUN_00019b9c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x19bd0](0x19bd0.c) | `_FINI_0` | ELF 退出清理，0x344f8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x19ad0 调用 \_\_cxa\_finalize，再调用 0x19b70 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x19bd0](0x19bd0.c) | `_FINI_0` | ELF 退出清理，0x344f8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x19ad0 调用 \_\_cxa\_finalize，再调用 0x19b70 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x19c10](0x19c10.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x19c68](0x19c68.c) | `qt_plugin_query_metadata` | 返回表达式 &amp;DAT\_00022cd4 的值。 | 已注释 | — |
 | [0x19c74](0x19c74.c) | `qt_plugin_instance` | 功能未能确认；可见对 DataMemoryBarrier、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
@@ -299,15 +299,15 @@
 | [0x19da2](0x19da2.c) | `FUN_00019da2` | 功能未能确认；函数体调用了 FUN\_00019d88。 | 待确认 | — |
 | [0x19dae](0x19dae.c) | `FUN_00019dae` | 功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess 的调用。 | 待确认 | — |
 | [0x19e60](0x19e60.c) | `FUN_00019e60` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x19e9c](0x19e9c.c) | `FUN_00019e9c` | 功能未能确认；通过 \*param\_1 + 100 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019eb8） |
+| [0x19e9c](0x19e9c.c) | `FUN_00019e9c` | 功能未能确认；通过 \*param\_1 + 100 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019eb8） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x19eba](0x19eba.c) | `FUN_00019eba` | 功能未能确认；可见对 QCoreApplication::arguments、operator\_new\_\_ 的调用。 | 待确认 | — |
 | [0x1a014](0x1a014.c) | `FUN_0001a014` | 功能未能确认；可见对 QThread::wait 的调用。 | 待确认 | — |
 | [0x1a060](0x1a060.c) | `FUN_0001a060` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x1a072](0x1a072.c) | `FUN_0001a072` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x1a094](0x1a094.c) | `FUN_0001a094` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
-| [0x1a0be](0x1a0be.c) | `FUN_0001a0be` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a0c2） |
-| [0x1a0c6](0x1a0c6.c) | `FUN_0001a0c6` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a0cc） |
-| [0x1a0d0](0x1a0d0.c) | `FUN_0001a0d0` | 功能未能确认；通过 \*param\_1 + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a0d6） |
+| [0x1a0be](0x1a0be.c) | `FUN_0001a0be` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a0c2） .text Thumb，入口 cbz r0, #0x1a0c4。核对间接跳转目标及返回寄存器 |
+| [0x1a0c6](0x1a0c6.c) | `FUN_0001a0c6` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a0cc） .text Thumb，入口 cbz r0, #0x1a0ce。核对间接跳转目标及返回寄存器 |
+| [0x1a0d0](0x1a0d0.c) | `FUN_0001a0d0` | 功能未能确认；通过 \*param\_1 + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a0d6） .text Thumb，入口 cbz r0, #0x1a0d8。核对间接跳转目标及返回寄存器 |
 | [0x1a0e0](0x1a0e0.c) | `FUN_0001a0e0` | 功能未能确认；通过 param\_1 + 0x90 处的函数指针间接调用。 | 待确认 | — |
 | [0x1a13e](0x1a13e.c) | `FUN_0001a13e` | 功能未能确认；可见对 QBlittablePlatformPixmap::setBlittable 的调用。 | 待确认 | — |
 | [0x1a176](0x1a176.c) | `FUN_0001a176` | 功能未能确认；可见对 getpagesize、\_\_aeabi\_uidiv 的调用。 | 待确认 | — |
@@ -315,8 +315,8 @@
 | [0x1a42c](0x1a42c.c) | `FUN_0001a42c` | 功能未能确认；可见对 QBlittablePlatformPixmap::blittable、QBlittable::unlock 的调用。 | 待确认 | — |
 | [0x1a4ba](0x1a4ba.c) | `FUN_0001a4ba` | 功能未能确认；可见对 QPlatformBackingStore::QPlatformBackingStore、QWindow::handle 的调用。 | 待确认 | — |
 | [0x1a570](0x1a570.c) | `FUN_0001a570` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
-| [0x1a5a4](0x1a5a4.c) | `FUN_0001a5a4` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a5aa） |
-| [0x1a5ae](0x1a5ae.c) | `FUN_0001a5ae` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a5b2） |
+| [0x1a5a4](0x1a5a4.c) | `FUN_0001a5a4` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a5aa） .text Thumb，入口 cbz r0, #0x1a5ac。核对间接跳转目标及返回寄存器 |
+| [0x1a5ae](0x1a5ae.c) | `FUN_0001a5ae` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a5b2） .text Thumb，入口 cbz r0, #0x1a5b4。核对间接跳转目标及返回寄存器 |
 | [0x1a5b8](0x1a5b8.c) | `FUN_0001a5b8` | 功能未能确认；可见对 QPlatformBackingStore 的调用。 | 待确认 | — |
 | [0x1a5e0](0x1a5e0.c) | `FUN_0001a5e0` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x1a622](0x1a622.c) | `FUN_0001a622` | 功能未能确认；可见对 QColor::alpha、QColor::red 的调用。 | 待确认 | — |
@@ -335,8 +335,8 @@
 | [0x1ae7e](0x1ae7e.c) | `FUN_0001ae7e` | 功能未能确认；函数体调用了 FUN\_0001ae3a。 | 待确认 | — |
 | [0x1aec2](0x1aec2.c) | `FUN_0001aec2` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x1aee0](0x1aee0.c) | `FUN_0001aee0` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x1aefa](0x1aefa.c) | `FUN_0001aefa` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001aefe） |
-| [0x1af02](0x1af02.c) | `FUN_0001af02` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001af06） |
+| [0x1aefa](0x1aefa.c) | `FUN_0001aefa` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001aefe） .text Thumb，入口 cbz r0, #0x1af00。核对间接跳转目标及返回寄存器 |
+| [0x1af02](0x1af02.c) | `FUN_0001af02` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001af06） .text Thumb，入口 cbz r0, #0x1af08。核对间接跳转目标及返回寄存器 |
 | [0x1af0c](0x1af0c.c) | `FUN_0001af0c` | 功能未能确认；可见对 QArrayData::allocate、memcpy 的调用。 | 待确认 | — |
 | [0x1afcc](0x1afcc.c) | `FUN_0001afcc` | 功能未能确认；可见对 QArrayData::allocate 的调用。 | 待确认 | — |
 | [0x1b008](0x1b008.c) | `FUN_0001b008` | 功能未能确认；可见对 DirectFBCreate、qgetenv 的调用。 | 待确认 | — |
@@ -356,7 +356,7 @@
 | [0x1c112](0x1c112.c) | `FUN_0001c112` | 功能未能确认；可见对 \_\_aeabi\_uidivmod 的调用。 | 待确认 | — |
 | [0x1c158](0x1c158.c) | `FUN_0001c158` | 功能未能确认；可见对 QHashData::detach\_helper、QHashData::free\_helper 的调用。 | 待确认 | — |
 | [0x1c214](0x1c214.c) | `FUN_0001c214` | 功能未能确认；可见对 QThread::QThread、DirectFBError 的调用。 | 待确认 | — |
-| [0x1c268](0x1c268.c) | `FUN_0001c268` | 功能未能确认；可见将 1 写入 param\_1 偏移 0x14 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c270） |
+| [0x1c268](0x1c268.c) | `FUN_0001c268` | 功能未能确认；可见将 1 写入 param\_1 偏移 0x14 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c270） .text Thumb，入口 movs r3, #1。核对间接跳转目标及返回寄存器 |
 | [0x1c272](0x1c272.c) | `FUN_0001c272` | 功能未能确认；可见对 QWindowSystemInterface::handleEnterEvent、QWindowSystemInterface::handleLeaveEvent 的调用。 | 待确认 | — |
 | [0x1c2aa](0x1c2aa.c) | `FUN_0001c2aa` | 功能未能确认；可见对 QWindowSystemInterface::handleWindowActivated 的调用。 | 待确认 | — |
 | [0x1c2be](0x1c2be.c) | `FUN_0001c2be` | 功能未能确认；可见对 QWindowSystemInterface::handleCloseEvent 的调用。 | 待确认 | — |
@@ -373,7 +373,7 @@
 | [0x1c7d8](0x1c7d8.c) | `FUN_0001c7d8` | 功能未能确认；可见对 \_\_aeabi\_uidivmod 的调用。 | 待确认 | — |
 | [0x1c81c](0x1c81c.c) | `FUN_0001c81c` | 功能未能确认；函数体调用了 FUN\_0001c7d8。 | 待确认 | — |
 | [0x1c83c](0x1c83c.c) | `FUN_0001c83c` | 功能未能确认；可见对 QHashData::rehash、QHashData::allocateNode 的调用。 | 待确认 | — |
-| [0x1c8b0](0x1c8b0.c) | `FUN_0001c8b0` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c8b4） |
+| [0x1c8b0](0x1c8b0.c) | `FUN_0001c8b0` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c8b4） .text Thumb，入口 cbz r0, #0x1c8b6。核对间接跳转目标及返回寄存器 |
 | [0x1c8b8](0x1c8b8.c) | `FUN_0001c8b8` | 功能未能确认；通过 local\_1c + 0x18 处的函数指针间接调用。 | 待确认 | — |
 | [0x1c8f8](0x1c8f8.c) | `FUN_0001c8f8` | 功能未能确认；可见对 QPixmap::colorTable、QPixmap::setColorTable 的调用。 | 待确认 | — |
 | [0x1c940](0x1c940.c) | `FUN_0001c940` | 功能未能确认；可见对 QPlatformCursor::QPlatformCursor、QImage::QImage 的调用。 | 待确认 | — |
@@ -388,10 +388,10 @@
 | [0x1cbd8](0x1cbd8.c) | `FUN_0001cbd8` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x1cbea](0x1cbea.c) | `FUN_0001cbea` | 功能未能确认；可见对 QPlatformWindow::window、QWindow::geometry 的调用。 | 待确认 | — |
 | [0x1ccf8](0x1ccf8.c) | `FUN_0001ccf8` | 功能未能确认；可见对 QPlatformWindow::window、QWindow::isTopLevel 的调用。 | 待确认 | — |
-| [0x1cddc](0x1cddc.c) | `FUN_0001cddc` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001cde0） |
+| [0x1cddc](0x1cddc.c) | `FUN_0001cddc` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001cde0） .text Thumb，入口 cbz r0, #0x1cde2。核对间接跳转目标及返回寄存器 |
 | [0x1cde4](0x1cde4.c) | `FUN_0001cde4` | 读取并返回 param\_1 偏移 0x28 处的字段。 | 已注释 | — |
 | [0x1cde8](0x1cde8.c) | `FUN_0001cde8` | 功能未能确认；可见对 QPlatformScreen::QPlatformScreen、VectorSignedToFloat 的调用。 | 待确认 | — |
-| [0x1cf0c](0x1cf0c.c) | `FUN_0001cf0c` | 功能未能确认；通过 \*param\_1 + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001cf12） |
+| [0x1cf0c](0x1cf0c.c) | `FUN_0001cf0c` | 功能未能确认；通过 \*param\_1 + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001cf12） .text Thumb，入口 cbz r0, #0x1cf14。核对间接跳转目标及返回寄存器 |
 | [0x1cf18](0x1cf18.c) | `FUN_0001cf18` | 功能未能确认；可见对 QPlatformScreen 的调用。 | 待确认 | — |
 | [0x1cf48](0x1cf48.c) | `FUN_0001cf48` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x1cfac](0x1cfac.c) | `FUN_0001cfac` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |

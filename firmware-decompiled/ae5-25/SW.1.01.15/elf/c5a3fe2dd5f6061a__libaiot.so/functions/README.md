@@ -6,7 +6,7 @@
 
 正文 1,002 · 未确认 564 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 37 · 已解释 0 · 剩余疑点 37
 
-建议从 0x1a3dc → 0x1a358 → 0x1a4cc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1a4cc → 0x1d4d4 → 0x1ef32 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -387,7 +387,7 @@
 | [0x1a358](0x1a358.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1a37c](0x1a37c.c) | `FUN_0001a37c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1a3a8](0x1a3a8.c) | `FUN_0001a3a8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1a3dc](0x1a3dc.c) | `_FINI_0` | ELF 退出清理，0x53704 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x19204 调用 \_\_cxa\_finalize，再调用 0x1a37c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x1a3dc](0x1a3dc.c) | `_FINI_0` | ELF 退出清理，0x53704 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x19204 调用 \_\_cxa\_finalize，再调用 0x1a37c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1a41c](0x1a41c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1a44a](0x1a44a.c) | `FUN_0001a44a` | 功能未能确认；可见对 vsnprintf 的调用。 | 待确认 | — |
 | [0x1a4b0](0x1a4b0.c) | `core_sysdep_malloc` | 功能未能确认；可见对 malloc 的调用。 | 待确认 | — |
@@ -407,16 +407,16 @@
 | [0x1ae50](0x1ae50.c) | `_core_sysdep_network_send` | 功能未能确认；可见对 gettimeofday、VectorShiftRight 的调用。 | 待确认 | — |
 | [0x1b060](0x1b060.c) | `_core_sysdep_network_udp_send` | 功能未能确认；可见对 select、\_\_errno\_location 的调用。 | 待确认 | — |
 | [0x1b18c](0x1b18c.c) | `FUN_0001b18c` | 功能未能确认；可见对 \_core\_sysdep\_network\_send、\_core\_sysdep\_network\_udp\_send 的调用。 | 待确认 | — |
-| [0x1b200](0x1b200.c) | `FUN_0001b200` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001b21c） |
-| [0x1b21e](0x1b21e.c) | `FUN_0001b21e` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001b23a） |
+| [0x1b200](0x1b200.c) | `FUN_0001b200` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001b21c） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1b21e](0x1b21e.c) | `FUN_0001b21e` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001b23a） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1b246](0x1b246.c) | `FUN_0001b246` | 功能未能确认；可见对 core\_mqtt\_get\_product\_key、core\_mqtt\_get\_device\_name 的调用。 | 待确认 | — |
 | [0x1b4b0](0x1b4b0.c) | `aiot_bootstrap_init` | 功能未能确认；可见对 aiot\_sysdep\_get\_portfile、core\_global\_init 的调用。 | 待确认 | — |
 | [0x1b53c](0x1b53c.c) | `aiot_bootstrap_setopt` | 功能未能确认；可见对 core\_strdup、core\_mqtt\_setopt 的调用。 | 待确认 | — |
 | [0x1b6a4](0x1b6a4.c) | `aiot_bootstrap_deinit` | 功能未能确认；可见对 core\_mqtt\_setopt、core\_http\_deinit 的调用。 | 待确认 | — |
 | [0x1b798](0x1b798.c) | `aiot_bootstrap_send_request` | 功能未能确认；可见对 core\_http\_deinit、core\_http\_init 的调用。 | 待确认 | — |
 | [0x1b9b4](0x1b9b4.c) | `aiot_bootstrap_recv` | 功能未能确认；可见对 core\_http\_recv、core\_json\_value 的调用。 | 待确认 | — |
-| [0x1bbc0](0x1bbc0.c) | `FUN_0001bbc0` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001bbdc） |
-| [0x1bbde](0x1bbde.c) | `FUN_0001bbde` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001bbfa） |
+| [0x1bbc0](0x1bbc0.c) | `FUN_0001bbc0` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001bbdc） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1bbde](0x1bbde.c) | `FUN_0001bbde` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001bbfa） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1bc06](0x1bc06.c) | `FUN_0001bc06` | 功能未能确认；可见对 core\_mqtt\_get\_product\_key、core\_mqtt\_get\_device\_name 的调用。 | 待确认 | — |
 | [0x1bc80](0x1bc80.c) | `FUN_0001bc80` | 功能未能确认；可见对 core\_json\_value、core\_str2uint64 的调用。 | 待确认 | — |
 | [0x1bde0](0x1bde0.c) | `aiot_ntp_init` | 功能未能确认；可见对 aiot\_sysdep\_get\_portfile 的调用。 | 待确认 | — |
@@ -469,14 +469,14 @@
 | [0x1efd2](0x1efd2.c) | `mbedtls_pk_free` | 功能未能确认；可见对 mbedtls\_platform\_zeroize 的调用。 | 待确认 | — |
 | [0x1eff0](0x1eff0.c) | `mbedtls_pk_info_from_type` | 功能未能确认；检查条件 param\_1 == 1。 | 待确认 | — |
 | [0x1f00c](0x1f00c.c) | `mbedtls_pk_setup` | 功能未能确认；通过 param\_2 + 0x24 处的函数指针间接调用。 | 待确认 | — |
-| [0x1f038](0x1f038.c) | `mbedtls_pk_can_do` | 功能未能确认；通过 \*param\_1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f044） |
-| [0x1f04a](0x1f04a.c) | `mbedtls_pk_verify` | 功能未能确认；可见对 mbedtls\_md\_info\_from\_type、mbedtls\_md\_get\_size 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f08e） |
-| [0x1f09c](0x1f09c.c) | `mbedtls_pk_sign` | 功能未能确认；可见对 mbedtls\_md\_info\_from\_type、mbedtls\_md\_get\_size 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f0ee） |
-| [0x1f0fc](0x1f0fc.c) | `mbedtls_pk_decrypt` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f110） |
-| [0x1f128](0x1f128.c) | `mbedtls_pk_encrypt` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f13c） |
-| [0x1f154](0x1f154.c) | `mbedtls_pk_check_pair` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f17a） |
-| [0x1f194](0x1f194.c) | `mbedtls_pk_get_bitlen` | 功能未能确认；通过 \*param\_1 + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f19e） |
-| [0x1f1a4](0x1f1a4.c) | `mbedtls_pk_verify_ext` | 功能未能确认；可见对 mbedtls\_pk\_can\_do、mbedtls\_pk\_get\_bitlen 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f08e） |
+| [0x1f038](0x1f038.c) | `mbedtls_pk_can_do` | 功能未能确认；通过 \*param\_1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f044） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
+| [0x1f04a](0x1f04a.c) | `mbedtls_pk_verify` | 功能未能确认；可见对 mbedtls\_md\_info\_from\_type、mbedtls\_md\_get\_size 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f08e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1f09c](0x1f09c.c) | `mbedtls_pk_sign` | 功能未能确认；可见对 mbedtls\_md\_info\_from\_type、mbedtls\_md\_get\_size 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f0ee） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1f0fc](0x1f0fc.c) | `mbedtls_pk_decrypt` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f110） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x1f128](0x1f128.c) | `mbedtls_pk_encrypt` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f13c） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x1f154](0x1f154.c) | `mbedtls_pk_check_pair` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f17a） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x1f194](0x1f194.c) | `mbedtls_pk_get_bitlen` | 功能未能确认；通过 \*param\_1 + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f19e） .text Thumb，入口 cbz r0, #0x1f1a0。核对间接跳转目标及返回寄存器 |
+| [0x1f1a4](0x1f1a4.c) | `mbedtls_pk_verify_ext` | 功能未能确认；可见对 mbedtls\_pk\_can\_do、mbedtls\_pk\_get\_bitlen 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f08e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1f258](0x1f258.c) | `mbedtls_pk_debug` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x1f27c](0x1f27c.c) | `mbedtls_pk_get_name` | 功能未能确认；检查条件 \*param\_1 == 0。 | 待确认 | — |
 | [0x1f29c](0x1f29c.c) | `mbedtls_pk_get_type` | 功能未能确认。 | 待确认 | — |
@@ -580,7 +580,7 @@
 | [0x236c0](0x236c0.c) | `mbedtls_platform_set_calloc_free` | 功能未能确认；可见将 param\_1 写入 DAT\_000536a4 的操作。 | 待确认 | — |
 | [0x236d0](0x236d0.c) | `mbedtls_platform_setup` | 直接返回常量 0。 | 已注释 | — |
 | [0x236d4](0x236d4.c) | `mbedtls_platform_teardown` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x236d8](0x236d8.c) | `FUN_000236d8` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000236e4） |
+| [0x236d8](0x236d8.c) | `FUN_000236d8` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000236e4） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x23844](0x23844.c) | `mbedtls_debug_set_threshold` | 将 param\_1 写入 DAT\_00053738。 | 已注释 | — |
 | [0x23850](0x23850.c) | `mbedtls_debug_print_msg` | 功能未能确认；可见对 vsnprintf 的调用。 | 待确认 | — |
 | [0x238b0](0x238b0.c) | `mbedtls_debug_print_ret` | 功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。 | 待确认 | — |
@@ -627,7 +627,7 @@
 | [0x264fc](0x264fc.c) | `FUN_000264fc` | 功能未能确认；可见调用方 mbedtls\_ssl\_flush\_output。 | 待确认 | — |
 | [0x2654e](0x2654e.c) | `FUN_0002654e` | 功能未能确认；可见调用方 mbedtls\_ssl\_parse\_change\_cipher\_spec。 | 待确认 | — |
 | [0x26590](0x26590.c) | `FUN_00026590` | 功能未能确认；可见调用方 mbedtls\_ssl\_setup。 | 待确认 | — |
-| [0x265c2](0x265c2.c) | `FUN_000265c2` | 功能未能确认；可见对 mbedtls\_debug\_print\_msg 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000265ee） |
+| [0x265c2](0x265c2.c) | `FUN_000265c2` | 功能未能确认；可见对 mbedtls\_debug\_print\_msg 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000265ee） .text Thumb，入口 ldr r3, \[r0, #0x48\]。核对间接跳转目标及返回寄存器 |
 | [0x265fc](0x265fc.c) | `FUN_000265fc` | 功能未能确认；可见对 mbedtls\_debug\_print\_msg 的调用。 | 待确认 | — |
 | [0x26634](0x26634.c) | `FUN_00026634` | 功能未能确认；可见对 mbedtls\_debug\_print\_msg 的调用。 | 待确认 | — |
 | [0x266b8](0x266b8.c) | `FUN_000266b8` | 功能未能确认；可见对 mbedtls\_free 的调用。 | 待确认 | — |
@@ -743,16 +743,16 @@
 | [0x2b64c](0x2b64c.c) | `mbedtls_md_clone` | 功能未能确认；通过 iVar3 + 0x28 处的函数指针间接调用。 | 待确认 | — |
 | [0x2b674](0x2b674.c) | `mbedtls_md_setup` | 功能未能确认；可见对 mbedtls\_calloc 的调用。 | 待确认 | — |
 | [0x2b6b4](0x2b6b4.c) | `mbedtls_md_init_ctx` | 将调用转交给 mbedtls\_md\_setup。 | 已注释 | — |
-| [0x2b6ba](0x2b6ba.c) | `mbedtls_md_starts` | 功能未能确认；通过 \*param\_1 + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002b6c4） |
-| [0x2b6d0](0x2b6d0.c) | `mbedtls_md_update` | 功能未能确认；通过 \*param\_1 + 0x14 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002b6da） |
-| [0x2b6e4](0x2b6e4.c) | `mbedtls_md_finish` | 功能未能确认；通过 \*param\_1 + 0x18 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002b6ee） |
-| [0x2b6f8](0x2b6f8.c) | `mbedtls_md` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002b70a） |
+| [0x2b6ba](0x2b6ba.c) | `mbedtls_md_starts` | 功能未能确认；通过 \*param\_1 + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002b6c4） .text Thumb，入口 cbz r0, #0x2b6c6。核对间接跳转目标及返回寄存器 |
+| [0x2b6d0](0x2b6d0.c) | `mbedtls_md_update` | 功能未能确认；通过 \*param\_1 + 0x14 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002b6da） .text Thumb，入口 cbz r0, #0x2b6dc。核对间接跳转目标及返回寄存器 |
+| [0x2b6e4](0x2b6e4.c) | `mbedtls_md_finish` | 功能未能确认；通过 \*param\_1 + 0x18 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002b6ee） .text Thumb，入口 cbz r0, #0x2b6f0。核对间接跳转目标及返回寄存器 |
+| [0x2b6f8](0x2b6f8.c) | `mbedtls_md` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002b70a） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x2b718](0x2b718.c) | `mbedtls_md_hmac_starts` | 功能未能确认；可见对 mbedtls\_platform\_zeroize 的调用。 | 待确认 | — |
-| [0x2b7e0](0x2b7e0.c) | `mbedtls_md_hmac_update` | 功能未能确认；通过 \*param\_1 + 0x14 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002b7f4） |
+| [0x2b7e0](0x2b7e0.c) | `mbedtls_md_hmac_update` | 功能未能确认；通过 \*param\_1 + 0x14 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002b7f4） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x2b804](0x2b804.c) | `mbedtls_md_hmac_finish` | 功能未能确认；通过 iVar1 + 0x18 处的函数指针间接调用。 | 待确认 | — |
-| [0x2b86c](0x2b86c.c) | `mbedtls_md_hmac_reset` | 功能未能确认；通过 \*param\_1 + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002b892） |
+| [0x2b86c](0x2b86c.c) | `mbedtls_md_hmac_reset` | 功能未能确认；通过 \*param\_1 + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002b892） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2b89c](0x2b89c.c) | `mbedtls_md_hmac` | 功能未能确认；可见对 mbedtls\_md\_init、mbedtls\_md\_setup 的调用。 | 待确认 | — |
-| [0x2b8fc](0x2b8fc.c) | `mbedtls_md_process` | 功能未能确认；通过 \*param\_1 + 0x2c 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002b906） |
+| [0x2b8fc](0x2b8fc.c) | `mbedtls_md_process` | 功能未能确认；通过 \*param\_1 + 0x2c 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002b906） .text Thumb，入口 cbz r0, #0x2b908。核对间接跳转目标及返回寄存器 |
 | [0x2b910](0x2b910.c) | `mbedtls_md_get_size` | 功能未能确认；检查条件 param\_1 != 0。 | 待确认 | — |
 | [0x2b916](0x2b916.c) | `mbedtls_md_get_type` | 功能未能确认。 | 待确认 | — |
 | [0x2b91c](0x2b91c.c) | `mbedtls_md_get_name` | 功能未能确认；检查条件 param\_1 != 0。 | 待确认 | — |
@@ -774,11 +774,11 @@
 | [0x2c3a0](0x2c3a0.c) | `mbedtls_cipher_info_from_values` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x2c3d4](0x2c3d4.c) | `mbedtls_cipher_init` | 按字节填充内存（memset）。 | 已注释 | — |
 | [0x2c3dc](0x2c3dc.c) | `mbedtls_cipher_free` | 功能未能确认；可见对 mbedtls\_platform\_zeroize 的调用。 | 待确认 | — |
-| [0x2c3fc](0x2c3fc.c) | `mbedtls_cipher_setkey` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002c428） |
+| [0x2c3fc](0x2c3fc.c) | `mbedtls_cipher_setkey` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002c428） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
 | [0x2c43c](0x2c43c.c) | `mbedtls_cipher_set_iv` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
 | [0x2c47c](0x2c47c.c) | `mbedtls_cipher_reset` | 功能未能确认。 | 待确认 | — |
-| [0x2c494](0x2c494.c) | `mbedtls_cipher_update` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002c4f6） |
-| [0x2c654](0x2c654.c) | `mbedtls_cipher_finish` | 功能未能确认；检查条件 param\_1\[2\] == 1。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002c6f2） |
+| [0x2c494](0x2c494.c) | `mbedtls_cipher_update` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002c4f6） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2c654](0x2c654.c) | `mbedtls_cipher_finish` | 功能未能确认；检查条件 param\_1\[2\] == 1。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002c6f2） .text Thumb，入口 push {r0, r1, r2, r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2c720](0x2c720.c) | `mbedtls_cipher_set_padding_mode` | 功能未能确认；检查条件 param\_2 == 3。 | 待确认 | — |
 | [0x2c784](0x2c784.c) | `mbedtls_cipher_setup` | 功能未能确认；可见对 mbedtls\_cipher\_set\_padding\_mode 的调用。 | 待确认 | — |
 | [0x2c7c0](0x2c7c0.c) | `mbedtls_cipher_crypt` | 功能未能确认；可见对 mbedtls\_cipher\_set\_iv、mbedtls\_cipher\_reset 的调用。 | 待确认 | — |
@@ -933,8 +933,8 @@
 | [0x33b90](0x33b90.c) | `core_auth_mqtt_password` | 功能未能确认；可见对 core\_sprintf、strlen 的调用。 | 待确认 | — |
 | [0x33c44](0x33c44.c) | `core_auth_mqtt_clientid` | 功能未能确认；可见对 core\_sprintf 的调用。 | 待确认 | — |
 | [0x33c84](0x33c84.c) | `core_auth_http_body` | 功能未能确认；可见对 core\_sprintf、strlen 的调用。 | 待确认 | — |
-| [0x33d3c](0x33d3c.c) | `FUN_00033d3c` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00033d58） |
-| [0x33d5a](0x33d5a.c) | `FUN_00033d5a` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00033d76） |
+| [0x33d3c](0x33d3c.c) | `FUN_00033d3c` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00033d58） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x33d5a](0x33d5a.c) | `FUN_00033d5a` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00033d76） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x33d78](0x33d78.c) | `FUN_00033d78` | 功能未能确认；可见对 core\_log 的调用。 | 待确认 | — |
 | [0x33dd8](0x33dd8.c) | `FUN_00033dd8` | 功能未能确认；可见对 core\_log 的调用。 | 待确认 | — |
 | [0x33e2c](0x33e2c.c) | `core_http_init` | 功能未能确认；可见对 aiot\_sysdep\_get\_portfile 的调用。 | 待确认 | — |
@@ -947,15 +947,15 @@
 | [0x346ea](0x346ea.c) | `core_diag_set_cb` | 功能未能确认；可见将 0x346e9 写入 DAT\_00053700 的操作。 | 待确认 | — |
 | [0x34720](0x34720.c) | `core_diag` | 功能未能确认；可见对 core\_log\_get\_timestamp 的调用。 | 待确认 | — |
 | [0x34758](0x34758.c) | `FUN_00034758` | 功能未能确认；可见调用方 core\_mqtt\_setopt。 | 待确认 | — |
-| [0x34766](0x34766.c) | `FUN_00034766` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003478a） |
-| [0x3478c](0x3478c.c) | `FUN_0003478c` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000347b0） |
+| [0x34766](0x34766.c) | `FUN_00034766` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003478a） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x3478c](0x3478c.c) | `FUN_0003478c` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000347b0） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x347b2](0x347b2.c) | `FUN_000347b2` | 功能未能确认；检查条件 param\_1\[7\] != 0。 | 待确认 | — |
 | [0x347e2](0x347e2.c) | `FUN_000347e2` | 功能未能确认；可见调用方 aiot\_mqtt\_pub。 | 待确认 | — |
 | [0x347fe](0x347fe.c) | `FUN_000347fe` | 功能未能确认；可见调用方 aiot\_mqtt\_pub。 | 待确认 | — |
 | [0x3482c](0x3482c.c) | `FUN_0003482c` | 功能未能确认；检查条件 param\_1\[1\] == 0。 | 待确认 | — |
 | [0x3486c](0x3486c.c) | `FUN_0003486c` | 功能未能确认；检查条件 param\_1\[1\] == 0。 | 待确认 | — |
 | [0x348ac](0x348ac.c) | `FUN_000348ac` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x24 处的操作。 | 待确认 | — |
-| [0x348e6](0x348e6.c) | `FUN_000348e6` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00034916） |
+| [0x348e6](0x348e6.c) | `FUN_000348e6` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00034916） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x34928](0x34928.c) | `FUN_00034928` | 功能未能确认；可见调用方 aiot\_mqtt\_recv。 | 待确认 | — |
 | [0x3497c](0x3497c.c) | `FUN_0003497c` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
 | [0x34aa4](0x34aa4.c) | `FUN_00034aa4` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | — |
@@ -988,9 +988,9 @@
 | [0x36eae](0x36eae.c) | `core_mqtt_get_port` | 功能未能确认；检查条件 param\_1 != 0。 | 待确认 | — |
 | [0x36eb4](0x36eb4.c) | `core_mqtt_get_nwkstats` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x100 处的操作。 | 待确认 | — |
 | [0x36edc](0x36edc.c) | `aiot_state_set_logcb` | 功能未能确认。 | 待确认 | — |
-| [0x36ef4](0x36ef4.c) | `FUN_00036ef4` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00036f10） |
-| [0x36f12](0x36f12.c) | `FUN_00036f12` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00036f2e） |
-| [0x36f30](0x36f30.c) | `FUN_00036f30` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00036f56） |
+| [0x36ef4](0x36ef4.c) | `FUN_00036ef4` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00036f10） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x36f12](0x36f12.c) | `FUN_00036f12` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00036f2e） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x36f30](0x36f30.c) | `FUN_00036f30` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00036f56） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x37094](0x37094.c) | `aiot_http_init` | 功能未能确认；可见对 core\_http\_init 的调用。 | 待确认 | — |
 | [0x370ac](0x370ac.c) | `aiot_http_setopt` | 功能未能确认；可见对 core\_strdup、core\_http\_setopt 的调用。 | 待确认 | — |
 | [0x3718c](0x3718c.c) | `aiot_http_auth` | 功能未能确认；可见对 core\_http\_setopt、core\_http\_connect 的调用。 | 待确认 | — |
@@ -1005,14 +1005,14 @@
 | [0x37c28](0x37c28.c) | `_tls_network_establish` | 功能未能确认；可见对 core\_log2、core\_log 的调用。 | 待确认 | — |
 | [0x3802c](0x3802c.c) | `adapter_network_establish` | 功能未能确认；可见对 core\_log2、core\_log 的调用。 | 待确认 | — |
 | [0x38060](0x38060.c) | `_tls_network_recv` | 功能未能确认；可见对 mbedtls\_ssl\_conf\_read\_timeout、mbedtls\_ssl\_read 的调用。 | 待确认 | — |
-| [0x38108](0x38108.c) | `adapter_network_recv` | 功能未能确认；可见对 mbedtls\_ssl\_conf\_read\_timeout、mbedtls\_ssl\_read 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00038150） |
+| [0x38108](0x38108.c) | `adapter_network_recv` | 功能未能确认；可见对 mbedtls\_ssl\_conf\_read\_timeout、mbedtls\_ssl\_read 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00038150） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
 | [0x3815c](0x3815c.c) | `_tls_network_send` | 功能未能确认；可见对 VectorShiftRight、CARRY4 的调用。 | 待确认 | — |
-| [0x38270](0x38270.c) | `adapter_network_send` | 功能未能确认；可见对 VectorShiftRight、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000382b8） |
+| [0x38270](0x38270.c) | `adapter_network_send` | 功能未能确认；可见对 VectorShiftRight、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000382b8） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
 | [0x382c4](0x382c4.c) | `aiot_sysdep_get_adapter_portfile` | 功能未能确认；可见将 param\_1 写入 DAT\_000559d4 的操作。 | 待确认 | — |
-| [0x38338](0x38338.c) | `FUN_00038338` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00038368） |
+| [0x38338](0x38338.c) | `FUN_00038338` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00038368） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
 | [0x38594](0x38594.c) | `FUN_00038594` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0x385b0](0x385b0.c) | `FUN_000385b0` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000385f0） |
-| [0x385b6](0x385b6.c) | `FUN_000385b6` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000385f0） |
+| [0x385b0](0x385b0.c) | `FUN_000385b0` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000385f0） .text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段 |
+| [0x385b6](0x385b6.c) | `FUN_000385b6` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000385f0） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x38844](0x38844.c) | `FUN_00038844` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
 | [0x38860](0x38860.c) | `FUN_00038860` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
 | [0x38900](0x38900.c) | `FUN_00038900` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |

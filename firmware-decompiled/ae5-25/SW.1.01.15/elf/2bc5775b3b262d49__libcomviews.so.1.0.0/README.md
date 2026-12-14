@@ -14,7 +14,7 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、keyReleaseEvent、nativeEvent。以下功能依据静态注释推断。
+共享库 · entry、keyReleaseEvent、nativeEvent。以下功能依据静态注释推断。
 
 - [0x41e94708](functions/0x41e94708.c) 功能未能确认；可见对 qInitResources\_dialogimages、\_\_aeabi\_atexit 的调用。
 - [0x41e9492e](functions/0x41e9492e.c) 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x41e92278 尾跳到 BaseControl::keyReleaseEvent(QKeyEvent\*)，本件目标 0x41e97b30。伪代码可能省略透传参数。
@@ -29,3 +29,5 @@
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `2bc5775b3b262d49` 和地址查找待复核项。

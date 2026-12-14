@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、pthread\_mutex\_lock。以下功能依据静态注释推断。
+共享库 · pthread\_mutex\_lock、pthread\_mutex\_unlock。以下功能依据静态注释推断。
 
-- [0x2e750](functions/0x2e750.c) ELF 退出清理，0x132200 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x2e68c 调用 \_\_cxa\_finalize，再调用 0x2e6f0 并将该字节置 1。
 - [0xb9fc4](functions/0xb9fc4.c) 按表项上限登记 ioctl 名称和数值；替代反编译仅恢复了部分控制流。
 - [0x41b68](functions/0x41b68.c) 获取互斥锁。
+- [0x41bb4](functions/0x41bb4.c) 释放互斥锁。
 
 ## 调用线索
 
-[0x2e750](functions/0x2e750.c) → [0x2e6f0](functions/0x2e6f0.c) · [0x41b68](functions/0x41b68.c) → [0xd9ddc](functions/0xd9ddc.c) · [0x2dc94](functions/0x2dc94.c) → [0x2e6cc](functions/0x2e6cc.c) · [0x2e6c8](functions/0x2e6c8.c) → [0xed6e4](functions/0xed6e4.c) · [0x2e6c8](functions/0x2e6c8.c) → [0xde534](functions/0xde534.c)
+[0x41b68](functions/0x41b68.c) → [0xd9ddc](functions/0xd9ddc.c) · [0x41bb4](functions/0x41bb4.c) → [0xd9ddc](functions/0xd9ddc.c) · [0x2dc94](functions/0x2dc94.c) → [0x2e6cc](functions/0x2e6cc.c) · [0x2e6c8](functions/0x2e6c8.c) → [0xed6e4](functions/0xed6e4.c) · [0x2e6c8](functions/0x2e6c8.c) → [0xde534](functions/0xde534.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `e50ebf498a5bfaac` 和地址查找待复核项。

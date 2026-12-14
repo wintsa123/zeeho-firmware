@@ -6,7 +6,7 @@
 
 正文 1,463 · 未确认 1,221 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 33 · 已解释 0 · 剩余疑点 33
 
-建议从 0x16c34 → 0x16bb0 → 0x16d40 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x16d40 → 0x183a8 → 0x183ac 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -182,13 +182,13 @@
 | [0x16bb0](0x16bb0.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x16bd4](0x16bd4.c) | `FUN_00016bd4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x16c00](0x16c00.c) | `FUN_00016c00` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x16c34](0x16c34.c) | `_FINI_0` | ELF 退出清理，0x9a0f0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16380 调用 \_\_cxa\_finalize，再调用 0x16bd4 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x16c34](0x16c34.c) | `_FINI_0` | ELF 退出清理，0x9a0f0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16380 调用 \_\_cxa\_finalize，再调用 0x16bd4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x16c74](0x16c74.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x16c78](0x16c78.c) | `sqlite3_compileoption_get` | 功能未能确认；检查条件 param\_1 &lt; 5。 | 待确认 | — |
 | [0x16c90](0x16c90.c) | `FUN_00016c90` | 功能未能确认；检查条件 param\_1 != 0。 | 待确认 | — |
-| [0x16cd8](0x16cd8.c) | `sqlite3_mutex_free` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016ce0） |
-| [0x16ce8](0x16ce8.c) | `sqlite3_mutex_enter` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016cf0） |
-| [0x16cf8](0x16cf8.c) | `sqlite3_mutex_leave` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016d00） |
+| [0x16cd8](0x16cd8.c) | `sqlite3_mutex_free` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016ce0） .text Thumb，入口 cbz r0, #0x16ce2。核对间接跳转目标及返回寄存器 |
+| [0x16ce8](0x16ce8.c) | `sqlite3_mutex_enter` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016cf0） .text Thumb，入口 cbz r0, #0x16cf2。核对间接跳转目标及返回寄存器 |
+| [0x16cf8](0x16cf8.c) | `sqlite3_mutex_leave` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016d00） .text Thumb，入口 cbz r0, #0x16d02。核对间接跳转目标及返回寄存器 |
 | [0x16d08](0x16d08.c) | `sqlite3_vfs_unregister` | 功能未能确认；可见对 sqlite3\_mutex\_enter、sqlite3\_mutex\_leave 的调用。 | 待确认 | — |
 | [0x16d40](0x16d40.c) | `sqlite3_release_memory` | 直接返回常量 0。 | 已注释 | — |
 | [0x16d50](0x16d50.c) | `sqlite3_msize` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
@@ -205,8 +205,8 @@
 | [0x17a94](0x17a94.c) | `FUN_00017a94` | 功能未能确认。 | 待确认 | — |
 | [0x17af0](0x17af0.c) | `FUN_00017af0` | 功能未能确认；检查条件 param\_1\[2\] == 0。 | 待确认 | — |
 | [0x17b6c](0x17b6c.c) | `FUN_00017b6c` | 功能未能确认；可见将 param\_1 写入 iVar1 偏移 0x24 处的操作。 | 待确认 | — |
-| [0x17c08](0x17c08.c) | `FUN_00017c08` | 功能未能确认；检查条件 param\_1\[9\] != 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00017c36） |
-| [0x17c4c](0x17c4c.c) | `FUN_00017c4c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00017c72） |
+| [0x17c08](0x17c08.c) | `FUN_00017c08` | 功能未能确认；检查条件 param\_1\[9\] != 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00017c36） .text Thumb，入口 ldrh r2, \[r0, #0x1a\]。核对间接跳转目标及返回寄存器 |
+| [0x17c4c](0x17c4c.c) | `FUN_00017c4c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00017c72） .text Thumb，入口 ldrh r3, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
 | [0x17c80](0x17c80.c) | `FUN_00017c80` | 功能未能确认；检查 uVar1 与掩码 0x11 按位与的结果是否为零。 | 待确认 | — |
 | [0x17ca4](0x17ca4.c) | `FUN_00017ca4` | 功能未能确认；函数体调用了 FUN\_00017b6c。 | 待确认 | — |
 | [0x17ce0](0x17ce0.c) | `FUN_00017ce0` | 功能未能确认；可见将 param\_4 写入 param\_2 偏移 8 处的操作。 | 待确认 | — |
@@ -216,9 +216,9 @@
 | [0x17e00](0x17e00.c) | `FUN_00017e00` | 功能未能确认；可见将 0 写入 param\_1 偏移 8 处的操作。 | 待确认 | — |
 | [0x17e40](0x17e40.c) | `FUN_00017e40` | 功能未能确认；可见检测 32 位加法进位的操作。 | 待确认 | — |
 | [0x17ea4](0x17ea4.c) | `FUN_00017ea4` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x17ed8](0x17ed8.c) | `FUN_00017ed8` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00017efa） |
+| [0x17ed8](0x17ed8.c) | `FUN_00017ed8` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00017efa） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x17f00](0x17f00.c) | `FUN_00017f00` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x17f80](0x17f80.c) | `FUN_00017f80` | 功能未能确认；可见对 SBORROW4、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00017ffc） |
+| [0x17f80](0x17f80.c) | `FUN_00017f80` | 功能未能确认；可见对 SBORROW4、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00017ffc） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x18004](0x18004.c) | `sqlite3_enable_shared_cache` | 功能未能确认；可见将 param\_1 写入 DAT\_000993d4 的操作。 | 待确认 | — |
 | [0x18018](0x18018.c) | `FUN_00018018` | 功能未能确认；检查条件 param\_3 == 2。 | 待确认 | — |
 | [0x180bc](0x180bc.c) | `FUN_000180bc` | 功能未能确认；可见对 SUB42 的调用。 | 待确认 | — |
@@ -350,7 +350,7 @@
 | [0x1b6f8](0x1b6f8.c) | `FUN_0001b6f8` | 功能未能确认；可见比较两个字符串的操作。 | 待确认 | — |
 | [0x1b734](0x1b734.c) | `FUN_0001b734` | 功能未能确认；可见比较两个字符串的操作。 | 待确认 | — |
 | [0x1b794](0x1b794.c) | `sqlite3_uri_parameter` | 功能未能确认；可见计算字符串长度、比较两个字符串的操作。 | 待确认 | — |
-| [0x1b804](0x1b804.c) | `FUN_0001b804` | 功能未能确认；可见使用内存屏障的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001b816） |
+| [0x1b804](0x1b804.c) | `FUN_0001b804` | 功能未能确认；可见使用内存屏障的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001b816） .text Thumb，入口 ldr r3, \[pc, #0x78\]。核对间接跳转目标及返回寄存器 |
 | [0x1b8d8](0x1b8d8.c) | `FUN_0001b8d8` | 功能未能确认；检查条件 param\_2\[3\] == 0。 | 待确认 | — |
 | [0x1b9a0](0x1b9a0.c) | `FUN_0001b9a0` | 通过函数指针 0x16514 转发调用。 | 已注释 | — |
 | [0x1b9a8](0x1b9a8.c) | `FUN_0001b9a8` | 功能未能确认；可见对 \_\_errno\_location 的调用。 | 待确认 | — |
@@ -365,7 +365,7 @@
 | [0x1bdb8](0x1bdb8.c) | `FUN_0001bdb8` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
 | [0x1bdd4](0x1bdd4.c) | `FUN_0001bdd4` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
 | [0x1be14](0x1be14.c) | `FUN_0001be14` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
-| [0x1be34](0x1be34.c) | `FUN_0001be34` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001be74） |
+| [0x1be34](0x1be34.c) | `FUN_0001be34` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001be74） .text Thumb，入口 ldrh r2, \[r0, #0x22\]。核对间接跳转目标及返回寄存器 |
 | [0x1be78](0x1be78.c) | `FUN_0001be78` | 功能未能确认；通过 \*param\_1 + 0x18 处的函数指针间接调用。 | 待确认 | — |
 | [0x1bf88](0x1bf88.c) | `FUN_0001bf88` | 功能未能确认；可见在给定长度内比较字符串的操作。 | 待确认 | — |
 | [0x1bfac](0x1bfac.c) | `FUN_0001bfac` | 功能未能确认；可见对 VectorSignedToFloat、SUB84 的调用。 | 待确认 | — |
@@ -374,15 +374,15 @@
 | [0x1c320](0x1c320.c) | `FUN_0001c320` | 功能未能确认；函数体调用了 FUN\_0001c138、FUN\_0001c268。 | 待确认 | — |
 | [0x1c340](0x1c340.c) | `FUN_0001c340` | 功能未能确认；可见对 SUB84 的调用。 | 待确认 | — |
 | [0x1c390](0x1c390.c) | `FUN_0001c390` | 功能未能确认；可见将 0 写入 param\_2 偏移 0x80 处的操作。 | 待确认 | — |
-| [0x1c3f8](0x1c3f8.c) | `sqlite3_mutex_try` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c400） |
+| [0x1c3f8](0x1c3f8.c) | `sqlite3_mutex_try` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c400） .text Thumb，入口 cbz r0, #0x1c402。核对间接跳转目标及返回寄存器 |
 | [0x1c408](0x1c408.c) | `FUN_0001c408` | 功能未能确认；可见对 sqlite3\_mutex\_leave、sqlite3\_release\_memory 的调用。 | 待确认 | — |
-| [0x1c430](0x1c430.c) | `FUN_0001c430` | 功能未能确认；可见对 sqlite3\_mutex\_enter、SBORROW4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c464） |
+| [0x1c430](0x1c430.c) | `FUN_0001c430` | 功能未能确认；可见对 sqlite3\_mutex\_enter、SBORROW4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c464） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1c53c](0x1c53c.c) | `FUN_0001c53c` | 功能未能确认；可见调用方 sqlite3\_backup\_init。 | 待确认 | — |
 | [0x1c554](0x1c554.c) | `FUN_0001c554` | 功能未能确认；检查条件 param\_1 &lt; 3。 | 待确认 | — |
 | [0x1c5ac](0x1c5ac.c) | `FUN_0001c5ac` | 功能未能确认；可见创建线程的操作。 | 待确认 | — |
 | [0x1c60c](0x1c60c.c) | `FUN_0001c60c` | 功能未能确认；可见对 sqlite3\_mutex\_enter、sqlite3\_mutex\_leave 的调用。 | 待确认 | — |
-| [0x1c6e8](0x1c6e8.c) | `FUN_0001c6e8` | 功能未能确认；可见对 sqlite3\_mutex\_enter、sqlite3\_mutex\_leave 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c75e） |
-| [0x1c79c](0x1c79c.c) | `sqlite3_free` | 功能未能确认；可见对 sqlite3\_mutex\_enter、sqlite3\_mutex\_leave 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c7b0） |
+| [0x1c6e8](0x1c6e8.c) | `FUN_0001c6e8` | 功能未能确认；可见对 sqlite3\_mutex\_enter、sqlite3\_mutex\_leave 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c75e） .text Thumb，入口 cmp r0, #0。核对间接跳转目标及返回寄存器 |
+| [0x1c79c](0x1c79c.c) | `sqlite3_free` | 功能未能确认；可见对 sqlite3\_mutex\_enter、sqlite3\_mutex\_leave 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c7b0） .text Thumb，入口 cbz r0, #0x1c7ee。核对间接跳转目标及返回寄存器 |
 | [0x1c7f8](0x1c7f8.c) | `FUN_0001c7f8` | 功能未能确认；可见对 sqlite3\_free 的调用。 | 待确认 | — |
 | [0x1c814](0x1c814.c) | `FUN_0001c814` | 功能未能确认；可见对 sqlite3\_free 的调用。 | 待确认 | — |
 | [0x1c83c](0x1c83c.c) | `FUN_0001c83c` | 功能未能确认；可见对 sqlite3\_free 的调用。 | 待确认 | — |
@@ -417,7 +417,7 @@
 | [0x1d230](0x1d230.c) | `FUN_0001d230` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x158 处的操作。 | 待确认 | — |
 | [0x1d264](0x1d264.c) | `FUN_0001d264` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x154 处的操作。 | 待确认 | — |
 | [0x1d2c4](0x1d2c4.c) | `FUN_0001d2c4` | 功能未能确认；通过 param\_2 + 0x10 处的函数指针间接调用。 | 待确认 | — |
-| [0x1d348](0x1d348.c) | `FUN_0001d348` | 功能未能确认；可见对 sqlite3\_free、sqlite3\_mutex\_enter 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001d3a4） |
+| [0x1d348](0x1d348.c) | `FUN_0001d348` | 功能未能确认；可见对 sqlite3\_free、sqlite3\_mutex\_enter 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001d3a4） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1d4c4](0x1d4c4.c) | `FUN_0001d4c4` | 功能未能确认；可见对 memset 的调用。 | 待确认 | — |
 | [0x1d574](0x1d574.c) | `FUN_0001d574` | 功能未能确认；可见将 1 写入 param\_1 偏移 0x45 处的操作。 | 待确认 | — |
 | [0x1d5c0](0x1d5c0.c) | `FUN_0001d5c0` | 功能未能确认；检查条件 param\_4 == 0。 | 待确认 | — |
@@ -425,7 +425,7 @@
 | [0x1d650](0x1d650.c) | `FUN_0001d650` | 功能未能确认；函数体调用了 FUN\_0001d63c。 | 待确认 | — |
 | [0x1d698](0x1d698.c) | `FUN_0001d698` | 功能未能确认；可见调用方 sqlite3\_set\_auxdata。 | 待确认 | — |
 | [0x1d6b0](0x1d6b0.c) | `FUN_0001d6b0` | 功能未能确认；函数体调用了 FUN\_0001d698。 | 待确认 | — |
-| [0x1d700](0x1d700.c) | `sqlite3_set_auxdata` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001d74a） |
+| [0x1d700](0x1d700.c) | `sqlite3_set_auxdata` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001d74a） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1d784](0x1d784.c) | `FUN_0001d784` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
 | [0x1d7d8](0x1d7d8.c) | `FUN_0001d7d8` | 功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。 | 待确认 | — |
 | [0x1d808](0x1d808.c) | `FUN_0001d808` | 功能未能确认；可见对 software\_udf、strlen 的调用。 | 待确认 | — |
@@ -461,7 +461,7 @@
 | [0x1e9c0](0x1e9c0.c) | `FUN_0001e9c0` | 功能未能确认；检查条件 param\_3 != 0。 | 待确认 | — |
 | [0x1ea14](0x1ea14.c) | `FUN_0001ea14` | 功能未能确认；可见返回表达式 iVar1 != 0。 | 待确认 | — |
 | [0x1ea24](0x1ea24.c) | `FUN_0001ea24` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 0x18 处的操作。 | 待确认 | — |
-| [0x1ea8c](0x1ea8c.c) | `FUN_0001ea8c` | 功能未能确认；函数体调用了 FUN\_00017b6c。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001eac6） |
+| [0x1ea8c](0x1ea8c.c) | `FUN_0001ea8c` | 功能未能确认；函数体调用了 FUN\_00017b6c。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001eac6） .text Thumb，入口 ldrh r3, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
 | [0x1ead0](0x1ead0.c) | `FUN_0001ead0` | 功能未能确认；可见对 sqlite3\_mutex\_enter、sqlite3\_mutex\_leave 的调用。 | 待确认 | — |
 | [0x1ebc0](0x1ebc0.c) | `FUN_0001ebc0` | 功能未能确认；可见对 sqlite3\_mutex\_enter、sqlite3\_mutex\_leave 的调用。 | 待确认 | — |
 | [0x1ec5c](0x1ec5c.c) | `FUN_0001ec5c` | 功能未能确认；函数体调用了 FUN\_0001ebc0。 | 待确认 | — |
@@ -473,18 +473,18 @@
 | [0x1eedc](0x1eedc.c) | `FUN_0001eedc` | 功能未能确认；通过 param\_1 + 0xb8 处的函数指针间接调用。 | 待确认 | — |
 | [0x1ef18](0x1ef18.c) | `FUN_0001ef18` | 功能未能确认；函数体调用了 FUN\_0007dbd8。 | 待确认 | — |
 | [0x1ef68](0x1ef68.c) | `FUN_0001ef68` | 功能未能确认；可见将 0x200 写入 param\_1 偏移 0x9c 处的操作。 | 待确认 | — |
-| [0x1efb0](0x1efb0.c) | `FUN_0001efb0` | 功能未能确认；通过 iVar1 + 0x28 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001efde） |
+| [0x1efb0](0x1efb0.c) | `FUN_0001efb0` | 功能未能确认；通过 iVar1 + 0x28 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001efde） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1efe0](0x1efe0.c) | `FUN_0001efe0` | 功能未能确认；可见将 1 写入 param\_1 偏移 0x12 处的操作。 | 待确认 | — |
-| [0x1f00c](0x1f00c.c) | `FUN_0001f00c` | 通过表中偏移 0x3c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f010） |
+| [0x1f00c](0x1f00c.c) | `FUN_0001f00c` | 通过表中偏移 0x3c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f010） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1f014](0x1f014.c) | `FUN_0001f014` | 功能未能确认；可见将 1 写入 param\_1 偏移 0x40 处的操作。 | 待确认 | — |
 | [0x1f0c4](0x1f0c4.c) | `FUN_0001f0c4` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 0x58 处的操作。 | 待确认 | — |
 | [0x1f0f8](0x1f0f8.c) | `FUN_0001f0f8` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
-| [0x1f1f0](0x1f1f0.c) | `FUN_0001f1f0` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f200） |
-| [0x1f204](0x1f204.c) | `FUN_0001f204` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f214） |
-| [0x1f218](0x1f218.c) | `FUN_0001f218` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f226） |
+| [0x1f1f0](0x1f1f0.c) | `FUN_0001f1f0` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f200） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x1f204](0x1f204.c) | `FUN_0001f204` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f214） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x1f218](0x1f218.c) | `FUN_0001f218` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f226） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x1f228](0x1f228.c) | `FUN_0001f228` | 功能未能确认；函数体调用了 FUN\_0001f218。 | 待确认 | — |
-| [0x1f278](0x1f278.c) | `FUN_0001f278` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f286） |
-| [0x1f288](0x1f288.c) | `FUN_0001f288` | 功能未能确认；可见对 sqlite3\_free 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f29e） |
+| [0x1f278](0x1f278.c) | `FUN_0001f278` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f286） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x1f288](0x1f288.c) | `FUN_0001f288` | 功能未能确认；可见对 sqlite3\_free 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f29e） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1f2c4](0x1f2c4.c) | `FUN_0001f2c4` | 功能未能确认；可见对 sqlite3\_free 的调用。 | 待确认 | — |
 | [0x1f3b8](0x1f3b8.c) | `FUN_0001f3b8` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x2c 处的操作。 | 待确认 | — |
 | [0x1f3d8](0x1f3d8.c) | `FUN_0001f3d8` | 功能未能确认；可见将 0xffff 写入 param\_1 偏移 0x28 处的操作。 | 待确认 | — |
@@ -517,7 +517,7 @@
 | [0x1fda0](0x1fda0.c) | `FUN_0001fda0` | 功能未能确认；可见对 SBORROW4、NAN 的调用。 | 待确认 | — |
 | [0x1fe10](0x1fe10.c) | `sqlite3_bind_parameter_name` | 功能未能确认。 | 待确认 | — |
 | [0x1fe3c](0x1fe3c.c) | `sqlite3_value_numeric_type` | 功能未能确认；可见对 sqlite3\_value\_type 的调用。 | 待确认 | — |
-| [0x1fe5c](0x1fe5c.c) | `FUN_0001fe5c` | 功能未能确认；可见对 SBORROW4、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001ff36） |
+| [0x1fe5c](0x1fe5c.c) | `FUN_0001fe5c` | 功能未能确认；可见对 SBORROW4、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001ff36） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1ff64](0x1ff64.c) | `FUN_0001ff64` | 功能未能确认；可见将 0 写入 iVar2 偏移 0xb 处的操作。 | 待确认 | — |
 | [0x1ff9c](0x1ff9c.c) | `FUN_0001ff9c` | 功能未能确认；可见对 sqlite3\_free 的调用。 | 待确认 | — |
 | [0x1ffd0](0x1ffd0.c) | `FUN_0001ffd0` | 功能未能确认；通过 param\_1 + 0xc 处的函数指针间接调用。 | 待确认 | — |
@@ -619,7 +619,7 @@
 | [0x23368](0x23368.c) | `FUN_00023368` | 功能未能确认；可见将 0 写入 iVar1 偏移 0x10 处的操作。 | 待确认 | — |
 | [0x233c8](0x233c8.c) | `FUN_000233c8` | 功能未能确认；函数体调用了 FUN\_0001aac8。 | 待确认 | — |
 | [0x233f4](0x233f4.c) | `FUN_000233f4` | 功能未能确认；可见将 param\_1 写入 iVar2 偏移 0x34 处的操作。 | 待确认 | — |
-| [0x23424](0x23424.c) | `FUN_00023424` | 功能未能确认；检查条件 \*param\_1 != 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00023452） |
+| [0x23424](0x23424.c) | `FUN_00023424` | 功能未能确认；检查条件 \*param\_1 != 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00023452） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x23498](0x23498.c) | `FUN_00023498` | 功能未能确认；可见将 1 写入 iVar1 偏移 0x10 处的操作。 | 待确认 | — |
 | [0x234b4](0x234b4.c) | `FUN_000234b4` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x3c 处的操作。 | 待确认 | — |
 | [0x23594](0x23594.c) | `FUN_00023594` | 功能未能确认；可见检测 32 位加法进位的操作。 | 待确认 | — |
@@ -775,9 +775,9 @@
 | [0x28a9c](0x28a9c.c) | `sqlite3_sleep` | 功能未能确认；可见对 sqlite3\_vfs\_find 的调用。 | 待确认 | — |
 | [0x28ac8](0x28ac8.c) | `sqlite3_vfs_register` | 功能未能确认；可见对 sqlite3\_initialize、sqlite3\_mutex\_enter 的调用。 | 待确认 | — |
 | [0x28b30](0x28b30.c) | `sqlite3_os_init` | 功能未能确认；可见对 sqlite3\_vfs\_register 的调用。 | 待确认 | — |
-| [0x28b68](0x28b68.c) | `sqlite3_mutex_alloc` | 功能未能确认；可见对 sqlite3\_initialize 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028b82） |
+| [0x28b68](0x28b68.c) | `sqlite3_mutex_alloc` | 功能未能确认；可见对 sqlite3\_initialize 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028b82） .text Thumb，入口 cmp r0, #1。核对间接跳转目标及返回寄存器 |
 | [0x28b94](0x28b94.c) | `sqlite3_malloc` | 功能未能确认；可见对 sqlite3\_initialize 的调用。 | 待确认 | — |
-| [0x28bbc](0x28bbc.c) | `FUN_00028bbc` | 功能未能确认；可见对 CARRY4、SBORROW4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028d90） |
+| [0x28bbc](0x28bbc.c) | `FUN_00028bbc` | 功能未能确认；可见对 CARRY4、SBORROW4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028d90） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x28d94](0x28d94.c) | `FUN_00028d94` | 功能未能确认；可见对 sqlite3\_malloc、memcpy 的调用。 | 待确认 | — |
 | [0x28e5c](0x28e5c.c) | `FUN_00028e5c` | 功能未能确认；可见对 sqlite3\_malloc、VectorSub 的调用。 | 待确认 | — |
 | [0x28fb0](0x28fb0.c) | `FUN_00028fb0` | 功能未能确认；可见对 sqlite3\_free、sqlite3\_malloc 的调用。 | 待确认 | — |
@@ -1208,7 +1208,7 @@
 | [0x467e0](0x467e0.c) | `FUN_000467e0` | 功能未能确认；检查 param\_3 与掩码 1 按位与的结果是否为零。 | 待确认 | — |
 | [0x469e4](0x469e4.c) | `FUN_000469e4` | 功能未能确认；可见对 sqlite3\_free 的调用。 | 待确认 | — |
 | [0x46abc](0x46abc.c) | `FUN_00046abc` | 功能未能确认；可见将 1 写入 piVar6 偏移 5 处的操作。 | 待确认 | — |
-| [0x46b80](0x46b80.c) | `FUN_00046b80` | 功能未能确认；检查函数指针 DAT\_0009a248 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046c4c） |
+| [0x46b80](0x46b80.c) | `FUN_00046b80` | 功能未能确认；检查函数指针 DAT\_0009a248 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046c4c） .text Thumb，入口 ldr r3, \[pc, #0xdc\]。核对间接跳转目标及返回寄存器 |
 | [0x46c68](0x46c68.c) | `FUN_00046c68` | 功能未能确认；可见对 SBORROW4、sqlite3\_free 的调用。 | 待确认 | — |
 | [0x46fa0](0x46fa0.c) | `FUN_00046fa0` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | — |
 | [0x4703c](0x4703c.c) | `FUN_0004703c` | 功能未能确认；可见对 sqlite3\_free 的调用。 | 待确认 | — |
@@ -1280,7 +1280,7 @@
 | [0x5577c](0x5577c.c) | `sqlite3_backup_finish` | 功能未能确认；可见对 sqlite3\_mutex\_enter、sqlite3\_free 的调用。 | 待确认 | — |
 | [0x559b0](0x559b0.c) | `sqlite3_close` | 功能未能确认；可见对 sqlite3\_mutex\_enter、sqlite3\_mutex\_leave 的调用。 | 待确认 | — |
 | [0x559b4](0x559b4.c) | `sqlite3_close_v2` | 功能未能确认；可见对 sqlite3\_mutex\_enter 的调用。 | 待确认 | — |
-| [0x559b8](0x559b8.c) | `FUN_000559b8` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000559e8） |
+| [0x559b8](0x559b8.c) | `FUN_000559b8` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000559e8） .text Thumb，入口 cbz r1, #0x55a18。核对间接跳转目标及返回寄存器 |
 | [0x55a1c](0x55a1c.c) | `FUN_00055a1c` | 功能未能确认；函数体调用了 FUN\_000559b8。 | 待确认 | — |
 | [0x55a4c](0x55a4c.c) | `FUN_00055a4c` | 功能未能确认；函数体调用了 FUN\_00055a1c、FUN\_0001d1b0。 | 待确认 | — |
 | [0x55aa8](0x55aa8.c) | `FUN_00055aa8` | 功能未能确认；检查条件 param\_2 &lt; 1。 | 待确认 | — |
@@ -1427,7 +1427,7 @@
 | [0x76448](0x76448.c) | `FUN_00076448` | 功能未能确认；可见对 sqlite3\_bind\_null、sqlite3\_bind\_int64 的调用。 | 待确认 | — |
 | [0x764cc](0x764cc.c) | `FUN_000764cc` | 功能未能确认；可见对 sqlite3\_free 的调用。 | 待确认 | — |
 | [0x7654c](0x7654c.c) | `FUN_0007654c` | 功能未能确认；可见对 VectorSignedToFloat、sqlite3\_free 的调用。 | 待确认 | — |
-| [0x76748](0x76748.c) | `FUN_00076748` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 间接跳转按调用表示 |
+| [0x76748](0x76748.c) | `FUN_00076748` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 间接跳转按调用表示 .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x767e4](0x767e4.c) | `FUN_000767e4` | 功能未能确认；检查条件 param\_2 &lt; 4。 | 待确认 | — |
 | [0x76868](0x76868.c) | `FUN_00076868` | 功能未能确认；可见对 sqlite3\_realloc、NAN 的调用。 | 待确认 | — |
 | [0x768f8](0x768f8.c) | `FUN_000768f8` | 功能未能确认；可见对 NAN 的调用。 | 待确认 | — |
@@ -1469,10 +1469,10 @@
 | [0x7d270](0x7d270.c) | `sqlite3_global_recover` | 直接返回常量 0。 | 已注释 | — |
 | [0x7d274](0x7d274.c) | `sqlite3_rtree_geometry_callback` | 功能未能确认；可见对 sqlite3\_malloc、sqlite3\_create\_function\_v2 的调用。 | 待确认 | — |
 | [0x7d2d4](0x7d2d4.c) | `sqlite3_rtree_query_callback` | 功能未能确认；可见对 sqlite3\_malloc、sqlite3\_create\_function\_v2 的调用。 | 待确认 | — |
-| [0x7d338](0x7d338.c) | `FUN_0007d338` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007d368） |
+| [0x7d338](0x7d338.c) | `FUN_0007d338` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007d368） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
 | [0x7d594](0x7d594.c) | `FUN_0007d594` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0x7d5b0](0x7d5b0.c) | `FUN_0007d5b0` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007d5f0） |
-| [0x7d5b6](0x7d5b6.c) | `FUN_0007d5b6` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007d5f0） |
+| [0x7d5b0](0x7d5b0.c) | `FUN_0007d5b0` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007d5f0） .text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段 |
+| [0x7d5b6](0x7d5b6.c) | `FUN_0007d5b6` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007d5f0） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x7d844](0x7d844.c) | `FUN_0007d844` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
 | [0x7db7c](0x7db7c.c) | `FUN_0007db7c` | 功能未能确认；可见对 CARRY4、LZCOUNT 的调用。 | 待确认 | — |
 | [0x7dbd8](0x7dbd8.c) | `FUN_0007dbd8` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |

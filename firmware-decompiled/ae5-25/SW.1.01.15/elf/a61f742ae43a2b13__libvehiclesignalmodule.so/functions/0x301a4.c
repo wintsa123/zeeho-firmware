@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VehicleSignalModule::final 的调用。
+// 功能：插件结束时若 +0x10 存在模块则调用其 final，空对象跳过，两个分支均返回 0。
 // 名称：final
 // 地址：0x301a4
 // 组件：libvehiclesignalmodule.so

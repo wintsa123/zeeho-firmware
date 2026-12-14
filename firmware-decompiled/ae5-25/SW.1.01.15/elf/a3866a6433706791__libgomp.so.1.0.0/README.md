@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、omp\_get\_max\_active\_levels、omp\_get\_cancellation。以下功能依据静态注释推断。
+共享库 · omp\_get\_max\_active\_levels、omp\_get\_cancellation、omp\_get\_max\_task\_priority。以下功能依据静态注释推断。
 
-- [0x19d3c](functions/0x19d3c.c) ELF 退出清理，0x423b0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x17874 调用 \_\_cxa\_finalize，再调用 0x19cdc 并将该字节置 1。
 - [0x1a1c8](functions/0x1a1c8.c) 返回全局数据 DAT\_000421ec。
 - [0x1a1d4](functions/0x1a1d4.c) 返回全局数据 DAT\_000423bc。
+- [0x1a1e0](functions/0x1a1e0.c) 返回全局数据 DAT\_000423c0。
 
 ## 调用线索
 
-[0x19d3c](functions/0x19d3c.c) → [0x19cdc](functions/0x19cdc.c) · [0x17824](functions/0x17824.c) → [0x19cb8](functions/0x19cb8.c) · [0x17e28](functions/0x17e28.c) → [0x19fb0](functions/0x19fb0.c) · [0x17eb4](functions/0x17eb4.c) → [0x19fb0](functions/0x19fb0.c) · [0x17f50](functions/0x17f50.c) → [0x27210](functions/0x27210.c)
+[0x17824](functions/0x17824.c) → [0x19cb8](functions/0x19cb8.c) · [0x17e28](functions/0x17e28.c) → [0x19fb0](functions/0x19fb0.c) · [0x17eb4](functions/0x17eb4.c) → [0x19fb0](functions/0x19fb0.c) · [0x17f50](functions/0x17f50.c) → [0x27210](functions/0x27210.c) · [0x17f50](functions/0x17f50.c) → [0x26e7c](functions/0x26e7c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `a3866a6433706791` 和地址查找待复核项。

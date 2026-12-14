@@ -6,7 +6,7 @@
 
 正文 33 · 未确认 3 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0x10fe4 → 0x10f60 → 0x11030 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x11030 → 0x110f8 → 0x11112 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -37,10 +37,10 @@
 | [0x10f60](0x10f60.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x10f84](0x10f84.c) | `FUN_00010f84` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10fb0](0x10fb0.c) | `FUN_00010fb0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x10fe4](0x10fe4.c) | `_FINI_0` | ELF 退出清理，0x22078 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10f54 调用 \_\_cxa\_finalize，再调用 0x10f84 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x10fe4](0x10fe4.c) | `_FINI_0` | ELF 退出清理，0x22078 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10f54 调用 \_\_cxa\_finalize，再调用 0x10f84 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x11024](0x11024.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11028](0x11028.c) | `spaccessorymanager::SPAccessoryManagerImpl::getDeviceCount` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001102e） |
-| [0x11030](0x11030.c) | `spaccessorymanager::SPAccessoryManagerImpl::getFeature` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00011036） |
+| [0x11028](0x11028.c) | `spaccessorymanager::SPAccessoryManagerImpl::getDeviceCount` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001102e） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x11030](0x11030.c) | `spaccessorymanager::SPAccessoryManagerImpl::getFeature` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00011036） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x11038](0x11038.c) | `spaccessorymanager::SPAccessoryManager::ReleaseInstance` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x110f8](0x110f8.c) | `android::sp<android::ProcessState>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x11112](0x11112.c) | `android::sp<accessory::AccessoryManagerItf>::~sp` | 析构 sp 对象。 | 已注释 | — |

@@ -6,7 +6,7 @@
 
 正文 182 · 未确认 40 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x15c0c → 0x15c50 → 0x15c52 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x15c50 → 0x15c52 → 0x15c54 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -81,7 +81,7 @@
 | [0x15b88](0x15b88.c) | `FUN_00015b88` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x15bac](0x15bac.c) | `FUN_00015bac` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x15bd8](0x15bd8.c) | `FUN_00015bd8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x15c0c](0x15c0c.c) | `_FINI_0` | ELF 退出清理，0x29144 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x15b4c 调用 \_\_cxa\_finalize，再调用 0x15bac 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x15c0c](0x15c0c.c) | `_FINI_0` | ELF 退出清理，0x29144 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x15b4c 调用 \_\_cxa\_finalize，再调用 0x15bac 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x15c4c](0x15c4c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x15c50](0x15c50.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_construct` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x15c52](0x15c52.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_destroy` | 原样返回传入的 param\_1。 | 已注释 | — |
@@ -160,7 +160,7 @@
 | [0x168ec](0x168ec.c) | `spnetwork::SPWifiEventListenerImpl::onWifiApEvent` | SPWifiEventListenerImpl：处理 WifiApEvent 事件。 | 已注释 | — |
 | [0x1698c](0x1698c.c) | `spnetwork::SPWifiEventListenerImpl::onWifiStaEvent` | SPWifiEventListenerImpl：处理 WifiStaEvent 事件。 | 已注释 | — |
 | [0x16a2c](0x16a2c.c) | `spnetwork::SPWifiEventListenerImpl::onWifiP2pEvent` | SPWifiEventListenerImpl：处理 WifiP2pEvent 事件。 | 已注释 | — |
-| [0x16acc](0x16acc.c) | `spnetwork::SPWifiManager::ReleaseInstance` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016b1c） |
+| [0x16acc](0x16acc.c) | `spnetwork::SPWifiManager::ReleaseInstance` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016b1c） .text Thumb，入口 ldr r3, \[pc, #0x50\]。核对间接跳转目标及返回寄存器 |
 | [0x16b44](0x16b44.c) | `spnetwork::SPWifiEventListenerImpl::SPWifiEventListenerImpl` | 构造 SPWifiEventListenerImpl 对象。 | 已注释 | — |
 | [0x16b4c](0x16b4c.c) | `spnetwork::SPWifiEventListenerImpl::SPWifiEventListenerImpl` | 构造 SPWifiEventListenerImpl 对象。 | 已注释 | — |
 | [0x16b54](0x16b54.c) | `spnetwork::SPWifiEventListenerImpl::self` | 功能未能确认；可见对 SPWifiEventListenerImpl、android::RefBase::incStrong 的调用。 | 待确认 | — |

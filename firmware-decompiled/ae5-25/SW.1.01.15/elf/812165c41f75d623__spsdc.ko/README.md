@@ -14,7 +14,7 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · spsdc\_drv\_resume、loglevel\_show、config\_timeout\_factor\_show。以下功能依据静态注释推断。
+内核模块 · spsdc\_drv\_resume、loglevel\_show、config\_timeout\_factor\_show。以下功能依据静态注释推断。
 
 - [0x1005c](functions/0x1005c.c) 直接返回常量 0。
 - [0x1079c](functions/0x1079c.c) 将调用转交给 sprintf。
@@ -29,3 +29,5 @@
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `812165c41f75d623` 和地址查找待复核项。

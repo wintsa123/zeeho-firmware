@@ -340,7 +340,9 @@
       "sha256": "76d8f8446cd5ead7f4940e4078b012f80e822790ab1083449fa487d054212fec",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000114dc）"
+      "flow_review": "跳转目标未完全恢复（0x000114dc）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x15c]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x11534",
@@ -351,7 +353,9 @@
       "sha256": "7843ba0d9d1f4c98c12b428f06feeb18857cccdb3695e4cc72f982190a261927",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000116be）"
+      "flow_review": "跳转目标未完全恢复（0x000116be）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x288]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x117f4",
@@ -362,7 +366,9 @@
       "sha256": "432d2926b27fe405e01bf1726320ce4aded6cbcfd7bf792f6aba5c5fe3bf905f",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00011916）"
+      "flow_review": "跳转目标未完全恢复（0x00011916）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x15c]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x11970",
@@ -373,7 +379,9 @@
       "sha256": "881910fc57b5577b6b592ee9a10f328fcd16bf6260bb87feab1a3d7c0fa4c2ae",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00011a04、0x00011a0e）"
+      "flow_review": "跳转目标未完全恢复（0x00011a04、0x00011a0e）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0xd0]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x11a50",
@@ -425,7 +433,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00012138）"
+      "flow_review": "跳转目标未完全恢复（0x00012138）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x12364",

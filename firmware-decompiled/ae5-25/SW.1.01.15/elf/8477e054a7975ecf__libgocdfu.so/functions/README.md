@@ -6,7 +6,7 @@
 
 正文 114 · 未确认 27 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x11838 → 0x117b0 → 0x118e0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x118e0 → 0x118f8 → 0x11b5c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -87,7 +87,7 @@
 | [0x117a4](0x117a4.c) | `<EXTERNAL>::pthread_join` | 通过过程链接表转发对 pthread\_join 的调用。 | 已注释 | — |
 | [0x117b0](0x117b0.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x117d4](0x117d4.c) | `FUN_000117d4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11838](0x11838.c) | `_FINI_0` | ELF 退出清理，0x23518 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1178c 调用 \_\_cxa\_finalize，再调用 0x117d4 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x11838](0x11838.c) | `_FINI_0` | ELF 退出清理，0x23518 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1178c 调用 \_\_cxa\_finalize，再调用 0x117d4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x11878](0x11878.c) | `_INIT_0` | 功能未能确认；可见对 \_Jv\_RegisterClasses 的调用。 | 待确认 | — |
 | [0x118a4](0x118a4.c) | `__log_print` | 功能未能确认；可见对 \_\_android\_log\_vprint 的调用。 | 待确认 | — |
 | [0x118c2](0x118c2.c) | `__err_print` | 功能未能确认；可见对 \_\_android\_log\_vprint 的调用。 | 待确认 | — |
@@ -127,6 +127,6 @@
 | [0x129dc](0x129dc.c) | `getTimeStamp` | 功能未能确认；可见对 gettimeofday、localtime 的调用。 | 待确认 | — |
 | [0x12a40](0x12a40.c) | `__android_log_print` | 功能未能确认；可见对 vsnprintf、getTimeStamp 的调用。 | 待确认 | — |
 | [0x12ae4](0x12ae4.c) | `__android_log_vprint` | 功能未能确认；可见对 is\_linux\_log\_enable、vsnprintf 的调用。 | 待确认 | — |
-| [0x12b60](0x12b60.c) | `FUN_00012b60` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00012ba0） |
+| [0x12b60](0x12b60.c) | `FUN_00012b60` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00012ba0） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
 | [0x12e1c](0x12e1c.c) | `FUN_00012e1c` | 功能未能确认；可见调用方 UpgradeSMHandleMsg。 | 待确认 | — |
 | [0x12e28](0x12e28.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

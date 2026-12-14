@@ -390,7 +390,9 @@
       "sha256": "bd99a6a067581693b2545b61bc49eec15c3c3fbb3b7b9f4160acd594a6075f9a",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0001186a）"
+      "flow_review": "跳转目标未完全恢复（0x0001186a）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x6c]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x11884",

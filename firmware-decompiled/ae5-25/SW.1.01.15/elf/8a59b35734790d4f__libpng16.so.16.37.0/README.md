@@ -17,15 +17,17 @@
 PNG 图像编解码。以下功能依据静态注释推断。
 
 - [0x420548c0](functions/0x420548c0.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x42054944](functions/0x42054944.c) ELF 退出清理，0x420802b4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x420541cc 调用 \_\_cxa\_finalize，再调用 0x420548e4 并将该字节置 1。
 - [0x4205538c](functions/0x4205538c.c) 将调用转交给 png\_save\_uint\_32，不传入参数。
+- [0x420554f4](functions/0x420554f4.c) 返回表达式 &amp;DAT\_4206b188 的值。
 
 ## 调用线索
 
-[0x42054944](functions/0x42054944.c) → [0x420548e4](functions/0x420548e4.c) · [0x42054164](functions/0x42054164.c) → [0x420548c0](functions/0x420548c0.c) · [0x42054a58](functions/0x42054a58.c) → [0x42054988](functions/0x42054988.c) · [0x42054b28](functions/0x42054b28.c) → [0x42057950](functions/0x42057950.c) · [0x42054b28](functions/0x42054b28.c) → [0x42054b18](functions/0x42054b18.c)
+[0x42054164](functions/0x42054164.c) → [0x420548c0](functions/0x420548c0.c) · [0x42054944](functions/0x42054944.c) → [0x420548e4](functions/0x420548e4.c) · [0x42054a58](functions/0x42054a58.c) → [0x42054988](functions/0x42054988.c) · [0x42054b28](functions/0x42054b28.c) → [0x42057950](functions/0x42057950.c) · [0x42054b28](functions/0x42054b28.c) → [0x42054b18](functions/0x42054b18.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `8a59b35734790d4f` 和地址查找待复核项。

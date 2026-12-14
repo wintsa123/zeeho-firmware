@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、plist\_bin\_init、plist\_bin\_deinit。以下功能依据静态注释推断。
+共享库 · plist\_bin\_init、plist\_bin\_deinit、byte\_array\_new。以下功能依据静态注释推断。
 
-- [0x12744](functions/0x12744.c) ELF 退出清理，0x28218 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x125ec 调用 \_\_cxa\_finalize，再调用 0x126e4 并将该字节置 1。
 - [0x132dc](functions/0x132dc.c) 直接返回，伪代码中未见其他操作。
 - [0x132de](functions/0x132de.c) 直接返回，伪代码中未见其他操作。
+- [0x13ab0](functions/0x13ab0.c) 调用 malloc 分配堆内存。
 
 ## 调用线索
 
-[0x12744](functions/0x12744.c) → [0x126e4](functions/0x126e4.c) · [0x120c0](functions/0x120c0.c) → [0x126c0](functions/0x126c0.c) · [0x1289e](functions/0x1289e.c) → [0x12834](functions/0x12834.c) · [0x12948](functions/0x12948.c) → [0x12788](functions/0x12788.c) · [0x132e0](functions/0x132e0.c) → [0x12948](functions/0x12948.c)
+[0x120c0](functions/0x120c0.c) → [0x126c0](functions/0x126c0.c) · [0x12744](functions/0x12744.c) → [0x126e4](functions/0x126e4.c) · [0x1289e](functions/0x1289e.c) → [0x12834](functions/0x12834.c) · [0x12948](functions/0x12948.c) → [0x12788](functions/0x12788.c) · [0x132e0](functions/0x132e0.c) → [0x12948](functions/0x12948.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `261af8639643712c` 和地址查找待复核项。

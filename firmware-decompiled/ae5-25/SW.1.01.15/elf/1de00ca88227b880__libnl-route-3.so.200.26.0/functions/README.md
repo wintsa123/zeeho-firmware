@@ -6,7 +6,7 @@
 
 正文 1,910 · 未确认 1,212 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
 
-建议从 0x26b9c → 0x26218 → 0x26c9c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x26c9c → 0x26ca8 → 0x26d60 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -552,7 +552,7 @@
 | [0x26b18](0x26b18.c) | `FUN_00026b18` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x26b3c](0x26b3c.c) | `FUN_00026b3c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x26b68](0x26b68.c) | `FUN_00026b68` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x26b9c](0x26b9c.c) | `_FINI_0` | ELF 退出清理，0x72bb4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x24e90 调用 \_\_cxa\_finalize，再调用 0x26b3c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x26b9c](0x26b9c.c) | `_FINI_0` | ELF 退出清理，0x72bb4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x24e90 调用 \_\_cxa\_finalize，再调用 0x26b3c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x26bdc](0x26bdc.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x26be8](0x26be8.c) | `FUN_00026be8` | 功能未能确认；可见对 rtnl\_route\_table2str、nl\_dump\_line 的调用。 | 待确认 | — |
 | [0x26c9c](0x26c9c.c) | `flnl_result_alloc` | 将调用转交给 nl\_object\_alloc。 | 已注释 | — |
@@ -952,7 +952,7 @@
 | [0x2f780](0x2f780.c) | `rtnl_link_af_register` | 功能未能确认；可见对 pthread\_rwlock\_wrlock、\_\_errno\_location 的调用。 | 待确认 | — |
 | [0x2f820](0x2f820.c) | `rtnl_link_af_unregister` | 功能未能确认；可见对 pthread\_rwlock\_wrlock、\_\_errno\_location 的调用。 | 待确认 | — |
 | [0x2f8d8](0x2f8d8.c) | `rtnl_link_af_data_compare` | 功能未能确认；可见对 rtnl\_link\_af\_ops\_lookup、rtnl\_link\_af\_ops\_put 的调用。 | 待确认 | — |
-| [0x2f948](0x2f948.c) | `FUN_0002f948` | 功能未能确认；通过 iVar2 + 0x28 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002f960） |
+| [0x2f948](0x2f948.c) | `FUN_0002f948` | 功能未能确认；通过 iVar2 + 0x28 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002f960） .text Thumb，入口 ldr.w r3, \[r0, #0x2c4\]。核对间接跳转目标及返回寄存器 |
 | [0x2f970](0x2f970.c) | `rtnl_link_bond_alloc` | 功能未能确认；可见对 rtnl\_link\_alloc、rtnl\_link\_set\_type 的调用。 | 待确认 | — |
 | [0x2f998](0x2f998.c) | `rtnl_link_bond_add` | 功能未能确认；可见对 rtnl\_link\_bond\_alloc、rtnl\_link\_get\_name 的调用。 | 待确认 | — |
 | [0x2f9ec](0x2f9ec.c) | `rtnl_link_bond_enslave_ifindex` | 功能未能确认；可见对 rtnl\_link\_bond\_alloc、rtnl\_link\_set\_ifindex 的调用。 | 待确认 | — |
@@ -1539,10 +1539,10 @@
 | [0x43054](0x43054.c) | `rtnl_route_nh_flags2str` | 将调用转交给 \_\_flags2str，不传入参数。 | 已注释 | — |
 | [0x4306c](0x4306c.c) | `rtnl_route_nh_dump` | 功能未能确认；可见对 nl\_cache\_mngt\_require\_safe、nl\_addr2str 的调用。 | 待确认 | — |
 | [0x432c4](0x432c4.c) | `rtnl_route_nh_str2flags` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x432d4](0x432d4.c) | `FUN_000432d4` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00043306） |
+| [0x432d4](0x432d4.c) | `FUN_000432d4` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00043306） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x43328](0x43328.c) | `FUN_00043328` | 功能未能确认；可见对 \_\_errno\_location、nla\_put 的调用。 | 待确认 | — |
-| [0x433d8](0x433d8.c) | `FUN_000433d8` | 功能未能确认；可见对 nla\_get\_u16、\_\_errno\_location 的调用。 | 待确认 | unresolved 间接跳转按调用表示 |
-| [0x43500](0x43500.c) | `FUN_00043500` | 功能未能确认；通过 iVar2 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004352c） |
+| [0x433d8](0x433d8.c) | `FUN_000433d8` | 功能未能确认；可见对 nla\_get\_u16、\_\_errno\_location 的调用。 | 待确认 | unresolved 间接跳转按调用表示 .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x43500](0x43500.c) | `FUN_00043500` | 功能未能确认；通过 iVar2 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004352c） .text Thumb，入口 orrs.w r3, r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x4353c](0x4353c.c) | `FUN_0004353c` | 功能未能确认；可见对 nl\_addr2str、nl\_dump 的调用。 | 待确认 | — |
 | [0x43594](0x43594.c) | `FUN_00043594` | 功能未能确认；可见对 nl\_addr\_get\_len、nl\_addr\_get\_binary\_addr 的调用。 | 待确认 | — |
 | [0x435ec](0x435ec.c) | `rtnl_route_nh_encap_mpls` | 功能未能确认；可见对 nl\_addr\_get\_binary\_addr、nl\_addr\_get\_len 的调用。 | 待确认 | — |
@@ -1867,7 +1867,7 @@
 | [0x4c014](0x4c014.c) | `rtnl_tc_msg_build` | 功能未能确认；可见对 nlmsg\_alloc\_simple、nlmsg\_append 的调用。 | 待确认 | — |
 | [0x4c140](0x4c140.c) | `rtnl_tc_set_kind` | 功能未能确认；可见对 strlen、strncpy 的调用。 | 待确认 | — |
 | [0x4c190](0x4c190.c) | `rtnl_tc_msg_parse` | 功能未能确认；可见对 nlmsg\_parse、nla\_strlcpy 的调用。 | 待确认 | — |
-| [0x4c388](0x4c388.c) | `rtnl_tc_clone` | 功能未能确认；可见对 nl\_object\_get、nl\_data\_clone 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004c422） |
+| [0x4c388](0x4c388.c) | `rtnl_tc_clone` | 功能未能确认；可见对 nl\_object\_get、nl\_data\_clone 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004c422） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x4c430](0x4c430.c) | `FUN_0004c430` | 功能未能确认；可见对 rtnl\_tc\_data、rtnl\_tc\_get\_ops 的调用。 | 待确认 | — |
 | [0x4c480](0x4c480.c) | `rtnl_tc_dump_line` | 功能未能确认；可见对 nl\_new\_line、nl\_dump 的调用。 | 待确认 | — |
 | [0x4c5ac](0x4c5ac.c) | `rtnl_tc_dump_details` | 功能未能确认；可见对 rtnl\_tc\_dump\_line、nl\_dump\_line 的调用。 | 待确认 | — |
@@ -1923,9 +1923,9 @@
 | [0x4f700](0x4f700.c) | `FUN_0004f700` | 功能未能确认；可见对 strlen、stpcpy 的调用。 | 待确认 | — |
 | [0x4f758](0x4f758.c) | `FUN_0004f758` | 功能未能确认；可见对 CARRY4、strlen 的调用。 | 待确认 | — |
 | [0x4f92c](0x4f92c.c) | `FUN_0004f92c` | 功能未能确认；可见对 rtnl\_pktloc\_alloc、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x50020](0x50020.c) | `FUN_00050020` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00050050） |
+| [0x50020](0x50020.c) | `FUN_00050020` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00050050） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
 | [0x5027c](0x5027c.c) | `FUN_0005027c` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0x50298](0x50298.c) | `FUN_00050298` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000502d8） |
+| [0x50298](0x50298.c) | `FUN_00050298` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000502d8） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
 | [0x50854](0x50854.c) | `FUN_00050854` | 功能未能确认；可见对 CARRY4、LZCOUNT 的调用。 | 待确认 | — |
 | [0x508c0](0x508c0.c) | `FUN_000508c0` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
 | [0x50900](0x50900.c) | `FUN_00050900` | 功能未能确认；可见对 VectorUnsignedToFloat 的调用。 | 待确认 | — |

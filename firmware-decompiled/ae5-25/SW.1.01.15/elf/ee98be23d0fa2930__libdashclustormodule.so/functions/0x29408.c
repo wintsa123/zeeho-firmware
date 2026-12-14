@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：把手机电池状态字节保存到仪表对象 +0x12，再发出 m_signal_mbtBattStatus。
 // 名称：dashclutorModule_btphoneBattery
 // 地址：0x29408
 // 组件：libdashclustormodule.so

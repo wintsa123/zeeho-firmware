@@ -6,7 +6,7 @@
 
 正文 246 · 未确认 36 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x421e4e78 → 0x421e5226 → 0x421e4efc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x421e4e78 → 0x421e5226 → 0x421e4f40 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -161,7 +161,7 @@
 | [0x421e4e78](0x421e4e78.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x421e4e9c](0x421e4e9c.c) | `FUN_421e4e9c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x421e4ec8](0x421e4ec8.c) | `FUN_421e4ec8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x421e4efc](0x421e4efc.c) | `_FINI_0` | ELF 退出清理，0x421fb434 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x421e4e20 调用 \_\_cxa\_finalize，再调用 0x421e4e9c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x421e4efc](0x421e4efc.c) | `_FINI_0` | ELF 退出清理，0x421fb434 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x421e4e20 调用 \_\_cxa\_finalize，再调用 0x421e4e9c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x421e4f3c](0x421e4f3c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x421e4f40](0x421e4f40.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<SvcControl::ExeStage,true>::Destruct` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x421e4f42](0x421e4f42.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<SvcControl::ExeStage,true>::Construct` | 功能未能确认。 | 待确认 | — |
@@ -188,7 +188,7 @@
 | [0x421e51f0](0x421e51f0.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
 | [0x421e5214](0x421e5214.c) | `ExeSvcControl::stop` | 功能未能确认。 | 待确认 | — |
 | [0x421e521e](0x421e521e.c) | `ExeSvcControl::isResumeMode` | ExeSvcControl：判断是否为 ResumeMode。 | 已注释 | — |
-| [0x421e5226](0x421e5226.c) | `SvcControl::isResumeMode` | 从首参数 +0xc 取出转发对象，保留 r1 至 r3，经 0x421e4ba4 尾跳到 ExeSvcControl::isResumeMode()，本件目标 0x421e521e。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x421e5226](0x421e5226.c) | `SvcControl::isResumeMode` | 从首参数 +0xc 取出转发对象，保留 r1 至 r3，经 0x421e4ba4 尾跳到 ExeSvcControl::isResumeMode()，本件目标 0x421e521e。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x421e522c](0x421e522c.c) | `SvcControl::stop` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
 | [0x421e5262](0x421e5262.c) | `QList<QString>::size` | 读取 QList 的尺寸。 | 已注释 | — |
 | [0x421e526c](0x421e526c.c) | `QList<QString>::at` | QList：按位置访问元素。 | 已注释 | — |

@@ -6,7 +6,7 @@
 
 正文 2,696 · 未确认 1,250 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 50 · 已解释 0 · 剩余疑点 50
 
-建议从 0x54c58 → 0x54c9c → 0x54ca0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x54c9c → 0x54ca0 → 0x54ca4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -1032,7 +1032,7 @@
 | [0x54bd4](0x54bd4.c) | `FUN_00054bd4` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x54bf8](0x54bf8.c) | `FUN_00054bf8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x54c24](0x54c24.c) | `FUN_00054c24` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x54c58](0x54c58.c) | `_FINI_0` | ELF 退出清理，0xc1314 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x54650 调用 \_\_cxa\_finalize，再调用 0x54bf8 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x54c58](0x54c58.c) | `_FINI_0` | ELF 退出清理，0xc1314 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x54650 调用 \_\_cxa\_finalize，再调用 0x54bf8 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x54c98](0x54c98.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x54c9c](0x54c9c.c) | `google::protobuf::internal::NullLogHandler` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x54ca0](0x54ca0.c) | `google::protobuf::FatalException::what` | 读取并返回 this 偏移 0xc 处的字段。 | 已注释 | — |
@@ -1073,7 +1073,7 @@
 | [0x555b8](0x555b8.c) | `google::protobuf::ShutdownProtobufLibrary` | 功能未能确认；可见对 GoogleOnceInitImpl、FunctionClosure0 的调用。 | 待确认 | — |
 | [0x55678](0x55678.c) | `google::protobuf::internal::OnShutdown` | 功能未能确认；可见对 GoogleOnceInitImpl、FunctionClosure0 的调用。 | 待确认 | — |
 | [0x55728](0x55728.c) | `google::protobuf::internal::InitLogSilencerCount` | 功能未能确认；可见对 Mutex::Mutex、GoogleOnceInitImpl 的调用。 | 待确认 | — |
-| [0x55764](0x55764.c) | `google::protobuf::internal::FunctionClosure0::Run` | 功能未能确认；通过 this + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005577a） |
+| [0x55764](0x55764.c) | `google::protobuf::internal::FunctionClosure0::Run` | 功能未能确认；通过 this + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005577a） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x55780](0x55780.c) | `std::vector<void(*)(),std::allocator<void(*)()>>::_M_realloc_insert<void(*const&)()>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0x55858](0x55858.c) | `google::protobuf::GoogleOnceInitImpl` | 功能未能确认；可见对 sched\_yield 的调用。 | 待确认 | — |
 | [0x558e8](0x558e8.c) | `google::protobuf::StringAppendV` | 功能未能确认；可见对 vsnprintf、operator\_new\_\_ 的调用。 | 待确认 | — |
@@ -1115,7 +1115,7 @@
 | [0x567bc](0x567bc.c) | `google::protobuf::internal::ExtensionSet::GetString` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x567f8](0x567f8.c) | `google::protobuf::internal::ExtensionSet::GetRepeatedString[abi:cxx11]` | 功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
 | [0x56878](0x56878.c) | `google::protobuf::internal::ExtensionSet::MutableRepeatedString[abi:cxx11]` | 功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
-| [0x568f8](0x568f8.c) | `google::protobuf::internal::ExtensionSet::GetMessage` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00056936） |
+| [0x568f8](0x568f8.c) | `google::protobuf::internal::ExtensionSet::GetMessage` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00056936） .text Thumb，入口 ldr r3, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x56940](0x56940.c) | `google::protobuf::internal::ExtensionSet::GetRepeatedMessage` | 功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
 | [0x569c0](0x569c0.c) | `google::protobuf::internal::ExtensionSet::MutableRepeatedMessage` | 功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
 | [0x56a40](0x56a40.c) | `google::protobuf::internal::ExtensionSet::RemoveLast` | 功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
@@ -1133,7 +1133,7 @@
 | [0x57cb8](0x57cb8.c) | `google::protobuf::internal::ExtensionSet::ByteSize` | 功能未能确认；可见对 std::\_Rb\_tree\_increment、Extension::ByteSize 的调用。 | 待确认 | — |
 | [0x57ce4](0x57ce4.c) | `google::protobuf::internal::ExtensionSet::Extension::GetSize` | 功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
 | [0x57d5c](0x57d5c.c) | `google::protobuf::internal::ExtensionSet::ExtensionSize` | 功能未能确认；可见对 Extension::GetSize 的调用。 | 待确认 | — |
-| [0x57d98](0x57d98.c) | `google::protobuf::internal::ExtensionSet::Extension::Free` | 功能未能确认；可见对 operator\_delete\_\_、StringTypeHandlerBase::Delete 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00057dde） |
+| [0x57d98](0x57d98.c) | `google::protobuf::internal::ExtensionSet::Extension::Free` | 功能未能确认；可见对 operator\_delete\_\_、StringTypeHandlerBase::Delete 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00057dde） .text Thumb，入口 ldrb r2, \[r0, #9\]。核对间接跳转目标及返回寄存器 |
 | [0x57e84](0x57e84.c) | `google::protobuf::internal::ExtensionSet::~ExtensionSet` | 析构 ExtensionSet 对象。 | 已注释 | — |
 | [0x57eb0](0x57eb0.c) | `google::protobuf::internal::ExtensionSet::ReleaseMessage` | 功能未能确认；可见对 erase 的调用。 | 待确认 | — |
 | [0x57f14](0x57f14.c) | `google::protobuf::internal::ExtensionSet::MaybeNewExtension` | 功能未能确认。 | 待确认 | — |
@@ -1187,7 +1187,7 @@
 | [0x5a260](0x5a260.c) | `FUN_0005a260` | 功能未能确认；可见对 google::protobuf::internal::LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
 | [0x5a328](0x5a328.c) | `google::protobuf::MessageLite::~MessageLite` | 析构 MessageLite 对象。 | 已注释 | — |
 | [0x5a32c](0x5a32c.c) | `google::protobuf::MessageLite::~MessageLite` | 析构 MessageLite 对象。 | 已注释 | — |
-| [0x5a340](0x5a340.c) | `google::protobuf::MessageLite::ParsePartialFromCodedStream` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005a358） |
+| [0x5a340](0x5a340.c) | `google::protobuf::MessageLite::ParsePartialFromCodedStream` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005a358） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x5a35c](0x5a35c.c) | `google::protobuf::MessageLite::ParsePartialFromZeroCopyStream` | 功能未能确认；可见对 io::CodedInputStream::Refresh、ParsePartialFromCodedStream 的调用。 | 待确认 | — |
 | [0x5a3d0](0x5a3d0.c) | `google::protobuf::MessageLite::ParsePartialFromBoundedZeroCopyStream` | 功能未能确认；可见对 io::CodedInputStream::Refresh、io::CodedInputStream::PushLimit 的调用。 | 待确认 | — |
 | [0x5a46c](0x5a46c.c) | `google::protobuf::MessageLite::ParsePartialFromString` | 功能未能确认；可见对 CodedInputStream 的调用。 | 待确认 | — |
@@ -1241,9 +1241,9 @@
 | [0x5b284](0x5b284.c) | `google::protobuf::internal::WireFormatLite::WriteString` | 功能未能确认；可见对 io::CodedOutputStream::WriteVarint32、LogMessage::LogMessage 的调用。 | 待确认 | — |
 | [0x5b2f4](0x5b2f4.c) | `google::protobuf::internal::WireFormatLite::WriteBytes` | 功能未能确认；可见对 io::CodedOutputStream::WriteVarint32、LogMessage::LogMessage 的调用。 | 待确认 | — |
 | [0x5b364](0x5b364.c) | `google::protobuf::internal::WireFormatLite::WriteGroup` | 功能未能确认；可见对 io::CodedOutputStream::WriteVarint32 的调用。 | 待确认 | — |
-| [0x5b390](0x5b390.c) | `google::protobuf::internal::WireFormatLite::WriteMessage` | 功能未能确认；可见对 io::CodedOutputStream::WriteVarint32 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005b3be） |
+| [0x5b390](0x5b390.c) | `google::protobuf::internal::WireFormatLite::WriteMessage` | 功能未能确认；可见对 io::CodedOutputStream::WriteVarint32 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005b3be） .text Thumb，入口 lsls r3, r0, #3。核对间接跳转目标及返回寄存器 |
 | [0x5b3c0](0x5b3c0.c) | `google::protobuf::internal::WireFormatLite::WriteGroupMaybeToArray` | 功能未能确认；可见对 io::CodedOutputStream::WriteVarint32 的调用。 | 待确认 | — |
-| [0x5b41c](0x5b41c.c) | `google::protobuf::internal::WireFormatLite::WriteMessageMaybeToArray` | 功能未能确认；可见对 io::CodedOutputStream::WriteVarint32 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005b45c、0x0005b46a） |
+| [0x5b41c](0x5b41c.c) | `google::protobuf::internal::WireFormatLite::WriteMessageMaybeToArray` | 功能未能确认；可见对 io::CodedOutputStream::WriteVarint32 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005b45c、0x0005b46a） .text Thumb，入口 lsls r3, r0, #3。核对间接跳转目标及返回寄存器 |
 | [0x5b46c](0x5b46c.c) | `google::protobuf::internal::WireFormatLite::ReadString` | 功能未能确认；可见对 io::CodedInputStream::ReadVarint32Fallback、io::CodedInputStream::ReadStringFallback 的调用。 | 待确认 | — |
 | [0x5b4e8](0x5b4e8.c) | `google::protobuf::internal::WireFormatLite::ReadBytes` | 功能未能确认；可见对 io::CodedInputStream::ReadVarint32Fallback、io::CodedInputStream::ReadStringFallback 的调用。 | 待确认 | — |
 | [0x5b564](0x5b564.c) | `google::protobuf::internal::FieldSkipper::~FieldSkipper` | 析构 FieldSkipper 对象。 | 已注释 | — |
@@ -1255,7 +1255,7 @@
 | [0x5b690](0x5b690.c) | `google::protobuf::io::CodedInputStream::BytesUntilLimit` | 功能未能确认。 | 待确认 | — |
 | [0x5b6b8](0x5b6b8.c) | `google::protobuf::io::CodedInputStream::SetTotalBytesLimit` | 功能未能确认；可见将 param\_1 写入 this 偏移 0x24 处的操作。 | 待确认 | — |
 | [0x5b6fc](0x5b6fc.c) | `google::protobuf::io::CodedInputStream::PrintTotalBytesLimitError` | 功能未能确认；可见对 internal::LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
-| [0x5b754](0x5b754.c) | `google::protobuf::io::CodedInputStream::Skip` | 功能未能确认；可见将 0 写入 this 偏移 4 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005b79c） |
+| [0x5b754](0x5b754.c) | `google::protobuf::io::CodedInputStream::Skip` | 功能未能确认；可见将 0 写入 this 偏移 4 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005b79c） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
 | [0x5b7bc](0x5b7bc.c) | `google::protobuf::io::CodedInputStream::Refresh` | 功能未能确认；可见对 internal::LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
 | [0x5b91c](0x5b91c.c) | `google::protobuf::io::CodedInputStream::GetDirectBufferPointer` | 功能未能确认；可见对 Refresh 的调用。 | 待确认 | — |
 | [0x5b944](0x5b944.c) | `google::protobuf::io::CodedInputStream::ReadRaw` | 功能未能确认；可见对 memcpy、Refresh 的调用。 | 待确认 | — |
@@ -1608,51 +1608,51 @@
 | [0x6f454](0x6f454.c) | `std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_M_get_insert_unique_pos` | 功能未能确认；可见对 std::\_Rb\_tree\_decrement 的调用。 | 待确认 | — |
 | [0x6f4c4](0x6f4c4.c) | `std::_Hashtable<char_const*,std::pair<char_const*const,google::protobuf::FileDescriptor_const*>,std::allocator<std::pair<char_const*const,google::protobuf::FileDescriptor_const*>>,std::__detail::_Select1st,google::protobuf::streq,google::protobuf::hash<char_const*>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,false,true>>::_M_rehash` | 功能未能确认；可见对 \_\_aeabi\_uidivmod 的调用。 | 待确认 | — |
 | [0x6f574](0x6f574.c) | `google::protobuf::DescriptorBuilder::OptionInterpreter::AggregateOptionFinder::FindExtension` | 功能未能确认；可见对 internal::Mutex::AssertHeld 的调用。 | 待确认 | — |
-| [0x6f60c](0x6f60c.c) | `google::protobuf::protobuf_ShutdownFile_google_2fprotobuf_2fdescriptor_2eproto` | 功能未能确认；通过 \*DAT\_000c140c + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006f844） |
+| [0x6f60c](0x6f60c.c) | `google::protobuf::protobuf_ShutdownFile_google_2fprotobuf_2fdescriptor_2eproto` | 功能未能确认；通过 \*DAT\_000c140c + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006f844） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x6f8ec](0x6f8ec.c) | `google::protobuf::FileDescriptorSet::SetCachedSize` | 将 param\_1 写入 this 偏移 0x18 处的字段。 | 已注释 | — |
-| [0x6f8f0](0x6f8f0.c) | `google::protobuf::FileDescriptorSet::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006f90c） |
+| [0x6f8f0](0x6f8f0.c) | `google::protobuf::FileDescriptorSet::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006f90c） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x6f910](0x6f910.c) | `google::protobuf::FileDescriptorSet::IsInitialized` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x6f93c](0x6f93c.c) | `google::protobuf::FileDescriptorProto::SetCachedSize` | 将 param\_1 写入 this 偏移 0x80 处的字段。 | 已注释 | — |
-| [0x6f944](0x6f944.c) | `google::protobuf::FileDescriptorProto::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006f960） |
+| [0x6f944](0x6f944.c) | `google::protobuf::FileDescriptorProto::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006f960） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x6f964](0x6f964.c) | `google::protobuf::DescriptorProto_ExtensionRange::SetCachedSize` | 将 param\_1 写入 this 偏移 0x10 处的字段。 | 已注释 | — |
-| [0x6f968](0x6f968.c) | `google::protobuf::DescriptorProto_ExtensionRange::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006f984） |
+| [0x6f968](0x6f968.c) | `google::protobuf::DescriptorProto_ExtensionRange::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006f984） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x6f988](0x6f988.c) | `google::protobuf::SourceCodeInfo::IsInitialized` | 直接返回常量 1。 | 已注释 | — |
 | [0x6f98c](0x6f98c.c) | `google::protobuf::DescriptorProto::SetCachedSize` | 将 param\_1 写入 this 偏移 0x60 处的字段。 | 已注释 | — |
-| [0x6f990](0x6f990.c) | `google::protobuf::DescriptorProto::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006f9ac） |
+| [0x6f990](0x6f990.c) | `google::protobuf::DescriptorProto::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006f9ac） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x6f9b0](0x6f9b0.c) | `google::protobuf::FieldDescriptorProto::SetCachedSize` | 将 param\_1 写入 this 偏移 0x28 处的字段。 | 已注释 | — |
-| [0x6f9b4](0x6f9b4.c) | `google::protobuf::FieldDescriptorProto::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006f9d0） |
+| [0x6f9b4](0x6f9b4.c) | `google::protobuf::FieldDescriptorProto::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006f9d0） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x6f9d4](0x6f9d4.c) | `google::protobuf::EnumDescriptorProto::SetCachedSize` | 将 param\_1 写入 this 偏移 0x20 处的字段。 | 已注释 | — |
-| [0x6f9d8](0x6f9d8.c) | `google::protobuf::EnumDescriptorProto::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006f9f4） |
+| [0x6f9d8](0x6f9d8.c) | `google::protobuf::EnumDescriptorProto::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006f9f4） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x6f9f8](0x6f9f8.c) | `google::protobuf::EnumValueDescriptorProto::SetCachedSize` | 将 param\_1 写入 this 偏移 0x14 处的字段。 | 已注释 | — |
-| [0x6f9fc](0x6f9fc.c) | `google::protobuf::EnumValueDescriptorProto::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fa18） |
+| [0x6f9fc](0x6f9fc.c) | `google::protobuf::EnumValueDescriptorProto::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fa18） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x6fa1c](0x6fa1c.c) | `google::protobuf::ServiceDescriptorProto::SetCachedSize` | 将 param\_1 写入 this 偏移 0x20 处的字段。 | 已注释 | — |
-| [0x6fa20](0x6fa20.c) | `google::protobuf::ServiceDescriptorProto::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fa3c） |
+| [0x6fa20](0x6fa20.c) | `google::protobuf::ServiceDescriptorProto::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fa3c） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x6fa40](0x6fa40.c) | `google::protobuf::MethodDescriptorProto::SetCachedSize` | 将 param\_1 写入 this 偏移 0x18 处的字段。 | 已注释 | — |
-| [0x6fa44](0x6fa44.c) | `google::protobuf::MethodDescriptorProto::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fa60） |
+| [0x6fa44](0x6fa44.c) | `google::protobuf::MethodDescriptorProto::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fa60） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x6fa64](0x6fa64.c) | `google::protobuf::FileOptions::SetCachedSize` | 将 param\_1 写入 this 偏移 0x48 处的字段。 | 已注释 | — |
-| [0x6fa68](0x6fa68.c) | `google::protobuf::FileOptions::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fa84） |
+| [0x6fa68](0x6fa68.c) | `google::protobuf::FileOptions::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fa84） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x6fa88](0x6fa88.c) | `google::protobuf::MessageOptions::SetCachedSize` | 将 param\_1 写入 this 偏移 0x34 处的字段。 | 已注释 | — |
-| [0x6fa8c](0x6fa8c.c) | `google::protobuf::MessageOptions::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006faa8） |
+| [0x6fa8c](0x6fa8c.c) | `google::protobuf::MessageOptions::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006faa8） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x6faac](0x6faac.c) | `google::protobuf::FieldOptions::SetCachedSize` | 将 param\_1 写入 this 偏移 0x3c 处的字段。 | 已注释 | — |
-| [0x6fab0](0x6fab0.c) | `google::protobuf::FieldOptions::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006facc） |
+| [0x6fab0](0x6fab0.c) | `google::protobuf::FieldOptions::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006facc） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x6fad0](0x6fad0.c) | `google::protobuf::EnumOptions::SetCachedSize` | 将 param\_1 写入 this 偏移 0x34 处的字段。 | 已注释 | — |
-| [0x6fad4](0x6fad4.c) | `google::protobuf::EnumOptions::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006faf0） |
+| [0x6fad4](0x6fad4.c) | `google::protobuf::EnumOptions::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006faf0） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x6faf4](0x6faf4.c) | `google::protobuf::EnumValueOptions::SetCachedSize` | 将 param\_1 写入 this 偏移 0x30 处的字段。 | 已注释 | — |
-| [0x6faf8](0x6faf8.c) | `google::protobuf::EnumValueOptions::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fb14） |
+| [0x6faf8](0x6faf8.c) | `google::protobuf::EnumValueOptions::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fb14） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x6fb18](0x6fb18.c) | `google::protobuf::ServiceOptions::SetCachedSize` | 将 param\_1 写入 this 偏移 0x30 处的字段。 | 已注释 | — |
-| [0x6fb1c](0x6fb1c.c) | `google::protobuf::ServiceOptions::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fb38） |
+| [0x6fb1c](0x6fb1c.c) | `google::protobuf::ServiceOptions::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fb38） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x6fb3c](0x6fb3c.c) | `google::protobuf::MethodOptions::SetCachedSize` | 将 param\_1 写入 this 偏移 0x30 处的字段。 | 已注释 | — |
-| [0x6fb40](0x6fb40.c) | `google::protobuf::MethodOptions::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fb5c） |
+| [0x6fb40](0x6fb40.c) | `google::protobuf::MethodOptions::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fb5c） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x6fb60](0x6fb60.c) | `google::protobuf::UninterpretedOption_NamePart::SetCachedSize` | 将 param\_1 写入 this 偏移 0x10 处的字段。 | 已注释 | — |
-| [0x6fb64](0x6fb64.c) | `google::protobuf::UninterpretedOption_NamePart::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fb80） |
+| [0x6fb64](0x6fb64.c) | `google::protobuf::UninterpretedOption_NamePart::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fb80） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x6fb84](0x6fb84.c) | `google::protobuf::UninterpretedOption_NamePart::IsInitialized` | 返回表达式 (\*(uint \*)(this + 0x14) &amp; 3) == 3 的值。 | 已注释 | — |
 | [0x6fb98](0x6fb98.c) | `google::protobuf::UninterpretedOption::SetCachedSize` | 将 param\_1 写入 this 偏移 0x40 处的字段。 | 已注释 | — |
-| [0x6fb9c](0x6fb9c.c) | `google::protobuf::UninterpretedOption::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fbb8） |
+| [0x6fb9c](0x6fb9c.c) | `google::protobuf::UninterpretedOption::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fbb8） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x6fbbc](0x6fbbc.c) | `google::protobuf::UninterpretedOption::IsInitialized` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x6fbe8](0x6fbe8.c) | `google::protobuf::SourceCodeInfo_Location::SetCachedSize` | 将 param\_1 写入 this 偏移 0x30 处的字段。 | 已注释 | — |
-| [0x6fbec](0x6fbec.c) | `google::protobuf::SourceCodeInfo_Location::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fc08） |
+| [0x6fbec](0x6fbec.c) | `google::protobuf::SourceCodeInfo_Location::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fc08） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x6fc0c](0x6fc0c.c) | `google::protobuf::SourceCodeInfo::SetCachedSize` | 将 param\_1 写入 this 偏移 0x18 处的字段。 | 已注释 | — |
-| [0x6fc10](0x6fc10.c) | `google::protobuf::SourceCodeInfo::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fc2c） |
+| [0x6fc10](0x6fc10.c) | `google::protobuf::SourceCodeInfo::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fc2c） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x6fc30](0x6fc30.c) | `google::protobuf::DescriptorProto_ExtensionRange::Clear` | 功能未能确认；可见对 UnknownFieldSet::ClearFallback 的调用。 | 待确认 | — |
 | [0x6fc4c](0x6fc4c.c) | `google::protobuf::UninterpretedOption_NamePart::Clear` | 功能未能确认；可见对 UnknownFieldSet::ClearFallback 的调用。 | 待确认 | — |
 | [0x6fc8c](0x6fc8c.c) | `google::protobuf::SourceCodeInfo_Location::Clear` | 功能未能确认；可见对 UnknownFieldSet::ClearFallback 的调用。 | 待确认 | — |
@@ -1708,14 +1708,14 @@
 | [0x718bc](0x718bc.c) | `google::protobuf::UninterpretedOption::SerializeWithCachedSizes` | 功能未能确认；可见对 internal::WireFormatLite::WriteMessageMaybeToArray、internal::WireFormatLite::WriteString 的调用。 | 待确认 | — |
 | [0x71974](0x71974.c) | `google::protobuf::UninterpretedOption::ByteSize` | 功能未能确认；可见对 io::CodedOutputStream::VarintSize32Fallback、io::CodedOutputStream::VarintSize64 的调用。 | 待确认 | — |
 | [0x71a7c](0x71a7c.c) | `google::protobuf::FileOptions::ByteSize` | 功能未能确认；可见对 io::CodedOutputStream::VarintSize32Fallback、UninterpretedOption::ByteSize 的调用。 | 待确认 | — |
-| [0x71b9c](0x71b9c.c) | `google::protobuf::FieldDescriptorProto::IsInitialized` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00071bc0、0x00071bae） |
-| [0x71bcc](0x71bcc.c) | `google::protobuf::EnumValueDescriptorProto::IsInitialized` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00071bf0、0x00071bde） |
-| [0x71bfc](0x71bfc.c) | `google::protobuf::MethodDescriptorProto::IsInitialized` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00071c20、0x00071c0e） |
+| [0x71b9c](0x71b9c.c) | `google::protobuf::FieldDescriptorProto::IsInitialized` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00071bc0、0x00071bae） .text Thumb，入口 ldr r2, \[r0, #0x2c\]。核对间接跳转目标及返回寄存器 |
+| [0x71bcc](0x71bcc.c) | `google::protobuf::EnumValueDescriptorProto::IsInitialized` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00071bf0、0x00071bde） .text Thumb，入口 ldr r2, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
+| [0x71bfc](0x71bfc.c) | `google::protobuf::MethodDescriptorProto::IsInitialized` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00071c20、0x00071c0e） .text Thumb，入口 ldr r2, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x71c2c](0x71c2c.c) | `FUN_00071c2c` | 功能未能确认；可见对 google::protobuf::internal::StringTypeHandlerBase::Delete、operator\_delete\_\_ 的调用。 | 待确认 | — |
-| [0x71c5c](0x71c5c.c) | `google::protobuf::FileDescriptorProto::IsInitialized` | 功能未能确认；通过 \*piVar2 + 0x14 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00071d12） |
-| [0x71d2c](0x71d2c.c) | `google::protobuf::DescriptorProto::IsInitialized` | 功能未能确认；通过 \*piVar2 + 0x14 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00071de0） |
-| [0x71df8](0x71df8.c) | `google::protobuf::EnumDescriptorProto::IsInitialized` | 功能未能确认；通过 \*piVar2 + 0x14 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00071e36） |
-| [0x71e50](0x71e50.c) | `google::protobuf::ServiceDescriptorProto::IsInitialized` | 功能未能确认；通过 \*piVar2 + 0x14 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00071e8e） |
+| [0x71c5c](0x71c5c.c) | `google::protobuf::FileDescriptorProto::IsInitialized` | 功能未能确认；通过 \*piVar2 + 0x14 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00071d12） .text Thumb，入口 ldr r3, \[r0, #0x3c\]。核对间接跳转目标及返回寄存器 |
+| [0x71d2c](0x71d2c.c) | `google::protobuf::DescriptorProto::IsInitialized` | 功能未能确认；通过 \*piVar2 + 0x14 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00071de0） .text Thumb，入口 ldr r3, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0x71df8](0x71df8.c) | `google::protobuf::EnumDescriptorProto::IsInitialized` | 功能未能确认；通过 \*piVar2 + 0x14 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00071e36） .text Thumb，入口 ldr r3, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0x71e50](0x71e50.c) | `google::protobuf::ServiceDescriptorProto::IsInitialized` | 功能未能确认；通过 \*piVar2 + 0x14 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00071e8e） .text Thumb，入口 ldr r3, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x71ea8](0x71ea8.c) | `google::protobuf::FileOptions::IsInitialized` | 功能未能确认；可见对 std::\_Rb\_tree\_increment 的调用。 | 待确认 | — |
 | [0x71edc](0x71edc.c) | `google::protobuf::MessageOptions::IsInitialized` | 功能未能确认；可见对 std::\_Rb\_tree\_increment 的调用。 | 待确认 | — |
 | [0x71f10](0x71f10.c) | `google::protobuf::FieldOptions::IsInitialized` | 功能未能确认；可见对 std::\_Rb\_tree\_increment 的调用。 | 待确认 | — |
@@ -1793,7 +1793,7 @@
 | [0x74718](0x74718.c) | `google::protobuf::FileDescriptorProto::SharedCtor` | 功能未能确认；可见将 0 写入 this 偏移 0x80 处的操作。 | 待确认 | — |
 | [0x7473c](0x7473c.c) | `google::protobuf::FileDescriptorProto::FileDescriptorProto` | 构造 FileDescriptorProto 对象。 | 已注释 | — |
 | [0x747fc](0x747fc.c) | `google::protobuf::FileDescriptorProto::New` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x7481c](0x7481c.c) | `google::protobuf::FileDescriptorProto::SharedDtor` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007485e） |
+| [0x7481c](0x7481c.c) | `google::protobuf::FileDescriptorProto::SharedDtor` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007485e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x748a0](0x748a0.c) | `google::protobuf::FileDescriptorProto::~FileDescriptorProto` | 析构 FileDescriptorProto 对象。 | 已注释 | — |
 | [0x7491c](0x7491c.c) | `google::protobuf::FileDescriptorProto::~FileDescriptorProto` | 析构 FileDescriptorProto 对象。 | 已注释 | — |
 | [0x74930](0x74930.c) | `google::protobuf::FileDescriptorProto::descriptor` | 功能未能确认；可见对 GoogleOnceInitImpl、FunctionClosure0 的调用。 | 待确认 | — |
@@ -1815,7 +1815,7 @@
 | [0x74d34](0x74d34.c) | `google::protobuf::DescriptorProto::SharedCtor` | 功能未能确认；可见将 0 写入 this 偏移 0x60 处的操作。 | 待确认 | — |
 | [0x74d50](0x74d50.c) | `google::protobuf::DescriptorProto::DescriptorProto` | 构造 DescriptorProto 对象。 | 已注释 | — |
 | [0x74df4](0x74df4.c) | `google::protobuf::DescriptorProto::New` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x74e14](0x74e14.c) | `google::protobuf::DescriptorProto::SharedDtor` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00074e40） |
+| [0x74e14](0x74e14.c) | `google::protobuf::DescriptorProto::SharedDtor` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00074e40） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x74e68](0x74e68.c) | `google::protobuf::DescriptorProto::~DescriptorProto` | 析构 DescriptorProto 对象。 | 已注释 | — |
 | [0x74ed4](0x74ed4.c) | `google::protobuf::DescriptorProto::~DescriptorProto` | 析构 DescriptorProto 对象。 | 已注释 | — |
 | [0x74ee8](0x74ee8.c) | `google::protobuf::DescriptorProto::descriptor` | 功能未能确认；可见对 GoogleOnceInitImpl、FunctionClosure0 的调用。 | 待确认 | — |
@@ -1827,7 +1827,7 @@
 | [0x750c0](0x750c0.c) | `google::protobuf::FieldDescriptorProto::SharedCtor` | 功能未能确认；可见将 0 写入 this 偏移 0x28 处的操作。 | 待确认 | — |
 | [0x750f0](0x750f0.c) | `google::protobuf::FieldDescriptorProto::FieldDescriptorProto` | 构造 FieldDescriptorProto 对象。 | 已注释 | — |
 | [0x75130](0x75130.c) | `google::protobuf::FieldDescriptorProto::New` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x75150](0x75150.c) | `google::protobuf::FieldDescriptorProto::SharedDtor` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007519c） |
+| [0x75150](0x75150.c) | `google::protobuf::FieldDescriptorProto::SharedDtor` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007519c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x75210](0x75210.c) | `google::protobuf::FieldDescriptorProto::~FieldDescriptorProto` | 析构 FieldDescriptorProto 对象。 | 已注释 | — |
 | [0x75240](0x75240.c) | `google::protobuf::FieldDescriptorProto::~FieldDescriptorProto` | 析构 FieldDescriptorProto 对象。 | 已注释 | — |
 | [0x75254](0x75254.c) | `google::protobuf::FieldDescriptorProto::descriptor` | 功能未能确认；可见对 GoogleOnceInitImpl、FunctionClosure0 的调用。 | 待确认 | — |
@@ -1835,7 +1835,7 @@
 | [0x75328](0x75328.c) | `google::protobuf::EnumDescriptorProto::SharedCtor` | 功能未能确认；可见将 0 写入 this 偏移 0x20 处的操作。 | 待确认 | — |
 | [0x75344](0x75344.c) | `google::protobuf::EnumDescriptorProto::EnumDescriptorProto` | 构造 EnumDescriptorProto 对象。 | 已注释 | — |
 | [0x75398](0x75398.c) | `google::protobuf::EnumDescriptorProto::New` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x753b8](0x753b8.c) | `google::protobuf::EnumDescriptorProto::SharedDtor` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000753e4） |
+| [0x753b8](0x753b8.c) | `google::protobuf::EnumDescriptorProto::SharedDtor` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000753e4） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x7540c](0x7540c.c) | `google::protobuf::EnumDescriptorProto::~EnumDescriptorProto` | 析构 EnumDescriptorProto 对象。 | 已注释 | — |
 | [0x75448](0x75448.c) | `google::protobuf::EnumDescriptorProto::~EnumDescriptorProto` | 析构 EnumDescriptorProto 对象。 | 已注释 | — |
 | [0x7545c](0x7545c.c) | `google::protobuf::EnumDescriptorProto::descriptor` | 功能未能确认；可见对 GoogleOnceInitImpl、FunctionClosure0 的调用。 | 待确认 | — |
@@ -1843,7 +1843,7 @@
 | [0x7550c](0x7550c.c) | `google::protobuf::EnumValueDescriptorProto::SharedCtor` | 功能未能确认；可见将 0 写入 this 偏移 0x14 处的操作。 | 待确认 | — |
 | [0x7552c](0x7552c.c) | `google::protobuf::EnumValueDescriptorProto::EnumValueDescriptorProto` | 构造 EnumValueDescriptorProto 对象。 | 已注释 | — |
 | [0x7556c](0x7556c.c) | `google::protobuf::EnumValueDescriptorProto::New` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x7558c](0x7558c.c) | `google::protobuf::EnumValueDescriptorProto::SharedDtor` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000755b8） |
+| [0x7558c](0x7558c.c) | `google::protobuf::EnumValueDescriptorProto::SharedDtor` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000755b8） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x755e0](0x755e0.c) | `google::protobuf::EnumValueDescriptorProto::~EnumValueDescriptorProto` | 析构 EnumValueDescriptorProto 对象。 | 已注释 | — |
 | [0x75610](0x75610.c) | `google::protobuf::EnumValueDescriptorProto::~EnumValueDescriptorProto` | 析构 EnumValueDescriptorProto 对象。 | 已注释 | — |
 | [0x75624](0x75624.c) | `google::protobuf::EnumValueDescriptorProto::descriptor` | 功能未能确认；可见对 GoogleOnceInitImpl、FunctionClosure0 的调用。 | 待确认 | — |
@@ -1851,7 +1851,7 @@
 | [0x756d0](0x756d0.c) | `google::protobuf::ServiceDescriptorProto::SharedCtor` | 功能未能确认；可见将 0 写入 this 偏移 0x20 处的操作。 | 待确认 | — |
 | [0x756ec](0x756ec.c) | `google::protobuf::ServiceDescriptorProto::ServiceDescriptorProto` | 构造 ServiceDescriptorProto 对象。 | 已注释 | — |
 | [0x75740](0x75740.c) | `google::protobuf::ServiceDescriptorProto::New` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x75760](0x75760.c) | `google::protobuf::ServiceDescriptorProto::SharedDtor` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007578c） |
+| [0x75760](0x75760.c) | `google::protobuf::ServiceDescriptorProto::SharedDtor` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007578c） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x757b4](0x757b4.c) | `google::protobuf::ServiceDescriptorProto::~ServiceDescriptorProto` | 析构 ServiceDescriptorProto 对象。 | 已注释 | — |
 | [0x757f0](0x757f0.c) | `google::protobuf::ServiceDescriptorProto::~ServiceDescriptorProto` | 析构 ServiceDescriptorProto 对象。 | 已注释 | — |
 | [0x75804](0x75804.c) | `google::protobuf::ServiceDescriptorProto::descriptor` | 功能未能确认；可见对 GoogleOnceInitImpl、FunctionClosure0 的调用。 | 待确认 | — |
@@ -1859,7 +1859,7 @@
 | [0x758b4](0x758b4.c) | `google::protobuf::MethodDescriptorProto::SharedCtor` | 功能未能确认；可见将 0 写入 this 偏移 0x18 处的操作。 | 待确认 | — |
 | [0x758d4](0x758d4.c) | `google::protobuf::MethodDescriptorProto::MethodDescriptorProto` | 构造 MethodDescriptorProto 对象。 | 已注释 | — |
 | [0x75914](0x75914.c) | `google::protobuf::MethodDescriptorProto::New` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x75934](0x75934.c) | `google::protobuf::MethodDescriptorProto::SharedDtor` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00075976） |
+| [0x75934](0x75934.c) | `google::protobuf::MethodDescriptorProto::SharedDtor` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00075976） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x759d0](0x759d0.c) | `google::protobuf::MethodDescriptorProto::~MethodDescriptorProto` | 析构 MethodDescriptorProto 对象。 | 已注释 | — |
 | [0x75a00](0x75a00.c) | `google::protobuf::MethodDescriptorProto::~MethodDescriptorProto` | 析构 MethodDescriptorProto 对象。 | 已注释 | — |
 | [0x75a14](0x75a14.c) | `google::protobuf::MethodDescriptorProto::descriptor` | 功能未能确认；可见对 GoogleOnceInitImpl、FunctionClosure0 的调用。 | 待确认 | — |
@@ -2208,11 +2208,11 @@
 | [0x81f10](0x81f10.c) | `std::_Hashtable<google::protobuf::Descriptor_const*,std::pair<google::protobuf::Descriptor_const*const,google::protobuf::DynamicMessage::TypeInfo_const*>,std::allocator<std::pair<google::protobuf::Descriptor_const*const,google::protobuf::DynamicMessage::TypeInfo_const*>>,std::__detail::_Select1st,std::equal_to<google::protobuf::Descriptor_const*>,google::protobuf::hash<google::protobuf::Descriptor_const*>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,false,true>>::_M_rehash` | 功能未能确认；可见对 std::\_\_throw\_bad\_alloc、\_\_aeabi\_uidivmod 的调用。 | 待确认 | — |
 | [0x81fd4](0x81fd4.c) | `std::__detail::_Map_base<google::protobuf::Descriptor_const*,std::pair<google::protobuf::Descriptor_const*const,google::protobuf::DynamicMessage::TypeInfo_const*>,std::allocator<std::pair<google::protobuf::Descriptor_const*const,google::protobuf::DynamicMessage::TypeInfo_const*>>,std::__detail::_Select1st,std::equal_to<google::protobuf::Descriptor_const*>,google::protobuf::hash<google::protobuf::Descriptor_const*>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,false,true>,true>::operator[]` | \_Map\_base：按下标访问元素。 | 已注释 | — |
 | [0x820d8](0x820d8.c) | `google::protobuf::internal::DescriptorPoolExtensionFinder::Find` | 功能未能确认；可见对 DescriptorPool::FindExtensionByNumber、SUB41 的调用。 | 待确认 | — |
-| [0x821b0](0x821b0.c) | `google::protobuf::internal::ExtensionSet::GetMessage` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008220e） |
+| [0x821b0](0x821b0.c) | `google::protobuf::internal::ExtensionSet::GetMessage` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008220e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x82218](0x82218.c) | `google::protobuf::internal::ExtensionSet::MutableMessage` | 功能未能确认；可见对 MaybeNewExtension、SUB41 的调用。 | 待确认 | — |
 | [0x82294](0x82294.c) | `google::protobuf::internal::ExtensionSet::AddMessage` | 功能未能确认；可见对 MaybeNewExtension、SUB41 的调用。 | 待确认 | — |
 | [0x823b8](0x823b8.c) | `google::protobuf::internal::ExtensionSet::ParseField` | 功能未能确认；可见对 ParseField、ExtensionFinder 的调用。 | 待确认 | — |
-| [0x8246c](0x8246c.c) | `google::protobuf::internal::ExtensionSet::Extension::SpaceUsedExcludingSelf` | 功能未能确认；可见对 StringSpaceUsedExcludingSelf 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000824ee、0x000824b8） |
+| [0x8246c](0x8246c.c) | `google::protobuf::internal::ExtensionSet::Extension::SpaceUsedExcludingSelf` | 功能未能确认；可见对 StringSpaceUsedExcludingSelf 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000824ee、0x000824b8） .text Thumb，入口 ldrb r3, \[r0, #9\]。核对间接跳转目标及返回寄存器 |
 | [0x82568](0x82568.c) | `google::protobuf::internal::ExtensionSet::SpaceUsedExcludingSelf` | 功能未能确认；可见对 std::\_Rb\_tree\_increment、Extension::SpaceUsedExcludingSelf 的调用。 | 待确认 | — |
 | [0x82594](0x82594.c) | `google::protobuf::internal::ExtensionSet::Extension::SerializeFieldWithCachedSizesToArray` | 功能未能确认；可见对 io::CodedOutputStream::WriteVarint32FallbackToArray、io::CodedOutputStream::WriteVarint64ToArray 的调用。 | 待确认 | — |
 | [0x83630](0x83630.c) | `google::protobuf::internal::ExtensionSet::SerializeWithCachedSizesToArray` | 功能未能确认；可见对 std::\_Rb\_tree\_increment、Extension::SerializeFieldWithCachedSizesToArray 的调用。 | 待确认 | — |
@@ -2293,12 +2293,12 @@
 | [0x86a9c](0x86a9c.c) | `google::protobuf::internal::GeneratedMessageReflection::GetRepeatedEnum` | 功能未能确认；可见对 ExtensionSet::GetRepeatedEnum、EnumDescriptor::FindValueByNumber 的调用。 | 待确认 | — |
 | [0x86bec](0x86bec.c) | `google::protobuf::internal::GeneratedMessageReflection::AddMessage` | 功能未能确认；可见对 RepeatedPtrFieldBase::Reserve、ExtensionSet::MaybeNewExtension 的调用。 | 待确认 | — |
 | [0x86d6c](0x86d6c.c) | `google::protobuf::internal::GeneratedMessageReflection::ReleaseMessage` | 功能未能确认；可见对 erase 的调用。 | 待确认 | — |
-| [0x86e64](0x86e64.c) | `google::protobuf::internal::GeneratedMessageReflection::GetMessage` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008220e） |
+| [0x86e64](0x86e64.c) | `google::protobuf::internal::GeneratedMessageReflection::GetMessage` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008220e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x86f30](0x86f30.c) | `google::protobuf::internal::GeneratedMessageReflection::SwapElements` | 功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
-| [0x870d8](0x870d8.c) | `google::protobuf::internal::GeneratedMessageReflection::RemoveLast` | 功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000871cc） |
+| [0x870d8](0x870d8.c) | `google::protobuf::internal::GeneratedMessageReflection::RemoveLast` | 功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000871cc） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x871e8](0x871e8.c) | `google::protobuf::internal::GeneratedMessageReflection::MutableMessage` | 功能未能确认；可见对 ExtensionSet::MaybeNewExtension 的调用。 | 待确认 | — |
 | [0x872f0](0x872f0.c) | `google::protobuf::internal::GeneratedMessageReflection::Swap` | 功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
-| [0x87824](0x87824.c) | `google::protobuf::internal::GeneratedMessageReflection::ClearField` | 功能未能确认；可见对 ExtensionSet::ClearExtension、std::\_\_cxx11::string::\_M\_assign 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000879e2） |
+| [0x87824](0x87824.c) | `google::protobuf::internal::GeneratedMessageReflection::ClearField` | 功能未能确认；可见对 ExtensionSet::ClearExtension、std::\_\_cxx11::string::\_M\_assign 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000879e2） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x87a3c](0x87a3c.c) | `google::protobuf::internal::GeneratedMessageReflection::FieldSize` | 功能未能确认；可见对 ExtensionSet::ExtensionSize、LogMessage::LogMessage 的调用。 | 待确认 | — |
 | [0x87b44](0x87b44.c) | `google::protobuf::internal::StringSpaceUsedExcludingSelf` | 功能未能确认。 | 待确认 | — |
 | [0x87b64](0x87b64.c) | `google::protobuf::internal::GeneratedMessageReflection::SpaceUsed` | 功能未能确认；可见对 UnknownFieldSet::SpaceUsedExcludingSelf、ExtensionSet::SpaceUsedExcludingSelf 的调用。 | 待确认 | — |
@@ -2311,7 +2311,7 @@
 | [0x882a0](0x882a0.c) | `google::protobuf::internal::GeneratedMessageReflection::GetString[abi:cxx11]` | 功能未能确认；可见对 ExtensionSet::GetString 的调用。 | 待确认 | — |
 | [0x88384](0x88384.c) | `google::protobuf::internal::GeneratedMessageReflection::SetString` | 功能未能确认；可见对 ExtensionSet::MutableString\_abi\_cxx11\_、std::\_\_cxx11::string::\_M\_assign 的调用。 | 待确认 | — |
 | [0x884ac](0x884ac.c) | `google::protobuf::internal::GeneratedMessageReflection::GetRepeatedString[abi:cxx11]` | 功能未能确认；可见对 ExtensionSet::GetRepeatedString\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0x88594](0x88594.c) | `google::protobuf::Message::CheckTypeAndMergeFrom` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00088598） |
+| [0x88594](0x88594.c) | `google::protobuf::Message::CheckTypeAndMergeFrom` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00088598） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x8859c](0x8859c.c) | `google::protobuf::Message::SetCachedSize` | 功能未能确认；可见对 internal::LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
 | [0x88604](0x88604.c) | `google::protobuf::Message::MergeFrom` | 功能未能确认；可见对 internal::LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
 | [0x886b8](0x886b8.c) | `google::protobuf::Message::CopyFrom` | 功能未能确认；可见对 internal::LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
@@ -2323,7 +2323,7 @@
 | [0x887a0](0x887a0.c) | `google::protobuf::Message::ByteSize` | 功能未能确认；可见对 internal::WireFormat::ByteSize 的调用。 | 待确认 | — |
 | [0x887b8](0x887b8.c) | `FUN_000887b8` | 功能未能确认；可见对 std::\_\_throw\_bad\_alloc、std::\_\_throw\_logic\_error 的调用。 | 待确认 | — |
 | [0x887dc](0x887dc.c) | `google::protobuf::Message::GetTypeName[abi:cxx11]` | 功能未能确认；可见对 std::\_\_throw\_logic\_error、std::\_\_cxx11::string::\_M\_create 的调用。 | 待确认 | — |
-| [0x88854](0x88854.c) | `google::protobuf::Message::SpaceUsed` | 功能未能确认；通过 \*local\_c + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00088880） |
+| [0x88854](0x88854.c) | `google::protobuf::Message::SpaceUsed` | 功能未能确认；通过 \*local\_c + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00088880） .text Thumb，入口 ldr r3, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
 | [0x88890](0x88890.c) | `google::protobuf::Message::~Message` | 析构 Message 对象。 | 已注释 | — |
 | [0x888b0](0x888b0.c) | `google::protobuf::Message::~Message` | 析构 Message 对象。 | 已注释 | — |
 | [0x888c4](0x888c4.c) | `google::protobuf::Message::FindInitializationErrors` | 功能未能确认；可见对 internal::ReflectionOps::FindInitializationErrors 的调用。 | 待确认 | — |
@@ -2577,7 +2577,7 @@
 | [0x97858](0x97858.c) | `google::protobuf::io::ConcatenatingInputStream::ByteCount` | 功能未能确认；可见返回表达式 lVar2 + lVar1。 | 待确认 | — |
 | [0x97878](0x97878.c) | `google::protobuf::io::LimitingInputStream::Next` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x978b8](0x978b8.c) | `google::protobuf::io::LimitingInputStream::BackUp` | 功能未能确认；可见检测 32 位加法进位的操作。 | 待确认 | — |
-| [0x978f4](0x978f4.c) | `google::protobuf::io::LimitingInputStream::ByteCount` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0009790e） |
+| [0x978f4](0x978f4.c) | `google::protobuf::io::LimitingInputStream::ByteCount` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0009790e） .text Thumb，入口 ldrd r2, r3, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x9791c](0x9791c.c) | `google::protobuf::io::FileInputStream::CopyingFileInputStream::CopyingFileInputStream` | 构造 CopyingFileInputStream 对象。 | 已注释 | — |
 | [0x97940](0x97940.c) | `google::protobuf::io::FileInputStream::CopyingFileInputStream::Close` | 功能未能确认；可见对 internal::LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
 | [0x979a4](0x979a4.c) | `google::protobuf::io::FileInputStream::Close` | 将调用转交给 CopyingFileInputStream::Close。 | 已注释 | — |

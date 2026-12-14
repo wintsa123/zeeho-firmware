@@ -6,7 +6,7 @@
 
 正文 459 · 未确认 237 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0x1610c → 0x16178 → 0x1640c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x16178 → 0x1640c → 0x16480 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -164,7 +164,7 @@
 | [0x16020](0x16020.c) | `__soLoad` | 功能未能确认；可见对 is\_log\_enable、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x16084](0x16084.c) | `FUN_00016084` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x160a8](0x160a8.c) | `FUN_000160a8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1610c](0x1610c.c) | `_FINI_0` | ELF 退出清理，0x3e468 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x15fe4 调用 \_\_cxa\_finalize，再调用 0x160a8 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x1610c](0x1610c.c) | `_FINI_0` | ELF 退出清理，0x3e468 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x15fe4 调用 \_\_cxa\_finalize，再调用 0x160a8 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1614c](0x1614c.c) | `_INIT_0` | 功能未能确认；可见对 \_Jv\_RegisterClasses 的调用。 | 待确认 | — |
 | [0x16178](0x16178.c) | `is_log_enable` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x161a8](0x161a8.c) | `print_uuid` | 功能未能确认；可见对 memcpy、builtin\_strncpy 的调用。 | 待确认 | — |
@@ -323,7 +323,7 @@
 | [0x1b7d4](0x1b7d4.c) | `start_initing` | 启动 initing。 | 已注释 | — |
 | [0x1b8b4](0x1b8b4.c) | `str_hex` | 功能未能确认。 | 待确认 | — |
 | [0x1b968](0x1b968.c) | `printf_filter` | 功能未能确认；可见对 start\_with、strstr 的调用。 | 待确认 | — |
-| [0x1ba0c](0x1ba0c.c) | `send_discover_callback` | 发送 discover\_callback。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001ba3c） |
+| [0x1ba0c](0x1ba0c.c) | `send_discover_callback` | 发送 discover\_callback。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001ba3c） .text Thumb，入口 ldr r1, \[pc, #0x6c\]。核对间接跳转目标及返回寄存器 |
 | [0x1ba90](0x1ba90.c) | `bt_serial_open` | 功能未能确认；可见对 is\_log\_enable、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x1bc4c](0x1bc4c.c) | `command_start` | 功能未能确认；可见对 bt\_serial\_open、pthread\_create 的调用。 | 待确认 | — |
 | [0x1bd1c](0x1bd1c.c) | `command_stop` | 功能未能确认；可见对 is\_log\_enable、\_\_android\_log\_print 的调用。 | 待确认 | — |
@@ -473,5 +473,5 @@
 | [0x292e8](0x292e8.c) | `ble_add_service` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x29314](0x29314.c) | `gatt_command_callback_register` | 功能未能确认；可见对 strtok、strtol 的调用。 | 待确认 | — |
 | [0x293b4](0x293b4.c) | `gatt_command_callback_cmd` | 功能未能确认；可见对 strchr、memcpy 的调用。 | 待确认 | — |
-| [0x29478](0x29478.c) | `FUN_00029478` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000294a8） |
+| [0x29478](0x29478.c) | `FUN_00029478` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000294a8） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
 | [0x296fc](0x296fc.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

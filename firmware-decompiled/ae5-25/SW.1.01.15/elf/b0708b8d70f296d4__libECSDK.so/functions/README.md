@@ -6,7 +6,7 @@
 
 正文 13,188 · 未确认 5,704 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 281 · 已解释 0 · 剩余疑点 281
 
-建议从 0xebcf8 → 0xebd3c → 0xebd40 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0xebd3c → 0xebd40 → 0xebd54 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -3891,7 +3891,7 @@
 | [0xebc74](0xebc74.c) | `FUN_000ebc74` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0xebc98](0xebc98.c) | `FUN_000ebc98` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xebcc4](0xebcc4.c) | `FUN_000ebcc4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xebcf8](0xebcf8.c) | `_FINI_0` | ELF 退出清理，0x363430 标记非零时直接返回，否则先检查终结函数指针，非空时经 0xe9c38 调用 \_\_cxa\_finalize，再调用 0xebc98 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0xebcf8](0xebcf8.c) | `_FINI_0` | ELF 退出清理，0x363430 标记非零时直接返回，否则先检查终结函数指针，非空时经 0xe9c38 调用 \_\_cxa\_finalize，再调用 0xebc98 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0xebd38](0xebd38.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xebd3c](0xebd3c.c) | `CarbitECSDK::IECCallback::~IECCallback` | 析构 IECCallback 对象。 | 已注释 | — |
 | [0xebd40](0xebd40.c) | `CarbitECSDK::IECCallback::~IECCallback` | 析构 IECCallback 对象。 | 已注释 | — |
@@ -3947,9 +3947,9 @@
 | [0xebec0](0xebec0.c) | `CarbitECSDK::IECCallback::onECSmallScreenWindowAction` | 当前实现仅执行 Thumb BX LR，直接返回，未见业务操作。伪代码返回值的类型与含义待核。 | 已注释 | — |
 | [0xebec4](0xebec4.c) | `CarbitECSDK::IECCallback::onECQueryAiPetInfo` | 当前实现仅执行 Thumb BX LR，直接返回，未见业务操作。伪代码返回值的类型与含义待核。 | 已注释 | — |
 | [0xebec8](0xebec8.c) | `CarbitECSDK::IECCallback::onECAiPetAction` | 当前实现仅执行 Thumb BX LR，直接返回，未见业务操作。伪代码返回值的类型与含义待核。 | 已注释 | — |
-| [0xebecc](0xebecc.c) | `std::call_once<void(&)()>(std::once_flag&,void(&)())::{lambda()#2}::_FUN` | 功能未能确认；可见对 lambda、\_FUN 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000ebede） |
+| [0xebecc](0xebecc.c) | `std::call_once<void(&)()>(std::once_flag&,void(&)())::{lambda()#2}::_FUN` | 功能未能确认；可见对 lambda、\_FUN 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000ebede） .text Thumb，入口 ldr r0, \[pc, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0xebee4](0xebee4.c) | `CarbitECSDK::Singleton<CarbitECSDK::ECSDKImp>::createInstance` | Singleton：创建 Instance。 | 已注释 | — |
-| [0xebf10](0xebf10.c) | `std::call_once<void(&)()>(std::once_flag&,void(&)())::{lambda()#2}::operator()` | 功能未能确认；可见对 lambda、\_\_tls\_get\_addr 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000ebf22） |
+| [0xebf10](0xebf10.c) | `std::call_once<void(&)()>(std::once_flag&,void(&)())::{lambda()#2}::operator()` | 功能未能确认；可见对 lambda、\_\_tls\_get\_addr 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000ebf22） .text Thumb，入口 ldr r0, \[pc, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0xebf28](0xebf28.c) | `CarbitECSDK::ECSDKImp::getVersion` | ECSDKImp：读取 Version。 | 已注释 | — |
 | [0xebf34](0xebf34.c) | `CarbitECSDK::ECSDKImp::getVersionCode` | ECSDKImp：读取 VersionCode。 | 已注释 | — |
 | [0xebf38](0xebf38.c) | `FUN_000ebf38` | 功能未能确认；可见对 \_State 的调用。 | 待确认 | — |
@@ -4110,7 +4110,7 @@
 | [0xf6948](0xf6948.c) | `std::_Sp_counted_ptr_inplace<CarbitECSDK::ABuffer,std::allocator<CarbitECSDK::ABuffer>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | — |
 | [0xf6950](0xf6950.c) | `CarbitECSDK::ECContext::ECConfig::~ECConfig` | 析构 ECConfig 对象。 | 已注释 | — |
 | [0xf6a28](0xf6a28.c) | `__gnu_cxx::__to_xstring<std::__cxx11::string,char>` | 功能未能确认；函数体调用了 FUN\_000ec05c。 | 待确认 | — |
-| [0xf6a78](0xf6a78.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | \_Sp\_counted\_base：释放一次共享引用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000f6aec） |
+| [0xf6a78](0xf6a78.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | \_Sp\_counted\_base：释放一次共享引用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000f6aec） .text Thumb，入口 ldr r3, \[pc, #0x74\]。核对间接跳转目标及返回寄存器 |
 | [0xf6af8](0xf6af8.c) | `std::call_once<void(&)()>` | 功能未能确认；可见对 \_\_tls\_get\_addr、lambda 的调用。 | 待确认 | — |
 | [0xf6b5c](0xf6b5c.c) | `std::vector<int,std::allocator<int>>::_M_realloc_insert<int_const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0xf6bf8](0xf6bf8.c) | `CarbitECSDK::Mirror::getTransportType` | Mirror：读取 TransportType。 | 已注释 | — |
@@ -4122,7 +4122,7 @@
 | [0xf6d58](0xf6d58.c) | `CarbitECSDK::Mirror::sendTouchEvent` | Mirror：发送 TouchEvent。 | 已注释 | — |
 | [0xf6dc0](0xf6dc0.c) | `FUN_000f6dc0` | 功能未能确认；可见对 std::\_\_throw\_logic\_error、std::\_\_cxx11::string::\_M\_create 的调用。 | 待确认 | — |
 | [0xf6e8c](0xf6e8c.c) | `CarbitECSDK::Mirror::Mirror` | 构造 Mirror 对象。 | 已注释 | — |
-| [0xf6f18](0xf6f18.c) | `CarbitECSDK::Mirror::closeMirror` | Mirror：关闭 Mirror。 | 已注释 | unresolved 跳转目标未完全恢复（0x000f6f4c） |
+| [0xf6f18](0xf6f18.c) | `CarbitECSDK::Mirror::closeMirror` | Mirror：关闭 Mirror。 | 已注释 | unresolved 跳转目标未完全恢复（0x000f6f4c） .text Thumb，入口 cbz r0, #0xf6f4e。核对间接跳转目标及返回寄存器 |
 | [0xf6f58](0xf6f58.c) | `CarbitECSDK::Mirror::stop` | 功能未能确认；可见对 ecLog、ECContext::setMirrorLoop 的调用。 | 待确认 | — |
 | [0xf7004](0xf7004.c) | `CarbitECSDK::Mirror::release` | 功能未能确认；可见对 ecLog、stop 的调用。 | 待确认 | — |
 | [0xf7038](0xf7038.c) | `CarbitECSDK::Mirror::~Mirror` | 析构 Mirror 对象。 | 已注释 | — |
@@ -4172,7 +4172,7 @@
 | [0xfaa1c](0xfaa1c.c) | `CarbitECSDK::CtrlService::~CtrlService` | 析构 CtrlService 对象。 | 已注释 | — |
 | [0xfaa30](0xfaa30.c) | `CarbitECSDK::CtrlService::start` | 功能未能确认；可见对 CtrlSocket::CtrlSocket、Socket::open 的调用。 | 待确认 | — |
 | [0xfab10](0xfab10.c) | `CarbitECSDK::CtrlService::getName` | CtrlService：读取 名称。 | 已注释 | — |
-| [0xfab1c](0xfab1c.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::CtrlService*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x000fab20） |
+| [0xfab1c](0xfab1c.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::CtrlService*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x000fab20） .text Thumb，入口 ldrd r0, r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0xfab24](0xfab24.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::CtrlService*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0xfab44](0xfab44.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::CtrlService*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0xfab6c](0xfab6c.c) | `Json::Reader::~Reader` | 析构 Reader 对象。 | 已注释 | — |
@@ -4212,8 +4212,8 @@
 | [0xfbe0c](0xfbe0c.c) | `CarbitECSDK::DataService::~DataService` | 析构 DataService 对象。 | 已注释 | — |
 | [0xfbe20](0xfbe20.c) | `CarbitECSDK::DataService::start` | 功能未能确认；可见对 ecLog、DataSocket::DataSocket 的调用。 | 待确认 | — |
 | [0xfbfc8](0xfbfc8.c) | `CarbitECSDK::DataService::getName` | DataService：读取 名称。 | 已注释 | — |
-| [0xfbfd4](0xfbfd4.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(CarbitECSDK::DataService::*)(),CarbitECSDK::DataService*>>>::_M_run` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000fbff0） |
-| [0xfbff4](0xfbff4.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::DataService*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x000fbff8） |
+| [0xfbfd4](0xfbfd4.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(CarbitECSDK::DataService::*)(),CarbitECSDK::DataService*>>>::_M_run` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000fbff0） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xfbff4](0xfbff4.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::DataService*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x000fbff8） .text Thumb，入口 ldrd r0, r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0xfbffc](0xfbffc.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::DataService*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0xfc01c](0xfc01c.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::DataService*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0xfc044](0xfc044.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(CarbitECSDK::DataService::*)(),CarbitECSDK::DataService*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
@@ -4425,7 +4425,7 @@
 | [0x109780](0x109780.c) | `CarbitECSDK::C2PService::~C2PService` | 析构 C2PService 对象。 | 已注释 | — |
 | [0x1097c4](0x1097c4.c) | `CarbitECSDK::C2PService::~C2PService` | 析构 C2PService 对象。 | 已注释 | — |
 | [0x1097d8](0x1097d8.c) | `CarbitECSDK::C2PService::start` | 功能未能确认；可见对 ecLog、C2PSocket::C2PSocket 的调用。 | 待确认 | — |
-| [0x109a14](0x109a14.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::C2PService*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x00109a18） |
+| [0x109a14](0x109a14.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::C2PService*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x00109a18） .text Thumb，入口 ldrd r0, r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x109a1c](0x109a1c.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::C2PService*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0x109a3c](0x109a3c.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::C2PService*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0x109a64](0x109a64.c) | `std::_Hashtable<int,std::pair<int_const,int>,std::allocator<std::pair<int_const,int>>,std::__detail::_Select1st,std::equal_to<int>,std::hash<int>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,false,true>>::clear` | \_Hashtable：清除内容。 | 已注释 | — |
@@ -4552,7 +4552,7 @@
 | [0x116918](0x116918.c) | `std::_Sp_counted_ptr<CarbitECSDK::AudioUnit*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr` | 析构 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x11691c](0x11691c.c) | `std::_Sp_counted_ptr_inplace<CarbitECSDK::AudioUnit,std::allocator<CarbitECSDK::AudioUnit>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace` | 析构 \_Sp\_counted\_ptr\_inplace 对象。 | 已注释 | — |
 | [0x116920](0x116920.c) | `std::_Sp_counted_ptr<CarbitECSDK::AudioUnit*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr：查询对象的删除器。 | 已注释 | — |
-| [0x116924](0x116924.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::P2CService*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x00116928） |
+| [0x116924](0x116924.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::P2CService*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x00116928） .text Thumb，入口 ldrd r0, r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x11692c](0x11692c.c) | `std::_Sp_counted_ptr<CarbitECSDK::AudioUnit*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr` | 析构 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x116938](0x116938.c) | `std::_Sp_counted_ptr<CarbitECSDK::AudioUnit*,(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_ptr：销毁受管理的对象或存储。 | 已注释 | — |
 | [0x11693c](0x11693c.c) | `std::_Sp_counted_ptr_inplace<CarbitECSDK::AudioUnit,std::allocator<CarbitECSDK::AudioUnit>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace` | 析构 \_Sp\_counted\_ptr\_inplace 对象。 | 已注释 | — |
@@ -4781,7 +4781,7 @@
 | [0x121dd0](0x121dd0.c) | `CarbitECSDK::ECCustomProtocol::ICustomDataReceiver::onReceive` | 当前实现仅执行 Thumb BX LR，直接返回，未见业务操作。伪代码返回值的类型与含义待核。 | 已注释 | — |
 | [0x121dd4](0x121dd4.c) | `std::_Sp_counted_ptr_inplace<CarbitECSDK::ECCustomManager::CustomDataResponseItem,std::allocator<CarbitECSDK::ECCustomManager::CustomDataResponseItem>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace` | 析构 \_Sp\_counted\_ptr\_inplace 对象。 | 已注释 | — |
 | [0x121dd8](0x121dd8.c) | `std::_Sp_counted_ptr_inplace<CarbitECSDK::ECCustomManager::CustomDataResponseItem,std::allocator<CarbitECSDK::ECCustomManager::CustomDataResponseItem>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x121ddc](0x121ddc.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::ECCustomManager*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x00121de0） |
+| [0x121ddc](0x121ddc.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::ECCustomManager*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x00121de0） .text Thumb，入口 ldrd r0, r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x121de4](0x121de4.c) | `std::_Sp_counted_ptr_inplace<CarbitECSDK::ECCustomManager::CustomDataResponseItem,std::allocator<CarbitECSDK::ECCustomManager::CustomDataResponseItem>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace` | 析构 \_Sp\_counted\_ptr\_inplace 对象。 | 已注释 | — |
 | [0x121df0](0x121df0.c) | `std::_Sp_counted_ptr_inplace<CarbitECSDK::ECCustomManager::CustomDataResponseItem,std::allocator<CarbitECSDK::ECCustomManager::CustomDataResponseItem>,(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_ptr\_inplace：销毁受管理的对象或存储。 | 已注释 | — |
 | [0x121df4](0x121df4.c) | `std::_Sp_counted_ptr_inplace<CarbitECSDK::ECCustomManager::CustomDataResponseItem,std::allocator<CarbitECSDK::ECCustomManager::CustomDataResponseItem>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr\_inplace：查询对象的删除器。 | 已注释 | — |
@@ -4808,7 +4808,7 @@
 | [0x12a7d0](0x12a7d0.c) | `CarbitECSDK::EventManager::~EventManager` | 析构 EventManager 对象。 | 已注释 | — |
 | [0x12aab0](0x12aab0.c) | `CarbitECSDK::EventManager::removeListener` | EventManager：移除 Listener。 | 已注释 | — |
 | [0x12abf4](0x12abf4.c) | `CarbitECSDK::EventManager::addListener` | EventManager：添加 Listener。 | 已注释 | — |
-| [0x12ad24](0x12ad24.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::EventManager*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x0012ad28） |
+| [0x12ad24](0x12ad24.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::EventManager*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x0012ad28） .text Thumb，入口 ldrd r0, r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x12ad2c](0x12ad2c.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::EventManager*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0x12ad4c](0x12ad4c.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::EventManager*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0x12ad74](0x12ad74.c) | `std::_Hashtable<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::function<bool(std::shared_ptr<CarbitECSDK::AEvent>const&)>>,std::allocator<std::pair<std::__cxx11::string_const,std::function<bool(std::shared_ptr<CarbitECSDK::AEvent>const&)>>>,std::__detail::_Select1st,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,false,true>>::clear` | \_Hashtable：清除内容。 | 已注释 | — |
@@ -4861,7 +4861,7 @@
 | [0x12fcf4](0x12fcf4.c) | `CarbitECSDK::LicenseManager::postLicenseEvent` | 功能未能确认；可见对 ecLog、std::\_\_throw\_system\_error 的调用。 | 待确认 | — |
 | [0x12fdc8](0x12fdc8.c) | `CarbitECSDK::LicenseManager::licenseLoop` | 功能未能确认；可见对 DataMemoryBarrier、ecLog 的调用。 | 待确认 | — |
 | [0x130bd8](0x130bd8.c) | `CarbitECSDK::LicenseManager::startLicenseCheck` | LicenseManager：启动 LicenseCheck。 | 已注释 | — |
-| [0x130ed4](0x130ed4.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::LicenseManager*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x00130ed8） |
+| [0x130ed4](0x130ed4.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::LicenseManager*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x00130ed8） .text Thumb，入口 ldrd r0, r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x130edc](0x130edc.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::LicenseManager*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0x130efc](0x130efc.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::LicenseManager*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0x130f24](0x130f24.c) | `std::_Hashtable<int,std::pair<int_const,unsigned_int>,std::allocator<std::pair<int_const,unsigned_int>>,std::__detail::_Select1st,std::equal_to<int>,std::hash<int>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,false,true>>::~_Hashtable` | 析构 \_Hashtable 对象。 | 已注释 | — |
@@ -4908,7 +4908,7 @@
 | [0x132728](0x132728.c) | `CarbitECSDK::NetworkLicense::checkSNThread` | NetworkLicense：检查 SNThread。 | 已注释 | — |
 | [0x132b84](0x132b84.c) | `CarbitECSDK::NetworkLicense::checkUuidThread` | NetworkLicense：检查 UuidThread。 | 已注释 | — |
 | [0x1330a4](0x1330a4.c) | `CarbitECSDK::NetworkLicense::downloadThread` | 功能未能确认；可见对 ecLog、Json::Value::Value 的调用。 | 待确认 | — |
-| [0x133570](0x133570.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::NetworkLicense::LicenseParam*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x00133574） |
+| [0x133570](0x133570.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::NetworkLicense::LicenseParam*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x00133574） .text Thumb，入口 ldrd r0, r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x133578](0x133578.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::NetworkLicense::LicenseParam*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0x133598](0x133598.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::NetworkLicense::LicenseParam*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0x1335c0](0x1335c0.c) | `CarbitECSDK::NetworkOTA::writeData` | NetworkOTA：写入 数据。 | 已注释 | — |
@@ -5028,7 +5028,7 @@
 | [0x140190](0x140190.c) | `std::_Sp_counted_ptr<CarbitECSDK::OTAManager::OTACheckItem*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr` | 析构 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x140194](0x140194.c) | `std::_Sp_counted_ptr<CarbitECSDK::OTAManager::OTAResult*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr：查询对象的删除器。 | 已注释 | — |
 | [0x140198](0x140198.c) | `std::_Sp_counted_ptr<CarbitECSDK::OTAManager::OTACheckItem*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr：查询对象的删除器。 | 已注释 | — |
-| [0x14019c](0x14019c.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::OTAManager*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x001401a0） |
+| [0x14019c](0x14019c.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::OTAManager*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x001401a0） .text Thumb，入口 ldrd r0, r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x1401a4](0x1401a4.c) | `std::_Sp_counted_ptr<CarbitECSDK::OTAManager::OTAResult*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr` | 析构 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x1401b0](0x1401b0.c) | `std::_Sp_counted_ptr<CarbitECSDK::OTAManager::OTAResult*,(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_ptr：销毁受管理的对象或存储。 | 已注释 | — |
 | [0x1401b4](0x1401b4.c) | `std::_Sp_counted_ptr<CarbitECSDK::OTAManager::OTACheckItem*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr` | 析构 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
@@ -5081,7 +5081,7 @@
 | [0x1420a0](0x1420a0.c) | `CarbitECSDK::Socket::selectLoop` | 功能未能确认；可见对 DataMemoryBarrier、ECContext::getTransportLoop 的调用。 | 待确认 | — |
 | [0x142408](0x142408.c) | `CarbitECSDK::Socket::Socket` | 构造 Socket 对象。 | 已注释 | — |
 | [0x1424f8](0x1424f8.c) | `CarbitECSDK::Socket::getName` | Socket：读取 名称。 | 已注释 | — |
-| [0x142504](0x142504.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::Socket*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x00142508） |
+| [0x142504](0x142504.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::Socket*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x00142508） .text Thumb，入口 ldrd r0, r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x14250c](0x14250c.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::Socket*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0x14252c](0x14252c.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::Socket*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0x142554](0x142554.c) | `FUN_00142554` | 功能未能确认；可见对 std::\_\_throw\_logic\_error、std::\_\_cxx11::string::\_M\_create 的调用。 | 待确认 | — |
@@ -5159,7 +5159,7 @@
 | [0x14514c](0x14514c.c) | `CarbitECSDK::WifiManager::publishMdns` | 功能未能确认；可见对 ECContext::getConfig、ECContext::getCarDescription 的调用。 | 待确认 | — |
 | [0x1457bc](0x1457bc.c) | `CarbitECSDK::WifiManager::openWifiService` | WifiManager：打开 WifiService。 | 已注释 | — |
 | [0x145928](0x145928.c) | `CarbitECSDK::WifiManager::selectLoop` | 功能未能确认；可见对 ecLog、DataMemoryBarrier 的调用。 | 待确认 | — |
-| [0x145c34](0x145c34.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::WifiManager*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x00145c38） |
+| [0x145c34](0x145c34.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::WifiManager*>>>::_M_run` | \_State\_impl：执行关联的任务。 | 已注释 | unresolved 跳转目标未完全恢复（0x00145c38） .text Thumb，入口 ldrd r0, r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x145c3c](0x145c3c.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::WifiManager*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0x145c5c](0x145c5c.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(void*),CarbitECSDK::WifiManager*>>>::~_State_impl` | 析构 \_State\_impl 对象。 | 已注释 | — |
 | [0x145c98](0x145c98.c) | `FUN_00145c98` | 功能未能确认；可见对 std::\_\_throw\_logic\_error、std::\_\_cxx11::string::\_M\_create 的调用。 | 待确认 | — |
@@ -5272,7 +5272,7 @@
 | [0x149f24](0x149f24.c) | `FUN_00149f24` | 功能未能确认；可见对 IsLocalDomain、GetRRDisplayString\_rdb 的调用。 | 待确认 | — |
 | [0x14a04c](0x14a04c.c) | `FUN_0014a04c` | 功能未能确认；可见对 SameDomainName、debugf\_ 的调用。 | 待确认 | — |
 | [0x14a0d0](0x14a0d0.c) | `GetAuthInfoForName` | 功能未能确认；可见对 mDNS\_Lock\_、GetAuthInfoForName\_internal 的调用。 | 待确认 | — |
-| [0x14a0fc](0x14a0fc.c) | `FUN_0014a0fc` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0014a1e4） |
+| [0x14a0fc](0x14a0fc.c) | `FUN_0014a0fc` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0014a1e4） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x14a448](0x14a448.c) | `RecreateNATMappings` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x14a498](0x14a498.c) | `natTraversalHandleAddressReply` | 功能未能确认；可见对 mDNSv4AddrIsRFC1918、LogMsgWithLevel 的调用。 | 待确认 | — |
 | [0x14a5d0](0x14a5d0.c) | `natTraversalHandlePortMapReply` | 功能未能确认；可见对 LogMsgWithLevel、\_\_aeabi\_uidiv 的调用。 | 待确认 | — |
@@ -5435,7 +5435,7 @@
 | [0x158798](0x158798.c) | `FUN_00158798` | 功能未能确认；可见对 DNSTypeName、debugf\_ 的调用。 | 待确认 | — |
 | [0x1587e0](0x1587e0.c) | `FUN_001587e0` | 功能未能确认；可见对 mDNSRandom、LogMsgWithLevel 的调用。 | 待确认 | — |
 | [0x1589f8](0x1589f8.c) | `FUN_001589f8` | 功能未能确认；可见将 3 写入 param\_2 偏移 0x7d 处的操作。 | 待确认 | — |
-| [0x158a54](0x158a54.c) | `FUN_00158a54` | 功能未能确认；可见对 SetNewRData 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00158a8a） |
+| [0x158a54](0x158a54.c) | `FUN_00158a54` | 功能未能确认；可见对 SetNewRData 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00158a8a） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x158a90](0x158a90.c) | `FUN_00158a90` | 功能未能确认；可见对 DNSTypeName、LogMsgWithLevel 的调用。 | 待确认 | — |
 | [0x158d64](0x158d64.c) | `FUN_00158d64` | 功能未能确认；可见对 IsLocalDomain、DNSTypeName 的调用。 | 待确认 | — |
 | [0x158fa4](0x158fa4.c) | `FUN_00158fa4` | 功能未能确认；可见对 verbosedebugf\_、LogMsgWithLevel 的调用。 | 待确认 | — |
@@ -5516,7 +5516,7 @@
 | [0x160610](0x160610.c) | `mDNS_AddRecordToService` | 功能未能确认；可见对 mDNS\_SetupResourceRecord、DomainNameLengthLimit 的调用。 | 待确认 | — |
 | [0x16072c](0x16072c.c) | `mDNS_RemoveRecordFromService` | 功能未能确认；可见对 mDNS\_Lock\_、debugf\_ 的调用。 | 待确认 | — |
 | [0x1607c4](0x1607c4.c) | `mDNS_DeregisterService_drt` | 功能未能确认；可见对 mDNS\_Deregister、debugf\_ 的调用。 | 待确认 | — |
-| [0x1608cc](0x1608cc.c) | `FUN_001608cc` | 功能未能确认；可见对 DNSTypeName、debugf\_ 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0016093c） |
+| [0x1608cc](0x1608cc.c) | `FUN_001608cc` | 功能未能确认；可见对 DNSTypeName、debugf\_ 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0016093c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
 | [0x160a58](0x160a58.c) | `mDNS_RegisterNoSuchService` | 功能未能确认；可见对 mDNS\_SetupResourceRecord、ConstructServiceName 的调用。 | 待确认 | — |
 | [0x160b60](0x160b60.c) | `mDNS_RegisterService` | 功能未能确认；可见对 mDNS\_SetupResourceRecord、SameDomainName 的调用。 | 待确认 | — |
 | [0x160ff8](0x160ff8.c) | `mDNS_RenameAndReregisterService` | 功能未能确认；可见对 DeconstructServiceName、IncrementLabelSuffix 的调用。 | 待确认 | — |
@@ -5541,7 +5541,7 @@
 | [0x166034](0x166034.c) | `mDNSCoreRestartAddressQueries` | 功能未能确认；可见对 LogMsgWithLevel、DNSTypeName 的调用。 | 待确认 | — |
 | [0x1662dc](0x1662dc.c) | `CheckSuppressUnusableQuestions` | 功能未能确认；可见对 DNSTypeName、LogMsgWithLevel 的调用。 | 待确认 | — |
 | [0x166450](0x166450.c) | `mDNS_StartQuery` | 功能未能确认；可见对 mDNS\_Lock\_、mDNS\_StartQuery\_internal 的调用。 | 待确认 | — |
-| [0x16648a](0x16648a.c) | `FUN_0016648a` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00166654） |
+| [0x16648a](0x16648a.c) | `FUN_0016648a` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00166654） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1666cc](0x1666cc.c) | `mDNS_GetDomains` | 功能未能确认；可见对 MakeDomainNameFromDNSNameString、AppendDomainName 的调用。 | 待确认 | — |
 | [0x166780](0x166780.c) | `mDNS_ActivateNetWake_internal` | 功能未能确认；可见对 LogMsgWithLevel、ConstructServiceName 的调用。 | 待确认 | — |
 | [0x166870](0x166870.c) | `mDNS_RegisterInterface` | 功能未能确认；可见对 LogMsgWithLevel、mDNS\_Lock\_ 的调用。 | 待确认 | — |
@@ -6152,11 +6152,11 @@
 | [0x18339c](0x18339c.c) | `CarbitECSDK::ECHandler::~ECHandler` | 析构 ECHandler 对象。 | 已注释 | — |
 | [0x1833b0](0x1833b0.c) | `CarbitECSDK::ECHandler::ECHandler` | 构造 ECHandler 对象。 | 已注释 | — |
 | [0x18353c](0x18353c.c) | `CarbitECSDK::ECHandler::ECHandler` | 构造 ECHandler 对象。 | 已注释 | — |
-| [0x183710](0x183710.c) | `std::_Function_handler<int(void*),std::_Bind<int(CarbitECSDK::ECHandler::*(CarbitECSDK::ECHandler*,std::_Placeholder<1>))(void*)>>::_M_invoke` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0018372e） |
+| [0x183710](0x183710.c) | `std::_Function_handler<int(void*),std::_Bind<int(CarbitECSDK::ECHandler::*(CarbitECSDK::ECHandler*,std::_Placeholder<1>))(void*)>>::_M_invoke` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0018372e） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x183730](0x183730.c) | `CarbitECSDK::Singleton<CarbitECSDK::ECTimerManager>::createInstance` | Singleton：创建 Instance。 | 已注释 | — |
 | [0x18375c](0x18375c.c) | `std::_Function_base::_Base_manager<std::_Bind<int(CarbitECSDK::ECHandler::*(CarbitECSDK::ECHandler*,std::_Placeholder<1>))(void*)>>::_M_manager` | 功能未能确认；根据 param\_3 分派处理分支。 | 待确认 | — |
 | [0x1837ac](0x1837ac.c) | `std::vector<std::shared_ptr<CarbitECSDK::ECTimer>,std::allocator<std::shared_ptr<CarbitECSDK::ECTimer>>>::~vector` | 析构 vector 对象。 | 已注释 | — |
-| [0x18385c](0x18385c.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_weak_release` | \_Sp\_counted\_base：释放一次弱引用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00183898） |
+| [0x18385c](0x18385c.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_weak_release` | \_Sp\_counted\_base：释放一次弱引用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00183898） .text Thumb，入口 ldr r3, \[pc, #0x3c\]。核对间接跳转目标及返回寄存器 |
 | [0x1838a4](0x1838a4.c) | `std::_Rb_tree<CarbitECSDK::ECDelayEvent*,CarbitECSDK::ECDelayEvent*,std::_Identity<CarbitECSDK::ECDelayEvent*>,std::less<CarbitECSDK::ECDelayEvent*>,std::allocator<CarbitECSDK::ECDelayEvent*>>::_M_erase` | 功能未能确认；可见对 \_M\_erase 的调用。 | 待确认 | — |
 | [0x1838c8](0x1838c8.c) | `std::_Rb_tree<CarbitECSDK::ECDelayEvent*,CarbitECSDK::ECDelayEvent*,std::_Identity<CarbitECSDK::ECDelayEvent*>,std::less<CarbitECSDK::ECDelayEvent*>,std::allocator<CarbitECSDK::ECDelayEvent*>>::_M_insert_unique<CarbitECSDK::ECDelayEvent*const&>` | 功能未能确认；可见对 \_Rb\_tree\_decrement、\_Rb\_tree\_insert\_and\_rebalance 的调用。 | 待确认 | — |
 | [0x183970](0x183970.c) | `std::_Rb_tree<CarbitECSDK::ECDelayEvent*,CarbitECSDK::ECDelayEvent*,std::_Identity<CarbitECSDK::ECDelayEvent*>,std::less<CarbitECSDK::ECDelayEvent*>,std::allocator<CarbitECSDK::ECDelayEvent*>>::erase` | \_Rb\_tree：移除指定元素。 | 已注释 | — |
@@ -6213,7 +6213,7 @@
 | [0x18706c](0x18706c.c) | `CarbitECSDK::ECTimerManager::run` | 功能未能确认；可见对 ecLog、SockUtil::close 的调用。 | 待确认 | — |
 | [0x1871cc](0x1871cc.c) | `std::_Sp_counted_ptr<CarbitECSDK::ECTimer*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr` | 析构 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x1871d0](0x1871d0.c) | `std::_Sp_counted_ptr<CarbitECSDK::ECTimer*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr：查询对象的删除器。 | 已注释 | — |
-| [0x1871d4](0x1871d4.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(CarbitECSDK::ECTimerManager::*)(),CarbitECSDK::ECTimerManager*>>>::_M_run` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001871f0） |
+| [0x1871d4](0x1871d4.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(CarbitECSDK::ECTimerManager::*)(),CarbitECSDK::ECTimerManager*>>>::_M_run` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001871f0） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x1871f4](0x1871f4.c) | `std::_Sp_counted_ptr<CarbitECSDK::ECTimer*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | — |
 | [0x187214](0x187214.c) | `std::_Sp_counted_ptr<CarbitECSDK::ECTimer*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr` | 析构 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x187220](0x187220.c) | `std::_Sp_counted_ptr<CarbitECSDK::ECTimer*,(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_ptr：销毁受管理的对象或存储。 | 已注释 | — |
@@ -6490,9 +6490,9 @@
 | [0x197f2c](0x197f2c.c) | `FUN_00197f2c` | 功能未能确认；可见对 \_\_aeabi\_uidivmod 的调用。 | 待确认 | — |
 | [0x197f74](0x197f74.c) | `FUN_00197f74` | 功能未能确认；可见对 \_\_aeabi\_uidivmod 的调用。 | 待确认 | — |
 | [0x197f84](0x197f84.c) | `FUN_00197f84` | 功能未能确认；函数体调用了 FUN\_001af598。 | 待确认 | — |
-| [0x197fb0](0x197fb0.c) | `FUN_00197fb0` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001ae96c、0x00197fee） |
+| [0x197fb0](0x197fb0.c) | `FUN_00197fb0` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001ae96c、0x00197fee） .text Thumb，入口 ldr r2, \[r0, #8\]。核对非连续块和共享尾段 |
 | [0x198054](0x198054.c) | `FUN_00198054` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x198378](0x198378.c) | `FUN_00198378` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 0x24 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00198388） |
+| [0x198378](0x198378.c) | `FUN_00198378` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 0x24 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00198388） .text Thumb，入口 ldr r3, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x19839c](0x19839c.c) | `FUN_0019839c` | 功能未能确认；函数体调用了 FUN\_001a1ea8、FUN\_0019b18c。 | 待确认 | — |
 | [0x198400](0x198400.c) | `FUN_00198400` | 功能未能确认；可见将 0 写入 param\_4 偏移 0xc90 处的操作。 | 待确认 | — |
 | [0x198488](0x198488.c) | `FUN_00198488` | 功能未能确认；可见将 0 写入 puVar6 偏移 4 处的操作。 | 待确认 | — |
@@ -6775,7 +6775,7 @@
 | [0x1af178](0x1af178.c) | `FUN_001af178` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x24 处的操作。 | 待确认 | — |
 | [0x1af184](0x1af184.c) | `FUN_001af184` | 功能未能确认；可见对 SBORROW4 的调用。 | 待确认 | — |
 | [0x1af494](0x1af494.c) | `FUN_001af494` | 功能未能确认；根据 param\_1 分派处理分支。 | 待确认 | — |
-| [0x1af4ec](0x1af4ec.c) | `FUN_001af4ec` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001af51e） |
+| [0x1af4ec](0x1af4ec.c) | `FUN_001af4ec` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001af51e） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1af540](0x1af540.c) | `FUN_001af540` | 功能未能确认。 | 待确认 | — |
 | [0x1af54c](0x1af54c.c) | `FUN_001af54c` | 功能未能确认；可见将 param\_4 写入 iVar2 偏移 4 处的操作。 | 待确认 | — |
 | [0x1af598](0x1af598.c) | `FUN_001af598` | 功能未能确认；函数体调用了 FUN\_001af4ec。 | 待确认 | — |
@@ -6795,7 +6795,7 @@
 | [0x1af97c](0x1af97c.c) | `FUN_001af97c` | 功能未能确认；通过 param\_2 + 8 处的函数指针间接调用。 | 待确认 | — |
 | [0x1af9f8](0x1af9f8.c) | `FUN_001af9f8` | 功能未能确认；可见对 builtin\_strncpy 的调用。 | 待确认 | — |
 | [0x1afa64](0x1afa64.c) | `FUN_001afa64` | 功能未能确认；函数体调用了 FUN\_001af9f8、FUN\_001a9238。 | 待确认 | — |
-| [0x1afaa0](0x1afaa0.c) | `FUN_001afaa0` | 功能未能确认；检查条件 param\_4 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x001afaac） |
+| [0x1afaa0](0x1afaa0.c) | `FUN_001afaa0` | 功能未能确认；检查条件 param\_4 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x001afaac） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
 | [0x1afab4](0x1afab4.c) | `FUN_001afab4` | 功能未能确认；通过 iVar2 + 0x10 处的函数指针间接调用。 | 待确认 | — |
 | [0x1afaf0](0x1afaf0.c) | `FUN_001afaf0` | 功能未能确认；函数体调用了 FUN\_001a0fa8、FUN\_001af08c。 | 待确认 | — |
 | [0x1afde8](0x1afde8.c) | `FUN_001afde8` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
@@ -6878,10 +6878,10 @@
 | [0x1b5b84](0x1b5b84.c) | `RSA_get_ex_data` | 调用 CRYPTO\_get\_ex\_data 并返回其结果。 | 已注释 | — |
 | [0x1b5b8c](0x1b5b8c.c) | `RSA_memory_lock` | 功能未能确认；可见对 CRYPTO\_malloc\_locked、ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x1b5c88](0x1b5c88.c) | `RSA_size` | 功能未能确认；可见对 BN\_num\_bits 的调用。 | 待确认 | — |
-| [0x1b5ca0](0x1b5ca0.c) | `RSA_public_encrypt` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b5cac） |
-| [0x1b5cb0](0x1b5cb0.c) | `RSA_private_encrypt` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b5cbc） |
-| [0x1b5cc0](0x1b5cc0.c) | `RSA_private_decrypt` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b5ccc） |
-| [0x1b5cd0](0x1b5cd0.c) | `RSA_public_decrypt` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b5cdc） |
+| [0x1b5ca0](0x1b5ca0.c) | `RSA_public_encrypt` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b5cac） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x1b5cb0](0x1b5cb0.c) | `RSA_private_encrypt` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b5cbc） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x1b5cc0](0x1b5cc0.c) | `RSA_private_decrypt` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b5ccc） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x1b5cd0](0x1b5cd0.c) | `RSA_public_decrypt` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b5cdc） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x1b5ce0](0x1b5ce0.c) | `RSA_flags` | 功能未能确认。 | 待确认 | — |
 | [0x1b5ce8](0x1b5ce8.c) | `RSA_blinding_off` | 功能未能确认；可见对 BN\_BLINDING\_free 的调用。 | 待确认 | — |
 | [0x1b5d08](0x1b5d08.c) | `RSA_setup_blinding` | 功能未能确认；可见对 BN\_CTX\_new、BN\_CTX\_start 的调用。 | 待确认 | — |
@@ -6913,9 +6913,9 @@
 | [0x1b626c](0x1b626c.c) | `BIO_read` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x1b6300](0x1b6300.c) | `BIO_write` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x1b6394](0x1b6394.c) | `BIO_puts` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x1b6428](0x1b6428.c) | `BIO_gets` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b6490） |
+| [0x1b6428](0x1b6428.c) | `BIO_gets` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b6490） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1b64d0](0x1b64d0.c) | `BIO_indent` | 功能未能确认；可见对 BIO\_puts 的调用。 | 待确认 | — |
-| [0x1b6504](0x1b6504.c) | `BIO_ctrl` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b6572） |
+| [0x1b6504](0x1b6504.c) | `BIO_ctrl` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b6572） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1b6594](0x1b6594.c) | `BIO_int_ctrl` | 功能未能确认；可见对 BIO\_ctrl 的调用。 | 待确认 | — |
 | [0x1b65a8](0x1b65a8.c) | `BIO_ptr_ctrl` | 功能未能确认；可见对 BIO\_ctrl 的调用。 | 待确认 | — |
 | [0x1b65c4](0x1b65c4.c) | `BIO_callback_ctrl` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | — |
@@ -6946,11 +6946,11 @@
 | [0x1b6bfc](0x1b6bfc.c) | `RAND_get_rand_method` | 功能未能确认；可见对 ENGINE\_get\_default\_RAND、ENGINE\_get\_RAND 的调用。 | 待确认 | — |
 | [0x1b6c38](0x1b6c38.c) | `RAND_set_rand_engine` | 功能未能确认；可见对 ENGINE\_init、ENGINE\_get\_RAND 的调用。 | 待确认 | — |
 | [0x1b6c74](0x1b6c74.c) | `RAND_cleanup` | 功能未能确认；可见对 RAND\_get\_rand\_method、RAND\_set\_rand\_method 的调用。 | 待确认 | — |
-| [0x1b6c8c](0x1b6c8c.c) | `RAND_seed` | 功能未能确认；可见对 RAND\_get\_rand\_method 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b6ca4） |
-| [0x1b6ca8](0x1b6ca8.c) | `RAND_add` | 功能未能确认；可见对 RAND\_get\_rand\_method 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b6cd0） |
-| [0x1b6cd8](0x1b6cd8.c) | `RAND_bytes` | 功能未能确认；可见对 RAND\_get\_rand\_method 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b6cf0） |
-| [0x1b6cf8](0x1b6cf8.c) | `RAND_pseudo_bytes` | 功能未能确认；可见对 RAND\_get\_rand\_method 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b6d10） |
-| [0x1b6d18](0x1b6d18.c) | `RAND_status` | 功能未能确认；可见对 RAND\_get\_rand\_method 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b6d28） |
+| [0x1b6c8c](0x1b6c8c.c) | `RAND_seed` | 功能未能确认；可见对 RAND\_get\_rand\_method 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b6ca4） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1b6ca8](0x1b6ca8.c) | `RAND_add` | 功能未能确认；可见对 RAND\_get\_rand\_method 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b6cd0） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1b6cd8](0x1b6cd8.c) | `RAND_bytes` | 功能未能确认；可见对 RAND\_get\_rand\_method 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b6cf0） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1b6cf8](0x1b6cf8.c) | `RAND_pseudo_bytes` | 功能未能确认；可见对 RAND\_get\_rand\_method 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b6d10） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1b6d18](0x1b6d18.c) | `RAND_status` | 功能未能确认；可见对 RAND\_get\_rand\_method 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b6d28） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1b6d30](0x1b6d30.c) | `FUN_001b6d30` | 功能未能确认。 | 待确认 | — |
 | [0x1b6d6c](0x1b6d6c.c) | `FUN_001b6d6c` | 返回表达式 \*param\_1 - \*param\_2 的值。 | 已注释 | — |
 | [0x1b6d74](0x1b6d74.c) | `FUN_001b6d74` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | — |
@@ -6967,10 +6967,10 @@
 | [0x1b75cc](0x1b75cc.c) | `ERR_load_ERR_strings` | 功能未能确认；可见对 CRYPTO\_lock、strerror 的调用。 | 待确认 | — |
 | [0x1b77c0](0x1b77c0.c) | `ERR_load_strings` | 功能未能确认；可见对 ERR\_load\_ERR\_strings 的调用。 | 待确认 | — |
 | [0x1b780c](0x1b780c.c) | `ERR_unload_strings` | 功能未能确认；通过 DAT\_00371218 + 0x10 处的函数指针间接调用。 | 待确认 | — |
-| [0x1b7854](0x1b7854.c) | `ERR_free_strings` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b7864、0x001b7896） |
-| [0x1b78b4](0x1b78b4.c) | `ERR_get_string_table` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b78c6、0x001b78fa） |
-| [0x1b7918](0x1b7918.c) | `ERR_get_err_state_table` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b792a、0x001b795e） |
-| [0x1b797c](0x1b797c.c) | `ERR_release_err_state_table` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b7990、0x001b79c4） |
+| [0x1b7854](0x1b7854.c) | `ERR_free_strings` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b7864、0x001b7896） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1b78b4](0x1b78b4.c) | `ERR_get_string_table` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b78c6、0x001b78fa） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1b7918](0x1b7918.c) | `ERR_get_err_state_table` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b792a、0x001b795e） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1b797c](0x1b797c.c) | `ERR_release_err_state_table` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b7990、0x001b79c4） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1b79e4](0x1b79e4.c) | `ERR_lib_error_string` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | — |
 | [0x1b7a50](0x1b7a50.c) | `ERR_func_error_string` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | — |
 | [0x1b7ac0](0x1b7ac0.c) | `ERR_reason_error_string` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | — |
@@ -6990,7 +6990,7 @@
 | [0x1b8bf0](0x1b8bf0.c) | `ERR_get_error_line` | 功能未能确认；可见对 ERR\_get\_state、CRYPTO\_free 的调用。 | 待确认 | — |
 | [0x1b8d30](0x1b8d30.c) | `ERR_peek_last_error_line_data` | 功能未能确认；可见对 ERR\_get\_state、CRYPTO\_free 的调用。 | 待确认 | — |
 | [0x1b8e84](0x1b8e84.c) | `ERR_peek_error_line_data` | 功能未能确认；可见对 ERR\_get\_state、CRYPTO\_free 的调用。 | 待确认 | — |
-| [0x1b8fd8](0x1b8fd8.c) | `ERR_get_next_error_library` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b8fe8、0x001b901a） |
+| [0x1b8fd8](0x1b8fd8.c) | `ERR_get_next_error_library` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b8fe8、0x001b901a） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1b9038](0x1b9038.c) | `ERR_set_error_data` | 功能未能确认；可见对 ERR\_get\_state、CRYPTO\_free 的调用。 | 待确认 | — |
 | [0x1b9074](0x1b9074.c) | `ERR_add_error_vdata` | 功能未能确认；可见对 CRYPTO\_malloc、strlen 的调用。 | 待确认 | — |
 | [0x1b9104](0x1b9104.c) | `ERR_add_error_data` | 功能未能确认；可见对 ERR\_add\_error\_vdata 的调用。 | 待确认 | — |
@@ -7179,13 +7179,13 @@
 | [0x1bdcf0](0x1bdcf0.c) | `CRYPTO_THREADID_set_pointer` | 功能未能确认。 | 待确认 | — |
 | [0x1bdcf8](0x1bdcf8.c) | `CRYPTO_THREADID_set_callback` | 功能未能确认。 | 待确认 | — |
 | [0x1bdd10](0x1bdd10.c) | `CRYPTO_THREADID_get_callback` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1bdd1c](0x1bdd1c.c) | `CRYPTO_THREADID_current` | 功能未能确认；检查函数指针 DAT\_00372714 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x001bdd24） |
+| [0x1bdd1c](0x1bdd1c.c) | `CRYPTO_THREADID_current` | 功能未能确认；检查函数指针 DAT\_00372714 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x001bdd24） .text Thumb，入口 ldr r2, \[pc, #0x2c\]。核对间接跳转目标及返回寄存器 |
 | [0x1bdd50](0x1bdd50.c) | `CRYPTO_THREADID_cmp` | 逐字节比较两段内存 并返回调用结果。 | 已注释 | — |
 | [0x1bdd58](0x1bdd58.c) | `CRYPTO_THREADID_cpy` | 功能未能确认。 | 待确认 | — |
 | [0x1bdd64](0x1bdd64.c) | `CRYPTO_THREADID_hash` | 功能未能确认。 | 待确认 | — |
 | [0x1bdd68](0x1bdd68.c) | `CRYPTO_get_id_callback` | 返回全局数据 DAT\_00372718。 | 已注释 | — |
 | [0x1bdd74](0x1bdd74.c) | `CRYPTO_set_id_callback` | 将 func 写入 DAT\_00372718。 | 已注释 | — |
-| [0x1bdd80](0x1bdd80.c) | `CRYPTO_thread_id` | 功能未能确认；检查函数指针 DAT\_00372718 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x001bdd88） |
+| [0x1bdd80](0x1bdd80.c) | `CRYPTO_thread_id` | 功能未能确认；检查函数指针 DAT\_00372718 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x001bdd88） .text Thumb，入口 ldr r3, \[pc, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x1bdd94](0x1bdd94.c) | `CRYPTO_get_lock_name` | 功能未能确认；可见对 sk\_num、sk\_value 的调用。 | 待确认 | — |
 | [0x1bdde4](0x1bdde4.c) | `OPENSSL_ia32cap_loc` | 功能未能确认。 | 待确认 | — |
 | [0x1bdde8](0x1bdde8.c) | `OPENSSL_cpuid_setup` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -7193,11 +7193,11 @@
 | [0x1bddf0](0x1bddf0.c) | `OPENSSL_showfatal` | 功能未能确认；可见对 vfprintf 的调用。 | 待确认 | — |
 | [0x1bde20](0x1bde20.c) | `OPENSSL_isservice` | 直接返回常量 0。 | 已注释 | — |
 | [0x1bde24](0x1bde24.c) | `OpenSSLDie` | 功能未能确认；可见对 OPENSSL\_showfatal、abort 的调用。 | 待确认 | — |
-| [0x1bde3c](0x1bde3c.c) | `CRYPTO_lock` | 功能未能确认；检查函数指针 DAT\_00372704 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x001bde52） |
+| [0x1bde3c](0x1bde3c.c) | `CRYPTO_lock` | 功能未能确认；检查函数指针 DAT\_00372704 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x001bde52） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1bdeb4](0x1bdeb4.c) | `CRYPTO_get_new_dynlockid` | 功能未能确认；检查函数指针 DAT\_00372700 是否为空。 | 待确认 | — |
 | [0x1be024](0x1be024.c) | `CRYPTO_destroy_dynlockid` | 功能未能确认；检查函数指针 DAT\_00372708 是否为空。 | 待确认 | — |
 | [0x1be0d4](0x1be0d4.c) | `CRYPTO_get_dynlock_value` | 功能未能确认；可见对 CRYPTO\_lock、sk\_num 的调用。 | 待确认 | — |
-| [0x1be144](0x1be144.c) | `CRYPTO_add_lock` | 功能未能确认；检查函数指针 DAT\_00372710 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x001be158） |
+| [0x1be144](0x1be144.c) | `CRYPTO_add_lock` | 功能未能确认；检查函数指针 DAT\_00372710 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x001be158） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1be18c](0x1be18c.c) | `OPENSSL_stderr` | 功能未能确认。 | 待确认 | — |
 | [0x1be1a0](0x1be1a0.c) | `CRYPTO_memcmp` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x1be1c8](0x1be1c8.c) | `<EXTERNAL>::malloc` | 功能未能确认；本地入口关联外部符号 malloc。 | 待确认 | — |
@@ -7214,15 +7214,15 @@
 | [0x1be468](0x1be468.c) | `CRYPTO_get_locked_mem_ex_functions` | 功能未能确认。 | 待确认 | — |
 | [0x1be494](0x1be494.c) | `CRYPTO_get_mem_debug_functions` | 功能未能确认。 | 待确认 | — |
 | [0x1be4e4](0x1be4e4.c) | `CRYPTO_malloc_locked` | 功能未能确认；检查函数指针 DAT\_00372724 是否为空。 | 待确认 | — |
-| [0x1be56c](0x1be56c.c) | `CRYPTO_free_locked` | 功能未能确认；检查函数指针 DAT\_0037272c 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x001be596） |
+| [0x1be56c](0x1be56c.c) | `CRYPTO_free_locked` | 功能未能确认；检查函数指针 DAT\_0037272c 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x001be596） .text Thumb，入口 ldr r3, \[pc, #0x2c\]。核对间接跳转目标及返回寄存器 |
 | [0x1be5a8](0x1be5a8.c) | `CRYPTO_malloc` | 功能未能确认；检查函数指针 DAT\_00372724 是否为空。 | 待确认 | — |
 | [0x1be630](0x1be630.c) | `CRYPTO_strdup` | 功能未能确认；可见对 strlen、CRYPTO\_malloc 的调用。 | 待确认 | — |
 | [0x1be654](0x1be654.c) | `CRYPTO_realloc` | 功能未能确认；检查函数指针 DAT\_00372728 是否为空。 | 待确认 | — |
 | [0x1be6d4](0x1be6d4.c) | `CRYPTO_realloc_clean` | 功能未能确认；检查函数指针 DAT\_00372728 是否为空。 | 待确认 | — |
-| [0x1be788](0x1be788.c) | `CRYPTO_free` | 功能未能确认；检查函数指针 DAT\_0037272c 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x001be7b2） |
+| [0x1be788](0x1be788.c) | `CRYPTO_free` | 功能未能确认；检查函数指针 DAT\_0037272c 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x001be7b2） .text Thumb，入口 ldr r3, \[pc, #0x2c\]。核对间接跳转目标及返回寄存器 |
 | [0x1be7c4](0x1be7c4.c) | `CRYPTO_remalloc` | 功能未能确认；可见对 CRYPTO\_free、CRYPTO\_malloc 的调用。 | 待确认 | — |
-| [0x1be7e4](0x1be7e4.c) | `CRYPTO_set_mem_debug_options` | 功能未能确认；检查函数指针 DAT\_00372730 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x001be7ec） |
-| [0x1be7f4](0x1be7f4.c) | `CRYPTO_get_mem_debug_options` | 功能未能确认；检查函数指针 DAT\_00372734 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x001be7fc） |
+| [0x1be7e4](0x1be7e4.c) | `CRYPTO_set_mem_debug_options` | 功能未能确认；检查函数指针 DAT\_00372730 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x001be7ec） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x1be7f4](0x1be7f4.c) | `CRYPTO_get_mem_debug_options` | 功能未能确认；检查函数指针 DAT\_00372734 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x001be7fc） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x1be830](0x1be830.c) | `FUN_001be830` | 通过函数指针 \*param\_2 转发调用。 | 已注释 | — |
 | [0x1be874](0x1be874.c) | `FUN_001be874` | 功能未能确认；可见对 localtime\_r、BIO\_snprintf 的调用。 | 待确认 | — |
 | [0x1bea38](0x1bea38.c) | `FUN_001bea38` | 功能未能确认；可见对 CRYPTO\_free 的调用。 | 待确认 | — |
@@ -7244,11 +7244,11 @@
 | [0x1bf338](0x1bf338.c) | `FUN_001bf338` | 功能未能确认；可见对 CRYPTO\_malloc、ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x1bf49c](0x1bf49c.c) | `CRYPTO_get_ex_data_implementation` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | — |
 | [0x1bf4ec](0x1bf4ec.c) | `CRYPTO_set_ex_data_implementation` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | — |
-| [0x1bf52c](0x1bf52c.c) | `CRYPTO_ex_data_new_class` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001bf53c、0x001bf570） |
-| [0x1bf588](0x1bf588.c) | `CRYPTO_cleanup_all_ex_data` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001bf598、0x001bf5cc） |
-| [0x1bf5e4](0x1bf5e4.c) | `CRYPTO_get_ex_new_index` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001bf618） |
-| [0x1bf65c](0x1bf65c.c) | `CRYPTO_new_ex_data` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001bf67a） |
-| [0x1bf6c0](0x1bf6c0.c) | `CRYPTO_dup_ex_data` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001bf6de） |
+| [0x1bf52c](0x1bf52c.c) | `CRYPTO_ex_data_new_class` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001bf53c、0x001bf570） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1bf588](0x1bf588.c) | `CRYPTO_cleanup_all_ex_data` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001bf598、0x001bf5cc） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1bf5e4](0x1bf5e4.c) | `CRYPTO_get_ex_new_index` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001bf618） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1bf65c](0x1bf65c.c) | `CRYPTO_new_ex_data` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001bf67a） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1bf6c0](0x1bf6c0.c) | `CRYPTO_dup_ex_data` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001bf6de） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1bf724](0x1bf724.c) | `CRYPTO_free_ex_data` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | — |
 | [0x1bf788](0x1bf788.c) | `CRYPTO_set_ex_data` | 功能未能确认；可见对 sk\_new\_null、sk\_num 的调用。 | 待确认 | — |
 | [0x1bf808](0x1bf808.c) | `CRYPTO_get_ex_data` | 功能未能确认；可见对 sk\_num、sk\_value 的调用。 | 待确认 | — |
@@ -7431,14 +7431,14 @@
 | [0x1c8d54](0x1c8d54.c) | `EC_KEY_get_key_method_data` | 功能未能确认；可见对 CRYPTO\_lock、EC\_EX\_DATA\_get\_data 的调用。 | 待确认 | — |
 | [0x1c8d98](0x1c8d98.c) | `EC_KEY_insert_key_method_data` | 功能未能确认；可见对 CRYPTO\_lock、EC\_EX\_DATA\_get\_data 的调用。 | 待确认 | — |
 | [0x1c8dfc](0x1c8dfc.c) | `EC_KEY_set_asn1_flag` | 功能未能确认；可见对 EC\_GROUP\_set\_asn1\_flag 的调用。 | 待确认 | — |
-| [0x1c8e08](0x1c8e08.c) | `EC_KEY_precompute_mult` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001ff036） |
+| [0x1c8e08](0x1c8e08.c) | `EC_KEY_precompute_mult` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001ff036） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x1c8e14](0x1c8e14.c) | `EC_KEY_get_flags` | 功能未能确认。 | 待确认 | — |
 | [0x1c8e18](0x1c8e18.c) | `EC_KEY_set_flags` | 功能未能确认。 | 待确认 | — |
 | [0x1c8e20](0x1c8e20.c) | `EC_KEY_clear_flags` | 功能未能确认。 | 待确认 | — |
-| [0x1c8e2c](0x1c8e2c.c) | `EC_POINT_set_compressed_coordinates_GFp` | 功能未能确认；可见对 ERR\_put\_error、ERR\_clear\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001c8e58） |
-| [0x1c8ec4](0x1c8ec4.c) | `EC_POINT_set_compressed_coordinates_GF2m` | 功能未能确认；可见对 ERR\_put\_error、ERR\_clear\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001c8ef0） |
-| [0x1c8f5c](0x1c8f5c.c) | `EC_POINT_point2oct` | 功能未能确认；可见对 ERR\_put\_error、EC\_POINT\_is\_at\_infinity 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001c8f88） |
-| [0x1c8ff8](0x1c8ff8.c) | `EC_POINT_oct2point` | 功能未能确认；可见对 ERR\_put\_error、EC\_POINT\_set\_to\_infinity 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001c9024） |
+| [0x1c8e2c](0x1c8e2c.c) | `EC_POINT_set_compressed_coordinates_GFp` | 功能未能确认；可见对 ERR\_put\_error、ERR\_clear\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001c8e58） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1c8ec4](0x1c8ec4.c) | `EC_POINT_set_compressed_coordinates_GF2m` | 功能未能确认；可见对 ERR\_put\_error、ERR\_clear\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001c8ef0） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1c8f5c](0x1c8f5c.c) | `EC_POINT_point2oct` | 功能未能确认；可见对 ERR\_put\_error、EC\_POINT\_is\_at\_infinity 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001c8f88） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1c8ff8](0x1c8ff8.c) | `EC_POINT_oct2point` | 功能未能确认；可见对 ERR\_put\_error、EC\_POINT\_set\_to\_infinity 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001c9024） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1c90a0](0x1c90a0.c) | `FUN_001c90a0` | 功能未能确认；可见对 BN\_MONT\_CTX\_free 的调用。 | 待确认 | — |
 | [0x1c90c0](0x1c90c0.c) | `FUN_001c90c0` | 功能未能确认；可见对 BN\_CTX\_start、BN\_CTX\_get 的调用。 | 待确认 | — |
 | [0x1c9644](0x1c9644.c) | `FUN_001c9644` | 功能未能确认；可见对 CRYPTO\_lock、RSA\_setup\_blinding 的调用。 | 待确认 | — |
@@ -7499,9 +7499,9 @@
 | [0x1cbf60](0x1cbf60.c) | `DSAparams_dup` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x1cbf78](0x1cbf78.c) | `DSA_sign` | 功能未能确认；可见对 RAND\_seed、DSA\_do\_sign 的调用。 | 待确认 | — |
 | [0x1cbfb8](0x1cbfb8.c) | `DSA_verify` | 功能未能确认；可见对 DSA\_SIG\_new、d2i\_DSA\_SIG 的调用。 | 待确认 | — |
-| [0x1cc038](0x1cc038.c) | `DSA_do_verify` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x001cc044） |
-| [0x1cc048](0x1cc048.c) | `DSA_do_sign` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x001cc04c） |
-| [0x1cc050](0x1cc050.c) | `DSA_sign_setup` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x001cc05c） |
+| [0x1cc038](0x1cc038.c) | `DSA_do_verify` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x001cc044） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x1cc048](0x1cc048.c) | `DSA_do_sign` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x001cc04c） .text Thumb，入口 ldr r3, \[r2, #0x3c\]。核对间接跳转目标及返回寄存器 |
+| [0x1cc050](0x1cc050.c) | `DSA_sign_setup` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x001cc05c） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x1cc060](0x1cc060.c) | `DSA_SIG_new` | 功能未能确认；可见对 CRYPTO\_malloc 的调用。 | 待确认 | — |
 | [0x1cc07c](0x1cc07c.c) | `DSA_SIG_free` | 功能未能确认；可见对 BN\_free、CRYPTO\_free 的调用。 | 待确认 | — |
 | [0x1cc0c0](0x1cc0c0.c) | `FUN_001cc0c0` | 功能未能确认；可见对 ERR\_put\_error、BN\_num\_bits 的调用。 | 待确认 | — |
@@ -7562,7 +7562,7 @@
 | [0x1cd148](0x1cd148.c) | `FUN_001cd148` | 功能未能确认；可见对 ENGINE\_remove 的调用。 | 待确认 | — |
 | [0x1cd164](0x1cd164.c) | `ENGINE_by_id` | 功能未能确认；可见对 ERR\_put\_error、CRYPTO\_lock 的调用。 | 待确认 | — |
 | [0x1cd340](0x1cd340.c) | `ENGINE_up_ref` | 功能未能确认；可见对 ERR\_put\_error、CRYPTO\_add\_lock 的调用。 | 待确认 | — |
-| [0x1cd384](0x1cd384.c) | `ENGINE_ctrl` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001cd3e8） |
+| [0x1cd384](0x1cd384.c) | `ENGINE_ctrl` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001cd3e8） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1cd618](0x1cd618.c) | `ENGINE_cmd_is_executable` | 功能未能确认；可见对 ENGINE\_ctrl、ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x1cd658](0x1cd658.c) | `ENGINE_ctrl_cmd` | 功能未能确认；可见对 ERR\_put\_error、ENGINE\_ctrl 的调用。 | 待确认 | — |
 | [0x1cd6e8](0x1cd6e8.c) | `ENGINE_ctrl_cmd_string` | 功能未能确认；可见对 ERR\_put\_error、ENGINE\_ctrl 的调用。 | 待确认 | — |
@@ -7687,13 +7687,13 @@
 | [0x1d1ff4](0x1d1ff4.c) | `EVP_DecodeFinal` | 功能未能确认；可见将一块 Base64 文本解码为字节数据的操作。 | 待确认 | — |
 | [0x1d2024](0x1d2024.c) | `EVP_MD_CTX_init` | 功能未能确认。 | 待确认 | — |
 | [0x1d2034](0x1d2034.c) | `EVP_MD_CTX_create` | 功能未能确认；可见对 CRYPTO\_malloc、EVP\_MD\_CTX\_init 的调用。 | 待确认 | — |
-| [0x1d2054](0x1d2054.c) | `EVP_DigestInit_ex` | 功能未能确认；可见对 EVP\_MD\_CTX\_clear\_flags、ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d2128） |
+| [0x1d2054](0x1d2054.c) | `EVP_DigestInit_ex` | 功能未能确认；可见对 EVP\_MD\_CTX\_clear\_flags、ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d2128） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1d21bc](0x1d21bc.c) | `EVP_DigestInit` | 功能未能确认；可见对 EVP\_MD\_CTX\_init、EVP\_DigestInit\_ex 的调用。 | 待确认 | — |
-| [0x1d21d4](0x1d21d4.c) | `EVP_DigestUpdate` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d21d6） |
+| [0x1d21d4](0x1d21d4.c) | `EVP_DigestUpdate` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d21d6） .text Thumb，入口 ldr r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
 | [0x1d21d8](0x1d21d8.c) | `EVP_DigestFinal_ex` | 功能未能确认；可见对 OpenSSLDie、EVP\_MD\_CTX\_set\_flags 的调用。 | 待确认 | — |
 | [0x1d2234](0x1d2234.c) | `EVP_MD_CTX_cleanup` | 功能未能确认；可见对 EVP\_MD\_CTX\_test\_flags、OPENSSL\_cleanse 的调用。 | 待确认 | — |
 | [0x1d22a0](0x1d22a0.c) | `EVP_DigestFinal` | 功能未能确认；可见对 EVP\_DigestFinal\_ex、EVP\_MD\_CTX\_cleanup 的调用。 | 待确认 | — |
-| [0x1d22b4](0x1d22b4.c) | `EVP_MD_CTX_copy_ex` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d233a） |
+| [0x1d22b4](0x1d22b4.c) | `EVP_MD_CTX_copy_ex` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d233a） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1d23c4](0x1d23c4.c) | `EVP_MD_CTX_copy` | 功能未能确认；可见对 EVP\_MD\_CTX\_init、EVP\_MD\_CTX\_copy\_ex 的调用。 | 待确认 | — |
 | [0x1d23dc](0x1d23dc.c) | `EVP_Digest` | 功能未能确认；可见对 EVP\_MD\_CTX\_init、EVP\_MD\_CTX\_set\_flags 的调用。 | 待确认 | — |
 | [0x1d2444](0x1d2444.c) | `EVP_MD_CTX_destroy` | 功能未能确认；可见对 EVP\_MD\_CTX\_cleanup、CRYPTO\_free 的调用。 | 待确认 | — |
@@ -7738,13 +7738,13 @@
 | [0x1d3344](0x1d3344.c) | `EVP_sha512` | 返回表达式 (EVP\_MD \*)&amp;DAT\_00323608 的值。 | 已注释 | — |
 | [0x1d3354](0x1d3354.c) | `EVP_SignFinal` | 功能未能确认；可见对 EVP\_MD\_CTX\_init、EVP\_MD\_CTX\_copy\_ex 的调用。 | 待确认 | — |
 | [0x1d3478](0x1d3478.c) | `EVP_VerifyFinal` | 功能未能确认；可见对 EVP\_MD\_CTX\_init、EVP\_MD\_CTX\_copy\_ex 的调用。 | 待确认 | — |
-| [0x1d358c](0x1d358c.c) | `EVP_PKEY_bits` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d3596） |
-| [0x1d359c](0x1d359c.c) | `EVP_PKEY_size` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d35a6） |
+| [0x1d358c](0x1d358c.c) | `EVP_PKEY_bits` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d3596） .text Thumb，入口 cbz r0, #0x1d3598。核对间接跳转目标及返回寄存器 |
+| [0x1d359c](0x1d359c.c) | `EVP_PKEY_size` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d35a6） .text Thumb，入口 cbz r0, #0x1d35a8。核对间接跳转目标及返回寄存器 |
 | [0x1d35ac](0x1d35ac.c) | `EVP_PKEY_save_parameters` | 功能未能确认。 | 待确认 | — |
-| [0x1d35cc](0x1d35cc.c) | `EVP_PKEY_missing_parameters` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d35d4） |
-| [0x1d35dc](0x1d35dc.c) | `EVP_PKEY_cmp_parameters` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d35f2） |
-| [0x1d3604](0x1d3604.c) | `EVP_PKEY_copy_parameters` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d3658） |
-| [0x1d36a4](0x1d36a4.c) | `EVP_PKEY_cmp` | 功能未能确认；通过 pEVar2 + 0x48 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d36ce） |
+| [0x1d35cc](0x1d35cc.c) | `EVP_PKEY_missing_parameters` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d35d4） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x1d35dc](0x1d35dc.c) | `EVP_PKEY_cmp_parameters` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d35f2） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x1d3604](0x1d3604.c) | `EVP_PKEY_copy_parameters` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d3658） .text Thumb，入口 ldr r2, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1d36a4](0x1d36a4.c) | `EVP_PKEY_cmp` | 功能未能确认；通过 pEVar2 + 0x48 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d36ce） .text Thumb，入口 ldr r2, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1d36dc](0x1d36dc.c) | `EVP_PKEY_new` | 功能未能确认；可见对 CRYPTO\_malloc、ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x1d3724](0x1d3724.c) | `EVP_PKEY_set_type` | 功能未能确认；可见对 EVP\_PKEY\_asn1\_find、ENGINE\_finish 的调用。 | 待确认 | — |
 | [0x1d37c4](0x1d37c4.c) | `EVP_PKEY_set_type_str` | 功能未能确认；可见对 ENGINE\_finish、EVP\_PKEY\_asn1\_find 的调用。 | 待确认 | — |
@@ -7762,10 +7762,10 @@
 | [0x1d3a10](0x1d3a10.c) | `EVP_PKEY_id` | 功能未能确认。 | 待确认 | — |
 | [0x1d3a14](0x1d3a14.c) | `EVP_PKEY_base_id` | 调用 EVP\_PKEY\_type 并返回其结果。 | 已注释 | — |
 | [0x1d3a1c](0x1d3a1c.c) | `EVP_PKEY_free` | 功能未能确认；可见对 CRYPTO\_add\_lock、ENGINE\_finish 的调用。 | 待确认 | — |
-| [0x1d3a88](0x1d3a88.c) | `EVP_PKEY_print_public` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d3aa0） |
-| [0x1d3ad0](0x1d3ad0.c) | `EVP_PKEY_print_private` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d3ae8） |
-| [0x1d3b18](0x1d3b18.c) | `EVP_PKEY_print_params` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d3b30） |
-| [0x1d3b60](0x1d3b60.c) | `EVP_PKEY_get_default_digest_nid` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d3b76） |
+| [0x1d3a88](0x1d3a88.c) | `EVP_PKEY_print_public` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d3aa0） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1d3ad0](0x1d3ad0.c) | `EVP_PKEY_print_private` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d3ae8） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1d3b18](0x1d3b18.c) | `EVP_PKEY_print_params` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d3b30） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1d3b60](0x1d3b60.c) | `EVP_PKEY_get_default_digest_nid` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d3b76） .text Thumb，入口 ldr r2, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x1d3b94](0x1d3b94.c) | `FUN_001d3b94` | 功能未能确认；可见对 EVP\_MD\_CTX\_create 的调用。 | 待确认 | — |
 | [0x1d3c86](0x1d3c86.c) | `FUN_001d3c86` | 功能未能确认；可见对 EVP\_DigestFinal\_ex 的调用。 | 待确认 | — |
 | [0x1d3ca4](0x1d3ca4.c) | `FUN_001d3ca4` | 功能未能确认；可见对 BIO\_read、EVP\_DigestUpdate 的调用。 | 待确认 | — |
@@ -7775,7 +7775,7 @@
 | [0x1d4190](0x1d4190.c) | `BIO_set_cipher` | 功能未能确认；可见对 EVP\_CipherInit\_ex 的调用。 | 待确认 | — |
 | [0x1d41f4](0x1d41f4.c) | `EVP_CIPHER_block_size` | 功能未能确认。 | 待确认 | — |
 | [0x1d41f8](0x1d41f8.c) | `EVP_CIPHER_CTX_block_size` | 功能未能确认。 | 待确认 | — |
-| [0x1d4200](0x1d4200.c) | `EVP_Cipher` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d420c） |
+| [0x1d4200](0x1d4200.c) | `EVP_Cipher` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d420c） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x1d4210](0x1d4210.c) | `EVP_CIPHER_CTX_cipher` | 功能未能确认。 | 待确认 | — |
 | [0x1d4214](0x1d4214.c) | `EVP_CIPHER_flags` | 功能未能确认。 | 待确认 | — |
 | [0x1d4218](0x1d4218.c) | `EVP_CIPHER_CTX_flags` | 功能未能确认。 | 待确认 | — |
@@ -7784,14 +7784,14 @@
 | [0x1d4228](0x1d4228.c) | `EVP_CIPHER_iv_length` | 功能未能确认。 | 待确认 | — |
 | [0x1d422c](0x1d422c.c) | `EVP_CIPHER_CTX_iv_length` | 功能未能确认。 | 待确认 | — |
 | [0x1d4234](0x1d4234.c) | `EVP_CIPHER_get_asn1_iv` | 功能未能确认；可见对 EVP\_CIPHER\_CTX\_iv\_length、OpenSSLDie 的调用。 | 待确认 | — |
-| [0x1d428c](0x1d428c.c) | `EVP_CIPHER_asn1_to_param` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d4298） |
+| [0x1d428c](0x1d428c.c) | `EVP_CIPHER_asn1_to_param` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d4298） .text Thumb，入口 push {r4, r5, r6, lr}。核对非连续块和共享尾段 |
 | [0x1d42e0](0x1d42e0.c) | `EVP_CIPHER_set_asn1_iv` | 功能未能确认；可见对 EVP\_CIPHER\_CTX\_iv\_length、OpenSSLDie 的调用。 | 待确认 | — |
 | [0x1d432c](0x1d432c.c) | `EVP_CIPHER_key_length` | 功能未能确认。 | 待确认 | — |
 | [0x1d4330](0x1d4330.c) | `EVP_CIPHER_CTX_key_length` | 功能未能确认。 | 待确认 | — |
 | [0x1d4334](0x1d4334.c) | `EVP_CIPHER_nid` | 功能未能确认。 | 待确认 | — |
 | [0x1d4338](0x1d4338.c) | `EVP_CIPHER_type` | 功能未能确认；可见对 EVP\_CIPHER\_nid、OBJ\_nid2obj 的调用。 | 待确认 | — |
 | [0x1d43fc](0x1d43fc.c) | `EVP_CIPHER_CTX_nid` | 功能未能确认。 | 待确认 | — |
-| [0x1d4404](0x1d4404.c) | `EVP_CIPHER_param_to_asn1` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d4412） |
+| [0x1d4404](0x1d4404.c) | `EVP_CIPHER_param_to_asn1` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d4412） .text Thumb，入口 ldr r2, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1d4474](0x1d4474.c) | `EVP_MD_block_size` | 功能未能确认。 | 待确认 | — |
 | [0x1d4478](0x1d4478.c) | `EVP_MD_type` | 功能未能确认。 | 待确认 | — |
 | [0x1d447c](0x1d447c.c) | `EVP_MD_pkey_type` | 功能未能确认。 | 待确认 | — |
@@ -7839,7 +7839,7 @@
 | [0x1d5460](0x1d5460.c) | `EVP_PKEY_CTX_dup` | 功能未能确认；可见对 ENGINE\_init、CRYPTO\_malloc 的调用。 | 待确认 | — |
 | [0x1d5528](0x1d5528.c) | `EVP_PKEY_CTX_new_id` | 功能未能确认；可见对 ENGINE\_get\_pkey\_meth\_engine、EVP\_PKEY\_meth\_find 的调用。 | 待确认 | — |
 | [0x1d55f8](0x1d55f8.c) | `EVP_PKEY_CTX_ctrl` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x1d56b8](0x1d56b8.c) | `EVP_PKEY_CTX_ctrl_str` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d56ec） |
+| [0x1d56b8](0x1d56b8.c) | `EVP_PKEY_CTX_ctrl_str` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d56ec） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1d5754](0x1d5754.c) | `EVP_PKEY_CTX_get_operation` | 功能未能确认。 | 待确认 | — |
 | [0x1d5758](0x1d5758.c) | `EVP_PKEY_CTX_set0_keygen_info` | 功能未能确认。 | 待确认 | — |
 | [0x1d5760](0x1d5760.c) | `EVP_PKEY_CTX_set_data` | 功能未能确认。 | 待确认 | — |
@@ -7877,18 +7877,18 @@
 | [0x1d5884](0x1d5884.c) | `EVP_PKEY_meth_get_derive` | 功能未能确认。 | 待确认 | — |
 | [0x1d5894](0x1d5894.c) | `EVP_PKEY_meth_get_ctrl` | 功能未能确认。 | 待确认 | — |
 | [0x1d58a4](0x1d58a4.c) | `EVP_PKEY_sign_init` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x1d58ec](0x1d58ec.c) | `EVP_PKEY_sign` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d5916） |
+| [0x1d58ec](0x1d58ec.c) | `EVP_PKEY_sign` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d5916） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1d59b0](0x1d59b0.c) | `EVP_PKEY_verify_init` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x1d59f8](0x1d59f8.c) | `EVP_PKEY_verify` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d5a14） |
+| [0x1d59f8](0x1d59f8.c) | `EVP_PKEY_verify` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d5a14） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1d5a50](0x1d5a50.c) | `EVP_PKEY_verify_recover_init` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x1d5a98](0x1d5a98.c) | `EVP_PKEY_verify_recover` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d5ac2） |
+| [0x1d5a98](0x1d5a98.c) | `EVP_PKEY_verify_recover` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d5ac2） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1d5b5c](0x1d5b5c.c) | `EVP_PKEY_encrypt_init` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x1d5ba4](0x1d5ba4.c) | `EVP_PKEY_encrypt` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d5bd0） |
+| [0x1d5ba4](0x1d5ba4.c) | `EVP_PKEY_encrypt` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d5bd0） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1d5c6c](0x1d5c6c.c) | `EVP_PKEY_decrypt_init` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x1d5cb4](0x1d5cb4.c) | `EVP_PKEY_decrypt` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d5ce0） |
+| [0x1d5cb4](0x1d5cb4.c) | `EVP_PKEY_decrypt` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d5ce0） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1d5d7c](0x1d5d7c.c) | `EVP_PKEY_derive_init` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x1d5dc8](0x1d5dc8.c) | `EVP_PKEY_derive_set_peer` | 功能未能确认；可见对 ERR\_put\_error、EVP\_PKEY\_missing\_parameters 的调用。 | 待确认 | — |
-| [0x1d5f1c](0x1d5f1c.c) | `EVP_PKEY_derive` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d5f44） |
+| [0x1d5f1c](0x1d5f1c.c) | `EVP_PKEY_derive` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d5f44） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1d5fe4](0x1d5fe4.c) | `EVP_DigestSignInit` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_new、EVP\_PKEY\_sign\_init 的调用。 | 待确认 | — |
 | [0x1d60b8](0x1d60b8.c) | `EVP_DigestVerifyInit` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_new、EVP\_PKEY\_verify\_init 的调用。 | 待确认 | — |
 | [0x1d618c](0x1d618c.c) | `EVP_DigestSignFinal` | 功能未能确认；可见对 EVP\_MD\_CTX\_init、EVP\_MD\_CTX\_copy\_ex 的调用。 | 待确认 | — |
@@ -8043,9 +8043,9 @@
 | [0x1d945c](0x1d945c.c) | `X509_CRL_free` | 将调用转交给 ASN1\_item\_free。 | 已注释 | — |
 | [0x1d9470](0x1d9470.c) | `X509_CRL_dup` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x1d9488](0x1d9488.c) | `X509_CRL_add0_revoked` | 功能未能确认；可见对 sk\_new、sk\_push 的调用。 | 待确认 | — |
-| [0x1d94d8](0x1d94d8.c) | `X509_CRL_verify` | 功能未能确认；通过 a-&gt;meth + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d94de） |
-| [0x1d94e4](0x1d94e4.c) | `X509_CRL_get0_by_serial` | 功能未能确认；通过 crl-&gt;meth + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d94f4） |
-| [0x1d9500](0x1d9500.c) | `X509_CRL_get0_by_cert` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d952c） |
+| [0x1d94d8](0x1d94d8.c) | `X509_CRL_verify` | 功能未能确认；通过 a-&gt;meth + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d94de） .text Thumb，入口 ldr r3, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
+| [0x1d94e4](0x1d94e4.c) | `X509_CRL_get0_by_serial` | 功能未能确认；通过 crl-&gt;meth + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d94f4） .text Thumb，入口 ldr r3, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
+| [0x1d9500](0x1d9500.c) | `X509_CRL_get0_by_cert` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d952c） .text Thumb，入口 ldr r3, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
 | [0x1d9534](0x1d9534.c) | `X509_CRL_set_default_method` | 功能未能确认；可见将 param\_1 写入 DAT\_003629e0 的操作。 | 待确认 | — |
 | [0x1d9550](0x1d9550.c) | `X509_CRL_METHOD_new` | 功能未能确认；可见对 CRYPTO\_malloc 的调用。 | 待确认 | — |
 | [0x1d957c](0x1d957c.c) | `X509_CRL_METHOD_free` | 功能未能确认；可见对 CRYPTO\_free 的调用。 | 待确认 | — |
@@ -8062,14 +8062,14 @@
 | [0x1d95ec](0x1d95ec.c) | `NETSCAPE_CERT_SEQUENCE_free` | 将调用转交给 ASN1\_item\_free。 | 已注释 | — |
 | [0x1d9600](0x1d9600.c) | `d2i_PrivateKey` | 功能未能确认；可见对 EVP\_PKEY\_new、ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x1d96f0](0x1d96f0.c) | `d2i_AutoPrivateKey` | 功能未能确认；可见对 d2i\_ASN1\_SEQUENCE\_ANY、sk\_num 的调用。 | 待确认 | — |
-| [0x1d97c0](0x1d97c0.c) | `i2d_PrivateKey` | 功能未能确认；可见对 EVP\_PKEY2PKCS8、i2d\_PKCS8\_PRIV\_KEY\_INFO 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d97d2） |
-| [0x1d981c](0x1d981c.c) | `FUN_001d981c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d985e、0x001d9856） |
-| [0x1d9874](0x1d9874.c) | `ASN1_primitive_new` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d9888） |
+| [0x1d97c0](0x1d97c0.c) | `i2d_PrivateKey` | 功能未能确认；可见对 EVP\_PKEY2PKCS8、i2d\_PKCS8\_PRIV\_KEY\_INFO 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d97d2） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x1d981c](0x1d981c.c) | `FUN_001d981c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d985e、0x001d9856） .text Thumb，入口 movw r2, #0x306。核对间接跳转目标及返回寄存器 |
+| [0x1d9874](0x1d9874.c) | `ASN1_primitive_new` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d9888） .text Thumb，入口 cbz r1, #0x1d98cc。核对间接跳转目标及返回寄存器 |
 | [0x1d991c](0x1d991c.c) | `ASN1_template_new` | 功能未能确认；可见对 sk\_new\_null、ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x1d9c24](0x1d9c24.c) | `ASN1_item_ex_new` | 功能未能确认；可见对 CRYPTO\_malloc、asn1\_do\_lock 的调用。 | 待确认 | — |
 | [0x1d9e24](0x1d9e24.c) | `ASN1_item_new` | 功能未能确认；可见对 ASN1\_item\_ex\_new 的调用。 | 待确认 | — |
-| [0x1d9e44](0x1d9e44.c) | `ASN1_primitive_free` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d9e58） |
-| [0x1d9ef8](0x1d9ef8.c) | `asn1_item_combine_free` | 功能未能确认；可见对 ASN1\_template\_free、ASN1\_primitive\_free 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001da064、0x001da024） |
+| [0x1d9e44](0x1d9e44.c) | `ASN1_primitive_free` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001d9e58） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1d9ef8](0x1d9ef8.c) | `asn1_item_combine_free` | 功能未能确认；可见对 ASN1\_template\_free、ASN1\_primitive\_free 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001da064、0x001da024） .text Thumb，入口 cmp r0, #0。核对间接跳转目标及返回寄存器 |
 | [0x1da0dc](0x1da0dc.c) | `ASN1_item_free` | 功能未能确认；可见对 asn1\_item\_combine\_free 的调用。 | 待确认 | — |
 | [0x1da0f4](0x1da0f4.c) | `ASN1_item_ex_free` | 将调用转交给 asn1\_item\_combine\_free。 | 已注释 | — |
 | [0x1da0fc](0x1da0fc.c) | `ASN1_template_free` | 功能未能确认；可见对 asn1\_item\_combine\_free、sk\_num 的调用。 | 待确认 | — |
@@ -8336,13 +8336,13 @@
 | [0x1e3cf4](0x1e3cf4.c) | `X509_chain_up_ref` | 功能未能确认；可见对 sk\_dup、sk\_num 的调用。 | 待确认 | — |
 | [0x1e3d3c](0x1e3d3c.c) | `X509_NAME_oneline` | 功能未能确认；可见对 BUF\_MEM\_new、BUF\_MEM\_grow 的调用。 | 待确认 | — |
 | [0x1e3ff0](0x1e3ff0.c) | `FUN_001e3ff0` | 功能未能确认；可见对 X509\_CRL\_get\_ext\_by\_NID、X509\_CRL\_get\_ext 的调用。 | 待确认 | — |
-| [0x1e4098](0x1e4098.c) | `FUN_001e4098` | 功能未能确认；可见对 X509\_check\_issued 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e40c2） |
-| [0x1e40cc](0x1e40cc.c) | `FUN_001e40cc` | 功能未能确认；可见对 X509\_policy\_check、ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e4110） |
+| [0x1e4098](0x1e4098.c) | `FUN_001e4098` | 功能未能确认；可见对 X509\_check\_issued 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e40c2） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1e40cc](0x1e40cc.c) | `FUN_001e40cc` | 功能未能确认；可见对 X509\_policy\_check、ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e4110） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1e41dc](0x1e41dc.c) | `FUN_001e41dc` | 功能未能确认；可见对 sk\_num、sk\_value 的调用。 | 待确认 | — |
 | [0x1e424c](0x1e424c.c) | `X509_time_adj_ex` | 功能未能确认；可见对 time、ASN1\_UTCTIME\_adj 的调用。 | 待确认 | — |
 | [0x1e42a8](0x1e42a8.c) | `X509_time_adj` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x1e42b4](0x1e42b4.c) | `X509_cmp_time` | 功能未能确认；可见对 \_\_ctype\_b\_loc、X509\_time\_adj 的调用。 | 待确认 | — |
-| [0x1e434c](0x1e434c.c) | `FUN_001e434c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e443c） |
+| [0x1e434c](0x1e434c.c) | `FUN_001e434c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e443c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1e44c0](0x1e44c0.c) | `X509_cmp_current_time` | 调用 X509\_cmp\_time 并返回其结果。 | 已注释 | — |
 | [0x1e44c8](0x1e44c8.c) | `FUN_001e44c8` | 功能未能确认；可见对 sk\_num、sk\_value 的调用。 | 待确认 | — |
 | [0x1e4a24](0x1e4a24.c) | `FUN_001e4a24` | 功能未能确认；可见对 sk\_num、sk\_value 的调用。 | 待确认 | — |
@@ -8472,13 +8472,13 @@
 | [0x1e7120](0x1e7120.c) | `FUN_001e7120` | 功能未能确认；可见对 sk\_find、sk\_num 的调用。 | 待确认 | — |
 | [0x1e71b4](0x1e71b4.c) | `X509_LOOKUP_new` | 功能未能确认；可见对 CRYPTO\_malloc、CRYPTO\_free 的调用。 | 待确认 | — |
 | [0x1e71f0](0x1e71f0.c) | `X509_LOOKUP_free` | 功能未能确认；可见对 CRYPTO\_free 的调用。 | 待确认 | — |
-| [0x1e720c](0x1e720c.c) | `X509_LOOKUP_init` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e7214） |
-| [0x1e7220](0x1e7220.c) | `X509_LOOKUP_shutdown` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e7228） |
-| [0x1e7234](0x1e7234.c) | `X509_LOOKUP_ctrl` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e7244） |
-| [0x1e7254](0x1e7254.c) | `X509_LOOKUP_by_subject` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e7266） |
-| [0x1e7270](0x1e7270.c) | `X509_LOOKUP_by_issuer_serial` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e7280） |
-| [0x1e728c](0x1e728c.c) | `X509_LOOKUP_by_fingerprint` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e729c） |
-| [0x1e72a8](0x1e72a8.c) | `X509_LOOKUP_by_alias` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e72b8） |
+| [0x1e720c](0x1e720c.c) | `X509_LOOKUP_init` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e7214） .text Thumb，入口 ldr r3, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x1e7220](0x1e7220.c) | `X509_LOOKUP_shutdown` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e7228） .text Thumb，入口 ldr r3, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x1e7234](0x1e7234.c) | `X509_LOOKUP_ctrl` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e7244） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x1e7254](0x1e7254.c) | `X509_LOOKUP_by_subject` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e7266） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x1e7270](0x1e7270.c) | `X509_LOOKUP_by_issuer_serial` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e7280） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x1e728c](0x1e728c.c) | `X509_LOOKUP_by_fingerprint` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e729c） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x1e72a8](0x1e72a8.c) | `X509_LOOKUP_by_alias` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e72b8） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x1e72c4](0x1e72c4.c) | `X509_STORE_new` | 功能未能确认；可见对 CRYPTO\_malloc、sk\_new 的调用。 | 待确认 | — |
 | [0x1e7348](0x1e7348.c) | `X509_STORE_free` | 功能未能确认；可见对 CRYPTO\_add\_lock、sk\_num 的调用。 | 待确认 | — |
 | [0x1e73d0](0x1e73d0.c) | `X509_STORE_add_lookup` | 功能未能确认；可见对 sk\_num、sk\_value 的调用。 | 待确认 | — |
@@ -8586,7 +8586,7 @@
 | [0x1e8870](0x1e8870.c) | `X509_TRUST_get_count` | 功能未能确认；可见对 sk\_num 的调用。 | 待确认 | — |
 | [0x1e888c](0x1e888c.c) | `X509_TRUST_get0` | 功能未能确认；可见对 sk\_value 的调用。 | 待确认 | — |
 | [0x1e88bc](0x1e88bc.c) | `X509_TRUST_get_by_id` | 功能未能确认；可见对 sk\_find 的调用。 | 待确认 | — |
-| [0x1e88f0](0x1e88f0.c) | `X509_check_trust` | 功能未能确认；可见对 X509\_TRUST\_get\_by\_id、X509\_TRUST\_get0 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e898e、0x001e89a6） |
+| [0x1e88f0](0x1e88f0.c) | `X509_check_trust` | 功能未能确认；可见对 X509\_TRUST\_get\_by\_id、X509\_TRUST\_get0 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001e898e、0x001e89a6） .text Thumb，入口 adds r3, r1, #1。核对间接跳转目标及返回寄存器 |
 | [0x1e89ac](0x1e89ac.c) | `X509_TRUST_set` | 功能未能确认；可见对 X509\_TRUST\_get\_by\_id、ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x1e89e4](0x1e89e4.c) | `X509_TRUST_add` | 功能未能确认；可见对 X509\_TRUST\_get\_by\_id、X509\_TRUST\_get0 的调用。 | 待确认 | — |
 | [0x1e8b14](0x1e8b14.c) | `X509_TRUST_cleanup` | 功能未能确认；可见对 CRYPTO\_free、sk\_pop\_free 的调用。 | 待确认 | — |
@@ -8777,7 +8777,7 @@
 | [0x1ee880](0x1ee880.c) | `X509_check_akid` | 功能未能确认；可见对 ASN1\_OCTET\_STRING\_cmp、X509\_get\_serialNumber 的调用。 | 待确认 | — |
 | [0x1ee8f4](0x1ee8f4.c) | `FUN_001ee8f4` | 功能未能确认；可见对 EVP\_sha1、X509\_digest 的调用。 | 待确认 | — |
 | [0x1eecf8](0x1eecf8.c) | `X509_check_ca` | 功能未能确认；可见对 CRYPTO\_lock 的调用。 | 待确认 | — |
-| [0x1eed74](0x1eed74.c) | `X509_check_purpose` | 功能未能确认；可见对 CRYPTO\_lock、X509\_PURPOSE\_get\_by\_id 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001eedba） |
+| [0x1eed74](0x1eed74.c) | `X509_check_purpose` | 功能未能确认；可见对 CRYPTO\_lock、X509\_PURPOSE\_get\_by\_id 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001eedba） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1eedd8](0x1eedd8.c) | `X509_check_issued` | 功能未能确认；可见对 X509\_get\_subject\_name、X509\_get\_issuer\_name 的调用。 | 待确认 | — |
 | [0x1eefb4](0x1eefb4.c) | `ACCESS_DESCRIPTION_free` | 将调用转交给 ASN1\_item\_free。 | 已注释 | — |
 | [0x1eefc8](0x1eefc8.c) | `d2i_ACCESS_DESCRIPTION` | 功能未能确认；可见对 ASN1\_item\_d2i 的调用。 | 待确认 | — |
@@ -9001,7 +9001,7 @@
 | [0x1fbd34](0x1fbd34.c) | `BN_mod_exp_mont_word` | 功能未能确认；可见对 ERR\_put\_error、\_\_aeabi\_uidivmod 的调用。 | 待确认 | — |
 | [0x1fbff0](0x1fbff0.c) | `BN_mod_exp` | 功能未能确认；可见对 BN\_mod\_exp\_mont\_word、BN\_mod\_exp\_mont 的调用。 | 待确认 | — |
 | [0x1fc064](0x1fc064.c) | `BN_mod_exp_simple` | 功能未能确认；可见对 ERR\_put\_error、BN\_num\_bits 的调用。 | 待确认 | — |
-| [0x1fc2c0](0x1fc2c0.c) | `BN_nnmod` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fc2f4） |
+| [0x1fc2c0](0x1fc2c0.c) | `BN_nnmod` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fc2f4） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1fc310](0x1fc310.c) | `BN_mod_add` | 功能未能确认；可见对 BN\_add、BN\_nnmod 的调用。 | 待确认 | — |
 | [0x1fc330](0x1fc330.c) | `bn_mod_add_fixed_top` | 功能未能确认；可见对 bn\_expand2、CRYPTO\_malloc 的调用。 | 待确认 | — |
 | [0x1fc5ac](0x1fc5ac.c) | `BN_mod_add_quick` | 功能未能确认；可见对 bn\_mod\_add\_fixed\_top 的调用。 | 待确认 | — |
@@ -9047,12 +9047,12 @@
 | [0x1fdea8](0x1fdea8.c) | `EC_GROUP_set_seed` | 功能未能确认；可见对 CRYPTO\_free、CRYPTO\_malloc 的调用。 | 待确认 | — |
 | [0x1fdef4](0x1fdef4.c) | `EC_GROUP_get0_seed` | 功能未能确认。 | 待确认 | — |
 | [0x1fdef8](0x1fdef8.c) | `EC_GROUP_get_seed_len` | 读取并返回 param\_1 偏移 0x40 处的字段。 | 已注释 | — |
-| [0x1fdefc](0x1fdefc.c) | `EC_GROUP_set_curve_GFp` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fdf0e） |
-| [0x1fdf30](0x1fdf30.c) | `EC_GROUP_get_curve_GFp` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fdf42） |
-| [0x1fdf64](0x1fdf64.c) | `EC_GROUP_set_curve_GF2m` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fdf76） |
-| [0x1fdf98](0x1fdf98.c) | `EC_GROUP_get_curve_GF2m` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fdfaa） |
-| [0x1fdfcc](0x1fdfcc.c) | `EC_GROUP_get_degree` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fdfde） |
-| [0x1fe000](0x1fe000.c) | `EC_GROUP_check_discriminant` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fe012） |
+| [0x1fdefc](0x1fdefc.c) | `EC_GROUP_set_curve_GFp` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fdf0e） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1fdf30](0x1fdf30.c) | `EC_GROUP_get_curve_GFp` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fdf42） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1fdf64](0x1fdf64.c) | `EC_GROUP_set_curve_GF2m` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fdf76） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1fdf98](0x1fdf98.c) | `EC_GROUP_get_curve_GF2m` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fdfaa） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1fdfcc](0x1fdfcc.c) | `EC_GROUP_get_degree` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fdfde） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1fe000](0x1fe000.c) | `EC_GROUP_check_discriminant` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fe012） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1fe034](0x1fe034.c) | `EC_EX_DATA_set_data` | 功能未能确认；可见对 ERR\_put\_error、CRYPTO\_malloc 的调用。 | 待确认 | — |
 | [0x1fe0c0](0x1fe0c0.c) | `EC_EX_DATA_get_data` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x1fe0e8](0x1fe0e8.c) | `EC_EX_DATA_free_data` | 功能未能确认；可见对 CRYPTO\_free 的调用。 | 待确认 | — |
@@ -9069,32 +9069,32 @@
 | [0x1fe250](0x1fe250.c) | `EC_GROUP_free` | 功能未能确认；可见对 EC\_EX\_DATA\_free\_all\_data、BN\_MONT\_CTX\_free 的调用。 | 待确认 | — |
 | [0x1fe2ac](0x1fe2ac.c) | `EC_POINT_clear_free` | 功能未能确认；可见对 OPENSSL\_cleanse、CRYPTO\_free 的调用。 | 待确认 | — |
 | [0x1fe2d8](0x1fe2d8.c) | `EC_GROUP_clear_free` | 功能未能确认；可见对 EC\_EX\_DATA\_clear\_free\_all\_data、BN\_MONT\_CTX\_free 的调用。 | 待确认 | — |
-| [0x1fe350](0x1fe350.c) | `EC_POINT_copy` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fe36c） |
-| [0x1fe3b0](0x1fe3b0.c) | `EC_GROUP_copy` | 功能未能确认；可见对 ERR\_put\_error、EC\_EX\_DATA\_free\_all\_data 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fe4c6） |
+| [0x1fe350](0x1fe350.c) | `EC_POINT_copy` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fe36c） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1fe3b0](0x1fe3b0.c) | `EC_GROUP_copy` | 功能未能确认；可见对 ERR\_put\_error、EC\_EX\_DATA\_free\_all\_data 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fe4c6） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1fe540](0x1fe540.c) | `EC_GROUP_dup` | 功能未能确认；可见对 EC\_GROUP\_new、EC\_GROUP\_copy 的调用。 | 待确认 | — |
 | [0x1fe570](0x1fe570.c) | `EC_GROUP_set_generator` | 功能未能确认；可见对 ERR\_put\_error、BN\_num\_bits 的调用。 | 待确认 | — |
 | [0x1fe7f0](0x1fe7f0.c) | `EC_POINT_dup` | 功能未能确认；可见对 EC\_POINT\_new、EC\_POINT\_copy 的调用。 | 待确认 | — |
 | [0x1fe820](0x1fe820.c) | `EC_POINT_method_of` | 功能未能确认。 | 待确认 | — |
-| [0x1fe824](0x1fe824.c) | `EC_POINT_set_to_infinity` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fe83a） |
-| [0x1fe878](0x1fe878.c) | `EC_POINT_set_Jprojective_coordinates_GFp` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fe890） |
-| [0x1fe8d0](0x1fe8d0.c) | `EC_POINT_get_Jprojective_coordinates_GFp` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fe8e8） |
-| [0x1fe928](0x1fe928.c) | `EC_POINT_get_affine_coordinates_GFp` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fe940） |
-| [0x1fe980](0x1fe980.c) | `EC_POINT_get_affine_coordinates_GF2m` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fe998） |
-| [0x1fe9d8](0x1fe9d8.c) | `EC_POINT_add` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fea16） |
-| [0x1fea3c](0x1fea3c.c) | `EC_POINT_dbl` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fea5a） |
-| [0x1fea98](0x1fea98.c) | `EC_POINT_invert` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001feab0） |
-| [0x1feaf0](0x1feaf0.c) | `EC_POINT_is_at_infinity` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001feb06） |
-| [0x1feb44](0x1feb44.c) | `EC_POINT_is_on_curve` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001feb5c） |
+| [0x1fe824](0x1fe824.c) | `EC_POINT_set_to_infinity` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fe83a） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1fe878](0x1fe878.c) | `EC_POINT_set_Jprojective_coordinates_GFp` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fe890） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1fe8d0](0x1fe8d0.c) | `EC_POINT_get_Jprojective_coordinates_GFp` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fe8e8） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1fe928](0x1fe928.c) | `EC_POINT_get_affine_coordinates_GFp` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fe940） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1fe980](0x1fe980.c) | `EC_POINT_get_affine_coordinates_GF2m` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fe998） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1fe9d8](0x1fe9d8.c) | `EC_POINT_add` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fea16） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1fea3c](0x1fea3c.c) | `EC_POINT_dbl` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fea5a） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1fea98](0x1fea98.c) | `EC_POINT_invert` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001feab0） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1feaf0](0x1feaf0.c) | `EC_POINT_is_at_infinity` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001feb06） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1feb44](0x1feb44.c) | `EC_POINT_is_on_curve` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001feb5c） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1feb9c](0x1feb9c.c) | `EC_POINT_set_affine_coordinates_GFp` | 功能未能确认；可见对 ERR\_put\_error、EC\_POINT\_is\_on\_curve 的调用。 | 待确认 | — |
 | [0x1fec30](0x1fec30.c) | `EC_POINT_set_affine_coordinates_GF2m` | 功能未能确认；可见对 ERR\_put\_error、EC\_POINT\_is\_on\_curve 的调用。 | 待确认 | — |
-| [0x1fecc4](0x1fecc4.c) | `EC_POINT_cmp` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fece2） |
+| [0x1fecc4](0x1fecc4.c) | `EC_POINT_cmp` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fece2） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1fed20](0x1fed20.c) | `EC_GROUP_cmp` | 功能未能确认；可见对 EC\_GROUP\_method\_of、EC\_METHOD\_get\_field\_type 的调用。 | 待确认 | — |
-| [0x1fef14](0x1fef14.c) | `EC_POINT_make_affine` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fef2c） |
-| [0x1fef6c](0x1fef6c.c) | `EC_POINTs_make_affine` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fefa6） |
-| [0x1fefe4](0x1fefe4.c) | `EC_POINTs_mul` | 功能未能确认；可见对 ec\_wNAF\_mul 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001feff2） |
+| [0x1fef14](0x1fef14.c) | `EC_POINT_make_affine` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fef2c） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1fef6c](0x1fef6c.c) | `EC_POINTs_make_affine` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001fefa6） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1fefe4](0x1fefe4.c) | `EC_POINTs_mul` | 功能未能确认；可见对 ec\_wNAF\_mul 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001feff2） .text Thumb，入口 push {r4}。核对非连续块和共享尾段 |
 | [0x1feffc](0x1feffc.c) | `EC_POINT_mul` | 功能未能确认；可见对 EC\_POINTs\_mul 的调用。 | 待确认 | — |
-| [0x1ff02c](0x1ff02c.c) | `EC_GROUP_precompute_mult` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001ff036） |
-| [0x1ff040](0x1ff040.c) | `EC_GROUP_have_precompute_mult` | 功能未能确认；可见对 EC\_EX\_DATA\_get\_data 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001ff04c） |
+| [0x1ff02c](0x1ff02c.c) | `EC_GROUP_precompute_mult` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x001ff036） .text Thumb，入口 ldr r3, \[r0\]。核对非连续块和共享尾段 |
+| [0x1ff040](0x1ff040.c) | `EC_GROUP_have_precompute_mult` | 功能未能确认；可见对 EC\_EX\_DATA\_get\_data 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001ff04c） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1ff058](0x1ff058.c) | `ec_group_get_curve` | 功能未能确认；可见对 EC\_GROUP\_method\_of、EC\_METHOD\_get\_field\_type 的调用。 | 待确认 | — |
 | [0x1ff0ac](0x1ff0ac.c) | `ec_point_get_affine_coordinates` | 功能未能确认；可见对 EC\_GROUP\_method\_of、EC\_METHOD\_get\_field\_type 的调用。 | 待确认 | — |
 | [0x1ff100](0x1ff100.c) | `EC_GROUP_new_curve_GFp` | 功能未能确认；可见对 EC\_GFp\_nist\_method、EC\_GROUP\_new 的调用。 | 待确认 | — |
@@ -9161,7 +9161,7 @@
 | [0x204f24](0x204f24.c) | `ec_GF2m_simple_oct2point` | 功能未能确认；可见对 ERR\_put\_error、EC\_POINT\_set\_to\_infinity 的调用。 | 待确认 | — |
 | [0x205194](0x205194.c) | `RSA_sign` | 功能未能确认；可见对 ERR\_put\_error、RSA\_size 的调用。 | 待确认 | — |
 | [0x205314](0x205314.c) | `int_rsa_verify` | 功能未能确认；可见对 RSA\_size、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x2055d4](0x2055d4.c) | `RSA_verify` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002055fa） |
+| [0x2055d4](0x2055d4.c) | `RSA_verify` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002055fa） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
 | [0x205638](0x205638.c) | `FUN_00205638` | 功能未能确认；可见对 i2d\_RSAPublicKey、OBJ\_nid2obj 的调用。 | 待确认 | — |
 | [0x205684](0x205684.c) | `FUN_00205684` | 功能未能确认；可见对 d2i\_RSAPrivateKey、ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x205a44](0x205a44.c) | `FUN_00205a44` | 功能未能确认；可见对 OBJ\_obj2nid、BIO\_puts 的调用。 | 待确认 | — |
@@ -9195,17 +9195,17 @@
 | [0x208f3c](0x208f3c.c) | `FUN_00208f3c` | 功能未能确认；可见对 EC\_KEY\_get0\_group、ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x209278](0x209278.c) | `FUN_00209278` | 功能未能确认；可见对 ecdsa\_check、EC\_KEY\_get0\_group 的调用。 | 待确认 | — |
 | [0x209580](0x209580.c) | `ECDSA_OpenSSL` | 功能未能确认。 | 待确认 | — |
-| [0x20958c](0x20958c.c) | `ECDSA_do_sign_ex` | 功能未能确认；可见对 ecdsa\_check 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x002095ba） |
+| [0x20958c](0x20958c.c) | `ECDSA_do_sign_ex` | 功能未能确认；可见对 ecdsa\_check 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x002095ba） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2095c0](0x2095c0.c) | `ECDSA_do_sign` | 调用 ECDSA\_do\_sign\_ex 并返回其结果。 | 已注释 | — |
 | [0x2095d4](0x2095d4.c) | `ECDSA_sign_ex` | 功能未能确认；可见对 RAND\_seed、ECDSA\_do\_sign\_ex 的调用。 | 待确认 | — |
 | [0x209618](0x209618.c) | `ECDSA_sign` | 调用 ECDSA\_sign\_ex 并返回其结果。 | 已注释 | — |
-| [0x209634](0x209634.c) | `ECDSA_sign_setup` | 功能未能确认；可见对 ecdsa\_check 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0020965c） |
-| [0x209664](0x209664.c) | `ECDSA_do_verify` | 功能未能确认；可见对 ecdsa\_check 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0020968e） |
+| [0x209634](0x209634.c) | `ECDSA_sign_setup` | 功能未能确认；可见对 ecdsa\_check 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0020965c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x209664](0x209664.c) | `ECDSA_do_verify` | 功能未能确认；可见对 ecdsa\_check 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0020968e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x209694](0x209694.c) | `ECDSA_verify` | 功能未能确认；可见对 ECDSA\_SIG\_new、d2i\_ECDSA\_SIG 的调用。 | 待确认 | — |
 | [0x209734](0x209734.c) | `FUN_00209734` | 功能未能确认；可见对 BN\_num\_bits、ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x2098a0](0x2098a0.c) | `FUN_002098a0` | 功能未能确认；可见对 BN\_num\_bits、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x209a58](0x209a58.c) | `DH_generate_key` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x00209a5c） |
-| [0x209a60](0x209a60.c) | `DH_compute_key` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x00209a64） |
+| [0x209a58](0x209a58.c) | `DH_generate_key` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x00209a5c） .text Thumb，入口 ldr r3, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
+| [0x209a60](0x209a60.c) | `DH_compute_key` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x00209a64） .text Thumb，入口 ldr r3, \[r2, #0x44\]。核对间接跳转目标及返回寄存器 |
 | [0x209a68](0x209a68.c) | `DH_compute_key_padded` | 功能未能确认；可见对 BN\_num\_bits、memmove 的调用。 | 待确认 | — |
 | [0x209ab0](0x209ab0.c) | `DH_OpenSSL` | 功能未能确认。 | 待确认 | — |
 | [0x209abc](0x209abc.c) | `DH_check` | 功能未能确认；可见对 BN\_CTX\_new、BN\_CTX\_start 的调用。 | 待确认 | — |
@@ -9217,7 +9217,7 @@
 | [0x20bc28](0x20bc28.c) | `DH_get_2048_224` | 功能未能确认；可见对 DH\_new、BN\_dup 的调用。 | 待确认 | — |
 | [0x20bc74](0x20bc74.c) | `DH_get_2048_256` | 功能未能确认；可见对 DH\_new、BN\_dup 的调用。 | 待确认 | — |
 | [0x20bcc0](0x20bcc0.c) | `DH_KDF_X9_42` | 功能未能确认；可见对 EVP\_MD\_size、EVP\_MD\_CTX\_init 的调用。 | 待确认 | — |
-| [0x20bec8](0x20bec8.c) | `ECDH_compute_key` | 功能未能确认；可见对 ecdh\_check 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0020befa） |
+| [0x20bec8](0x20bec8.c) | `ECDH_compute_key` | 功能未能确认；可见对 ecdh\_check 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0020befa） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x20bf00](0x20bf00.c) | `ECDH_KDF_X9_62` | 功能未能确认；可见对 EVP\_MD\_size、EVP\_MD\_CTX\_init 的调用。 | 待确认 | — |
 | [0x20bfe4](0x20bfe4.c) | `DSO_set_default_method` | 将 meth 写入 DAT\_00372d50。 | 已注释 | — |
 | [0x20bff0](0x20bff0.c) | `DSO_get_default_method` | 返回全局数据 DAT\_00372d50。 | 已注释 | — |
@@ -9230,16 +9230,16 @@
 | [0x20c174](0x20c174.c) | `DSO_up_ref` | 功能未能确认；可见对 ERR\_put\_error、CRYPTO\_add\_lock 的调用。 | 待确认 | — |
 | [0x20c1b4](0x20c1b4.c) | `DSO_bind_var` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x20c220](0x20c220.c) | `DSO_bind_func` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x20c290](0x20c290.c) | `DSO_ctrl` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0020c2ba） |
+| [0x20c290](0x20c290.c) | `DSO_ctrl` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0020c2ba） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x20c30c](0x20c30c.c) | `DSO_set_name_converter` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x20c344](0x20c344.c) | `DSO_get_filename` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x20c370](0x20c370.c) | `DSO_set_filename` | 功能未能确认；可见对 ERR\_put\_error、strlen 的调用。 | 待确认 | — |
 | [0x20c41c](0x20c41c.c) | `DSO_load` | 功能未能确认；可见对 DSO\_new\_method、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x20c52c](0x20c52c.c) | `DSO_merge` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0020c54a） |
+| [0x20c52c](0x20c52c.c) | `DSO_merge` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0020c54a） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
 | [0x20c574](0x20c574.c) | `DSO_convert_filename` | 功能未能确认；可见对 ERR\_put\_error、strlen 的调用。 | 待确认 | — |
 | [0x20c628](0x20c628.c) | `DSO_get_loaded_filename` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x20c654](0x20c654.c) | `DSO_pathbyaddr` | 功能未能确认；可见对 DSO\_METHOD\_openssl、ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0020c66e） |
-| [0x20c6a4](0x20c6a4.c) | `DSO_global_lookup` | 功能未能确认；可见对 DSO\_METHOD\_openssl、ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0020c6c0） |
+| [0x20c654](0x20c654.c) | `DSO_pathbyaddr` | 功能未能确认；可见对 DSO\_METHOD\_openssl、ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0020c66e） .text Thumb，入口 ldr r3, \[pc, #0x44\]。核对间接跳转目标及返回寄存器 |
+| [0x20c6a4](0x20c6a4.c) | `DSO_global_lookup` | 功能未能确认；可见对 DSO\_METHOD\_openssl、ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0020c6c0） .text Thumb，入口 ldr r3, \[pc, #0x3c\]。核对间接跳转目标及返回寄存器 |
 | [0x20c6ec](0x20c6ec.c) | `DSO_METHOD_openssl` | 调用 DSO\_METHOD\_dlfcn 并返回其结果。 | 已注释 | — |
 | [0x20c6fc](0x20c6fc.c) | `ENGINE_unregister_ECDSA` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x20c70c](0x20c70c.c) | `ENGINE_register_ECDSA` | 功能未能确认；可见对 engine\_table\_register 的调用。 | 待确认 | — |
@@ -9440,10 +9440,10 @@
 | [0x214f30](0x214f30.c) | `X509V3_EXT_add_nconf` | 功能未能确认；可见对 X509V3\_EXT\_add\_nconf\_sk 的调用。 | 待确认 | — |
 | [0x214f3c](0x214f3c.c) | `X509V3_EXT_CRL_add_nconf` | 功能未能确认；可见对 X509V3\_EXT\_add\_nconf\_sk 的调用。 | 待确认 | — |
 | [0x214f48](0x214f48.c) | `X509V3_EXT_REQ_add_nconf` | 功能未能确认；可见对 X509V3\_EXT\_add\_nconf\_sk、X509\_REQ\_add\_extensions 的调用。 | 待确认 | — |
-| [0x214f90](0x214f90.c) | `X509V3_get_string` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00214faa） |
-| [0x214fcc](0x214fcc.c) | `X509V3_get_section` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00214fda） |
-| [0x215000](0x215000.c) | `X509V3_string_free` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0021500a） |
-| [0x215010](0x215010.c) | `X509V3_section_free` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0021501a） |
+| [0x214f90](0x214f90.c) | `X509V3_get_string` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00214faa） .text Thumb，入口 ldr r3, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
+| [0x214fcc](0x214fcc.c) | `X509V3_get_section` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00214fda） .text Thumb，入口 ldr r3, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
+| [0x215000](0x215000.c) | `X509V3_string_free` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0021500a） .text Thumb，入口 cbz r1, #0x21500c。核对间接跳转目标及返回寄存器 |
+| [0x215010](0x215010.c) | `X509V3_section_free` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0021501a） .text Thumb，入口 cbz r1, #0x21501c。核对间接跳转目标及返回寄存器 |
 | [0x215020](0x215020.c) | `X509V3_set_nconf` | 功能未能确认。 | 待确认 | — |
 | [0x215030](0x215030.c) | `X509V3_set_ctx` | 功能未能确认。 | 待确认 | — |
 | [0x215044](0x215044.c) | `X509V3_EXT_conf` | 功能未能确认；可见对 CONF\_set\_nconf、X509V3\_EXT\_nconf 的调用。 | 待确认 | — |
@@ -9472,11 +9472,11 @@
 | [0x2158cc](0x2158cc.c) | `CONF_set_nconf` | 功能未能确认；可见对 NCONF\_default 的调用。 | 待确认 | — |
 | [0x2158f8](0x2158f8.c) | `CONF_set_default_method` | 功能未能确认。 | 待确认 | — |
 | [0x215908](0x215908.c) | `NCONF_new` | 功能未能确认；可见对 NCONF\_default、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x21593c](0x21593c.c) | `NCONF_free` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x00215942） |
-| [0x215948](0x215948.c) | `NCONF_free_data` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x0021594e） |
+| [0x21593c](0x21593c.c) | `NCONF_free` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x00215942） .text Thumb，入口 cbz r0, #0x215944。核对间接跳转目标及返回寄存器 |
+| [0x215948](0x215948.c) | `NCONF_free_data` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x0021594e） .text Thumb，入口 cbz r0, #0x215950。核对间接跳转目标及返回寄存器 |
 | [0x215954](0x215954.c) | `CONF_free` | 功能未能确认；可见对 CONF\_set\_nconf、NCONF\_free\_data 的调用。 | 待确认 | — |
-| [0x21596c](0x21596c.c) | `NCONF_load` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0021597e） |
-| [0x2159a0](0x2159a0.c) | `NCONF_load_bio` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x002159b2） |
+| [0x21596c](0x21596c.c) | `NCONF_load` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0021597e） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2159a0](0x2159a0.c) | `NCONF_load_bio` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x002159b2） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2159d4](0x2159d4.c) | `CONF_load_bio` | 功能未能确认；可见对 CONF\_set\_nconf、NCONF\_load\_bio 的调用。 | 待确认 | — |
 | [0x2159f8](0x2159f8.c) | `CONF_load` | 功能未能确认；可见对 BIO\_new\_file、ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x215a48](0x215a48.c) | `CONF_load_fp` | 功能未能确认；可见对 BIO\_new\_fp、ERR\_put\_error 的调用。 | 待确认 | — |
@@ -9487,7 +9487,7 @@
 | [0x215bbc](0x215bbc.c) | `CONF_get_string` | 功能未能确认；可见对 CONF\_set\_nconf、NCONF\_get\_string 的调用。 | 待确认 | — |
 | [0x215be0](0x215be0.c) | `NCONF_get_number_e` | 功能未能确认；可见对 ERR\_put\_error、NCONF\_get\_string 的调用。 | 待确认 | — |
 | [0x215c44](0x215c44.c) | `CONF_get_number` | 功能未能确认；可见对 CONF\_set\_nconf、NCONF\_get\_number\_e 的调用。 | 待确认 | — |
-| [0x215c74](0x215c74.c) | `NCONF_dump_bio` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00215c86） |
+| [0x215c74](0x215c74.c) | `NCONF_dump_bio` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00215c86） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x215ca8](0x215ca8.c) | `CONF_dump_bio` | 功能未能确认；可见对 CONF\_set\_nconf、NCONF\_dump\_bio 的调用。 | 待确认 | — |
 | [0x215cc4](0x215cc4.c) | `CONF_dump_fp` | 功能未能确认；可见对 BIO\_new\_fp、ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x215d0c](0x215d0c.c) | `NCONF_dump_fp` | 功能未能确认；可见对 BIO\_new\_fp、ERR\_put\_error 的调用。 | 待确认 | — |
@@ -9681,7 +9681,7 @@
 | [0x21c7ac](0x21c7ac.c) | `BN_kronecker` | 功能未能确认；可见对 BN\_CTX\_start、BN\_CTX\_get 的调用。 | 待确认 | — |
 | [0x21c948](0x21c948.c) | `BN_mod_sqrt` | 功能未能确认；可见对 ERR\_put\_error、BN\_is\_bit\_set 的调用。 | 待确认 | — |
 | [0x21cf08](0x21cf08.c) | `FUN_0021cf08` | 功能未能确认；可见对 BN\_rand、HintPreloadData 的调用。 | 待确认 | — |
-| [0x21d0bc](0x21d0bc.c) | `BN_GENCB_call` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x0021d0dc） |
+| [0x21d0bc](0x21d0bc.c) | `BN_GENCB_call` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x0021d0dc） .text Thumb，入口 cbz r0, #0x21d0ee。核对间接跳转目标及返回寄存器 |
 | [0x21d0fc](0x21d0fc.c) | `BN_is_prime_fasttest_ex` | 功能未能确认；可见对 BN\_value\_one、BN\_cmp 的调用。 | 待确认 | — |
 | [0x21d3c4](0x21d3c4.c) | `BN_generate_prime_ex` | 功能未能确认；可见对 BN\_CTX\_new、BN\_CTX\_start 的调用。 | 待确认 | — |
 | [0x21d728](0x21d728.c) | `BN_is_prime_ex` | 调用 BN\_is\_prime\_fasttest\_ex 并返回其结果。 | 已注释 | — |
@@ -9732,7 +9732,7 @@
 | [0x2200f0](0x2200f0.c) | `RSA_padding_add_PKCS1_PSS_mgf1` | 功能未能确认；可见对 EVP\_MD\_size、ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x220520](0x220520.c) | `RSA_padding_add_PKCS1_PSS` | 调用 RSA\_padding\_add\_PKCS1\_PSS\_mgf1 并返回其结果。 | 已注释 | — |
 | [0x220534](0x220534.c) | `dsa_builtin_paramgen` | 功能未能确认；可见对 EVP\_sha1、EVP\_sha224 的调用。 | 待确认 | — |
-| [0x220b28](0x220b28.c) | `DSA_generate_parameters_ex` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00220b44） |
+| [0x220b28](0x220b28.c) | `DSA_generate_parameters_ex` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00220b44） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x220b94](0x220b94.c) | `dsa_builtin_paramgen2` | 功能未能确认；可见对 EVP\_MD\_CTX\_init、ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x221248](0x221248.c) | `dsa_paramgen_check_g` | 功能未能确认；可见对 BN\_CTX\_new、BN\_CTX\_start 的调用。 | 待确认 | — |
 | [0x2212f4](0x2212f4.c) | `DSA_generate_key` | 功能未能确认；可见对 BN\_CTX\_new、BN\_new 的调用。 | 待确认 | — |
@@ -9740,7 +9740,7 @@
 | [0x2213ec](0x2213ec.c) | `i2d_ECDSA_SIG` | 调用 ASN1\_item\_i2d 并返回其结果。 | 已注释 | — |
 | [0x221400](0x221400.c) | `ECDSA_SIG_new` | 功能未能确认；可见对 ASN1\_item\_new 的调用。 | 待确认 | — |
 | [0x221414](0x221414.c) | `ECDSA_SIG_free` | 将调用转交给 ASN1\_item\_free。 | 已注释 | — |
-| [0x221428](0x221428.c) | `DH_generate_parameters_ex` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0022143c） |
+| [0x221428](0x221428.c) | `DH_generate_parameters_ex` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0022143c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x22157c](0x22157c.c) | `FUN_0022157c` | 功能未能确认；可见对 ENGINE\_finish、CRYPTO\_free\_ex\_data 的调用。 | 待确认 | — |
 | [0x2215a8](0x2215a8.c) | `ECDH_set_default_method` | 将 param\_1 写入 DAT\_00373fec。 | 已注释 | — |
 | [0x2215b4](0x2215b4.c) | `ECDH_get_default_method` | 功能未能确认；可见对 ECDH\_OpenSSL 的调用。 | 待确认 | — |
@@ -10032,7 +10032,7 @@
 | [0x23553c](0x23553c.c) | `__cxxabiv1::__class_type_info::~__class_type_info` | 析构 \_\_class\_type\_info 对象。 | 已注释 | — |
 | [0x235550](0x235550.c) | `__cxxabiv1::__class_type_info::__do_dyncast` | 功能未能确认。 | 待确认 | — |
 | [0x235590](0x235590.c) | `__cxxabiv1::__class_type_info::__do_upcast` | 功能未能确认；可见将 8 写入 param\_3 偏移 0xc 处的操作。 | 待确认 | — |
-| [0x2355a8](0x2355a8.c) | `__cxxabiv1::__class_type_info::__do_catch` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x002355d0） |
+| [0x2355a8](0x2355a8.c) | `__cxxabiv1::__class_type_info::__do_catch` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x002355d0） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2355d4](0x2355d4.c) | `operator.new` | 分配对象存储空间。 | 已注释 | — |
 | [0x235620](0x235620.c) | `operator.delete` | 释放对象存储空间。 | 已注释 | — |
 | [0x235624](0x235624.c) | `std::_Hash_bytes` | 功能未能确认；检查条件 param\_2 == 2。 | 待确认 | — |
@@ -10045,9 +10045,9 @@
 | [0x235d28](0x235d28.c) | `operator.delete` | 释放对象存储空间。 | 已注释 | — |
 | [0x235d2c](0x235d2c.c) | `__cxxabiv1::__si_class_type_info::~__si_class_type_info` | 析构 \_\_si\_class\_type\_info 对象。 | 已注释 | — |
 | [0x235d4c](0x235d4c.c) | `__cxxabiv1::__si_class_type_info::~__si_class_type_info` | 析构 \_\_si\_class\_type\_info 对象。 | 已注释 | — |
-| [0x235d60](0x235d60.c) | `__cxxabiv1::__si_class_type_info::__do_find_public_src` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00235d80） |
-| [0x235d9c](0x235d9c.c) | `__cxxabiv1::__si_class_type_info::__do_dyncast` | 功能未能确认；检查条件 param\_1 &lt; 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00235df8） |
-| [0x235e20](0x235e20.c) | `__cxxabiv1::__si_class_type_info::__do_upcast` | 功能未能确认；可见对 \_\_class\_type\_info::\_\_do\_upcast 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00235e48） |
+| [0x235d60](0x235d60.c) | `__cxxabiv1::__si_class_type_info::__do_find_public_src` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00235d80） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x235d9c](0x235d9c.c) | `__cxxabiv1::__si_class_type_info::__do_dyncast` | 功能未能确认；检查条件 param\_1 &lt; 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00235df8） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x235e20](0x235e20.c) | `__cxxabiv1::__si_class_type_info::__do_upcast` | 功能未能确认；可见对 \_\_class\_type\_info::\_\_do\_upcast 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00235e48） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x235e4c](0x235e4c.c) | `__aeabi_atexit` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x235e58](0x235e58.c) | `__cxa_get_exception_ptr` | 读取并返回 param\_1 偏移 0x24 处的字段。 | 已注释 | — |
 | [0x235e5c](0x235e5c.c) | `__cxa_begin_catch` | 功能未能确认；可见对 std::terminate、\_Unwind\_Complete 的调用。 | 待确认 | — |
@@ -10180,7 +10180,7 @@
 | [0x239ff0](0x239ff0.c) | `std::ios::fill` | 功能未能确认；可见对 \_\_throw\_bad\_cast、\_M\_widen\_init 的调用。 | 待确认 | — |
 | [0x23a048](0x23a048.c) | `std::ios::fill` | 功能未能确认；可见对 \_\_throw\_bad\_cast、\_M\_widen\_init 的调用。 | 待确认 | — |
 | [0x23a0a4](0x23a0a4.c) | `std::ios::narrow` | 功能未能确认；可见对 \_\_throw\_bad\_cast 的调用。 | 待确认 | — |
-| [0x23a0fc](0x23a0fc.c) | `std::ios::widen` | 功能未能确认；可见对 \_\_throw\_bad\_cast、\_M\_widen\_init 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023a130） |
+| [0x23a0fc](0x23a0fc.c) | `std::ios::widen` | 功能未能确认；可见对 \_\_throw\_bad\_cast、\_M\_widen\_init 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023a130） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x23a140](0x23a140.c) | `std::ios::ios` | 构造 ios 对象。 | 已注释 | — |
 | [0x23a178](0x23a178.c) | `std::ios::set_rdbuf` | ios：设置 rdbuf。 | 已注释 | — |
 | [0x23a17c](0x23a17c.c) | `std::ios::_M_cache_locale` | 功能未能确认；可见将 0 写入 this 偏移 0x7c 处的操作。 | 待确认 | — |
@@ -10209,8 +10209,8 @@
 | [0x23a5e0](0x23a5e0.c) | `std::wios::rdbuf` | 功能未能确认；可见对 clear 的调用。 | 待确认 | — |
 | [0x23a5f0](0x23a5f0.c) | `std::wios::fill` | 功能未能确认；可见对 \_\_throw\_bad\_cast 的调用。 | 待确认 | — |
 | [0x23a61c](0x23a61c.c) | `std::wios::fill` | 功能未能确认；可见对 \_\_throw\_bad\_cast 的调用。 | 待确认 | — |
-| [0x23a64c](0x23a64c.c) | `std::wios::narrow` | 功能未能确认；可见对 \_\_throw\_bad\_cast 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023a656） |
-| [0x23a660](0x23a660.c) | `std::wios::widen` | 功能未能确认；可见对 \_\_throw\_bad\_cast 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023a66a） |
+| [0x23a64c](0x23a64c.c) | `std::wios::narrow` | 功能未能确认；可见对 \_\_throw\_bad\_cast 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023a656） .text Thumb，入口 ldr.w r0, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x23a660](0x23a660.c) | `std::wios::widen` | 功能未能确认；可见对 \_\_throw\_bad\_cast 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023a66a） .text Thumb，入口 ldr.w r0, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
 | [0x23a674](0x23a674.c) | `std::wios::wios` | 构造 wios 对象。 | 已注释 | — |
 | [0x23a6a8](0x23a6a8.c) | `std::wios::set_rdbuf` | wios：设置 rdbuf。 | 已注释 | — |
 | [0x23a6ac](0x23a6ac.c) | `std::wios::_M_cache_locale` | 功能未能确认；可见将 0 写入 this 偏移 0x80 处的操作。 | 待确认 | — |
@@ -10222,7 +10222,7 @@
 | [0x23a9a0](0x23a9a0.c) | `std::wios::swap` | wios：交换对象内容。 | 已注释 | — |
 | [0x23a9e0](0x23a9e0.c) | `std::wios::move` | 功能未能确认；可见对 ios\_base::\_M\_move、\_M\_cache\_locale 的调用。 | 待确认 | — |
 | [0x23aa0c](0x23aa0c.c) | `std::_Sp_counted_ptr<decltype(nullptr),(__gnu_cxx::_Lock_policy)2>::_M_dispose` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x23aa10](0x23aa10.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_base：销毁受管理的对象或存储。 | 已注释 | unresolved 跳转目标未完全恢复（0x0023aa14） |
+| [0x23aa10](0x23aa10.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_base：销毁受管理的对象或存储。 | 已注释 | unresolved 跳转目标未完全恢复（0x0023aa14） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x23aa18](0x23aa18.c) | `FUN_0023aa18` | 功能未能确认；通过 \*param\_1 + 8 处的函数指针间接调用。 | 待确认 | — |
 | [0x23aa54](0x23aa54.c) | `std::system_error::system_error` | 构造 system\_error 对象。 | 已注释 | — |
 | [0x23ab90](0x23ab90.c) | `std::thread::_State::~_State` | 析构 \_State 对象。 | 已注释 | — |
@@ -10478,36 +10478,36 @@
 | [0x23d424](0x23d424.c) | `std::codecvt_byname<char,char,__mbstate_t>::~codecvt_byname` | 析构 codecvt\_byname 对象。 | 已注释 | — |
 | [0x23d44c](0x23d44c.c) | `FUN_0023d44c` | 功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。 | 待确认 | — |
 | [0x23d4a0](0x23d4a0.c) | `std::collate<char>::do_compare` | 功能未能确认；可见对 \_M\_compare、strlen 的调用。 | 待确认 | — |
-| [0x23d584](0x23d584.c) | `FUN_0023d584` | 功能未能确认；可见对 \_M\_widen\_init 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023d5aa） |
+| [0x23d584](0x23d584.c) | `FUN_0023d584` | 功能未能确认；可见对 \_M\_widen\_init 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023d5aa） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x23d5b4](0x23d5b4.c) | `std::collate<char>::do_transform` | 功能未能确认；可见对 operator\_new\_\_、\_M\_transform 的调用。 | 待确认 | — |
 | [0x23d704](0x23d704.c) | `std::__convert_from_v` | 功能未能确认；可见对 \_\_uselocale、vsnprintf 的调用。 | 待确认 | — |
-| [0x23d740](0x23d740.c) | `std::ctype<char>::widen` | 功能未能确认；可见对 \_M\_widen\_init、memcpy 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023d78c） |
+| [0x23d740](0x23d740.c) | `std::ctype<char>::widen` | 功能未能确认；可见对 \_M\_widen\_init、memcpy 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023d78c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x23d798](0x23d798.c) | `std::__moneypunct_cache<char,false>::__moneypunct_cache` | 构造 \_\_moneypunct\_cache 对象。 | 已注释 | — |
 | [0x23d7e0](0x23d7e0.c) | `std::__moneypunct_cache<char,true>::__moneypunct_cache` | 构造 \_\_moneypunct\_cache 对象。 | 已注释 | — |
 | [0x23d828](0x23d828.c) | `std::moneypunct<char,false>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
 | [0x23d864](0x23d864.c) | `std::moneypunct<char,false>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
 | [0x23d89c](0x23d89c.c) | `std::moneypunct<char,false>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
-| [0x23d8d4](0x23d8d4.c) | `std::moneypunct<char,false>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023d8f6） |
-| [0x23d900](0x23d900.c) | `std::moneypunct<char,false>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023d922） |
+| [0x23d8d4](0x23d8d4.c) | `std::moneypunct<char,false>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023d8f6） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x23d900](0x23d900.c) | `std::moneypunct<char,false>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023d922） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
 | [0x23d92c](0x23d92c.c) | `std::moneypunct<char,false>::grouping` | 功能未能确认；可见对 std::string::string 的调用。 | 待确认 | — |
 | [0x23d964](0x23d964.c) | `std::moneypunct<char,false>::curr_symbol` | 功能未能确认；可见对 std::string::string 的调用。 | 待确认 | — |
 | [0x23d99c](0x23d99c.c) | `std::moneypunct<char,false>::positive_sign` | 功能未能确认；可见对 std::string::string 的调用。 | 待确认 | — |
 | [0x23d9d4](0x23d9d4.c) | `std::moneypunct<char,false>::negative_sign` | 功能未能确认；可见对 std::string::string 的调用。 | 待确认 | — |
-| [0x23da0c](0x23da0c.c) | `std::moneypunct<char,false>::frac_digits` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023da2e） |
-| [0x23da38](0x23da38.c) | `std::moneypunct<char,false>::pos_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023da84） |
-| [0x23da90](0x23da90.c) | `std::moneypunct<char,false>::neg_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023dadc） |
+| [0x23da0c](0x23da0c.c) | `std::moneypunct<char,false>::frac_digits` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023da2e） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x23da38](0x23da38.c) | `std::moneypunct<char,false>::pos_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023da84） .text Thumb，入口 ldr r3, \[pc, #0x4c\]。核对间接跳转目标及返回寄存器 |
+| [0x23da90](0x23da90.c) | `std::moneypunct<char,false>::neg_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023dadc） .text Thumb，入口 ldr r3, \[pc, #0x4c\]。核对间接跳转目标及返回寄存器 |
 | [0x23dae8](0x23dae8.c) | `std::moneypunct<char,true>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
 | [0x23db24](0x23db24.c) | `std::moneypunct<char,true>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
 | [0x23db5c](0x23db5c.c) | `std::moneypunct<char,true>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
-| [0x23db94](0x23db94.c) | `std::moneypunct<char,true>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023dbb6） |
-| [0x23dbc0](0x23dbc0.c) | `std::moneypunct<char,true>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023dbe2） |
+| [0x23db94](0x23db94.c) | `std::moneypunct<char,true>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023dbb6） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x23dbc0](0x23dbc0.c) | `std::moneypunct<char,true>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023dbe2） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
 | [0x23dbec](0x23dbec.c) | `std::moneypunct<char,true>::grouping` | 功能未能确认；可见对 std::string::string 的调用。 | 待确认 | — |
 | [0x23dc24](0x23dc24.c) | `std::moneypunct<char,true>::curr_symbol` | 功能未能确认；可见对 std::string::string 的调用。 | 待确认 | — |
 | [0x23dc5c](0x23dc5c.c) | `std::moneypunct<char,true>::positive_sign` | 功能未能确认；可见对 std::string::string 的调用。 | 待确认 | — |
 | [0x23dc94](0x23dc94.c) | `std::moneypunct<char,true>::negative_sign` | 功能未能确认；可见对 std::string::string 的调用。 | 待确认 | — |
-| [0x23dccc](0x23dccc.c) | `std::moneypunct<char,true>::frac_digits` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023dcee） |
-| [0x23dcf8](0x23dcf8.c) | `std::moneypunct<char,true>::pos_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023dd44） |
-| [0x23dd50](0x23dd50.c) | `std::moneypunct<char,true>::neg_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023dd9c） |
+| [0x23dccc](0x23dccc.c) | `std::moneypunct<char,true>::frac_digits` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023dcee） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x23dcf8](0x23dcf8.c) | `std::moneypunct<char,true>::pos_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023dd44） .text Thumb，入口 ldr r3, \[pc, #0x4c\]。核对间接跳转目标及返回寄存器 |
+| [0x23dd50](0x23dd50.c) | `std::moneypunct<char,true>::neg_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023dd9c） .text Thumb，入口 ldr r3, \[pc, #0x4c\]。核对间接跳转目标及返回寄存器 |
 | [0x23dda8](0x23dda8.c) | `std::moneypunct_byname<char,false>::moneypunct_byname` | 构造 moneypunct\_byname 对象。 | 已注释 | — |
 | [0x23de40](0x23de40.c) | `std::moneypunct_byname<char,false>::moneypunct_byname` | 构造 moneypunct\_byname 对象。 | 已注释 | — |
 | [0x23ded8](0x23ded8.c) | `std::moneypunct_byname<char,true>::moneypunct_byname` | 构造 moneypunct\_byname 对象。 | 已注释 | — |
@@ -10522,8 +10522,8 @@
 | [0x23e160](0x23e160.c) | `std::numpunct<char>::numpunct` | 构造 numpunct 对象。 | 已注释 | — |
 | [0x23e198](0x23e198.c) | `std::numpunct<char>::numpunct` | 构造 numpunct 对象。 | 已注释 | — |
 | [0x23e1d0](0x23e1d0.c) | `std::numpunct<char>::numpunct` | 构造 numpunct 对象。 | 已注释 | — |
-| [0x23e208](0x23e208.c) | `std::numpunct<char>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023e22c） |
-| [0x23e238](0x23e238.c) | `std::numpunct<char>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023e25c） |
+| [0x23e208](0x23e208.c) | `std::numpunct<char>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023e22c） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
+| [0x23e238](0x23e238.c) | `std::numpunct<char>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023e25c） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
 | [0x23e268](0x23e268.c) | `std::numpunct<char>::grouping` | 功能未能确认；可见对 std::string::string 的调用。 | 待确认 | — |
 | [0x23e2a0](0x23e2a0.c) | `std::numpunct<char>::truename` | 功能未能确认；可见对 std::string::string 的调用。 | 待确认 | — |
 | [0x23e2d8](0x23e2d8.c) | `std::numpunct<char>::falsename` | 功能未能确认；可见对 std::string::string 的调用。 | 待确认 | — |
@@ -10558,7 +10558,7 @@
 | [0x23e940](0x23e940.c) | `std::time_put_byname<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::time_put_byname` | 构造 time\_put\_byname 对象。 | 已注释 | — |
 | [0x23e964](0x23e964.c) | `std::time_put_byname<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::time_put_byname` | 构造 time\_put\_byname 对象。 | 已注释 | — |
 | [0x23e988](0x23e988.c) | `std::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::time_get` | 构造 time\_get 对象。 | 已注释 | — |
-| [0x23e9ac](0x23e9ac.c) | `std::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::date_order` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0023e9b0） |
+| [0x23e9ac](0x23e9ac.c) | `std::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::date_order` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0023e9b0） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x23e9b4](0x23e9b4.c) | `std::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::get_time` | time\_get：读取 time。 | 已注释 | — |
 | [0x23e9ec](0x23e9ec.c) | `std::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::get_date` | time\_get：读取 date。 | 已注释 | — |
 | [0x23ea24](0x23ea24.c) | `std::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::get_weekday` | time\_get：读取 weekday。 | 已注释 | — |
@@ -10568,10 +10568,10 @@
 | [0x23eaf0](0x23eaf0.c) | `std::time_get_byname<char,std::istreambuf_iterator<char,std::char_traits<char>>>::time_get_byname` | 构造 time\_get\_byname 对象。 | 已注释 | — |
 | [0x23eb14](0x23eb14.c) | `std::messages<char>::messages` | 构造 messages 对象。 | 已注释 | — |
 | [0x23eb50](0x23eb50.c) | `std::messages<char>::messages` | 构造 messages 对象。 | 已注释 | — |
-| [0x23ebc4](0x23ebc4.c) | `std::messages<char>::open` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0023ebc8） |
-| [0x23ebcc](0x23ebcc.c) | `std::messages<char>::open` | 功能未能确认；可见对 bindtextdomain 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023ebea） |
+| [0x23ebc4](0x23ebc4.c) | `std::messages<char>::open` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0023ebc8） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x23ebcc](0x23ebcc.c) | `std::messages<char>::open` | 功能未能确认；可见对 bindtextdomain 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0023ebea） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x23ebec](0x23ebec.c) | `std::messages<char>::get` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x23ec08](0x23ec08.c) | `std::messages<char>::close` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0023ec0c） |
+| [0x23ec08](0x23ec08.c) | `std::messages<char>::close` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0023ec0c） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x23ec10](0x23ec10.c) | `std::messages<char>::_M_convert_to_char` | 返回表达式 \*(undefined4 \*)param\_1 的值。 | 已注释 | — |
 | [0x23ec14](0x23ec14.c) | `std::messages<char>::_M_convert_from_char` | 功能未能确认。 | 待确认 | — |
 | [0x23ec2c](0x23ec2c.c) | `std::messages_byname<char>::messages_byname` | 构造 messages\_byname 对象。 | 已注释 | — |
@@ -10581,9 +10581,9 @@
 | [0x23ed58](0x23ed58.c) | `std::codecvt_byname<char,char,__mbstate_t>::codecvt_byname` | 构造 codecvt\_byname 对象。 | 已注释 | — |
 | [0x23edc0](0x23edc0.c) | `std::collate<char>::collate` | 构造 collate 对象。 | 已注释 | — |
 | [0x23edf4](0x23edf4.c) | `std::collate<char>::collate` | 构造 collate 对象。 | 已注释 | — |
-| [0x23ee28](0x23ee28.c) | `std::collate<char>::compare` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0023ee34） |
+| [0x23ee28](0x23ee28.c) | `std::collate<char>::compare` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0023ee34） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x23ee38](0x23ee38.c) | `std::collate<char>::transform` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x23ee48](0x23ee48.c) | `std::collate<char>::hash` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0023ee4c） |
+| [0x23ee48](0x23ee48.c) | `std::collate<char>::hash` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0023ee4c） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x23ee50](0x23ee50.c) | `std::collate_byname<char>::collate_byname` | 构造 collate\_byname 对象。 | 已注释 | — |
 | [0x23eed8](0x23eed8.c) | `std::collate_byname<char>::collate_byname` | 构造 collate\_byname 对象。 | 已注释 | — |
 | [0x23ef60](0x23ef60.c) | `std::use_facet<std::ctype<char>>` | 功能未能确认；可见对 locale::id::\_M\_id、\_\_throw\_bad\_cast 的调用。 | 待确认 | — |
@@ -10745,27 +10745,27 @@
 | [0x248868](0x248868.c) | `std::__cxx11::moneypunct<wchar_t,false>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
 | [0x2488a4](0x2488a4.c) | `std::__cxx11::moneypunct<wchar_t,false>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
 | [0x2488dc](0x2488dc.c) | `std::__cxx11::moneypunct<wchar_t,false>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
-| [0x248914](0x248914.c) | `std::__cxx11::moneypunct<wchar_t,false>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00248936） |
-| [0x248940](0x248940.c) | `std::__cxx11::moneypunct<wchar_t,false>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00248962） |
+| [0x248914](0x248914.c) | `std::__cxx11::moneypunct<wchar_t,false>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00248936） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x248940](0x248940.c) | `std::__cxx11::moneypunct<wchar_t,false>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00248962） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
 | [0x24896c](0x24896c.c) | `std::__cxx11::moneypunct<wchar_t,false>::grouping` | 功能未能确认；可见对 \_\_throw\_logic\_error、strlen 的调用。 | 待确认 | — |
 | [0x2489f4](0x2489f4.c) | `std::__cxx11::moneypunct<wchar_t,false>::curr_symbol` | 功能未能确认；可见对 wcslen 的调用。 | 待确认 | — |
 | [0x248a40](0x248a40.c) | `std::__cxx11::moneypunct<wchar_t,false>::positive_sign` | 功能未能确认；可见对 wcslen 的调用。 | 待确认 | — |
 | [0x248a8c](0x248a8c.c) | `std::__cxx11::moneypunct<wchar_t,false>::negative_sign` | 功能未能确认；可见对 wcslen 的调用。 | 待确认 | — |
-| [0x248ad8](0x248ad8.c) | `std::__cxx11::moneypunct<wchar_t,false>::frac_digits` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00248afa） |
-| [0x248b04](0x248b04.c) | `std::__cxx11::moneypunct<wchar_t,false>::pos_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00248b50） |
-| [0x248b5c](0x248b5c.c) | `std::__cxx11::moneypunct<wchar_t,false>::neg_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00248ba8） |
+| [0x248ad8](0x248ad8.c) | `std::__cxx11::moneypunct<wchar_t,false>::frac_digits` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00248afa） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x248b04](0x248b04.c) | `std::__cxx11::moneypunct<wchar_t,false>::pos_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00248b50） .text Thumb，入口 ldr r3, \[pc, #0x4c\]。核对间接跳转目标及返回寄存器 |
+| [0x248b5c](0x248b5c.c) | `std::__cxx11::moneypunct<wchar_t,false>::neg_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00248ba8） .text Thumb，入口 ldr r3, \[pc, #0x4c\]。核对间接跳转目标及返回寄存器 |
 | [0x248bb4](0x248bb4.c) | `std::__cxx11::moneypunct<wchar_t,true>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
 | [0x248bf0](0x248bf0.c) | `std::__cxx11::moneypunct<wchar_t,true>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
 | [0x248c28](0x248c28.c) | `std::__cxx11::moneypunct<wchar_t,true>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
-| [0x248c60](0x248c60.c) | `std::__cxx11::moneypunct<wchar_t,true>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00248c82） |
-| [0x248c8c](0x248c8c.c) | `std::__cxx11::moneypunct<wchar_t,true>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00248cae） |
+| [0x248c60](0x248c60.c) | `std::__cxx11::moneypunct<wchar_t,true>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00248c82） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x248c8c](0x248c8c.c) | `std::__cxx11::moneypunct<wchar_t,true>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00248cae） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
 | [0x248cb8](0x248cb8.c) | `std::__cxx11::moneypunct<wchar_t,true>::grouping` | 功能未能确认；可见对 \_\_throw\_logic\_error、strlen 的调用。 | 待确认 | — |
 | [0x248d40](0x248d40.c) | `std::__cxx11::moneypunct<wchar_t,true>::curr_symbol` | 功能未能确认；可见对 wcslen 的调用。 | 待确认 | — |
 | [0x248d8c](0x248d8c.c) | `std::__cxx11::moneypunct<wchar_t,true>::positive_sign` | 功能未能确认；可见对 wcslen 的调用。 | 待确认 | — |
 | [0x248dd8](0x248dd8.c) | `std::__cxx11::moneypunct<wchar_t,true>::negative_sign` | 功能未能确认；可见对 wcslen 的调用。 | 待确认 | — |
-| [0x248e24](0x248e24.c) | `std::__cxx11::moneypunct<wchar_t,true>::frac_digits` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00248e46） |
-| [0x248e50](0x248e50.c) | `std::__cxx11::moneypunct<wchar_t,true>::pos_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00248e9c） |
-| [0x248ea8](0x248ea8.c) | `std::__cxx11::moneypunct<wchar_t,true>::neg_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00248ef4） |
+| [0x248e24](0x248e24.c) | `std::__cxx11::moneypunct<wchar_t,true>::frac_digits` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00248e46） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x248e50](0x248e50.c) | `std::__cxx11::moneypunct<wchar_t,true>::pos_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00248e9c） .text Thumb，入口 ldr r3, \[pc, #0x4c\]。核对间接跳转目标及返回寄存器 |
+| [0x248ea8](0x248ea8.c) | `std::__cxx11::moneypunct<wchar_t,true>::neg_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00248ef4） .text Thumb，入口 ldr r3, \[pc, #0x4c\]。核对间接跳转目标及返回寄存器 |
 | [0x248f00](0x248f00.c) | `std::__cxx11::moneypunct_byname<wchar_t,false>::moneypunct_byname` | 构造 moneypunct\_byname 对象。 | 已注释 | — |
 | [0x248f98](0x248f98.c) | `std::__cxx11::moneypunct_byname<wchar_t,false>::moneypunct_byname` | 构造 moneypunct\_byname 对象。 | 已注释 | — |
 | [0x249030](0x249030.c) | `std::__cxx11::moneypunct_byname<wchar_t,true>::moneypunct_byname` | 构造 moneypunct\_byname 对象。 | 已注释 | — |
@@ -10783,8 +10783,8 @@
 | [0x249d08](0x249d08.c) | `std::__cxx11::numpunct<wchar_t>::numpunct` | 构造 numpunct 对象。 | 已注释 | — |
 | [0x249d40](0x249d40.c) | `std::__cxx11::numpunct<wchar_t>::numpunct` | 构造 numpunct 对象。 | 已注释 | — |
 | [0x249d78](0x249d78.c) | `std::__cxx11::numpunct<wchar_t>::numpunct` | 构造 numpunct 对象。 | 已注释 | — |
-| [0x249db0](0x249db0.c) | `std::__cxx11::numpunct<wchar_t>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00249dd2） |
-| [0x249ddc](0x249ddc.c) | `std::__cxx11::numpunct<wchar_t>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00249dfe） |
+| [0x249db0](0x249db0.c) | `std::__cxx11::numpunct<wchar_t>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00249dd2） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x249ddc](0x249ddc.c) | `std::__cxx11::numpunct<wchar_t>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00249dfe） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
 | [0x249e08](0x249e08.c) | `std::__cxx11::numpunct<wchar_t>::grouping` | 功能未能确认；可见对 \_\_throw\_logic\_error、strlen 的调用。 | 待确认 | — |
 | [0x249e90](0x249e90.c) | `std::__cxx11::numpunct<wchar_t>::truename` | 功能未能确认；可见对 wcslen 的调用。 | 待确认 | — |
 | [0x249edc](0x249edc.c) | `std::__cxx11::numpunct<wchar_t>::falsename` | 功能未能确认；可见对 wcslen 的调用。 | 待确认 | — |
@@ -10793,7 +10793,7 @@
 | [0x24a050](0x24a050.c) | `std::num_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::_M_extract_int[abi:cxx11]<unsigned_short>` | 功能未能确认；可见对 locale::id::\_M\_id、\_M\_cache 的调用。 | 待确认 | — |
 | [0x24a9ec](0x24a9ec.c) | `std::time_put_byname<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::time_put_byname` | 构造 time\_put\_byname 对象。 | 已注释 | — |
 | [0x24aa10](0x24aa10.c) | `std::__cxx11::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::time_get` | 构造 time\_get 对象。 | 已注释 | — |
-| [0x24aa34](0x24aa34.c) | `std::__cxx11::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::date_order` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0024aa38） |
+| [0x24aa34](0x24aa34.c) | `std::__cxx11::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::date_order` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0024aa38） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x24aa3c](0x24aa3c.c) | `std::__cxx11::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::get_time` | time\_get：读取 time。 | 已注释 | — |
 | [0x24aa74](0x24aa74.c) | `std::__cxx11::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::get_date` | time\_get：读取 date。 | 已注释 | — |
 | [0x24aaac](0x24aaac.c) | `std::__cxx11::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::get_weekday` | time\_get：读取 weekday。 | 已注释 | — |
@@ -10809,10 +10809,10 @@
 | [0x24b908](0x24b908.c) | `std::__cxx11::time_get_byname<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::time_get_byname` | 构造 time\_get\_byname 对象。 | 已注释 | — |
 | [0x24b92c](0x24b92c.c) | `std::__cxx11::messages<wchar_t>::messages` | 构造 messages 对象。 | 已注释 | — |
 | [0x24b968](0x24b968.c) | `std::__cxx11::messages<wchar_t>::messages` | 构造 messages 对象。 | 已注释 | — |
-| [0x24b9dc](0x24b9dc.c) | `std::__cxx11::messages<wchar_t>::open` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0024b9e0） |
-| [0x24b9e4](0x24b9e4.c) | `std::__cxx11::messages<wchar_t>::open` | 功能未能确认；可见对 bindtextdomain 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0024ba02） |
+| [0x24b9dc](0x24b9dc.c) | `std::__cxx11::messages<wchar_t>::open` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0024b9e0） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x24b9e4](0x24b9e4.c) | `std::__cxx11::messages<wchar_t>::open` | 功能未能确认；可见对 bindtextdomain 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0024ba02） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x24ba04](0x24ba04.c) | `std::__cxx11::messages<wchar_t>::get` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x24ba20](0x24ba20.c) | `std::__cxx11::messages<wchar_t>::close` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0024ba24） |
+| [0x24ba20](0x24ba20.c) | `std::__cxx11::messages<wchar_t>::close` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0024ba24） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x24ba28](0x24ba28.c) | `std::__cxx11::messages<wchar_t>::_M_convert_to_char` | 返回表达式 \*(undefined4 \*)param\_1 的值。 | 已注释 | — |
 | [0x24ba2c](0x24ba2c.c) | `std::__cxx11::messages<wchar_t>::_M_convert_from_char` | 功能未能确认。 | 待确认 | — |
 | [0x24ba3c](0x24ba3c.c) | `std::__cxx11::messages_byname<wchar_t>::messages_byname` | 构造 messages\_byname 对象。 | 已注释 | — |
@@ -10821,9 +10821,9 @@
 | [0x24bb00](0x24bb00.c) | `std::codecvt_byname<wchar_t,char,__mbstate_t>::codecvt_byname` | 构造 codecvt\_byname 对象。 | 已注释 | — |
 | [0x24bb68](0x24bb68.c) | `std::__cxx11::collate<wchar_t>::collate` | 构造 collate 对象。 | 已注释 | — |
 | [0x24bb9c](0x24bb9c.c) | `std::__cxx11::collate<wchar_t>::collate` | 构造 collate 对象。 | 已注释 | — |
-| [0x24bbd0](0x24bbd0.c) | `std::__cxx11::collate<wchar_t>::compare` | 功能未能确认；通过 \*param\_1 + LCHAR 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0024bbdc） |
+| [0x24bbd0](0x24bbd0.c) | `std::__cxx11::collate<wchar_t>::compare` | 功能未能确认；通过 \*param\_1 + LCHAR 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0024bbdc） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x24bbe0](0x24bbe0.c) | `std::__cxx11::collate<wchar_t>::transform` | 功能未能确认；通过 \*param\_2 + LCHAR 处的函数指针间接调用。 | 待确认 | — |
-| [0x24bbf0](0x24bbf0.c) | `std::__cxx11::collate<wchar_t>::hash` | 功能未能确认；通过 \*param\_1 + LCHAR 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0024bbf4） |
+| [0x24bbf0](0x24bbf0.c) | `std::__cxx11::collate<wchar_t>::hash` | 功能未能确认；通过 \*param\_1 + LCHAR 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0024bbf4） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x24bbf8](0x24bbf8.c) | `std::__cxx11::collate_byname<wchar_t>::collate_byname` | 构造 collate\_byname 对象。 | 已注释 | — |
 | [0x24bc80](0x24bc80.c) | `std::__cxx11::collate_byname<wchar_t>::collate_byname` | 构造 collate\_byname 对象。 | 已注释 | — |
 | [0x24bd08](0x24bd08.c) | `std::use_facet<std::__cxx11::collate<wchar_t>>` | 功能未能确认；可见对 locale::id::\_M\_id、\_\_throw\_bad\_cast 的调用。 | 待确认 | — |
@@ -10962,27 +10962,27 @@
 | [0x253f88](0x253f88.c) | `std::__cxx11::moneypunct<char,false>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
 | [0x253fc4](0x253fc4.c) | `std::__cxx11::moneypunct<char,false>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
 | [0x253ffc](0x253ffc.c) | `std::__cxx11::moneypunct<char,false>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
-| [0x254034](0x254034.c) | `std::__cxx11::moneypunct<char,false>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00254056） |
-| [0x254060](0x254060.c) | `std::__cxx11::moneypunct<char,false>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00254082） |
+| [0x254034](0x254034.c) | `std::__cxx11::moneypunct<char,false>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00254056） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x254060](0x254060.c) | `std::__cxx11::moneypunct<char,false>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00254082） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
 | [0x25408c](0x25408c.c) | `std::__cxx11::moneypunct<char,false>::grouping` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
 | [0x2540d4](0x2540d4.c) | `std::__cxx11::moneypunct<char,false>::curr_symbol` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
 | [0x25411c](0x25411c.c) | `std::__cxx11::moneypunct<char,false>::positive_sign` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
 | [0x254164](0x254164.c) | `std::__cxx11::moneypunct<char,false>::negative_sign` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
-| [0x2541ac](0x2541ac.c) | `std::__cxx11::moneypunct<char,false>::frac_digits` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x002541ce） |
-| [0x2541d8](0x2541d8.c) | `std::__cxx11::moneypunct<char,false>::pos_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00254224） |
-| [0x254230](0x254230.c) | `std::__cxx11::moneypunct<char,false>::neg_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0025427c） |
+| [0x2541ac](0x2541ac.c) | `std::__cxx11::moneypunct<char,false>::frac_digits` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x002541ce） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x2541d8](0x2541d8.c) | `std::__cxx11::moneypunct<char,false>::pos_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00254224） .text Thumb，入口 ldr r3, \[pc, #0x4c\]。核对间接跳转目标及返回寄存器 |
+| [0x254230](0x254230.c) | `std::__cxx11::moneypunct<char,false>::neg_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0025427c） .text Thumb，入口 ldr r3, \[pc, #0x4c\]。核对间接跳转目标及返回寄存器 |
 | [0x254288](0x254288.c) | `std::__cxx11::moneypunct<char,true>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
 | [0x2542c4](0x2542c4.c) | `std::__cxx11::moneypunct<char,true>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
 | [0x2542fc](0x2542fc.c) | `std::__cxx11::moneypunct<char,true>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
-| [0x254334](0x254334.c) | `std::__cxx11::moneypunct<char,true>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00254356） |
-| [0x254360](0x254360.c) | `std::__cxx11::moneypunct<char,true>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00254382） |
+| [0x254334](0x254334.c) | `std::__cxx11::moneypunct<char,true>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00254356） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x254360](0x254360.c) | `std::__cxx11::moneypunct<char,true>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00254382） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
 | [0x25438c](0x25438c.c) | `std::__cxx11::moneypunct<char,true>::grouping` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
 | [0x2543d4](0x2543d4.c) | `std::__cxx11::moneypunct<char,true>::curr_symbol` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
 | [0x25441c](0x25441c.c) | `std::__cxx11::moneypunct<char,true>::positive_sign` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
 | [0x254464](0x254464.c) | `std::__cxx11::moneypunct<char,true>::negative_sign` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
-| [0x2544ac](0x2544ac.c) | `std::__cxx11::moneypunct<char,true>::frac_digits` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x002544ce） |
-| [0x2544d8](0x2544d8.c) | `std::__cxx11::moneypunct<char,true>::pos_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00254524） |
-| [0x254530](0x254530.c) | `std::__cxx11::moneypunct<char,true>::neg_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0025457c） |
+| [0x2544ac](0x2544ac.c) | `std::__cxx11::moneypunct<char,true>::frac_digits` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x002544ce） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x2544d8](0x2544d8.c) | `std::__cxx11::moneypunct<char,true>::pos_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00254524） .text Thumb，入口 ldr r3, \[pc, #0x4c\]。核对间接跳转目标及返回寄存器 |
+| [0x254530](0x254530.c) | `std::__cxx11::moneypunct<char,true>::neg_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0025457c） .text Thumb，入口 ldr r3, \[pc, #0x4c\]。核对间接跳转目标及返回寄存器 |
 | [0x254588](0x254588.c) | `std::__cxx11::moneypunct_byname<char,false>::moneypunct_byname` | 构造 moneypunct\_byname 对象。 | 已注释 | — |
 | [0x254620](0x254620.c) | `std::__cxx11::moneypunct_byname<char,false>::moneypunct_byname` | 构造 moneypunct\_byname 对象。 | 已注释 | — |
 | [0x2546b8](0x2546b8.c) | `std::__cxx11::moneypunct_byname<char,true>::moneypunct_byname` | 构造 moneypunct\_byname 对象。 | 已注释 | — |
@@ -11000,8 +11000,8 @@
 | [0x25530c](0x25530c.c) | `std::__cxx11::numpunct<char>::numpunct` | 构造 numpunct 对象。 | 已注释 | — |
 | [0x255344](0x255344.c) | `std::__cxx11::numpunct<char>::numpunct` | 构造 numpunct 对象。 | 已注释 | — |
 | [0x25537c](0x25537c.c) | `std::__cxx11::numpunct<char>::numpunct` | 构造 numpunct 对象。 | 已注释 | — |
-| [0x2553b4](0x2553b4.c) | `std::__cxx11::numpunct<char>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x002553d8） |
-| [0x2553e4](0x2553e4.c) | `std::__cxx11::numpunct<char>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00255408） |
+| [0x2553b4](0x2553b4.c) | `std::__cxx11::numpunct<char>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x002553d8） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
+| [0x2553e4](0x2553e4.c) | `std::__cxx11::numpunct<char>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00255408） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
 | [0x255414](0x255414.c) | `std::__cxx11::numpunct<char>::grouping` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
 | [0x25545c](0x25545c.c) | `std::__cxx11::numpunct<char>::truename` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
 | [0x2554a4](0x2554a4.c) | `std::__cxx11::numpunct<char>::falsename` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
@@ -11015,7 +11015,7 @@
 | [0x2586b8](0x2586b8.c) | `std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::_M_extract_int[abi:cxx11]<unsigned_long_long>` | 功能未能确认；可见对 locale::id::\_M\_id、\_M\_cache 的调用。 | 待确认 | — |
 | [0x2590fc](0x2590fc.c) | `std::time_put_byname<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::time_put_byname` | 构造 time\_put\_byname 对象。 | 已注释 | — |
 | [0x259120](0x259120.c) | `std::__cxx11::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::time_get` | 构造 time\_get 对象。 | 已注释 | — |
-| [0x259144](0x259144.c) | `std::__cxx11::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::date_order` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00259148） |
+| [0x259144](0x259144.c) | `std::__cxx11::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::date_order` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00259148） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x25914c](0x25914c.c) | `std::__cxx11::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::get_time` | time\_get：读取 time。 | 已注释 | — |
 | [0x259184](0x259184.c) | `std::__cxx11::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::get_date` | time\_get：读取 date。 | 已注释 | — |
 | [0x2591bc](0x2591bc.c) | `std::__cxx11::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::get_weekday` | time\_get：读取 weekday。 | 已注释 | — |
@@ -11031,10 +11031,10 @@
 | [0x259ffc](0x259ffc.c) | `std::__cxx11::time_get_byname<char,std::istreambuf_iterator<char,std::char_traits<char>>>::time_get_byname` | 构造 time\_get\_byname 对象。 | 已注释 | — |
 | [0x25a020](0x25a020.c) | `std::__cxx11::messages<char>::messages` | 构造 messages 对象。 | 已注释 | — |
 | [0x25a05c](0x25a05c.c) | `std::__cxx11::messages<char>::messages` | 构造 messages 对象。 | 已注释 | — |
-| [0x25a0d0](0x25a0d0.c) | `std::__cxx11::messages<char>::open` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0025a0d4） |
-| [0x25a0d8](0x25a0d8.c) | `std::__cxx11::messages<char>::open` | 功能未能确认；可见对 bindtextdomain 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0025a0f6） |
+| [0x25a0d0](0x25a0d0.c) | `std::__cxx11::messages<char>::open` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0025a0d4） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x25a0d8](0x25a0d8.c) | `std::__cxx11::messages<char>::open` | 功能未能确认；可见对 bindtextdomain 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0025a0f6） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x25a0f8](0x25a0f8.c) | `std::__cxx11::messages<char>::get` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x25a114](0x25a114.c) | `std::__cxx11::messages<char>::close` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0025a118） |
+| [0x25a114](0x25a114.c) | `std::__cxx11::messages<char>::close` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0025a118） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x25a11c](0x25a11c.c) | `std::__cxx11::messages<char>::_M_convert_to_char` | 返回表达式 \*(undefined4 \*)param\_1 的值。 | 已注释 | — |
 | [0x25a120](0x25a120.c) | `std::__cxx11::messages<char>::_M_convert_from_char` | 功能未能确认。 | 待确认 | — |
 | [0x25a130](0x25a130.c) | `std::__cxx11::messages_byname<char>::messages_byname` | 构造 messages\_byname 对象。 | 已注释 | — |
@@ -11043,9 +11043,9 @@
 | [0x25a1f4](0x25a1f4.c) | `std::codecvt_byname<char,char,__mbstate_t>::codecvt_byname` | 构造 codecvt\_byname 对象。 | 已注释 | — |
 | [0x25a25c](0x25a25c.c) | `std::__cxx11::collate<char>::collate` | 构造 collate 对象。 | 已注释 | — |
 | [0x25a290](0x25a290.c) | `std::__cxx11::collate<char>::collate` | 构造 collate 对象。 | 已注释 | — |
-| [0x25a2c4](0x25a2c4.c) | `std::__cxx11::collate<char>::compare` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0025a2d0） |
+| [0x25a2c4](0x25a2c4.c) | `std::__cxx11::collate<char>::compare` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0025a2d0） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x25a2d4](0x25a2d4.c) | `std::__cxx11::collate<char>::transform` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x25a2e4](0x25a2e4.c) | `std::__cxx11::collate<char>::hash` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0025a2e8） |
+| [0x25a2e4](0x25a2e4.c) | `std::__cxx11::collate<char>::hash` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0025a2e8） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x25a2ec](0x25a2ec.c) | `std::__cxx11::collate_byname<char>::collate_byname` | 构造 collate\_byname 对象。 | 已注释 | — |
 | [0x25a374](0x25a374.c) | `std::__cxx11::collate_byname<char>::collate_byname` | 构造 collate\_byname 对象。 | 已注释 | — |
 | [0x25a3fc](0x25a3fc.c) | `std::use_facet<std::__cxx11::collate<char>>` | 功能未能确认；可见对 locale::id::\_M\_id、\_\_throw\_bad\_cast 的调用。 | 待确认 | — |
@@ -11113,11 +11113,11 @@
 | [0x25db3c](0x25db3c.c) | `FUN_0025db3c` | 功能未能确认；可见对 std::\_\_throw\_logic\_error 的调用。 | 待确认 | — |
 | [0x25dc24](0x25dc24.c) | `FUN_0025dc24` | 功能未能确认；可见对 std::\_\_throw\_logic\_error 的调用。 | 待确认 | — |
 | [0x25dd1c](0x25dd1c.c) | `FUN_0025dd1c` | 功能未能确认；可见对 std::\_\_throw\_logic\_error、wmemcpy 的调用。 | 待确认 | — |
-| [0x25ecbc](0x25ecbc.c) | `std::locale::facet::_M_remove_reference` | 功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0025ecf6） |
+| [0x25ecbc](0x25ecbc.c) | `std::locale::facet::_M_remove_reference` | 功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0025ecf6） .text Thumb，入口 ldr r3, \[pc, #0x38\]。核对间接跳转目标及返回寄存器 |
 | [0x25ed00](0x25ed00.c) | `std::__facet_shims::__numpunct_fill_cache<char>` | 功能未能确认；可见对 operator\_new\_\_、\_\_cxx11::string::copy 的调用。 | 待确认 | — |
 | [0x25edf4](0x25edf4.c) | `std::__facet_shims::__numpunct_fill_cache<wchar_t>` | 功能未能确认；可见对 operator\_new\_\_、\_\_cxx11::string::copy 的调用。 | 待确认 | — |
-| [0x25ef1c](0x25ef1c.c) | `std::__facet_shims::__collate_compare<char>` | 功能未能确认；通过 \*param\_2 + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0025ef34） |
-| [0x25ef38](0x25ef38.c) | `std::__facet_shims::__collate_compare<wchar_t>` | 功能未能确认；通过 \*param\_2 + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0025ef50） |
+| [0x25ef1c](0x25ef1c.c) | `std::__facet_shims::__collate_compare<char>` | 功能未能确认；通过 \*param\_2 + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0025ef34） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
+| [0x25ef38](0x25ef38.c) | `std::__facet_shims::__collate_compare<wchar_t>` | 功能未能确认；通过 \*param\_2 + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0025ef50） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
 | [0x25ef54](0x25ef54.c) | `std::__facet_shims::__collate_transform<char>` | 功能未能确认；通过 \*param\_2 + 0xc 处的函数指针间接调用。 | 待确认 | — |
 | [0x25efb0](0x25efb0.c) | `std::__facet_shims::__collate_transform<wchar_t>` | 功能未能确认；通过 \*param\_2 + 0xc 处的函数指针间接调用。 | 待确认 | — |
 | [0x25f010](0x25f010.c) | `std::__facet_shims::__moneypunct_fill_cache<char,true>` | 功能未能确认；可见对 operator\_new\_\_、\_\_cxx11::string::copy 的调用。 | 待确认 | — |
@@ -11128,10 +11128,10 @@
 | [0x25f65c](0x25f65c.c) | `std::__facet_shims::__messages_open<wchar_t>` | 功能未能确认；通过 \*param\_2 + 8 处的函数指针间接调用。 | 待确认 | — |
 | [0x25f6a0](0x25f6a0.c) | `std::__facet_shims::__messages_get<char>` | 功能未能确认；通过 \*param\_2 + 0xc 处的函数指针间接调用。 | 待确认 | — |
 | [0x25f734](0x25f734.c) | `std::__facet_shims::__messages_get<wchar_t>` | 功能未能确认；通过 \*param\_2 + 0xc 处的函数指针间接调用。 | 待确认 | — |
-| [0x25f7d4](0x25f7d4.c) | `std::__facet_shims::__messages_close<char>` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0025f7dc） |
-| [0x25f7e0](0x25f7e0.c) | `std::__facet_shims::__messages_close<wchar_t>` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0025f7e8） |
-| [0x25f7ec](0x25f7ec.c) | `std::__facet_shims::__time_get_dateorder<char>` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0025f7f2） |
-| [0x25f7f4](0x25f7f4.c) | `std::__facet_shims::__time_get_dateorder<wchar_t>` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0025f7fa） |
+| [0x25f7d4](0x25f7d4.c) | `std::__facet_shims::__messages_close<char>` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0025f7dc） .text Thumb，入口 mov r0, r1。核对间接跳转目标及返回寄存器 |
+| [0x25f7e0](0x25f7e0.c) | `std::__facet_shims::__messages_close<wchar_t>` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0025f7e8） .text Thumb，入口 mov r0, r1。核对间接跳转目标及返回寄存器 |
+| [0x25f7ec](0x25f7ec.c) | `std::__facet_shims::__time_get_dateorder<char>` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0025f7f2） .text Thumb，入口 ldr r3, \[r1\]。核对间接跳转目标及返回寄存器 |
+| [0x25f7f4](0x25f7f4.c) | `std::__facet_shims::__time_get_dateorder<wchar_t>` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0025f7fa） .text Thumb，入口 ldr r3, \[r1\]。核对间接跳转目标及返回寄存器 |
 | [0x25f7fc](0x25f7fc.c) | `std::__facet_shims::__time_get<char>` | 功能未能确认；根据 param\_11 分派处理分支。 | 待确认 | — |
 | [0x25f93c](0x25f93c.c) | `std::__facet_shims::__time_get<wchar_t>` | 功能未能确认；根据 param\_11 分派处理分支。 | 待确认 | — |
 | [0x25fa7c](0x25fa7c.c) | `std::__facet_shims::__money_get<char>` | 功能未能确认；检查条件 param\_11 == 0。 | 待确认 | — |
@@ -11174,8 +11174,8 @@
 | [0x26201c](0x26201c.c) | `FUN_0026201c` | 功能未能确认；可见对 std::\_\_throw\_logic\_error、std::string::string 的调用。 | 待确认 | — |
 | [0x262134](0x262134.c) | `std::__facet_shims::__numpunct_fill_cache<char>` | 功能未能确认；可见对 operator\_new\_\_、std::string::copy 的调用。 | 待确认 | — |
 | [0x2622f8](0x2622f8.c) | `std::__facet_shims::__numpunct_fill_cache<wchar_t>` | 功能未能确认；可见对 operator\_new\_\_、std::string::copy 的调用。 | 待确认 | — |
-| [0x262518](0x262518.c) | `std::__facet_shims::__collate_compare<char>` | 功能未能确认；通过 \*param\_2 + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00262530） |
-| [0x262534](0x262534.c) | `std::__facet_shims::__collate_compare<wchar_t>` | 功能未能确认；通过 \*param\_2 + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0026254c） |
+| [0x262518](0x262518.c) | `std::__facet_shims::__collate_compare<char>` | 功能未能确认；通过 \*param\_2 + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00262530） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
+| [0x262534](0x262534.c) | `std::__facet_shims::__collate_compare<wchar_t>` | 功能未能确认；通过 \*param\_2 + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0026254c） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
 | [0x262550](0x262550.c) | `std::__facet_shims::__collate_transform<char>` | 功能未能确认；可见对 std::string::string、DataMemoryBarrier 的调用。 | 待确认 | — |
 | [0x2625f0](0x2625f0.c) | `std::__facet_shims::__collate_transform<wchar_t>` | 功能未能确认；可见对 std::wstring::wstring、DataMemoryBarrier 的调用。 | 待确认 | — |
 | [0x262690](0x262690.c) | `std::__facet_shims::__moneypunct_fill_cache<char,true>` | 功能未能确认；可见对 operator\_new\_\_、std::string::copy 的调用。 | 待确认 | — |
@@ -11186,10 +11186,10 @@
 | [0x2631b8](0x2631b8.c) | `std::__facet_shims::__messages_open<wchar_t>` | 功能未能确认；可见对 std::string::string、DataMemoryBarrier 的调用。 | 待确认 | — |
 | [0x263250](0x263250.c) | `std::__facet_shims::__messages_get<char>` | 功能未能确认；可见对 std::string::string、DataMemoryBarrier 的调用。 | 待确认 | — |
 | [0x263364](0x263364.c) | `std::__facet_shims::__messages_get<wchar_t>` | 功能未能确认；可见对 std::wstring::wstring、DataMemoryBarrier 的调用。 | 待确认 | — |
-| [0x263478](0x263478.c) | `std::__facet_shims::__messages_close<char>` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00263480） |
-| [0x263484](0x263484.c) | `std::__facet_shims::__messages_close<wchar_t>` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0026348c） |
-| [0x263490](0x263490.c) | `std::__facet_shims::__time_get_dateorder<char>` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00263496） |
-| [0x263498](0x263498.c) | `std::__facet_shims::__time_get_dateorder<wchar_t>` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0026349e） |
+| [0x263478](0x263478.c) | `std::__facet_shims::__messages_close<char>` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00263480） .text Thumb，入口 mov r0, r1。核对间接跳转目标及返回寄存器 |
+| [0x263484](0x263484.c) | `std::__facet_shims::__messages_close<wchar_t>` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0026348c） .text Thumb，入口 mov r0, r1。核对间接跳转目标及返回寄存器 |
+| [0x263490](0x263490.c) | `std::__facet_shims::__time_get_dateorder<char>` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00263496） .text Thumb，入口 ldr r3, \[r1\]。核对间接跳转目标及返回寄存器 |
+| [0x263498](0x263498.c) | `std::__facet_shims::__time_get_dateorder<wchar_t>` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0026349e） .text Thumb，入口 ldr r3, \[r1\]。核对间接跳转目标及返回寄存器 |
 | [0x2634a0](0x2634a0.c) | `std::__facet_shims::__time_get<char>` | 功能未能确认；可见对 std::string::string、DataMemoryBarrier 的调用。 | 待确认 | — |
 | [0x2635e0](0x2635e0.c) | `std::__facet_shims::__time_get<wchar_t>` | 功能未能确认；可见对 std::string::string、DataMemoryBarrier 的调用。 | 待确认 | — |
 | [0x263720](0x263720.c) | `std::__facet_shims::__money_get<char>` | 功能未能确认；可见对 std::string::string、DataMemoryBarrier 的调用。 | 待确认 | — |
@@ -11246,7 +11246,7 @@
 | [0x264ebc](0x264ebc.c) | `std::istream::istream` | 构造 istream 对象。 | 已注释 | — |
 | [0x264ee4](0x264ee4.c) | `std::istream::istream` | 构造 istream 对象。 | 已注释 | — |
 | [0x264f48](0x264f48.c) | `std::istream::~istream` | 析构 istream 对象。 | 已注释 | — |
-| [0x264f60](0x264f60.c) | `std::istream::operator>>` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x00264f60） |
+| [0x264f60](0x264f60.c) | `std::istream::operator>>` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x00264f60） .text Thumb，入口 bx r1。核对间接跳转目标及返回寄存器 |
 | [0x264f64](0x264f64.c) | `std::istream::operator>>` | 功能未能确认。 | 待确认 | — |
 | [0x264f78](0x264f78.c) | `std::istream::operator>>` | 功能未能确认。 | 待确认 | — |
 | [0x264f8c](0x264f8c.c) | `std::istream::gcount` | 读取并返回 this 偏移 4 处的字段。 | 已注释 | — |
@@ -11315,7 +11315,7 @@
 | [0x266ebc](0x266ebc.c) | `std::wistream::wistream` | 构造 wistream 对象。 | 已注释 | — |
 | [0x266ee4](0x266ee4.c) | `std::wistream::wistream` | 构造 wistream 对象。 | 已注释 | — |
 | [0x266f44](0x266f44.c) | `std::wistream::~wistream` | 析构 wistream 对象。 | 已注释 | — |
-| [0x266f5c](0x266f5c.c) | `std::wistream::operator>>` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x00266f5c） |
+| [0x266f5c](0x266f5c.c) | `std::wistream::operator>>` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x00266f5c） .text Thumb，入口 bx r1。核对间接跳转目标及返回寄存器 |
 | [0x266f60](0x266f60.c) | `std::wistream::operator>>` | 功能未能确认。 | 待确认 | — |
 | [0x266f74](0x266f74.c) | `std::wistream::operator>>` | 功能未能确认。 | 待确认 | — |
 | [0x266f88](0x266f88.c) | `std::wistream::gcount` | 读取并返回 this 偏移 4 处的字段。 | 已注释 | — |
@@ -11654,7 +11654,7 @@
 | [0x270bc0](0x270bc0.c) | `std::wofstream::~wofstream` | 析构 wofstream 对象。 | 已注释 | — |
 | [0x270c18](0x270c18.c) | `std::wifstream::~wifstream` | 析构 wifstream 对象。 | 已注释 | — |
 | [0x270c74](0x270c74.c) | `std::wfstream::~wfstream` | 析构 wfstream 对象。 | 已注释 | — |
-| [0x270cf4](0x270cf4.c) | `__once_proxy` | 功能未能确认；可见对 \_\_tls\_get\_addr 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00270d04） |
+| [0x270cf4](0x270cf4.c) | `__once_proxy` | 功能未能确认；可见对 \_\_tls\_get\_addr 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00270d04） .text Thumb，入口 ldr r0, \[pc, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x270d0c](0x270d0c.c) | `std::moneypunct<wchar_t,false>::do_decimal_point` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 8) + 0x14) 的值。 | 已注释 | — |
 | [0x270d14](0x270d14.c) | `std::moneypunct<wchar_t,false>::do_thousands_sep` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 8) + 0x18) 的值。 | 已注释 | — |
 | [0x270d1c](0x270d1c.c) | `std::moneypunct<wchar_t,false>::do_frac_digits` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 8) + 0x34) 的值。 | 已注释 | — |
@@ -11731,27 +11731,27 @@
 | [0x27190c](0x27190c.c) | `std::moneypunct<wchar_t,false>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
 | [0x271948](0x271948.c) | `std::moneypunct<wchar_t,false>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
 | [0x271980](0x271980.c) | `std::moneypunct<wchar_t,false>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
-| [0x2719b8](0x2719b8.c) | `std::moneypunct<wchar_t,false>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x002719da） |
-| [0x2719e4](0x2719e4.c) | `std::moneypunct<wchar_t,false>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00271a06） |
+| [0x2719b8](0x2719b8.c) | `std::moneypunct<wchar_t,false>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x002719da） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x2719e4](0x2719e4.c) | `std::moneypunct<wchar_t,false>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00271a06） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
 | [0x271a10](0x271a10.c) | `std::moneypunct<wchar_t,false>::grouping` | 功能未能确认；可见对 std::string::string 的调用。 | 待确认 | — |
 | [0x271a48](0x271a48.c) | `std::moneypunct<wchar_t,false>::curr_symbol` | 功能未能确认；可见对 std::wstring::wstring 的调用。 | 待确认 | — |
 | [0x271a80](0x271a80.c) | `std::moneypunct<wchar_t,false>::positive_sign` | 功能未能确认；可见对 std::wstring::wstring 的调用。 | 待确认 | — |
 | [0x271ab8](0x271ab8.c) | `std::moneypunct<wchar_t,false>::negative_sign` | 功能未能确认；可见对 std::wstring::wstring 的调用。 | 待确认 | — |
-| [0x271af0](0x271af0.c) | `std::moneypunct<wchar_t,false>::frac_digits` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00271b12） |
-| [0x271b1c](0x271b1c.c) | `std::moneypunct<wchar_t,false>::pos_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00271b68） |
-| [0x271b74](0x271b74.c) | `std::moneypunct<wchar_t,false>::neg_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00271bc0） |
+| [0x271af0](0x271af0.c) | `std::moneypunct<wchar_t,false>::frac_digits` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00271b12） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x271b1c](0x271b1c.c) | `std::moneypunct<wchar_t,false>::pos_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00271b68） .text Thumb，入口 ldr r3, \[pc, #0x4c\]。核对间接跳转目标及返回寄存器 |
+| [0x271b74](0x271b74.c) | `std::moneypunct<wchar_t,false>::neg_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00271bc0） .text Thumb，入口 ldr r3, \[pc, #0x4c\]。核对间接跳转目标及返回寄存器 |
 | [0x271bcc](0x271bcc.c) | `std::moneypunct<wchar_t,true>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
 | [0x271c08](0x271c08.c) | `std::moneypunct<wchar_t,true>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
 | [0x271c40](0x271c40.c) | `std::moneypunct<wchar_t,true>::moneypunct` | 构造 moneypunct 对象。 | 已注释 | — |
-| [0x271c78](0x271c78.c) | `std::moneypunct<wchar_t,true>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00271c9a） |
-| [0x271ca4](0x271ca4.c) | `std::moneypunct<wchar_t,true>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00271cc6） |
+| [0x271c78](0x271c78.c) | `std::moneypunct<wchar_t,true>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00271c9a） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x271ca4](0x271ca4.c) | `std::moneypunct<wchar_t,true>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00271cc6） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
 | [0x271cd0](0x271cd0.c) | `std::moneypunct<wchar_t,true>::grouping` | 功能未能确认；可见对 std::string::string 的调用。 | 待确认 | — |
 | [0x271d08](0x271d08.c) | `std::moneypunct<wchar_t,true>::curr_symbol` | 功能未能确认；可见对 std::wstring::wstring 的调用。 | 待确认 | — |
 | [0x271d40](0x271d40.c) | `std::moneypunct<wchar_t,true>::positive_sign` | 功能未能确认；可见对 std::wstring::wstring 的调用。 | 待确认 | — |
 | [0x271d78](0x271d78.c) | `std::moneypunct<wchar_t,true>::negative_sign` | 功能未能确认；可见对 std::wstring::wstring 的调用。 | 待确认 | — |
-| [0x271db0](0x271db0.c) | `std::moneypunct<wchar_t,true>::frac_digits` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00271dd2） |
-| [0x271ddc](0x271ddc.c) | `std::moneypunct<wchar_t,true>::pos_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00271e28） |
-| [0x271e34](0x271e34.c) | `std::moneypunct<wchar_t,true>::neg_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00271e80） |
+| [0x271db0](0x271db0.c) | `std::moneypunct<wchar_t,true>::frac_digits` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00271dd2） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x271ddc](0x271ddc.c) | `std::moneypunct<wchar_t,true>::pos_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00271e28） .text Thumb，入口 ldr r3, \[pc, #0x4c\]。核对间接跳转目标及返回寄存器 |
+| [0x271e34](0x271e34.c) | `std::moneypunct<wchar_t,true>::neg_format` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00271e80） .text Thumb，入口 ldr r3, \[pc, #0x4c\]。核对间接跳转目标及返回寄存器 |
 | [0x271e8c](0x271e8c.c) | `std::moneypunct_byname<wchar_t,false>::moneypunct_byname` | 构造 moneypunct\_byname 对象。 | 已注释 | — |
 | [0x271f24](0x271f24.c) | `std::moneypunct_byname<wchar_t,false>::moneypunct_byname` | 构造 moneypunct\_byname 对象。 | 已注释 | — |
 | [0x271fbc](0x271fbc.c) | `std::moneypunct_byname<wchar_t,true>::moneypunct_byname` | 构造 moneypunct\_byname 对象。 | 已注释 | — |
@@ -11766,8 +11766,8 @@
 | [0x272244](0x272244.c) | `std::numpunct<wchar_t>::numpunct` | 构造 numpunct 对象。 | 已注释 | — |
 | [0x27227c](0x27227c.c) | `std::numpunct<wchar_t>::numpunct` | 构造 numpunct 对象。 | 已注释 | — |
 | [0x2722b4](0x2722b4.c) | `std::numpunct<wchar_t>::numpunct` | 构造 numpunct 对象。 | 已注释 | — |
-| [0x2722ec](0x2722ec.c) | `std::numpunct<wchar_t>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0027230e） |
-| [0x272318](0x272318.c) | `std::numpunct<wchar_t>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0027233a） |
+| [0x2722ec](0x2722ec.c) | `std::numpunct<wchar_t>::decimal_point` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0027230e） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x272318](0x272318.c) | `std::numpunct<wchar_t>::thousands_sep` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0027233a） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
 | [0x272344](0x272344.c) | `std::numpunct<wchar_t>::grouping` | 功能未能确认；可见对 std::string::string 的调用。 | 待确认 | — |
 | [0x27237c](0x27237c.c) | `std::numpunct<wchar_t>::truename` | 功能未能确认；可见对 std::wstring::wstring 的调用。 | 待确认 | — |
 | [0x2723b4](0x2723b4.c) | `std::numpunct<wchar_t>::falsename` | 功能未能确认；可见对 std::wstring::wstring 的调用。 | 待确认 | — |
@@ -11802,7 +11802,7 @@
 | [0x272a0c](0x272a0c.c) | `std::time_put_byname<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::time_put_byname` | 构造 time\_put\_byname 对象。 | 已注释 | — |
 | [0x272a30](0x272a30.c) | `std::time_put_byname<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::time_put_byname` | 构造 time\_put\_byname 对象。 | 已注释 | — |
 | [0x272a54](0x272a54.c) | `std::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::time_get` | 构造 time\_get 对象。 | 已注释 | — |
-| [0x272a78](0x272a78.c) | `std::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::date_order` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00272a7c） |
+| [0x272a78](0x272a78.c) | `std::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::date_order` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00272a7c） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x272a80](0x272a80.c) | `std::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::get_time` | time\_get：读取 time。 | 已注释 | — |
 | [0x272ab8](0x272ab8.c) | `std::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::get_date` | time\_get：读取 date。 | 已注释 | — |
 | [0x272af0](0x272af0.c) | `std::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::get_weekday` | time\_get：读取 weekday。 | 已注释 | — |
@@ -11812,10 +11812,10 @@
 | [0x272bbc](0x272bbc.c) | `std::time_get_byname<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::time_get_byname` | 构造 time\_get\_byname 对象。 | 已注释 | — |
 | [0x272be0](0x272be0.c) | `std::messages<wchar_t>::messages` | 构造 messages 对象。 | 已注释 | — |
 | [0x272c1c](0x272c1c.c) | `std::messages<wchar_t>::messages` | 构造 messages 对象。 | 已注释 | — |
-| [0x272c90](0x272c90.c) | `std::messages<wchar_t>::open` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00272c94） |
-| [0x272c98](0x272c98.c) | `std::messages<wchar_t>::open` | 功能未能确认；可见对 bindtextdomain 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00272cb6） |
+| [0x272c90](0x272c90.c) | `std::messages<wchar_t>::open` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00272c94） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x272c98](0x272c98.c) | `std::messages<wchar_t>::open` | 功能未能确认；可见对 bindtextdomain 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00272cb6） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x272cb8](0x272cb8.c) | `std::messages<wchar_t>::get` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x272cd4](0x272cd4.c) | `std::messages<wchar_t>::close` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00272cd8） |
+| [0x272cd4](0x272cd4.c) | `std::messages<wchar_t>::close` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00272cd8） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x272cdc](0x272cdc.c) | `std::messages<wchar_t>::_M_convert_to_char` | 返回表达式 \*(undefined4 \*)param\_1 的值。 | 已注释 | — |
 | [0x272ce0](0x272ce0.c) | `std::messages<wchar_t>::_M_convert_from_char` | 功能未能确认。 | 待确认 | — |
 | [0x272cf8](0x272cf8.c) | `std::messages_byname<wchar_t>::messages_byname` | 构造 messages\_byname 对象。 | 已注释 | — |
@@ -11825,9 +11825,9 @@
 | [0x272e24](0x272e24.c) | `std::codecvt_byname<wchar_t,char,__mbstate_t>::codecvt_byname` | 构造 codecvt\_byname 对象。 | 已注释 | — |
 | [0x272e8c](0x272e8c.c) | `std::collate<wchar_t>::collate` | 构造 collate 对象。 | 已注释 | — |
 | [0x272ec0](0x272ec0.c) | `std::collate<wchar_t>::collate` | 构造 collate 对象。 | 已注释 | — |
-| [0x272ef4](0x272ef4.c) | `std::collate<wchar_t>::compare` | 功能未能确认；通过 \*param\_1 + LCHAR 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00272f00） |
+| [0x272ef4](0x272ef4.c) | `std::collate<wchar_t>::compare` | 功能未能确认；通过 \*param\_1 + LCHAR 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00272f00） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x272f04](0x272f04.c) | `std::collate<wchar_t>::transform` | 功能未能确认；通过 \*param\_2 + LCHAR 处的函数指针间接调用。 | 待确认 | — |
-| [0x272f14](0x272f14.c) | `std::collate<wchar_t>::hash` | 功能未能确认；通过 \*param\_1 + LCHAR 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00272f18） |
+| [0x272f14](0x272f14.c) | `std::collate<wchar_t>::hash` | 功能未能确认；通过 \*param\_1 + LCHAR 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00272f18） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x272f1c](0x272f1c.c) | `std::collate_byname<wchar_t>::collate_byname` | 构造 collate\_byname 对象。 | 已注释 | — |
 | [0x272fa4](0x272fa4.c) | `std::collate_byname<wchar_t>::collate_byname` | 构造 collate\_byname 对象。 | 已注释 | — |
 | [0x27302c](0x27302c.c) | `std::use_facet<std::ctype<wchar_t>>` | 功能未能确认；可见对 locale::id::\_M\_id、\_\_throw\_bad\_cast 的调用。 | 待确认 | — |
@@ -12095,7 +12095,7 @@
 | [0x2849f0](0x2849f0.c) | `std::ostream::ostream` | 构造 ostream 对象。 | 已注释 | — |
 | [0x284a10](0x284a10.c) | `std::ostream::ostream` | 构造 ostream 对象。 | 已注释 | — |
 | [0x284a70](0x284a70.c) | `std::ostream::~ostream` | 析构 ostream 对象。 | 已注释 | — |
-| [0x284a80](0x284a80.c) | `std::ostream::operator<<` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x00284a80） |
+| [0x284a80](0x284a80.c) | `std::ostream::operator<<` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x00284a80） .text Thumb，入口 bx r1。核对间接跳转目标及返回寄存器 |
 | [0x284a84](0x284a84.c) | `std::ostream::operator<<` | 功能未能确认。 | 待确认 | — |
 | [0x284a98](0x284a98.c) | `std::ostream::operator<<` | 功能未能确认。 | 待确认 | — |
 | [0x284aac](0x284aac.c) | `std::ostream::_M_write` | 功能未能确认；可见对 ios::clear 的调用。 | 待确认 | — |
@@ -12157,7 +12157,7 @@
 | [0x286214](0x286214.c) | `std::wostream::wostream` | 构造 wostream 对象。 | 已注释 | — |
 | [0x286234](0x286234.c) | `std::wostream::wostream` | 构造 wostream 对象。 | 已注释 | — |
 | [0x286290](0x286290.c) | `std::wostream::~wostream` | 析构 wostream 对象。 | 已注释 | — |
-| [0x2862a0](0x2862a0.c) | `std::wostream::operator<<` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x002862a0） |
+| [0x2862a0](0x2862a0.c) | `std::wostream::operator<<` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x002862a0） .text Thumb，入口 bx r1。核对间接跳转目标及返回寄存器 |
 | [0x2862a4](0x2862a4.c) | `std::wostream::operator<<` | 功能未能确认。 | 待确认 | — |
 | [0x2862b8](0x2862b8.c) | `std::wostream::operator<<` | 功能未能确认。 | 待确认 | — |
 | [0x2862cc](0x2862cc.c) | `std::wostream::_M_write` | 功能未能确认；可见对 wios::clear 的调用。 | 待确认 | — |
@@ -12499,19 +12499,19 @@
 | [0x28a970](0x28a970.c) | `std::streambuf::xsgetn` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
 | [0x28aa0c](0x28aa0c.c) | `std::streambuf::pubimbue` | 功能未能确认；可见对 locale::locale 的调用。 | 待确认 | — |
 | [0x28aa68](0x28aa68.c) | `std::streambuf::getloc` | 功能未能确认；可见对 locale::locale 的调用。 | 待确认 | — |
-| [0x28aa78](0x28aa78.c) | `std::streambuf::pubsetbuf` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028aa90） |
+| [0x28aa78](0x28aa78.c) | `std::streambuf::pubsetbuf` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028aa90） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
 | [0x28aa9c](0x28aa9c.c) | `std::streambuf::pubseekoff` | 功能未能确认；通过 \*param\_2 + 0x10 处的函数指针间接调用。 | 待确认 | — |
 | [0x28aae4](0x28aae4.c) | `std::streambuf::pubseekpos` | 功能未能确认；通过 \*param\_2 + 0x14 处的函数指针间接调用。 | 待确认 | — |
-| [0x28ab48](0x28ab48.c) | `std::streambuf::pubsync` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028ab5c） |
-| [0x28ab68](0x28ab68.c) | `std::streambuf::in_avail` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028ab8e） |
-| [0x28ab98](0x28ab98.c) | `std::streambuf::snextc` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028abe2） |
-| [0x28ac08](0x28ac08.c) | `std::streambuf::sbumpc` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028ac42） |
-| [0x28ac64](0x28ac64.c) | `std::streambuf::sgetc` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028ac90） |
-| [0x28ac9c](0x28ac9c.c) | `std::streambuf::sgetn` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0028aca0） |
-| [0x28aca4](0x28aca4.c) | `std::streambuf::sputbackc` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028ace0） |
-| [0x28acec](0x28acec.c) | `std::streambuf::sungetc` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028ad22） |
-| [0x28ad2c](0x28ad2c.c) | `std::streambuf::sputc` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028ad5e） |
-| [0x28ad68](0x28ad68.c) | `std::streambuf::sputn` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0028ad6c） |
+| [0x28ab48](0x28ab48.c) | `std::streambuf::pubsync` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028ab5c） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x28ab68](0x28ab68.c) | `std::streambuf::in_avail` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028ab8e） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x28ab98](0x28ab98.c) | `std::streambuf::snextc` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028abe2） .text Thumb，入口 ldr r3, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x28ac08](0x28ac08.c) | `std::streambuf::sbumpc` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028ac42） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x28ac64](0x28ac64.c) | `std::streambuf::sgetc` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028ac90） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x28ac9c](0x28ac9c.c) | `std::streambuf::sgetn` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0028aca0） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x28aca4](0x28aca4.c) | `std::streambuf::sputbackc` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028ace0） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x28acec](0x28acec.c) | `std::streambuf::sungetc` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028ad22） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x28ad2c](0x28ad2c.c) | `std::streambuf::sputc` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028ad5e） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
+| [0x28ad68](0x28ad68.c) | `std::streambuf::sputn` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0028ad6c） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x28ad70](0x28ad70.c) | `std::streambuf::streambuf` | 构造 streambuf 对象。 | 已注释 | — |
 | [0x28ada0](0x28ada0.c) | `std::streambuf::eback` | 读取并返回 this 偏移 4 处的字段。 | 已注释 | — |
 | [0x28ada4](0x28ada4.c) | `std::streambuf::gptr` | 读取并返回 this 偏移 8 处的字段。 | 已注释 | — |
@@ -12523,7 +12523,7 @@
 | [0x28adc4](0x28adc4.c) | `std::streambuf::epptr` | 读取并返回 this 偏移 0x18 处的字段。 | 已注释 | — |
 | [0x28adc8](0x28adc8.c) | `std::streambuf::pbump` | 功能未能确认。 | 待确认 | — |
 | [0x28add0](0x28add0.c) | `std::streambuf::setp` | 功能未能确认；可见将 param\_1 写入 this 偏移 0x14 处的操作。 | 待确认 | — |
-| [0x28add8](0x28add8.c) | `std::streambuf::stossc` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028ae1c） |
+| [0x28add8](0x28add8.c) | `std::streambuf::stossc` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028ae1c） .text Thumb，入口 ldr r2, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x28ae2c](0x28ae2c.c) | `std::streambuf::__safe_gbump` | 功能未能确认。 | 待确认 | — |
 | [0x28ae34](0x28ae34.c) | `std::streambuf::__safe_pbump` | 功能未能确认。 | 待确认 | — |
 | [0x28ae3c](0x28ae3c.c) | `std::streambuf::streambuf` | 构造 streambuf 对象。 | 已注释 | — |
@@ -12532,19 +12532,19 @@
 | [0x28af0c](0x28af0c.c) | `std::__copy_streambufs<char,std::char_traits<char>>` | 功能未能确认。 | 待确认 | — |
 | [0x28af20](0x28af20.c) | `std::wstreambuf::pubimbue` | 功能未能确认；可见对 locale::locale 的调用。 | 待确认 | — |
 | [0x28af7c](0x28af7c.c) | `std::wstreambuf::getloc` | 功能未能确认；可见对 locale::locale 的调用。 | 待确认 | — |
-| [0x28af8c](0x28af8c.c) | `std::wstreambuf::pubsetbuf` | 功能未能确认；通过 \*param\_1 + LCHAR 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028afa4） |
+| [0x28af8c](0x28af8c.c) | `std::wstreambuf::pubsetbuf` | 功能未能确认；通过 \*param\_1 + LCHAR 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028afa4） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
 | [0x28afb0](0x28afb0.c) | `std::wstreambuf::pubseekoff` | 功能未能确认；通过 \*param\_2 + 0x10 处的函数指针间接调用。 | 待确认 | — |
 | [0x28aff8](0x28aff8.c) | `std::wstreambuf::pubseekpos` | 功能未能确认；通过 \*param\_2 + 0x14 处的函数指针间接调用。 | 待确认 | — |
-| [0x28b05c](0x28b05c.c) | `std::wstreambuf::pubsync` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b070） |
-| [0x28b07c](0x28b07c.c) | `std::wstreambuf::in_avail` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b0a8） |
-| [0x28b0b4](0x28b0b4.c) | `std::wstreambuf::snextc` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b108） |
-| [0x28b124](0x28b124.c) | `std::wstreambuf::sbumpc` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b15e） |
-| [0x28b180](0x28b180.c) | `std::wstreambuf::sgetc` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b1ac） |
-| [0x28b1b8](0x28b1b8.c) | `std::wstreambuf::sgetn` | 功能未能确认；通过 \*param\_1 + LCHAR 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b1bc） |
-| [0x28b1c0](0x28b1c0.c) | `std::wstreambuf::sputbackc` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b1fa） |
-| [0x28b204](0x28b204.c) | `std::wstreambuf::sungetc` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b23c） |
-| [0x28b248](0x28b248.c) | `std::wstreambuf::sputc` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b278） |
-| [0x28b284](0x28b284.c) | `std::wstreambuf::sputn` | 功能未能确认；通过 \*param\_1 + LCHAR 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b288） |
+| [0x28b05c](0x28b05c.c) | `std::wstreambuf::pubsync` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b070） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x28b07c](0x28b07c.c) | `std::wstreambuf::in_avail` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b0a8） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x28b0b4](0x28b0b4.c) | `std::wstreambuf::snextc` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b108） .text Thumb，入口 ldr r3, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x28b124](0x28b124.c) | `std::wstreambuf::sbumpc` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b15e） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x28b180](0x28b180.c) | `std::wstreambuf::sgetc` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b1ac） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x28b1b8](0x28b1b8.c) | `std::wstreambuf::sgetn` | 功能未能确认；通过 \*param\_1 + LCHAR 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b1bc） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x28b1c0](0x28b1c0.c) | `std::wstreambuf::sputbackc` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b1fa） .text Thumb，入口 ldrd r2, r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x28b204](0x28b204.c) | `std::wstreambuf::sungetc` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b23c） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x28b248](0x28b248.c) | `std::wstreambuf::sputc` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b278） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
+| [0x28b284](0x28b284.c) | `std::wstreambuf::sputn` | 功能未能确认；通过 \*param\_1 + LCHAR 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b288） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x28b28c](0x28b28c.c) | `std::wstreambuf::wstreambuf` | 构造 wstreambuf 对象。 | 已注释 | — |
 | [0x28b2bc](0x28b2bc.c) | `std::wstreambuf::eback` | 读取并返回 this 偏移 4 处的字段。 | 已注释 | — |
 | [0x28b2c0](0x28b2c0.c) | `std::wstreambuf::gptr` | 读取并返回 this 偏移 8 处的字段。 | 已注释 | — |
@@ -12556,7 +12556,7 @@
 | [0x28b2e4](0x28b2e4.c) | `std::wstreambuf::epptr` | 读取并返回 this 偏移 0x18 处的字段。 | 已注释 | — |
 | [0x28b2e8](0x28b2e8.c) | `std::wstreambuf::pbump` | 功能未能确认。 | 待确认 | — |
 | [0x28b2f4](0x28b2f4.c) | `std::wstreambuf::setp` | 功能未能确认；可见将 param\_1 写入 this 偏移 0x14 处的操作。 | 待确认 | — |
-| [0x28b2fc](0x28b2fc.c) | `std::wstreambuf::stossc` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b340） |
+| [0x28b2fc](0x28b2fc.c) | `std::wstreambuf::stossc` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0028b340） .text Thumb，入口 ldr r2, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x28b350](0x28b350.c) | `std::wstreambuf::__safe_gbump` | 功能未能确认。 | 待确认 | — |
 | [0x28b35c](0x28b35c.c) | `std::wstreambuf::__safe_pbump` | 功能未能确认。 | 待确认 | — |
 | [0x28b368](0x28b368.c) | `std::wstreambuf::wstreambuf` | 构造 wstreambuf 对象。 | 已注释 | — |
@@ -12981,7 +12981,7 @@
 | [0x29a0c0](0x29a0c0.c) | `std::ios_base::failure::~failure` | 析构 failure 对象。 | 已注释 | — |
 | [0x29a0d4](0x29a0d4.c) | `std::ios_base::failure::failure` | 构造 failure 对象。 | 已注释 | — |
 | [0x29a110](0x29a110.c) | `std::__construct_ios_failure` | 功能未能确认；可见对 string::string、ios\_base::failure::failure 的调用。 | 待确认 | — |
-| [0x29a184](0x29a184.c) | `std::__destroy_ios_failure` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0029a188） |
+| [0x29a184](0x29a184.c) | `std::__destroy_ios_failure` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0029a188） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x29a18c](0x29a18c.c) | `std::__is_ios_failure_handler` | 功能未能确认。 | 待确认 | — |
 | [0x29a1a0](0x29a1a0.c) | `std::collate<char>::_M_compare` | 功能未能确认；可见对 \_\_strcoll\_l 的调用。 | 待确认 | — |
 | [0x29a1bc](0x29a1bc.c) | `std::collate<char>::_M_transform` | 功能未能确认；可见函数指针操作。 | 待确认 | — |

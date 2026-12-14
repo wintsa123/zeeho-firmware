@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT。以下功能依据静态注释推断。
+用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x10e6c](functions/0x10e6c.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x10f68](functions/0x10f68.c) ELF 退出清理，0x23090 标记非零时直接返回，否则调用 0x10f18 并将该字节置 1。
-- [0x10808](functions/0x10808.c) 将调用转交给 FUN\_00010ef4，不传入参数。
+- [0x10e5c](functions/0x10e5c.c) 直接返回，伪代码中未见其他操作。
+- [0x10f18](functions/0x10f18.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 
-[0x10808](functions/0x10808.c) → [0x10ef4](functions/0x10ef4.c) · [0x10f68](functions/0x10f68.c) → [0x10f18](functions/0x10f18.c) · [0x10920](functions/0x10920.c) → [0x110b0](functions/0x110b0.c) · [0x11278](functions/0x11278.c) → [0x10808](functions/0x10808.c)
+[0x10808](functions/0x10808.c) → [0x10ef4](functions/0x10ef4.c) · [0x10920](functions/0x10920.c) → [0x110b0](functions/0x110b0.c) · [0x10f68](functions/0x10f68.c) → [0x10f18](functions/0x10f18.c) · [0x11278](functions/0x11278.c) → [0x10808](functions/0x10808.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `41607b661c80d6b5` 和地址查找待复核项。

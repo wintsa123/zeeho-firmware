@@ -14,7 +14,7 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、malloc、calloc。以下功能依据静态注释推断。
+共享库 · entry、malloc、calloc。以下功能依据静态注释推断。
 
 - [0x41000a00](functions/0x41000a00.c) 功能未能确认；可见间接跳转，跳转表未能完全还原。
 - [0x41010924](functions/0x41010924.c) 分配堆内存。
@@ -29,3 +29,5 @@
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `d9ca928c857c8a6f` 和地址查找待复核项。

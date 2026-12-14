@@ -16,16 +16,18 @@
 
 音频服务。以下功能依据静态注释推断。
 
-- [0x10dac](functions/0x10dac.c) ELF 退出清理，0x23074 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10d1c 调用 \_\_cxa\_finalize，再调用 0x10d4c 并将该字节置 1。
-- [0x10d28](functions/0x10d28.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x11384](functions/0x11384.c) SPAudioSetting：创建 Mixer。
+- [0x113a4](functions/0x113a4.c) SPAudioSetting：创建 音量。
+- [0x113c4](functions/0x113c4.c) SPAudioSetting：创建 来源。
 
 ## 调用线索
 
-[0x10dac](functions/0x10dac.c) → [0x10d4c](functions/0x10d4c.c) · [0x10c0c](functions/0x10c0c.c) → [0x10d28](functions/0x10d28.c)
+[0x10c0c](functions/0x10c0c.c) → [0x10d28](functions/0x10d28.c) · [0x10dac](functions/0x10dac.c) → [0x10d4c](functions/0x10d4c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `1c18689a51191c0d` 和地址查找待复核项。

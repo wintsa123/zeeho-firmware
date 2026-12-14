@@ -6,7 +6,7 @@
 
 正文 334 · 未确认 62 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x16718 → 0x16694 → 0x1675c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1675c → 0x16760 → 0x1678c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -192,10 +192,10 @@
 | [0x16694](0x16694.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x166b8](0x166b8.c) | `FUN_000166b8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x166e4](0x166e4.c) | `FUN_000166e4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x16718](0x16718.c) | `_FINI_0` | ELF 退出清理，0x3238c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16640 调用 \_\_cxa\_finalize，再调用 0x166b8 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x16718](0x16718.c) | `_FINI_0` | ELF 退出清理，0x3238c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16640 调用 \_\_cxa\_finalize，再调用 0x166b8 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x16758](0x16758.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1675c](0x1675c.c) | `spappframework::Module::getModuleObj` | Module：读取 ModuleObj。 | 已注释 | — |
-| [0x16760](0x16760.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<BT936Module,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016768） |
+| [0x16760](0x16760.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<BT936Module,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016768） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x1676c](0x1676c.c) | `QString::fromUtf8` | 功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。 | 待确认 | — |
 | [0x1678c](0x1678c.c) | `QString::QString` | 构造 QString 对象。 | 已注释 | — |
 | [0x167ae](0x167ae.c) | `QDebug::maybeSpace` | 检查调试流的自动空格标志，启用时追加一个空格并返回当前流。 | 已注释 | — |

@@ -6,7 +6,7 @@
 
 正文 131 · 未确认 46 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 17 · 已解释 0 · 剩余疑点 17
 
-建议从 0x1315c → 0x130d8 → 0x131a0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x131a0 → 0x131d8 → 0x131ec 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -59,7 +59,7 @@
 | [0x130d8](0x130d8.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x130fc](0x130fc.c) | `FUN_000130fc` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x13128](0x13128.c) | `FUN_00013128` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1315c](0x1315c.c) | `_FINI_0` | ELF 退出清理，0x260c8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x130c0 调用 \_\_cxa\_finalize，再调用 0x130fc 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x1315c](0x1315c.c) | `_FINI_0` | ELF 退出清理，0x260c8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x130c0 调用 \_\_cxa\_finalize，再调用 0x130fc 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1319c](0x1319c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x131a0](0x131a0.c) | `playback::ClientMetaData::~ClientMetaData` | 析构 ClientMetaData 对象。 | 已注释 | — |
 | [0x131d8](0x131d8.c) | `playback::ClientMetaData::~ClientMetaData` | 析构 ClientMetaData 对象。 | 已注释 | — |
@@ -82,9 +82,9 @@
 | [0x14254](0x14254.c) | `playback::ClientPlayer::~ClientPlayer` | 析构 ClientPlayer 对象。 | 已注释 | — |
 | [0x14288](0x14288.c) | `playback::ClientPlayer::~ClientPlayer` | 析构 ClientPlayer 对象。 | 已注释 | — |
 | [0x14290](0x14290.c) | `playback::ClientPlayer::~ClientPlayer` | 析构 ClientPlayer 对象。 | 已注释 | — |
-| [0x14298](0x14298.c) | `playback::ClientPlayer::playbackFinish` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000142a0） |
+| [0x14298](0x14298.c) | `playback::ClientPlayer::playbackFinish` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000142a0） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x142a4](0x142a4.c) | `playback::ClientPlayer::playbackFinish` | 将调用转交给 playbackFinish。 | 已注释 | — |
-| [0x142ac](0x142ac.c) | `playback::ClientPlayer::aboutToFinish` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000142b4） |
+| [0x142ac](0x142ac.c) | `playback::ClientPlayer::aboutToFinish` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000142b4） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x142b8](0x142b8.c) | `playback::ClientPlayer::aboutToFinish` | 将调用转交给 aboutToFinish。 | 已注释 | — |
 | [0x142c0](0x142c0.c) | `playback::ClientPlayer::~ClientPlayer` | 析构 ClientPlayer 对象。 | 已注释 | — |
 | [0x142d4](0x142d4.c) | `playback::ClientPlayer::~ClientPlayer` | 析构 ClientPlayer 对象。 | 已注释 | — |
@@ -112,38 +112,38 @@
 | [0x14e48](0x14e48.c) | `playback::ClientPlayer::seek` | 功能未能确认；可见对 XOSAL::RemoteCall::allocParameter、Parameter::writeInt 的调用。 | 待确认 | — |
 | [0x14ea8](0x14ea8.c) | `playback::ClientPlayer::setSpeed` | ClientPlayer：设置 速度。 | 已注释 | — |
 | [0x14f04](0x14f04.c) | `playback::ClientPlayer::setProperty` | ClientPlayer：设置 Property。 | 已注释 | — |
-| [0x15034](0x15034.c) | `playback::ClientPlayer::prepared` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015040） |
+| [0x15034](0x15034.c) | `playback::ClientPlayer::prepared` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015040） .text Thumb，入口 ldrb r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
 | [0x15044](0x15044.c) | `playback::ClientPlayer::prepared` | 将调用转交给 prepared。 | 已注释 | — |
 | [0x1504c](0x1504c.c) | `playback::ClientPlayer::notify` | 功能未能确认；检查条件 param\_2 == 0xb。 | 待确认 | — |
 | [0x15084](0x15084.c) | `playback::ClientPlayer::notify` | 将调用转交给 notify。 | 已注释 | — |
 | [0x1508c](0x1508c.c) | `playback::ClientPlayer::setSubUrl` | ClientPlayer：设置 SubUrl。 | 已注释 | — |
-| [0x150f0](0x150f0.c) | `playback::ClientPlayer::subtitleChanged` | 功能未能确认；通过 \*piVar1 + 0x34 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015110） |
+| [0x150f0](0x150f0.c) | `playback::ClientPlayer::subtitleChanged` | 功能未能确认；通过 \*piVar1 + 0x34 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015110） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x15118](0x15118.c) | `playback::ClientPlayer::subtitleChanged` | 将调用转交给 subtitleChanged。 | 已注释 | — |
-| [0x15120](0x15120.c) | `playback::ClientPlayer::resumeDataChanged` | 功能未能确认；通过 \*piVar1 + 0x38 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015142） |
+| [0x15120](0x15120.c) | `playback::ClientPlayer::resumeDataChanged` | 功能未能确认；通过 \*piVar1 + 0x38 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015142） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x1514c](0x1514c.c) | `playback::ClientPlayer::resumeDataChanged` | 将调用转交给 resumeDataChanged。 | 已注释 | — |
-| [0x15154](0x15154.c) | `playback::ClientPlayer::durationChanged` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015176） |
+| [0x15154](0x15154.c) | `playback::ClientPlayer::durationChanged` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015176） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x15180](0x15180.c) | `playback::ClientPlayer::durationChanged` | 功能未能确认；可见对 durationChanged 的调用。 | 待确认 | — |
-| [0x15188](0x15188.c) | `playback::ClientPlayer::positionChanged` | 功能未能确认；通过 \*piVar1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000151aa） |
+| [0x15188](0x15188.c) | `playback::ClientPlayer::positionChanged` | 功能未能确认；通过 \*piVar1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000151aa） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x151b4](0x151b4.c) | `playback::ClientPlayer::positionChanged` | 功能未能确认；可见对 positionChanged 的调用。 | 待确认 | — |
-| [0x151bc](0x151bc.c) | `playback::ClientPlayer::streamChanged` | 功能未能确认；通过 \*piVar1 + 0x14 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000151de） |
+| [0x151bc](0x151bc.c) | `playback::ClientPlayer::streamChanged` | 功能未能确认；通过 \*piVar1 + 0x14 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000151de） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x151e8](0x151e8.c) | `playback::ClientPlayer::streamChanged` | 将调用转交给 streamChanged。 | 已注释 | — |
-| [0x151f0](0x151f0.c) | `playback::ClientPlayer::speedChanged` | 功能未能确认；可见对 SUB84 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001520a） |
+| [0x151f0](0x151f0.c) | `playback::ClientPlayer::speedChanged` | 功能未能确认；可见对 SUB84 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001520a） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x15210](0x15210.c) | `playback::ClientPlayer::speedChanged` | 将调用转交给 speedChanged。 | 已注释 | — |
-| [0x15218](0x15218.c) | `playback::ClientPlayer::mediaAvailableChanged` | 功能未能确认；通过 \*piVar1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001523a） |
+| [0x15218](0x15218.c) | `playback::ClientPlayer::mediaAvailableChanged` | 功能未能确认；通过 \*piVar1 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001523a） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x15244](0x15244.c) | `playback::ClientPlayer::mediaAvailableChanged` | 将调用转交给 mediaAvailableChanged。 | 已注释 | — |
-| [0x1524c](0x1524c.c) | `playback::ClientPlayer::seekableChanged` | 功能未能确认；通过 \*piVar1 + 0x18 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015266） |
+| [0x1524c](0x1524c.c) | `playback::ClientPlayer::seekableChanged` | 功能未能确认；通过 \*piVar1 + 0x18 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015266） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x1526c](0x1526c.c) | `playback::ClientPlayer::seekableChanged` | 将调用转交给 seekableChanged。 | 已注释 | — |
-| [0x15274](0x15274.c) | `playback::ClientPlayer::error` | 功能未能确认；通过 \*piVar1 + 0x1c 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015292） |
+| [0x15274](0x15274.c) | `playback::ClientPlayer::error` | 功能未能确认；通过 \*piVar1 + 0x1c 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015292） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x152a4](0x152a4.c) | `playback::ClientPlayer::error` | 将调用转交给 error。 | 已注释 | — |
-| [0x152ac](0x152ac.c) | `playback::ClientPlayer::bufferingProgessChanged` | 功能未能确认；通过 \*piVar1 + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000152c6） |
+| [0x152ac](0x152ac.c) | `playback::ClientPlayer::bufferingProgessChanged` | 功能未能确认；通过 \*piVar1 + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000152c6） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x152cc](0x152cc.c) | `playback::ClientPlayer::bufferingProgessChanged` | 将调用转交给 bufferingProgessChanged。 | 已注释 | — |
-| [0x152d4](0x152d4.c) | `playback::ClientPlayer::stateChanged` | 功能未能确认；通过 \*piVar1 + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000152ee） |
+| [0x152d4](0x152d4.c) | `playback::ClientPlayer::stateChanged` | 功能未能确认；通过 \*piVar1 + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000152ee） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x152f4](0x152f4.c) | `playback::ClientPlayer::stateChanged` | 将调用转交给 stateChanged。 | 已注释 | — |
-| [0x152fc](0x152fc.c) | `playback::ClientPlayer::volumeChanged` | 功能未能确认；通过 \*piVar1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015316） |
+| [0x152fc](0x152fc.c) | `playback::ClientPlayer::volumeChanged` | 功能未能确认；通过 \*piVar1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015316） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x1531c](0x1531c.c) | `playback::ClientPlayer::volumeChanged` | 将调用转交给 volumeChanged。 | 已注释 | — |
 | [0x15324](0x15324.c) | `playback::ClientPlayer::ClientPlayer` | 构造 ClientPlayer 对象。 | 已注释 | — |
 | [0x15398](0x15398.c) | `playback::SPMetaData::create` | 功能未能确认；可见对 LogPrint、ClientMetaData::ClientMetaData 的调用。 | 待确认 | — |
-| [0x15438](0x15438.c) | `playback::SPMetaData::destroy` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015474） |
+| [0x15438](0x15438.c) | `playback::SPMetaData::destroy` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015474） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x154b0](0x154b0.c) | `playback::SPPlayer::create` | 功能未能确认；可见对 LogPrint、ClientPlayer::ClientPlayer 的调用。 | 待确认 | — |
-| [0x15544](0x15544.c) | `playback::SPPlayer::destroy` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015580） |
+| [0x15544](0x15544.c) | `playback::SPPlayer::destroy` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015580） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x155bc](0x155bc.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

@@ -6,7 +6,7 @@
 
 正文 80 · 未确认 42 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0x11244 → 0x10fc8 → 0x111c0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x111c0 → 0x111e4 → 0x11210 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -53,7 +53,7 @@
 | [0x111c0](0x111c0.c) | `FUN_000111c0` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x111e4](0x111e4.c) | `FUN_000111e4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11210](0x11210.c) | `FUN_00011210` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11244](0x11244.c) | `_FINI_0` | ELF 退出清理，0x2b19c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1117c 调用 \_\_cxa\_finalize，再调用 0x111e4 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x11244](0x11244.c) | `_FINI_0` | ELF 退出清理，0x2b19c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1117c 调用 \_\_cxa\_finalize，再调用 0x111e4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x11284](0x11284.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11288](0x11288.c) | `FUN_00011288` | 功能未能确认；可见对 direct\_clock\_get\_millis、direct\_thread\_self\_name 的调用。 | 待确认 | — |
 | [0x11438](0x11438.c) | `TEST_Render_Point` | 功能未能确认；可见对 TEST\_Transform\_Rectangles、direct\_debug\_at\_always 的调用。 | 待确认 | — |
@@ -69,7 +69,7 @@
 | [0x137a0](0x137a0.c) | `TEST_Render_Polygon` | 功能未能确认；可见对 direct\_debug\_at\_always、direct\_messages\_unimplemented 的调用。 | 待确认 | — |
 | [0x138a8](0x138a8.c) | `TEST_Render_Circle` | 功能未能确认；可见对 direct\_debug\_at\_always、direct\_messages\_unimplemented 的调用。 | 待确认 | — |
 | [0x13a6c](0x13a6c.c) | `FUN_00013a6c` | 功能未能确认；可见对 direct\_free 的调用。 | 待确认 | — |
-| [0x13a88](0x13a88.c) | `FUN_00013a88` | 功能未能确认；可见对 direct\_debug\_at\_always 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00013af0） |
+| [0x13a88](0x13a88.c) | `FUN_00013a88` | 功能未能确认；可见对 direct\_debug\_at\_always 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00013af0） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x13b68](0x13b68.c) | `FUN_00013b68` | 功能未能确认；可见对 direct\_debug\_at\_always 的调用。 | 待确认 | — |
 | [0x13c04](0x13c04.c) | `FUN_00013c04` | 功能未能确认；可见对 direct\_debug\_at\_always 的调用。 | 待确认 | — |
 | [0x13c98](0x13c98.c) | `FUN_00013c98` | 功能未能确认；可见对 direct\_debug\_at\_always 的调用。 | 待确认 | — |
@@ -78,7 +78,7 @@
 | [0x14964](0x14964.c) | `FUN_00014964` | 功能未能确认；可见对 dfb\_state\_set\_destination、direct\_clock\_get\_millis 的调用。 | 待确认 | — |
 | [0x14b0c](0x14b0c.c) | `FUN_00014b0c` | 功能未能确认；可见对 direct\_debug\_at\_always 的调用。 | 待确认 | — |
 | [0x14be8](0x14be8.c) | `FUN_00014be8` | 功能未能确认；可见对 direct\_debug\_at\_always 的调用。 | 待确认 | — |
-| [0x14cc0](0x14cc0.c) | `FUN_00014cc0` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014d26） |
+| [0x14cc0](0x14cc0.c) | `FUN_00014cc0` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014d26） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x14d90](0x14d90.c) | `FUN_00014d90` | 功能未能确认；可见对 direct\_debug\_at\_always 的调用。 | 待确认 | — |
 | [0x14e50](0x14e50.c) | `FUN_00014e50` | 功能未能确认；可见对 direct\_debug\_at\_always 的调用。 | 待确认 | — |
 | [0x14f14](0x14f14.c) | `FUN_00014f14` | 功能未能确认；可见对 direct\_debug\_at\_always 的调用。 | 待确认 | — |

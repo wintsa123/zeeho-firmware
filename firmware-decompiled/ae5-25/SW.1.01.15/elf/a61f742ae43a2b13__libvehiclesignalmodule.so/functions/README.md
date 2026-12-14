@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,159 · 未确认 228 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 17 · 已解释 0 · 剩余疑点 17
+正文 1,159 · 未确认 226 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 17 · 已解释 0 · 剩余疑点 17
 
-建议从 0x3fe48 → 0x2db8c → 0x2d3f4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x3fe48 → 0x2db8c → 0x303d2 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -568,7 +568,7 @@
 | [0x2c7e0](0x2c7e0.c) | `FUN_0002c7e0` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x2c804](0x2c804.c) | `FUN_0002c804` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2c830](0x2c830.c) | `FUN_0002c830` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x2c864](0x2c864.c) | `_FINI_0` | ELF 退出清理，0x5cb84 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x2b624 调用 \_\_cxa\_finalize，再调用 0x2c804 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x2c864](0x2c864.c) | `_FINI_0` | ELF 退出清理，0x5cb84 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x2b624 调用 \_\_cxa\_finalize，再调用 0x2c804 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x2c8a4](0x2c8a4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2c8a8](0x2c8a8.c) | `spappframework::Module::getModuleObj` | Module：读取 ModuleObj。 | 已注释 | — |
 | [0x2c8ac](0x2c8ac.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Destruct` | 原样返回传入的 param\_1。 | 已注释 | — |
@@ -588,8 +588,8 @@
 | [0x2ca7e](0x2ca7e.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
 | [0x2ca86](0x2ca86.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::destroy` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
 | [0x2ca90](0x2ca90.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::destroy` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
-| [0x2ca9a](0x2ca9a.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<VehicleSignalModuleImpl,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002caa2） |
-| [0x2caa6](0x2caa6.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<VehicleSignalModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002caae） |
+| [0x2ca9a](0x2ca9a.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<VehicleSignalModuleImpl,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002caa2） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x2caa6](0x2caa6.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<VehicleSignalModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002caae） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x2cab2](0x2cab2.c) | `FUN_0002cab2` | 将 \*param\_1 + param\_2 \* 4 写入 \*param\_1。 | 已注释 | — |
 | [0x2cabc](0x2cabc.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::advance` | 将调用转交给 FUN\_0002cab2。 | 已注释 | — |
 | [0x2cac2](0x2cac2.c) | `QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<int,std::allocator<int>>>` | 功能未能确认；函数体调用了 FUN\_0002cab2。 | 待确认 | — |
@@ -648,7 +648,7 @@
 | [0x2d5fe](0x2d5fe.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Create` | 为 Qt 元类型实例创建存储并初始化。 | 已注释 | — |
 | [0x2d62e](0x2d62e.c) | `QDebug::~QDebug` | 析构 QDebug 对象。 | 已注释 | — |
 | [0x2d69c](0x2d69c.c) | `VehicleSignalModule::VehicleSignalModule` | 构造 VehicleSignalModule 对象。 | 已注释 | — |
-| [0x2d770](0x2d770.c) | `VehicleSignalPlugin::initial` | 功能未能确认；可见对 VehicleSignalModule::VehicleSignalModule、QtSharedPointer::ExternalRefCountData::setQObjectShared 的调用。 | 待确认 | — |
+| [0x2d770](0x2d770.c) | `VehicleSignalPlugin::initial` | 插件首次初始化时分配 24 字节车辆信号对象和 16 字节共享控制块，替换旧引用。对象已存在时直接返回 0。 | 已确认（静态）、重点复核 | — |
 | [0x2d7c4](0x2d7c4.c) | `VehicleSignalModule::~VehicleSignalModule` | 析构 VehicleSignalModule 对象。 | 已注释 | — |
 | [0x2d878](0x2d878.c) | `VehicleSignalModule::~VehicleSignalModule` | 析构 VehicleSignalModule 对象。 | 已注释 | — |
 | [0x2d88c](0x2d88c.c) | `VehicleSignalModule::initial` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
@@ -663,14 +663,14 @@
 | [0x2fad8](0x2fad8.c) | `VehicleSignalModule::connectSlots` | 启动 CFCP 并连接车辆属性回调，将电量、剩余续航、当前车速和功率等变化转发给模块订阅者。 | 已注释、重点复核 | — |
 | [0x2febc](0x2febc.c) | `VehicleSignalModule::disconnectSlots` | 停止 CFCP 并断开车辆属性及车辆状态的 Qt 信号连接。 | 已注释、重点复核 | — |
 | [0x300f4](0x300f4.c) | `VehicleSignalModule::final` | 结束车辆信号模块工作，调用 disconnectSlots 清理回调连接。 | 已注释、重点复核 | — |
-| [0x301a4](0x301a4.c) | `VehicleSignalPlugin::final` | 功能未能确认；可见对 VehicleSignalModule::final 的调用。 | 待确认 | — |
+| [0x301a4](0x301a4.c) | `VehicleSignalPlugin::final` | 插件结束时若 +0x10 存在模块则调用其 final，空对象跳过，两个分支均返回 0。 | 已确认（静态）、重点复核 | — |
 | [0x301b4](0x301b4.c) | `VehicleSignalPlugin::VehicleSignalPlugin` | 构造 VehicleSignalPlugin 对象。 | 已注释 | — |
 | [0x30360](0x30360.c) | `VehicleSignalModuleImpl::VehicleSignalModuleImpl` | 构造 VehicleSignalModuleImpl 对象。 | 已注释 | — |
 | [0x303a0](0x303a0.c) | `VehicleSignalModuleImpl::~VehicleSignalModuleImpl` | 析构 VehicleSignalModuleImpl 对象。 | 已注释 | — |
 | [0x303c0](0x303c0.c) | `VehicleSignalModuleImpl::~VehicleSignalModuleImpl` | 析构 VehicleSignalModuleImpl 对象。 | 已注释 | — |
 | [0x303d2](0x303d2.c) | `VehicleSignalModuleImpl::updateInfo` | 在对象内循环生成电量和车速样本，发出电量、速度、灯光和元对象通知。该函数的电量来自本地计数，不能用来证明 MCU 数据流。 | 已注释、重点复核 | — |
 | [0x30446](0x30446.c) | `Aws::AmazonWebServiceRequest::AddQueryStringParameters` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0x30448](0x30448.c) | `Aws::AmazonWebServiceRequest::PutToPresignedUrl` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00030462） |
+| [0x30448](0x30448.c) | `Aws::AmazonWebServiceRequest::PutToPresignedUrl` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00030462） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x30464](0x30464.c) | `Aws::AmazonWebServiceRequest::IsStreaming` | 直接返回常量 0。 | 已注释 | — |
 | [0x30468](0x30468.c) | `Aws::AmazonWebServiceRequest::IsEventStreamRequest` | 直接返回常量 0。 | 已注释 | — |
 | [0x3046c](0x3046c.c) | `Aws::AmazonWebServiceRequest::SignBody` | 直接返回常量 1。 | 已注释 | — |
@@ -691,7 +691,7 @@
 | [0x304e0](0x304e0.c) | `AlibabaCloud::OSS::OssObjectResult::~OssObjectResult` | 析构 OssObjectResult 对象。 | 已注释 | — |
 | [0x30508](0x30508.c) | `std::_Function_handler<void(unsigned_int,long_long,long_long,void*),void(*)(unsigned_int,long_long,long_long,void*)>::_M_invoke` | \_Function\_handler：调用所包装的可调用对象。 | 已注释 | — |
 | [0x30528](0x30528.c) | `std::_Function_base::_Base_manager<void(*)(unsigned_int,long_long,long_long,void*)>::_M_manager` | 功能未能确认；检查条件 param\_3 == 1。 | 待确认 | — |
-| [0x30550](0x30550.c) | `std::_Function_handler<void(Aws::Transfer::TransferManager_const*,std::shared_ptr<Aws::Transfer::TransferHandle_const>const&),void(*)(Aws::Transfer::TransferManager_const*,std::shared_ptr<Aws::Transfer::TransferHandle_const>const&)>::_M_invoke` | \_Function\_handler：调用所包装的可调用对象。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003055e） |
+| [0x30550](0x30550.c) | `std::_Function_handler<void(Aws::Transfer::TransferManager_const*,std::shared_ptr<Aws::Transfer::TransferHandle_const>const&),void(*)(Aws::Transfer::TransferManager_const*,std::shared_ptr<Aws::Transfer::TransferHandle_const>const&)>::_M_invoke` | \_Function\_handler：调用所包装的可调用对象。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003055e） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x30560](0x30560.c) | `std::_Function_base::_Base_manager<void(*)(Aws::Transfer::TransferManager_const*,std::shared_ptr<Aws::Transfer::TransferHandle_const>const&)>::_M_manager` | 功能未能确认；检查条件 param\_3 == 1。 | 待确认 | — |
 | [0x30588](0x30588.c) | `std::_Sp_counted_ptr_inplace<AlibabaCloud::OSS::OssClient,std::allocator<AlibabaCloud::OSS::OssClient>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace` | 析构 \_Sp\_counted\_ptr\_inplace 对象。 | 已注释 | — |
 | [0x3058a](0x3058a.c) | `std::_Sp_counted_ptr_inplace<std::fstream,std::allocator<std::fstream>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace` | 析构 \_Sp\_counted\_ptr\_inplace 对象。 | 已注释 | — |
@@ -710,12 +710,12 @@
 | [0x306ac](0x306ac.c) | `std::_Sp_counted_ptr_inplace<AlibabaCloud::OSS::OssClient,std::allocator<AlibabaCloud::OSS::OssClient>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr\_inplace：查询对象的删除器。 | 已注释 | — |
 | [0x306e4](0x306e4.c) | `Aws::Utils::Array<std::__cxx11::string>::~Array` | 析构 Array 对象。 | 已注释 | — |
 | [0x30728](0x30728.c) | `Aws::Utils::Array<std::__cxx11::string>::~Array` | 析构 Array 对象。 | 已注释 | — |
-| [0x3073a](0x3073a.c) | `QtPrivate::QSlotObject<void(logctrl::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003076a） |
-| [0x30796](0x30796.c) | `QtPrivate::QSlotObject<void(LogLoadHelper::*)(int),QtPrivate::List<int>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x000307ca） |
-| [0x307f6](0x307f6.c) | `std::_Sp_counted_ptr_inplace<AlibabaCloud::OSS::OssClient,std::allocator<AlibabaCloud::OSS::OssClient>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x000307fc） |
-| [0x307fe](0x307fe.c) | `std::_Sp_counted_ptr_inplace<std::fstream,std::allocator<std::fstream>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00030804） |
-| [0x30806](0x30806.c) | `std::_Sp_counted_ptr_inplace<Aws::S3::S3Client,std::allocator<Aws::S3::S3Client>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003080c） |
-| [0x3080e](0x3080e.c) | `std::_Sp_counted_ptr_inplace<Aws::Utils::Threading::PooledThreadExecutor,std::allocator<Aws::Utils::Threading::PooledThreadExecutor>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00030814） |
+| [0x3073a](0x3073a.c) | `QtPrivate::QSlotObject<void(logctrl::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003076a） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x30796](0x30796.c) | `QtPrivate::QSlotObject<void(LogLoadHelper::*)(int),QtPrivate::List<int>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x000307ca） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x307f6](0x307f6.c) | `std::_Sp_counted_ptr_inplace<AlibabaCloud::OSS::OssClient,std::allocator<AlibabaCloud::OSS::OssClient>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x000307fc） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x307fe](0x307fe.c) | `std::_Sp_counted_ptr_inplace<std::fstream,std::allocator<std::fstream>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00030804） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x30806](0x30806.c) | `std::_Sp_counted_ptr_inplace<Aws::S3::S3Client,std::allocator<Aws::S3::S3Client>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003080c） .text Thumb，入口 ldr r3, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0x3080e](0x3080e.c) | `std::_Sp_counted_ptr_inplace<Aws::Utils::Threading::PooledThreadExecutor,std::allocator<Aws::Utils::Threading::PooledThreadExecutor>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00030814） .text Thumb，入口 ldr r3, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x30816](0x30816.c) | `Aws::S3::S3Request::GetRequestSpecificHeaders[abi:cxx11]` | 功能未能确认；可见将 0 写入 this 偏移 0x14 处的操作。 | 待确认 | — |
 | [0x3082e](0x3082e.c) | `FUN_0003082e` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x30886](0x30886.c) | `std::_Sp_counted_ptr_inplace<Aws::S3::S3Client,std::allocator<Aws::S3::S3Client>,(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_ptr\_inplace：销毁受管理的对象或存储。 | 已注释 | — |
@@ -740,7 +740,7 @@
 | [0x30ca0](0x30ca0.c) | `logctrl::saveReadmeFileInfo` | logctrl：保存 ReadmeFileInfo。 | 已注释 | — |
 | [0x30cf4](0x30cf4.c) | `FUN_00030cf4` | 功能未能确认；可见调用方 QSharedPointer::\~QSharedPointer。 | 待确认 | — |
 | [0x30d1a](0x30d1a.c) | `QSharedPointer<IpcModulePlugin>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
-| [0x30d2c](0x30d2c.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | \_Sp\_counted\_base：释放一次共享引用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00030d88） |
+| [0x30d2c](0x30d2c.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | \_Sp\_counted\_base：释放一次共享引用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00030d88） .text Thumb，入口 ldr r3, \[pc, #0x6c\]。核对间接跳转目标及返回寄存器 |
 | [0x30da4](0x30da4.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count` | 析构 \_\_shared\_count 对象。 | 已注释 | — |
 | [0x30db4](0x30db4.c) | `std::shared_ptr<Aws::Transfer::TransferManager>::~shared_ptr` | 析构 shared\_ptr 对象。 | 已注释 | — |
 | [0x30dc2](0x30dc2.c) | `std::shared_ptr<AlibabaCloud::OSS::OssClient>::~shared_ptr` | 析构 shared\_ptr 对象。 | 已注释 | — |
@@ -832,9 +832,9 @@
 | [0x340b0](0x340b0.c) | `FUN_000340b0` | 功能未能确认；可见对 std::\_\_throw\_bad\_alloc 的调用。 | 待确认 | — |
 | [0x340d2](0x340d2.c) | `FUN_000340d2` | 功能未能确认；可见对 std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
 | [0x34114](0x34114.c) | `FUN_00034114` | 功能未能确认；可见对 \_\_aeabi\_uidivmod 的调用。 | 待确认 | — |
-| [0x34152](0x34152.c) | `std::_Sp_counted_ptr_inplace<Aws::Transfer::TransferHandleAsyncContext,std::allocator<Aws::Transfer::TransferHandleAsyncContext>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00034158） |
-| [0x3415a](0x3415a.c) | `std::_Sp_counted_ptr_inplace<std::iostream,std::allocator<std::iostream>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00034160） |
-| [0x34162](0x34162.c) | `std::_Sp_counted_ptr_inplace<Aws::Transfer::DownloadDirectoryContext,std::allocator<Aws::Transfer::DownloadDirectoryContext>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00034168） |
+| [0x34152](0x34152.c) | `std::_Sp_counted_ptr_inplace<Aws::Transfer::TransferHandleAsyncContext,std::allocator<Aws::Transfer::TransferHandleAsyncContext>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00034158） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x3415a](0x3415a.c) | `std::_Sp_counted_ptr_inplace<std::iostream,std::allocator<std::iostream>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00034160） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x34162](0x34162.c) | `std::_Sp_counted_ptr_inplace<Aws::Transfer::DownloadDirectoryContext,std::allocator<Aws::Transfer::DownloadDirectoryContext>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00034168） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x3416c](0x3416c.c) | `FUN_0003416c` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x341c4](0x341c4.c) | `FUN_000341c4` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x34210](0x34210.c) | `FUN_00034210` | 功能未能确认；可见对 Aws::Client::AsyncCallerContext::AsyncCallerContext 的调用。 | 待确认 | — |
@@ -845,7 +845,7 @@
 | [0x342f4](0x342f4.c) | `std::_Rb_tree_header::_Rb_tree_header` | 构造 \_Rb\_tree\_header 对象。 | 已注释 | — |
 | [0x34304](0x34304.c) | `std::mutex::lock` | 功能未能确认；可见对 std::\_\_throw\_system\_error 的调用。 | 待确认 | — |
 | [0x34324](0x34324.c) | `Aws::Transfer::TransferHandle::GetBytesTotalSize` | 调用 DataMemoryBarrier 执行内存屏障。 | 已注释 | — |
-| [0x34330](0x34330.c) | `Aws::Utils::Threading::Executor::Submit` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00034334） |
+| [0x34330](0x34330.c) | `Aws::Utils::Threading::Executor::Submit` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00034334） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x34336](0x34336.c) | `Aws::Utils::ExclusiveOwnershipResourceManager<unsigned_char*>::~ExclusiveOwnershipResourceManager` | 析构 ExclusiveOwnershipResourceManager 对象。 | 已注释 | — |
 | [0x3434c](0x3434c.c) | `Aws::S3::Model::CompletedPart::~CompletedPart` | 析构 CompletedPart 对象。 | 已注释 | — |
 | [0x34378](0x34378.c) | `FUN_00034378` | 功能未能确认；可见对 std::\_\_cxx11::string::string、CompletedPart 的调用。 | 待确认 | — |
@@ -853,7 +853,7 @@
 | [0x344bc](0x344bc.c) | `Aws::Transfer::TransferManager::IsWithinParentDirectory` | 功能未能确认；可见对 Aws::Utils::StringUtils::Replace、std::\_\_cxx11::string::resize 的调用。 | 待确认 | — |
 | [0x34580](0x34580.c) | `Aws::Transfer::TransferManager::DetermineIfFailedOrCanceled` | 功能未能确认；可见对 TransferHandle::ShouldContinue 的调用。 | 待确认 | — |
 | [0x34592](0x34592.c) | `Aws::Transfer::TransferManager::TriggerErrorCallback` | 功能未能确认；通过 this + 0xeb4 处的函数指针间接调用。 | 待确认 | — |
-| [0x345b0](0x345b0.c) | `Aws::Transfer::TransferManager::MultipartUploadSupported` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000345ce） |
+| [0x345b0](0x345b0.c) | `Aws::Transfer::TransferManager::MultipartUploadSupported` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000345ce） .text Thumb，入口 add.w r1, r0, #0xe60。核对间接跳转目标及返回寄存器 |
 | [0x345d6](0x345d6.c) | `Aws::Transfer::TransferManager::SetChecksumForAlgorithm` | 功能未能确认；可见对 std::\_\_cxx11::string::string、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
 | [0x34668](0x34668.c) | `std::lock_guard<std::mutex>::~lock_guard` | 析构 lock\_guard 对象。 | 已注释 | — |
 | [0x34688](0x34688.c) | `Aws::Transfer::TransferHandle::SetContentType` | 功能未能确认；可见对 std::mutex::lock、std::\_\_cxx11::string::\_M\_assign 的调用。 | 待确认 | — |
@@ -943,7 +943,7 @@
 | [0x35bcc](0x35bcc.c) | `FUN_00035bcc` | 功能未能确认；可见对 \_\_shared\_ptr 的调用。 | 待确认 | — |
 | [0x35c30](0x35c30.c) | `FUN_00035c30` | 功能未能确认；可见对 \_M\_add\_ref\_copy、\_M\_release 的调用。 | 待确认 | — |
 | [0x35c52](0x35c52.c) | `Aws::Transfer::TransferHandle::SetContext` | 功能未能确认；可见对 std::mutex::lock、lock\_guard 的调用。 | 待确认 | — |
-| [0x35c7c](0x35c7c.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_weak_release` | \_Sp\_counted\_base：释放一次弱引用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00035caa） |
+| [0x35c7c](0x35c7c.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_weak_release` | \_Sp\_counted\_base：释放一次弱引用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00035caa） .text Thumb，入口 ldr r3, \[pc, #0x38\]。核对间接跳转目标及返回寄存器 |
 | [0x35cc0](0x35cc0.c) | `std::__shared_ptr<Aws::Transfer::TransferManager,(__gnu_cxx::_Lock_policy)2>::__shared_ptr` | 构造 \_\_shared\_ptr 对象。 | 已注释 | — |
 | [0x35cd4](0x35cd4.c) | `std::_Hashtable<std::shared_ptr<Aws::Transfer::TransferHandle>,std::shared_ptr<Aws::Transfer::TransferHandle>,std::allocator<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Identity,std::equal_to<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::hash<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,true,true>>::clear` | \_Hashtable：清除内容。 | 已注释 | — |
 | [0x35cf2](0x35cf2.c) | `std::_Hashtable<std::shared_ptr<Aws::Transfer::TransferHandle>,std::shared_ptr<Aws::Transfer::TransferHandle>,std::allocator<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Identity,std::equal_to<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::hash<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,true,true>>::_M_deallocate_buckets` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |

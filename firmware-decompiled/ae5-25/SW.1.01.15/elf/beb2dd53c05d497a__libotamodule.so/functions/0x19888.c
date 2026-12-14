@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理 BT960 升级进度。100 和 -1 均走结束通知，其他值原样发送进度，单凭结束信号不能判断升级成功。
 // 名称：bt960DFUProgress
 // 地址：0x19888
 // 组件：libotamodule.so
@@ -55,6 +55,7 @@ void __thiscall OTAModule::bt960DFUProgress(OTAModule *this,int param_1)
     QDebug::operator<<(pQVar1,"BT960 upgrade failed!");
   }
   QDebug::~QDebug(aQStack_30);
+  // 0x19964 汇合成功和异常分支，结束信号本身没有传进度值。
   upgradeBT960Finished(this);
   return;
 }

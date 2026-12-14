@@ -3616,7 +3616,7 @@
 | [0xea1e4](0xea1e4.c) | `FUN_000ea1e4` | 功能未能确认；可见对 rfc\_validate\_server\_connect\_req、rfc\_send\_dm\_frame 的调用。 | 待确认 | — |
 | [0xea258](0xea258.c) | `FUN_000ea258` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0xea27c](0xea27c.c) | `FUN_000ea27c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xea2e0](0xea2e0.c) | `_FINI_0` | ELF 退出清理，0x478730 标记非零时直接返回，否则先检查终结函数指针，非空时经 0xe999c 调用 \_\_cxa\_finalize，再调用 0xea27c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0xea2e0](0xea2e0.c) | `_FINI_0` | ELF 退出清理，0x478730 标记非零时直接返回，否则先检查终结函数指针，非空时经 0xe999c 调用 \_\_cxa\_finalize，再调用 0xea27c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0xea320](0xea320.c) | `_INIT_0` | 功能未能确认；可见对 \_Jv\_RegisterClasses 的调用。 | 待确认 | — |
 | [0xea34c](0xea34c.c) | `CsrPanicCb` | 功能未能确认；可见对 \_\_android\_log\_print、spp\_update\_disconnectind\_except 的调用。 | 待确认 | — |
 | [0xea50c](0xea50c.c) | `get_run_time_s` | 将调用转交给 get\_time\_s，不传入参数。 | 已注释 | — |
@@ -3702,7 +3702,7 @@
 | [0xeff4c](0xeff4c.c) | `has_connected_by_addr` | 功能未能确认；可见对 hfp\_get\_connection、a2dp\_get\_connection 的调用。 | 待确认 | — |
 | [0xeffa4](0xeffa4.c) | `has_connected_by_addr_ex` | 功能未能确认；可见对 hfp\_get\_connection、a2dp\_get\_connection 的调用。 | 待确认 | — |
 | [0xf006c](0xf006c.c) | `profile_supper_callback_reg` | 将 param\_1 写入 DAT\_0047a7a0。 | 已注释 | — |
-| [0xf00a0](0xf00a0.c) | `ap_send_supper_callback` | 功能未能确认；检查函数指针 DAT\_0047a7a0 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f00c6） |
+| [0xf00a0](0xf00a0.c) | `ap_send_supper_callback` | 功能未能确认；检查函数指针 DAT\_0047a7a0 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f00c6） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
 | [0xf00e4](0xf00e4.c) | `register_app_callback` | 注册 app\_callback。 | 已注释 | — |
 | [0xf019c](0xf019c.c) | `ap_on_at_command` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0xf0248](0xf0248.c) | `ap_command_socket_thread_start` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
@@ -3822,99 +3822,99 @@
 | [0xf4f14](0xf4f14.c) | `ap_send_map_get_message_fail` | 功能未能确认；可见对 software\_udf、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0xf4fbc](0xf4fbc.c) | `ap_send_map_new_inbox_message` | 功能未能确认；可见对 software\_udf、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0xf507c](0xf507c.c) | `register_app_setting_callback` | 注册 app\_setting\_callback。 | 已注释 | — |
-| [0xf50c8](0xf50c8.c) | `ap_is_log_enable` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f50f0） |
-| [0xf513c](0xf513c.c) | `ap_get_module` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5162） |
-| [0xf51b0](0xf51b0.c) | `ap_main_init` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f51e4） |
-| [0xf5234](0xf5234.c) | `ap__gocmain_init` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f525a） |
-| [0xf52a8](0xf52a8.c) | `ap_get_customer_id` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f52ce） |
-| [0xf531c](0xf531c.c) | `ap_get_boot_time_s` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5342） |
-| [0xf5390](0xf5390.c) | `ap_get_pcm_type` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f53ba） |
-| [0xf5408](0xf5408.c) | `ap_is_check_stack_rx` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f542e） |
-| [0xf547c](0xf547c.c) | `ap_is_paired_answer_by_ap` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f54a2） |
-| [0xf54f0](0xf54f0.c) | `ap_set_ioCapability` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f551a） |
-| [0xf5568](0xf5568.c) | `ap_get_ioCapability` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f558e） |
-| [0xf55dc](0xf55dc.c) | `ap_is_ssp_enable` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5602） |
-| [0xf5650](0xf5650.c) | `ap_set_mic_mute` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f567a） |
-| [0xf56c8](0xf56c8.c) | `ap_is_mic_mute` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f56ee） |
-| [0xf573c](0xf573c.c) | `ap_set_max_calllog` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5766） |
-| [0xf57b4](0xf57b4.c) | `ap_get_max_calllog` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f57da） |
-| [0xf5828](0xf5828.c) | `ap_set_max_phonebook` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5852） |
-| [0xf58a0](0xf58a0.c) | `ap_get_max_phonebook` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f58c6） |
-| [0xf5914](0xf5914.c) | `ap_get_max_pair_list` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f593a） |
-| [0xf5988](0xf5988.c) | `ap_is_phonebook_english` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f59ae） |
-| [0xf59fc](0xf59fc.c) | `ap_get_serial_port` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5a22） |
-| [0xf5a70](0xf5a70.c) | `ap_get_virtual_serial_port` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5a96） |
-| [0xf5ae4](0xf5ae4.c) | `ap_get_ring_path` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5b0a） |
-| [0xf5b58](0xf5b58.c) | `ap_get_baudrate` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5b7e） |
-| [0xf5bcc](0xf5bcc.c) | `ap_get_init_baudrate` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5bf2） |
-| [0xf5c40](0xf5c40.c) | `ap_is_flow_control` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5c66） |
-| [0xf5cb4](0xf5cb4.c) | `ap_is_cind_checker` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5cda） |
-| [0xf5d28](0xf5d28.c) | `ap_is_uart_logcat` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5d4e） |
-| [0xf5d9c](0xf5d9c.c) | `ap_is_uart_log_file` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5dc2） |
-| [0xf5e10](0xf5e10.c) | `ap_is_log_file_overwrite` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5e36） |
-| [0xf5e84](0xf5e84.c) | `ap_is_dut_mode` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5eaa） |
-| [0xf5ef8](0xf5ef8.c) | `ap_is_use_api` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5f1e） |
-| [0xf5f6c](0xf5f6c.c) | `ap_is_ring_local` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5f94） |
-| [0xf5fe4](0xf5fe4.c) | `ap_is_a2dp_over_socket` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f600c） |
-| [0xf605c](0xf605c.c) | `ap_is_get_play_status` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6084） |
-| [0xf60d4](0xf60d4.c) | `ap_is_gocsdk_no_deamon` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f60fc） |
-| [0xf614c](0xf614c.c) | `ap_is_enable_erroneous_reporting` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6174） |
-| [0xf61c4](0xf61c4.c) | `ap_is_send_hci_reset` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f61ec） |
-| [0xf623c](0xf623c.c) | `ap_is_three_call_open` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6264） |
-| [0xf62b4](0xf62b4.c) | `ap_get_dual_mode` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f62dc） |
-| [0xf632c](0xf632c.c) | `ap_set_module` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6356） |
-| [0xf63a4](0xf63a4.c) | `ap_has_bluedroid` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f63cc） |
-| [0xf641c](0xf641c.c) | `ap_is_bluedroid_socket` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6444） |
-| [0xf6494](0xf6494.c) | `ap_has_ble` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f64bc） |
-| [0xf650c](0xf650c.c) | `ap_has_hf` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6534） |
-| [0xf6584](0xf6584.c) | `ap_has_a2dp` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f65ac） |
-| [0xf65fc](0xf65fc.c) | `ap_has_pbap` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6624） |
-| [0xf6674](0xf6674.c) | `ap_has_spp` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f669c） |
-| [0xf66ec](0xf66ec.c) | `ap_has_hid` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6714） |
-| [0xf6764](0xf6764.c) | `ap_has_opp` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f678c） |
-| [0xf67dc](0xf67dc.c) | `ap_has_pan` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6804） |
-| [0xf6854](0xf6854.c) | `ap_has_map` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f687c） |
-| [0xf68cc](0xf68cc.c) | `ap_is_aec_enable` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f68f4） |
-| [0xf6944](0xf6944.c) | `ap_is_enable_sbc_thread` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f696c） |
-| [0xf69bc](0xf69bc.c) | `ap_is_ble_over_socket` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f69e4） |
-| [0xf6a34](0xf6a34.c) | `ap_get_startup_delay` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6a5c） |
-| [0xf6aac](0xf6aac.c) | `ap_get_default_pin_code` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6ad4） |
-| [0xf6b24](0xf6b24.c) | `ap_get_default_local_name` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6b4c） |
-| [0xf6b9c](0xf6b9c.c) | `ap_is_default_auto_connect` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6bc4） |
-| [0xf6c14](0xf6c14.c) | `ap_is_default_auto_answer` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6c3c） |
-| [0xf6c8c](0xf6c8c.c) | `ap_has_volume_control` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6cb4） |
-| [0xf6d04](0xf6d04.c) | `ap_is_use_i2s` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6d2c） |
-| [0xf6d7c](0xf6d7c.c) | `ap_on_bcsp_le_done` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6da4） |
-| [0xf6df4](0xf6df4.c) | `ap_on_hf_init_done` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6e1c） |
-| [0xf6e6c](0xf6e6c.c) | `ap_get_wifi_ko_path` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6e94） |
-| [0xf6ee4](0xf6ee4.c) | `ap_get_config_path` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6f0c） |
-| [0xf6f5c](0xf6f5c.c) | `ap_get_image_path` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6f84） |
-| [0xf6fd4](0xf6fd4.c) | `ap_get_bt_conf_path` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6ffc） |
-| [0xf704c](0xf704c.c) | `ap_get_goc_dir` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7074） |
-| [0xf70c4](0xf70c4.c) | `ap_get_socket_dir` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f70ec） |
-| [0xf713c](0xf713c.c) | `ap_get_lib_path` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7164） |
-| [0xf71b4](0xf71b4.c) | `ap_sco_audio_start` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f71dc） |
-| [0xf722c](0xf722c.c) | `ap_sco_audio_stop` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7254） |
+| [0xf50c8](0xf50c8.c) | `ap_is_log_enable` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f50f0） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf513c](0xf513c.c) | `ap_get_module` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5162） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf51b0](0xf51b0.c) | `ap_main_init` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f51e4） .text Thumb，入口 ldr r3, \[pc, #0x68\]。核对间接跳转目标及返回寄存器 |
+| [0xf5234](0xf5234.c) | `ap__gocmain_init` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f525a） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf52a8](0xf52a8.c) | `ap_get_customer_id` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f52ce） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf531c](0xf531c.c) | `ap_get_boot_time_s` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5342） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf5390](0xf5390.c) | `ap_get_pcm_type` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f53ba） .text Thumb，入口 ldr r3, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf5408](0xf5408.c) | `ap_is_check_stack_rx` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f542e） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf547c](0xf547c.c) | `ap_is_paired_answer_by_ap` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f54a2） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf54f0](0xf54f0.c) | `ap_set_ioCapability` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f551a） .text Thumb，入口 ldr r3, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf5568](0xf5568.c) | `ap_get_ioCapability` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f558e） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf55dc](0xf55dc.c) | `ap_is_ssp_enable` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5602） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf5650](0xf5650.c) | `ap_set_mic_mute` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f567a） .text Thumb，入口 ldr r3, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf56c8](0xf56c8.c) | `ap_is_mic_mute` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f56ee） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf573c](0xf573c.c) | `ap_set_max_calllog` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5766） .text Thumb，入口 ldr r3, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf57b4](0xf57b4.c) | `ap_get_max_calllog` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f57da） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf5828](0xf5828.c) | `ap_set_max_phonebook` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5852） .text Thumb，入口 ldr r3, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf58a0](0xf58a0.c) | `ap_get_max_phonebook` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f58c6） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf5914](0xf5914.c) | `ap_get_max_pair_list` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f593a） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf5988](0xf5988.c) | `ap_is_phonebook_english` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f59ae） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf59fc](0xf59fc.c) | `ap_get_serial_port` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5a22） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf5a70](0xf5a70.c) | `ap_get_virtual_serial_port` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5a96） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf5ae4](0xf5ae4.c) | `ap_get_ring_path` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5b0a） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf5b58](0xf5b58.c) | `ap_get_baudrate` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5b7e） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf5bcc](0xf5bcc.c) | `ap_get_init_baudrate` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5bf2） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf5c40](0xf5c40.c) | `ap_is_flow_control` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5c66） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf5cb4](0xf5cb4.c) | `ap_is_cind_checker` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5cda） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf5d28](0xf5d28.c) | `ap_is_uart_logcat` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5d4e） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf5d9c](0xf5d9c.c) | `ap_is_uart_log_file` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5dc2） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf5e10](0xf5e10.c) | `ap_is_log_file_overwrite` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5e36） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf5e84](0xf5e84.c) | `ap_is_dut_mode` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5eaa） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf5ef8](0xf5ef8.c) | `ap_is_use_api` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5f1e） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf5f6c](0xf5f6c.c) | `ap_is_ring_local` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f5f94） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf5fe4](0xf5fe4.c) | `ap_is_a2dp_over_socket` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f600c） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf605c](0xf605c.c) | `ap_is_get_play_status` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6084） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf60d4](0xf60d4.c) | `ap_is_gocsdk_no_deamon` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f60fc） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf614c](0xf614c.c) | `ap_is_enable_erroneous_reporting` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6174） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf61c4](0xf61c4.c) | `ap_is_send_hci_reset` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f61ec） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf623c](0xf623c.c) | `ap_is_three_call_open` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6264） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf62b4](0xf62b4.c) | `ap_get_dual_mode` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f62dc） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf632c](0xf632c.c) | `ap_set_module` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6356） .text Thumb，入口 ldr r3, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf63a4](0xf63a4.c) | `ap_has_bluedroid` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f63cc） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf641c](0xf641c.c) | `ap_is_bluedroid_socket` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6444） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf6494](0xf6494.c) | `ap_has_ble` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f64bc） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf650c](0xf650c.c) | `ap_has_hf` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6534） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf6584](0xf6584.c) | `ap_has_a2dp` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f65ac） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf65fc](0xf65fc.c) | `ap_has_pbap` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6624） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf6674](0xf6674.c) | `ap_has_spp` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f669c） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf66ec](0xf66ec.c) | `ap_has_hid` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6714） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf6764](0xf6764.c) | `ap_has_opp` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f678c） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf67dc](0xf67dc.c) | `ap_has_pan` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6804） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf6854](0xf6854.c) | `ap_has_map` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f687c） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf68cc](0xf68cc.c) | `ap_is_aec_enable` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f68f4） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf6944](0xf6944.c) | `ap_is_enable_sbc_thread` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f696c） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf69bc](0xf69bc.c) | `ap_is_ble_over_socket` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f69e4） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf6a34](0xf6a34.c) | `ap_get_startup_delay` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6a5c） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf6aac](0xf6aac.c) | `ap_get_default_pin_code` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6ad4） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf6b24](0xf6b24.c) | `ap_get_default_local_name` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6b4c） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf6b9c](0xf6b9c.c) | `ap_is_default_auto_connect` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6bc4） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf6c14](0xf6c14.c) | `ap_is_default_auto_answer` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6c3c） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf6c8c](0xf6c8c.c) | `ap_has_volume_control` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6cb4） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf6d04](0xf6d04.c) | `ap_is_use_i2s` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6d2c） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf6d7c](0xf6d7c.c) | `ap_on_bcsp_le_done` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6da4） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf6df4](0xf6df4.c) | `ap_on_hf_init_done` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6e1c） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf6e6c](0xf6e6c.c) | `ap_get_wifi_ko_path` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6e94） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf6ee4](0xf6ee4.c) | `ap_get_config_path` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6f0c） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf6f5c](0xf6f5c.c) | `ap_get_image_path` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6f84） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf6fd4](0xf6fd4.c) | `ap_get_bt_conf_path` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f6ffc） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf704c](0xf704c.c) | `ap_get_goc_dir` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7074） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf70c4](0xf70c4.c) | `ap_get_socket_dir` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f70ec） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf713c](0xf713c.c) | `ap_get_lib_path` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7164） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf71b4](0xf71b4.c) | `ap_sco_audio_start` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f71dc） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf722c](0xf722c.c) | `ap_sco_audio_stop` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7254） .text Thumb，入口 ldr r2, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
 | [0xf72a4](0xf72a4.c) | `register_audio_a2dp_callback` | 注册 audio\_a2dp\_callback。 | 已注释 | — |
 | [0xf72f8](0xf72f8.c) | `register_audio_ring_callback` | 注册 audio\_ring\_callback。 | 已注释 | — |
 | [0xf7340](0xf7340.c) | `register_audio_apm_callback` | 注册 audio\_apm\_callback。 | 已注释 | — |
-| [0xf73b0](0xf73b0.c) | `gbts_a2dp_player_start` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f73f0） |
-| [0xf746c](0xf746c.c) | `gbts_a2dp_player_stop` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7498） |
-| [0xf7518](0xf7518.c) | `gbts_a2dp_player_destroy` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7544） |
-| [0xf75c4](0xf75c4.c) | `gbts_a2dp_player_write` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f75f2） |
-| [0xf7640](0xf7640.c) | `gbts_a2dp_player_setvol` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f767c） |
-| [0xf76fc](0xf76fc.c) | `gbts_ring_start` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7722） |
-| [0xf7770](0xf7770.c) | `gbts_ring_stop` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7796） |
-| [0xf77e4](0xf77e4.c) | `gbts_ring_set_path` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f780e） |
-| [0xf785c](0xf785c.c) | `gbts_ring_get_path` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7882） |
-| [0xf78d0](0xf78d0.c) | `gbts_apm_start` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f78f6） |
-| [0xf7944](0xf7944.c) | `gbts_apm_stop` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f796a） |
-| [0xf79b8](0xf79b8.c) | `gbts_apm_speaker_in` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f79fc） |
-| [0xf7a4c](0xf7a4c.c) | `gbts_apm_speaker_out` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7a90） |
-| [0xf7ae0](0xf7ae0.c) | `gbts_apm_speaker_len` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7b06） |
-| [0xf7b54](0xf7b54.c) | `gbts_apm_mic_in` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7b98） |
-| [0xf7be8](0xf7be8.c) | `gbts_apm_mic_out` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7c2c） |
-| [0xf7c7c](0xf7c7c.c) | `gbts_apm_mic_len` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7ca2） |
+| [0xf73b0](0xf73b0.c) | `gbts_a2dp_player_start` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f73f0） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xf746c](0xf746c.c) | `gbts_a2dp_player_stop` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7498） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
+| [0xf7518](0xf7518.c) | `gbts_a2dp_player_destroy` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7544） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
+| [0xf75c4](0xf75c4.c) | `gbts_a2dp_player_write` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f75f2） .text Thumb，入口 ldr r3, \[pc, #0x60\]。核对间接跳转目标及返回寄存器 |
+| [0xf7640](0xf7640.c) | `gbts_a2dp_player_setvol` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f767c） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
+| [0xf76fc](0xf76fc.c) | `gbts_ring_start` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7722） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf7770](0xf7770.c) | `gbts_ring_stop` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7796） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf77e4](0xf77e4.c) | `gbts_ring_set_path` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f780e） .text Thumb，入口 ldr r3, \[pc, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xf785c](0xf785c.c) | `gbts_ring_get_path` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7882） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf78d0](0xf78d0.c) | `gbts_apm_start` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f78f6） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf7944](0xf7944.c) | `gbts_apm_stop` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f796a） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf79b8](0xf79b8.c) | `gbts_apm_speaker_in` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f79fc） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
+| [0xf7a4c](0xf7a4c.c) | `gbts_apm_speaker_out` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7a90） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
+| [0xf7ae0](0xf7ae0.c) | `gbts_apm_speaker_len` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7b06） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0xf7b54](0xf7b54.c) | `gbts_apm_mic_in` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7b98） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
+| [0xf7be8](0xf7be8.c) | `gbts_apm_mic_out` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7c2c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
+| [0xf7c7c](0xf7c7c.c) | `gbts_apm_mic_len` | 功能未能确认；可见对 \_\_android\_log\_print、sleep 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f7ca2） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
 | [0xf7cf0](0xf7cf0.c) | `map_operate_cfm_callback` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0xf7d68](0xf7d68.c) | `mapc_get_connection_by_addr` | 功能未能确认；可见对 CsrBtBdAddrEq 的调用。 | 待确认 | — |
 | [0xf7dd4](0xf7dd4.c) | `mapc_get_unused_connection` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
@@ -4057,7 +4057,7 @@
 | [0x1049ac](0x1049ac.c) | `hid_handle_pos_ex` | 功能未能确认；可见将 0 写入 DAT\_0047a83c 的操作。 | 待确认 | — |
 | [0x104a34](0x104a34.c) | `hid_home_click` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x104ac0](0x104ac0.c) | `hid_back_click` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x104b34](0x104b34.c) | `FUN_00104b34` | 功能未能确认；原分析范围与已核实的 Thumb 入口 0x104b4c 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x104b4c.c。 | 待确认 | unresolved 原分析范围与已核实的 Thumb 入口 0x104b4c 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x104b4c.c |
+| [0x104b34](0x104b34.c) | `FUN_00104b34` | 功能未能确认；原分析范围与已核实的 Thumb 入口 0x104b4c 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x104b4c.c。 | 待确认 | unresolved 原分析范围与已核实的 Thumb 入口 0x104b4c 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x104b4c.c .text Thumb，入口 subs r4, #0xb2。核对非连续块和共享尾段 |
 | [0x104b4c](0x104b4c.c) | `hid_menu_click` | 处理 HID 菜单单击，先提交按键值 8，成功时再提交零值释放。汇编中 r0 带回状态，伪代码的 void 签名待核。 | 已注释、重点复核 | — |
 | [0x104bd8](0x104bd8.c) | `hid_home_down` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x104c5c](0x104c5c.c) | `hid_back_down` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
@@ -4178,10 +4178,10 @@
 | [0x110f88](0x110f88.c) | `handleAvrcpMusicInfo` | 处理 AvrcpMusicInfo。 | 已注释 | — |
 | [0x111574](0x111574.c) | `handleAvrcpCtNotiPlaybackPosInd` | 处理 AvrcpCtNotiPlaybackPosInd。 | 已注释 | — |
 | [0x11165c](0x11165c.c) | `register_av_play_status_ex` | 注册 av\_play\_status\_ex。 | 已注释 | — |
-| [0x111690](0x111690.c) | `handleAvrcpCtGetPlayStatusCfm` | 处理 AvrcpCtGetPlayStatusCfm。 | 已注释 | unresolved 跳转目标未完全恢复（0x001117f6） |
+| [0x111690](0x111690.c) | `handleAvrcpCtGetPlayStatusCfm` | 处理 AvrcpCtGetPlayStatusCfm。 | 已注释 | unresolved 跳转目标未完全恢复（0x001117f6） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1119e0](0x1119e0.c) | `handleAvrcpImagingClientGetCoverartCfm` | 处理 AvrcpImagingClientGetCoverartCfm。 | 已注释 | — |
 | [0x111b80](0x111b80.c) | `handleAvrcpCtChangePathCfm` | 处理 AvrcpCtChangePathCfm。 | 已注释 | — |
-| [0x111cc4](0x111cc4.c) | `handleAvrcpCtSetBrowsedPlayerCfm` | 处理 AvrcpCtSetBrowsedPlayerCfm。 | 已注释 | unresolved 跳转目标未完全恢复（0x00111d30） |
+| [0x111cc4](0x111cc4.c) | `handleAvrcpCtSetBrowsedPlayerCfm` | 处理 AvrcpCtSetBrowsedPlayerCfm。 | 已注释 | unresolved 跳转目标未完全恢复（0x00111d30） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x111db0](0x111db0.c) | `handleAvrcpCtGetFolderItemsCfm` | 处理 AvrcpCtGetFolderItemsCfm。 | 已注释 | — |
 | [0x1128a0](0x1128a0.c) | `handlAvrcpCtPlayCfm` | 功能未能确认；可见对 getIndexFromAvrcpConnId、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x11298c](0x11298c.c) | `avrcp_passthrough_control` | 功能未能确认；可见对 \_\_android\_log\_print、avrcp\_get\_connection 的调用。 | 待确认 | — |
@@ -4287,10 +4287,10 @@
 | [0x119a84](0x119a84.c) | `filtersCheck` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x119cc0](0x119cc0.c) | `filtersInstall` | 功能未能确认；可见对 \_\_android\_log\_print、filtersCheck 的调用。 | 待确认 | — |
 | [0x119e5c](0x119e5c.c) | `filtersQosUpdate` | 功能未能确认；通过 iVar3 + 0x34 处的函数指针间接调用。 | 待确认 | — |
-| [0x119eac](0x119eac.c) | `filtersGetConfig` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00119f22） |
-| [0x119f50](0x119f50.c) | `filtersSetConfig` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00119fc2） |
-| [0x119ff0](0x119ff0.c) | `filtersGetCaps` | 功能未能确认；可见对 \_\_tls\_get\_addr、snprintf 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0011a074） |
-| [0x11a118](0x11a118.c) | `filtersRemoteCaps` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0011a1a0） |
+| [0x119eac](0x119eac.c) | `filtersGetConfig` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00119f22） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
+| [0x119f50](0x119f50.c) | `filtersSetConfig` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00119fc2） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
+| [0x119ff0](0x119ff0.c) | `filtersGetCaps` | 功能未能确认；可见对 \_\_tls\_get\_addr、snprintf 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0011a074） .text Thumb，入口 ldr r3, \[pc, #0x100\]。核对间接跳转目标及返回寄存器 |
+| [0x11a118](0x11a118.c) | `filtersRemoteCaps` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0011a1a0） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
 | [0x11a1d0](0x11a1d0.c) | `CsrBtAvAppInit` | 功能未能确认；可见对 CsrPmemAlloc、av2InitInstanceData 的调用。 | 待确认 | — |
 | [0x11a24c](0x11a24c.c) | `CsrBtAvAppDeinit` | 功能未能确认；可见对 CsrSchedMessageGet、CsrBtAvFreeUpstreamMessageContents 的调用。 | 待确认 | — |
 | [0x11a2f8](0x11a2f8.c) | `CsrBtAvAppHandler` | 功能未能确认；可见对 CsrSchedMessageGet、CsrGeneralExceptionWithInfo 的调用。 | 待确认 | — |
@@ -4324,7 +4324,7 @@
 | [0x11c728](0x11c728.c) | `sbc_debug_config` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x11ccb0](0x11ccb0.c) | `get_sbc_zero` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11cce4](0x11cce4.c) | `on_sbc_percent` | 处理 sbc\_percent 事件。 | 已注释 | — |
-| [0x11cfd0](0x11cfd0.c) | `FUN_0011cfd0` | 功能未能确认；可见对 \_\_android\_log\_print、get\_time\_s 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0011d07e） |
+| [0x11cfd0](0x11cfd0.c) | `FUN_0011cfd0` | 功能未能确认；可见对 \_\_android\_log\_print、get\_time\_s 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0011d07e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x11d2e0](0x11d2e0.c) | `register_a2dp_disconnect_reason_callback` | 注册 a2dp\_disconnect\_reason\_callback。 | 已注释 | — |
 | [0x11d314](0x11d314.c) | `register_avdtp_stream_state_callback` | 注册 avdtp\_stream\_state\_callback。 | 已注释 | — |
 | [0x11d348](0x11d348.c) | `a2dp_update_disconnectind_except` | 功能未能确认；可见对 \_\_android\_log\_print、ap\_send\_a2dp\_disconnected 的调用。 | 待确认 | — |
@@ -4363,11 +4363,11 @@
 | [0x11fc54](0x11fc54.c) | `handleA2dpOpenCfm` | 处理 A2dpOpenCfm。 | 已注释 | — |
 | [0x11fe58](0x11fe58.c) | `handleA2dpOpenInd` | 处理 A2dpOpenInd。 | 已注释 | — |
 | [0x120078](0x120078.c) | `handleA2dpStartCfm` | 处理 A2dpStartCfm。 | 已注释 | — |
-| [0x120274](0x120274.c) | `handleA2dpStartInd` | 处理 A2dpStartInd。 | 已注释 | unresolved 跳转目标未完全恢复（0x00120330） |
+| [0x120274](0x120274.c) | `handleA2dpStartInd` | 处理 A2dpStartInd。 | 已注释 | unresolved 跳转目标未完全恢复（0x00120330） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1204c0](0x1204c0.c) | `handleA2dpCloseCfm` | 处理 A2dpCloseCfm。 | 已注释 | — |
 | [0x120638](0x120638.c) | `handleA2dpCloseInd` | 处理 A2dpCloseInd。 | 已注释 | — |
 | [0x1207c4](0x1207c4.c) | `handleA2dpSuspendCfm` | 处理 A2dpSuspendCfm。 | 已注释 | — |
-| [0x120960](0x120960.c) | `handleA2dpSuspendInd` | 处理 A2dpSuspendInd。 | 已注释 | unresolved 跳转目标未完全恢复（0x001209ba） |
+| [0x120960](0x120960.c) | `handleA2dpSuspendInd` | 处理 A2dpSuspendInd。 | 已注释 | unresolved 跳转目标未完全恢复（0x001209ba） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x120b28](0x120b28.c) | `handleA2dpAbortCfm` | 处理 A2dpAbortCfm。 | 已注释 | — |
 | [0x120c18](0x120c18.c) | `handleA2dpAbortInd` | 处理 A2dpAbortInd。 | 已注释 | — |
 | [0x120d50](0x120d50.c) | `handleA2dpStreamMtuSizeInd` | 处理 A2dpStreamMtuSizeInd。 | 已注释 | — |
@@ -4397,7 +4397,7 @@
 | [0x121d64](0x121d64.c) | `getHfHsString` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x121db4](0x121db4.c) | `handleHfAtCmdInd` | 处理 HfAtCmdInd。 | 已注释 | — |
 | [0x122104](0x122104.c) | `extractLinktypeString` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x122160](0x122160.c) | `handleHfPrim` | 处理 HfPrim。 | 已注释 | unresolved 跳转目标未完全恢复（0x001291a2、0x00129102） |
+| [0x122160](0x122160.c) | `handleHfPrim` | 处理 HfPrim。 | 已注释 | unresolved 跳转目标未完全恢复（0x001291a2、0x00129102） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
 | [0x124340](0x124340.c) | `hfHandleCmPrim` | 将调用转交给 CsrBtCmFreeUpstreamMessageContents。 | 已注释 | — |
 | [0x124374](0x124374.c) | `hfHandleCsrBccmdPrim` | 功能未能确认；可见对 \_\_android\_log\_print、CsrPmemFree 的调用。 | 待确认 | — |
 | [0x12461c](0x12461c.c) | `delay_audio_accept_res_handle` | 功能未能确认；可见对 HfFindConIdxFromconId、\_\_android\_log\_print 的调用。 | 待确认 | — |
@@ -4457,8 +4457,8 @@
 | [0x128968](0x128968.c) | `hfp_connect_sco` | 功能未能确认；可见对 \_\_android\_log\_print、\_\_tls\_get\_addr 的调用。 | 待确认 | — |
 | [0x128d64](0x128d64.c) | `hfp_disconnect_sco` | 功能未能确认；可见对 \_\_android\_log\_print、\_\_tls\_get\_addr 的调用。 | 待确认 | — |
 | [0x129080](0x129080.c) | `hfp_regiter_voice_r_state` | 功能未能确认。 | 待确认 | — |
-| [0x1290b4](0x1290b4.c) | `handleHfSetVoiceRecognitionInd` | 处理 HfSetVoiceRecognitionInd。 | 已注释 | unresolved 跳转目标未完全恢复（0x00129102） |
-| [0x129124](0x129124.c) | `handleHfSetVoiceRecognitionCfm` | 处理 HfSetVoiceRecognitionCfm。 | 已注释 | unresolved 跳转目标未完全恢复（0x001291a2） |
+| [0x1290b4](0x1290b4.c) | `handleHfSetVoiceRecognitionInd` | 处理 HfSetVoiceRecognitionInd。 | 已注释 | unresolved 跳转目标未完全恢复（0x00129102） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
+| [0x129124](0x129124.c) | `handleHfSetVoiceRecognitionCfm` | 处理 HfSetVoiceRecognitionCfm。 | 已注释 | unresolved 跳转目标未完全恢复（0x001291a2） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1291ec](0x1291ec.c) | `handleHfSubscriber_numinfo_Ind` | 处理 HfSubscriber\_numinfo\_Ind。 | 已注释 | — |
 | [0x129390](0x129390.c) | `handleHfNetwork_operator_Ind` | 处理 HfNetwork\_operator\_Ind。 | 已注释 | — |
 | [0x12958c](0x12958c.c) | `handleHfSpeaker_Gain_Ind` | 处理 HfSpeaker\_Gain\_Ind。 | 已注释 | — |
@@ -4475,7 +4475,7 @@
 | [0x12a5d8](0x12a5d8.c) | `clear_all_number` | 清除 all\_number。 | 已注释 | — |
 | [0x12a664](0x12a664.c) | `handleHfDisconnectInd` | 处理 HfDisconnectInd。 | 已注释 | — |
 | [0x12ad94](0x12ad94.c) | `hfp_send_clcc` | 功能未能确认；可见对 \_\_android\_log\_print、CsrSchedTimerCancel 的调用。 | 待确认 | — |
-| [0x12af20](0x12af20.c) | `FUN_0012af20` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0012af48） |
+| [0x12af20](0x12af20.c) | `FUN_0012af20` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0012af48） .text Thumb，入口 lsls r0, r5, #0x15。核对间接跳转目标及返回寄存器 |
 | [0x12af4c](0x12af4c.c) | `hfp_get_current_calls` | 功能未能确认；可见对 \_\_android\_log\_print、\_\_tls\_get\_addr 的调用。 | 待确认 | — |
 | [0x12b104](0x12b104.c) | `handleHfCind` | 处理 HfCind。 | 已注释 | — |
 | [0x12b4c8](0x12b4c8.c) | `handleHfConnectInd` | 处理 HfConnectInd。 | 已注释 | — |
@@ -4485,7 +4485,7 @@
 | [0x12c4b4](0x12c4b4.c) | `handleCievInd` | 处理 CievInd。 | 已注释 | — |
 | [0x12d23c](0x12d23c.c) | `handleHfAtCmdCfm` | 处理 HfAtCmdCfm。 | 已注释 | — |
 | [0x12d2a8](0x12d2a8.c) | `get_call_list` | 功能未能确认；可见对 \_\_tls\_get\_addr、builtin\_strncpy 的调用。 | 待确认 | — |
-| [0x12d55c](0x12d55c.c) | `handle_delay_start_ring_audio` | 处理 delay\_start\_ring\_audio。 | 已注释 | unresolved 跳转目标未完全恢复（0x000f7722） |
+| [0x12d55c](0x12d55c.c) | `handle_delay_start_ring_audio` | 处理 delay\_start\_ring\_audio。 | 已注释 | unresolved 跳转目标未完全恢复（0x000f7722） .text Thumb，入口 ldr r3, \[pc, #0xc0\]。核对间接跳转目标及返回寄存器 |
 | [0x12d684](0x12d684.c) | `HfSendHfClccInd` | 功能未能确认；可见对 \_\_android\_log\_print、strchr 的调用。 | 待确认 | — |
 | [0x12e4a4](0x12e4a4.c) | `handleHfActivateCfm` | 处理 HfActivateCfm。 | 已注释 | — |
 | [0x12e5b0](0x12e5b0.c) | `hfp_audio_is_msbc` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -4518,18 +4518,18 @@
 | [0x12fff0](0x12fff0.c) | `voice_broke` | 功能未能确认；可见对 VectorSignedToFloat、log10f 的调用。 | 待确认 | — |
 | [0x13021c](0x13021c.c) | `FUN_0013021c` | 功能未能确认；可见对 sprintf、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x1304c4](0x1304c4.c) | `FUN_001304c4` | 功能未能确认；可见对 CsrGeneralExceptionWithInfo 的调用。 | 待确认 | — |
-| [0x1309b4](0x1309b4.c) | `CsrBtCmAppEventHandler` | 功能未能确认；可见对 CsrGeneralExceptionWithInfo 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001309e8） |
+| [0x1309b4](0x1309b4.c) | `CsrBtCmAppEventHandler` | 功能未能确认；可见对 CsrGeneralExceptionWithInfo 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001309e8） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x130a2c](0x130a2c.c) | `CsrBtGapAppGetSelectedDeviceReq_struct` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
 | [0x130a64](0x130a64.c) | `CsrBtGapAppPairProximityDeviceReq_struct` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
 | [0x130ab0](0x130ab0.c) | `FUN_00130ab0` | 功能未能确认；可见对 CsrGeneralExceptionWithInfo 的调用。 | 待确认 | — |
 | [0x130cc4](0x130cc4.c) | `FUN_00130cc4` | 功能未能确认；可见对 CsrGeneralExceptionWithInfo 的调用。 | 待确认 | — |
 | [0x130d3c](0x130d3c.c) | `FUN_00130d3c` | 功能未能确认；可见对 CsrGeneralExceptionWithInfo 的调用。 | 待确认 | — |
 | [0x131030](0x131030.c) | `FUN_00131030` | 功能未能确认；可见对 CsrGeneralExceptionWithInfo 的调用。 | 待确认 | — |
-| [0x13110c](0x13110c.c) | `CsrBtScAppEventHandler` | 功能未能确认；可见对 CsrGeneralExceptionWithInfo 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0013113e） |
+| [0x13110c](0x13110c.c) | `CsrBtScAppEventHandler` | 功能未能确认；可见对 CsrGeneralExceptionWithInfo 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0013113e） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x13127c](0x13127c.c) | `FUN_0013127c` | 功能未能确认；可见对 CsrGeneralExceptionWithInfo 的调用。 | 待确认 | — |
 | [0x13142c](0x13142c.c) | `FUN_0013142c` | 功能未能确认；可见对 CsrGeneralExceptionWithInfo 的调用。 | 待确认 | — |
 | [0x131578](0x131578.c) | `FUN_00131578` | 功能未能确认；可见对 CsrGeneralExceptionWithInfo 的调用。 | 待确认 | — |
-| [0x131898](0x131898.c) | `CsrBtSdAppEventHandler` | 功能未能确认；可见对 CsrGeneralExceptionWithInfo 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001318ca） |
+| [0x131898](0x131898.c) | `CsrBtSdAppEventHandler` | 功能未能确认；可见对 CsrGeneralExceptionWithInfo 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001318ca） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x131910](0x131910.c) | `CsrBtGapInsertDeviceInKeyList` | 功能未能确认；可见对 CsrPmemAlloc、CsrBtBdAddrEqZero 的调用。 | 待确认 | — |
 | [0x131a64](0x131a64.c) | `CsrBtGapReturnDeviceAddrFromKeyList` | 功能未能确认；可见对 CsrUtf8StrNCpyZero 的调用。 | 待确认 | — |
 | [0x131ad8](0x131ad8.c) | `CsrBtGapDeviceAddrPresentInKeyList` | 功能未能确认；可见对 CsrBtBdAddrEq 的调用。 | 待确认 | — |
@@ -4553,10 +4553,10 @@
 | [0x13348c](0x13348c.c) | `FUN_0013348c` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x1334f4](0x1334f4.c) | `FUN_001334f4` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x1335c4](0x1335c4.c) | `FUN_001335c4` | 功能未能确认；可见对 read\_pair\_list\_count、ap\_get\_max\_pair\_list 的调用。 | 待确认 | — |
-| [0x1336f4](0x1336f4.c) | `gap_send_uuid` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0013371a） |
+| [0x1336f4](0x1336f4.c) | `gap_send_uuid` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0013371a） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x13376c](0x13376c.c) | `decode_cod` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1337b0](0x1337b0.c) | `gap_is_pair_pending` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x13381c](0x13381c.c) | `gap_set_ioCapability` | 功能未能确认；可见对 \_\_android\_log\_print、ap\_get\_ioCapability 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f551a） |
+| [0x13381c](0x13381c.c) | `gap_set_ioCapability` | 功能未能确认；可见对 \_\_android\_log\_print、ap\_get\_ioCapability 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f551a） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1338ac](0x1338ac.c) | `gap_anser_paired` | 功能未能确认；可见对 CsrStrToInt、CsrPmemAlloc 的调用。 | 待确认 | — |
 | [0x133ab0](0x133ab0.c) | `gap_set_local_name` | 功能未能确认；可见对 strlen、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x133c00](0x133c00.c) | `gap_get_local_name` | 功能未能确认；可见对 read\_local\_name、ap\_get\_default\_local\_name 的调用。 | 待确认 | — |
@@ -4712,7 +4712,7 @@
 | [0x13e430](0x13e430.c) | `CsrBtAppLogWireshark` | 功能未能确认；可见对 \_\_android\_log\_print、exit 的调用。 | 待确认 | — |
 | [0x13e474](0x13e474.c) | `CsrBtAppLogFrontline` | 功能未能确认；可见对 \_\_android\_log\_print、exit 的调用。 | 待确认 | — |
 | [0x13e4b8](0x13e4b8.c) | `CsrBtAppLogApply` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x13e4e8](0x13e4e8.c) | `FUN_0013e4e8` | 通过表中偏移 0xcc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0013e50e） |
+| [0x13e4e8](0x13e4e8.c) | `FUN_0013e4e8` | 通过表中偏移 0xcc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0013e50e） .text Thumb，入口 ldr r3, \[pc, #0x28\]。核对间接跳转目标及返回寄存器 |
 | [0x13e51c](0x13e51c.c) | `sc_read_oob_data` | 功能未能确认；可见对 \_\_android\_log\_print、CsrPmemAlloc 的调用。 | 待确认 | — |
 | [0x13e5a4](0x13e5a4.c) | `handleScAcceptPairing` | 处理 ScAcceptPairing。 | 已注释 | — |
 | [0x13e618](0x13e618.c) | `handleScAcceptAuthorise` | 处理 ScAcceptAuthorise。 | 已注释 | — |
@@ -4743,7 +4743,7 @@
 | [0x14012c](0x14012c.c) | `CsrBtAppTransportSetDefault` | 功能未能确认；可见对 ap\_get\_serial\_port、strcpy 的调用。 | 待确认 | — |
 | [0x1401a4](0x1401a4.c) | `CsrBtAppTransportSetTask` | 功能未能确认；可见对 \_\_android\_log\_print、exit 的调用。 | 待确认 | — |
 | [0x140228](0x140228.c) | `CsrBtAppTransportInit` | 功能未能确认；可见对 ap\_get\_module、CsrUartDrvInitialise 的调用。 | 待确认 | — |
-| [0x14052c](0x14052c.c) | `CsrBtAppTransportDeinit` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b83b2） |
+| [0x14052c](0x14052c.c) | `CsrBtAppTransportDeinit` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b83b2） .text Thumb，入口 ldr r3, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
 | [0x140568](0x140568.c) | `profile_open_ptms` | 功能未能确认；可见对 open、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x140764](0x140764.c) | `set_inited` | 设置 inited。 | 已注释 | — |
 | [0x1407cc](0x1407cc.c) | `is_carplay_uuid` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -4882,11 +4882,11 @@
 | [0x1483e4](0x1483e4.c) | `CsrBtHidhConnectAcceptReqHandler` | 功能未能确认；可见对 getNewSubInst、getSlotHandle 的调用。 | 待确认 | — |
 | [0x148578](0x148578.c) | `CsrBtHidhCancelConnectAcceptReqHandler` | 功能未能确认；可见对 CsrBtCml2caCancelConnectAcceptReq\_struct、CsrBtCmPutMessageDownstream 的调用。 | 待确认 | — |
 | [0x148634](0x148634.c) | `CsrBtHidhDisconnectReqHandler` | 功能未能确认；可见对 CsrBtCml2caDisconnectReq\_struct、CsrBtCmPutMessageDownstream 的调用。 | 待确认 | — |
-| [0x1486c0](0x1486c0.c) | `CsrBtHidhCmL2caDisconnectInd` | 功能未能确认；可见对 getDeviceIdFromCid、CsrBtCmLogicalChannelTypeReq\_struct 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00148832） |
+| [0x1486c0](0x1486c0.c) | `CsrBtHidhCmL2caDisconnectInd` | 功能未能确认；可见对 getDeviceIdFromCid、CsrBtCmLogicalChannelTypeReq\_struct 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00148832） .text Thumb，入口 ldr r3, \[pc, #0x1a0\]。核对间接跳转目标及返回寄存器 |
 | [0x148870](0x148870.c) | `CsrBtHidhCmL2caConnectCfm` | 功能未能确认；可见对 CsrBtCmLogicalChannelTypeReq\_struct、CsrBtCmMsgTransport 的调用。 | 待确认 | — |
 | [0x148af4](0x148af4.c) | `CsrBtHidhCmL2caConnectAcceptCfm` | 功能未能确认；可见对 getDeviceIdFromBdAddr、CsrBtCml2caDisconnectReq\_struct 的调用。 | 待确认 | — |
 | [0x148d14](0x148d14.c) | `CsrBtHidhCmL2caCancelConnectAcceptCfm` | 功能未能确认；可见对 CsrBtHidhCancelConnectAcceptCfmSend、freeSubInst 的调用。 | 待确认 | — |
-| [0x148e0c](0x148e0c.c) | `CsrBtHidhCmL2caModeChangeInd` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00148e3c） |
+| [0x148e0c](0x148e0c.c) | `CsrBtHidhCmL2caModeChangeInd` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00148e3c） .text Thumb，入口 ldr r3, \[pc, #0x60\]。核对间接跳转目标及返回寄存器 |
 | [0x148e78](0x148e78.c) | `FUN_00148e78` | 功能未能确认；可见对 CsrBtCml2caDataReq\_struct、CsrBtCmPutMessageDownstream 的调用。 | 待确认 | — |
 | [0x148ee4](0x148ee4.c) | `CsrBtHidhCmL2caDataCfm` | 功能未能确认；可见对 getDeviceIdFromCid、CsrBtCml2caDataReq\_struct 的调用。 | 待确认 | — |
 | [0x148f60](0x148f60.c) | `CsrBtHidhCmL2caDataInd` | 功能未能确认；可见对 CsrBtCmL2caDataRes\_struct、CsrBtCmPutMessageDownstream 的调用。 | 待确认 | — |
@@ -4897,13 +4897,13 @@
 | [0x1493fc](0x1493fc.c) | `CsrBtHidhSetProtocolReqHandler` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
 | [0x149468](0x149468.c) | `CsrBtHidhGetIdleReqHandler` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
 | [0x1494cc](0x1494cc.c) | `CsrBtHidhSetIdleReqHandler` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
-| [0x149534](0x149534.c) | `CsrBtHidhDataReqHandler` | 功能未能确认；可见分配内存、复制指定字节数的内存的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x001495b2） |
+| [0x149534](0x149534.c) | `CsrBtHidhDataReqHandler` | 功能未能确认；可见分配内存、复制指定字节数的内存的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x001495b2） .text Thumb，入口 ldr r3, \[pc, #0x188\]。核对间接跳转目标及返回寄存器 |
 | [0x1496c8](0x1496c8.c) | `CsrBtHidhFreeDownstreamMessageContents` | 功能未能确认；可见释放内存的操作。 | 待确认 | — |
 | [0x149774](0x149774.c) | `CsrBtHidhFreeUpstreamMessageContents` | 功能未能确认；可见释放内存的操作。 | 待确认 | — |
 | [0x149804](0x149804.c) | `FUN_00149804` | 将调用转交给 CsrSchedMessagePut。 | 已注释 | — |
 | [0x149840](0x149840.c) | `CsrBtHidhInit` | 功能未能确认；可见对 \_\_android\_log\_print、CsrPmemAlloc 的调用。 | 待确认 | — |
 | [0x149940](0x149940.c) | `idleCmHandler` | 功能未能确认；可见对 CsrBtCml2caRegisterReq\_struct、CsrBtCmPutMessageDownstream 的调用。 | 待确认 | — |
-| [0x1499e0](0x1499e0.c) | `activeCmHandler` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00148e3c、0x00148832） |
+| [0x1499e0](0x1499e0.c) | `activeCmHandler` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00148e3c、0x00148832） .text Thumb，入口 ldr r3, \[pc, #0x188\]。核对非连续块和共享尾段 |
 | [0x149b7c](0x149b7c.c) | `CsrBtHidhDeinit` | 功能未能确认；可见对 CsrSchedMessageGet、CsrBtCmFreeUpstreamMessageContents 的调用。 | 待确认 | — |
 | [0x149c14](0x149c14.c) | `CsrBtHidhConnectionCleanUp` | 功能未能确认；可见对 CsrSchedTimerCancel、CsrBtCml2caCancelConnectAcceptReq\_struct 的调用。 | 待确认 | — |
 | [0x149ce0](0x149ce0.c) | `CsrBtHidhHandler` | 功能未能确认；可见对 CsrSchedMessageGet、CsrBtHidhFreeDownstreamMessageContents 的调用。 | 待确认 | — |
@@ -5218,9 +5218,9 @@
 | [0x15acd0](0x15acd0.c) | `FUN_0015acd0` | 功能未能确认；可见对 CsrUcs2ByteStrLen 的调用。 | 待确认 | — |
 | [0x15ad2c](0x15ad2c.c) | `FUN_0015ad2c` | 功能未能确认；可见对 CsrUcs2ByteStrLen 的调用。 | 待确认 | — |
 | [0x15ad88](0x15ad88.c) | `FUN_0015ad88` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
-| [0x15ae00](0x15ae00.c) | `FUN_0015ae00` | 功能未能确认；可见对 \_\_android\_log\_print、CsrPmemAlloc 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0015aec0、0x0015ae6e） |
-| [0x15ae04](0x15ae04.c) | `FUN_0015ae04` | 功能未能确认；可见对 \_\_android\_log\_print、CsrPmemAlloc 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0015aec0、0x0015ae6e） |
-| [0x15af50](0x15af50.c) | `FUN_0015af50` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0015b01a、0x0015afe2） |
+| [0x15ae00](0x15ae00.c) | `FUN_0015ae00` | 功能未能确认；可见对 \_\_android\_log\_print、CsrPmemAlloc 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0015aec0、0x0015ae6e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15ae04](0x15ae04.c) | `FUN_0015ae04` | 功能未能确认；可见对 \_\_android\_log\_print、CsrPmemAlloc 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0015aec0、0x0015ae6e） .text Thumb，入口 mov r5, r0。核对间接跳转目标及返回寄存器 |
+| [0x15af50](0x15af50.c) | `FUN_0015af50` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0015b01a、0x0015afe2） .text Thumb，入口 sub sp, #8。核对间接跳转目标及返回寄存器 |
 | [0x15b0d8](0x15b0d8.c) | `FUN_0015b0d8` | 功能未能确认；可见对 CsrMessageQueuePop、CsrBtCmFreeUpstreamMessageContents 的调用。 | 待确认 | — |
 | [0x15b140](0x15b140.c) | `FUN_0015b140` | 功能未能确认；可见对 CsrBtUtilRfcConCancel、CsrBtUtilBllFreeLinkedList 的调用。 | 待确认 | — |
 | [0x15b1f8](0x15b1f8.c) | `FUN_0015b1f8` | 功能未能确认；可见对 CsrBtCmUnRegisterReqSend、CsrBtCml2caUnRegisterReq\_struct 的调用。 | 待确认 | — |
@@ -5269,14 +5269,14 @@
 | [0x15d08c](0x15d08c.c) | `FUN_0015d08c` | 功能未能确认；可见对 CsrPmemFree、ObexUtilPfreeDigestChallengePointer 的调用。 | 待确认 | — |
 | [0x15d174](0x15d174.c) | `FUN_0015d174` | 功能未能确认；可见对 CsrBtUtilBllFreeLinkedList、CsrBtUtilSdcRfcDeinit 的调用。 | 待确认 | — |
 | [0x15d23c](0x15d23c.c) | `ObexUtilDeinit` | 功能未能确认；可见释放内存的操作。 | 待确认 | — |
-| [0x15d27c](0x15d27c.c) | `FUN_0015d27c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0015d2b8） |
+| [0x15d27c](0x15d27c.c) | `FUN_0015d27c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0015d2b8） .text Thumb，入口 ldr r2, \[pc, #0x40\]。核对间接跳转目标及返回寄存器 |
 | [0x15d2c8](0x15d2c8.c) | `FUN_0015d2c8` | 功能未能确认；可见对 CsrBtCmSdsUnRegisterExtReqSend、CsrBtCmUnRegisterReqSend 的调用。 | 待确认 | — |
-| [0x15d32c](0x15d32c.c) | `FUN_0015d32c` | 功能未能确认；可见将 0x84 写入 param\_1 偏移 0xf 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0015d392） |
+| [0x15d32c](0x15d32c.c) | `FUN_0015d32c` | 功能未能确认；可见将 0x84 写入 param\_1 偏移 0xf 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0015d392） .text Thumb，入口 ldr r3, \[pc, #0x68\]。核对间接跳转目标及返回寄存器 |
 | [0x15d4cc](0x15d4cc.c) | `FUN_0015d4cc` | 功能未能确认；可见对 CsrBtCmLogicalChannelTypeReq\_struct、CsrBtCmMsgTransport 的调用。 | 待确认 | — |
 | [0x15d65c](0x15d65c.c) | `ObexUtilServDeactivateStart` | 功能未能确认；可见对 CsrBtCml2caDisconnectReq\_struct、CsrBtCmPutMessageDownstream 的调用。 | 待确认 | — |
 | [0x15d790](0x15d790.c) | `FUN_0015d790` | 功能未能确认；可见调用方 ObexUtilCmMsgHandler。 | 待确认 | — |
 | [0x15da2c](0x15da2c.c) | `FUN_0015da2c` | 功能未能确认；可见对 CsrBtObexGetBodyOffset 的调用。 | 待确认 | — |
-| [0x15dae0](0x15dae0.c) | `FUN_0015dae0` | 功能未能确认；可见将 7 写入 param\_1 偏移 0xe 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0015db5a） |
+| [0x15dae0](0x15dae0.c) | `FUN_0015dae0` | 功能未能确认；可见将 7 写入 param\_1 偏移 0xe 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0015db5a） .text Thumb，入口 ldr r3, \[pc, #0x7c\]。核对间接跳转目标及返回寄存器 |
 | [0x15dd64](0x15dd64.c) | `FUN_0015dd64` | 功能未能确认；可见对 CsrSchedTimerCancel 的调用。 | 待确认 | — |
 | [0x15de7c](0x15de7c.c) | `FUN_0015de7c` | 功能未能确认；可见对 CsrBtObexGetMaxPacketLength、CsrBtObexGetConnectionId 的调用。 | 待确认 | — |
 | [0x15e12c](0x15e12c.c) | `FUN_0015e12c` | 功能未能确认；可见对 CsrGeneralExceptionWithInfo、CsrSchedTimerCancel 的调用。 | 待确认 | — |
@@ -5754,7 +5754,7 @@
 | [0x177af4](0x177af4.c) | `CsrBtHfXStateHfCancelReqHandler` | 功能未能确认；可见对 \_\_tls\_get\_addr、snprintf 的调用。 | 待确认 | — |
 | [0x177cf0](0x177cf0.c) | `CsrBtHfFreeDownstreamMessageContents` | 功能未能确认；可见释放内存的操作。 | 待确认 | — |
 | [0x177dc8](0x177dc8.c) | `CsrBtHfFreeUpstreamMessageContents` | 功能未能确认；可见释放内存的操作。 | 待确认 | — |
-| [0x177f08](0x177f08.c) | `CsrBtHfpHandler` | 功能未能确认；可见对 CsrBtHfXStateMapScoPcmIndHandler、CsrGeneralExceptionWithInfo 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00178042） |
+| [0x177f08](0x177f08.c) | `CsrBtHfpHandler` | 功能未能确认；可见对 CsrBtHfXStateMapScoPcmIndHandler、CsrGeneralExceptionWithInfo 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00178042） .text Thumb，入口 ldr r2, \[pc, #0x16c\]。核对间接跳转目标及返回寄存器 |
 | [0x1780b8](0x1780b8.c) | `FindCurrentCmdFromPayload` | 功能未能确认；可见逐字节比较两段内存、计算字符串长度的操作。 | 待确认 | — |
 | [0x178138](0x178138.c) | `CsrBtHfHsXStateCmDataIndHandler` | 功能未能确认；可见对 CsrSchedTimerCancel、CsrBtCmDataRes\_struct 的调用。 | 待确认 | — |
 | [0x1782fc](0x1782fc.c) | `CsrBtHfHsXStateCmDataCfmHandler` | 功能未能确认；可见对 CsrSchedTimerCancel、CsrSchedTimerSet 的调用。 | 待确认 | — |
@@ -5814,11 +5814,11 @@
 | [0x17a954](0x17a954.c) | `CsrBtHfXStateHfSetNrecHandler` | 功能未能确认；可见对 CsrBtHfSendHfGeneralCfmMsg、CsrStrDup 的调用。 | 待确认 | — |
 | [0x17a9c8](0x17a9c8.c) | `CsrBtHfXStateHfSetBvraHandler` | 功能未能确认；可见对 CsrBtHfSendHfGeneralCfmMsg、CsrStrDup 的调用。 | 待确认 | — |
 | [0x17aa3c](0x17aa3c.c) | `CsrBtHfXStateDTMFReqHandler` | 功能未能确认；可见对 CsrBtHfAtVtsSend、CsrBtHfSendHfGeneralCfmMsg 的调用。 | 待确认 | — |
-| [0x17aaa8](0x17aaa8.c) | `FUN_0017aaa8` | 功能未能确认；原分析范围与已核实的 Thumb 入口 0x17aab0 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x17aab0.c。 | 待确认 | unresolved 指令边界重叠（0x0017ab0e） |
+| [0x17aaa8](0x17aaa8.c) | `FUN_0017aaa8` | 功能未能确认；原分析范围与已核实的 Thumb 入口 0x17aab0 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x17aab0.c。 | 待确认 | unresolved 指令边界重叠（0x0017ab0e） .text Thumb，入口 ble #0x17ab10。从分支源核对重叠指令 |
 | [0x17aab0](0x17aab0.c) | `CsrBtHfXStateHfSetClipHandler` | 检查免提连接状态，符合条件时发送来电号码显示设置 CLIP，否则回送状态 3。栈保护比较按反编译结果保留。 | 已注释、重点复核 | — |
 | [0x17ab24](0x17ab24.c) | `CsrBtHfXStateHfSetExtErrorReqHandler` | 功能未能确认；可见对 CsrBtHfSendHfGeneralCfmMsg、CsrStrDup 的调用。 | 待确认 | — |
 | [0x17ab98](0x17ab98.c) | `CsrBtHfActivatedSetStatusIndUpdateReqHandler` | 功能未能确认；可见对 sendSetCmer、CsrBtHfSendHfGeneralCfmMsg 的调用。 | 待确认 | — |
-| [0x17ac04](0x17ac04.c) | `FUN_0017ac04` | 功能未能确认；原分析范围与已核实的 Thumb 入口 0x17ac0c 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x17ac0c.c。 | 待确认 | unresolved 原分析范围与已核实的 Thumb 入口 0x17ac0c 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x17ac0c.c |
+| [0x17ac04](0x17ac04.c) | `FUN_0017ac04` | 功能未能确认；原分析范围与已核实的 Thumb 入口 0x17ac0c 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x17ac0c.c。 | 待确认 | unresolved 原分析范围与已核实的 Thumb 入口 0x17ac0c 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x17ac0c.c .text Thumb，入口 blt #0x17abb4。核对非连续块和共享尾段 |
 | [0x17ac0c](0x17ac0c.c) | `CsrBtHfActivatedBtInputReqHandler` | 检查免提连接状态，允许时发出 BINP 请求，否则构造类型 0x801c、状态 3 的确认消息。 | 已注释、重点复核 | — |
 | [0x17ac98](0x17ac98.c) | `CsrBtHfActivatedDialRequest` | 功能未能确认；可见对 strlen、CsrPmemAlloc 的调用。 | 待确认 | — |
 | [0x17ad28](0x17ad28.c) | `CsrBtHfXStateHfCallListReqHandler` | 功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。 | 待确认 | — |
@@ -6617,7 +6617,7 @@
 | [0x19f2c0](0x19f2c0.c) | `CsrBtCmBnepModeChangeReqHandler` | 调用 CsrBtCmDmModeChangeReqMsgSend 发送请求消息。 | 已注释 | — |
 | [0x19f3a4](0x19f3a4.c) | `CsrBtCmDmBnepModeChangeMsgSend` | 调用 CsrBtCmDmHciModeChangeReqMsgSend 发送请求消息。 | 已注释 | — |
 | [0x19f6ac](0x19f6ac.c) | `CsrBtCmDmModeChangeReqHandler` | 调用 CsrBtCmDmHciModeChangeReqMsgSend 发送请求消息。 | 已注释 | — |
-| [0x19fa90](0x19fa90.c) | `CsrBtCmDmSignalHandler` | 功能未能确认；可见对 \_\_android\_log\_print、CsrBtCmDmLockQueueex 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0019fae2） |
+| [0x19fa90](0x19fa90.c) | `CsrBtCmDmSignalHandler` | 功能未能确认；可见对 \_\_android\_log\_print、CsrBtCmDmLockQueueex 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0019fae2） .text Thumb，入口 ldr r3, \[pc, #0xb8\]。核对间接跳转目标及返回寄存器 |
 | [0x19fb78](0x19fb78.c) | `CsrBtCmDmProvider` | 功能未能确认；可见对 CsrBtCmDmSignalHandler、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x19fc08](0x19fc08.c) | `CsrBtCmDmLocalQueueHandler` | 功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。 | 待确认 | — |
 | [0x19fc54](0x19fc54.c) | `CsrBtCmDmRestoreQueueHandler` | 功能未能确认；可见对 \_\_android\_log\_print、CsrBtCmDmUnlockQueueex 的调用。 | 待确认 | — |
@@ -7082,7 +7082,7 @@
 | [0x1b0a84](0x1b0a84.c) | `CsrBtCmReadEncryptionKeySizeReq_struct` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
 | [0x1b0ae0](0x1b0ae0.c) | `CsrBtCmL2caGetChannelInfoReq_struct` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
 | [0x1b0b24](0x1b0b24.c) | `CsrBtRespondCmPortNegInd` | 功能未能确认；可见对 CsrBtCmPortnegRes\_struct、CsrBtCmPutMessageDownstream 的调用。 | 待确认 | — |
-| [0x1b0b74](0x1b0b74.c) | `CsrBtCmProfileProvider` | 功能未能确认；可见对 CsrBtCmDmProvider、CsrBtCmServiceManagerL2caConnectAcceptProvider 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b0bae） |
+| [0x1b0b74](0x1b0b74.c) | `CsrBtCmProfileProvider` | 功能未能确认；可见对 CsrBtCmDmProvider、CsrBtCmServiceManagerL2caConnectAcceptProvider 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b0bae） .text Thumb，入口 ldr r1, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1b0cd8](0x1b0cd8.c) | `FUN_001b0cd8` | 功能未能确认；可见对 CsrBtBdAddrZero、CsrPmemAlloc 的调用。 | 待确认 | — |
 | [0x1b0d9c](0x1b0d9c.c) | `CsrBtCmConnectAcceptCfmMsgSend` | 调用 CsrBtCmRfcModeChangeIndMsgSend 发送指示消息。 | 已注释 | — |
 | [0x1b0f3c](0x1b0f3c.c) | `CsrBtCmRfcAcceptConnectReqHandler` | 功能未能确认；可见对 CsrBtCmReturnConnIdServerContextStruct、CsrCmnListSearch 的调用。 | 待确认 | — |
@@ -7189,7 +7189,7 @@
 | [0x1b654c](0x1b654c.c) | `CsrBtCmSdsUnRegisterReqHandler` | 功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。 | 待确认 | — |
 | [0x1b6594](0x1b6594.c) | `CsrBtCmSdsRegisterCfmHandler` | 功能未能确认；可见对 CsrBtCmEirAddServiceRecord、CsrPmemAlloc 的调用。 | 待确认 | — |
 | [0x1b66a0](0x1b66a0.c) | `CsrBtCmSdsUnRegisterCfmHandler` | 功能未能确认；可见对 CsrBtCmEirRemoveServiceRecord、CsrPmemAlloc 的调用。 | 待确认 | — |
-| [0x1b6820](0x1b6820.c) | `FUN_001b6820` | 功能未能确认；可见对 CsrBtCmSmLockQueue、CsrStateEventExceptionWithInfo 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b6868） |
+| [0x1b6820](0x1b6820.c) | `FUN_001b6820` | 功能未能确认；可见对 CsrBtCmSmLockQueue、CsrStateEventExceptionWithInfo 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001b6868） .text Thumb，入口 ldr r3, \[pc, #0x70\]。核对间接跳转目标及返回寄存器 |
 | [0x1b68a8](0x1b68a8.c) | `CsrBtCmServiceManagerProvider` | 功能未能确认；可见对 CsrMutexLock、CsrMutexUnlock 的调用。 | 待确认 | — |
 | [0x1b6948](0x1b6948.c) | `CsrBtCmServiceManagerL2caConnectAcceptProvider` | 功能未能确认；可见对 \_\_android\_log\_print、CsrBtBdAddrZero 的调用。 | 待确认 | — |
 | [0x1b69c4](0x1b69c4.c) | `CsrBtCmServiceManagerLocalQueueHandlerExt` | 功能未能确认；可见对 \_\_android\_log\_print、CsrPmemAlloc 的调用。 | 待确认 | — |
@@ -7328,8 +7328,8 @@
 | [0x1bdc8c](0x1bdc8c.c) | `filterInit` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
 | [0x1bdd5c](0x1bdd5c.c) | `filterDeInit` | 释放内存（CsrPmemFree）。 | 已注释 | — |
 | [0x1bdd8c](0x1bdd8c.c) | `filterSimpleFir` | 功能未能确认；检查条件 \*param\_1 != 0。 | 待确认 | — |
-| [0x1bde20](0x1bde20.c) | `CsrBtResamplingStereo` | 功能未能确认；通过 iVar2 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001bde78） |
-| [0x1bdea0](0x1bdea0.c) | `CsrBtResamplingMono` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x001bdec2） |
+| [0x1bde20](0x1bde20.c) | `CsrBtResamplingStereo` | 功能未能确认；通过 iVar2 + 0x30 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001bde78） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1bdea0](0x1bdea0.c) | `CsrBtResamplingMono` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x001bdec2） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1bded0](0x1bded0.c) | `CsrBtResamplingInit` | 功能未能确认；可见对 CsrPmemAlloc、CircBufferInit 的调用。 | 待确认 | — |
 | [0x1be000](0x1be000.c) | `CsrBtResamplingDeInit` | 功能未能确认；可见对 CircBufferDeInit、CsrPmemFree 的调用。 | 待确认 | — |
 | [0x1be058](0x1be058.c) | `CsrBtResamplingGetDataMono` | 功能未能确认；可见对 CircBufferGet 的调用。 | 待确认 | — |
@@ -9781,7 +9781,7 @@
 | [0x1fa9c4](0x1fa9c4.c) | `DM_DATA_FROM_HCI_REQ_TSizeof` | 功能未能确认；可见对 CsrMblkGetLength 的调用。 | 待确认 | — |
 | [0x1fa9f8](0x1fa9f8.c) | `DM_DATA_FROM_HCI_REQ_TSer` | 按字段序列化 DM\_DATA\_FROM\_HCI\_REQ\_T 消息。 | 已注释 | — |
 | [0x1faaa8](0x1faaa8.c) | `DM_DATA_FROM_HCI_REQ_TDes` | 从输入缓冲区逐字段反序列化 DM\_DATA\_FROM\_HCI\_REQ\_T 消息。 | 已注释 | — |
-| [0x1fab74](0x1fab74.c) | `FUN_001fab74` | 功能未能确认；原分析范围与已核实的 Thumb 入口 0x1fab78 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x1fab78.c。 | 待确认 | unresolved 原分析范围与已核实的 Thumb 入口 0x1fab78 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x1fab78.c |
+| [0x1fab74](0x1fab74.c) | `FUN_001fab74` | 功能未能确认；原分析范围与已核实的 Thumb 入口 0x1fab78 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x1fab78.c。 | 待确认 | unresolved 原分析范围与已核实的 Thumb 入口 0x1fab78 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x1fab78.c .text Thumb，入口 sbcs r4, r4。核对非连续块和共享尾段 |
 | [0x1fab78](0x1fab78.c) | `DM_DATA_FROM_HCI_REQ_TSerFree` | 若 HCI 请求的消息块非空则先销毁该块，随后释放请求对象。 | 已注释、重点复核 | — |
 | [0x1fabb4](0x1fabb4.c) | `DM_LP_WRITE_ROLESWITCH_POLICY_CFM_TSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1fabe8](0x1fabe8.c) | `DM_LP_WRITE_ROLESWITCH_POLICY_CFM_TSer` | 按字段序列化 DM\_LP\_WRITE\_ROLESWITCH\_POLICY\_CFM\_T 消息。 | 已注释 | — |
@@ -14306,7 +14306,7 @@
 | [0x27d47c](0x27d47c.c) | `att_handle_read_by_group_type_rsp` | 功能未能确认；可见对 read\_uint8、\_\_aeabi\_uidivmod 的调用。 | 待确认 | — |
 | [0x27d594](0x27d594.c) | `att_handle_write_common_rsp` | 功能未能确认；可见对 att\_write\_cfm、read\_uint16 的调用。 | 待确认 | — |
 | [0x27d638](0x27d638.c) | `att_handle_execute_write_rsp` | 功能未能确认；可见对 att\_execute\_write\_cfm 的调用。 | 待确认 | — |
-| [0x27d670](0x27d670.c) | `FUN_0027d670` | 功能未能确认；可见将 0 写入 param\_1 偏移 0xc 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0027d69e） |
+| [0x27d670](0x27d670.c) | `FUN_0027d670` | 功能未能确认；可见将 0 写入 param\_1 偏移 0xc 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0027d69e） .text Thumb，入口 ldr r3, \[pc, #0x54\]。核对间接跳转目标及返回寄存器 |
 | [0x27d6d0](0x27d6d0.c) | `rfc_frame_crc` | 功能未能确认；检查条件 param\_2 != 0。 | 待确认 | — |
 | [0x27d738](0x27d738.c) | `rfc_calc_crbit` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x27d794](0x27d794.c) | `rfc_create_address_field` | 功能未能确认；可见对 rfc\_calc\_crbit 的调用。 | 待确认 | — |
@@ -14946,7 +14946,7 @@
 | [0x294aa0](0x294aa0.c) | `CsrLogTransportFileGetFlushMark` | 功能未能确认；可见对 CsrFileTell 的调用。 | 待确认 | — |
 | [0x294ae8](0x294ae8.c) | `CsrLogTransportFileFlushBetweenMarks` | 功能未能确认；可见对 CsrFileTell、CsrPmemAlloc 的调用。 | 待确认 | — |
 | [0x294c14](0x294c14.c) | `CsrLogTransportFileSetToMark` | 功能未能确认；可见对 CsrFileSeek 的调用。 | 待确认 | — |
-| [0x294c64](0x294c64.c) | `CsrLogTransportAlloc` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00294c86） |
+| [0x294c64](0x294c64.c) | `CsrLogTransportAlloc` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00294c86） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
 | [0x294c94](0x294c94.c) | `CsrLogTransportWrite` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x294cd8](0x294cd8.c) | `CsrStateEventExceptionWithInfo` | 功能未能确认；可见对 CsrGetBaseName、CsrSnprintf 的调用。 | 待确认 | — |
 | [0x294d7c](0x294d7c.c) | `CsrGeneralExceptionWithInfo` | 功能未能确认；可见对 CsrGetBaseName、CsrSnprintf 的调用。 | 待确认 | — |
@@ -15235,7 +15235,7 @@
 | [0x29a1b8](0x29a1b8.c) | `FUN_0029a1b8` | 功能未能确认；可见对 CsrMutexLock、CsrMutexUnlock 的调用。 | 待确认 | — |
 | [0x29a208](0x29a208.c) | `CsrSchedLoop` | 功能未能确认；可见对 CsrEventWait、CsrPanic 的调用。 | 待确认 | — |
 | [0x29a5a4](0x29a5a4.c) | `CsrGetThreadIndex` | 功能未能确认；可见对 CsrThreadGetHandle、CsrThreadEqual 的调用。 | 待确认 | — |
-| [0x29a61c](0x29a61c.c) | `FUN_0029a61c` | 功能未能确认；检查函数指针 DAT\_00485c28 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x0029a720） |
+| [0x29a61c](0x29a61c.c) | `FUN_0029a61c` | 功能未能确认；检查函数指针 DAT\_00485c28 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x0029a720） .text Thumb，入口 ldr r3, \[pc, #0x184\]。核对间接跳转目标及返回寄存器 |
 | [0x29a7c0](0x29a7c0.c) | `CsrSchedBgintReg` | 功能未能确认；可见对 CsrGetThreadIndex、CsrPanic 的调用。 | 待确认 | — |
 | [0x29a88c](0x29a88c.c) | `CsrSchedBgintSet` | 功能未能确认；可见对 CsrPanic、CsrEventSet 的调用。 | 待确认 | — |
 | [0x29a8e8](0x29a8e8.c) | `CsrSchedBgintUnreg` | 功能未能确认；可见对 CsrMutexLock、CsrMutexUnlock 的调用。 | 待确认 | — |
@@ -16411,14 +16411,14 @@
 | [0x2b51a8](0x2b51a8.c) | `CsrMblkSetDestructor` | 将 param\_2 写入 param\_1 偏移 8 处的字段。 | 已注释 | — |
 | [0x2b51d4](0x2b51d4.c) | `CsrMblkIncRefcount` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x2b520c](0x2b520c.c) | `CsrMblkDuplicateRegion` | 功能未能确认；可见对 CsrMblkDuplicateCreate、CsrMblkDestroy 的调用。 | 待确认 | — |
-| [0x2b52bc](0x2b52bc.c) | `CsrMblkSplit` | 功能未能确认；可见对 CsrMblkGetLength 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b533a） |
-| [0x2b5348](0x2b5348.c) | `CsrMblkCoalesce` | 功能未能确认；可见对 CsrPanic 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b5374） |
+| [0x2b52bc](0x2b52bc.c) | `CsrMblkSplit` | 功能未能确认；可见对 CsrMblkGetLength 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b533a） .text Thumb，入口 ldr r3, \[pc, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x2b5348](0x2b5348.c) | `CsrMblkCoalesce` | 功能未能确认；可见对 CsrPanic 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b5374） .text Thumb，入口 ldr r3, \[pc, #0x38\]。核对间接跳转目标及返回寄存器 |
 | [0x2b538c](0x2b538c.c) | `CsrMblkJoinChain` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x2b53cc](0x2b53cc.c) | `CsrMblkIterateRegion` | 功能未能确认；通过 param\_1\[1\] + 0x10 处的函数指针间接调用。 | 待确认 | — |
 | [0x2b5470](0x2b5470.c) | `CsrMblkMap` | 功能未能确认；可见对 CsrPmemAlloc、CsrMblkIterateRegion 的调用。 | 待确认 | — |
 | [0x2b54d4](0x2b54d4.c) | `CsrMblkCoalesceToPmalloc` | 功能未能确认；可见对 CsrMblkGetLength、CsrPmemAlloc 的调用。 | 待确认 | — |
 | [0x2b5558](0x2b5558.c) | `CsrMblkCopy` | 功能未能确认；可见对 CsrMblkGetLength、CsrPmemAlloc 的调用。 | 待确认 | — |
-| [0x2b55b8](0x2b55b8.c) | `FUN_002b55b8` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b55e8） |
+| [0x2b55b8](0x2b55b8.c) | `FUN_002b55b8` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b55e8） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2b56e0](0x2b56e0.c) | `CsrMblkDuplicateCreate` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
 | [0x2b57b0](0x2b57b0.c) | `FUN_002b57b0` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
 | [0x2b5918](0x2b5918.c) | `CsrMblkPmallocNew` | 功能未能确认；可见分配内存、释放内存的操作。 | 待确认 | — |
@@ -16465,9 +16465,9 @@
 | [0x2b666c](0x2b666c.c) | `CsrMessageCsrUint32_struct` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
 | [0x2b66a4](0x2b66a4.c) | `CsrMessageCsrUint32CsrUint16_struct` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
 | [0x2b66e8](0x2b66e8.c) | `CsrMessageCsrUint32CsrCharString_struct` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
-| [0x2b672c](0x2b672c.c) | `FUN_002b672c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b6754） |
+| [0x2b672c](0x2b672c.c) | `FUN_002b672c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b6754） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2b6798](0x2b6798.c) | `CsrMsgConvFind` | 功能未能确认。 | 待确认 | — |
-| [0x2b6940](0x2b6940.c) | `CsrMsgConvSizeof` | 功能未能确认；可见对 CsrMsgConvFind 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b6816） |
+| [0x2b6940](0x2b6940.c) | `CsrMsgConvSizeof` | 功能未能确认；可见对 CsrMsgConvFind 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b6816） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对非连续块和共享尾段 |
 | [0x2b696c](0x2b696c.c) | `CsrMsgConvSerialize` | 功能未能确认；通过 DAT\_00485c2c + 0x10 处的函数指针间接调用。 | 待确认 | — |
 | [0x2b69c0](0x2b69c0.c) | `CsrMsgConvInsert` | 功能未能确认；可见对 CsrMsgConvFind、CsrPmemAlloc 的调用。 | 待确认 | — |
 | [0x2b6a14](0x2b6a14.c) | `CsrMsgConvFindEntry` | 功能未能确认；可见对 CsrMsgConvFind 的调用。 | 待确认 | — |
@@ -16541,27 +16541,27 @@
 | [0x2b7e14](0x2b7e14.c) | `profile_CsrHciCommandReqSend` | 功能未能确认；可见对 CsrHciCommandReq\_struct、CsrSchedMessagePut 的调用。 | 待确认 | — |
 | [0x2b7e58](0x2b7e58.c) | `profile_addrUpdateCallback` | 功能未能确认；可见对 hex\_to\_addr、gap\_set\_local\_address 的调用。 | 待确认 | — |
 | [0x2b7e9c](0x2b7e9c.c) | `profile_set_driver_path` | 功能未能确认；可见对 strcpy、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x2b7f0c](0x2b7f0c.c) | `CsrTmBlueCoreH4Init` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b7f3a） |
-| [0x2b7f94](0x2b7f94.c) | `CsrTmBlueCoreRegisterUartHandleH4` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b7fc2） |
-| [0x2b801c](0x2b801c.c) | `CsrTmBlueCoreBcspInit` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b804a） |
-| [0x2b80a4](0x2b80a4.c) | `CsrTmBlueCoreRegisterUartHandleBcsp` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b80d2） |
-| [0x2b812c](0x2b812c.c) | `is_patch_done` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b8156） |
-| [0x2b81b0](0x2b81b0.c) | `set_patch_done` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b81de） |
-| [0x2b8238](0x2b8238.c) | `onHciEvt` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b826a） |
-| [0x2b82c4](0x2b82c4.c) | `CsrUartDrvInitialise` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b832a） |
-| [0x2b8384](0x2b8384.c) | `CsrUartDrvDeinitialise` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b83b2） |
-| [0x2b840c](0x2b840c.c) | `CsrUartDrvLowLevelTransportRx` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b8442） |
-| [0x2b849c](0x2b849c.c) | `CsrUartDrvStop` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b84ca） |
-| [0x2b8524](0x2b8524.c) | `set_databasepath` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b8552） |
-| [0x2b85ac](0x2b85ac.c) | `profile_driver_version` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b85d6） |
-| [0x2b8630](0x2b8630.c) | `profile_set_enc_pwdtype` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b865e） |
+| [0x2b7f0c](0x2b7f0c.c) | `CsrTmBlueCoreH4Init` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b7f3a） .text Thumb，入口 ldr r2, \[pc, #0x68\]。核对间接跳转目标及返回寄存器 |
+| [0x2b7f94](0x2b7f94.c) | `CsrTmBlueCoreRegisterUartHandleH4` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b7fc2） .text Thumb，入口 ldr r2, \[pc, #0x68\]。核对间接跳转目标及返回寄存器 |
+| [0x2b801c](0x2b801c.c) | `CsrTmBlueCoreBcspInit` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b804a） .text Thumb，入口 ldr r2, \[pc, #0x68\]。核对间接跳转目标及返回寄存器 |
+| [0x2b80a4](0x2b80a4.c) | `CsrTmBlueCoreRegisterUartHandleBcsp` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b80d2） .text Thumb，入口 ldr r2, \[pc, #0x68\]。核对间接跳转目标及返回寄存器 |
+| [0x2b812c](0x2b812c.c) | `is_patch_done` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b8156） .text Thumb，入口 ldr r2, \[pc, #0x64\]。核对间接跳转目标及返回寄存器 |
+| [0x2b81b0](0x2b81b0.c) | `set_patch_done` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b81de） .text Thumb，入口 ldr r2, \[pc, #0x68\]。核对间接跳转目标及返回寄存器 |
+| [0x2b8238](0x2b8238.c) | `onHciEvt` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b826a） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2b82c4](0x2b82c4.c) | `CsrUartDrvInitialise` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b832a） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2b8384](0x2b8384.c) | `CsrUartDrvDeinitialise` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b83b2） .text Thumb，入口 ldr r2, \[pc, #0x68\]。核对间接跳转目标及返回寄存器 |
+| [0x2b840c](0x2b840c.c) | `CsrUartDrvLowLevelTransportRx` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b8442） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2b849c](0x2b849c.c) | `CsrUartDrvStop` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b84ca） .text Thumb，入口 ldr r2, \[pc, #0x68\]。核对间接跳转目标及返回寄存器 |
+| [0x2b8524](0x2b8524.c) | `set_databasepath` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b8552） .text Thumb，入口 ldr r2, \[pc, #0x68\]。核对间接跳转目标及返回寄存器 |
+| [0x2b85ac](0x2b85ac.c) | `profile_driver_version` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b85d6） .text Thumb，入口 ldr r2, \[pc, #0x64\]。核对间接跳转目标及返回寄存器 |
+| [0x2b8630](0x2b8630.c) | `profile_set_enc_pwdtype` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b865e） .text Thumb，入口 ldr r2, \[pc, #0x68\]。核对间接跳转目标及返回寄存器 |
 | [0x2b86b8](0x2b86b8.c) | `write_to_file` | 写入 to\_file。 | 已注释 | — |
 | [0x2b87c8](0x2b87c8.c) | `profile_get_file_size` | 功能未能确认；可见对 access、\_\_xstat 的调用。 | 待确认 | — |
-| [0x2b8838](0x2b8838.c) | `profile_driver_set_pcm_routing` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b8868） |
+| [0x2b8838](0x2b8838.c) | `profile_driver_set_pcm_routing` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b8868） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2b88ec](0x2b88ec.c) | `drvier_init` | 功能未能确认；可见对 \_\_android\_log\_print、access 的调用。 | 待确认 | — |
-| [0x2b8d78](0x2b8d78.c) | `profile_set_has_mmc` | 功能未能确认；检查函数指针 DAT\_00485d48 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b8da0） |
-| [0x2b8dc0](0x2b8dc0.c) | `profile_set_wifi_path` | 功能未能确认；检查函数指针 DAT\_00485d3c 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b8de8） |
-| [0x2b8e08](0x2b8e08.c) | `profile_set_driver_log_level` | 功能未能确认；检查函数指针 DAT\_00485d44 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b8e30） |
+| [0x2b8d78](0x2b8d78.c) | `profile_set_has_mmc` | 功能未能确认；检查函数指针 DAT\_00485d48 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b8da0） .text Thumb，入口 ldr r1, \[pc, #0x38\]。核对间接跳转目标及返回寄存器 |
+| [0x2b8dc0](0x2b8dc0.c) | `profile_set_wifi_path` | 功能未能确认；检查函数指针 DAT\_00485d3c 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b8de8） .text Thumb，入口 ldr r1, \[pc, #0x38\]。核对间接跳转目标及返回寄存器 |
+| [0x2b8e08](0x2b8e08.c) | `profile_set_driver_log_level` | 功能未能确认；检查函数指针 DAT\_00485d44 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x002b8e30） .text Thumb，入口 ldr r1, \[pc, #0x38\]。核对间接跳转目标及返回寄存器 |
 | [0x2b8e50](0x2b8e50.c) | `FUN_002b8e50` | 功能未能确认；可见对 syscall、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x2b906c](0x2b906c.c) | `aosp_socket_stop` | 功能未能确认；可见对 \_\_android\_log\_print、close 的调用。 | 待确认 | — |
 | [0x2b9138](0x2b9138.c) | `aosp_connect_socket` | 功能未能确认；可见对 socket、\_\_errno\_location 的调用。 | 待确认 | — |
@@ -16656,7 +16656,7 @@
 | [0x2be3d8](0x2be3d8.c) | `get_a2dp_audio_dump` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2be40c](0x2be40c.c) | `get_hid_enable` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2be440](0x2be440.c) | `get_log_level` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x2be474](0x2be474.c) | `set_log_level` | 设置 log\_level。 | 已注释 | unresolved 跳转目标未完全恢复（0x002b8e30） |
+| [0x2be474](0x2be474.c) | `set_log_level` | 设置 log\_level。 | 已注释 | unresolved 跳转目标未完全恢复（0x002b8e30） .text Thumb，入口 ldr r3, \[pc, #0x64\]。核对间接跳转目标及返回寄存器 |
 | [0x2be4f8](0x2be4f8.c) | `default_setting_deinit` | 功能未能确认；可见对 cJSON\_Delete 的调用。 | 待确认 | — |
 | [0x2be538](0x2be538.c) | `default_setting_init` | 功能未能确认；可见对 fopen、\_\_errno\_location 的调用。 | 待确认 | — |
 | [0x2be6c0](0x2be6c0.c) | `default_setting_pagescanInterval` | 功能未能确认；可见对 cJSON\_GetObjectItem、\_\_android\_log\_print 的调用。 | 待确认 | — |
@@ -16842,19 +16842,19 @@
 | [0x2c61cc](0x2c61cc.c) | `le_advertise_setparam` | 功能未能确认；可见对 \_\_android\_log\_print、CsrBtGattParamAdvertiseReq\_struct 的调用。 | 待确认 | — |
 | [0x2c62ac](0x2c62ac.c) | `le_advertise_setparam_has_cb` | 功能未能确认；可见对 \_\_android\_log\_print、ap\_send\_le\_adver\_status 的调用。 | 待确认 | — |
 | [0x2c63a8](0x2c63a8.c) | `le_advertise_setadvdata` | 功能未能确认；可见对 \_\_android\_log\_print、memcpy 的调用。 | 待确认 | — |
-| [0x2c6554](0x2c6554.c) | `ap_send_ancs_init` | 功能未能确认；检查函数指针 DAT\_004865dc 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x002c657a） |
+| [0x2c6554](0x2c6554.c) | `ap_send_ancs_init` | 功能未能确认；检查函数指针 DAT\_004865dc 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x002c657a） .text Thumb，入口 ldr r1, \[pc, #0x34\]。核对间接跳转目标及返回寄存器 |
 | [0x2c6598](0x2c6598.c) | `ancs_profile_reg_handle` | 功能未能确认；可见对 \_\_android\_log\_print、ap\_send\_ancs\_init 的调用。 | 待确认 | — |
-| [0x2c675c](0x2c675c.c) | `ap_send_ancs_uninit` | 功能未能确认；检查函数指针 DAT\_004865e0 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x002c6782） |
-| [0x2c67a0](0x2c67a0.c) | `ap_send_ancs_connected` | 功能未能确认；检查函数指针 DAT\_004865e4 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x002c67c6） |
-| [0x2c67e4](0x2c67e4.c) | `ap_send_ancs_disconnected` | 功能未能确认；检查函数指针 DAT\_004865e8 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x002c680a） |
-| [0x2c6828](0x2c6828.c) | `ap_send_ancs_data` | 功能未能确认；检查函数指针 DAT\_004865ec 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x002c684e） |
+| [0x2c675c](0x2c675c.c) | `ap_send_ancs_uninit` | 功能未能确认；检查函数指针 DAT\_004865e0 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x002c6782） .text Thumb，入口 ldr r1, \[pc, #0x34\]。核对间接跳转目标及返回寄存器 |
+| [0x2c67a0](0x2c67a0.c) | `ap_send_ancs_connected` | 功能未能确认；检查函数指针 DAT\_004865e4 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x002c67c6） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2c67e4](0x2c67e4.c) | `ap_send_ancs_disconnected` | 功能未能确认；检查函数指针 DAT\_004865e8 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x002c680a） .text Thumb，入口 ldr r1, \[pc, #0x34\]。核对间接跳转目标及返回寄存器 |
+| [0x2c6828](0x2c6828.c) | `ap_send_ancs_data` | 功能未能确认；检查函数指针 DAT\_004865ec 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x002c684e） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2c686c](0x2c686c.c) | `ancs_msg_combination` | 功能未能确认；可见对 strlen、sprintf 的调用。 | 待确认 | — |
 | [0x2c6ce4](0x2c6ce4.c) | `get_ancs_attribute_value` | 功能未能确认；可见对 little\_endian\_read\_16、memcpy 的调用。 | 待确认 | — |
 | [0x2c7254](0x2c7254.c) | `ancs_registe_callback` | 功能未能确认；可见将 param\_5 写入 DAT\_004865ec 的操作。 | 待确认 | — |
 | [0x2c7290](0x2c7290.c) | `ancs_init` | 功能未能确认；可见对 builtin\_strncpy、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x2c734c](0x2c734c.c) | `ancs_uninit` | 功能未能确认；可见对 \_\_android\_log\_print、builtin\_strncpy 的调用。 | 待确认 | — |
 | [0x2c7458](0x2c7458.c) | `ancs_disconnect` | 功能未能确认；可见对 \_\_android\_log\_print、ancs\_gattDisConnect 的调用。 | 待确认 | — |
-| [0x2c7514](0x2c7514.c) | `ancs_handle` | 功能未能确认；检查函数指针 DAT\_004865ec 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x002c684e） |
+| [0x2c7514](0x2c7514.c) | `ancs_handle` | 功能未能确认；检查函数指针 DAT\_004865ec 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x002c684e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2c7790](0x2c7790.c) | `CsrBtAncsAppUuid16ToUuid128` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
 | [0x2c77cc](0x2c77cc.c) | `ancs_gattIsActive` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2c780c](0x2c780c.c) | `ancs_gattRegister_outIndex` | 功能未能确认；可见对 get\_gatt\_unused、\_\_android\_log\_print 的调用。 | 待确认 | — |
@@ -16872,7 +16872,7 @@
 | [0x2c8184](0x2c8184.c) | `CsrBtAncsAppInit` | 功能未能确认；可见对 CsrPmemAlloc、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x2c8228](0x2c8228.c) | `CsrBtAncsAppDeinit` | 功能未能确认；可见对 CsrSchedMessageGet、CsrBtGattFreeUpstreamMessageContents 的调用。 | 待确认 | — |
 | [0x2c8290](0x2c8290.c) | `CsrBtAncsAppHandleCmPrim` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x2c82f8](0x2c82f8.c) | `CsrBtAncsAppHandleAncsPrim` | 功能未能确认；检查函数指针 DAT\_004865ec 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x002c684e） |
+| [0x2c82f8](0x2c82f8.c) | `CsrBtAncsAppHandleAncsPrim` | 功能未能确认；检查函数指针 DAT\_004865ec 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x002c684e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2c9ab0](0x2c9ab0.c) | `CsrBtAncsAppHandler` | 功能未能确认；可见对 CsrSchedMessageGet、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x2c9e54](0x2c9e54.c) | `FUN_002c9e54` | 功能未能确认；可见对 CsrBtGattExchangeMtuReq\_struct、CsrSchedMessagePut 的调用。 | 待确认 | — |
 | [0x2c9f0c](0x2c9f0c.c) | `gatt_update_disconnectind_except` | 功能未能确认；可见对 \_\_android\_log\_print、ap\_send\_le\_client\_disconnect 的调用。 | 待确认 | — |
@@ -17525,47 +17525,47 @@
 | [0x2fd2e8](0x2fd2e8.c) | `sbc_encoder_find_scale_factor_joint_stereo` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x2fd5c4](0x2fd5c4.c) | `FUN_002fd5c4` | 登记退出时的清理函数（\_\_cxa\_atexit）。 | 已注释 | — |
 | [0x2fd5e0](0x2fd5e0.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x2fe09e](0x2fe09e.c) | `FUN_002fe09e` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x002ffe80） |
-| [0x2feb56](0x2feb56.c) | `FUN_002feb56` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x002ffe80） |
-| [0x3030f4](0x3030f4.c) | `FUN_003030f4` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00303696） |
-| [0x3038d0](0x3038d0.c) | `FUN_003038d0` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00303908） |
-| [0x308046](0x308046.c) | `FUN_00308046` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00308490） |
+| [0x2fe09e](0x2fe09e.c) | `FUN_002fe09e` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x002ffe80） .rodata Thumb，入口 str r0, \[r4, #0x50\]。查找内嵌载荷装载基址与引用 |
+| [0x2feb56](0x2feb56.c) | `FUN_002feb56` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x002ffe80） .rodata Thumb，入口 ldr r1, \[r5, #0x44\]。查找内嵌载荷装载基址与引用 |
+| [0x3030f4](0x3030f4.c) | `FUN_003030f4` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00303696） .rodata Thumb，入口 movs r0, r0。查找内嵌载荷装载基址与引用 |
+| [0x3038d0](0x3038d0.c) | `FUN_003038d0` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00303908） .rodata Thumb，入口 ldr r5, \[r6, #0x44\]。查找内嵌载荷装载基址与引用 |
+| [0x308046](0x308046.c) | `FUN_00308046` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00308490） .rodata Thumb，入口 ldrsh r4, \[r2, r5\]。查找内嵌载荷装载基址与引用 |
 | [0x30e156](0x30e156.c) | `FUN_0030e156` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x30e212](0x30e212.c) | `thunk_FUN_0030e156` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
-| [0x30e278](0x30e278.c) | `FUN_0030e278` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x0030e37e） |
-| [0x3110b2](0x3110b2.c) | `FUN_003110b2` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00311128） |
-| [0x312582](0x312582.c) | `FUN_00312582` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x003127ae） |
-| [0x312b44](0x312b44.c) | `FUN_00312b44` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00312b66） |
-| [0x312bfc](0x312bfc.c) | `FUN_00312bfc` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x0031389e） |
+| [0x30e278](0x30e278.c) | `FUN_0030e278` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x0030e37e） .rodata Thumb，入口 ldr r1, \[pc, #0x110\]。查找内嵌载荷装载基址与引用 |
+| [0x3110b2](0x3110b2.c) | `FUN_003110b2` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00311128） .rodata Thumb，入口 ldr r4, \[r6, r0\]。查找内嵌载荷装载基址与引用 |
+| [0x312582](0x312582.c) | `FUN_00312582` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x003127ae） .rodata Thumb，入口 str r6, \[r5, #0x54\]。查找内嵌载荷装载基址与引用 |
+| [0x312b44](0x312b44.c) | `FUN_00312b44` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00312b66） .rodata Thumb，入口 ldr r4, \[r6, #0x74\]。查找内嵌载荷装载基址与引用 |
+| [0x312bfc](0x312bfc.c) | `FUN_00312bfc` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x0031389e） .rodata Thumb，入口 adds r3, r0, r4。查找内嵌载荷装载基址与引用 |
 | [0x315ff0](0x315ff0.c) | `FUN_00315ff0` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
-| [0x316158](0x316158.c) | `FUN_00316158` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x0031642e） |
-| [0x3161c2](0x3161c2.c) | `FUN_003161c2` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x0031642e） |
-| [0x316f86](0x316f86.c) | `FUN_00316f86` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x0031714a） |
-| [0x318226](0x318226.c) | `FUN_00318226` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x003186aa） |
-| [0x318e52](0x318e52.c) | `FUN_00318e52` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00318e7e） |
-| [0x31ed3e](0x31ed3e.c) | `FUN_0031ed3e` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | unresolved 跳转目标未完全恢复（0x0031ecf6） |
-| [0x31ed76](0x31ed76.c) | `FUN_0031ed76` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | unresolved 跳转目标未完全恢复（0x0031ecf6） |
-| [0x31ed7a](0x31ed7a.c) | `FUN_0031ed7a` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | unresolved 跳转目标未完全恢复（0x0031ecf6） |
-| [0x31f1ae](0x31f1ae.c) | `FUN_0031f1ae` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x0031f954） |
+| [0x316158](0x316158.c) | `FUN_00316158` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x0031642e） .rodata Thumb，入口 ldr r5, \[r4, #0x44\]。查找内嵌载荷装载基址与引用 |
+| [0x3161c2](0x3161c2.c) | `FUN_003161c2` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x0031642e） .rodata Thumb，入口 ldr r5, \[r6, #0x14\]。查找内嵌载荷装载基址与引用 |
+| [0x316f86](0x316f86.c) | `FUN_00316f86` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x0031714a） .rodata Thumb，入口 rsbs r2, r6, #0。查找内嵌载荷装载基址与引用 |
+| [0x318226](0x318226.c) | `FUN_00318226` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x003186aa） .rodata Thumb，入口 muls r5, r4, r5。查找内嵌载荷装载基址与引用 |
+| [0x318e52](0x318e52.c) | `FUN_00318e52` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00318e7e） .rodata Thumb，入口 strh r2, \[r0, r5\]。查找内嵌载荷装载基址与引用 |
+| [0x31ed3e](0x31ed3e.c) | `FUN_0031ed3e` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | unresolved 跳转目标未完全恢复（0x0031ecf6） .rodata Thumb，入口 ldr r3, \[r4, #0x34\]。查找内嵌载荷装载基址与引用 |
+| [0x31ed76](0x31ed76.c) | `FUN_0031ed76` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | unresolved 跳转目标未完全恢复（0x0031ecf6） .rodata Thumb，入口 ldrsh r7, \[r1, r5\]。查找内嵌载荷装载基址与引用 |
+| [0x31ed7a](0x31ed7a.c) | `FUN_0031ed7a` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | unresolved 跳转目标未完全恢复（0x0031ecf6） .rodata Thumb，入口 str r4, \[r6, #0x14\]。查找内嵌载荷装载基址与引用 |
+| [0x31f1ae](0x31f1ae.c) | `FUN_0031f1ae` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x0031f954） .rodata Thumb，入口 ldrsh r4, \[r6, r5\]。查找内嵌载荷装载基址与引用 |
 | [0x321aa2](0x321aa2.c) | `FUN_00321aa2` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x323bd2](0x323bd2.c) | `FUN_00323bd2` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x323be4](0x323be4.c) | `FUN_00323be4` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
-| [0x324ca8](0x324ca8.c) | `FUN_00324ca8` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00324d68） |
-| [0x324cb6](0x324cb6.c) | `FUN_00324cb6` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00324d68） |
-| [0x324cd2](0x324cd2.c) | `FUN_00324cd2` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00324d68） |
-| [0x324d98](0x324d98.c) | `FUN_00324d98` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 间接跳转按调用表示 |
-| [0x324d9e](0x324d9e.c) | `FUN_00324d9e` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 间接跳转按调用表示 |
-| [0x324da6](0x324da6.c) | `FUN_00324da6` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 间接跳转按调用表示 |
-| [0x324e1a](0x324e1a.c) | `FUN_00324e1a` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x003251fc） |
+| [0x324ca8](0x324ca8.c) | `FUN_00324ca8` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00324d68） .rodata Thumb，入口 ldr r1, \[r4, #0x44\]。查找内嵌载荷装载基址与引用 |
+| [0x324cb6](0x324cb6.c) | `FUN_00324cb6` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00324d68） .rodata Thumb，入口 str r4, \[r6, #0x34\]。查找内嵌载荷装载基址与引用 |
+| [0x324cd2](0x324cd2.c) | `FUN_00324cd2` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00324d68） .rodata Thumb，入口 ldr r7, \[pc, #0x11c\]。查找内嵌载荷装载基址与引用 |
+| [0x324d98](0x324d98.c) | `FUN_00324d98` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 间接跳转按调用表示 .rodata Thumb，入口 ldrsh r4, \[r4, r5\]。查找内嵌载荷装载基址与引用 |
+| [0x324d9e](0x324d9e.c) | `FUN_00324d9e` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 间接跳转按调用表示 .rodata Thumb，入口 ldrsh r0, \[r7, r5\]。查找内嵌载荷装载基址与引用 |
+| [0x324da6](0x324da6.c) | `FUN_00324da6` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 间接跳转按调用表示 .rodata Thumb，入口 ldr r4, \[r6, #4\]。查找内嵌载荷装载基址与引用 |
+| [0x324e1a](0x324e1a.c) | `FUN_00324e1a` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x003251fc） .rodata Thumb，入口 ldr r1, \[r4, #0x44\]。查找内嵌载荷装载基址与引用 |
 | [0x3254d4](0x3254d4.c) | `FUN_003254d4` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x32574c](0x32574c.c) | `FUN_0032574c` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
-| [0x325a64](0x325a64.c) | `FUN_00325a64` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00325cd8） |
-| [0x325e3c](0x325e3c.c) | `FUN_00325e3c` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x0032610a） |
-| [0x3261a2](0x3261a2.c) | `FUN_003261a2` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x003261e8） |
+| [0x325a64](0x325a64.c) | `FUN_00325a64` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00325cd8） .rodata Thumb，入口 str r2, \[r4, #0x34\]。查找内嵌载荷装载基址与引用 |
+| [0x325e3c](0x325e3c.c) | `FUN_00325e3c` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x0032610a） .rodata Thumb，入口 adcs r2, r6。查找内嵌载荷装载基址与引用 |
+| [0x3261a2](0x3261a2.c) | `FUN_003261a2` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x003261e8） .rodata Thumb，入口 strb r5, \[r4, #1\]。查找内嵌载荷装载基址与引用 |
 | [0x32671a](0x32671a.c) | `FUN_0032671a` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x3267a4](0x3267a4.c) | `FUN_003267a4` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x3268f8](0x3268f8.c) | `FUN_003268f8` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
-| [0x326af0](0x326af0.c) | `FUN_00326af0` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00326afa） |
+| [0x326af0](0x326af0.c) | `FUN_00326af0` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00326afa） .rodata Thumb，入口 movs r2, r2。查找内嵌载荷装载基址与引用 |
 | [0x327674](0x327674.c) | `FUN_00327674` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x3276a4](0x3276a4.c) | `FUN_003276a4` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x32774c](0x32774c.c) | `FUN_0032774c` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
@@ -17669,7 +17669,7 @@
 | [0x328454](0x328454.c) | `FUN_00328454` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x32846c](0x32846c.c) | `FUN_0032846c` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x32849c](0x32849c.c) | `FUN_0032849c` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
-| [0x32851a](0x32851a.c) | `FUN_0032851a` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00328528） |
+| [0x32851a](0x32851a.c) | `FUN_0032851a` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00328528） .rodata Thumb，入口 add.w r1, r1, r1, lsr #31。查找内嵌载荷装载基址与引用 |
 | [0x3288d8](0x3288d8.c) | `FUN_003288d8` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x328bf6](0x328bf6.c) | `FUN_00328bf6` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x328d28](0x328d28.c) | `FUN_00328d28` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
@@ -17775,10 +17775,10 @@
 | [0x346cc6](0x346cc6.c) | `FUN_00346cc6` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x347466](0x347466.c) | `thunk_FUN_0032800c` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x347498](0x347498.c) | `FUN_00347498` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
-| [0x347b0e](0x347b0e.c) | `FUN_00347b0e` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00347b4e） |
+| [0x347b0e](0x347b0e.c) | `FUN_00347b0e` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00347b4e） .rodata Thumb，入口 cmp r1, #0。查找内嵌载荷装载基址与引用 |
 | [0x348e26](0x348e26.c) | `thunk_FUN_00349002` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x349002](0x349002.c) | `FUN_00349002` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
-| [0x34ae2a](0x34ae2a.c) | `FUN_0034ae2a` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 存在坏指令警告，无显式停止 |
+| [0x34ae2a](0x34ae2a.c) | `FUN_0034ae2a` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 存在坏指令警告，无显式停止 .rodata Thumb，入口 asrs r4, r5, #0xf。查找内嵌载荷装载基址与引用 |
 | [0x34d1e8](0x34d1e8.c) | `FUN_0034d1e8` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x34fde8](0x34fde8.c) | `FUN_0034fde8` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x351ca4](0x351ca4.c) | `FUN_00351ca4` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
@@ -17790,46 +17790,46 @@
 | [0x356a54](0x356a54.c) | `FUN_00356a54` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x356f04](0x356f04.c) | `FUN_00356f04` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x357e1a](0x357e1a.c) | `FUN_00357e1a` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
-| [0x3600e0](0x3600e0.c) | `FUN_003600e0` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x003601e6） |
+| [0x3600e0](0x3600e0.c) | `FUN_003600e0` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x003601e6） .rodata Thumb，入口 ldrsb r5, \[r4, r0\]。查找内嵌载荷装载基址与引用 |
 | [0x360bb0](0x360bb0.c) | `FUN_00360bb0` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x364634](0x364634.c) | `FUN_00364634` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x364fbc](0x364fbc.c) | `FUN_00364fbc` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x389910](0x389910.c) | `FUN_00389910` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x38a7b2](0x38a7b2.c) | `FUN_0038a7b2` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x38a972](0x38a972.c) | `FUN_0038a972` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
-| [0x38ae14](0x38ae14.c) | `FUN_0038ae14` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | unresolved 指令边界重叠（0x0038ae98） |
+| [0x38ae14](0x38ae14.c) | `FUN_0038ae14` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | unresolved 指令边界重叠（0x0038ae98） .rodata Thumb，入口 push.w {r0, r4, r5, r6, r7, r8, sb, sl, fp, lr}。查找内嵌载荷装载基址与引用 |
 | [0x38b4c8](0x38b4c8.c) | `FUN_0038b4c8` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x38b81c](0x38b81c.c) | `FUN_0038b81c` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x38d7bc](0x38d7bc.c) | `FUN_0038d7bc` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
-| [0x38f832](0x38f832.c) | `FUN_0038f832` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | unresolved 指令边界重叠（0x0038f872） |
+| [0x38f832](0x38f832.c) | `FUN_0038f832` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | unresolved 指令边界重叠（0x0038f872） .rodata Thumb，入口 push {r4, r5, r6, r7, lr}。查找内嵌载荷装载基址与引用 |
 | [0x3902d8](0x3902d8.c) | `FUN_003902d8` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x3957ee](0x3957ee.c) | `FUN_003957ee` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x397090](0x397090.c) | `FUN_00397090` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x397210](0x397210.c) | `FUN_00397210` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x3972e2](0x3972e2.c) | `FUN_003972e2` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
-| [0x3976d2](0x3976d2.c) | `FUN_003976d2` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | unresolved 指令边界重叠（0x00397be8） |
-| [0x3976e0](0x3976e0.c) | `FUN_003976e0` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | unresolved 指令边界重叠（0x00397be8） |
+| [0x3976d2](0x3976d2.c) | `FUN_003976d2` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | unresolved 指令边界重叠（0x00397be8） .rodata Thumb，入口 push {r4, r5, r6, lr}。查找内嵌载荷装载基址与引用 |
+| [0x3976e0](0x3976e0.c) | `FUN_003976e0` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | unresolved 指令边界重叠（0x00397be8） .rodata Thumb，入口 muls r5, r1, r5。查找内嵌载荷装载基址与引用 |
 | [0x3978f6](0x3978f6.c) | `FUN_003978f6` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
-| [0x397942](0x397942.c) | `FUN_00397942` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | unresolved 指令边界重叠（0x00397be8） |
-| [0x397cf4](0x397cf4.c) | `FUN_00397cf4` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | unresolved 跳转目标未完全恢复（0x003253c6、0x0031d802） |
+| [0x397942](0x397942.c) | `FUN_00397942` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | unresolved 指令边界重叠（0x00397be8） .rodata Thumb，入口 ldrb r2, \[r2, r7\]。查找内嵌载荷装载基址与引用 |
+| [0x397cf4](0x397cf4.c) | `FUN_00397cf4` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | unresolved 跳转目标未完全恢复（0x003253c6、0x0031d802） .rodata Thumb，入口 push {r4, r5, r6, lr}。查找内嵌载荷装载基址与引用 |
 | [0x399bda](0x399bda.c) | `FUN_00399bda` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
-| [0x39a5b8](0x39a5b8.c) | `FUN_0039a5b8` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | unresolved 指令边界重叠（0x0039a5f6） |
+| [0x39a5b8](0x39a5b8.c) | `FUN_0039a5b8` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | unresolved 指令边界重叠（0x0039a5f6） .rodata Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。查找内嵌载荷装载基址与引用 |
 | [0x39c2a6](0x39c2a6.c) | `FUN_0039c2a6` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x39c97c](0x39c97c.c) | `FUN_0039c97c` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x39d7fa](0x39d7fa.c) | `FUN_0039d7fa` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
-| [0x3aae9a](0x3aae9a.c) | `FUN_003aae9a` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 存在坏指令警告，无显式停止 |
+| [0x3aae9a](0x3aae9a.c) | `FUN_003aae9a` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 存在坏指令警告，无显式停止 .rodata Thumb，入口 push.w {r2, r3, r4, r5, r6, r7, r8, lr}。查找内嵌载荷装载基址与引用 |
 | [0x3ab03e](0x3ab03e.c) | `FUN_003ab03e` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
-| [0x3ab358](0x3ab358.c) | `FUN_003ab358` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 存在坏指令警告，无显式停止 |
+| [0x3ab358](0x3ab358.c) | `FUN_003ab358` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 存在坏指令警告，无显式停止 .rodata Thumb，入口 push.w {r2, r3, r4, r5, r6, r7, r8, sb, sl, lr}。查找内嵌载荷装载基址与引用 |
 | [0x3acca0](0x3acca0.c) | `FUN_003acca0` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x3accc2](0x3accc2.c) | `FUN_003accc2` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x3adc82](0x3adc82.c) | `FUN_003adc82` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x3b9bb4](0x3b9bb4.c) | `FUN_003b9bb4` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
-| [0x3b9dfe](0x3b9dfe.c) | `FUN_003b9dfe` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x002ffe80） |
+| [0x3b9dfe](0x3b9dfe.c) | `FUN_003b9dfe` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x002ffe80） .rodata Thumb，入口 push {r4, lr}。查找内嵌载荷装载基址与引用 |
 | [0x3b9e3c](0x3b9e3c.c) | `FUN_003b9e3c` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x3b9fd2](0x3b9fd2.c) | `FUN_003b9fd2` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x3ba250](0x3ba250.c) | `FUN_003ba250` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x3ba29c](0x3ba29c.c) | `FUN_003ba29c` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
-| [0x3ba3cc](0x3ba3cc.c) | `FUN_003ba3cc` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 指令边界重叠（0x003ba41e） |
+| [0x3ba3cc](0x3ba3cc.c) | `FUN_003ba3cc` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 指令边界重叠（0x003ba41e） .rodata Thumb，入口 push.w {r2, r3, r4, r5, r6, r7, r8, lr}。查找内嵌载荷装载基址与引用 |
 | [0x3ba874](0x3ba874.c) | `FUN_003ba874` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x3bc010](0x3bc010.c) | `FUN_003bc010` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选、截断 | — |
 | [0x3bc032](0x3bc032.c) | `FUN_003bc032` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
@@ -17869,7 +17869,7 @@
 | [0x3df6de](0x3df6de.c) | `FUN_003df6de` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x3df732](0x3df732.c) | `FUN_003df732` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x3e0eca](0x3e0eca.c) | `FUN_003e0eca` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
-| [0x3e1282](0x3e1282.c) | `FUN_003e1282` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 间接跳转按调用表示 |
+| [0x3e1282](0x3e1282.c) | `FUN_003e1282` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 间接跳转按调用表示 .rodata Thumb，入口 ldr r1, \[pc, #0x88\]。查找内嵌载荷装载基址与引用 |
 | [0x3e135e](0x3e135e.c) | `FUN_003e135e` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x3e13e4](0x3e13e4.c) | `FUN_003e13e4` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x3e15c2](0x3e15c2.c) | `FUN_003e15c2` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
@@ -18133,7 +18133,7 @@
 | [0x3ebfbe](0x3ebfbe.c) | `FUN_003ebfbe` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x3ec012](0x3ec012.c) | `FUN_003ec012` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x3ed7aa](0x3ed7aa.c) | `FUN_003ed7aa` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
-| [0x3edb62](0x3edb62.c) | `FUN_003edb62` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 间接跳转按调用表示 |
+| [0x3edb62](0x3edb62.c) | `FUN_003edb62` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 间接跳转按调用表示 .rodata Thumb，入口 ldr r1, \[pc, #0x88\]。查找内嵌载荷装载基址与引用 |
 | [0x3edc3e](0x3edc3e.c) | `FUN_003edc3e` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x3edcc4](0x3edcc4.c) | `FUN_003edcc4` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x3edea2](0x3edea2.c) | `FUN_003edea2` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
@@ -18615,7 +18615,7 @@
 | [0x415a5a](0x415a5a.c) | `FUN_00415a5a` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x415b2e](0x415b2e.c) | `FUN_00415b2e` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x415b66](0x415b66.c) | `FUN_00415b66` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
-| [0x416154](0x416154.c) | `FUN_00416154` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00416166） |
+| [0x416154](0x416154.c) | `FUN_00416154` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x00416166） .rodata Thumb，入口 cmp r0, #0。查找内嵌载荷装载基址与引用 |
 | [0x41616a](0x41616a.c) | `FUN_0041616a` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x416252](0x416252.c) | `FUN_00416252` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x4164c8](0x4164c8.c) | `FUN_004164c8` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
@@ -18748,7 +18748,7 @@
 | [0x427db4](0x427db4.c) | `FUN_00427db4` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x427df6](0x427df6.c) | `FUN_00427df6` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x427fbe](0x427fbe.c) | `FUN_00427fbe` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
-| [0x428010](0x428010.c) | `FUN_00428010` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x0042820a） |
+| [0x428010](0x428010.c) | `FUN_00428010` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x0042820a） .rodata Thumb，入口 push {r4, r5, r6, r7}。查找内嵌载荷装载基址与引用 |
 | [0x42820c](0x42820c.c) | `FUN_0042820c` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x4282e6](0x4282e6.c) | `FUN_004282e6` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x4287a2](0x4287a2.c) | `FUN_004287a2` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
@@ -18791,7 +18791,7 @@
 | [0x42ac72](0x42ac72.c) | `FUN_0042ac72` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x42b3d2](0x42b3d2.c) | `FUN_0042b3d2` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x42b7f2](0x42b7f2.c) | `FUN_0042b7f2` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
-| [0x42b850](0x42b850.c) | `FUN_0042b850` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x0042b890） |
+| [0x42b850](0x42b850.c) | `FUN_0042b850` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | unresolved 跳转目标未完全恢复（0x0042b890） .rodata Thumb，入口 push {r4, r5}。查找内嵌载荷装载基址与引用 |
 | [0x42bee0](0x42bee0.c) | `FUN_0042bee0` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x42bf02](0x42bf02.c) | `FUN_0042bf02` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |
 | [0x42bf7a](0x42bf7a.c) | `FUN_0042bf7a` | 功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。 | 待确认、只读候选 | — |

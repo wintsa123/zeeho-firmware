@@ -6,7 +6,7 @@
 
 正文 417 · 未确认 68 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 8 · 已解释 0 · 剩余疑点 8
 
-建议从 0x1d3dc → 0x1d420 → 0x1d4bc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1d420 → 0x1d4bc → 0x1d4c0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -151,11 +151,11 @@
 | [0x1d358](0x1d358.c) | `FUN_0001d358` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1d37c](0x1d37c.c) | `FUN_0001d37c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1d3a8](0x1d3a8.c) | `FUN_0001d3a8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1d3dc](0x1d3dc.c) | `_FINI_0` | ELF 退出清理，0x342c8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1d2b4 调用 \_\_cxa\_finalize，再调用 0x1d37c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x1d3dc](0x1d3dc.c) | `_FINI_0` | ELF 退出清理，0x342c8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1d2b4 调用 \_\_cxa\_finalize，再调用 0x1d37c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1d41c](0x1d41c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1d420](0x1d420.c) | `device::IDeviceManager::getInterfaceDescriptor` | IDeviceManager：读取 InterfaceDescriptor。 | 已注释 | — |
-| [0x1d43c](0x1d43c.c) | `device::BnDeviceManager::startup` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001d44a） |
-| [0x1d44c](0x1d44c.c) | `device::BnDeviceManager::shutdown` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001d45a） |
+| [0x1d43c](0x1d43c.c) | `device::BnDeviceManager::startup` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001d44a） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
+| [0x1d44c](0x1d44c.c) | `device::BnDeviceManager::shutdown` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001d45a） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
 | [0x1d45c](0x1d45c.c) | `device::BnDeviceManager::query` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x1d474](0x1d474.c) | `device::BnDeviceManager::parents` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x1d48c](0x1d48c.c) | `device::BnDeviceManager::HWControllerPath` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
@@ -284,9 +284,9 @@
 | [0x1f17c](0x1f17c.c) | `android::Vector<android::sp<device::DeviceItf>>::do_move_backward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x1f186](0x1f186.c) | `android::Vector<android::sp<device::DeviceItf>>::do_move_forward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x1f190](0x1f190.c) | `device::IDeviceManagerNotifier::getInterfaceDescriptor` | IDeviceManagerNotifier：读取 InterfaceDescriptor。 | 已注释 | — |
-| [0x1f1ac](0x1f1ac.c) | `device::BnDeviceManagerNotifier::onEvent` | BnDeviceManagerNotifier：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f1b2） |
-| [0x1f1b4](0x1f1b4.c) | `device::BnDeviceManagerNotifier::attach` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f1ba） |
-| [0x1f1bc](0x1f1bc.c) | `device::BnDeviceManagerNotifier::detach` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f1c2） |
+| [0x1f1ac](0x1f1ac.c) | `device::BnDeviceManagerNotifier::onEvent` | BnDeviceManagerNotifier：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f1b2） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0x1f1b4](0x1f1b4.c) | `device::BnDeviceManagerNotifier::attach` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f1ba） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0x1f1bc](0x1f1bc.c) | `device::BnDeviceManagerNotifier::detach` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f1c2） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x1f1c4](0x1f1c4.c) | `android::BnInterface<device::IDeviceManagerNotifier>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x1f1c8](0x1f1c8.c) | `android::BnInterface<device::IDeviceManagerNotifier>::getInterfaceDescriptor` | 将调用转交给 device::IDeviceManagerNotifier::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x1f1cc](0x1f1cc.c) | `android::BnInterface<device::IDeviceManagerNotifier>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
@@ -373,11 +373,11 @@
 | [0x20070](0x20070.c) | `android::ReferenceMover::move_references<device::DeviceManagerNotifierItf>` | 调用 memmove 移动可重叠的内存区间。 | 已注释 | — |
 | [0x200a4](0x200a4.c) | `android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_move_backward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x200ae](0x200ae.c) | `android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_move_forward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x200b8](0x200b8.c) | `device::DeviceManagerNotifierWapper::onEvent` | DeviceManagerNotifierWapper：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x000200be） |
+| [0x200b8](0x200b8.c) | `device::DeviceManagerNotifierWapper::onEvent` | DeviceManagerNotifierWapper：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x000200be） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x200c0](0x200c0.c) | `device::DeviceManagerNotifierWapper::onEvent` | DeviceManagerNotifierWapper：处理 Event 事件。 | 已注释 | — |
-| [0x200d2](0x200d2.c) | `device::DeviceManagerNotifierWapper::attach` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000200d8） |
+| [0x200d2](0x200d2.c) | `device::DeviceManagerNotifierWapper::attach` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000200d8） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x200da](0x200da.c) | `device::DeviceManagerNotifierWapper::attach` | 将调用转交给 attach。 | 已注释 | — |
-| [0x200ec](0x200ec.c) | `device::DeviceManagerNotifierWapper::detach` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000200f2） |
+| [0x200ec](0x200ec.c) | `device::DeviceManagerNotifierWapper::detach` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000200f2） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x200f4](0x200f4.c) | `device::DeviceManagerNotifierWapper::detach` | 将调用转交给 detach。 | 已注释 | — |
 | [0x20106](0x20106.c) | `android::sp<device::IDeviceManagerNotifier>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x2019c](0x2019c.c) | `device::DeviceManagerNotifierWapper::~DeviceManagerNotifierWapper` | 析构 DeviceManagerNotifierWapper 对象。 | 已注释 | — |

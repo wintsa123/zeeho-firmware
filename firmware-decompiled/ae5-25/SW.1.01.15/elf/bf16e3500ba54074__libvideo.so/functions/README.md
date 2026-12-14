@@ -6,7 +6,7 @@
 
 正文 101 · 未确认 11 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
-建议从 0x12454 → 0x123d0 → 0x12498 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x12498 → 0x125b0 → 0x125c4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -69,7 +69,7 @@
 | [0x123d0](0x123d0.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x123f4](0x123f4.c) | `FUN_000123f4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x12420](0x12420.c) | `FUN_00012420` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x12454](0x12454.c) | `_FINI_0` | ELF 退出清理，0x260f4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x123ac 调用 \_\_cxa\_finalize，再调用 0x123f4 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x12454](0x12454.c) | `_FINI_0` | ELF 退出清理，0x260f4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x123ac 调用 \_\_cxa\_finalize，再调用 0x123f4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x12494](0x12494.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x12498](0x12498.c) | `video::ClientDecoder::~ClientDecoder` | 析构 ClientDecoder 对象。 | 已注释 | — |
 | [0x125b0](0x125b0.c) | `video::ClientDecoder::~ClientDecoder` | 析构 ClientDecoder 对象。 | 已注释 | — |
@@ -111,9 +111,9 @@
 | [0x1440c](0x1440c.c) | `video::ClientUiRender::ClientUiRender` | 构造 ClientUiRender 对象。 | 已注释 | — |
 | [0x14510](0x14510.c) | `video::ClientUiRender::initCheck` | ClientUiRender：初始化 Check。 | 已注释 | — |
 | [0x14514](0x14514.c) | `video::SPVideoDecoder::create` | 功能未能确认；可见对 LogPrint、ClientDecoder::ClientDecoder 的调用。 | 待确认 | — |
-| [0x14610](0x14610.c) | `video::SPVideoDecoder::destroy` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001464c） |
+| [0x14610](0x14610.c) | `video::SPVideoDecoder::destroy` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001464c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x14688](0x14688.c) | `video::SPVideoRender::create` | 功能未能确认；可见对 LogPrint、ClientRender::ClientRender 的调用。 | 待确认 | — |
-| [0x1478c](0x1478c.c) | `video::SPVideoRender::destroy` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000147c8） |
+| [0x1478c](0x1478c.c) | `video::SPVideoRender::destroy` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000147c8） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x14804](0x14804.c) | `video::SPVideoUiRender::create` | 功能未能确认；可见对 LogPrint、ClientUiRender::ClientUiRender 的调用。 | 待确认 | — |
-| [0x1491c](0x1491c.c) | `video::SPVideoUiRender::destroy` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014958） |
+| [0x1491c](0x1491c.c) | `video::SPVideoUiRender::destroy` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014958） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x14994](0x14994.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

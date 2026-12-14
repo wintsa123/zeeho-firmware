@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、IInterface、IInterface。以下功能依据静态注释推断。
+共享库 · IInterface、\~IInterface。以下功能依据静态注释推断。
 
-- [0x28d60](functions/0x28d60.c) ELF 退出清理，0x48778 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x289dc 调用 \_\_cxa\_finalize，再调用 0x28d00 并将该字节置 1。
 - [0x28da4](functions/0x28da4.c) 构造 IInterface 对象。
 - [0x28db4](functions/0x28db4.c) 构造 IInterface 对象。
+- [0x28dd0](functions/0x28dd0.c) 析构 IInterface 对象。
 
 ## 调用线索
 
-[0x28d60](functions/0x28d60.c) → [0x28d00](functions/0x28d00.c) · [0x277a8](functions/0x277a8.c) → [0x28cdc](functions/0x28cdc.c) · [0x27b04](functions/0x27b04.c) → [0x2f7fc](functions/0x2f7fc.c) · [0x2a1b4](functions/0x2a1b4.c) → [0x2a15c](functions/0x2a15c.c) · [0x2bea0](functions/0x2bea0.c) → [0x2bdd8](functions/0x2bdd8.c)
+[0x277a8](functions/0x277a8.c) → [0x28cdc](functions/0x28cdc.c) · [0x27b04](functions/0x27b04.c) → [0x2f7fc](functions/0x2f7fc.c) · [0x28d60](functions/0x28d60.c) → [0x28d00](functions/0x28d00.c) · [0x2a1b4](functions/0x2a1b4.c) → [0x2a15c](functions/0x2a15c.c) · [0x2c37e](functions/0x2c37e.c) → [0x2c35c](functions/0x2c35c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `a4e36ed1d5a8fb76` 和地址查找待复核项。

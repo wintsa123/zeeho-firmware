@@ -6,7 +6,7 @@
 
 正文 541 · 未确认 196 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
-建议从 0x19de0 → 0x19e78 → 0x1d37c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x19e78 → 0x1d37c → 0x1d3f2 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -314,7 +314,7 @@
 | [0x19d5c](0x19d5c.c) | `FUN_00019d5c` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x19d80](0x19d80.c) | `FUN_00019d80` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x19dac](0x19dac.c) | `FUN_00019dac` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x19de0](0x19de0.c) | `_FINI_0` | ELF 退出清理，0x34578 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x19cf0 调用 \_\_cxa\_finalize，再调用 0x19d80 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x19de0](0x19de0.c) | `_FINI_0` | ELF 退出清理，0x34578 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x19cf0 调用 \_\_cxa\_finalize，再调用 0x19d80 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x19e20](0x19e20.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x19e78](0x19e78.c) | `qt_plugin_query_metadata` | 返回表达式 &amp;DAT\_00023530 的值。 | 已注释 | — |
 | [0x19e84](0x19e84.c) | `qt_plugin_instance` | 功能未能确认；可见对 DataMemoryBarrier、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
@@ -328,7 +328,7 @@
 | [0x1a0c8](0x1a0c8.c) | `FUN_0001a0c8` | 功能未能确认；函数体调用了 FUN\_0001a1cc。 | 待确认 | — |
 | [0x1a100](0x1a100.c) | `FUN_0001a100` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x1a112](0x1a112.c) | `FUN_0001a112` | 功能未能确认；可见对 QMessageLogger::warning、QPlatformIntegration::screenAdded 的调用。 | 待确认 | — |
-| [0x1a1cc](0x1a1cc.c) | `FUN_0001a1cc` | 功能未能确认；通过 \*param\_1 + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a1d2） |
+| [0x1a1cc](0x1a1cc.c) | `FUN_0001a1cc` | 功能未能确认；通过 \*param\_1 + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a1d2） .text Thumb，入口 cbz r0, #0x1a1d4。核对间接跳转目标及返回寄存器 |
 | [0x1a280](0x1a280.c) | `FUN_0001a280` | 功能未能确认；可见对 open64、fcntl 的调用。 | 待确认 | — |
 | [0x1a2b2](0x1a2b2.c) | `FUN_0001a2b2` | 功能未能确认；可见对 QImage::QImage 的调用。 | 待确认 | — |
 | [0x1a2f8](0x1a2f8.c) | `FUN_0001a2f8` | 功能未能确认；可见对 munmap、close 的调用。 | 待确认 | — |
@@ -377,7 +377,7 @@
 | [0x1bd58](0x1bd58.c) | `FUN_0001bd58` | 将调用转交给 QArrayData::allocate。 | 已注释 | — |
 | [0x1bd64](0x1bd64.c) | `FUN_0001bd64` | 功能未能确认；函数体调用了 FUN\_0001ac94、FUN\_0001bd58。 | 待确认 | — |
 | [0x1bdde](0x1bdde.c) | `FUN_0001bdde` | 功能未能确认；函数体调用了 FUN\_0001bd64。 | 待确认 | — |
-| [0x1be00](0x1be00.c) | `FUN_0001be00` | 功能未能确认；可见对 QWindow::handle 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001be16） |
+| [0x1be00](0x1be00.c) | `FUN_0001be00` | 功能未能确认；可见对 QWindow::handle 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001be16） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1be18](0x1be18.c) | `FUN_0001be18` | 功能未能确认；可见对 QPlatformBackingStore::QPlatformBackingStore、QImage::QImage 的调用。 | 待确认 | — |
 | [0x1be7c](0x1be7c.c) | `FUN_0001be7c` | 功能未能确认；可见对 QImage、QPlatformBackingStore 的调用。 | 待确认 | — |
 | [0x1be9c](0x1be9c.c) | `FUN_0001be9c` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
@@ -387,8 +387,8 @@
 | [0x1bfde](0x1bfde.c) | `FUN_0001bfde` | 功能未能确认；可见对 QPlatformWindow::QPlatformWindow、ExclusiveAccess 的调用。 | 待确认 | — |
 | [0x1c028](0x1c028.c) | `FUN_0001c028` | 功能未能确认；可见对 QPlatformWindow::window、QWindow::screen 的调用。 | 待确认 | — |
 | [0x1c03c](0x1c03c.c) | `FUN_0001c03c` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 0x20 处的操作。 | 待确认 | — |
-| [0x1c04c](0x1c04c.c) | `FUN_0001c04c` | 功能未能确认；通过 \*piVar1 + 0x50 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c05e） |
-| [0x1c060](0x1c060.c) | `FUN_0001c060` | 功能未能确认；通过 \*piVar1 + 0x54 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c072） |
+| [0x1c04c](0x1c04c.c) | `FUN_0001c04c` | 功能未能确认；通过 \*piVar1 + 0x50 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c05e） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1c060](0x1c060.c) | `FUN_0001c060` | 功能未能确认；通过 \*piVar1 + 0x54 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c072） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1c074](0x1c074.c) | `FUN_0001c074` | 功能未能确认；可见对 QRegion::boundingRect 的调用。 | 待确认 | — |
 | [0x1c10e](0x1c10e.c) | `FUN_0001c10e` | 功能未能确认；可见对 QPlatformWindow::window、QWindowSystemInterface::handleGeometryChange 的调用。 | 待确认 | — |
 | [0x1c160](0x1c160.c) | `FUN_0001c160` | 功能未能确认；可见对 QPlatformWindow::setVisible、SUB41 的调用。 | 待确认 | — |

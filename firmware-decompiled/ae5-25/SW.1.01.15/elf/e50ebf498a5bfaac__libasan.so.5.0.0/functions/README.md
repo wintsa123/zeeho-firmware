@@ -6,7 +6,7 @@
 
 正文 2,333 · 未确认 1,405 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 333 · 已解释 0 · 剩余疑点 333
 
-建议从 0x2e750 → 0xb9fc4 → 0x41b68 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0xb9fc4 → 0x41b68 → 0x41bb4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -166,7 +166,7 @@
 | [0x2e6cc](0x2e6cc.c) | `FUN_0002e6cc` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x2e6f0](0x2e6f0.c) | `FUN_0002e6f0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2e71c](0x2e71c.c) | `FUN_0002e71c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x2e750](0x2e750.c) | `_FINI_0` | ELF 退出清理，0x132200 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x2e68c 调用 \_\_cxa\_finalize，再调用 0x2e6f0 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x2e750](0x2e750.c) | `_FINI_0` | ELF 退出清理，0x132200 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x2e68c 调用 \_\_cxa\_finalize，再调用 0x2e6f0 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x2e790](0x2e790.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2e794](0x2e794.c) | `FUN_0002e794` | 功能未能确认；可见将 1 写入 DAT\_00132204 的操作。 | 待确认 | — |
 | [0x2e850](0x2e850.c) | `FUN_0002e850` | 功能未能确认；可见将 0 写入 DAT\_00132204 的操作。 | 待确认 | — |
@@ -325,8 +325,8 @@
 | [0x3ead4](0x3ead4.c) | `__asan_stack_free_10` | 功能未能确认；函数体调用了 FUN\_000ed6e4、FUN\_000d39f0。 | 待确认 | — |
 | [0x3ec24](0x3ec24.c) | `__asan_get_current_fake_stack` | 功能未能确认；可见对 \_\_tls\_get\_addr 的调用。 | 待确认 | — |
 | [0x3ec5c](0x3ec5c.c) | `__asan_addr_is_in_fake_stack` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x3ec9c](0x3ec9c.c) | `__asan_alloca_poison` | 功能未能确认；可见循环处理逻辑。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003ed42） |
-| [0x3ed50](0x3ed50.c) | `__asan_allocas_unpoison` | 功能未能确认；函数体调用了 FUN\_000ed6e4。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003ee38） |
+| [0x3ec9c](0x3ec9c.c) | `__asan_alloca_poison` | 功能未能确认；可见循环处理逻辑。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003ed42） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x3ed50](0x3ed50.c) | `__asan_allocas_unpoison` | 功能未能确认；函数体调用了 FUN\_000ed6e4。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003ee38） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x3ef9c](0x3ef9c.c) | `FUN_0003ef9c` | 功能未能确认；函数体调用了 FUN\_000dc2a8、FUN\_000e28fc。 | 待确认 | — |
 | [0x3efdc](0x3efdc.c) | `FUN_0003efdc` | 功能未能确认；函数体调用了 FUN\_000dc2a8、FUN\_000e28fc。 | 待确认 | — |
 | [0x3f01c](0x3f01c.c) | `__asan_default_options` | 返回表达式 &amp;DAT\_00115a58 的值。 | 已注释 | — |
@@ -350,59 +350,59 @@
 | [0x4144c](0x4144c.c) | `__interceptor___cxa_atexit` | 功能未能确认；函数体调用了 FUN\_000ed6e4、FUN\_000d9ddc。 | 待确认 | — |
 | [0x414cc](0x414cc.c) | `FUN_000414cc` | 功能未能确认；根据 bVar1 分派处理分支。 | 待确认 | — |
 | [0x4157c](0x4157c.c) | `FUN_0004157c` | 功能未能确认；函数体调用了 FUN\_000e2f40。 | 待确认 | — |
-| [0x415ac](0x415ac.c) | `fopencookie` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_000dc400。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004163e） |
-| [0x41680](0x41680.c) | `signal` | 功能未能确认；函数体调用了 FUN\_000e4728。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004169c） |
-| [0x416a8](0x416a8.c) | `sigaction` | 功能未能确认；函数体调用了 FUN\_000e4728。 | 待确认 | unresolved 跳转目标未完全恢复（0x000416ce） |
+| [0x415ac](0x415ac.c) | `fopencookie` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_000dc400。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004163e） .text Thumb，入口 sub sp, #8。核对间接跳转目标及返回寄存器 |
+| [0x41680](0x41680.c) | `signal` | 功能未能确认；函数体调用了 FUN\_000e4728。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004169c） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x416a8](0x416a8.c) | `sigaction` | 功能未能确认；函数体调用了 FUN\_000e4728。 | 待确认 | unresolved 跳转目标未完全恢复（0x000416ce） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x416dc](0x416dc.c) | `FUN_000416dc` | 功能未能确认；可见调用方 swapcontext。 | 待确认 | — |
 | [0x41848](0x41848.c) | `swapcontext` | 功能未能确认；函数体调用了 FUN\_000e6f10、FUN\_000d0e14。 | 待确认 | — |
-| [0x418a0](0x418a0.c) | `longjmp` | 功能未能确认；可见对 \_\_asan\_handle\_no\_return 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000418b8） |
-| [0x418c0](0x418c0.c) | `__interceptor__longjmp` | 功能未能确认；可见对 \_\_asan\_handle\_no\_return 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000418d8） |
-| [0x418e0](0x418e0.c) | `__interceptor___longjmp_chk` | 功能未能确认；可见对 \_\_asan\_handle\_no\_return 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000418f8） |
-| [0x41900](0x41900.c) | `siglongjmp` | 功能未能确认；可见对 \_\_asan\_handle\_no\_return 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041918） |
-| [0x41920](0x41920.c) | `__interceptor___cxa_throw` | 功能未能确认；检查函数指针 DAT\_0015af20 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041944） |
-| [0x41970](0x41970.c) | `__cxa_rethrow_primary_exception` | 功能未能确认；检查函数指针 DAT\_0015af24 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004198c） |
-| [0x419b8](0x419b8.c) | `_Unwind_RaiseException` | 功能未能确认；检查函数指针 DAT\_0015af28 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x000419d4） |
-| [0x41a00](0x41a00.c) | `setpwent` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041a2c、0x00041a24） |
-| [0x41a48](0x41a48.c) | `endpwent` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041a74、0x00041a6c） |
-| [0x41a90](0x41a90.c) | `setgrent` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041abc、0x00041ab4） |
-| [0x41ad8](0x41ad8.c) | `endgrent` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041b04、0x00041afc） |
-| [0x41b20](0x41b20.c) | `strerror` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041b32、0x00041b4c） |
-| [0x41b68](0x41b68.c) | `pthread_mutex_lock` | 获取互斥锁。 | 已注释 | unresolved 跳转目标未完全恢复（0x00041b7a、0x00041b94） |
+| [0x418a0](0x418a0.c) | `longjmp` | 功能未能确认；可见对 \_\_asan\_handle\_no\_return 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000418b8） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x418c0](0x418c0.c) | `__interceptor__longjmp` | 功能未能确认；可见对 \_\_asan\_handle\_no\_return 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000418d8） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x418e0](0x418e0.c) | `__interceptor___longjmp_chk` | 功能未能确认；可见对 \_\_asan\_handle\_no\_return 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000418f8） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41900](0x41900.c) | `siglongjmp` | 功能未能确认；可见对 \_\_asan\_handle\_no\_return 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041918） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41920](0x41920.c) | `__interceptor___cxa_throw` | 功能未能确认；检查函数指针 DAT\_0015af20 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041944） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41970](0x41970.c) | `__cxa_rethrow_primary_exception` | 功能未能确认；检查函数指针 DAT\_0015af24 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004198c） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
+| [0x419b8](0x419b8.c) | `_Unwind_RaiseException` | 功能未能确认；检查函数指针 DAT\_0015af28 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x000419d4） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41a00](0x41a00.c) | `setpwent` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041a2c、0x00041a24） .text Thumb，入口 ldr r2, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0x41a48](0x41a48.c) | `endpwent` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041a74、0x00041a6c） .text Thumb，入口 ldr r2, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0x41a90](0x41a90.c) | `setgrent` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041abc、0x00041ab4） .text Thumb，入口 ldr r2, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0x41ad8](0x41ad8.c) | `endgrent` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041b04、0x00041afc） .text Thumb，入口 ldr r2, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0x41b20](0x41b20.c) | `strerror` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041b32、0x00041b4c） .text Thumb，入口 ldr r2, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0x41b68](0x41b68.c) | `pthread_mutex_lock` | 获取互斥锁。 | 已注释 | unresolved 跳转目标未完全恢复（0x00041b7a、0x00041b94） .text Thumb，入口 ldr r2, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
 | [0x41bb0](0x41bb0.c) | `__pthread_mutex_lock` | 获取互斥锁 并返回调用结果。 | 已注释 | — |
-| [0x41bb4](0x41bb4.c) | `pthread_mutex_unlock` | 释放互斥锁。 | 已注释 | unresolved 跳转目标未完全恢复（0x00041bc6、0x00041be0） |
+| [0x41bb4](0x41bb4.c) | `pthread_mutex_unlock` | 释放互斥锁。 | 已注释 | unresolved 跳转目标未完全恢复（0x00041bc6、0x00041be0） .text Thumb，入口 ldr r2, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
 | [0x41bfc](0x41bfc.c) | `__interceptor___pthread_mutex_unlock` | 释放互斥锁 并返回调用结果。 | 已注释 | — |
-| [0x41c00](0x41c00.c) | `_obstack_begin_1` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041c24、0x00041c50） |
-| [0x41c6c](0x41c6c.c) | `_obstack_begin` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041c90、0x00041cbc） |
-| [0x41cd8](0x41cd8.c) | `__interceptor__obstack_newchunk` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041d08、0x00041d00） |
-| [0x41d24](0x41d24.c) | `sem_init` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041d3e、0x00041d68） |
-| [0x41d84](0x41d84.c) | `sem_destroy` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041d96、0x00041db0） |
-| [0x41dcc](0x41dcc.c) | `sem_wait` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041dde、0x00041df8） |
-| [0x41e14](0x41e14.c) | `sem_trywait` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041e26、0x00041e40） |
-| [0x41e5c](0x41e5c.c) | `sem_post` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041e6e、0x00041e88） |
-| [0x41ea4](0x41ea4.c) | `ctermid` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041eb6、0x00041ed0） |
-| [0x41eec](0x41eec.c) | `eventfd_write` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041f06、0x00041f26） |
-| [0x41f44](0x41f44.c) | `getutent` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041f56、0x00041f70） |
-| [0x41f8c](0x41f8c.c) | `getutid` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041fa0、0x00041fbc） |
-| [0x41fd8](0x41fd8.c) | `getutline` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041fec、0x00042008） |
-| [0x42024](0x42024.c) | `getutxent` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042038、0x00042054） |
-| [0x42070](0x42070.c) | `getutxid` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042084、0x000420a0） |
-| [0x420bc](0x420bc.c) | `getutxline` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x000420d0、0x000420ec） |
+| [0x41c00](0x41c00.c) | `_obstack_begin_1` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041c24、0x00041c50） .text Thumb，入口 ldr.w ip, \[pc, #0x54\]。核对间接跳转目标及返回寄存器 |
+| [0x41c6c](0x41c6c.c) | `_obstack_begin` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041c90、0x00041cbc） .text Thumb，入口 ldr.w ip, \[pc, #0x54\]。核对间接跳转目标及返回寄存器 |
+| [0x41cd8](0x41cd8.c) | `__interceptor__obstack_newchunk` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041d08、0x00041d00） .text Thumb，入口 ldr r2, \[pc, #0x34\]。核对间接跳转目标及返回寄存器 |
+| [0x41d24](0x41d24.c) | `sem_init` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041d3e、0x00041d68） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41d84](0x41d84.c) | `sem_destroy` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041d96、0x00041db0） .text Thumb，入口 ldr r2, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0x41dcc](0x41dcc.c) | `sem_wait` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041dde、0x00041df8） .text Thumb，入口 ldr r2, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0x41e14](0x41e14.c) | `sem_trywait` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041e26、0x00041e40） .text Thumb，入口 ldr r2, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0x41e5c](0x41e5c.c) | `sem_post` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041e6e、0x00041e88） .text Thumb，入口 ldr r2, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0x41ea4](0x41ea4.c) | `ctermid` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041eb6、0x00041ed0） .text Thumb，入口 ldr r2, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0x41eec](0x41eec.c) | `eventfd_write` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041f06、0x00041f26） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41f44](0x41f44.c) | `getutent` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041f56、0x00041f70） .text Thumb，入口 ldr r2, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0x41f8c](0x41f8c.c) | `getutid` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041fa0、0x00041fbc） .text Thumb，入口 ldr r2, \[pc, #0x34\]。核对间接跳转目标及返回寄存器 |
+| [0x41fd8](0x41fd8.c) | `getutline` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041fec、0x00042008） .text Thumb，入口 ldr r2, \[pc, #0x34\]。核对间接跳转目标及返回寄存器 |
+| [0x42024](0x42024.c) | `getutxent` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042038、0x00042054） .text Thumb，入口 ldr r2, \[pc, #0x34\]。核对间接跳转目标及返回寄存器 |
+| [0x42070](0x42070.c) | `getutxid` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042084、0x000420a0） .text Thumb，入口 ldr r2, \[pc, #0x34\]。核对间接跳转目标及返回寄存器 |
+| [0x420bc](0x420bc.c) | `getutxline` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x000420d0、0x000420ec） .text Thumb，入口 ldr r2, \[pc, #0x34\]。核对间接跳转目标及返回寄存器 |
 | [0x42108](0x42108.c) | `FUN_00042108` | 功能未能确认；可见返回表达式 param\_1 + 1。 | 待确认 | — |
 | [0x42150](0x42150.c) | `FUN_00042150` | 功能未能确认；函数体调用了 FUN\_000e2bc8。 | 待确认 | — |
 | [0x42198](0x42198.c) | `FUN_00042198` | 功能未能确认；函数体调用了 FUN\_000e2f40。 | 待确认 | — |
-| [0x421c8](0x421c8.c) | `dlclose` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_000ec004。 | 待确认 | unresolved 跳转目标未完全恢复（0x000421dc） |
-| [0x42220](0x42220.c) | `mmap` | 功能未能确认；函数体调用了 FUN\_000e9704、FUN\_000e361c。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042270） |
-| [0x422b0](0x422b0.c) | `mprotect` | 功能未能确认；函数体调用了 FUN\_000e9704、FUN\_000e3664。 | 待确认 | unresolved 跳转目标未完全恢复（0x000422ea） |
-| [0x42328](0x42328.c) | `mmap64` | 功能未能确认；函数体调用了 FUN\_000e9704、FUN\_000e361c。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042386） |
-| [0x423c8](0x423c8.c) | `__tls_get_addr` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_000dbd74。 | 待确认 | unresolved 跳转目标未完全恢复（0x000423dc） |
-| [0x42438](0x42438.c) | `__interceptor__exit` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_000efa80。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004248a、0x0004246e） |
-| [0x424ac](0x424ac.c) | `__interceptor___uflow` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x000424c0、0x000424dc） |
-| [0x424f8](0x424f8.c) | `__interceptor___underflow` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004250c、0x00042528） |
-| [0x42544](0x42544.c) | `__overflow` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042558、0x00042578） |
-| [0x42594](0x42594.c) | `__interceptor___wuflow` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x000425a8、0x000425c4） |
-| [0x425e0](0x425e0.c) | `__wunderflow` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x000425f4、0x00042610） |
-| [0x4262c](0x4262c.c) | `__interceptor___woverflow` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042640、0x00042660） |
-| [0x4267c](0x4267c.c) | `fmemopen` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042698、0x000426ba） |
+| [0x421c8](0x421c8.c) | `dlclose` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_000ec004。 | 待确认 | unresolved 跳转目标未完全恢复（0x000421dc） .text Thumb，入口 ldr r2, \[pc, #0x40\]。核对间接跳转目标及返回寄存器 |
+| [0x42220](0x42220.c) | `mmap` | 功能未能确认；函数体调用了 FUN\_000e9704、FUN\_000e361c。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042270） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
+| [0x422b0](0x422b0.c) | `mprotect` | 功能未能确认；函数体调用了 FUN\_000e9704、FUN\_000e3664。 | 待确认 | unresolved 跳转目标未完全恢复（0x000422ea） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x42328](0x42328.c) | `mmap64` | 功能未能确认；函数体调用了 FUN\_000e9704、FUN\_000e361c。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042386） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x423c8](0x423c8.c) | `__tls_get_addr` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_000dbd74。 | 待确认 | unresolved 跳转目标未完全恢复（0x000423dc） .text Thumb，入口 ldr r2, \[pc, #0x58\]。核对间接跳转目标及返回寄存器 |
+| [0x42438](0x42438.c) | `__interceptor__exit` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_000efa80。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004248a、0x0004246e） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x424ac](0x424ac.c) | `__interceptor___uflow` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x000424c0、0x000424dc） .text Thumb，入口 ldr r2, \[pc, #0x34\]。核对间接跳转目标及返回寄存器 |
+| [0x424f8](0x424f8.c) | `__interceptor___underflow` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004250c、0x00042528） .text Thumb，入口 ldr r2, \[pc, #0x34\]。核对间接跳转目标及返回寄存器 |
+| [0x42544](0x42544.c) | `__overflow` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042558、0x00042578） .text Thumb，入口 ldr r2, \[pc, #0x38\]。核对间接跳转目标及返回寄存器 |
+| [0x42594](0x42594.c) | `__interceptor___wuflow` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x000425a8、0x000425c4） .text Thumb，入口 ldr r2, \[pc, #0x34\]。核对间接跳转目标及返回寄存器 |
+| [0x425e0](0x425e0.c) | `__wunderflow` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x000425f4、0x00042610） .text Thumb，入口 ldr r2, \[pc, #0x34\]。核对间接跳转目标及返回寄存器 |
+| [0x4262c](0x4262c.c) | `__interceptor___woverflow` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042640、0x00042660） .text Thumb，入口 ldr r2, \[pc, #0x38\]。核对间接跳转目标及返回寄存器 |
+| [0x4267c](0x4267c.c) | `fmemopen` | 功能未能确认；函数体调用了 FUN\_000d9ddc。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042698、0x000426ba） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x426d8](0x426d8.c) | `FUN_000426d8` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
 | [0x4272c](0x4272c.c) | `mlock` | 功能未能确认；函数体调用了 FUN\_000426d8。 | 待确认 | — |
 | [0x42738](0x42738.c) | `munlock` | 功能未能确认；函数体调用了 FUN\_000426d8。 | 待确认 | — |
@@ -410,10 +410,10 @@
 | [0x42750](0x42750.c) | `munlockall` | 功能未能确认；函数体调用了 FUN\_000426d8。 | 待确认 | — |
 | [0x4275c](0x4275c.c) | `FUN_0004275c` | 功能未能确认；可见使用内存屏障的操作。 | 待确认 | — |
 | [0x42790](0x42790.c) | `pthread_create` | 创建线程。 | 已注释 | — |
-| [0x42aec](0x42aec.c) | `sigemptyset` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042b00） |
-| [0x42d1c](0x42d1c.c) | `sigfillset` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042d30） |
-| [0x42f4c](0x42f4c.c) | `sigpending` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042f60） |
-| [0x4336c](0x4336c.c) | `sigprocmask` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00043386） |
+| [0x42aec](0x42aec.c) | `sigemptyset` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042b00） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x42d1c](0x42d1c.c) | `sigfillset` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042d30） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x42f4c](0x42f4c.c) | `sigpending` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042f60） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4336c](0x4336c.c) | `sigprocmask` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00043386） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对非连续块和共享尾段 |
 | [0x4339c](0x4339c.c) | `FUN_0004339c` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x435b0](0x435b0.c) | `FUN_000435b0` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x439d8](0x439d8.c) | `poll` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_000435b0。 | 待确认 | — |
@@ -422,14 +422,14 @@
 | [0x43e0c](0x43e0c.c) | `preadv` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_00043a80。 | 待确认 | — |
 | [0x43e98](0x43e98.c) | `preadv64` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_00043a80。 | 待确认 | — |
 | [0x43f24](0x43f24.c) | `process_vm_readv` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_00043a80。 | 待确认 | — |
-| [0x44228](0x44228.c) | `lgammaf` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004423c） |
-| [0x44490](0x44490.c) | `rand_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000444a4） |
-| [0x44720](0x44720.c) | `lgammal` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00044734） |
-| [0x449b0](0x449b0.c) | `lgamma` | 功能未能确认；可见对 SUB84、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000449c4） |
-| [0x44c3c](0x44c3c.c) | `frexpf` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00044c50） |
-| [0x44ebc](0x44ebc.c) | `xdrstdio_create` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00044edc） |
-| [0x45154](0x45154.c) | `frexpl` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00045168） |
-| [0x453d0](0x453d0.c) | `frexp` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、SUB84 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000453e4） |
+| [0x44228](0x44228.c) | `lgammaf` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004423c） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
+| [0x44490](0x44490.c) | `rand_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000444a4） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x44720](0x44720.c) | `lgammal` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00044734） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x449b0](0x449b0.c) | `lgamma` | 功能未能确认；可见对 SUB84、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000449c4） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x44c3c](0x44c3c.c) | `frexpf` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00044c50） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x44ebc](0x44ebc.c) | `xdrstdio_create` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00044edc） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x45154](0x45154.c) | `frexpl` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00045168） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x453d0](0x453d0.c) | `frexp` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、SUB84 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000453e4） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
 | [0x453f4](0x453f4.c) | `FUN_000453f4` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x45610](0x45610.c) | `getpwuid` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_000453f4。 | 待确认 | — |
 | [0x45680](0x45680.c) | `getpwent` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_000453f4。 | 待确认 | — |
@@ -438,159 +438,159 @@
 | [0x4598c](0x4598c.c) | `getgrgid` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_00045760。 | 待确认 | — |
 | [0x459fc](0x459fc.c) | `getgrent` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_00045760。 | 待确认 | — |
 | [0x45a6c](0x45a6c.c) | `fgetgrent` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_00045760。 | 待确认 | — |
-| [0x45d2c](0x45d2c.c) | `ftime` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00045d40） |
-| [0x45f84](0x45f84.c) | `ether_ntoa` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00045f98） |
-| [0x46204](0x46204.c) | `modff` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046218） |
-| [0x46484](0x46484.c) | `lgammaf_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046498） |
-| [0x466fc](0x466fc.c) | `drand48_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046710） |
-| [0x46970](0x46970.c) | `lrand48_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046984） |
-| [0x46bfc](0x46bfc.c) | `remquof` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046c10） |
-| [0x46ed8](0x46ed8.c) | `lgammal_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046eec） |
-| [0x471b4](0x471b4.c) | `lgamma_r` | 功能未能确认；可见对 SUB84、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000471c8） |
-| [0x47494](0x47494.c) | `modf` | 功能未能确认；可见对 SUB84、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000474a8） |
-| [0x47774](0x47774.c) | `modfl` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00047788） |
-| [0x47a5c](0x47a5c.c) | `remquol` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00047a70） |
-| [0x47d44](0x47d44.c) | `remquo` | 功能未能确认；可见对 SUB84、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00047d58） |
+| [0x45d2c](0x45d2c.c) | `ftime` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00045d40） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x45f84](0x45f84.c) | `ether_ntoa` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00045f98） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x46204](0x46204.c) | `modff` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046218） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x46484](0x46484.c) | `lgammaf_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046498） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x466fc](0x466fc.c) | `drand48_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046710） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x46970](0x46970.c) | `lrand48_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046984） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x46bfc](0x46bfc.c) | `remquof` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046c10） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x46ed8](0x46ed8.c) | `lgammal_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046eec） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x471b4](0x471b4.c) | `lgamma_r` | 功能未能确认；可见对 SUB84、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000471c8） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x47494](0x47494.c) | `modf` | 功能未能确认；可见对 SUB84、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000474a8） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x47774](0x47774.c) | `modfl` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00047788） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x47a5c](0x47a5c.c) | `remquol` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00047a70） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x47d44](0x47d44.c) | `remquo` | 功能未能确认；可见对 SUB84、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00047d58） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
 | [0x47d68](0x47d68.c) | `FUN_00047d68` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
-| [0x48220](0x48220.c) | `sem_getvalue` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00048234） |
-| [0x4848c](0x4848c.c) | `eventfd_read` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000484a0） |
-| [0x48708](0x48708.c) | `wait` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004871c） |
-| [0x4898c](0x4898c.c) | `pthread_setcancelstate` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000489a0） |
-| [0x48c10](0x48c10.c) | `pthread_setcanceltype` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00048c24） |
-| [0x48e94](0x48e94.c) | `random_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00048ea8） |
-| [0x49118](0x49118.c) | `pthread_attr_getdetachstate` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004912c） |
-| [0x4939c](0x4939c.c) | `pthread_attr_getguardsize` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000493b0） |
-| [0x49620](0x49620.c) | `pthread_attr_getscope` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00049634） |
-| [0x498a4](0x498a4.c) | `pthread_attr_getstacksize` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000498b8） |
-| [0x49b28](0x49b28.c) | `pthread_attr_getschedpolicy` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00049b3c） |
-| [0x49dac](0x49dac.c) | `pthread_attr_getinheritsched` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00049dc0） |
-| [0x4a030](0x4a030.c) | `pthread_mutexattr_getpshared` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004a044） |
-| [0x4a2b4](0x4a2b4.c) | `pthread_mutexattr_gettype` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004a2c8） |
-| [0x4a538](0x4a538.c) | `pthread_mutexattr_getprotocol` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004a54c） |
-| [0x4a7bc](0x4a7bc.c) | `pthread_mutexattr_getprioceiling` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004a7d0） |
-| [0x4aa40](0x4aa40.c) | `pthread_mutexattr_getrobust` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004aa54） |
-| [0x4acc4](0x4acc4.c) | `pthread_mutexattr_getrobust_np` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004acd8） |
-| [0x4af48](0x4af48.c) | `pthread_rwlockattr_getpshared` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004af5c） |
-| [0x4b1cc](0x4b1cc.c) | `pthread_rwlockattr_getkind_np` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004b1e0） |
-| [0x4b450](0x4b450.c) | `pthread_condattr_getpshared` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004b464） |
-| [0x4b6d4](0x4b6d4.c) | `pthread_condattr_getclock` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004b6e8） |
-| [0x4b958](0x4b958.c) | `pthread_barrierattr_getpshared` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004b96c） |
-| [0x4bbe0](0x4bbe0.c) | `time` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004bbf4） |
-| [0x4be64](0x4be64.c) | `waitpid` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004be7e） |
-| [0x4c32c](0x4c32c.c) | `sincosf` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004c342） |
-| [0x4c7ec](0x4c7ec.c) | `sincosl` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004c802） |
-| [0x4ccac](0x4ccac.c) | `sincos` | 功能未能确认；可见对 SUB84、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004ccc2） |
+| [0x48220](0x48220.c) | `sem_getvalue` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00048234） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4848c](0x4848c.c) | `eventfd_read` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000484a0） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x48708](0x48708.c) | `wait` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004871c） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4898c](0x4898c.c) | `pthread_setcancelstate` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000489a0） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x48c10](0x48c10.c) | `pthread_setcanceltype` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00048c24） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x48e94](0x48e94.c) | `random_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00048ea8） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x49118](0x49118.c) | `pthread_attr_getdetachstate` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004912c） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4939c](0x4939c.c) | `pthread_attr_getguardsize` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000493b0） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x49620](0x49620.c) | `pthread_attr_getscope` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00049634） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x498a4](0x498a4.c) | `pthread_attr_getstacksize` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000498b8） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x49b28](0x49b28.c) | `pthread_attr_getschedpolicy` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00049b3c） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x49dac](0x49dac.c) | `pthread_attr_getinheritsched` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00049dc0） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4a030](0x4a030.c) | `pthread_mutexattr_getpshared` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004a044） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4a2b4](0x4a2b4.c) | `pthread_mutexattr_gettype` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004a2c8） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4a538](0x4a538.c) | `pthread_mutexattr_getprotocol` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004a54c） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4a7bc](0x4a7bc.c) | `pthread_mutexattr_getprioceiling` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004a7d0） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4aa40](0x4aa40.c) | `pthread_mutexattr_getrobust` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004aa54） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4acc4](0x4acc4.c) | `pthread_mutexattr_getrobust_np` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004acd8） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4af48](0x4af48.c) | `pthread_rwlockattr_getpshared` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004af5c） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4b1cc](0x4b1cc.c) | `pthread_rwlockattr_getkind_np` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004b1e0） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4b450](0x4b450.c) | `pthread_condattr_getpshared` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004b464） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4b6d4](0x4b6d4.c) | `pthread_condattr_getclock` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004b6e8） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4b958](0x4b958.c) | `pthread_barrierattr_getpshared` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004b96c） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4bbe0](0x4bbe0.c) | `time` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004bbf4） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4be64](0x4be64.c) | `waitpid` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004be7e） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x4c32c](0x4c32c.c) | `sincosf` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004c342） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4c7ec](0x4c7ec.c) | `sincosl` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004c802） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4ccac](0x4ccac.c) | `sincos` | 功能未能确认；可见对 SUB84、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004ccc2） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
 | [0x4ccd0](0x4ccd0.c) | `localtime` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x4cf38](0x4cf38.c) | `gmtime` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x4d1a0](0x4d1a0.c) | `localtime_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x4d40c](0x4d40c.c) | `gmtime_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
-| [0x4dac4](0x4dac4.c) | `sigwait` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004dad8） |
-| [0x4dd20](0x4dd20.c) | `tsearch` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004dd3a） |
-| [0x4e19c](0x4e19c.c) | `pthread_attr_getstack` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004e1b6） |
-| [0x4e618](0x4e618.c) | `pthread_getschedparam` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004e632） |
-| [0x4e924](0x4e924.c) | `sem_timedwait` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004e938） |
-| [0x4ec24](0x4ec24.c) | `wcslen` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004ec38） |
-| [0x4ef24](0x4ef24.c) | `clock_settime` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004ef38） |
-| [0x4f224](0x4f224.c) | `memrchr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004f23e） |
-| [0x4f514](0x4f514.c) | `memchr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004f536） |
-| [0x4f83c](0x4f83c.c) | `wcsnlen` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004f850） |
-| [0x4fb3c](0x4fb3c.c) | `puts` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004fb50） |
-| [0x4fe3c](0x4fe3c.c) | `opendir` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004fe50） |
-| [0x50144](0x50144.c) | `fputs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00050158） |
-| [0x5044c](0x5044c.c) | `fdopen` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00050460） |
-| [0x50750](0x50750.c) | `pthread_setname_np` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00050764） |
-| [0x50aac](0x50aac.c) | `atoi` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00050ada） |
-| [0x50e60](0x50e60.c) | `atol` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00050e8e） |
-| [0x51228](0x51228.c) | `atoll` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00051256） |
-| [0x5157c](0x5157c.c) | `readdir64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00051590） |
-| [0x51878](0x51878.c) | `readdir` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005188c） |
-| [0x51b78](0x51b78.c) | `get_current_dir_name` | 读取 current\_dir\_name。 | 已注释 | unresolved 跳转目标未完全恢复（0x00051b8c） |
-| [0x51e7c](0x51e7c.c) | `getpass` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00051e90） |
-| [0x52180](0x52180.c) | `ether_aton` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00052194） |
-| [0x52484](0x52484.c) | `if_nametoindex` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00052498） |
-| [0x5279c](0x5279c.c) | `initgroups` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000527b0） |
-| [0x52aa0](0x52aa0.c) | `getcwd` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00052ab4） |
-| [0x52db0](0x52db0.c) | `fgets` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00052dca） |
-| [0x530b4](0x530b4.c) | `textdomain` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000530c8） |
-| [0x533ec](0x533ec.c) | `dlopen` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00053400） |
+| [0x4dac4](0x4dac4.c) | `sigwait` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004dad8） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
+| [0x4dd20](0x4dd20.c) | `tsearch` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004dd3a） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x4e19c](0x4e19c.c) | `pthread_attr_getstack` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004e1b6） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x4e618](0x4e618.c) | `pthread_getschedparam` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004e632） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对非连续块和共享尾段 |
+| [0x4e924](0x4e924.c) | `sem_timedwait` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004e938） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4ec24](0x4ec24.c) | `wcslen` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004ec38） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4ef24](0x4ef24.c) | `clock_settime` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004ef38） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4f224](0x4f224.c) | `memrchr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004f23e） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x4f514](0x4f514.c) | `memchr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004f536） .text Thumb，入口 ldr r3, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0x4f83c](0x4f83c.c) | `wcsnlen` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004f850） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4fb3c](0x4fb3c.c) | `puts` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004fb50） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x4fe3c](0x4fe3c.c) | `opendir` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004fe50） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x50144](0x50144.c) | `fputs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00050158） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x5044c](0x5044c.c) | `fdopen` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00050460） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x50750](0x50750.c) | `pthread_setname_np` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00050764） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x50aac](0x50aac.c) | `atoi` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00050ada） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x50e60](0x50e60.c) | `atol` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00050e8e） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x51228](0x51228.c) | `atoll` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00051256） .text Thumb，入口 push {r4, lr}。核对非连续块和共享尾段 |
+| [0x5157c](0x5157c.c) | `readdir64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00051590） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x51878](0x51878.c) | `readdir` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005188c） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x51b78](0x51b78.c) | `get_current_dir_name` | 读取 current\_dir\_name。 | 已注释 | unresolved 跳转目标未完全恢复（0x00051b8c） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x51e7c](0x51e7c.c) | `getpass` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00051e90） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x52180](0x52180.c) | `ether_aton` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00052194） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x52484](0x52484.c) | `if_nametoindex` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00052498） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x5279c](0x5279c.c) | `initgroups` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000527b0） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x52aa0](0x52aa0.c) | `getcwd` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00052ab4） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x52db0](0x52db0.c) | `fgets` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00052dca） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x530b4](0x530b4.c) | `textdomain` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000530c8） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x533ec](0x533ec.c) | `dlopen` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00053400） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
 | [0x53410](0x53410.c) | `FUN_00053410` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x539b8](0x539b8.c) | `writev` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_00053410。 | 待确认 | — |
 | [0x53a38](0x53a38.c) | `pwritev` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_00053410。 | 待确认 | — |
 | [0x53ac4](0x53ac4.c) | `pwritev64` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_00053410。 | 待确认 | — |
 | [0x53b50](0x53b50.c) | `process_vm_writev` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_00053410。 | 待确认 | — |
-| [0x54188](0x54188.c) | `fopen64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005419c） |
+| [0x54188](0x54188.c) | `fopen64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005419c） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
 | [0x541ac](0x541ac.c) | `FUN_000541ac` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | — |
 | [0x5472c](0x5472c.c) | `strtoimax` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_000541ac。 | 待确认 | — |
 | [0x547b4](0x547b4.c) | `strtoumax` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_000541ac。 | 待确认 | — |
 | [0x5483c](0x5483c.c) | `strtol` | 功能未能确认；函数体调用了 FUN\_000ed6e4、FUN\_000d9ddc。 | 待确认 | — |
 | [0x548f4](0x548f4.c) | `strtoll` | 功能未能确认；函数体调用了 FUN\_000ed6e4、FUN\_000d9ddc。 | 待确认 | — |
 | [0x549b4](0x549b4.c) | `FUN_000549b4` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
-| [0x55248](0x55248.c) | `getloadavg` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005525c） |
-| [0x55528](0x55528.c) | `read` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00055542） |
-| [0x55814](0x55814.c) | `write` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005582e） |
-| [0x55b04](0x55b04.c) | `pwrite` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00055b1e） |
-| [0x55df4](0x55df4.c) | `pread` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00055e0e） |
-| [0x56104](0x56104.c) | `recv` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005611e） |
-| [0x563f8](0x563f8.c) | `pread64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00056412） |
-| [0x566f4](0x566f4.c) | `pwrite64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005670e） |
-| [0x56a10](0x56a10.c) | `recvfrom` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00056a2a） |
-| [0x57a74](0x57a74.c) | `getifaddrs` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00057a88） |
-| [0x57f34](0x57f34.c) | `xdr_uint64_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00057f48） |
-| [0x583d4](0x583d4.c) | `xdr_quad_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000583e8） |
-| [0x58830](0x58830.c) | `xdr_int16_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00058844） |
-| [0x58cd0](0x58cd0.c) | `xdr_u_longlong_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00058ce4） |
-| [0x5912c](0x5912c.c) | `xdr_uint16_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00059140） |
-| [0x595c8](0x595c8.c) | `xdr_int32_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000595dc） |
-| [0x599f0](0x599f0.c) | `xdr_uint8_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00059a04） |
-| [0x59e8c](0x59e8c.c) | `xdr_enum` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00059ea0） |
-| [0x5a32c](0x5a32c.c) | `xdr_double` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005a340） |
-| [0x5a788](0x5a788.c) | `xdr_short` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005a79c） |
-| [0x5ac24](0x5ac24.c) | `xdr_u_int` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005ac38） |
-| [0x5b0c0](0x5b0c0.c) | `xdr_long` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005b0d4） |
-| [0x5b51c](0x5b51c.c) | `xdr_u_short` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005b530） |
-| [0x5b9b8](0x5b9b8.c) | `xdr_int` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005b9cc） |
-| [0x5be54](0x5be54.c) | `xdr_float` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005be68） |
-| [0x5c2f4](0x5c2f4.c) | `xdr_u_quad_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005c308） |
-| [0x5c71c](0x5c71c.c) | `xdr_bool` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005c730） |
-| [0x5cbb8](0x5cbb8.c) | `xdr_uint32_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005cbcc） |
-| [0x5d058](0x5d058.c) | `xdr_int64_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005d06c） |
-| [0x5d480](0x5d480.c) | `xdr_char` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005d494） |
-| [0x5d8a8](0x5d8a8.c) | `xdr_u_char` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005d8bc） |
-| [0x5dd48](0x5dd48.c) | `xdr_u_hyper` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005dd5c） |
-| [0x5e1e8](0x5e1e8.c) | `xdr_longlong_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005e1fc） |
-| [0x5e684](0x5e684.c) | `xdr_u_long` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005e698） |
-| [0x5eb24](0x5eb24.c) | `xdr_hyper` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005eb38） |
-| [0x5ef4c](0x5ef4c.c) | `xdr_int8_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005ef60） |
-| [0x5f234](0x5f234.c) | `strlen` | 计算字符串长度。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005f250） |
-| [0x5f524](0x5f524.c) | `__aeabi_memclr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005f548） |
-| [0x5f834](0x5f834.c) | `__interceptor___aeabi_memset` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005f858） |
-| [0x5fb44](0x5fb44.c) | `memset` | 按字节填充内存。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005fb64） |
-| [0x5fe4c](0x5fe4c.c) | `__interceptor___aeabi_memset8` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005fe70） |
-| [0x60138](0x60138.c) | `__interceptor___aeabi_memclr8` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006015c） |
-| [0x60448](0x60448.c) | `__interceptor___aeabi_memset4` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006046c） |
-| [0x60734](0x60734.c) | `__interceptor___aeabi_memclr4` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00060758） |
-| [0x60a5c](0x60a5c.c) | `fstatvfs64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00060a70） |
-| [0x60d60](0x60d60.c) | `clock_gettime` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00060d74） |
-| [0x61064](0x61064.c) | `fstatvfs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00061078） |
-| [0x61368](0x61368.c) | `fstatfs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006137c） |
-| [0x6166c](0x6166c.c) | `sched_getparam` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00061680） |
-| [0x61970](0x61970.c) | `fstatfs64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00061984） |
-| [0x61c84](0x61c84.c) | `sysinfo` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00061c98） |
-| [0x61f74](0x61f74.c) | `strnlen` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00061f88） |
-| [0x6227c](0x6227c.c) | `fwrite` | 向文件流写入数据。 | 已注释 | unresolved 跳转目标未完全恢复（0x00062296） |
-| [0x62590](0x62590.c) | `times` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000625a4） |
-| [0x6289c](0x6289c.c) | `fread` | 从文件流读取数据。 | 已注释 | unresolved 跳转目标未完全恢复（0x000628b6） |
-| [0x62bb4](0x62bb4.c) | `timerfd_gettime` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00062bc8） |
-| [0x62ea4](0x62ea4.c) | `strrchr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00062ec0） |
-| [0x631cc](0x631cc.c) | `getitimer` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000631e0） |
-| [0x634cc](0x634cc.c) | `sched_getaffinity` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000634e6） |
-| [0x637f0](0x637f0.c) | `tcgetattr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00063804） |
-| [0x63af4](0x63af4.c) | `backtrace` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00063b08） |
-| [0x63e0c](0x63e0c.c) | `clock_getres` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00063e20） |
-| [0x64124](0x64124.c) | `pthread_attr_getschedparam` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00064138） |
-| [0x64434](0x64434.c) | `confstr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006444e） |
-| [0x64750](0x64750.c) | `wcstombs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006476a） |
-| [0x64a74](0x64a74.c) | `waitid` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00064a8e） |
+| [0x55248](0x55248.c) | `getloadavg` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005525c） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x55528](0x55528.c) | `read` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00055542） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x55814](0x55814.c) | `write` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005582e） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x55b04](0x55b04.c) | `pwrite` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00055b1e） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x55df4](0x55df4.c) | `pread` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00055e0e） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x56104](0x56104.c) | `recv` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005611e） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x563f8](0x563f8.c) | `pread64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00056412） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x566f4](0x566f4.c) | `pwrite64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005670e） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x56a10](0x56a10.c) | `recvfrom` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00056a2a） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x57a74](0x57a74.c) | `getifaddrs` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00057a88） .text Thumb，入口 ldr r2, \[pc, #0x30\]。核对非连续块和共享尾段 |
+| [0x57f34](0x57f34.c) | `xdr_uint64_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00057f48） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x583d4](0x583d4.c) | `xdr_quad_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000583e8） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
+| [0x58830](0x58830.c) | `xdr_int16_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00058844） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x58cd0](0x58cd0.c) | `xdr_u_longlong_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00058ce4） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
+| [0x5912c](0x5912c.c) | `xdr_uint16_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00059140） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x595c8](0x595c8.c) | `xdr_int32_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000595dc） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
+| [0x599f0](0x599f0.c) | `xdr_uint8_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00059a04） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x59e8c](0x59e8c.c) | `xdr_enum` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00059ea0） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x5a32c](0x5a32c.c) | `xdr_double` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005a340） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
+| [0x5a788](0x5a788.c) | `xdr_short` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005a79c） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x5ac24](0x5ac24.c) | `xdr_u_int` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005ac38） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x5b0c0](0x5b0c0.c) | `xdr_long` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005b0d4） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
+| [0x5b51c](0x5b51c.c) | `xdr_u_short` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005b530） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x5b9b8](0x5b9b8.c) | `xdr_int` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005b9cc） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x5be54](0x5be54.c) | `xdr_float` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005be68） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x5c2f4](0x5c2f4.c) | `xdr_u_quad_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005c308） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
+| [0x5c71c](0x5c71c.c) | `xdr_bool` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005c730） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x5cbb8](0x5cbb8.c) | `xdr_uint32_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005cbcc） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x5d058](0x5d058.c) | `xdr_int64_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005d06c） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
+| [0x5d480](0x5d480.c) | `xdr_char` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005d494） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x5d8a8](0x5d8a8.c) | `xdr_u_char` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005d8bc） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x5dd48](0x5dd48.c) | `xdr_u_hyper` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005dd5c） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x5e1e8](0x5e1e8.c) | `xdr_longlong_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005e1fc） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x5e684](0x5e684.c) | `xdr_u_long` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005e698） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x5eb24](0x5eb24.c) | `xdr_hyper` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005eb38） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
+| [0x5ef4c](0x5ef4c.c) | `xdr_int8_t` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005ef60） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
+| [0x5f234](0x5f234.c) | `strlen` | 计算字符串长度。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005f250） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x5f524](0x5f524.c) | `__aeabi_memclr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005f548） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x5f834](0x5f834.c) | `__interceptor___aeabi_memset` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005f858） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
+| [0x5fb44](0x5fb44.c) | `memset` | 按字节填充内存。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005fb64） .text Thumb，入口 ldr r3, \[pc, #0x2c\]。核对间接跳转目标及返回寄存器 |
+| [0x5fe4c](0x5fe4c.c) | `__interceptor___aeabi_memset8` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005fe70） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
+| [0x60138](0x60138.c) | `__interceptor___aeabi_memclr8` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006015c） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x60448](0x60448.c) | `__interceptor___aeabi_memset4` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006046c） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
+| [0x60734](0x60734.c) | `__interceptor___aeabi_memclr4` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00060758） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x60a5c](0x60a5c.c) | `fstatvfs64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00060a70） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x60d60](0x60d60.c) | `clock_gettime` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00060d74） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x61064](0x61064.c) | `fstatvfs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00061078） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x61368](0x61368.c) | `fstatfs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006137c） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x6166c](0x6166c.c) | `sched_getparam` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00061680） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x61970](0x61970.c) | `fstatfs64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00061984） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x61c84](0x61c84.c) | `sysinfo` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00061c98） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x61f74](0x61f74.c) | `strnlen` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00061f88） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x6227c](0x6227c.c) | `fwrite` | 向文件流写入数据。 | 已注释 | unresolved 跳转目标未完全恢复（0x00062296） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x62590](0x62590.c) | `times` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000625a4） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x6289c](0x6289c.c) | `fread` | 从文件流读取数据。 | 已注释 | unresolved 跳转目标未完全恢复（0x000628b6） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x62bb4](0x62bb4.c) | `timerfd_gettime` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00062bc8） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x62ea4](0x62ea4.c) | `strrchr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00062ec0） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x631cc](0x631cc.c) | `getitimer` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000631e0） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x634cc](0x634cc.c) | `sched_getaffinity` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000634e6） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x637f0](0x637f0.c) | `tcgetattr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00063804） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x63af4](0x63af4.c) | `backtrace` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00063b08） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x63e0c](0x63e0c.c) | `clock_getres` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00063e20） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x64124](0x64124.c) | `pthread_attr_getschedparam` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00064138） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x64434](0x64434.c) | `confstr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006444e） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x64750](0x64750.c) | `wcstombs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006476a） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x64a74](0x64a74.c) | `waitid` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00064a8e） .text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段 |
 | [0x64aa0](0x64aa0.c) | `FUN_00064aa0` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x65384](0x65384.c) | `vscanf` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_00064aa0。 | 待确认 | — |
 | [0x65400](0x65400.c) | `scanf` | 功能未能确认；可见对 vscanf 的调用。 | 待确认 | — |
@@ -604,95 +604,95 @@
 | [0x657a0](0x657a0.c) | `__isoc99_sscanf` | 功能未能确认；可见对 \_\_isoc99\_vsscanf 的调用。 | 待确认 | — |
 | [0x65804](0x65804.c) | `__isoc99_vfscanf` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_00064aa0。 | 待确认 | — |
 | [0x6588c](0x6588c.c) | `__interceptor___isoc99_fscanf` | 功能未能确认；可见对 \_\_isoc99\_vfscanf 的调用。 | 待确认 | — |
-| [0x65bec](0x65bec.c) | `mbstowcs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00065c06） |
-| [0x65efc](0x65efc.c) | `ttyname_r` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00065f16） |
+| [0x65bec](0x65bec.c) | `mbstowcs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00065c06） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x65efc](0x65efc.c) | `ttyname_r` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00065f16） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对非连续块和共享尾段 |
 | [0x65f2c](0x65f2c.c) | `mktime` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
-| [0x67160](0x67160.c) | `tmpnam_r` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00067174） |
-| [0x6746c](0x6746c.c) | `if_indextoname` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00067480） |
-| [0x67770](0x67770.c) | `__xpg_strerror_r` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006778a） |
-| [0x67aac](0x67aac.c) | `mincore` | 功能未能确认；可见对 \_\_aeabi\_uidiv、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00067ac6） |
-| [0x67db8](0x67db8.c) | `strchrnul` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00067dcc） |
-| [0x680bc](0x680bc.c) | `tmpnam` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000680d0） |
-| [0x683b4](0x683b4.c) | `strchr` | 查找字符串中的字符。 | 已注释 | unresolved 跳转目标未完全恢复（0x000683d0） |
-| [0x68b50](0x68b50.c) | `open_by_handle_at` | 打开 by\_handle\_at。 | 已注释 | unresolved 跳转目标未完全恢复（0x00068b6a） |
-| [0x68e94](0x68e94.c) | `strndup` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00068ea8） |
-| [0x691cc](0x691cc.c) | `__interceptor___strndup` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000691e0） |
+| [0x67160](0x67160.c) | `tmpnam_r` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00067174） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x6746c](0x6746c.c) | `if_indextoname` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00067480） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x67770](0x67770.c) | `__xpg_strerror_r` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006778a） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x67aac](0x67aac.c) | `mincore` | 功能未能确认；可见对 \_\_aeabi\_uidiv、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00067ac6） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对非连续块和共享尾段 |
+| [0x67db8](0x67db8.c) | `strchrnul` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00067dcc） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x680bc](0x680bc.c) | `tmpnam` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000680d0） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x683b4](0x683b4.c) | `strchr` | 查找字符串中的字符。 | 已注释 | unresolved 跳转目标未完全恢复（0x000683d0） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x68b50](0x68b50.c) | `open_by_handle_at` | 打开 by\_handle\_at。 | 已注释 | unresolved 跳转目标未完全恢复（0x00068b6a） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对非连续块和共享尾段 |
+| [0x68e94](0x68e94.c) | `strndup` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00068ea8） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x691cc](0x691cc.c) | `__interceptor___strndup` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000691e0） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
 | [0x691f0](0x691f0.c) | `getgrnam` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
-| [0x69d7c](0x69d7c.c) | `wcscat` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00069d90） |
-| [0x6a650](0x6a650.c) | `wcsncat` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006a66a） |
-| [0x6ac0c](0x6ac0c.c) | `capset` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006ac20） |
-| [0x6b190](0x6b190.c) | `asctime` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006b1a4） |
-| [0x6b6cc](0x6b6cc.c) | `ctime` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006b6e0） |
-| [0x6bc54](0x6bc54.c) | `asctime_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006bc68） |
-| [0x6c194](0x6c194.c) | `ctime_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006c1a8） |
-| [0x6c6c0](0x6c6c0.c) | `ether_ntoa_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006c6d4） |
-| [0x6cc08](0x6cc08.c) | `ether_aton_r` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006cc1c） |
-| [0x6d164](0x6d164.c) | `ether_hostton` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006d178） |
-| [0x6d728](0x6d728.c) | `fopen` | 打开文件流。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006d73c） |
-| [0x6dce0](0x6dce0.c) | `canonicalize_file_name` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006dcf4） |
-| [0x6e2c0](0x6e2c0.c) | `freopen64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006e2da） |
-| [0x6e8ac](0x6e8ac.c) | `freopen` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006e8c6） |
-| [0x6ee74](0x6ee74.c) | `tempnam` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006ee88） |
-| [0x6f428](0x6f428.c) | `setlocale` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006f43c） |
-| [0x6fa48](0x6fa48.c) | `realpath` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fa5c） |
-| [0x70000](0x70000.c) | `readlink` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007001a） |
-| [0x705d8](0x705d8.c) | `readlinkat` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000705f2） |
+| [0x69d7c](0x69d7c.c) | `wcscat` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00069d90） .text Thumb，入口 ldr r3, \[pc, #0x18\]。核对间接跳转目标及返回寄存器 |
+| [0x6a650](0x6a650.c) | `wcsncat` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006a66a） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对非连续块和共享尾段 |
+| [0x6ac0c](0x6ac0c.c) | `capset` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006ac20） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x6b190](0x6b190.c) | `asctime` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006b1a4） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
+| [0x6b6cc](0x6b6cc.c) | `ctime` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006b6e0） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x6bc54](0x6bc54.c) | `asctime_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006bc68） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
+| [0x6c194](0x6c194.c) | `ctime_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006c1a8） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x6c6c0](0x6c6c0.c) | `ether_ntoa_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006c6d4） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x6cc08](0x6cc08.c) | `ether_aton_r` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006cc1c） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x6d164](0x6d164.c) | `ether_hostton` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006d178） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x6d728](0x6d728.c) | `fopen` | 打开文件流。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006d73c） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x6dce0](0x6dce0.c) | `canonicalize_file_name` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006dcf4） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x6e2c0](0x6e2c0.c) | `freopen64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006e2da） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x6e8ac](0x6e8ac.c) | `freopen` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006e8c6） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x6ee74](0x6ee74.c) | `tempnam` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006ee88） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x6f428](0x6f428.c) | `setlocale` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006f43c） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x6fa48](0x6fa48.c) | `realpath` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006fa5c） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
+| [0x70000](0x70000.c) | `readlink` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007001a） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x705d8](0x705d8.c) | `readlinkat` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000705f2） .text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段 |
 | [0x70604](0x70604.c) | `FUN_00070604` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
-| [0x70dc8](0x70dc8.c) | `pthread_attr_getaffinity_np` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00070de2） |
-| [0x710d4](0x710d4.c) | `flistxattr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000710ee） |
-| [0x713e0](0x713e0.c) | `pthread_getname_np` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000713fa） |
+| [0x70dc8](0x70dc8.c) | `pthread_attr_getaffinity_np` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00070de2） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x710d4](0x710d4.c) | `flistxattr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000710ee） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x713e0](0x713e0.c) | `pthread_getname_np` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000713fa） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对非连续块和共享尾段 |
 | [0x71410](0x71410.c) | `getpwnam` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
-| [0x71c68](0x71c68.c) | `xdrmem_create` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00071c86） |
+| [0x71c68](0x71c68.c) | `xdrmem_create` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00071c86） .text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段 |
 | [0x71c94](0x71c94.c) | `FUN_00071c94` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | — |
 | [0x72470](0x72470.c) | `glob` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x728c8](0x728c8.c) | `glob64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
-| [0x73240](0x73240.c) | `getsockname` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007325a） |
-| [0x73730](0x73730.c) | `sigwaitinfo` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00073744） |
-| [0x73cfc](0x73cfc.c) | `capget` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00073d10） |
-| [0x742d0](0x742d0.c) | `wcrtomb` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000742ea） |
-| [0x748c4](0x748c4.c) | `timerfd_settime` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000748de） |
-| [0x7514c](0x7514c.c) | `strptime` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00075166） |
-| [0x75730](0x75730.c) | `strxfrm` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007574a） |
-| [0x75cfc](0x75cfc.c) | `statvfs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00075d10） |
-| [0x762bc](0x762bc.c) | `statfs64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000762d0） |
-| [0x7687c](0x7687c.c) | `statvfs64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00076890） |
-| [0x76e3c](0x76e3c.c) | `statfs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00076e50） |
-| [0x77420](0x77420.c) | `__interceptor___strxfrm_l` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007743a） |
-| [0x77a0c](0x77a0c.c) | `strxfrm_l` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00077a26） |
-| [0x77f58](0x77f58.c) | `ether_ntohost` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00077f6c） |
-| [0x78544](0x78544.c) | `wcsxfrm` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007855e） |
-| [0x78b54](0x78b54.c) | `__wcsxfrm_l` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00078b6e） |
-| [0x79160](0x79160.c) | `wcsxfrm_l` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007917a） |
-| [0x79728](0x79728.c) | `inet_ntop` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00079742） |
-| [0x79d0c](0x79d0c.c) | `__xstat64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00079d26） |
-| [0x7a2f4](0x7a2f4.c) | `__lxstat` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007a30e） |
-| [0x7a8dc](0x7a8dc.c) | `__interceptor___xstat` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007a8f6） |
-| [0x7aec4](0x7aec4.c) | `__lxstat64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007aede） |
-| [0x7b498](0x7b498.c) | `strspn` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007b4ac） |
-| [0x7ba60](0x7ba60.c) | `strcspn` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007ba74） |
-| [0x7c044](0x7c044.c) | `strpbrk` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007c058） |
-| [0x7c33c](0x7c33c.c) | `strerror_r` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007c356） |
+| [0x73240](0x73240.c) | `getsockname` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007325a） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对非连续块和共享尾段 |
+| [0x73730](0x73730.c) | `sigwaitinfo` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00073744） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x73cfc](0x73cfc.c) | `capget` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00073d10） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x742d0](0x742d0.c) | `wcrtomb` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000742ea） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x748c4](0x748c4.c) | `timerfd_settime` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000748de） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x7514c](0x7514c.c) | `strptime` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00075166） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对非连续块和共享尾段 |
+| [0x75730](0x75730.c) | `strxfrm` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007574a） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x75cfc](0x75cfc.c) | `statvfs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00075d10） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x762bc](0x762bc.c) | `statfs64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000762d0） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x7687c](0x7687c.c) | `statvfs64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00076890） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x76e3c](0x76e3c.c) | `statfs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00076e50） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x77420](0x77420.c) | `__interceptor___strxfrm_l` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007743a） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x77a0c](0x77a0c.c) | `strxfrm_l` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00077a26） .text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段 |
+| [0x77f58](0x77f58.c) | `ether_ntohost` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00077f6c） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x78544](0x78544.c) | `wcsxfrm` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007855e） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x78b54](0x78b54.c) | `__wcsxfrm_l` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00078b6e） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x79160](0x79160.c) | `wcsxfrm_l` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007917a） .text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段 |
+| [0x79728](0x79728.c) | `inet_ntop` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00079742） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x79d0c](0x79d0c.c) | `__xstat64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00079d26） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x7a2f4](0x7a2f4.c) | `__lxstat` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007a30e） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x7a8dc](0x7a8dc.c) | `__interceptor___xstat` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007a8f6） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x7aec4](0x7aec4.c) | `__lxstat64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007aede） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x7b498](0x7b498.c) | `strspn` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007b4ac） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x7ba60](0x7ba60.c) | `strcspn` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007ba74） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x7c044](0x7c044.c) | `strpbrk` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007c058） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
+| [0x7c33c](0x7c33c.c) | `strerror_r` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007c356） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对非连续块和共享尾段 |
 | [0x7c36c](0x7c36c.c) | `strdup` | 复制字符串并分配存储空间。 | 已注释 | — |
 | [0x7c788](0x7c788.c) | `__interceptor___strdup` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
-| [0x7d0c8](0x7d0c8.c) | `wait3` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007d0e2） |
-| [0x7d61c](0x7d61c.c) | `wait4` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007d636） |
-| [0x7d92c](0x7d92c.c) | `send` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007d946） |
-| [0x7dc74](0x7dc74.c) | `getgroups` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007dc88） |
-| [0x7df88](0x7df88.c) | `sendto` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007dfa2） |
-| [0x7e6e8](0x7e6e8.c) | `getline` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007e702） |
-| [0x7ee50](0x7ee50.c) | `getdelim` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007ee6a） |
-| [0x7f5b4](0x7f5b4.c) | `__interceptor___getdelim` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007f5ce） |
-| [0x7fc94](0x7fc94.c) | `memcpy` | 复制指定字节数的内存。 | 已注释 | unresolved 跳转目标未完全恢复（0x0007fcb6） |
-| [0x8038c](0x8038c.c) | `__interceptor___aeabi_memcpy8` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000803ae） |
-| [0x80a84](0x80a84.c) | `__aeabi_memcpy` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00080aa6） |
-| [0x8117c](0x8117c.c) | `__interceptor___aeabi_memcpy4` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008119e） |
-| [0x8186c](0x8186c.c) | `strcpy` | 复制字符串。 | 已注释 | unresolved 跳转目标未完全恢复（0x00081880） |
+| [0x7d0c8](0x7d0c8.c) | `wait3` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007d0e2） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x7d61c](0x7d61c.c) | `wait4` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007d636） .text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段 |
+| [0x7d92c](0x7d92c.c) | `send` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007d946） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x7dc74](0x7dc74.c) | `getgroups` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007dc88） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
+| [0x7df88](0x7df88.c) | `sendto` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007dfa2） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x7e6e8](0x7e6e8.c) | `getline` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007e702） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x7ee50](0x7ee50.c) | `getdelim` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007ee6a） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x7f5b4](0x7f5b4.c) | `__interceptor___getdelim` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007f5ce） .text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段 |
+| [0x7fc94](0x7fc94.c) | `memcpy` | 复制指定字节数的内存。 | 已注释 | unresolved 跳转目标未完全恢复（0x0007fcb6） .text Thumb，入口 ldr r3, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0x8038c](0x8038c.c) | `__interceptor___aeabi_memcpy8` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000803ae） .text Thumb，入口 ldr r3, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0x80a84](0x80a84.c) | `__aeabi_memcpy` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00080aa6） .text Thumb，入口 ldr r3, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0x8117c](0x8117c.c) | `__interceptor___aeabi_memcpy4` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008119e） .text Thumb，入口 ldr r3, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0x8186c](0x8186c.c) | `strcpy` | 复制字符串。 | 已注释 | unresolved 跳转目标未完全恢复（0x00081880） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
 | [0x81890](0x81890.c) | `__interceptor___aeabi_memmove4` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x81e80](0x81e80.c) | `memmove` | 移动可重叠的内存区间。 | 已注释 | — |
 | [0x82470](0x82470.c) | `__interceptor___aeabi_memmove8` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x82a60](0x82a60.c) | `__interceptor___aeabi_memmove` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
-| [0x837e4](0x837e4.c) | `sigtimedwait` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000837fe） |
-| [0x84074](0x84074.c) | `backtrace_symbols` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00084088） |
+| [0x837e4](0x837e4.c) | `sigtimedwait` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000837fe） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x84074](0x84074.c) | `backtrace_symbols` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00084088） .text Thumb，入口 ldr r2, \[pc, #0x34\]。核对非连续块和共享尾段 |
 | [0x840bc](0x840bc.c) | `FUN_000840bc` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x84cd4](0x84cd4.c) | `vprintf` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_000840bc。 | 待确认 | — |
 | [0x84d50](0x84d50.c) | `printf` | 向标准输出写入格式化内容。 | 已注释 | — |
@@ -715,23 +715,23 @@
 | [0x85f50](0x85f50.c) | `__interceptor___vsnprintf_chk` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x86288](0x86288.c) | `__interceptor___isoc99_vsnprintf` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x865d4](0x865d4.c) | `__isoc99_snprintf` | 功能未能确认；可见对 \_\_interceptor\_\_\_isoc99\_vsnprintf 的调用。 | 待确认 | — |
-| [0x86b68](0x86b68.c) | `readdir_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00086b82） |
-| [0x870c4](0x870c4.c) | `readdir64_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000870de） |
-| [0x876b0](0x876b0.c) | `listxattr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000876ca） |
-| [0x87c9c](0x87c9c.c) | `llistxattr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00087cb6） |
-| [0x882a4](0x882a4.c) | `fgetxattr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000882be） |
+| [0x86b68](0x86b68.c) | `readdir_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00086b82） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x870c4](0x870c4.c) | `readdir64_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000870de） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x876b0](0x876b0.c) | `listxattr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000876ca） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x87c9c](0x87c9c.c) | `llistxattr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00087cb6） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x882a4](0x882a4.c) | `fgetxattr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000882be） .text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段 |
 | [0x882d0](0x882d0.c) | `ppoll` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x88834](0x88834.c) | `FUN_00088834` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | — |
 | [0x895f0](0x895f0.c) | `getmntent` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_00088834。 | 待确认 | — |
 | [0x89660](0x89660.c) | `getmntent_r` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_00088834。 | 待确认 | — |
-| [0x89f98](0x89f98.c) | `getresgid` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00089fb2） |
-| [0x8a880](0x8a880.c) | `getresuid` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008a89a） |
-| [0x8ae00](0x8ae00.c) | `accept` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008ae1a） |
-| [0x8b378](0x8b378.c) | `accept4` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008b392） |
+| [0x89f98](0x89f98.c) | `getresgid` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00089fb2） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x8a880](0x8a880.c) | `getresuid` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008a89a） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对非连续块和共享尾段 |
+| [0x8ae00](0x8ae00.c) | `accept` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008ae1a） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x8b378](0x8b378.c) | `accept4` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008b392） .text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段 |
 | [0x8b3a4](0x8b3a4.c) | `vasprintf` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | — |
 | [0x8b908](0x8b908.c) | `asprintf` | 功能未能确认；可见对 vasprintf 的调用。 | 待确认 | — |
-| [0x8c434](0x8c434.c) | `scandir` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008c456） |
-| [0x8cf58](0x8cf58.c) | `scandir64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008cf7a） |
+| [0x8c434](0x8c434.c) | `scandir` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008c456） .text Thumb，入口 ldr.w ip, \[pc, #0x48\]。核对间接跳转目标及返回寄存器 |
+| [0x8cf58](0x8cf58.c) | `scandir64` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008cf7a） .text Thumb，入口 ldr.w ip, \[pc, #0x48\]。核对非连续块和共享尾段 |
 | [0x8cfb4](0x8cfb4.c) | `FUN_0008cfb4` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | — |
 | [0x8e030](0x8e030.c) | `gethostbyname` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_0008cfb4。 | 待确认 | — |
 | [0x8e0a0](0x8e0a0.c) | `gethostent` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_0008cfb4。 | 待确认 | — |
@@ -743,26 +743,26 @@
 | [0x8f600](0x8f600.c) | `gethostbyname2_r` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x8fac4](0x8fac4.c) | `strcat` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x904b4](0x904b4.c) | `getpeername` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
-| [0x91024](0x91024.c) | `wcsrtombs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0009103e） |
-| [0x918b4](0x918b4.c) | `mbsrtowcs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000918ce） |
-| [0x920d8](0x920d8.c) | `ether_line` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000920f2） |
-| [0x929c4](0x929c4.c) | `lgetxattr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000929de） |
-| [0x932b0](0x932b0.c) | `getxattr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000932ca） |
-| [0x93820](0x93820.c) | `getsockopt` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0009383a） |
-| [0x94ab8](0x94ab8.c) | `getaddrinfo` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00094ada） |
+| [0x91024](0x91024.c) | `wcsrtombs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0009103e） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x918b4](0x918b4.c) | `mbsrtowcs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000918ce） .text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段 |
+| [0x920d8](0x920d8.c) | `ether_line` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000920f2） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x929c4](0x929c4.c) | `lgetxattr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000929de） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x932b0](0x932b0.c) | `getxattr` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000932ca） .text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段 |
+| [0x93820](0x93820.c) | `getsockopt` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0009383a） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x94ab8](0x94ab8.c) | `getaddrinfo` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00094ada） .text Thumb，入口 ldr.w ip, \[pc, #0x48\]。核对非连续块和共享尾段 |
 | [0x94b14](0x94b14.c) | `strncpy` | 功能未能确认；检查函数指针 DAT\_0015b220 是否为空。 | 待确认 | — |
-| [0x95dd8](0x95dd8.c) | `setitimer` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00095df2） |
+| [0x95dd8](0x95dd8.c) | `setitimer` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00095df2） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对非连续块和共享尾段 |
 | [0x95e08](0x95e08.c) | `getgrent_r` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x96364](0x96364.c) | `getpwent_r` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x968c0](0x968c0.c) | `fgetpwent_r` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x96e3c](0x96e3c.c) | `fgetgrent_r` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x973b8](0x973b8.c) | `getpwuid_r` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x97934](0x97934.c) | `getgrgid_r` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
-| [0x984ec](0x984ec.c) | `getnameinfo` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00098506） |
-| [0x993b4](0x993b4.c) | `name_to_handle_at` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000993ce） |
-| [0x99f20](0x99f20.c) | `wcsnrtombs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00099f3a） |
-| [0x9a9cc](0x9a9cc.c) | `iconv` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0009a9e6） |
-| [0x9b54c](0x9b54c.c) | `mbsnrtowcs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0009b566） |
+| [0x984ec](0x984ec.c) | `getnameinfo` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00098506） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x993b4](0x993b4.c) | `name_to_handle_at` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000993ce） .text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段 |
+| [0x99f20](0x99f20.c) | `wcsnrtombs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00099f3a） .text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段 |
+| [0x9a9cc](0x9a9cc.c) | `iconv` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0009a9e6） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x9b54c](0x9b54c.c) | `mbsnrtowcs` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0009b566） .text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段 |
 | [0x9b57c](0x9b57c.c) | `FUN_0009b57c` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | — |
 | [0x9c000](0x9c000.c) | `recvmsg` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_0009b57c。 | 待确认 | — |
 | [0x9c084](0x9c084.c) | `recvmmsg` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
@@ -771,34 +771,34 @@
 | [0x9d8bc](0x9d8bc.c) | `getgrnam_r` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x9e0fc](0x9e0fc.c) | `FUN_0009e0fc` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0x9e6c4](0x9e6c4.c) | `ioctl` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_000ed6e4。 | 待确认 | — |
-| [0x9ef10](0x9ef10.c) | `inet_aton` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0009ef24） |
-| [0x9f9d4](0x9f9d4.c) | `wordexp` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0009f9ee） |
-| [0x9ff8c](0x9ff8c.c) | `inet_pton` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0009ffa6） |
+| [0x9ef10](0x9ef10.c) | `inet_aton` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0009ef24） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x9f9d4](0x9f9d4.c) | `wordexp` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0009f9ee） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对非连续块和共享尾段 |
+| [0x9ff8c](0x9ff8c.c) | `inet_pton` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0009ffa6） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对非连续块和共享尾段 |
 | [0x9ffbc](0x9ffbc.c) | `FUN_0009ffbc` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | — |
 | [0xa1f1c](0xa1f1c.c) | `sendmsg` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_0009ffbc。 | 待确认 | — |
 | [0xa1fb0](0xa1fb0.c) | `sendmmsg` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
-| [0xa2ce0](0xa2ce0.c) | `xdr_string` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a2cfa） |
-| [0xa3c0c](0xa3c0c.c) | `strtok` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a3c26、0x000a3c4e） |
-| [0xa4b3c](0xa4b3c.c) | `xdr_bytes` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a4b56） |
+| [0xa2ce0](0xa2ce0.c) | `xdr_string` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a2cfa） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0xa3c0c](0xa3c0c.c) | `strtok` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a3c26、0x000a3c4e） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xa4b3c](0xa4b3c.c) | `xdr_bytes` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a4b56） .text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段 |
 | [0xa4b6c](0xa4b6c.c) | `ptrace` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | — |
 | [0xa6ec4](0xa6ec4.c) | `FUN_000a6ec4` | 功能未能确认；可见将 0 写入 iVar5 偏移 0x24 处的操作。 | 待确认 | — |
 | [0xa6ee4](0xa6ee4.c) | `prctl` | 功能未能确认；函数体调用了 FUN\_000d9ddc、FUN\_000e2d38。 | 待确认 | — |
 | [0xa6fa4](0xa6fa4.c) | `__sanitizer_weak_hook_strcmp` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xa75d4](0xa75d4.c) | `strcmp` | 比较两个字符串。 | 已注释 | unresolved 跳转目标未完全恢复（0x000a75e8） |
+| [0xa75d4](0xa75d4.c) | `strcmp` | 比较两个字符串。 | 已注释 | unresolved 跳转目标未完全恢复（0x000a75e8） .text Thumb，入口 ldr r2, \[pc, #0x30\]。核对非连续块和共享尾段 |
 | [0xa7618](0xa7618.c) | `__sanitizer_weak_hook_strncmp` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xa7cdc](0xa7cdc.c) | `strncmp` | 在给定长度内比较字符串。 | 已注释 | unresolved 跳转目标未完全恢复（0x000a7cfe） |
+| [0xa7cdc](0xa7cdc.c) | `strncmp` | 在给定长度内比较字符串。 | 已注释 | unresolved 跳转目标未完全恢复（0x000a7cfe） .text Thumb，入口 ldr r3, \[pc, #0x30\]。核对非连续块和共享尾段 |
 | [0xa7d20](0xa7d20.c) | `__sanitizer_weak_hook_strcasecmp` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xa834c](0xa834c.c) | `strcasecmp` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a8360） |
+| [0xa834c](0xa834c.c) | `strcasecmp` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a8360） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
 | [0xa8370](0xa8370.c) | `__sanitizer_weak_hook_strncasecmp` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xa8a2c](0xa8a2c.c) | `strncasecmp` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a8a48） |
+| [0xa8a2c](0xa8a2c.c) | `strncasecmp` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a8a48） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对非连续块和共享尾段 |
 | [0xa8a7c](0xa8a7c.c) | `__sanitizer_weak_hook_strstr` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xa8a80](0xa8a80.c) | `strstr` | 查找子串。 | 已注释 | — |
 | [0xa8b1c](0xa8b1c.c) | `__sanitizer_weak_hook_strcasestr` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xa8b20](0xa8b20.c) | `strcasestr` | 功能未能确认；可见对 \_\_sanitizer\_weak\_hook\_strcasestr 的调用。 | 待确认 | — |
 | [0xa8bc4](0xa8bc4.c) | `__sanitizer_weak_hook_memmem` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xa9190](0xa9190.c) | `memmem` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a91aa） |
+| [0xa9190](0xa9190.c) | `memmem` | 功能未能确认；可见对 CARRY4、\_\_asan\_region\_is\_poisoned 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a91aa） .text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段 |
 | [0xa91bc](0xa91bc.c) | `__sanitizer_weak_hook_memcmp` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xa9d88](0xa9d88.c) | `memcmp` | 逐字节比较两段内存。 | 已注释 | unresolved 跳转目标未完全恢复（0x000a9daa） |
+| [0xa9d88](0xa9d88.c) | `memcmp` | 逐字节比较两段内存。 | 已注释 | unresolved 跳转目标未完全恢复（0x000a9daa） .text Thumb，入口 ldr r3, \[pc, #0x30\]。核对非连续块和共享尾段 |
 | [0xa9df0](0xa9df0.c) | `mcheck` | 直接返回常量 0。 | 已注释 | — |
 | [0xa9df4](0xa9df4.c) | `mcheck_pedantic` | 直接返回常量 0。 | 已注释 | — |
 | [0xa9df8](0xa9df8.c) | `mprobe` | 直接返回常量 0。 | 已注释 | — |
@@ -1489,14 +1489,14 @@
 | [0xb8fa4](0xb8fa4.c) | `__sanitizer_syscall_post_impl_sigaction` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xb8fa8](0xb8fa8.c) | `__sanitizer_syscall_pre_impl_rt_sigaction` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、CARRY4 的调用。 | 待确认 | — |
 | [0xb9438](0xb9438.c) | `__sanitizer_syscall_post_impl_rt_sigaction` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xb943c](0xb943c.c) | `FUN_000b943c` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_0015afc8 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000b944c） |
-| [0xb9454](0xb9454.c) | `FUN_000b9454` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_0015b4e8 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000b945c） |
-| [0xb9464](0xb9464.c) | `pthread_join` | 等待线程结束。 | 已注释 | unresolved 跳转目标未完全恢复（0x000b945c） |
+| [0xb943c](0xb943c.c) | `FUN_000b943c` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_0015afc8 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000b944c） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xb9454](0xb9454.c) | `FUN_000b9454` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_0015b4e8 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000b945c） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
+| [0xb9464](0xb9464.c) | `pthread_join` | 等待线程结束。 | 已注释 | unresolved 跳转目标未完全恢复（0x000b945c） .text Thumb，入口 b.w #0xb9454。核对间接跳转目标及返回寄存器 |
 | [0xb9468](0xb9468.c) | `FUN_000b9468` | 功能未能确认；可见调用方 open\_memstream。 | 待确认 | — |
-| [0xb995c](0xb995c.c) | `open_memstream` | 打开 memstream。 | 已注释 | unresolved 跳转目标未完全恢复（0x000b9970） |
-| [0xb9e04](0xb9e04.c) | `open_wmemstream` | 打开 wmemstream。 | 已注释 | unresolved 跳转目标未完全恢复（0x000b9e18） |
+| [0xb995c](0xb995c.c) | `open_memstream` | 打开 memstream。 | 已注释 | unresolved 跳转目标未完全恢复（0x000b9970） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0xb9e04](0xb9e04.c) | `open_wmemstream` | 打开 wmemstream。 | 已注释 | unresolved 跳转目标未完全恢复（0x000b9e18） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对非连续块和共享尾段 |
 | [0xb9e28](0xb9e28.c) | `FUN_000b9e28` | 功能未能确认；可见调用方 fflush。 | 待确认 | — |
-| [0xb9ebc](0xb9ebc.c) | `fflush` | 刷新流缓冲区。 | 已注释 | unresolved 跳转目标未完全恢复（0x000b9ed0） |
+| [0xb9ebc](0xb9ebc.c) | `fflush` | 刷新流缓冲区。 | 已注释 | unresolved 跳转目标未完全恢复（0x000b9ed0） .text Thumb，入口 ldr r2, \[pc, #0x40\]。核对间接跳转目标及返回寄存器 |
 | [0xb9f14](0xb9f14.c) | `fclose` | 关闭文件流。 | 已注释 | — |
 | [0xb9fc4](0xb9fc4.c) | `FUN_000b9fc4` | 按表项上限登记 ioctl 名称和数值；替代反编译仅恢复了部分控制流。 | 已注释、重点复核 | — |
 | [0xcfa90](0xcfa90.c) | `FUN_000cfa90` | 功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。 | 待确认 | — |
@@ -1561,7 +1561,7 @@
 | [0xd38b0](0xd38b0.c) | `operator.delete[]` | 功能未能确认；可见将 1 写入 iVar3 偏移 0x6d90 处的操作。 | 待确认 | — |
 | [0xd39c8](0xd39c8.c) | `FUN_000d39c8` | 调用 DataMemoryBarrier 执行内存屏障。 | 已注释 | — |
 | [0xd39d8](0xd39d8.c) | `FUN_000d39d8` | 调用 DataMemoryBarrier 执行内存屏障。 | 已注释 | — |
-| [0xd39f0](0xd39f0.c) | `FUN_000d39f0` | 功能未能确认；检查函数指针 DAT\_0015af58 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x000d3c08） |
+| [0xd39f0](0xd39f0.c) | `FUN_000d39f0` | 功能未能确认；检查函数指针 DAT\_0015af58 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x000d3c08） .text Thumb，入口 ldr r3, \[pc, #0x370\]。核对间接跳转目标及返回寄存器 |
 | [0xd3db4](0xd3db4.c) | `FUN_000d3db4` | 功能未能确认；可见使用内存屏障的操作。 | 待确认 | — |
 | [0xd3fac](0xd3fac.c) | `FUN_000d3fac` | 功能未能确认；可见对 madvise 的调用。 | 待确认 | — |
 | [0xd4680](0xd4680.c) | `__asan_poison_memory_region` | 功能未能确认；可见对 SBORROW4 的调用。 | 待确认 | — |
@@ -1576,12 +1576,12 @@
 | [0xd5660](0xd5660.c) | `__sanitizer_unaligned_store64` | 功能未能确认；可见对 \_\_asan\_region\_is\_poisoned、\_\_asan\_report\_error 的调用。 | 待确认 | — |
 | [0xd56e8](0xd56e8.c) | `__asan_poison_cxx_array_cookie` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xd56ec](0xd56ec.c) | `__asan_load_cxx_array_cookie` | 读取并返回 param\_1 指向的值。 | 已注释 | — |
-| [0xd56f0](0xd56f0.c) | `__asan_set_shadow_00` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_0015af58 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000d5704） |
-| [0xd5710](0xd5710.c) | `__asan_set_shadow_f1` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_0015af58 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000d5724） |
-| [0xd5730](0xd5730.c) | `__asan_set_shadow_f2` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_0015af58 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000d5744） |
-| [0xd5750](0xd5750.c) | `__asan_set_shadow_f3` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_0015af58 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000d5764） |
-| [0xd5770](0xd5770.c) | `__asan_set_shadow_f5` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_0015af58 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000d5784） |
-| [0xd5790](0xd5790.c) | `__asan_set_shadow_f8` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_0015af58 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000d57a4） |
+| [0xd56f0](0xd56f0.c) | `__asan_set_shadow_00` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_0015af58 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000d5704） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0xd5710](0xd5710.c) | `__asan_set_shadow_f1` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_0015af58 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000d5724） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0xd5730](0xd5730.c) | `__asan_set_shadow_f2` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_0015af58 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000d5744） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0xd5750](0xd5750.c) | `__asan_set_shadow_f3` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_0015af58 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000d5764） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0xd5770](0xd5770.c) | `__asan_set_shadow_f5` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_0015af58 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000d5784） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0xd5790](0xd5790.c) | `__asan_set_shadow_f8` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_0015af58 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000d57a4） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
 | [0xd57b0](0xd57b0.c) | `__asan_poison_stack_memory` | 功能未能确认；可见对 SBORROW4 的调用。 | 待确认 | — |
 | [0xd5940](0xd5940.c) | `__asan_unpoison_stack_memory` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | — |
 | [0xd5ad0](0xd5ad0.c) | `__sanitizer_annotate_contiguous_container` | 功能未能确认；可见对 VectorShiftRight 的调用。 | 待确认 | — |
@@ -1721,7 +1721,7 @@
 | [0xda258](0xda258.c) | `FUN_000da258` | 调用 DataMemoryBarrier 执行内存屏障。 | 已注释 | — |
 | [0xda268](0xda268.c) | `FUN_000da268` | 调用 DataMemoryBarrier 执行内存屏障。 | 已注释 | — |
 | [0xda278](0xda278.c) | `__sanitizer_print_stack_trace` | 功能未能确认；可见将 1 写入 iVar3 偏移 0x6d90 处的操作。 | 待确认 | — |
-| [0xda378](0xda378.c) | `FUN_000da378` | 功能未能确认；检查函数指针 DAT\_0015af58 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x000da38a） |
+| [0xda378](0xda378.c) | `FUN_000da378` | 功能未能确认；检查函数指针 DAT\_0015af58 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x000da38a） .text Thumb，入口 ldr r3, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
 | [0xda3bc](0xda3bc.c) | `FUN_000da3bc` | 功能未能确认；函数体调用了 FUN\_000da378。 | 待确认 | — |
 | [0xda3c8](0xda3c8.c) | `FUN_000da3c8` | 功能未能确认；可见调用方 \_\_sanitizer\_get\_current\_allocated\_bytes。 | 待确认 | — |
 | [0xda460](0xda460.c) | `FUN_000da460` | 功能未能确认；可见调用方 \_\_asan\_print\_accumulated\_stats。 | 待确认 | — |
@@ -1751,7 +1751,7 @@
 | [0xdae64](0xdae64.c) | `FUN_000dae64` | 功能未能确认；可见使用内存屏障的操作。 | 待确认 | — |
 | [0xdaf00](0xdaf00.c) | `FUN_000daf00` | 功能未能确认；函数体调用了 FUN\_000d39f0。 | 待确认 | — |
 | [0xdb078](0xdb078.c) | `FUN_000db078` | 功能未能确认；可见使用内存屏障的操作。 | 待确认 | — |
-| [0xdb440](0xdb440.c) | `FUN_000db440` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000db496） |
+| [0xdb440](0xdb440.c) | `FUN_000db440` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000db496） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0xdb4e0](0xdb4e0.c) | `FUN_000db4e0` | 功能未能确认；可见对 DataMemoryBarrier、VectorShiftRight 的调用。 | 待确认 | — |
 | [0xdb960](0xdb960.c) | `FUN_000db960` | 功能未能确认；可见使用内存屏障的操作。 | 待确认 | — |
 | [0xdbd74](0xdbd74.c) | `FUN_000dbd74` | 功能未能确认；可见调用方 \_\_sanitizer\_get\_allocated\_size。 | 待确认 | — |
@@ -1822,7 +1822,7 @@
 | [0xde7b8](0xde7b8.c) | `FUN_000de7b8` | 功能未能确认；可见对 VectorShiftRight 的调用。 | 待确认 | — |
 | [0xde7fc](0xde7fc.c) | `FUN_000de7fc` | 功能未能确认；检查函数指针 DAT\_00189988 是否为空。 | 待确认 | — |
 | [0xdeae0](0xdeae0.c) | `FUN_000deae0` | 功能未能确认；可见对 software\_interrupt 的调用。 | 待确认 | — |
-| [0xdeb24](0xdeb24.c) | `__sanitizer_sandbox_on_notify` | 功能未能确认；检查函数指针 DAT\_0018998c 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x000deb36） |
+| [0xdeb24](0xdeb24.c) | `__sanitizer_sandbox_on_notify` | 功能未能确认；检查函数指针 DAT\_0018998c 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x000deb36） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0xdeb40](0xdeb40.c) | `FUN_000deb40` | 功能未能确认；可见调用方 \_\_sanitizer\_dump\_coverage。 | 待确认 | — |
 | [0xdec14](0xdec14.c) | `FUN_000dec14` | 功能未能确认；可见将 param\_1 写入 DAT\_00189990 的操作。 | 待确认 | — |
 | [0xdec48](0xdec48.c) | `__sanitizer_cov_trace_pc_guard` | 功能未能确认；检查条件 \*param\_1 == 0。 | 待确认 | — |
@@ -1881,7 +1881,7 @@
 | [0xe2618](0xe2618.c) | `FUN_000e2618` | 功能未能确认；函数体调用了 FUN\_000e6ef0、FUN\_000ed68c。 | 待确认 | — |
 | [0xe262c](0xe262c.c) | `FUN_000e262c` | 功能未能确认；检查条件 param\_2 != 10。 | 待确认 | — |
 | [0xe2660](0xe2660.c) | `FUN_000e2660` | 功能未能确认；函数体调用了 FUN\_000e262c。 | 待确认 | — |
-| [0xe2684](0xe2684.c) | `FUN_000e2684` | 功能未能确认；函数体调用了 FUN\_000e2b5c、FUN\_000ed6e4。 | 待确认 | unresolved 跳转目标未完全恢复（0x000e26c6） |
+| [0xe2684](0xe2684.c) | `FUN_000e2684` | 功能未能确认；函数体调用了 FUN\_000e2b5c、FUN\_000ed6e4。 | 待确认 | unresolved 跳转目标未完全恢复（0x000e26c6） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0xe2710](0xe2710.c) | `FUN_000e2710` | 功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | — |
 | [0xe2818](0xe2818.c) | `FUN_000e2818` | 功能未能确认；可见将 1 写入 DAT\_001899bc 的操作。 | 待确认 | — |
 | [0xe28e0](0xe28e0.c) | `FUN_000e28e0` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 8 处的操作。 | 待确认 | — |
@@ -1973,7 +1973,7 @@
 | [0xe480c](0xe480c.c) | `FUN_000e480c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xe4810](0xe4810.c) | `FUN_000e4810` | 功能未能确认；可见调用方 dlopen。 | 待确认 | — |
 | [0xe48d4](0xe48d4.c) | `FUN_000e48d4` | 功能未能确认；可见对 confstr 的调用。 | 待确认 | — |
-| [0xe4cdc](0xe4cdc.c) | `FUN_000e4cdc` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a9e02） |
+| [0xe4cdc](0xe4cdc.c) | `FUN_000e4cdc` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a9e02） .text Thumb，入口 ldr r3, \[pc, #0x18\]。核对非连续块和共享尾段 |
 | [0xe4d00](0xe4d00.c) | `FUN_000e4d00` | 功能未能确认；可见对 pthread\_attr\_init、pthread\_self 的调用。 | 待确认 | — |
 | [0xe4e84](0xe4e84.c) | `FUN_000e4e84` | 功能未能确认；可见对 dlsym 的调用。 | 待确认 | — |
 | [0xe4ec0](0xe4ec0.c) | `FUN_000e4ec0` | 功能未能确认；可见对 dlsym 的调用。 | 待确认 | — |
@@ -2036,7 +2036,7 @@
 | [0xe6378](0xe6378.c) | `FUN_000e6378` | 功能未能确认；检查条件 param\_4 == 0。 | 待确认 | — |
 | [0xe6464](0xe6464.c) | `FUN_000e6464` | 功能未能确认；检查条件 param\_3 != 0。 | 待确认 | — |
 | [0xe64a0](0xe64a0.c) | `FUN_000e64a0` | 将调用转交给 FUN\_000e361c。 | 已注释 | — |
-| [0xe64c0](0xe64c0.c) | `FUN_000e64c0` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a9de4） |
+| [0xe64c0](0xe64c0.c) | `FUN_000e64c0` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a9de4） .text Thumb，入口 ldr r3, \[pc, #0x18\]。核对非连续块和共享尾段 |
 | [0xe64e4](0xe64e4.c) | `FUN_000e64e4` | 功能未能确认；可见对 pthread\_attr\_setstacksize 的调用。 | 待确认 | — |
 | [0xe6574](0xe6574.c) | `FUN_000e6574` | 功能未能确认；可见对 sysconf、execv 的调用。 | 待确认 | — |
 | [0xe6640](0xe6640.c) | `FUN_000e6640` | 功能未能确认；函数体调用了 FUN\_000e3ae4、FUN\_000e3604。 | 待确认 | — |
@@ -2173,9 +2173,9 @@
 | [0xed6e4](0xed6e4.c) | `FUN_000ed6e4` | 功能未能确认；检查函数指针 DAT\_0058a028 是否为空。 | 待确认 | — |
 | [0xed75c](0xed75c.c) | `__sanitizer_set_death_callback` | 将 param\_1 写入 DAT\_0058a024。 | 已注释 | — |
 | [0xed78c](0xed78c.c) | `FUN_000ed78c` | 调用 DataMemoryBarrier 执行内存屏障。 | 已注释 | — |
-| [0xed828](0xed828.c) | `FUN_000ed828` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000ed858） |
-| [0xed8a0](0xed8a0.c) | `FUN_000ed8a0` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000ed8d4） |
-| [0xed9d4](0xed9d4.c) | `FUN_000ed9d4` | 功能未能确认；可见使用内存屏障的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000ed9fe） |
+| [0xed828](0xed828.c) | `FUN_000ed828` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000ed858） .text Thumb，入口 ldr r2, \[r0, #0x64\]。核对间接跳转目标及返回寄存器 |
+| [0xed8a0](0xed8a0.c) | `FUN_000ed8a0` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000ed8d4） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
+| [0xed9d4](0xed9d4.c) | `FUN_000ed9d4` | 功能未能确认；可见使用内存屏障的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000ed9fe） .text Thumb，入口 ldr r2, \[pc, #0x28\]。核对间接跳转目标及返回寄存器 |
 | [0xeda08](0xeda08.c) | `FUN_000eda08` | 功能未能确认；可见将 0 写入 param\_2 偏移 0x70 处的操作。 | 待确认 | — |
 | [0xedae0](0xedae0.c) | `FUN_000edae0` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x12 处的操作。 | 待确认 | — |
 | [0xedb30](0xedb30.c) | `FUN_000edb30` | 功能未能确认；函数体调用了 FUN\_000e39e4、FUN\_000e3a54。 | 待确认 | — |
@@ -2267,7 +2267,7 @@
 | [0xf33a4](0xf33a4.c) | `FUN_000f33a4` | 功能未能确认；可见对 DataMemoryBarrier、\_\_asan\_internal\_memset 的调用。 | 待确认 | — |
 | [0xf40c0](0xf40c0.c) | `__asan_backtrace_dwarf_add` | 功能未能确认；可见对 \_\_asan\_internal\_memset、VectorShiftRight 的调用。 | 待确认 | — |
 | [0xf46c0](0xf46c0.c) | `FUN_000f46c0` | 功能未能确认；可见对 DataMemoryBarrier、getpid 的调用。 | 待确认 | — |
-| [0xf47ec](0xf47ec.c) | `__asan_backtrace_pcinfo` | 功能未能确认；通过 param\_1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f481a） |
+| [0xf47ec](0xf47ec.c) | `__asan_backtrace_pcinfo` | 功能未能确认；通过 param\_1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000f481a） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0xf4824](0xf4824.c) | `__asan_backtrace_syminfo` | 功能未能确认；通过 param\_1 + 0x14 处的函数指针间接调用。 | 待确认 | — |
 | [0xf485c](0xf485c.c) | `__asan_backtrace_open` | 功能未能确认；可见对 open、\_\_errno\_location 的调用。 | 待确认 | — |
 | [0xf48c0](0xf48c0.c) | `__asan_backtrace_close` | 功能未能确认；可见对 close、\_\_errno\_location 的调用。 | 待确认 | — |
@@ -2350,7 +2350,7 @@
 | [0xfe2f0](0xfe2f0.c) | `__asan_backtrace_uncompress_zdebug` | 功能未能确认；可见对 \_\_asan\_backtrace\_alloc、\_\_asan\_internal\_memcmp 的调用。 | 待确认 | — |
 | [0xfe378](0xfe378.c) | `__asan_backtrace_initialize` | 功能未能确认；可见对 dl\_iterate\_phdr、DataMemoryBarrier 的调用。 | 待确认 | — |
 | [0xfe48c](0xfe48c.c) | `__asan_backtrace_get_view` | 功能未能确认；可见对 getpagesize、\_\_aeabi\_uidivmod 的调用。 | 待确认 | — |
-| [0xfe52c](0xfe52c.c) | `__asan_backtrace_release_view` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000fe554） |
+| [0xfe52c](0xfe52c.c) | `__asan_backtrace_release_view` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000fe554） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0xfe55c](0xfe55c.c) | `FUN_000fe55c` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 0x24 处的操作。 | 待确认 | — |
 | [0xfe5a8](0xfe5a8.c) | `__asan_backtrace_free` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
 | [0xfe61c](0xfe61c.c) | `__asan_backtrace_alloc` | 功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。 | 待确认 | — |

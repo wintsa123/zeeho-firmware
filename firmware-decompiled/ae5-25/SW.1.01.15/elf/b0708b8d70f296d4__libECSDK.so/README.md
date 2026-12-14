@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、\~IECCallback、\~IECCallback。以下功能依据静态注释推断。
+共享库 · \~IECCallback、\~IECAccessDevice。以下功能依据静态注释推断。
 
-- [0xebcf8](functions/0xebcf8.c) ELF 退出清理，0x363430 标记非零时直接返回，否则先检查终结函数指针，非空时经 0xe9c38 调用 \_\_cxa\_finalize，再调用 0xebc98 并将该字节置 1。
 - [0xebd3c](functions/0xebd3c.c) 析构 IECCallback 对象。
 - [0xebd40](functions/0xebd40.c) 析构 IECCallback 对象。
+- [0xebd54](functions/0xebd54.c) 析构 IECAccessDevice 对象。
 
 ## 调用线索
 
-[0xebcf8](functions/0xebcf8.c) → [0xebc98](functions/0xebc98.c) · [0xdd310](functions/0xdd310.c) → [0xebc74](functions/0xebc74.c) · [0xea17a](functions/0xea17a.c) → [0x15afb0](functions/0x15afb0.c) · [0xea17a](functions/0xea17a.c) → [0x15861c](functions/0x15861c.c) · [0xea17a](functions/0xea17a.c) → [0x1585a4](functions/0x1585a4.c)
+[0xdd310](functions/0xdd310.c) → [0xebc74](functions/0xebc74.c) · [0xea17a](functions/0xea17a.c) → [0x15afb0](functions/0x15afb0.c) · [0xea17a](functions/0xea17a.c) → [0x15861c](functions/0x15861c.c) · [0xea17a](functions/0xea17a.c) → [0x1585a4](functions/0x1585a4.c) · [0xea17a](functions/0xea17a.c) → [0x159364](functions/0x159364.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `b0708b8d70f296d4` 和地址查找待复核项。

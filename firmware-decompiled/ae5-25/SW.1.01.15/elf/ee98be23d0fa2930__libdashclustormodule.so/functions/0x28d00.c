@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DashClustorModule::DashClustorModule、QtSharedPointer::ExternalRefCountData::setQObjectShared 的调用。
+// 功能：仪表插件首次初始化分配 0x500 字节模块，建立共享控制块，替换 +0x10、+0x14 的对象和引用。已有实例时跳过分配。
 // 名称：initial
 // 地址：0x28d00
 // 组件：libdashclustormodule.so

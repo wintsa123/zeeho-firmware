@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\_FINI\_0、\~Autolock。以下功能依据静态注释推断。
+用户态程序 · entry、\~Autolock、lock。以下功能依据静态注释推断。
 
 - [0x11750](functions/0x11750.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x117f4](functions/0x117f4.c) ELF 退出清理，0x28124 标记非零时直接返回，否则调用 0x117a4 并将该字节置 1。
 - [0x14632](functions/0x14632.c) 析构 Autolock 对象。
+- [0x14684](functions/0x14684.c) 调用 pthread\_mutex\_lock 获取互斥锁。
 
 ## 调用线索
 
-[0x117f4](functions/0x117f4.c) → [0x117a4](functions/0x117a4.c) · [0x14632](functions/0x14632.c) → [0x146a0](functions/0x146a0.c) · [0x11418](functions/0x11418.c) → [0x11780](functions/0x11780.c) · [0x11826](functions/0x11826.c) → [0x11810](functions/0x11810.c) · [0x11b7c](functions/0x11b7c.c) → [0x1206c](functions/0x1206c.c)
+[0x14632](functions/0x14632.c) → [0x146a0](functions/0x146a0.c) · [0x11418](functions/0x11418.c) → [0x11780](functions/0x11780.c) · [0x117f4](functions/0x117f4.c) → [0x117a4](functions/0x117a4.c) · [0x11826](functions/0x11826.c) → [0x11810](functions/0x11810.c) · [0x11b7c](functions/0x11b7c.c) → [0x1206c](functions/0x1206c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `7ff3ab5ead0d2104` 和地址查找待复核项。

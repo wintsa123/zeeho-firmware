@@ -6,7 +6,7 @@
 
 正文 1,385 · 未确认 800 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 13 · 已解释 0 · 剩余疑点 13
 
-建议从 0x220bc → 0x22038 → 0x227f8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x227f8 → 0x2396c → 0x239b0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -439,7 +439,7 @@
 | [0x22038](0x22038.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x2205c](0x2205c.c) | `FUN_0002205c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x22088](0x22088.c) | `FUN_00022088` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x220bc](0x220bc.c) | `_FINI_0` | ELF 退出清理，0x753b0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x21f74 调用 \_\_cxa\_finalize，再调用 0x2205c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x220bc](0x220bc.c) | `_FINI_0` | ELF 退出清理，0x753b0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x21f74 调用 \_\_cxa\_finalize，再调用 0x2205c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x220fc](0x220fc.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x22100](0x22100.c) | `FUN_00022100` | 功能未能确认；可见对 BIO\_get\_data、BIO\_callback\_ctrl 的调用。 | 待确认 | — |
 | [0x22124](0x22124.c) | `FUN_00022124` | 调用 strlen 计算字符串长度。 | 已注释 | — |
@@ -638,7 +638,7 @@
 | [0x2c738](0x2c738.c) | `FUN_0002c738` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_new、EVP\_PKEY\_derive\_init 的调用。 | 待确认 | — |
 | [0x2c8dc](0x2c8dc.c) | `FUN_0002c8dc` | 功能未能确认；可见对 EVP\_PKEY\_new、EVP\_PKEY\_set1\_DH 的调用。 | 待确认 | — |
 | [0x2d4f4](0x2d4f4.c) | `FUN_0002d4f4` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x2d560](0x2d560.c) | `FUN_0002d560` | 功能未能确认；可见对 SSL\_CTX\_remove\_session 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002d5ce） |
+| [0x2d560](0x2d560.c) | `FUN_0002d560` | 功能未能确认；可见对 SSL\_CTX\_remove\_session 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002d5ce） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x2d604](0x2d604.c) | `FUN_0002d604` | 功能未能确认；可见对 BIO\_ctrl 的调用。 | 待确认 | — |
 | [0x2d69c](0x2d69c.c) | `i2d_SSL_SESSION` | 功能未能确认；可见对 strlen、ASN1\_item\_i2d 的调用。 | 待确认 | — |
 | [0x2d86c](0x2d86c.c) | `d2i_SSL_SESSION` | 功能未能确认；可见对 ASN1\_item\_d2i、ASN1\_item\_free 的调用。 | 待确认 | — |
@@ -714,7 +714,7 @@
 | [0x31488](0x31488.c) | `SSL_COMP_get0_name` | 读取并返回 param\_1 偏移 4 处的字段。 | 已注释 | — |
 | [0x3148c](0x3148c.c) | `SSL_COMP_get_id` | 读取并返回 param\_1 指向的值。 | 已注释 | — |
 | [0x31490](0x31490.c) | `FUN_00031490` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x314ac](0x314ac.c) | `SSL_CIPHER_find` | 通过表中偏移 0x4c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000314b2） |
+| [0x314ac](0x314ac.c) | `SSL_CIPHER_find` | 通过表中偏移 0x4c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000314b2） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x314b4](0x314b4.c) | `SSL_CIPHER_get_cipher_nid` | 功能未能确认；检查条件 param\_1 != 0。 | 待确认 | — |
 | [0x314dc](0x314dc.c) | `SSL_CIPHER_get_digest_nid` | 功能未能确认。 | 待确认 | — |
 | [0x31544](0x31544.c) | `SSL_CIPHER_get_kx_nid` | 功能未能确认。 | 待确认 | — |
@@ -816,7 +816,7 @@
 | [0x33d18](0x33d18.c) | `SSL_waiting_for_async` | 返回表达式 \*(int \*)(param\_1 + 0xf2c) != 0 的值。 | 已注释 | — |
 | [0x33d24](0x33d24.c) | `SSL_get_all_async_fds` | 功能未能确认；可见对 ASYNC\_WAIT\_CTX\_get\_all\_fds 的调用。 | 待确认 | — |
 | [0x33d30](0x33d30.c) | `SSL_get_changed_async_fds` | 功能未能确认；可见对 ASYNC\_WAIT\_CTX\_get\_changed\_fds 的调用。 | 待确认 | — |
-| [0x33d3c](0x33d3c.c) | `SSL_get_default_timeout` | 功能未能确认；通过 s-&gt;type + 0x60 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00033d40） |
+| [0x33d3c](0x33d3c.c) | `SSL_get_default_timeout` | 功能未能确认；通过 s-&gt;type + 0x60 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00033d40） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x33d44](0x33d44.c) | `FUN_00033d44` | 功能未能确认；可见对 ERR\_put\_error、ASYNC\_get\_current\_job 的调用。 | 待确认 | — |
 | [0x33e0c](0x33e0c.c) | `SSL_read` | 功能未能确认；可见对 ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x33e48](0x33e48.c) | `SSL_read_ex` | 功能未能确认；函数体调用了 FUN\_00033d44。 | 待确认 | — |
@@ -829,15 +829,15 @@
 | [0x340d4](0x340d4.c) | `SSL_shutdown` | 功能未能确认；可见对 ERR\_put\_error、SSL\_in\_init 的调用。 | 待确认 | — |
 | [0x34160](0x34160.c) | `SSL_key_update` | 功能未能确认；可见对 ERR\_put\_error、SSL\_is\_init\_finished 的调用。 | 待确认 | — |
 | [0x3420c](0x3420c.c) | `SSL_get_key_update_type` | 读取并返回 param\_1 偏移 0x5d8 处的字段。 | 已注释 | — |
-| [0x34214](0x34214.c) | `SSL_renegotiate` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00034250） |
-| [0x3429c](0x3429c.c) | `SSL_renegotiate_abbreviated` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000342da） |
+| [0x34214](0x34214.c) | `SSL_renegotiate` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00034250） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x3429c](0x3429c.c) | `SSL_renegotiate_abbreviated` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000342da） .text Thumb，入口 ldr r2, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x34324](0x34324.c) | `SSL_renegotiate_pending` | 功能未能确认。 | 待确认 | — |
-| [0x34330](0x34330.c) | `SSL_ctrl` | 功能未能确认；可见对 SSL\_in\_init 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00034438） |
+| [0x34330](0x34330.c) | `SSL_ctrl` | 功能未能确认；可见对 SSL\_in\_init 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00034438） .text Thumb，入口 push {r4, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x34598](0x34598.c) | `SSL_dane_enable` | 功能未能确认；可见对 ERR\_put\_error、SSL\_ctrl 的调用。 | 待确认 | — |
-| [0x34690](0x34690.c) | `SSL_callback_ctrl` | 功能未能确认；检查条件 param\_2 == 0xf。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003469a） |
+| [0x34690](0x34690.c) | `SSL_callback_ctrl` | 功能未能确认；检查条件 param\_2 == 0xf。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003469a） .text Thumb，入口 cmp r1, #0xf。核对间接跳转目标及返回寄存器 |
 | [0x346ac](0x346ac.c) | `SSL_CTX_sessions` | 功能未能确认。 | 待确认 | — |
-| [0x346b0](0x346b0.c) | `SSL_CTX_ctrl` | 功能未能确认；可见对 OPENSSL\_LH\_num\_items 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00034932） |
-| [0x34934](0x34934.c) | `SSL_CTX_callback_ctrl` | 功能未能确认；检查条件 param\_2 == 0xf。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003493e） |
+| [0x346b0](0x346b0.c) | `SSL_CTX_ctrl` | 功能未能确认；可见对 OPENSSL\_LH\_num\_items 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00034932） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x34934](0x34934.c) | `SSL_CTX_callback_ctrl` | 功能未能确认；检查条件 param\_2 == 0xf。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003493e） .text Thumb，入口 cmp r1, #0xf。核对间接跳转目标及返回寄存器 |
 | [0x34988](0x34988.c) | `SSL_get_ciphers` | 功能未能确认。 | 待确认 | — |
 | [0x349a8](0x349a8.c) | `SSL_get_client_ciphers` | 功能未能确认。 | 待确认 | — |
 | [0x349c0](0x349c0.c) | `SSL_get1_supported_ciphers` | 功能未能确认；可见对 SSL\_get\_ciphers、OPENSSL\_sk\_num 的调用。 | 待确认 | — |
@@ -857,7 +857,7 @@
 | [0x34d38](0x34d38.c) | `SSL_set_alpn_protos` | 功能未能确认；可见对 CRYPTO\_free、CRYPTO\_memdup 的调用。 | 待确认 | — |
 | [0x34d90](0x34d90.c) | `SSL_CTX_set_alpn_select_cb` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 0x16c 处的操作。 | 待确认 | — |
 | [0x34d98](0x34d98.c) | `SSL_get0_alpn_selected` | 功能未能确认。 | 待确认 | — |
-| [0x34db8](0x34db8.c) | `SSL_export_keying_material` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00034dda） |
+| [0x34db8](0x34db8.c) | `SSL_export_keying_material` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00034dda） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
 | [0x34de4](0x34de4.c) | `SSL_export_keying_material_early` | 功能未能确认；可见对 EVP\_MD\_CTX\_new、SSL\_SESSION\_get0\_cipher 的调用。 | 待确认 | — |
 | [0x34e00](0x34e00.c) | `SSL_CTX_up_ref` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
 | [0x34e1c](0x34e1c.c) | `SSL_CTX_free` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
@@ -1172,7 +1172,7 @@
 | [0x3c0fc](0x3c0fc.c) | `FUN_0003c0fc` | 功能未能确认；检查 param\_2 与掩码 0x80 按位与的结果是否为零。 | 待确认 | — |
 | [0x3c198](0x3c198.c) | `FUN_0003c198` | 功能未能确认；检查 param\_3 与掩码 0x800 按位与的结果是否为零。 | 待确认 | — |
 | [0x3c240](0x3c240.c) | `FUN_0003c240` | 功能未能确认；可见对 CRYPTO\_zalloc、CRYPTO\_free 的调用。 | 待确认 | — |
-| [0x3c52c](0x3c52c.c) | `FUN_0003c52c` | 功能未能确认；可见将 1 写入 iVar4 偏移 0xc 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003c590） |
+| [0x3c52c](0x3c52c.c) | `FUN_0003c52c` | 功能未能确认；可见将 1 写入 iVar4 偏移 0xc 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003c590） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x3c5bc](0x3c5bc.c) | `FUN_0003c5bc` | 功能未能确认；检查条件 param\_6 != 0。 | 待确认 | — |
 | [0x3c648](0x3c648.c) | `FUN_0003c648` | 功能未能确认；检查条件 param\_4 &lt; 0x304。 | 待确认 | — |
 | [0x3c650](0x3c650.c) | `FUN_0003c650` | 功能未能确认；检查条件 param\_4 &lt; 0x304。 | 待确认 | — |
@@ -1254,7 +1254,7 @@
 | [0x46714](0x46714.c) | `FUN_00046714` | 功能未能确认；可见对 SRP\_Calc\_A\_param 的调用。 | 待确认 | — |
 | [0x4678c](0x4678c.c) | `FUN_0004678c` | 功能未能确认；可见对 SSL\_renegotiate、SSL\_renegotiate\_abbreviated 的调用。 | 待确认 | — |
 | [0x467ec](0x467ec.c) | `FUN_000467ec` | 功能未能确认；可见对 CRYPTO\_free 的调用。 | 待确认 | — |
-| [0x46938](0x46938.c) | `FUN_00046938` | 功能未能确认；可见对 SSL\_get\_client\_CA\_list、ENGINE\_load\_ssl\_client\_cert 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046984） |
+| [0x46938](0x46938.c) | `FUN_00046938` | 功能未能确认；可见对 SSL\_get\_client\_CA\_list、ENGINE\_load\_ssl\_client\_cert 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046984） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x46b5c](0x46b5c.c) | `FUN_00046b5c` | 功能未能确认；可见对 ERR\_put\_error、SSL\_use\_certificate 的调用。 | 待确认 | — |
 | [0x46b90](0x46b90.c) | `FUN_00046b90` | 功能未能确认；可见对 CRYPTO\_malloc、ERR\_put\_error 的调用。 | 待确认 | — |
 | [0x46c50](0x46c50.c) | `FUN_00046c50` | 功能未能确认；可见对 BUF\_MEM\_grow\_clean 的调用。 | 待确认 | — |
@@ -1403,6 +1403,6 @@
 | [0x53c64](0x53c64.c) | `SSL_CTX_set_srp_cb_arg` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 0x1bc 处的操作。 | 待确认 | — |
 | [0x53c70](0x53c70.c) | `SSL_CTX_set_srp_username_callback` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 0x1c0 处的操作。 | 待确认 | — |
 | [0x53c78](0x53c78.c) | `SSL_CTX_set_srp_client_pwd_callback` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 0x1c8 处的操作。 | 待确认 | — |
-| [0x53c80](0x53c80.c) | `FUN_00053c80` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00053cb0） |
+| [0x53c80](0x53c80.c) | `FUN_00053c80` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00053cb0） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
 | [0x53edc](0x53edc.c) | `FUN_00053edc` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
 | [0x541b4](0x541b4.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

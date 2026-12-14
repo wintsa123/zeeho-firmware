@@ -30,6 +30,8 @@
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
 
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `17912508b3c43cfa` 和地址查找待复核项。
+
 | 无正文地址 | 名称 | 诊断依据 |
 | --- | --- | --- |
 | 0xc040e124 | sys\_syscall | 独立 Thumb 重试仍在 0xc040e134 停止。Capstone 将该处解为 CSDB，后续可见系统调用表分派，保留未恢复状态 |

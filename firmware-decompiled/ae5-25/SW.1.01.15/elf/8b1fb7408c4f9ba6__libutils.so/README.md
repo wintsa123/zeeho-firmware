@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、Printer、\~Printer。以下功能依据静态注释推断。
+共享库 · Printer、\~Printer、\~PrefixPrinter。以下功能依据静态注释推断。
 
-- [0x1b9cc](functions/0x1b9cc.c) ELF 退出清理，0x334a0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1b898 调用 \_\_cxa\_finalize，再调用 0x1b96c 并将该字节置 1。
 - [0x1bb3c](functions/0x1bb3c.c) 构造 Printer 对象。
 - [0x1bb54](functions/0x1bb54.c) 析构 Printer 对象。
+- [0x1bb58](functions/0x1bb58.c) 析构 PrefixPrinter 对象。
 
 ## 调用线索
 
-[0x1b9cc](functions/0x1b9cc.c) → [0x1b96c](functions/0x1b96c.c) · [0x1abfc](functions/0x1abfc.c) → [0x1b948](functions/0x1b948.c) · [0x1c17c](functions/0x1c17c.c) → [0x1c160](functions/0x1c160.c) · [0x1c1ac](functions/0x1c1ac.c) → [0x1c160](functions/0x1c160.c) · [0x1c1e0](functions/0x1c1e0.c) → [0x1c160](functions/0x1c160.c)
+[0x1abfc](functions/0x1abfc.c) → [0x1b948](functions/0x1b948.c) · [0x1b9cc](functions/0x1b9cc.c) → [0x1b96c](functions/0x1b96c.c) · [0x1c17c](functions/0x1c17c.c) → [0x1c160](functions/0x1c160.c) · [0x1c1ac](functions/0x1c1ac.c) → [0x1c160](functions/0x1c160.c) · [0x1c1e0](functions/0x1c1e0.c) → [0x1c160](functions/0x1c160.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `8b1fb7408c4f9ba6` 和地址查找待复核项。

@@ -14,7 +14,7 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · aspectRatioMode、softWareReset、getDimmerLevel。以下功能依据静态注释推断。
+共享库 · aspectRatioMode、softWareReset、getDimmerLevel。以下功能依据静态注释推断。
 
 - [0x3b19c](functions/0x3b19c.c) 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2f2b0 尾跳到 DisplayControlPrivate::aspectRatioMode() const，本件目标 0x3b0e8。伪代码可能省略透传参数。
 - [0x3fbbc](functions/0x3fbbc.c) 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2f650 尾跳到 PlatformControlPrivate::softWareReset()，本件目标 0x3fb24。伪代码可能省略透传参数。
@@ -29,3 +29,5 @@
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `a6b11597dfca3778` 和地址查找待复核项。

@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、checkConvert\_valid\_rectangle、checkConvert\_valid\_line。以下功能依据静态注释推断。
+共享库 · checkConvert\_valid\_rectangle、checkConvert\_valid\_line。以下功能依据静态注释推断。
 
-- [0x125e4](functions/0x125e4.c) ELF 退出清理，0x2a4f0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1202c 调用 \_\_cxa\_finalize，再调用 0x12584 并将该字节置 1。
 - [0x16e94](functions/0x16e94.c) 检查 Convert\_valid\_rectangle。
 - [0x17060](functions/0x17060.c) 检查 Convert\_valid\_line。
+- [0x12560](functions/0x12560.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 
 ## 调用线索
 
-[0x125e4](functions/0x125e4.c) → [0x12584](functions/0x12584.c) · [0x11f84](functions/0x11f84.c) → [0x12560](functions/0x12560.c) · [0x14b0c](functions/0x14b0c.c) → [0x14868](functions/0x14868.c) · [0x16a6c](functions/0x16a6c.c) → [0x18600](functions/0x18600.c) · [0x16e08](functions/0x16e08.c) → [0x18878](functions/0x18878.c)
+[0x11f84](functions/0x11f84.c) → [0x12560](functions/0x12560.c) · [0x125e4](functions/0x125e4.c) → [0x12584](functions/0x12584.c) · [0x14b0c](functions/0x14b0c.c) → [0x14868](functions/0x14868.c) · [0x16a6c](functions/0x16a6c.c) → [0x18600](functions/0x18600.c) · [0x16e08](functions/0x16e08.c) → [0x18878](functions/0x18878.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `c84650758526fcdc` 和地址查找待复核项。

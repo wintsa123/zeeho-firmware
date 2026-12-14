@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、jpeg\_destroy\_compress。以下功能依据静态注释推断。
+共享库 · jpeg\_destroy\_compress、jpeg\_abort\_compress、jpeg\_write\_m\_byte。以下功能依据静态注释推断。
 
-- [0x12b24](functions/0x12b24.c) ELF 退出清理，0x57254 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x12700 调用 \_\_cxa\_finalize，再调用 0x12ac4 并将该字节置 1。
-- [0x12aa0](functions/0x12aa0.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x12c10](functions/0x12c10.c) 将调用转交给 jpeg\_destroy，不传入参数。
+- [0x12c14](functions/0x12c14.c) 将调用转交给 jpeg\_abort，不传入参数。
+- [0x12dc8](functions/0x12dc8.c) 通过表中偏移 0x18 处的函数指针转发调用。
 
 ## 调用线索
 
-[0x12b24](functions/0x12b24.c) → [0x12ac4](functions/0x12ac4.c) · [0x126a8](functions/0x126a8.c) → [0x12aa0](functions/0x12aa0.c) · [0x131f0](functions/0x131f0.c) → [0x44674](functions/0x44674.c) · [0x131f0](functions/0x131f0.c) → [0x44418](functions/0x44418.c) · [0x1645c](functions/0x1645c.c) → [0x40404](functions/0x40404.c)
+[0x126a8](functions/0x126a8.c) → [0x12aa0](functions/0x12aa0.c) · [0x12b24](functions/0x12b24.c) → [0x12ac4](functions/0x12ac4.c) · [0x131f0](functions/0x131f0.c) → [0x44674](functions/0x44674.c) · [0x131f0](functions/0x131f0.c) → [0x44418](functions/0x44418.c) · [0x1645c](functions/0x1645c.c) → [0x40404](functions/0x40404.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `b3f24538e88a050e` 和地址查找待复核项。

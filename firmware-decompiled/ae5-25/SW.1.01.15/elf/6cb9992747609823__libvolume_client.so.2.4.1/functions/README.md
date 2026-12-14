@@ -6,7 +6,7 @@
 
 正文 97 · 未确认 3 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
-建议从 0x128cc → 0x12910 → 0x12920 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x12910 → 0x12920 → 0x12934 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -64,17 +64,17 @@
 | [0x12848](0x12848.c) | `FUN_00012848` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1286c](0x1286c.c) | `FUN_0001286c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x12898](0x12898.c) | `FUN_00012898` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x128cc](0x128cc.c) | `_FINI_0` | ELF 退出清理，0x240f0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x12780 调用 \_\_cxa\_finalize，再调用 0x1286c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x128cc](0x128cc.c) | `_FINI_0` | ELF 退出清理，0x240f0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x12780 调用 \_\_cxa\_finalize，再调用 0x1286c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1290c](0x1290c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x12910](0x12910.c) | `volume::VolumeManager::startup` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001291a） |
+| [0x12910](0x12910.c) | `volume::VolumeManager::startup` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001291a） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x12920](0x12920.c) | `volume::VolumeManager::startup` | 将调用转交给 startup，不传入参数。 | 已注释 | — |
-| [0x12934](0x12934.c) | `volume::VolumeManager::shutdown` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001293e） |
+| [0x12934](0x12934.c) | `volume::VolumeManager::shutdown` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001293e） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x12944](0x12944.c) | `volume::VolumeManager::shutdown` | 将调用转交给 shutdown，不传入参数。 | 已注释 | — |
-| [0x12958](0x12958.c) | `volume::VolumeManager::getVolumeCount` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00012962） |
+| [0x12958](0x12958.c) | `volume::VolumeManager::getVolumeCount` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00012962） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x12968](0x12968.c) | `volume::VolumeManager::getVolumeCount` | 将调用转交给 getVolumeCount，不传入参数。 | 已注释 | — |
 | [0x1297c](0x1297c.c) | `volume::VolumeManager::getVolume` | VolumeManager：读取 音量。 | 已注释 | — |
 | [0x12994](0x12994.c) | `volume::VolumeManager::getVolume` | 将调用转交给 getVolume。 | 已注释 | — |
-| [0x129a8](0x129a8.c) | `volume::VolumeManager::setConfigFile` | VolumeManager：设置 ConfigFile。 | 已注释 | unresolved 跳转目标未完全恢复（0x000129b2） |
+| [0x129a8](0x129a8.c) | `volume::VolumeManager::setConfigFile` | VolumeManager：设置 ConfigFile。 | 已注释 | unresolved 跳转目标未完全恢复（0x000129b2） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x129b8](0x129b8.c) | `volume::VolumeManager::setConfigFile` | VolumeManager：设置 ConfigFile。 | 已注释 | — |
 | [0x129cc](0x129cc.c) | `volume::VolumeManager::getServerVersion` | VolumeManager：读取 ServerVersion。 | 已注释 | — |
 | [0x129e4](0x129e4.c) | `volume::VolumeManager::getServerVersion` | 将调用转交给 getServerVersion。 | 已注释 | — |

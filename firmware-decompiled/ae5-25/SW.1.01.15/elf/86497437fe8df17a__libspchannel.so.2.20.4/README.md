@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、RegisterCallback。以下功能依据静态注释推断。
+共享库 · RegisterCallback、UnregisterCallback。以下功能依据静态注释推断。
 
-- [0x120b8](functions/0x120b8.c) ELF 退出清理，0x230b8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x12028 调用 \_\_cxa\_finalize，再调用 0x12058 并将该字节置 1。
-- [0x12034](functions/0x12034.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x120fc](functions/0x120fc.c) 直接返回常量 0。
+- [0x12100](functions/0x12100.c) 直接返回常量 0。
+- [0x12104](functions/0x12104.c) 原样返回传入的 param\_1。
 
 ## 调用线索
 
-[0x120b8](functions/0x120b8.c) → [0x12058](functions/0x12058.c) · [0x11e8c](functions/0x11e8c.c) → [0x12034](functions/0x12034.c)
+[0x11e8c](functions/0x11e8c.c) → [0x12034](functions/0x12034.c) · [0x120b8](functions/0x120b8.c) → [0x12058](functions/0x12058.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `86497437fe8df17a` 和地址查找待复核项。

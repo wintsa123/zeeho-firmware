@@ -36,8 +36,8 @@
 | [0x41d88a54](0x41d88a54.c) | `__libc_start_main` | 启动 C 运行时并调用主函数。 | 已注释 | — |
 | [0x41d88bf0](0x41d88bf0.c) | `gnu_get_libc_release` | 功能未能确认。 | 待确认 | — |
 | [0x41d88bfc](0x41d88bfc.c) | `gnu_get_libc_version` | 返回表达式 &amp;DAT\_41e41d0c 的值。 | 已注释 | — |
-| [0x41d88c08](0x41d88c08.c) | `entry` | 功能未能确认；可见对 write、\_Exit 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41d88c38） |
-| [0x41d88cc8](0x41d88cc8.c) | `FUN_41d88cc8` | 功能未能确认；通过 DAT\_41e62370 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41d88ce6） |
+| [0x41d88c08](0x41d88c08.c) | `entry` | 功能未能确认；可见对 write、\_Exit 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41d88c38） .text Thumb，入口 ldr r1, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x41d88cc8](0x41d88cc8.c) | `FUN_41d88cc8` | 功能未能确认；通过 DAT\_41e62370 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41d88ce6） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41d88d10](0x41d88d10.c) | `FUN_41d88d10` | 将调用转交给 software\_interrupt。 | 已注释 | — |
 | [0x41d88d18](0x41d88d18.c) | `__errno_location` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x41d88d2c](0x41d88d2c.c) | `__aeabi_assert` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
@@ -69,7 +69,7 @@
 | [0x41d8a43c](0x41d8a43c.c) | `FUN_41d8a43c` | 功能未能确认；可见对 strtol、SBORROW4 的调用。 | 待确认 | — |
 | [0x41d8a650](0x41d8a650.c) | `FUN_41d8a650` | 功能未能确认；可见对 memcpy、tsearch 的调用。 | 待确认 | — |
 | [0x41d8a6a0](0x41d8a6a0.c) | `FUN_41d8a6a0` | 功能未能确认；可见对 coprocessor\_movefromRt、mempcpy 的调用。 | 待确认 | — |
-| [0x41d8a9c8](0x41d8a9c8.c) | `FUN_41d8a9c8` | 功能未能确认；可见对 DAT\_41e6237c 执行掩码为 2 的按位或操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41d8a9ee） |
+| [0x41d8a9c8](0x41d8a9c8.c) | `FUN_41d8a9c8` | 功能未能确认；可见对 DAT\_41e6237c 执行掩码为 2 的按位或操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41d8a9ee） .text Thumb，入口 ldr r3, \[pc, #0x40\]。核对间接跳转目标及返回寄存器 |
 | [0x41d8aa28](0x41d8aa28.c) | `FUN_41d8aa28` | 功能未能确认；可见对 strcmp、\_\_assert\_fail 的调用。 | 待确认 | — |
 | [0x41d8aabc](0x41d8aabc.c) | `FUN_41d8aabc` | 功能未能确认；可见对 \_\_assert\_fail、\_dl\_mcount\_wrapper\_check 的调用。 | 待确认 | — |
 | [0x41d8afb0](0x41d8afb0.c) | `FUN_41d8afb0` | 功能未能确认；可见对 \_\_assert\_fail、\_dl\_mcount\_wrapper\_check 的调用。 | 待确认 | — |
@@ -145,7 +145,7 @@
 | [0x41d92b50](0x41d92b50.c) | `__ctype_toupper_loc` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x41d92b64](0x41d92b64.c) | `__ctype_tolower_loc` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x41d92b78](0x41d92b78.c) | `__ctype_init` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x41d92bc8](0x41d92bc8.c) | `FUN_41d92bc8` | 功能未能确认；可见比较两个字符串、复制字符串并分配存储空间的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41d92ce2） |
+| [0x41d92bc8](0x41d92bc8.c) | `FUN_41d92bc8` | 功能未能确认；可见比较两个字符串、复制字符串并分配存储空间的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41d92ce2） .text Thumb，入口 ldr r3, \[pc, #0x2bc\]。核对间接跳转目标及返回寄存器 |
 | [0x41d92ed0](0x41d92ed0.c) | `bindtextdomain` | 功能未能确认；函数体调用了 FUN\_41d92bc8。 | 待确认 | — |
 | [0x41d92ef8](0x41d92ef8.c) | `bind_textdomain_codeset` | 功能未能确认；函数体调用了 FUN\_41d92bc8。 | 待确认 | — |
 | [0x41d92f20](0x41d92f20.c) | `dcgettext` | 将调用转交给 FUN\_41d93954。 | 已注释 | — |
@@ -200,7 +200,7 @@
 | [0x41d972a0](0x41d972a0.c) | `_setjmp` | 调用 \_\_sigsetjmp 并返回其结果。 | 已注释 | — |
 | [0x41d972a8](0x41d972a8.c) | `siglongjmp` | 功能未能确认；可见对 sigprocmask 的调用。 | 待确认 | — |
 | [0x41d972e0](0x41d972e0.c) | `FUN_41d972e0` | 功能未能确认；可见对 coprocessor\_loadlong 的调用。 | 待确认 | — |
-| [0x41d97358](0x41d97358.c) | `FUN_41d97358` | 功能未能确认；通过 DAT\_41e64640 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41d97380） |
+| [0x41d97358](0x41d97358.c) | `FUN_41d97358` | 功能未能确认；通过 DAT\_41e64640 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41d97380） .text Thumb，入口 ldr r3, \[pc, #0x28\]。核对间接跳转目标及返回寄存器 |
 | [0x41d973f4](0x41d973f4.c) | `ssignal` | 功能未能确认；可见对 coprocessor\_movefromRt、sigaction 的调用。 | 待确认 | — |
 | [0x41d97438](0x41d97438.c) | `raise` | 功能未能确认；可见对 memcpy、coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x41d974c8](0x41d974c8.c) | `killpg` | 功能未能确认；可见对 coprocessor\_movefromRt、kill 的调用。 | 待确认 | — |
@@ -469,13 +469,13 @@
 | [0x41dafa34](0x41dafa34.c) | `FUN_41dafa34` | 功能未能确认；可见对 wctrans、towctrans 的调用。 | 待确认 | — |
 | [0x41dafba8](0x41dafba8.c) | `FUN_41dafba8` | 功能未能确认；可见对 memmove、\_\_overflow 的调用。 | 待确认 | — |
 | [0x41dafc2c](0x41dafc2c.c) | `FUN_41dafc2c` | 功能未能确认；可见对 coprocessor\_movefromRt、\_\_libc\_scratch\_buffer\_grow\_preserve 的调用。 | 待确认 | — |
-| [0x41db1478](0x41db1478.c) | `FUN_41db1478` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41db2102、0x41db22fa） |
+| [0x41db1478](0x41db1478.c) | `FUN_41db1478` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41db2102、0x41db22fa） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41db3100](0x41db3100.c) | `FUN_41db3100` | 功能未能确认；可见对 coprocessor\_movefromRt、ExclusiveAccess 的调用。 | 待确认 | — |
 | [0x41db32bc](0x41db32bc.c) | `FUN_41db32bc` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x41db332c](0x41db332c.c) | `FUN_41db332c` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | — |
 | [0x41db33c8](0x41db33c8.c) | `FUN_41db33c8` | 功能未能确认；可见对 wctrans、towctrans 的调用。 | 待确认 | — |
 | [0x41db3548](0x41db3548.c) | `FUN_41db3548` | 功能未能确认；可见对 coprocessor\_movefromRt、\_\_libc\_scratch\_buffer\_grow\_preserve 的调用。 | 待确认 | — |
-| [0x41db4e70](0x41db4e70.c) | `FUN_41db4e70` | 功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | unresolved 跳转目标未完全恢复（0x41db58ba） |
+| [0x41db4e70](0x41db4e70.c) | `FUN_41db4e70` | 功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | unresolved 跳转目标未完全恢复（0x41db58ba） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对非连续块和共享尾段 |
 | [0x41db6c68](0x41db6c68.c) | `FUN_41db6c68` | 功能未能确认；可见对 coprocessor\_movefromRt、ExclusiveAccess 的调用。 | 待确认 | — |
 | [0x41db6e3c](0x41db6e3c.c) | `FUN_41db6e3c` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x41db6e98](0x41db6e98.c) | `FUN_41db6e98` | 功能未能确认；可见对 strchrnul 的调用。 | 待确认 | — |
@@ -509,7 +509,7 @@
 | [0x41db9358](0x41db9358.c) | `_IO_proc_open` | 功能未能确认；可见对 coprocessor\_movefromRt、pipe2 的调用。 | 待确认 | — |
 | [0x41db9644](0x41db9644.c) | `popen` | 功能未能确认；可见对 \_IO\_proc\_open、\_IO\_un\_link 的调用。 | 待确认 | — |
 | [0x41db9698](0x41db9698.c) | `puts` | 计算字符串长度并协调输出流访问，向标准输出写入字符串和换行。 | 已注释、重点复核 | — |
-| [0x41db97e8](0x41db97e8.c) | `FUN_41db97e8` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41db9842） |
+| [0x41db97e8](0x41db97e8.c) | `FUN_41db97e8` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41db9842） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41db98a0](0x41db98a0.c) | `_IO_seekoff` | 功能未能确认；可见对 coprocessor\_movefromRt、ExclusiveAccess 的调用。 | 待确认 | — |
 | [0x41db9978](0x41db9978.c) | `FUN_41db9978` | 功能未能确认；可见对 \_IO\_free\_backup\_area、\_IO\_free\_wbackup\_area 的调用。 | 待确认 | — |
 | [0x41db99dc](0x41db99dc.c) | `_IO_seekpos` | 功能未能确认；可见对 coprocessor\_movefromRt、ExclusiveAccess 的调用。 | 待确认 | — |
@@ -561,14 +561,14 @@
 | [0x41dbb244](0x41dbb244.c) | `_IO_wdefault_pbackfail` | 功能未能确认；可见对 wmemcpy 的调用。 | 待确认 | — |
 | [0x41dbb320](0x41dbb320.c) | `_IO_wdefault_finish` | 功能未能确认；可见对 \_IO\_un\_link 的调用。 | 待确认 | — |
 | [0x41dbb364](0x41dbb364.c) | `_IO_wdefault_uflow` | 功能未能确认；通过 iVar2 + 0x10 处的函数指针间接调用。 | 待确认 | — |
-| [0x41dbb3a0](0x41dbb3a0.c) | `__woverflow` | 功能未能确认；通过 iVar1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dbb3c8、0x41dbb3e0） |
+| [0x41dbb3a0](0x41dbb3a0.c) | `__woverflow` | 功能未能确认；通过 iVar1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dbb3c8、0x41dbb3e0） .text Thumb，入口 ldr r3, \[r0, #0x6c\]。核对间接跳转目标及返回寄存器 |
 | [0x41dbb3ec](0x41dbb3ec.c) | `_IO_wdefault_xsputn` | 功能未能确认；可见对 wmempcpy、\_\_woverflow 的调用。 | 待确认 | — |
 | [0x41dbb470](0x41dbb470.c) | `_IO_wdoallocbuf` | 功能未能确认；可见对 \_IO\_wsetb 的调用。 | 待确认 | — |
 | [0x41dbb4a4](0x41dbb4a4.c) | `_IO_wdefault_doallocate` | 功能未能确认；可见对 \_IO\_wsetb 的调用。 | 待确认 | — |
 | [0x41dbb4cc](0x41dbb4cc.c) | `_IO_switch_to_wget_mode` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x41dbb518](0x41dbb518.c) | `_IO_free_wbackup_area` | 功能未能确认；可见将 0 写入 uVar4 偏移 0x20 处的操作。 | 待确认 | — |
-| [0x41dbb550](0x41dbb550.c) | `__wuflow` | 功能未能确认；可见对 \_IO\_switch\_to\_wget\_mode、\_IO\_free\_wbackup\_area 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dbb5c0） |
-| [0x41dbb620](0x41dbb620.c) | `__wunderflow` | 功能未能确认；可见对 \_IO\_switch\_to\_wget\_mode、\_IO\_free\_wbackup\_area 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dbb690） |
+| [0x41dbb550](0x41dbb550.c) | `__wuflow` | 功能未能确认；可见对 \_IO\_switch\_to\_wget\_mode、\_IO\_free\_wbackup\_area 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dbb5c0） .text Thumb，入口 ldr r3, \[r0, #0x6c\]。核对间接跳转目标及返回寄存器 |
+| [0x41dbb620](0x41dbb620.c) | `__wunderflow` | 功能未能确认；可见对 \_IO\_switch\_to\_wget\_mode、\_IO\_free\_wbackup\_area 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dbb690） .text Thumb，入口 ldr r3, \[r0, #0x6c\]。核对间接跳转目标及返回寄存器 |
 | [0x41dbb6e4](0x41dbb6e4.c) | `_IO_wdefault_xsgetn` | 功能未能确认；可见对 wmempcpy、\_\_wunderflow 的调用。 | 待确认 | — |
 | [0x41dbb760](0x41dbb760.c) | `_IO_sputbackwc` | 功能未能确认；通过 uVar2 + 0x18 处的函数指针间接调用。 | 待确认 | — |
 | [0x41dbb7bc](0x41dbb7bc.c) | `_IO_sungetwc` | 功能未能确认；函数体调用了 FUN\_41dbf290。 | 待确认 | — |
@@ -586,7 +586,7 @@
 | [0x41dbbe6c](0x41dbbe6c.c) | `_IO_wfile_underflow` | 功能未能确认；可见对 coprocessor\_movefromRt、memmove 的调用。 | 待确认 | — |
 | [0x41dbc2e8](0x41dbc2e8.c) | `FUN_41dbc2e8` | 功能未能确认；可见调用方 \_IO\_wfile\_seekoff。 | 待确认 | — |
 | [0x41dbc380](0x41dbc380.c) | `_IO_wfile_seekoff` | 功能未能确认；可见对 CARRY4、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x41dbca28](0x41dbca28.c) | `FUN_41dbca28` | 功能未能确认；函数体调用了 FUN\_41dbfdf8。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dbca42） |
+| [0x41dbca28](0x41dbca28.c) | `FUN_41dbca28` | 功能未能确认；函数体调用了 FUN\_41dbfdf8。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dbca42） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41dbcb34](0x41dbcb34.c) | `_IO_wdo_write` | 功能未能确认；可见对 \_IO\_do\_write 的调用。 | 待确认 | — |
 | [0x41dbcc5c](0x41dbcc5c.c) | `_IO_wfile_overflow` | 功能未能确认；可见对 coprocessor\_movefromRt、\_IO\_wdoallocbuf 的调用。 | 待确认 | — |
 | [0x41dbcdf4](0x41dbcdf4.c) | `_IO_wfile_sync` | 功能未能确认；可见对 \_IO\_do\_write、\_IO\_wdo\_write 的调用。 | 待确认 | — |
@@ -673,15 +673,15 @@
 | [0x41dbfaa8](0x41dbfaa8.c) | `FUN_41dbfaa8` | 功能未能确认；可见对 getpagesize、munmap 的调用。 | 待确认 | — |
 | [0x41dbfc3c](0x41dbfc3c.c) | `_IO_file_seek` | 调用 lseek64 并返回其结果。 | 已注释 | — |
 | [0x41dbfc9c](0x41dbfc9c.c) | `FUN_41dbfc9c` | 功能未能确认；可见对 SBORROW4、mmap64 的调用。 | 待确认 | — |
-| [0x41dbfdf8](0x41dbfdf8.c) | `FUN_41dbfdf8` | 功能未能确认；通过 iVar1 + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dbfe1c、0x41dbfe2a） |
-| [0x41dbfe34](0x41dbfe34.c) | `FUN_41dbfe34` | 功能未能确认；通过 iVar1 + 0x20 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dbfe66） |
+| [0x41dbfdf8](0x41dbfdf8.c) | `FUN_41dbfdf8` | 功能未能确认；通过 iVar1 + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dbfe1c、0x41dbfe2a） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41dbfe34](0x41dbfe34.c) | `FUN_41dbfe34` | 功能未能确认；通过 iVar1 + 0x20 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dbfe66） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41dbfe78](0x41dbfe78.c) | `_IO_file_seekoff` | 功能未能确认；可见对 CARRY4、\_IO\_doallocbuf 的调用。 | 待确认 | — |
 | [0x41dc033c](0x41dc033c.c) | `_IO_file_stat` | 将调用转交给 \_\_fxstat64。 | 已注释 | — |
 | [0x41dc0348](0x41dc0348.c) | `_IO_file_write` | 功能未能确认；可见对 write、\_\_write\_nocancel 的调用。 | 待确认 | — |
 | [0x41dc03a8](0x41dc03a8.c) | `FUN_41dc03a8` | 功能未能确认；可见对 mempcpy 的调用。 | 待确认 | — |
 | [0x41dc05b4](0x41dc05b4.c) | `FUN_41dc05b4` | 功能未能确认；可见对 CARRY4、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x41dc06a4](0x41dc06a4.c) | `FUN_41dc06a4` | 功能未能确认；通过 uVar2 + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc06f0） |
-| [0x41dc06b0](0x41dc06b0.c) | `FUN_41dc06b0` | 功能未能确认；通过 uVar2 + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc06f0） |
+| [0x41dc06a4](0x41dc06a4.c) | `FUN_41dc06a4` | 功能未能确认；通过 uVar2 + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc06f0） .text Thumb，入口 ldrd r3, r2, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc06b0](0x41dc06b0.c) | `FUN_41dc06b0` | 功能未能确认；通过 uVar2 + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc06f0） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41dc0700](0x41dc0700.c) | `_IO_file_read` | 功能未能确认；可见对 \_\_read\_nocancel、read 的调用。 | 待确认 | — |
 | [0x41dc0710](0x41dc0710.c) | `_IO_file_xsputn` | 功能未能确认；可见对 mempcpy、\_IO\_default\_xsputn 的调用。 | 待确认 | — |
 | [0x41dc0820](0x41dc0820.c) | `FUN_41dc0820` | 功能未能确认；可见对 \_IO\_link\_in 的调用。 | 待确认 | — |
@@ -702,14 +702,14 @@
 | [0x41dc1704](0x41dc1704.c) | `FUN_41dc1704` | 功能未能确认；可见调用方 \_IO\_seekmark。 | 待确认 | — |
 | [0x41dc1724](0x41dc1724.c) | `_IO_switch_to_get_mode` | 功能未能确认；函数体调用了 FUN\_41dbf290。 | 待确认 | — |
 | [0x41dc178c](0x41dc178c.c) | `_IO_free_backup_area` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x41dc17ac](0x41dc17ac.c) | `__overflow` | 功能未能确认；通过 iVar1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc17d6、0x41dc17ec） |
-| [0x41dc17f8](0x41dc17f8.c) | `__underflow` | 功能未能确认；可见对 \_IO\_switch\_to\_get\_mode、\_IO\_free\_backup\_area 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc1842） |
-| [0x41dc1888](0x41dc1888.c) | `__uflow` | 功能未能确认；可见对 \_IO\_switch\_to\_get\_mode、\_IO\_free\_backup\_area 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc18da） |
+| [0x41dc17ac](0x41dc17ac.c) | `__overflow` | 功能未能确认；通过 iVar1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc17d6、0x41dc17ec） .text Thumb，入口 ldr r3, \[r0, #0x6c\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc17f8](0x41dc17f8.c) | `__underflow` | 功能未能确认；可见对 \_IO\_switch\_to\_get\_mode、\_IO\_free\_backup\_area 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc1842） .text Thumb，入口 ldr r3, \[r0, #0x6c\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc1888](0x41dc1888.c) | `__uflow` | 功能未能确认；可见对 \_IO\_switch\_to\_get\_mode、\_IO\_free\_backup\_area 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc18da） .text Thumb，入口 ldr r3, \[r0, #0x6c\]。核对间接跳转目标及返回寄存器 |
 | [0x41dc1928](0x41dc1928.c) | `_IO_setb` | 功能未能确认；检查条件 param\_4 == 0。 | 待确认 | — |
 | [0x41dc1960](0x41dc1960.c) | `_IO_doallocbuf` | 功能未能确认；检查条件 param\_1\[7\] != 0。 | 待确认 | — |
 | [0x41dc19dc](0x41dc19dc.c) | `_IO_default_uflow` | 功能未能确认；通过 iVar3 + 0x10 处的函数指针间接调用。 | 待确认 | — |
 | [0x41dc1a18](0x41dc1a18.c) | `_IO_default_xsputn` | 功能未能确认；可见对 mempcpy 的调用。 | 待确认 | — |
-| [0x41dc1ab0](0x41dc1ab0.c) | `_IO_sgetn` | 功能未能确认；通过 iVar2 + 0x20 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc1ad0、0x41dc1aea） |
+| [0x41dc1ab0](0x41dc1ab0.c) | `_IO_sgetn` | 功能未能确认；通过 iVar2 + 0x20 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc1ad0、0x41dc1aea） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41dc1af4](0x41dc1af4.c) | `_IO_default_xsgetn` | 功能未能确认；可见对 mempcpy、\_\_underflow 的调用。 | 待确认 | — |
 | [0x41dc1b5c](0x41dc1b5c.c) | `FUN_41dc1b5c` | 功能未能确认；通过 uVar3 + 0x30 处的函数指针间接调用。 | 待确认 | — |
 | [0x41dc1bfc](0x41dc1bfc.c) | `FUN_41dc1bfc` | 功能未能确认；函数体调用了 FUN\_41dbf290。 | 待确认 | — |
@@ -752,36 +752,36 @@
 | [0x41dc2ab8](0x41dc2ab8.c) | `FUN_41dc2ab8` | 功能未能确认；可见调用方 \_IO\_str\_seekoff。 | 待确认 | — |
 | [0x41dc2acc](0x41dc2acc.c) | `_IO_str_seekoff` | 功能未能确认；可见对 SBORROW4、coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x41dc2cb4](0x41dc2cb4.c) | `__libc_alloca_cutoff` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x41dc2ce4](0x41dc2ce4.c) | `pthread_equal` | 功能未能确认；通过 DAT\_41e64618 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2d04） |
-| [0x41dc2d1c](0x41dc2d1c.c) | `pthread_attr_destroy` | 功能未能确认；通过 DAT\_41e645ac ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2d36） |
-| [0x41dc2d4c](0x41dc2d4c.c) | `pthread_attr_init` | 功能未能确认；通过 DAT\_41e645b4 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2d66） |
-| [0x41dc2d7c](0x41dc2d7c.c) | `pthread_attr_getdetachstate` | 功能未能确认；通过 DAT\_41e645b8 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2d9c） |
-| [0x41dc2db4](0x41dc2db4.c) | `pthread_attr_setdetachstate` | 功能未能确认；通过 DAT\_41e645bc ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2dd4） |
-| [0x41dc2dec](0x41dc2dec.c) | `pthread_attr_getinheritsched` | 功能未能确认；通过 DAT\_41e645c0 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2e0c） |
-| [0x41dc2e24](0x41dc2e24.c) | `pthread_attr_setinheritsched` | 功能未能确认；通过 DAT\_41e645c4 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2e44） |
-| [0x41dc2e5c](0x41dc2e5c.c) | `pthread_attr_getschedparam` | 功能未能确认；通过 DAT\_41e645c8 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2e7c） |
-| [0x41dc2e94](0x41dc2e94.c) | `pthread_attr_setschedparam` | 功能未能确认；通过 DAT\_41e645cc ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2eb4） |
-| [0x41dc2ecc](0x41dc2ecc.c) | `pthread_attr_getschedpolicy` | 功能未能确认；通过 DAT\_41e645d0 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2eec） |
-| [0x41dc2f04](0x41dc2f04.c) | `pthread_attr_setschedpolicy` | 功能未能确认；通过 DAT\_41e645d4 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2f24） |
-| [0x41dc2f3c](0x41dc2f3c.c) | `pthread_attr_getscope` | 功能未能确认；通过 DAT\_41e645d8 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2f5c） |
-| [0x41dc2f74](0x41dc2f74.c) | `pthread_attr_setscope` | 功能未能确认；通过 DAT\_41e645dc ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2f94） |
-| [0x41dc2fac](0x41dc2fac.c) | `pthread_condattr_destroy` | 功能未能确认；通过 DAT\_41e645e0 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2fc6） |
-| [0x41dc2fdc](0x41dc2fdc.c) | `pthread_condattr_init` | 功能未能确认；通过 DAT\_41e645e4 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2ff6） |
-| [0x41dc300c](0x41dc300c.c) | `pthread_cond_broadcast` | 功能未能确认；通过 DAT\_41e645e8 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc3026） |
-| [0x41dc303c](0x41dc303c.c) | `pthread_cond_destroy` | 功能未能确认；通过 DAT\_41e645ec ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc3056） |
-| [0x41dc306c](0x41dc306c.c) | `pthread_cond_init` | 功能未能确认；通过 DAT\_41e645f0 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc308c） |
-| [0x41dc30a4](0x41dc30a4.c) | `pthread_cond_signal` | 通知条件变量的等待者。 | 已注释 | unresolved 跳转目标未完全恢复（0x41dc30be） |
-| [0x41dc30d4](0x41dc30d4.c) | `pthread_cond_wait` | 等待条件变量。 | 已注释 | unresolved 跳转目标未完全恢复（0x41dc30f4） |
-| [0x41dc310c](0x41dc310c.c) | `pthread_cond_timedwait` | 功能未能确认；通过 DAT\_41e645fc ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc312a） |
+| [0x41dc2ce4](0x41dc2ce4.c) | `pthread_equal` | 功能未能确认；通过 DAT\_41e64618 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2d04） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc2d1c](0x41dc2d1c.c) | `pthread_attr_destroy` | 功能未能确认；通过 DAT\_41e645ac ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2d36） .text Thumb，入口 ldr r3, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc2d4c](0x41dc2d4c.c) | `pthread_attr_init` | 功能未能确认；通过 DAT\_41e645b4 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2d66） .text Thumb，入口 ldr r3, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc2d7c](0x41dc2d7c.c) | `pthread_attr_getdetachstate` | 功能未能确认；通过 DAT\_41e645b8 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2d9c） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc2db4](0x41dc2db4.c) | `pthread_attr_setdetachstate` | 功能未能确认；通过 DAT\_41e645bc ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2dd4） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc2dec](0x41dc2dec.c) | `pthread_attr_getinheritsched` | 功能未能确认；通过 DAT\_41e645c0 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2e0c） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc2e24](0x41dc2e24.c) | `pthread_attr_setinheritsched` | 功能未能确认；通过 DAT\_41e645c4 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2e44） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc2e5c](0x41dc2e5c.c) | `pthread_attr_getschedparam` | 功能未能确认；通过 DAT\_41e645c8 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2e7c） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc2e94](0x41dc2e94.c) | `pthread_attr_setschedparam` | 功能未能确认；通过 DAT\_41e645cc ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2eb4） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc2ecc](0x41dc2ecc.c) | `pthread_attr_getschedpolicy` | 功能未能确认；通过 DAT\_41e645d0 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2eec） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc2f04](0x41dc2f04.c) | `pthread_attr_setschedpolicy` | 功能未能确认；通过 DAT\_41e645d4 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2f24） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc2f3c](0x41dc2f3c.c) | `pthread_attr_getscope` | 功能未能确认；通过 DAT\_41e645d8 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2f5c） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc2f74](0x41dc2f74.c) | `pthread_attr_setscope` | 功能未能确认；通过 DAT\_41e645dc ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2f94） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc2fac](0x41dc2fac.c) | `pthread_condattr_destroy` | 功能未能确认；通过 DAT\_41e645e0 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2fc6） .text Thumb，入口 ldr r3, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc2fdc](0x41dc2fdc.c) | `pthread_condattr_init` | 功能未能确认；通过 DAT\_41e645e4 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc2ff6） .text Thumb，入口 ldr r3, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc300c](0x41dc300c.c) | `pthread_cond_broadcast` | 功能未能确认；通过 DAT\_41e645e8 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc3026） .text Thumb，入口 ldr r3, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc303c](0x41dc303c.c) | `pthread_cond_destroy` | 功能未能确认；通过 DAT\_41e645ec ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc3056） .text Thumb，入口 ldr r3, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc306c](0x41dc306c.c) | `pthread_cond_init` | 功能未能确认；通过 DAT\_41e645f0 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc308c） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc30a4](0x41dc30a4.c) | `pthread_cond_signal` | 通知条件变量的等待者。 | 已注释 | unresolved 跳转目标未完全恢复（0x41dc30be） .text Thumb，入口 ldr r3, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc30d4](0x41dc30d4.c) | `pthread_cond_wait` | 等待条件变量。 | 已注释 | unresolved 跳转目标未完全恢复（0x41dc30f4） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc310c](0x41dc310c.c) | `pthread_cond_timedwait` | 功能未能确认；通过 DAT\_41e645fc ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc312a） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
 | [0x41dc3144](0x41dc3144.c) | `pthread_exit` | 功能未能确认；可见对 exit 的调用。 | 待确认 | — |
-| [0x41dc3178](0x41dc3178.c) | `pthread_getschedparam` | 功能未能确认；通过 DAT\_41e64620 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc3196） |
-| [0x41dc31b0](0x41dc31b0.c) | `pthread_setschedparam` | 功能未能确认；通过 DAT\_41e64624 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc31ce） |
-| [0x41dc31e8](0x41dc31e8.c) | `pthread_mutex_destroy` | 功能未能确认；通过 DAT\_41e64628 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc3202） |
-| [0x41dc3218](0x41dc3218.c) | `pthread_mutex_init` | 功能未能确认；通过 DAT\_41e6462c ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc323a） |
-| [0x41dc3250](0x41dc3250.c) | `pthread_mutex_lock` | 获取互斥锁。 | 已注释 | unresolved 跳转目标未完全恢复（0x41dc326c） |
-| [0x41dc3284](0x41dc3284.c) | `pthread_mutex_unlock` | 释放互斥锁。 | 已注释 | unresolved 跳转目标未完全恢复（0x41dc32a0） |
-| [0x41dc32b8](0x41dc32b8.c) | `pthread_setcancelstate` | 功能未能确认；通过 DAT\_41e64638 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc32da） |
-| [0x41dc32f0](0x41dc32f0.c) | `pthread_setcanceltype` | 功能未能确认；通过 DAT\_41e6463c ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc3312） |
+| [0x41dc3178](0x41dc3178.c) | `pthread_getschedparam` | 功能未能确认；通过 DAT\_41e64620 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc3196） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc31b0](0x41dc31b0.c) | `pthread_setschedparam` | 功能未能确认；通过 DAT\_41e64624 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc31ce） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc31e8](0x41dc31e8.c) | `pthread_mutex_destroy` | 功能未能确认；通过 DAT\_41e64628 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc3202） .text Thumb，入口 ldr r3, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc3218](0x41dc3218.c) | `pthread_mutex_init` | 功能未能确认；通过 DAT\_41e6462c ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc323a） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc3250](0x41dc3250.c) | `pthread_mutex_lock` | 获取互斥锁。 | 已注释 | unresolved 跳转目标未完全恢复（0x41dc326c） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc3284](0x41dc3284.c) | `pthread_mutex_unlock` | 释放互斥锁。 | 已注释 | unresolved 跳转目标未完全恢复（0x41dc32a0） .text Thumb，入口 ldr r3, \[pc, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc32b8](0x41dc32b8.c) | `pthread_setcancelstate` | 功能未能确认；通过 DAT\_41e64638 ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc32da） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc32f0](0x41dc32f0.c) | `pthread_setcanceltype` | 功能未能确认；通过 DAT\_41e6463c ^ \_\_pointer\_chk\_guard 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc3312） .text Thumb，入口 ldr r3, \[pc, #0x24\]。核对间接跳转目标及返回寄存器 |
 | [0x41dc3328](0x41dc3328.c) | `FUN_41dc3328` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
 | [0x41dc335c](0x41dc335c.c) | `FUN_41dc335c` | 功能未能确认；可见对 coprocessor\_movefromRt、ExclusiveAccess 的调用。 | 待确认 | — |
 | [0x41dc33cc](0x41dc33cc.c) | `FUN_41dc33cc` | 功能未能确认；可见对 coprocessor\_movefromRt、ExclusiveAccess 的调用。 | 待确认 | — |
@@ -825,9 +825,9 @@
 | [0x41dc6f0c](0x41dc6f0c.c) | `FUN_41dc6f0c` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x41dc6ffc](0x41dc6ffc.c) | `malloc` | 分配堆内存。 | 已注释 | — |
 | [0x41dc7224](0x41dc7224.c) | `FUN_41dc7224` | 调用 malloc 分配堆内存。 | 已注释 | — |
-| [0x41dc7248](0x41dc7248.c) | `FUN_41dc7248` | 功能未能确认；可见对 coprocessor\_movefromRt、DataMemoryBarrier 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc7340） |
-| [0x41dc7458](0x41dc7458.c) | `free` | 释放堆内存。 | 已注释 | unresolved 跳转目标未完全恢复（0x41dc74e2） |
-| [0x41dc7624](0x41dc7624.c) | `realloc` | 调整已分配内存的大小。 | 已注释 | unresolved 跳转目标未完全恢复（0x41dc7792） |
+| [0x41dc7248](0x41dc7248.c) | `FUN_41dc7248` | 功能未能确认；可见对 coprocessor\_movefromRt、DataMemoryBarrier 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41dc7340） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41dc7458](0x41dc7458.c) | `free` | 释放堆内存。 | 已注释 | unresolved 跳转目标未完全恢复（0x41dc74e2） .text Thumb，入口 ldr r3, \[pc, #0xc0\]。核对间接跳转目标及返回寄存器 |
+| [0x41dc7624](0x41dc7624.c) | `realloc` | 调整已分配内存的大小。 | 已注释 | unresolved 跳转目标未完全恢复（0x41dc7792） .text Thumb，入口 ldr r3, \[pc, #0x260\]。核对间接跳转目标及返回寄存器 |
 | [0x41dc78f4](0x41dc78f4.c) | `aligned_alloc` | 将调用转交给 FUN\_41dc7248，不传入参数。 | 已注释 | — |
 | [0x41dc7900](0x41dc7900.c) | `valloc` | 功能未能确认；函数体调用了 FUN\_41dc4000、FUN\_41dc7248。 | 待确认 | — |
 | [0x41dc7938](0x41dc7938.c) | `pvalloc` | 功能未能确认；可见对 CARRY4、coprocessor\_movefromRt 的调用。 | 待确认 | — |
@@ -1129,7 +1129,7 @@
 | [0x41ddf244](0x41ddf244.c) | `FUN_41ddf244` | 功能未能确认；可见对 wcslen、wmemset 的调用。 | 待确认 | — |
 | [0x41de0df0](0x41de0df0.c) | `wcsftime_l` | 调用 FUN\_41ddf244 并返回其结果。 | 已注释 | — |
 | [0x41de0e10](0x41de0e10.c) | `timespec_get` | 功能未能确认；检查条件 param\_2 != 1。 | 待确认 | — |
-| [0x41de0e74](0x41de0e74.c) | `FUN_41de0e74` | 功能未能确认；可见对 calloc、realloc 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41de0ed0） |
+| [0x41de0e74](0x41de0e74.c) | `FUN_41de0e74` | 功能未能确认；可见对 calloc、realloc 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41de0ed0） .text Thumb，入口 ldr r3, \[pc, #0x180\]。核对间接跳转目标及返回寄存器 |
 | [0x41de101c](0x41de101c.c) | `FUN_41de101c` | 功能未能确认；可见对 SBORROW4 的调用。 | 待确认 | — |
 | [0x41de10d0](0x41de10d0.c) | `FUN_41de10d0` | 功能未能确认；函数体调用了 FUN\_41de0e74。 | 待确认 | — |
 | [0x41de1104](0x41de1104.c) | `FUN_41de1104` | 功能未能确认；可见分配清零的内存、计算字符串长度的操作。 | 待确认 | — |
@@ -1750,8 +1750,8 @@
 | [0x41e06c94](0x41e06c94.c) | `hcreate_r` | 功能未能确认；可见对 coprocessor\_movefromRt、calloc 的调用。 | 待确认 | — |
 | [0x41e06d28](0x41e06d28.c) | `hdestroy_r` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x41e06d50](0x41e06d50.c) | `hsearch_r` | 功能未能确认；可见对 strlen、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x41e06e9c](0x41e06e9c.c) | `FUN_41e06e9c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e06ee2、0x41e06ed8） |
-| [0x41e06ef8](0x41e06ef8.c) | `FUN_41e06ef8` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e06f3e、0x41e06f34） |
+| [0x41e06e9c](0x41e06e9c.c) | `FUN_41e06e9c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e06ee2、0x41e06ed8） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41e06ef8](0x41e06ef8.c) | `FUN_41e06ef8` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e06f3e、0x41e06f34） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x41e06f54](0x41e06f54.c) | `FUN_41e06f54` | 功能未能确认；检查 param\_1\[1\] 与掩码 0xfffffffe 按位与的结果是否为零。 | 待确认 | — |
 | [0x41e06f88](0x41e06f88.c) | `FUN_41e06f88` | 功能未能确认；检查条件 param\_6 == 1。 | 待确认 | — |
 | [0x41e070a4](0x41e070a4.c) | `tsearch` | 功能未能确认；检查 uVar3 与掩码 0xfffffffe 按位与的结果是否为零。 | 待确认 | — |
@@ -2014,7 +2014,7 @@
 | [0x41e0e624](0x41e0e624.c) | `FUN_41e0e624` | 功能未能确认；可见对 \_\_assert\_fail、coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x41e0eaa0](0x41e0eaa0.c) | `FUN_41e0eaa0` | 功能未能确认；可见比较两个字符串的操作。 | 待确认 | — |
 | [0x41e0eaf0](0x41e0eaf0.c) | `FUN_41e0eaf0` | 功能未能确认；可见查找字符串中的字符的操作。 | 待确认 | — |
-| [0x41e0eb20](0x41e0eb20.c) | `FUN_41e0eb20` | 功能未能确认；通过 param\_3 + 0x14 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e0eb3c） |
+| [0x41e0eb20](0x41e0eb20.c) | `FUN_41e0eb20` | 功能未能确认；通过 param\_3 + 0x14 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e0eb3c） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41e0eb40](0x41e0eb40.c) | `FUN_41e0eb40` | 功能未能确认；可见对 dcgettext、strchrnul 的调用。 | 待确认 | — |
 | [0x41e0ec84](0x41e0ec84.c) | `FUN_41e0ec84` | 功能未能确认；可见对 dcgettext、strlen 的调用。 | 待确认 | — |
 | [0x41e0edfc](0x41e0edfc.c) | `FUN_41e0edfc` | 功能未能确认；检查条件 param\_2\[3\] == 0。 | 待确认 | — |
@@ -2288,7 +2288,7 @@
 | [0x41e1bee0](0x41e1bee0.c) | `FUN_41e1bee0` | 功能未能确认；可见对 coprocessor\_movefromRt、dcgettext 的调用。 | 待确认 | — |
 | [0x41e1c044](0x41e1c044.c) | `FUN_41e1c044` | 功能未能确认；可见对 strncasecmp、dcgettext 的调用。 | 待确认 | — |
 | [0x41e1c0f4](0x41e1c0f4.c) | `FUN_41e1c0f4` | 功能未能确认；可见对 getenv、fopen 的调用。 | 待确认 | — |
-| [0x41e1c3c8](0x41e1c3c8.c) | `FUN_41e1c3c8` | 功能未能确认；可见对 DAT\_41e63d88 执行掩码为 2 的按位或操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e1c3ec） |
+| [0x41e1c3c8](0x41e1c3c8.c) | `FUN_41e1c3c8` | 功能未能确认；可见对 DAT\_41e63d88 执行掩码为 2 的按位或操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e1c3ec） .text Thumb，入口 ldr r3, \[pc, #0x3c\]。核对间接跳转目标及返回寄存器 |
 | [0x41e1c424](0x41e1c424.c) | `FUN_41e1c424` | 功能未能确认；可见对 DataMemoryBarrier、coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x41e1c68c](0x41e1c68c.c) | `FUN_41e1c68c` | 功能未能确认；可见对 strlen、strcasecmp 的调用。 | 待确认 | — |
 | [0x41e1c6e8](0x41e1c6e8.c) | `FUN_41e1c6e8` | 功能未能确认；可见调用方 gethostbyaddr\_r。 | 待确认 | — |
@@ -2355,7 +2355,7 @@
 | [0x41e1eed0](0x41e1eed0.c) | `authnone_create` | 功能未能确认；可见对 DAT\_41e6402c 执行掩码为 2 的按位或操作。 | 待确认 | — |
 | [0x41e1ef38](0x41e1ef38.c) | `xdr_authunix_parms` | 功能未能确认；可见对 xdr\_u\_long、xdr\_string 的调用。 | 待确认 | — |
 | [0x41e1ef9c](0x41e1ef9c.c) | `bindresvport` | 功能未能确认；可见对 coprocessor\_movefromRt、getpid 的调用。 | 待确认 | — |
-| [0x41e1f170](0x41e1f170.c) | `FUN_41e1f170` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e1f190） |
+| [0x41e1f170](0x41e1f170.c) | `FUN_41e1f170` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e1f190） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41e1f198](0x41e1f198.c) | `FUN_41e1f198` | 功能未能确认；可见对 svc\_getreq、xdr\_replymsg 的调用。 | 待确认 | — |
 | [0x41e1f2e4](0x41e1f2e4.c) | `clntraw_create` | 功能未能确认；可见对 calloc、xdrmem\_create 的调用。 | 待确认 | — |
 | [0x41e1f394](0x41e1f394.c) | `callrpc` | 功能未能确认；可见对 calloc、strcmp 的调用。 | 待确认 | — |
@@ -2374,20 +2374,20 @@
 | [0x41e1fa58](0x41e1fa58.c) | `clnt_broadcast` | 功能未能确认；可见对 authunix\_create\_default、socket 的调用。 | 待确认 | — |
 | [0x41e1fecc](0x41e1fecc.c) | `xdr_rejected_reply` | 功能未能确认；可见对 xdr\_enum、xdr\_u\_long 的调用。 | 待确认 | — |
 | [0x41e1ff0c](0x41e1ff0c.c) | `xdr_opaque_auth` | 功能未能确认；可见对 xdr\_enum、xdr\_bytes 的调用。 | 待确认 | — |
-| [0x41e1ff30](0x41e1ff30.c) | `xdr_accepted_reply` | 功能未能确认；可见对 xdr\_opaque\_auth、xdr\_enum 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e1ff80） |
+| [0x41e1ff30](0x41e1ff30.c) | `xdr_accepted_reply` | 功能未能确认；可见对 xdr\_opaque\_auth、xdr\_enum 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e1ff80） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41e1ff84](0x41e1ff84.c) | `xdr_des_block` | 调用 xdr\_opaque 并返回其结果。 | 已注释 | — |
 | [0x41e1ff8c](0x41e1ff8c.c) | `xdr_replymsg` | 功能未能确认；可见对 xdr\_u\_long、xdr\_enum 的调用。 | 待确认 | — |
 | [0x41e1ffd0](0x41e1ffd0.c) | `xdr_callhdr` | 功能未能确认；可见对 xdr\_u\_long、xdr\_enum 的调用。 | 待确认 | — |
 | [0x41e20024](0x41e20024.c) | `_seterr_reply` | 功能未能确认；根据 uVar2 分派处理分支。 | 待确认 | — |
 | [0x41e200c4](0x41e200c4.c) | `xdr_callmsg` | 功能未能确认；可见对 memcpy、xdr\_opaque 的调用。 | 待确认 | — |
 | [0x41e2031c](0x41e2031c.c) | `_authenticate` | 功能未能确认；可见对 calloc、memcpy 的调用。 | 待确认 | — |
-| [0x41e20464](0x41e20464.c) | `FUN_41e20464` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e20486） |
-| [0x41e2048c](0x41e2048c.c) | `FUN_41e2048c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e204aa） |
+| [0x41e20464](0x41e20464.c) | `FUN_41e20464` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e20486） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41e2048c](0x41e2048c.c) | `FUN_41e2048c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e204aa） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41e204b0](0x41e204b0.c) | `FUN_41e204b0` | 功能未能确认；可见对 xdr\_replymsg 的调用。 | 待确认 | — |
 | [0x41e204ec](0x41e204ec.c) | `FUN_41e204ec` | 功能未能确认；可见对 xdr\_callmsg 的调用。 | 待确认 | — |
 | [0x41e20520](0x41e20520.c) | `svcraw_create` | 功能未能确认；可见对 calloc、xdrmem\_create 的调用。 | 待确认 | — |
 | [0x41e206c0](0x41e206c0.c) | `registerrpc` | 功能未能确认；可见对 dcgettext、asprintf 的调用。 | 待确认 | — |
-| [0x41e207f8](0x41e207f8.c) | `xdr_float` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e20810、0x41e20816） |
+| [0x41e207f8](0x41e207f8.c) | `xdr_float` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e20810、0x41e20816） .text Thumb，入口 ldr r2, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x41e20818](0x41e20818.c) | `xdr_double` | 功能未能确认。 | 待确认 | — |
 | [0x41e208ac](0x41e208ac.c) | `FUN_41e208ac` | 功能未能确认；可见调用方 xdrrec\_skiprecord。 | 待确认 | — |
 | [0x41e208fc](0x41e208fc.c) | `FUN_41e208fc` | 调用 free 释放堆内存。 | 已注释 | — |
@@ -2533,11 +2533,11 @@
 | [0x41e26c70](0x41e26c70.c) | `xdecrypt` | 功能未能确认；可见对 strlen、passwd2des 的调用。 | 待确认 | — |
 | [0x41e26d04](0x41e26d04.c) | `xdr_array` | 功能未能确认；可见对 xdr\_u\_int、calloc 的调用。 | 待确认 | — |
 | [0x41e26de8](0x41e26de8.c) | `xdr_vector` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x41e26e20](0x41e26e20.c) | `FUN_41e26e20` | 功能未能确认；检查 param\_3 与掩码 3 按位与的结果是否为零。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e26e60、0x41e26e80） |
+| [0x41e26e20](0x41e26e20.c) | `FUN_41e26e20` | 功能未能确认；检查 param\_3 与掩码 3 按位与的结果是否为零。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e26e60、0x41e26e80） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x41e26e8c](0x41e26e8c.c) | `xdr_free` | 功能未能确认。 | 待确认 | — |
 | [0x41e26ea0](0x41e26ea0.c) | `xdr_void` | 直接返回常量 1。 | 已注释 | — |
-| [0x41e26ea4](0x41e26ea4.c) | `xdr_long` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e26ebc、0x41e26ec2） |
-| [0x41e26ec4](0x41e26ec4.c) | `xdr_int` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e26ebc、0x41e26ec2） |
+| [0x41e26ea4](0x41e26ea4.c) | `xdr_long` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e26ebc、0x41e26ec2） .text Thumb，入口 ldr r2, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x41e26ec4](0x41e26ec4.c) | `xdr_int` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e26ebc、0x41e26ec2） .text Thumb，入口 b #0x41e26ea4。核对间接跳转目标及返回寄存器 |
 | [0x41e26ec8](0x41e26ec8.c) | `xdr_u_long` | 功能未能确认。 | 待确认 | — |
 | [0x41e26f08](0x41e26f08.c) | `xdr_u_int` | 功能未能确认。 | 待确认 | — |
 | [0x41e26f0c](0x41e26f0c.c) | `xdr_hyper` | 功能未能确认。 | 待确认 | — |
@@ -2549,19 +2549,19 @@
 | [0x41e27090](0x41e27090.c) | `xdr_char` | 功能未能确认；可见对 xdr\_long 的调用。 | 待确认 | — |
 | [0x41e270ac](0x41e270ac.c) | `xdr_u_char` | 功能未能确认；可见对 xdr\_u\_long 的调用。 | 待确认 | — |
 | [0x41e270c8](0x41e270c8.c) | `xdr_bool` | 功能未能确认。 | 待确认 | — |
-| [0x41e27118](0x41e27118.c) | `xdr_enum` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e26ebc、0x41e26ec2） |
+| [0x41e27118](0x41e27118.c) | `xdr_enum` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e26ebc、0x41e26ec2） .text Thumb，入口 b #0x41e26ea4。核对间接跳转目标及返回寄存器 |
 | [0x41e2711c](0x41e2711c.c) | `xdr_opaque` | 功能未能确认；函数体调用了 FUN\_41e26e20。 | 待确认 | — |
 | [0x41e27124](0x41e27124.c) | `xdr_bytes` | 功能未能确认；可见对 xdr\_u\_long、dcgettext 的调用。 | 待确认 | — |
 | [0x41e271d0](0x41e271d0.c) | `xdr_netobj` | 调用 xdr\_bytes 并返回其结果。 | 已注释 | — |
-| [0x41e271dc](0x41e271dc.c) | `xdr_union` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e2721c、0x41e27238） |
+| [0x41e271dc](0x41e271dc.c) | `xdr_union` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e2721c、0x41e27238） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x41e2723c](0x41e2723c.c) | `xdr_string` | 功能未能确认；可见对 strlen、xdr\_u\_long 的调用。 | 待确认 | — |
 | [0x41e27300](0x41e27300.c) | `xdr_wrapstring` | 功能未能确认；可见对 xdr\_string 的调用。 | 待确认 | — |
 | [0x41e27314](0x41e27314.c) | `xdr_int64_t` | 功能未能确认。 | 待确认 | — |
 | [0x41e2738c](0x41e2738c.c) | `xdr_quad_t` | 功能未能确认。 | 待确认 | — |
 | [0x41e27390](0x41e27390.c) | `xdr_uint64_t` | 功能未能确认。 | 待确认 | — |
 | [0x41e27404](0x41e27404.c) | `xdr_u_quad_t` | 功能未能确认。 | 待确认 | — |
-| [0x41e27408](0x41e27408.c) | `xdr_int32_t` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e27420、0x41e27426） |
-| [0x41e27428](0x41e27428.c) | `xdr_uint32_t` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e27440、0x41e27446） |
+| [0x41e27408](0x41e27408.c) | `xdr_int32_t` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e27420、0x41e27426） .text Thumb，入口 ldr r2, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x41e27428](0x41e27428.c) | `xdr_uint32_t` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e27440、0x41e27446） .text Thumb，入口 ldr r2, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x41e27448](0x41e27448.c) | `xdr_int16_t` | 功能未能确认。 | 待确认 | — |
 | [0x41e27490](0x41e27490.c) | `xdr_uint16_t` | 功能未能确认。 | 待确认 | — |
 | [0x41e274d4](0x41e274d4.c) | `xdr_int8_t` | 功能未能确认。 | 待确认 | — |
@@ -2657,13 +2657,13 @@
 | [0x41e2bd60](0x41e2bd60.c) | `dl_iterate_phdr` | 功能未能确认；可见对 VectorShiftRight、VectorSub 的调用。 | 待确认 | — |
 | [0x41e2be98](0x41e2be98.c) | `_dl_addr` | 功能未能确认；可见对 \_dl\_find\_dso\_for\_object 的调用。 | 待确认 | — |
 | [0x41e2c09c](0x41e2c09c.c) | `FUN_41e2c09c` | 功能未能确认；可见调用方 dl\_iterate\_phdr。 | 待确认 | — |
-| [0x41e2c0e0](0x41e2c0e0.c) | `_dl_mcount_wrapper` | 功能未能确认；间接跳转在伪代码中表示为通过 \_DAT\_41e651a8 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e2c0f6） |
-| [0x41e2c100](0x41e2c100.c) | `_dl_mcount_wrapper_check` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e2c12a） |
+| [0x41e2c0e0](0x41e2c0e0.c) | `_dl_mcount_wrapper` | 功能未能确认；间接跳转在伪代码中表示为通过 \_DAT\_41e651a8 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e2c0f6） .text Thumb，入口 ldr r3, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x41e2c100](0x41e2c100.c) | `_dl_mcount_wrapper_check` | 功能未能确认。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e2c12a） .text Thumb，入口 ldr r2, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
 | [0x41e2c228](0x41e2c228.c) | `FUN_41e2c228` | 功能未能确认；可见对 \_dl\_catch\_error 的调用。 | 待确认 | — |
 | [0x41e2c264](0x41e2c264.c) | `__libc_dlopen_mode` | 功能未能确认；函数体调用了 FUN\_41e2c228。 | 待确认 | — |
 | [0x41e2c2b4](0x41e2c2b4.c) | `__libc_dlsym` | 功能未能确认；通过 \_dl\_open\_hook + 4 处的函数指针间接调用。 | 待确认 | — |
 | [0x41e2c31c](0x41e2c31c.c) | `__libc_dlvsym` | 功能未能确认；检查条件 param\_3\[2\] != 0。 | 待确认 | — |
-| [0x41e2c3d8](0x41e2c3d8.c) | `__libc_dlclose` | 功能未能确认；通过 \_dl\_open\_hook + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e2c3f6） |
+| [0x41e2c3d8](0x41e2c3d8.c) | `__libc_dlclose` | 功能未能确认；通过 \_dl\_open\_hook + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e2c3f6） .text Thumb，入口 ldr r3, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x41e2c444](0x41e2c444.c) | `FUN_41e2c444` | 功能未能确认；可见对 \_dl\_find\_dso\_for\_object、coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x41e2c6d4](0x41e2c6d4.c) | `_dl_vsym` | 功能未能确认；检查条件 param\_3\[2\] != 0。 | 待确认 | — |
 | [0x41e2c738](0x41e2c738.c) | `_dl_sym` | 将调用转交给 FUN\_41e2c444，不传入参数。 | 已注释 | — |
@@ -2701,10 +2701,10 @@
 | [0x41e2edd8](0x41e2edd8.c) | `__nss_group_lookup` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x41e2edf0](0x41e2edf0.c) | `__nss_next` | 直接返回常量 0xffffffff。 | 已注释 | — |
 | [0x41e2edf8](0x41e2edf8.c) | `__nss_database_lookup` | 功能未能确认。 | 待确认 | — |
-| [0x41e2ee08](0x41e2ee08.c) | `FUN_41e2ee08` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e2ee38） |
+| [0x41e2ee08](0x41e2ee08.c) | `FUN_41e2ee08` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e2ee38） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
 | [0x41e2f064](0x41e2f064.c) | `FUN_41e2f064` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0x41e2f080](0x41e2f080.c) | `FUN_41e2f080` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e2f0c0） |
-| [0x41e2f086](0x41e2f086.c) | `FUN_41e2f086` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e2f0c0） |
+| [0x41e2f080](0x41e2f080.c) | `FUN_41e2f080` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e2f0c0） .text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段 |
+| [0x41e2f086](0x41e2f086.c) | `FUN_41e2f086` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e2f0c0） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x41e2f314](0x41e2f314.c) | `FUN_41e2f314` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
 | [0x41e2f63c](0x41e2f63c.c) | `FUN_41e2f63c` | 功能未能确认；可见对 CARRY4、LZCOUNT 的调用。 | 待确认 | — |
 | [0x41e2f6a8](0x41e2f6a8.c) | `FUN_41e2f6a8` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |

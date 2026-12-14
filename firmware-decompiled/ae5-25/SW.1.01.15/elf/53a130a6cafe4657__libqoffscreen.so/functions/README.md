@@ -6,7 +6,7 @@
 
 正文 444 · 未确认 157 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
-建议从 0x18c68 → 0x18cf4 → 0x1af9c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x18cf4 → 0x1af9c → 0x1b012 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -264,7 +264,7 @@
 | [0x18be4](0x18be4.c) | `FUN_00018be4` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x18c08](0x18c08.c) | `FUN_00018c08` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x18c34](0x18c34.c) | `FUN_00018c34` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x18c68](0x18c68.c) | `_FINI_0` | ELF 退出清理，0x3048c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x18b1c 调用 \_\_cxa\_finalize，再调用 0x18c08 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x18c68](0x18c68.c) | `_FINI_0` | ELF 退出清理，0x3048c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x18b1c 调用 \_\_cxa\_finalize，再调用 0x18c08 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x18ca8](0x18ca8.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x18cf4](0x18cf4.c) | `qt_plugin_query_metadata` | 返回表达式 &amp;DAT\_0001f760 的值。 | 已注释 | — |
 | [0x18d00](0x18d00.c) | `qt_plugin_instance` | 功能未能确认；可见对 DataMemoryBarrier、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
@@ -279,9 +279,9 @@
 | [0x18efe](0x18efe.c) | `FUN_00018efe` | 功能未能确认；可见对 QPlatformDrag::QPlatformDrag、QPlatformIntegration::screenAdded 的调用。 | 待确认 | — |
 | [0x18fc0](0x18fc0.c) | `FUN_00018fc0` | 功能未能确认；可见对 QPlatformDrag 的调用。 | 待确认 | — |
 | [0x18fe0](0x18fe0.c) | `FUN_00018fe0` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x18ff2](0x18ff2.c) | `FUN_00018ff2` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018ff8） |
-| [0x18ffc](0x18ffc.c) | `FUN_00018ffc` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019002） |
-| [0x19006](0x19006.c) | `FUN_00019006` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001900c） |
+| [0x18ff2](0x18ff2.c) | `FUN_00018ff2` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018ff8） .text Thumb，入口 cbz r0, #0x18ffa。核对间接跳转目标及返回寄存器 |
+| [0x18ffc](0x18ffc.c) | `FUN_00018ffc` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019002） .text Thumb，入口 cbz r0, #0x19004。核对间接跳转目标及返回寄存器 |
+| [0x19006](0x19006.c) | `FUN_00019006` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001900c） .text Thumb，入口 cbz r0, #0x1900e。核对间接跳转目标及返回寄存器 |
 | [0x19024](0x19024.c) | `FUN_00019024` | 功能未能确认；可见对 QPlatformWindow::window、QWindowSystemInterface::handleWindowActivated 的调用。 | 待确认 | — |
 | [0x190fe](0x190fe.c) | `FUN_000190fe` | 功能未能确认；可见对 QPlatformWindow::window、QWindow::flags 的调用。 | 待确认 | — |
 | [0x19120](0x19120.c) | `FUN_00019120` | 功能未能确认；函数体调用了 FUN\_0001950c。 | 待确认 | — |

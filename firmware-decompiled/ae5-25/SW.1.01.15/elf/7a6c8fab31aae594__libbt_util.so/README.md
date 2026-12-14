@@ -16,16 +16,18 @@
 
 蓝牙服务。以下功能依据静态注释推断。
 
-- [0x10890](functions/0x10890.c) ELF 退出清理，0x2205c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x107f4 调用 \_\_cxa\_finalize，再调用 0x10830 并将该字节置 1。
-- [0x1080c](functions/0x1080c.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x10b38](functions/0x10b38.c) 复制字符串并分配存储空间。
+- [0x10830](functions/0x10830.c) 直接返回，伪代码中未见其他操作。
+- [0x1085c](functions/0x1085c.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 
-[0x10890](functions/0x10890.c) → [0x10830](functions/0x10830.c) · [0x10728](functions/0x10728.c) → [0x1080c](functions/0x1080c.c)
+[0x10728](functions/0x10728.c) → [0x1080c](functions/0x1080c.c) · [0x10890](functions/0x10890.c) → [0x10830](functions/0x10830.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `7a6c8fab31aae594` 和地址查找待复核项。

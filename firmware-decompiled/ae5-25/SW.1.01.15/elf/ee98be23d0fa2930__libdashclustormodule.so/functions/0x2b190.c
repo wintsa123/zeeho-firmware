@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：经 +0x4cc 的电话接口设置系统音量。输入不超过 3 时原样传递，4 至 16 加 2，更高值封顶为 18。接口为空时跳过。
 // 名称：dashclutorModule_setCurrentVolume
 // 地址：0x2b190
 // 组件：libdashclustormodule.so
@@ -40,6 +40,7 @@ DashClustorModule::dashclutorModule_setCurrentVolume(DashClustorModule *this,int
   QDebug::~QDebug(aQStack_3c);
   QDebug::~QDebug(aQStack_44);
   if (*(Api_BtPhone **)(this + 0x4cc) != (Api_BtPhone *)0x0) {
+    // 0x2b232 和 0x2b236 均按有符号数比较，这里未设置下限。
     if (3 < param_1) {
       if (param_1 < 0x11) {
         param_1 = param_1 + 2;

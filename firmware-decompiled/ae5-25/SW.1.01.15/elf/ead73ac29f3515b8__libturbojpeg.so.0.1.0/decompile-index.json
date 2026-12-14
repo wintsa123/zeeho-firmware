@@ -626,7 +626,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000150e2）"
+      "flow_review": "跳转目标未完全恢复（0x000150e2）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #4]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x155c4",
@@ -768,7 +770,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0001ca7a）"
+      "flow_review": "跳转目标未完全恢复（0x0001ca7a）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x1cadc",
@@ -790,7 +794,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0001cbee）"
+      "flow_review": "跳转目标未完全恢复（0x0001cbee）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #4]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x1cff8",
@@ -832,7 +838,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0001e7e2）"
+      "flow_review": "跳转目标未完全恢复（0x0001e7e2）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x1e890",
@@ -964,7 +972,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0001f24c）"
+      "flow_review": "跳转目标未完全恢复（0x0001f24c）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #0x14]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x1f2b4",
@@ -976,7 +986,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0001f2b0）"
+      "flow_review": "跳转目标未完全恢复（0x0001f2b0）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 push.w {r3, r4, r5, r6, r7, r8, sb, lr}。核对非连续块和共享尾段"
     },
     {
       "address": "0x1f53c",
@@ -1188,7 +1200,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00021938）"
+      "flow_review": "跳转目标未完全恢复（0x00021938）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x21dfc",
@@ -1250,7 +1264,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000221c2）"
+      "flow_review": "跳转目标未完全恢复（0x000221c2）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r2, [r0, #0x14]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x22330",
@@ -1720,7 +1736,9 @@
       "unconfirmed": true,
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0002ad4c）"
+      "flow_review": "跳转目标未完全恢复（0x0002ad4c）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 cmp r2, #0xd。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x2ae94",
@@ -1772,7 +1790,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0002bbfe）"
+      "flow_review": "跳转目标未完全恢复（0x0002bbfe）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 cmp r2, #0xb。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x2bc5c",
@@ -1824,7 +1844,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0002c12c）"
+      "flow_review": "跳转目标未完全恢复（0x0002c12c）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #4]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x2c180",
@@ -2255,7 +2277,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00039b6e）"
+      "flow_review": "跳转目标未完全恢复（0x00039b6e）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x39f08",
@@ -2549,7 +2573,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0003cbf8）"
+      "flow_review": "跳转目标未完全恢复（0x0003cbf8）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r0]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x3cbfc",
@@ -2609,7 +2635,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0003d7ee）"
+      "flow_review": "跳转目标未完全恢复（0x0003d7ee）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x3d858",
@@ -3452,7 +3480,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0004e4b8）"
+      "flow_review": "跳转目标未完全恢复（0x0004e4b8）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x4e6e4",
@@ -3474,7 +3504,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0004e740）"
+      "flow_review": "跳转目标未完全恢复（0x0004e740）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段"
     },
     {
       "address": "0x4e706",
@@ -3486,7 +3518,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0004e740）"
+      "flow_review": "跳转目标未完全恢复（0x0004e740）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x4e994",

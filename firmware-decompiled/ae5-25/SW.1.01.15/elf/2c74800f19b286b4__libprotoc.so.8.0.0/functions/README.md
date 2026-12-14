@@ -6,7 +6,7 @@
 
 正文 1,367 · 未确认 468 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 8 · 已解释 0 · 剩余疑点 8
 
-建议从 0x363b0 → 0x3647c → 0x36480 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x3647c → 0x36480 → 0x36494 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -616,7 +616,7 @@
 | [0x3632c](0x3632c.c) | `FUN_0003632c` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x36350](0x36350.c) | `FUN_00036350` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x3637c](0x3637c.c) | `FUN_0003637c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x363b0](0x363b0.c) | `_FINI_0` | ELF 退出清理，0xa1afc 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x35e7c 调用 \_\_cxa\_finalize，再调用 0x36350 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x363b0](0x363b0.c) | `_FINI_0` | ELF 退出清理，0xa1afc 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x35e7c 调用 \_\_cxa\_finalize，再调用 0x36350 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x363f0](0x363f0.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x363f4](0x363f4.c) | `google::protobuf::compiler::GeneratorContext::OpenForInsert` | 功能未能确认；可见对 google::protobuf::internal::LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
 | [0x36438](0x36438.c) | `google::protobuf::compiler::GeneratorContext::ListParsedFiles` | 功能未能确认；可见对 google::protobuf::internal::LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
@@ -660,9 +660,9 @@
 | [0x3aa28](0x3aa28.c) | `google::protobuf::compiler::CommandLineInterface::Run` | 功能未能确认；可见对 Clear、ParseArguments 的调用。 | 待确认 | — |
 | [0x3b1b0](0x3b1b0.c) | `std::ctype<char>::do_widen` | 返回表达式 (int)param\_1 的值。 | 已注释 | — |
 | [0x3b1b4](0x3b1b4.c) | `google::protobuf::io::ErrorCollector::AddWarning` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0x3b1b8](0x3b1b8.c) | `google::protobuf::compiler::CommandLineInterface::MemoryOutputStream::Next` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003b1be） |
-| [0x3b1c0](0x3b1c0.c) | `google::protobuf::compiler::CommandLineInterface::MemoryOutputStream::BackUp` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003b1c6） |
-| [0x3b1c8](0x3b1c8.c) | `google::protobuf::compiler::CommandLineInterface::MemoryOutputStream::ByteCount` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003b1ce） |
+| [0x3b1b8](0x3b1b8.c) | `google::protobuf::compiler::CommandLineInterface::MemoryOutputStream::Next` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003b1be） .text Thumb，入口 ldr r0, \[r0, #0x50\]。核对间接跳转目标及返回寄存器 |
+| [0x3b1c0](0x3b1c0.c) | `google::protobuf::compiler::CommandLineInterface::MemoryOutputStream::BackUp` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003b1c6） .text Thumb，入口 ldr r0, \[r0, #0x50\]。核对间接跳转目标及返回寄存器 |
+| [0x3b1c8](0x3b1c8.c) | `google::protobuf::compiler::CommandLineInterface::MemoryOutputStream::ByteCount` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0003b1ce） .text Thumb，入口 ldr r0, \[r0, #0x50\]。核对间接跳转目标及返回寄存器 |
 | [0x3b1d0](0x3b1d0.c) | `google::protobuf::compiler::CommandLineInterface::ErrorPrinter::~ErrorPrinter` | 析构 ErrorPrinter 对象。 | 已注释 | — |
 | [0x3b200](0x3b200.c) | `google::protobuf::compiler::CommandLineInterface::ErrorPrinter::~ErrorPrinter` | 析构 ErrorPrinter 对象。 | 已注释 | — |
 | [0x3b238](0x3b238.c) | `google::protobuf::compiler::CommandLineInterface::ErrorPrinter::~ErrorPrinter` | 析构 ErrorPrinter 对象。 | 已注释 | — |
@@ -708,15 +708,15 @@
 | [0x3d808](0x3d808.c) | `google::protobuf::compiler::GeneratorResponseContext::Open` | 功能未能确认；可见对 google::protobuf::internal::RepeatedPtrFieldBase::Reserve、CodeGeneratorResponse\_File::CodeGeneratorResponse\_File 的调用。 | 待确认 | — |
 | [0x3d8dc](0x3d8dc.c) | `google::protobuf::compiler::GeneratorResponseContext::ListParsedFiles` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x3d8e8](0x3d8e8.c) | `std::vector<google::protobuf::FileDescriptor_const*,std::allocator<google::protobuf::FileDescriptor_const*>>::_M_realloc_insert<google::protobuf::FileDescriptor_const*>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
-| [0x3d9c0](0x3d9c0.c) | `google::protobuf::compiler::protobuf_ShutdownFile_google_2fprotobuf_2fcompiler_2fplugin_2eproto` | 功能未能确认；通过 \*DAT\_000a1b08 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003da1c） |
+| [0x3d9c0](0x3d9c0.c) | `google::protobuf::compiler::protobuf_ShutdownFile_google_2fprotobuf_2fcompiler_2fplugin_2eproto` | 功能未能确认；通过 \*DAT\_000a1b08 + 4 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003da1c） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x3da3c](0x3da3c.c) | `google::protobuf::compiler::CodeGeneratorRequest::SetCachedSize` | 将 param\_1 写入 this 偏移 0x2c 处的字段。 | 已注释 | — |
-| [0x3da40](0x3da40.c) | `google::protobuf::compiler::CodeGeneratorRequest::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003da5c） |
+| [0x3da40](0x3da40.c) | `google::protobuf::compiler::CodeGeneratorRequest::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003da5c） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x3da60](0x3da60.c) | `google::protobuf::compiler::CodeGeneratorRequest::IsInitialized` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x3da8c](0x3da8c.c) | `google::protobuf::compiler::CodeGeneratorResponse_File::SetCachedSize` | 将 param\_1 写入 this 偏移 0x14 处的字段。 | 已注释 | — |
-| [0x3da90](0x3da90.c) | `google::protobuf::compiler::CodeGeneratorResponse_File::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003daac） |
+| [0x3da90](0x3da90.c) | `google::protobuf::compiler::CodeGeneratorResponse_File::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003daac） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x3dab0](0x3dab0.c) | `google::protobuf::compiler::CodeGeneratorResponse_File::IsInitialized` | 直接返回常量 1。 | 已注释 | — |
 | [0x3dab4](0x3dab4.c) | `google::protobuf::compiler::CodeGeneratorResponse::SetCachedSize` | 将 param\_1 写入 this 偏移 0x1c 处的字段。 | 已注释 | — |
-| [0x3dab8](0x3dab8.c) | `google::protobuf::compiler::CodeGeneratorResponse::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003dad4） |
+| [0x3dab8](0x3dab8.c) | `google::protobuf::compiler::CodeGeneratorResponse::CopyFrom` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003dad4） .text Thumb，入口 cmp r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x3dad8](0x3dad8.c) | `google::protobuf::compiler::CodeGeneratorResponse_File::Clear` | 功能未能确认；可见对 google::protobuf::UnknownFieldSet::ClearFallback 的调用。 | 待确认 | — |
 | [0x3db5c](0x3db5c.c) | `google::protobuf::compiler::CodeGeneratorRequest::Clear` | 功能未能确认；可见对 google::protobuf::UnknownFieldSet::ClearFallback 的调用。 | 待确认 | — |
 | [0x3dbe0](0x3dbe0.c) | `google::protobuf::compiler::CodeGeneratorResponse::Clear` | 功能未能确认；可见对 google::protobuf::UnknownFieldSet::ClearFallback 的调用。 | 待确认 | — |
@@ -1165,7 +1165,7 @@
 | [0x5b590](0x5b590.c) | `google::protobuf::compiler::java::MessageGenerator::MessageGenerator` | 构造 MessageGenerator 对象。 | 已注释 | — |
 | [0x5b5a0](0x5b5a0.c) | `google::protobuf::compiler::java::MessageGenerator::~MessageGenerator` | 析构 MessageGenerator 对象。 | 已注释 | — |
 | [0x5b5b0](0x5b5b0.c) | `google::protobuf::compiler::java::MessageGenerator::GenerateParseFromMethods` | 功能未能确认；可见对 ClassName\_abi\_cxx11\_、google::protobuf::io::Printer::Print 的调用。 | 待确认 | — |
-| [0x5b5f8](0x5b5f8.c) | `google::protobuf::compiler::java::MessageGenerator::GenerateSerializeOneField` | 功能未能确认；可见对 FieldGeneratorMap::get 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005b60e） |
+| [0x5b5f8](0x5b5f8.c) | `google::protobuf::compiler::java::MessageGenerator::GenerateSerializeOneField` | 功能未能确认；可见对 FieldGeneratorMap::get 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005b60e） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x5b610](0x5b610.c) | `google::protobuf::compiler::java::MessageGenerator::GenerateSerializeOneExtensionRange` | 功能未能确认；可见对 google::protobuf::SimpleItoa\_abi\_cxx11\_、google::protobuf::io::Printer::Print 的调用。 | 待确认 | — |
 | [0x5b658](0x5b658.c) | `google::protobuf::compiler::java::MessageGenerator::GenerateBuilderParsingMethods` | 功能未能确认；可见对 ClassName\_abi\_cxx11\_、google::protobuf::io::Printer::Print 的调用。 | 待确认 | — |
 | [0x5b6a0](0x5b6a0.c) | `google::protobuf::compiler::java::MessageGenerator::GenerateEqualsAndHashCode` | 功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent 的调用。 | 待确认 | — |

@@ -6,7 +6,7 @@
 
 正文 1,667 · 未确认 1,202 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
-建议从 0x22394 → 0x22250 → 0x2415c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x2415c → 0x24160 → 0x22278 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -316,7 +316,7 @@
 | [0x22310](0x22310.c) | `FUN_00022310` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x22334](0x22334.c) | `FUN_00022334` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x22360](0x22360.c) | `FUN_00022360` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x22394](0x22394.c) | `_FINI_0` | ELF 退出清理，0xc47f0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x2218c 调用 \_\_cxa\_finalize，再调用 0x22334 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x22394](0x22394.c) | `_FINI_0` | ELF 退出清理，0xc47f0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x2218c 调用 \_\_cxa\_finalize，再调用 0x22334 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x223d4](0x223d4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x223d8](0x223d8.c) | `FUN_000223d8` | 功能未能确认；可见对 \_gfortran\_runtime\_error 的调用。 | 待确认 | — |
 | [0x223fc](0x223fc.c) | `FUN_000223fc` | 功能未能确认；可见对 \_gfortran\_size0、\_gfortran\_runtime\_error 的调用。 | 待确认 | — |
@@ -1633,7 +1633,7 @@
 | [0xa5ac4](0xa5ac4.c) | `_gfortran_f2c_specific__mod_r4` | 功能未能确认；可见对 fmodf、SUB84 的调用。 | 待确认 | — |
 | [0xa5ad8](0xa5ad8.c) | `_gfortran_f2c_specific__conjg_4` | 功能未能确认。 | 待确认 | — |
 | [0xa5aec](0xa5aec.c) | `_gfortran_f2c_specific__conjg_8` | 功能未能确认。 | 待确认 | — |
-| [0xa5b04](0xa5b04.c) | `_gfortran_random_init` | 功能未能确认；指令边界重叠，控制流不可靠。 | 待确认 | unresolved 指令边界重叠（0x000a5c0c） |
+| [0xa5b04](0xa5b04.c) | `_gfortran_random_init` | 功能未能确认；指令边界重叠，控制流不可靠。 | 待确认 | unresolved 指令边界重叠（0x000a5c0c） .text Thumb，入口 ldr r3, \[pc, #0x104\]。从分支源核对重叠指令 |
 | [0xa5c54](0xa5c54.c) | `FUN_000a5c54` | 功能未能确认；可见检测 32 位加法进位的操作。 | 待确认 | — |
 | [0xa5d08](0xa5d08.c) | `FUN_000a5d08` | 调用 snprintf 向有长度限制的缓冲区写入格式化文本。 | 已注释 | — |
 | [0xa5d3c](0xa5d3c.c) | `FUN_000a5d3c` | 功能未能确认；函数体调用了 FUN\_000ab200。 | 待确认 | — |
@@ -1659,7 +1659,7 @@
 | [0xa7350](0xa7350.c) | `FUN_000a7350` | 功能未能确认；可见对 DataMemoryBarrier、strnlen 的调用。 | 待确认 | — |
 | [0xa805c](0xa805c.c) | `FUN_000a805c` | 功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。 | 待确认 | — |
 | [0xa863c](0xa863c.c) | `FUN_000a863c` | 功能未能确认；可见对 DataMemoryBarrier、getpid 的调用。 | 待确认 | — |
-| [0xa8768](0xa8768.c) | `FUN_000a8768` | 功能未能确认；通过 param\_1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a8796） |
+| [0xa8768](0xa8768.c) | `FUN_000a8768` | 功能未能确认；通过 param\_1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a8796） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0xa87a0](0xa87a0.c) | `FUN_000a87a0` | 功能未能确认；通过 param\_1 + 0x14 处的函数指针间接调用。 | 待确认 | — |
 | [0xa87d8](0xa87d8.c) | `FUN_000a87d8` | 功能未能确认；可见对 open64、\_\_errno\_location 的调用。 | 待确认 | — |
 | [0xa883c](0xa883c.c) | `FUN_000a883c` | 功能未能确认；可见对 close、\_\_errno\_location 的调用。 | 待确认 | — |
@@ -1680,7 +1680,7 @@
 | [0xaaf3c](0xaaf3c.c) | `FUN_000aaf3c` | 功能未能确认；函数体调用了 FUN\_000ab274、FUN\_000a9eb0。 | 待确认 | — |
 | [0xaafc8](0xaafc8.c) | `FUN_000aafc8` | 功能未能确认；可见对 dl\_iterate\_phdr、DataMemoryBarrier 的调用。 | 待确认 | — |
 | [0xab0dc](0xab0dc.c) | `FUN_000ab0dc` | 功能未能确认；可见对 getpagesize、\_\_aeabi\_ldivmod 的调用。 | 待确认 | — |
-| [0xab184](0xab184.c) | `FUN_000ab184` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000ab1ac） |
+| [0xab184](0xab184.c) | `FUN_000ab184` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000ab1ac） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0xab1b4](0xab1b4.c) | `FUN_000ab1b4` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 0x24 处的操作。 | 待确认 | — |
 | [0xab200](0xab200.c) | `FUN_000ab200` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
 | [0xab274](0xab274.c) | `FUN_000ab274` | 功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。 | 待确认 | — |

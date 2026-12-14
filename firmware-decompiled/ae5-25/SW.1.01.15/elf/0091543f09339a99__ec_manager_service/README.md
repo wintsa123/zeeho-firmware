@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\_FINI\_0。以下功能依据静态注释推断。
+投屏服务的记录复制与回调。以下功能依据静态注释推断。
 
-- [0x12848](functions/0x12848.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x128ec](functions/0x128ec.c) ELF 退出清理，0x2b294 标记非零时直接返回，否则调用 0x1289c 并将该字节置 1。
+- [0x12eca](functions/0x12eca.c) 把上下文 +0x14 指向的记录复制到栈上，调用 +0x184 所指对象的虚表 +8，释放副本后返回 1。具体接收类待核。
 - [0x12d00](functions/0x12d00.c) 复制 0x180 字节的复合记录，r0 是目的地址，r1 是源地址，返回目的地址。0x12eca 用栈上副本调用虚方法后经 0x12e4c 清理。
+- [0x12e4c](functions/0x12e4c.c) 释放 0x12d00 复制的记录，先析构后八个字符串，释放 +0x94 的动态存储，再析构前五个字符串。
 
 ## 调用线索
 
-[0x128ec](functions/0x128ec.c) → [0x1289c](functions/0x1289c.c) · [0x120dc](functions/0x120dc.c) → [0x12878](functions/0x12878.c) · [0x124e0](functions/0x124e0.c) → [0x13a38](functions/0x13a38.c) · [0x124e0](functions/0x124e0.c) → [0x173e4](functions/0x173e4.c) · [0x12c9c](functions/0x12c9c.c) → [0x12c56](functions/0x12c56.c)
+[0x12eca](functions/0x12eca.c) → [0x12d00](functions/0x12d00.c) · [0x12eca](functions/0x12eca.c) → [0x12e4c](functions/0x12e4c.c) · [0x120dc](functions/0x120dc.c) → [0x12878](functions/0x12878.c) · [0x124e0](functions/0x124e0.c) → [0x13a38](functions/0x13a38.c) · [0x124e0](functions/0x124e0.c) → [0x173e4](functions/0x173e4.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `0091543f09339a99` 和地址查找待复核项。

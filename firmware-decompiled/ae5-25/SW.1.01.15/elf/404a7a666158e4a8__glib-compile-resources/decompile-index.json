@@ -1567,7 +1567,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0000d728）"
+      "flow_review": "跳转目标未完全恢复（0x0000d728）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text ARM，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0xd8e0",

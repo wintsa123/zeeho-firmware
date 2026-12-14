@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、updatePCRTicks。以下功能依据静态注释推断。
+共享库 · updatePCRTicks、CarPlayAutoTrace、\~CarPlayAutoTrace。以下功能依据静态注释推断。
 
-- [0x10ff4](functions/0x10ff4.c) ELF 退出清理，0x22070 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10f64 调用 \_\_cxa\_finalize，再调用 0x10f94 并将该字节置 1。
-- [0x10f70](functions/0x10f70.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x110c8](functions/0x110c8.c) ScreenStreamPlayerStubImpl：更新 PCRTicks。
+- [0x110f0](functions/0x110f0.c) 构造 CarPlayAutoTrace 对象。
+- [0x11140](functions/0x11140.c) 析构 CarPlayAutoTrace 对象。
 
 ## 调用线索
 
-[0x10ff4](functions/0x10ff4.c) → [0x10f94](functions/0x10f94.c) · [0x10e6c](functions/0x10e6c.c) → [0x10f70](functions/0x10f70.c) · [0x11170](functions/0x11170.c) → [0x11080](functions/0x11080.c) · [0x111f8](functions/0x111f8.c) → [0x11080](functions/0x11080.c) · [0x1125c](functions/0x1125c.c) → [0x11080](functions/0x11080.c)
+[0x10e6c](functions/0x10e6c.c) → [0x10f70](functions/0x10f70.c) · [0x10ff4](functions/0x10ff4.c) → [0x10f94](functions/0x10f94.c) · [0x11170](functions/0x11170.c) → [0x11080](functions/0x11080.c) · [0x111f8](functions/0x111f8.c) → [0x11080](functions/0x11080.c) · [0x1125c](functions/0x1125c.c) → [0x11080](functions/0x11080.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `5f3fb916c6b5c43f` 和地址查找待复核项。

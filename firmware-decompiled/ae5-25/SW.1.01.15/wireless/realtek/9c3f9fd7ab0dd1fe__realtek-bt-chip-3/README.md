@@ -29,3 +29,5 @@ Realtek 无线固件。以下功能依据静态注释推断。
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../../entry-review.tsv) 用组件摘要前缀 `9c3f9fd7ab0dd1fe` 和地址查找待复核项。

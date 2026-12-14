@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：接收 0x2b6ea 经 0x2a448 转发的蓝牙发现请求，调用 spbluetooth 的 +0x4c 方法。底层非零时记录错误并返回真，零时返回假。
 // 名称：BTIMPL_StartDiscovery
 // 地址：0x3ae5c
 // 组件：libbluetoothmodule.so

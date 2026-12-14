@@ -4590,7 +4590,7 @@
 | [0x10feb8](0x10feb8.c) | `rtw_btc_ext_chip_new_tdma` | 功能未能确认；可见对 rtw\_btc\_action\_rf4ce\_new\_tdma 的调用。 | 待确认 | — |
 | [0x10fecc](0x10fecc.c) | `FUN_0010fecc` | 功能未能确认；可见对 snprintf、printk 的调用。 | 待确认 | — |
 | [0x11001c](0x11001c.c) | `FUN_0011001c` | 功能未能确认；可见对 snprintf、printk 的调用。 | 待确认 | — |
-| [0x110130](0x110130.c) | `FUN_00110130` | 功能未能确认；可见对 snprintf、printk 的调用。 | 待确认 | unresolved 存在坏指令警告，无显式停止 |
+| [0x110130](0x110130.c) | `FUN_00110130` | 功能未能确认；可见对 snprintf、printk 的调用。 | 待确认 | unresolved 存在坏指令警告，无显式停止 .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1126c6](0x1126c6.c) | `rtw_btc_ex_power_on_setting` | 功能未能确认；可见对 snprintf、printk 的调用。 | 待确认 | — |
 | [0x112784](0x112784.c) | `rtw_btc_ex_pre_load_firmware` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x112786](0x112786.c) | `rtw_btc_ex_init_hw_config` | 将调用转交给 FUN\_0010f4b4，不传入参数。 | 已注释 | — |

@@ -16,16 +16,18 @@
 
 音视频处理。以下功能依据静态注释推断。
 
-- [0x27324](functions/0x27324.c) ELF 退出清理，0xb8914 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1f34c 调用 \_\_cxa\_finalize，再调用 0x272c4 并将该字节置 1。
 - [0x38760](functions/0x38760.c) 直接返回常量 0x50267。
 - [0x38a4c](functions/0x38a4c.c) 读取并返回 param\_1 偏移 0x94 处的字段。
+- [0x38a54](functions/0x38a54.c) 将 param\_2 写入 param\_1 偏移 0x90 处的字段。
 
 ## 调用线索
 
-[0x27324](functions/0x27324.c) → [0x272c4](functions/0x272c4.c) · [0x1e6a4](functions/0x1e6a4.c) → [0x272a0](functions/0x272a0.c) · [0x1f710](functions/0x1f710.c) → [0x3fe9c](functions/0x3fe9c.c) · [0x1f710](functions/0x1f710.c) → [0x3fef0](functions/0x3fef0.c) · [0x1f928](functions/0x1f928.c) → [0x387a8](functions/0x387a8.c)
+[0x1e6a4](functions/0x1e6a4.c) → [0x272a0](functions/0x272a0.c) · [0x1f710](functions/0x1f710.c) → [0x3fe9c](functions/0x3fe9c.c) · [0x1f710](functions/0x1f710.c) → [0x3fef0](functions/0x3fef0.c) · [0x1f928](functions/0x1f928.c) → [0x387a8](functions/0x387a8.c) · [0x1f9d0](functions/0x1f9d0.c) → [0x387a8](functions/0x387a8.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `ca9525c4e73f6467` 和地址查找待复核项。

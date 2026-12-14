@@ -16,16 +16,18 @@
 
 音视频处理。以下功能依据静态注释推断。
 
-- [0x2a3a8](functions/0x2a3a8.c) 初始化对象的两个字段，偏移 0x34 处的标识为 0x76323161 时调用 avpriv\_request\_sample。
-- [0x52564](functions/0x52564.c) ELF 退出清理，0x5ca7c0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x2a33c 调用 \_\_cxa\_finalize，再调用 0x52504 并将该字节置 1。
 - [0x98e38](functions/0x98e38.c) 将调用转交给 av\_free，不传入参数。
+- [0x998dc](functions/0x998dc.c) 返回表达式 &amp;DAT\_005ae650 的值。
+- [0x999c0](functions/0x999c0.c) 通过表中偏移 0x20 处的函数指针转发调用。
 
 ## 调用线索
 
-[0x52564](functions/0x52564.c) → [0x52504](functions/0x52504.c) · [0x295e0](functions/0x295e0.c) → [0x524e0](functions/0x524e0.c) · [0x2bb84](functions/0x2bb84.c) → [0x3e7d00](functions/0x3e7d00.c) · [0x2bb84](functions/0x2bb84.c) → [0x2ba62](functions/0x2ba62.c) · [0x2bb84](functions/0x2bb84.c) → [0x2bab0](functions/0x2bab0.c)
+[0x295e0](functions/0x295e0.c) → [0x524e0](functions/0x524e0.c) · [0x2bb84](functions/0x2bb84.c) → [0x3e7d00](functions/0x3e7d00.c) · [0x2bb84](functions/0x2bb84.c) → [0x2ba62](functions/0x2ba62.c) · [0x2bb84](functions/0x2bb84.c) → [0x2bab0](functions/0x2bab0.c) · [0x2e94c](functions/0x2e94c.c) → [0x9f8a8](functions/0x9f8a8.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `d0a0d17a1e227eaa` 和地址查找待复核项。

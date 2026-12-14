@@ -14,7 +14,7 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · rtw\_mesh\_set\_plink\_state\_cmd\_hdl、rtw\_init\_cmd\_priv、rtw\_init\_evt\_priv。以下功能依据静态注释推断。
+内核模块 · rtw\_mesh\_set\_plink\_state\_cmd\_hdl、rtw\_init\_cmd\_priv、rtw\_init\_evt\_priv。以下功能依据静态注释推断。
 
 - [0x10028](functions/0x10028.c) 直接返回常量 10。
 - [0x10296](functions/0x10296.c) 将调用转交给 \_rtw\_init\_cmd\_priv，不传入参数。
@@ -29,3 +29,5 @@
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `e55393bc0794a894` 和地址查找待复核项。

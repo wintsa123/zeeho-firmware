@@ -6,7 +6,7 @@
 
 正文 691 · 未确认 404 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x29c38 → 0x29c7c → 0x29c98 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x29c7c → 0x29c98 → 0x29c9c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -176,7 +176,7 @@
 | [0x29bb4](0x29bb4.c) | `FUN_00029bb4` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x29bd8](0x29bd8.c) | `FUN_00029bd8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x29c04](0x29c04.c) | `FUN_00029c04` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x29c38](0x29c38.c) | `_FINI_0` | ELF 退出清理，0x5250c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x29ab8 调用 \_\_cxa\_finalize，再调用 0x29bd8 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x29c38](0x29c38.c) | `_FINI_0` | ELF 退出清理，0x5250c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x29ab8 调用 \_\_cxa\_finalize，再调用 0x29bd8 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x29c78](0x29c78.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x29c7c](0x29c7c.c) | `spdiscplayer::IDiscPlayerCallback::getInterfaceDescriptor` | IDiscPlayerCallback：读取 InterfaceDescriptor。 | 已注释 | — |
 | [0x29c98](0x29c98.c) | `android::BpInterface<spdiscplayer::IDiscPlayerCallback>::onAsBinder` | BpInterface：处理 AsBinder 事件。 | 已注释 | — |

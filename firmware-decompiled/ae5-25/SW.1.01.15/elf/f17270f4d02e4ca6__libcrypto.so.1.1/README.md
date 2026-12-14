@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、AES\_cfb128\_encrypt、AES\_cfb1\_encrypt。以下功能依据静态注释推断。
+共享库 · AES\_cfb128\_encrypt、AES\_cfb1\_encrypt、AES\_cfb8\_encrypt。以下功能依据静态注释推断。
 
-- [0x6028c](functions/0x6028c.c) ELF 退出清理，0x1dc708 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x5fa4c 调用 \_\_cxa\_finalize，再调用 0x6022c 并将该字节置 1。
 - [0x615e0](functions/0x615e0.c) 将调用转交给 CRYPTO\_cfb128\_encrypt。
 - [0x6160c](functions/0x6160c.c) 将调用转交给 CRYPTO\_cfb128\_1\_encrypt。
+- [0x61638](functions/0x61638.c) 将调用转交给 CRYPTO\_cfb128\_8\_encrypt。
 
 ## 调用线索
 
-[0x6028c](functions/0x6028c.c) → [0x6022c](functions/0x6022c.c) · [0x615e0](functions/0x615e0.c) → [0x1197ec](functions/0x1197ec.c) · [0x6160c](functions/0x6160c.c) → [0x119d48](functions/0x119d48.c) · [0x5f3d4](functions/0x5f3d4.c) → [0x60208](functions/0x60208.c) · [0x60000](functions/0x60000.c) → [0x66006](functions/0x66006.c)
+[0x615e0](functions/0x615e0.c) → [0x1197ec](functions/0x1197ec.c) · [0x6160c](functions/0x6160c.c) → [0x119d48](functions/0x119d48.c) · [0x61638](functions/0x61638.c) → [0x119e6c](functions/0x119e6c.c) · [0x5f3d4](functions/0x5f3d4.c) → [0x60208](functions/0x60208.c) · [0x60000](functions/0x60000.c) → [0x66006](functions/0x66006.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `f17270f4d02e4ca6` 和地址查找待复核项。

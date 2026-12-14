@@ -6,7 +6,7 @@
 
 正文 565 · 未确认 245 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 13 · 已解释 0 · 剩余疑点 13
 
-建议从 0x1aeac → 0x1ae28 → 0x1af24 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1af24 → 0x1cff8 → 0x1e520 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -293,7 +293,7 @@
 | [0x1ae28](0x1ae28.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1ae4c](0x1ae4c.c) | `FUN_0001ae4c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1ae78](0x1ae78.c) | `FUN_0001ae78` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1aeac](0x1aeac.c) | `_FINI_0` | ELF 退出清理，0x38588 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1ad98 调用 \_\_cxa\_finalize，再调用 0x1ae4c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x1aeac](0x1aeac.c) | `_FINI_0` | ELF 退出清理，0x38588 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1ad98 调用 \_\_cxa\_finalize，再调用 0x1ae4c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1aeec](0x1aeec.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1af08](0x1af08.c) | `FUN_0001af08` | 功能未能确认；可见对 QAccessiblePlugin::QAccessiblePlugin 的调用。 | 待确认 | — |
 | [0x1af24](0x1af24.c) | `qt_plugin_query_metadata` | 返回表达式 &amp;DAT\_00025438 的值。 | 已注释 | — |
@@ -358,16 +358,16 @@
 | [0x1d2c8](0x1d2c8.c) | `FUN_0001d2c8` | 功能未能确认；可见对 QObject::property、QVariant::type 的调用。 | 待确认 | — |
 | [0x1d3b2](0x1d3b2.c) | `FUN_0001d3b2` | 功能未能确认；可见对 QString::fromLatin1\_helper、QAccessibleWidget::addControllingSignal 的调用。 | 待确认 | — |
 | [0x1d448](0x1d448.c) | `FUN_0001d448` | 功能未能确认；可见对 QString::fromLatin1\_helper、QAccessibleWidget::addControllingSignal 的调用。 | 待确认 | — |
-| [0x1d4b0](0x1d4b0.c) | `FUN_0001d4b0` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001d4b4） |
+| [0x1d4b0](0x1d4b0.c) | `FUN_0001d4b0` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001d4b4） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1d4e8](0x1d4e8.c) | `FUN_0001d4e8` | 功能未能确认；可见对 QMetaObject::cast 的调用。 | 待确认 | — |
 | [0x1d536](0x1d536.c) | `FUN_0001d536` | 功能未能确认；可见对 QMetaObject::cast 的调用。 | 待确认 | — |
 | [0x1d586](0x1d586.c) | `FUN_0001d586` | 功能未能确认；可见对 QAccessibleWidget::QAccessibleWidget 的调用。 | 待确认 | — |
 | [0x1d5cc](0x1d5cc.c) | `FUN_0001d5cc` | 功能未能确认；可见对 QString::fromLatin1\_helper、QAccessibleWidget::addControllingSignal 的调用。 | 待确认 | — |
 | [0x1d618](0x1d618.c) | `FUN_0001d618` | 功能未能确认；可见对 QString::fromLatin1\_helper、QAccessibleWidget::addControllingSignal 的调用。 | 待确认 | — |
-| [0x1d664](0x1d664.c) | `FUN_0001d664` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001d668） |
+| [0x1d664](0x1d664.c) | `FUN_0001d664` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001d668） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1d66a](0x1d66a.c) | `FUN_0001d66a` | 功能未能确认；可见对 QAbstractSlider::value、QVariant::QVariant 的调用。 | 待确认 | — |
 | [0x1d70e](0x1d70e.c) | `FUN_0001d70e` | 功能未能确认；可见对 QString::fromLatin1\_helper、QAccessibleWidget::addControllingSignal 的调用。 | 待确认 | — |
-| [0x1d758](0x1d758.c) | `FUN_0001d758` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001d75c） |
+| [0x1d758](0x1d758.c) | `FUN_0001d758` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001d75c） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1d79c](0x1d79c.c) | `FUN_0001d79c` | 功能未能确认；可见对 QAccessibleWidget 的调用。 | 待确认 | — |
 | [0x1d7e8](0x1d7e8.c) | `FUN_0001d7e8` | 功能未能确认；函数体调用了 FUN\_0001d79c。 | 待确认 | — |
 | [0x1d840](0x1d840.c) | `FUN_0001d840` | 功能未能确认；函数体调用了 FUN\_0001d79c。 | 待确认 | — |
@@ -381,8 +381,8 @@
 | [0x1db90](0x1db90.c) | `FUN_0001db90` | 功能未能确认；可见对 QComboBox::view、QAccessible::queryAccessibleInterface 的调用。 | 待确认 | — |
 | [0x1dbd8](0x1dbd8.c) | `FUN_0001dbd8` | 功能未能确认；可见对 QComboBox::isEditable、QComboBox::lineEdit 的调用。 | 待确认 | — |
 | [0x1dc2e](0x1dc2e.c) | `FUN_0001dc2e` | 功能未能确认；可见对 QComboBox::view、QComboBox::isEditable 的调用。 | 待确认 | — |
-| [0x1dc7c](0x1dc7c.c) | `FUN_0001dc7c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001dcd0） |
-| [0x1dcd8](0x1dcd8.c) | `FUN_0001dcd8` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001dcdc） |
+| [0x1dc7c](0x1dc7c.c) | `FUN_0001dc7c` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001dcd0） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1dcd8](0x1dcd8.c) | `FUN_0001dcd8` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001dcdc） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1dcde](0x1dcde.c) | `FUN_0001dcde` | 功能未能确认；可见对 QAccessibleWidget::isValid、QAbstractScrollArea::viewport 的调用。 | 待确认 | — |
 | [0x1dd1a](0x1dd1a.c) | `FUN_0001dd1a` | 功能未能确认；可见对 QAccessibleWidget::QAccessibleWidget 的调用。 | 待确认 | — |
 | [0x1ddb4](0x1ddb4.c) | `FUN_0001ddb4` | 功能未能确认；可见对 QAccessibleWidget::QAccessibleWidget 的调用。 | 待确认 | — |
@@ -424,18 +424,18 @@
 | [0x1f1e2](0x1f1e2.c) | `FUN_0001f1e2` | 功能未能确认；可见对 QTextDocument::findBlock、QTextBlock::isValid 的调用。 | 待确认 | — |
 | [0x1f3f6](0x1f3f6.c) | `FUN_0001f3f6` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
 | [0x1f42a](0x1f42a.c) | `FUN_0001f42a` | 功能未能确认；可见对 QAccessibleWidget::QAccessibleWidget 的调用。 | 待确认 | — |
-| [0x1f46c](0x1f46c.c) | `FUN_0001f46c` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f470） |
+| [0x1f46c](0x1f46c.c) | `FUN_0001f46c` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f470） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1f472](0x1f472.c) | `FUN_0001f472` | 功能未能确认；可见对 QWidget::isVisible、QStackedWidget::currentWidget 的调用。 | 待确认 | — |
 | [0x1f54c](0x1f54c.c) | `FUN_0001f54c` | 功能未能确认；可见对 QAccessibleWidget::QAccessibleWidget 的调用。 | 待确认 | — |
 | [0x1f592](0x1f592.c) | `FUN_0001f592` | 功能未能确认；可见对 QAccessibleWidget::QAccessibleWidget 的调用。 | 待确认 | — |
 | [0x1f5d0](0x1f5d0.c) | `FUN_0001f5d0` | 功能未能确认；可见对 QAccessibleWidget::QAccessibleWidget 的调用。 | 待确认 | — |
-| [0x1f610](0x1f610.c) | `FUN_0001f610` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f614） |
+| [0x1f610](0x1f610.c) | `FUN_0001f610` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f614） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1f62a](0x1f62a.c) | `FUN_0001f62a` | 功能未能确认；可见对 QAccessibleWidget::QAccessibleWidget 的调用。 | 待确认 | — |
-| [0x1f668](0x1f668.c) | `FUN_0001f668` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f66c） |
+| [0x1f668](0x1f668.c) | `FUN_0001f668` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f66c） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x1f66e](0x1f66e.c) | `FUN_0001f66e` | 功能未能确认；可见对 QWidget::mapToGlobal、QWidget::frameGeometry 的调用。 | 待确认 | — |
 | [0x1f6e4](0x1f6e4.c) | `FUN_0001f6e4` | 功能未能确认；可见对 QWidget::layout、QMetaObject::cast 的调用。 | 待确认 | — |
-| [0x1f710](0x1f710.c) | `FUN_0001f710` | 功能未能确认；可见对 QDockWidget::titleBarWidget、QDockWidget::widget 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f740） |
-| [0x1f7a6](0x1f7a6.c) | `FUN_0001f7a6` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f822） |
+| [0x1f710](0x1f710.c) | `FUN_0001f710` | 功能未能确认；可见对 QDockWidget::titleBarWidget、QDockWidget::widget 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f740） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1f7a6](0x1f7a6.c) | `FUN_0001f7a6` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f822） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1f864](0x1f864.c) | `FUN_0001f864` | 功能未能确认；可见对 QAccessibleWidget::QAccessibleWidget 的调用。 | 待确认 | — |
 | [0x1f890](0x1f890.c) | `FUN_0001f890` | 功能未能确认；函数体调用了 FUN\_0001f864、FUN\_0001b912。 | 待确认 | — |
 | [0x1f8dc](0x1f8dc.c) | `FUN_0001f8dc` | 功能未能确认；函数体调用了 FUN\_0001f864、FUN\_0001b912。 | 待确认 | — |
@@ -548,13 +548,13 @@
 | [0x23fe2](0x23fe2.c) | `FUN_00023fe2` | 功能未能确认。 | 待确认 | — |
 | [0x24004](0x24004.c) | `FUN_00024004` | 将 0 写入 \*param\_1。 | 已注释 | — |
 | [0x2400e](0x2400e.c) | `FUN_0002400e` | 功能未能确认；函数体调用了 FUN\_00024004。 | 待确认 | — |
-| [0x2401a](0x2401a.c) | `FUN_0002401a` | 通过表中偏移 0x50 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00024020） |
-| [0x24022](0x24022.c) | `FUN_00024022` | 通过表中偏移 0x50 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00024028） |
+| [0x2401a](0x2401a.c) | `FUN_0002401a` | 通过表中偏移 0x50 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00024020） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x24022](0x24022.c) | `FUN_00024022` | 通过表中偏移 0x50 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00024028） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x2402a](0x2402a.c) | `FUN_0002402a` | 功能未能确认；可见对 QWidget::testAttribute\_helper 的调用。 | 待确认 | — |
 | [0x24048](0x24048.c) | `FUN_00024048` | 功能未能确认。 | 待确认 | — |
 | [0x24062](0x24062.c) | `FUN_00024062` | 功能未能确认；通过 \*piVar1 + 0x34 处的函数指针间接调用。 | 待确认 | — |
 | [0x24084](0x24084.c) | `FUN_00024084` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x240c0](0x240c0.c) | `FUN_000240c0` | 功能未能确认；通过 \*piVar1 + 0x98 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000240cc） |
+| [0x240c0](0x240c0.c) | `FUN_000240c0` | 功能未能确认；通过 \*piVar1 + 0x98 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000240cc） .text Thumb，入口 mov r1, r0。核对间接跳转目标及返回寄存器 |
 | [0x240d0](0x240d0.c) | `FUN_000240d0` | 功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef 的调用。 | 待确认 | — |
 | [0x240e8](0x240e8.c) | `FUN_000240e8` | 将调用转交给 QMetaObject::cast。 | 已注释 | — |
 | [0x24108](0x24108.c) | `FUN_00024108` | 将调用转交给 QMetaObject::cast。 | 已注释 | — |

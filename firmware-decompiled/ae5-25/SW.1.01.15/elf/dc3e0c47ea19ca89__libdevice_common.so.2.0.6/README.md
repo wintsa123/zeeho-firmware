@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、getInterfaceDescriptor、onAsBinder。以下功能依据静态注释推断。
+共享库 · getInterfaceDescriptor、onAsBinder。以下功能依据静态注释推断。
 
-- [0x1d3dc](functions/0x1d3dc.c) ELF 退出清理，0x342c8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1d2b4 调用 \_\_cxa\_finalize，再调用 0x1d37c 并将该字节置 1。
 - [0x1d420](functions/0x1d420.c) IDeviceManager：读取 InterfaceDescriptor。
 - [0x1d4bc](functions/0x1d4bc.c) BnInterface：处理 AsBinder 事件。
+- [0x1d4c0](functions/0x1d4c0.c) 将调用转交给 device::IDeviceManager::getInterfaceDescriptor，不传入参数。
 
 ## 调用线索
 
-[0x1d3dc](functions/0x1d3dc.c) → [0x1d37c](functions/0x1d37c.c) · [0x1cc38](functions/0x1cc38.c) → [0x1d358](functions/0x1d358.c) · [0x1d97c](functions/0x1d97c.c) → [0x1d950](functions/0x1d950.c) · [0x1e280](functions/0x1e280.c) → [0x1e1a0](functions/0x1e1a0.c) · [0x1e294](functions/0x1e294.c) → [0x1e1a0](functions/0x1e1a0.c)
+[0x1cc38](functions/0x1cc38.c) → [0x1d358](functions/0x1d358.c) · [0x1d3dc](functions/0x1d3dc.c) → [0x1d37c](functions/0x1d37c.c) · [0x1d97c](functions/0x1d97c.c) → [0x1d950](functions/0x1d950.c) · [0x1e280](functions/0x1e280.c) → [0x1e1a0](functions/0x1e1a0.c) · [0x1e294](functions/0x1e294.c) → [0x1e1a0](functions/0x1e1a0.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `dc3e0c47ea19ca89` 和地址查找待复核项。

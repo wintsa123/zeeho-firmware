@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、xmlCreateEntitiesTable。以下功能依据静态注释推断。
+共享库 · xmlCreateEntitiesTable、xmlFreeEntitiesTable、xmlCopyEntitiesTable。以下功能依据静态注释推断。
 
-- [0x2f34c](functions/0x2f34c.c) ELF 退出清理，0xf6ea0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x2f278 调用 \_\_cxa\_finalize，再调用 0x2f2ec 并将该字节置 1。
-- [0x2f2c8](functions/0x2f2c8.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x30460](functions/0x30460.c) 将调用转交给 xmlHashCreate。
+- [0x30468](functions/0x30468.c) 将调用转交给 xmlHashFree。
+- [0x30474](functions/0x30474.c) 将调用转交给 xmlHashCopy。
 
 ## 调用线索
 
-[0x2f34c](functions/0x2f34c.c) → [0x2f2ec](functions/0x2f2ec.c) · [0x30460](functions/0x30460.c) → [0x4f19c](functions/0x4f19c.c) · [0x2e9f4](functions/0x2e9f4.c) → [0x2f2c8](functions/0x2f2c8.c) · [0x2f6c4](functions/0x2f6c4.c) → [0x81600](functions/0x81600.c) · [0x2f6c4](functions/0x2f6c4.c) → [0x818ec](functions/0x818ec.c)
+[0x30460](functions/0x30460.c) → [0x4f19c](functions/0x4f19c.c) · [0x30468](functions/0x30468.c) → [0x4f21c](functions/0x4f21c.c) · [0x30474](functions/0x30474.c) → [0x4fb90](functions/0x4fb90.c) · [0x2e9f4](functions/0x2e9f4.c) → [0x2f2c8](functions/0x2f2c8.c) · [0x2f34c](functions/0x2f34c.c) → [0x2f2ec](functions/0x2f2ec.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `9a6a41a3395570ae` 和地址查找待复核项。

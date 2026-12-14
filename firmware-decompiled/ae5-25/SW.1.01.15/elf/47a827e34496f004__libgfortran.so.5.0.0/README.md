@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、fegetenv。以下功能依据静态注释推断。
+共享库 · fegetenv、fesetenv。以下功能依据静态注释推断。
 
-- [0x22394](functions/0x22394.c) ELF 退出清理，0xc47f0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x2218c 调用 \_\_cxa\_finalize，再调用 0x22334 并将该字节置 1。
-- [0x22250](functions/0x22250.c) 将调用转交给 pthread\_key\_delete。
 - [0x2415c](functions/0x2415c.c) 将调用转发给外部函数 fegetenv。
+- [0x24160](functions/0x24160.c) 将调用转发给外部函数 fesetenv。
+- [0x22278](functions/0x22278.c) 将调用转交给 pthread\_key\_delete。
 
 ## 调用线索
 
-[0x22394](functions/0x22394.c) → [0x22334](functions/0x22334.c) · [0x20dac](functions/0x20dac.c) → [0x22310](functions/0x22310.c) · [0x22274](functions/0x22274.c) → [0x97f8c](functions/0x97f8c.c) · [0x222c4](functions/0x222c4.c) → [0x23744](functions/0x23744.c) · [0x222c4](functions/0x222c4.c) → [0x97ad4](functions/0x97ad4.c)
+[0x20dac](functions/0x20dac.c) → [0x22310](functions/0x22310.c) · [0x22274](functions/0x22274.c) → [0x97f8c](functions/0x97f8c.c) · [0x222c4](functions/0x222c4.c) → [0x23744](functions/0x23744.c) · [0x222c4](functions/0x222c4.c) → [0x97ad4](functions/0x97ad4.c) · [0x222c4](functions/0x222c4.c) → [0x24020](functions/0x24020.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `47a827e34496f004` 和地址查找待复核项。

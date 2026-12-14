@@ -6,7 +6,7 @@
 
 正文 406 · 未确认 86 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0x18324 → 0x182a0 → 0x18368 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x18368 → 0x1836c → 0x1836e 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -227,7 +227,7 @@
 | [0x182a0](0x182a0.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x182c4](0x182c4.c) | `FUN_000182c4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x182f0](0x182f0.c) | `FUN_000182f0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x18324](0x18324.c) | `_FINI_0` | ELF 退出清理，0x364bc 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1824c 调用 \_\_cxa\_finalize，再调用 0x182c4 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x18324](0x18324.c) | `_FINI_0` | ELF 退出清理，0x364bc 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1824c 调用 \_\_cxa\_finalize，再调用 0x182c4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x18364](0x18364.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x18368](0x18368.c) | `spappframework::Module::getModuleObj` | Module：读取 ModuleObj。 | 已注释 | — |
 | [0x1836c](0x1836c.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Destruct` | 原样返回传入的 param\_1。 | 已注释 | — |
@@ -247,8 +247,8 @@
 | [0x18526](0x18526.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::assign` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x1853c](0x1853c.c) | `QtMetaTypePrivate::QSequentialIterableImpl::moveToEndImpl<std::vector<int,std::allocator<int>>>` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x1854e](0x1854e.c) | `QtMetaTypePrivate::QSequentialIterableImpl::moveToEndImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x18560](0x18560.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<Api_VeData,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018568） |
-| [0x1856c](0x1856c.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<IpcModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018574） |
+| [0x18560](0x18560.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<Api_VeData,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018568） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x1856c](0x1856c.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<IpcModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018574） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x18578](0x18578.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
 | [0x18594](0x18594.c) | `FUN_00018594` | 将 \*param\_1 + param\_2 \* 4 写入 \*param\_1。 | 已注释 | — |
 | [0x1859e](0x1859e.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::advance` | 将调用转交给 FUN\_00018594。 | 已注释 | — |

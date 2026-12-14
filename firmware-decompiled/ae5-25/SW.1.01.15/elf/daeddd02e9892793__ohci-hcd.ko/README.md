@@ -14,7 +14,7 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · ohci\_get\_frame、show\_eanble\_psu、ohci\_platform\_suspend。以下功能依据静态注释推断。
+内核模块 · ohci\_get\_frame、show\_eanble\_psu、ohci\_platform\_suspend。以下功能依据静态注释推断。
 
 - [0x10248](functions/0x10248.c) 返回表达式 \*(undefined2 \*)(\*(int \*)(param\_1 + 0x18c) + 0x80) 的值。
 - [0x10374](functions/0x10374.c) 当前伪代码仅见 return 0，未见其他操作，实际返回约定待核。
@@ -29,3 +29,5 @@
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `daeddd02e9892793` 和地址查找待复核项。

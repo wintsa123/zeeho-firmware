@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\_FINI\_0、SpMaskBackground。以下功能依据静态注释推断。
+共享库 · entry、SpMaskBackground、\~SpMaskBackground。以下功能依据静态注释推断。
 
 - [0x41fe6728](functions/0x41fe6728.c) 功能未能确认；可见对 QFont::QFont、\_\_aeabi\_atexit 的调用。
-- [0x41fe6840](functions/0x41fe6840.c) ELF 退出清理，0x42005c4c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x41fe6670 调用 \_\_cxa\_finalize，再调用 0x41fe67e0 并将该字节置 1。
 - [0x41fe68c8](functions/0x41fe68c8.c) 构造 SpMaskBackground 对象。
+- [0x41fe6914](functions/0x41fe6914.c) 析构 SpMaskBackground 对象。
 
 ## 调用线索
 
-[0x41fe6840](functions/0x41fe6840.c) → [0x41fe67e0](functions/0x41fe67e0.c) · [0x41fe4d64](functions/0x41fe4d64.c) → [0x41fe67bc](functions/0x41fe67bc.c) · [0x41fe5254](functions/0x41fe5254.c) → [0x41fe68c8](functions/0x41fe68c8.c) · [0x41fe5290](functions/0x41fe5290.c) → [0x41fe88d8](functions/0x41fe88d8.c) · [0x41fe5378](functions/0x41fe5378.c) → [0x41fe6d58](functions/0x41fe6d58.c)
+[0x41fe4d64](functions/0x41fe4d64.c) → [0x41fe67bc](functions/0x41fe67bc.c) · [0x41fe5254](functions/0x41fe5254.c) → [0x41fe68c8](functions/0x41fe68c8.c) · [0x41fe5290](functions/0x41fe5290.c) → [0x41fe88d8](functions/0x41fe88d8.c) · [0x41fe5378](functions/0x41fe5378.c) → [0x41fe6d58](functions/0x41fe6d58.c) · [0x41fe5918](functions/0x41fe5918.c) → [0x41fe9a44](functions/0x41fe9a44.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `ee683ed67e651229` 和地址查找待复核项。

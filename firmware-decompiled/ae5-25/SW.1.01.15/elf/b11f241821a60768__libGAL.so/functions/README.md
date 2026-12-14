@@ -6,7 +6,7 @@
 
 正文 815 · 未确认 532 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
-建议从 0x18b38 → 0x19cb4 → 0x19cbc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x19cb4 → 0x19cbc → 0x19cc0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -259,7 +259,7 @@
 | [0x18ab4](0x18ab4.c) | `FUN_00018ab4` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x18ad8](0x18ad8.c) | `FUN_00018ad8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x18b04](0x18b04.c) | `FUN_00018b04` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x18b38](0x18b38.c) | `_FINI_0` | ELF 退出清理，0x554f0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x17fe8 调用 \_\_cxa\_finalize，再调用 0x18ad8 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x18b38](0x18b38.c) | `_FINI_0` | ELF 退出清理，0x554f0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x17fe8 调用 \_\_cxa\_finalize，再调用 0x18ad8 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x18b78](0x18b78.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x18b7c](0x18b7c.c) | `FUN_00018b7c` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
 | [0x18c50](0x18c50.c) | `gcoBRUSH_Destroy` | 功能未能确认；可见对 gco2D\_GetBrushCache、gcoBRUSH\_CACHE\_DeleteBrush 的调用。 | 待确认 | — |
@@ -453,7 +453,7 @@
 | [0x1f8c0](0x1f8c0.c) | `gcsRECT_Normalize` | 功能未能确认。 | 待确认 | — |
 | [0x1f908](0x1f908.c) | `gcsRECT_IsEqual` | 功能未能确认。 | 待确认 | — |
 | [0x1f96c](0x1f96c.c) | `gcsRECT_IsOfEqualSize` | 功能未能确认。 | 待确认 | — |
-| [0x1f9cc](0x1f9cc.c) | `gcsRECT_RelativeRotation` | 功能未能确认；根据 uVar1 分派处理分支。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001fa0e） |
+| [0x1f9cc](0x1f9cc.c) | `gcsRECT_RelativeRotation` | 功能未能确认；根据 uVar1 分派处理分支。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001fa0e） .text Thumb，入口 bic r0, r0, #0xc0000000。核对间接跳转目标及返回寄存器 |
 | [0x1fa88](0x1fa88.c) | `gcsRECT_Rotate` | 功能未能确认；可见对 gcsRECT\_RelativeRotation、gcoOS\_DebugStatus2Name 的调用。 | 待确认 | — |
 | [0x1fb90](0x1fb90.c) | `FUN_0001fb90` | 功能未能确认；可见对 gcoHAL\_Call、gcoOS\_FreeContiguous 的调用。 | 待确认 | — |
 | [0x1fc90](0x1fc90.c) | `FUN_0001fc90` | 功能未能确认；可见对 gcoOS\_DestroySignal、gcoOS\_FreeSharedMemory 的调用。 | 待确认 | — |
@@ -826,8 +826,8 @@
 | [0x378d0](0x378d0.c) | `gcoOS_RecordAllocation` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x378d4](0x378d4.c) | `gcoOS_EndRecordAllocation` | 直接返回常量 0。 | 已注释 | — |
 | [0x378d8](0x378d8.c) | `gcoOS_AddRecordAllocation` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x378e0](0x378e0.c) | `FUN_000378e0` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00037910） |
+| [0x378e0](0x378e0.c) | `FUN_000378e0` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00037910） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
 | [0x37b3c](0x37b3c.c) | `FUN_00037b3c` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0x37b58](0x37b58.c) | `FUN_00037b58` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00037b98） |
+| [0x37b58](0x37b58.c) | `FUN_00037b58` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00037b98） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
 | [0x37e14](0x37e14.c) | `FUN_00037e14` | 功能未能确认；可见调用方 gcoOS\_GetTLS。 | 待确认 | — |
 | [0x37e24](0x37e24.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

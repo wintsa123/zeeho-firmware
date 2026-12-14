@@ -16,16 +16,18 @@
 
 蓝牙服务。以下功能依据静态注释推断。
 
-- [0x1094c](functions/0x1094c.c) ELF 退出清理，0x2207c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x108b0 调用 \_\_cxa\_finalize，再调用 0x108ec 并将该字节置 1。
-- [0x108c8](functions/0x108c8.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x10b78](functions/0x10b78.c) 调用 read 并返回其结果。
+- [0x10b7c](functions/0x10b7c.c) 调用 write 并返回其结果。
+- [0x10b80](functions/0x10b80.c) 调用 close 并返回其结果。
 
 ## 调用线索
 
-[0x1094c](functions/0x1094c.c) → [0x108ec](functions/0x108ec.c) · [0x10784](functions/0x10784.c) → [0x108c8](functions/0x108c8.c) · [0x10a58](functions/0x10a58.c) → [0x10990](functions/0x10990.c) · [0x10b84](functions/0x10b84.c) → [0x10990](functions/0x10990.c) · [0x10ee8](functions/0x10ee8.c) → [0x10d68](functions/0x10d68.c)
+[0x10784](functions/0x10784.c) → [0x108c8](functions/0x108c8.c) · [0x1094c](functions/0x1094c.c) → [0x108ec](functions/0x108ec.c) · [0x10a58](functions/0x10a58.c) → [0x10990](functions/0x10990.c) · [0x10b84](functions/0x10b84.c) → [0x10990](functions/0x10990.c) · [0x10ee8](functions/0x10ee8.c) → [0x10d68](functions/0x10d68.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `f2e5262e70c9756f` 和地址查找待复核项。

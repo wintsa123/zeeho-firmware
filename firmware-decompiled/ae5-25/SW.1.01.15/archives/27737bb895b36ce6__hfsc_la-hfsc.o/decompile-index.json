@@ -26,7 +26,9 @@
       "source": "section",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息"
+      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。比对链接后重定位目标"
     },
     {
       "address": "0x10008",
@@ -136,7 +138,9 @@
       "control_flow_warning": true,
       "status": "written",
       "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
-      "flow_review": "跳转目标未完全恢复（0x00010274）"
+      "flow_review": "跳转目标未完全恢复（0x00010274）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。比对链接后重定位目标"
     },
     {
       "address": "0x10142",
@@ -247,7 +251,9 @@
       "source": "section",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息"
+      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text.startup Thumb，入口 push {r4, lr}。比对链接后重定位目标"
     },
     {
       "address": "0x10706",
@@ -270,7 +276,9 @@
       "source": "section",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息"
+      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text.exit Thumb，入口 push {r4, lr}。比对链接后重定位目标"
     },
     {
       "address": "0x1072a",

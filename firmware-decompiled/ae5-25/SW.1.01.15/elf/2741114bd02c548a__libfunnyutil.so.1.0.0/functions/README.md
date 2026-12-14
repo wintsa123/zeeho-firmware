@@ -6,7 +6,7 @@
 
 正文 452 · 未确认 105 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0x1b4da → 0x1b4e6 → 0x196fc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1b4da → 0x1b4e6 → 0x19740 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -252,7 +252,7 @@
 | [0x19678](0x19678.c) | `FUN_00019678` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1969c](0x1969c.c) | `FUN_0001969c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x196c8](0x196c8.c) | `FUN_000196c8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x196fc](0x196fc.c) | `_FINI_0` | ELF 退出清理，0x35550 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x195a0 调用 \_\_cxa\_finalize，再调用 0x1969c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x196fc](0x196fc.c) | `_FINI_0` | ELF 退出清理，0x35550 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x195a0 调用 \_\_cxa\_finalize，再调用 0x1969c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1973c](0x1973c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x19740](0x19740.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::ResumeData,true>::Destruct` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x19742](0x19742.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::ResumeData,true>::Construct` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
@@ -335,9 +335,9 @@
 | [0x1b3d0](0x1b3d0.c) | `QFunnyPlayerSession::enableMessageWait` | QFunnyPlayerSession：启用 MessageWait。 | 已注释 | — |
 | [0x1b450](0x1b450.c) | `QFunnyPlayerSession::waitMessageDone` | 功能未能确认；可见对 QMessageLogger::debug、QMutex::lock 的调用。 | 待确认 | — |
 | [0x1b4d8](0x1b4d8.c) | `QFunnyPlayerSession::setVideoOutput` | 当前实现仅执行 Thumb BX LR，直接返回，未见业务操作。伪代码返回值的类型与含义待核。 | 已注释 | — |
-| [0x1b4da](0x1b4da.c) | `QFunnyPlayerSession::duration` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x18e08 尾跳到 QFunnyPlayerSessionPrivate::duration() const，本件目标 0x1a690。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x1b4da](0x1b4da.c) | `QFunnyPlayerSession::duration` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x18e08 尾跳到 QFunnyPlayerSessionPrivate::duration() const，本件目标 0x1a690。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x1b4e0](0x1b4e0.c) | `QFunnyPlayerSession::state` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 8) + 0x2c) 的值。 | 已注释 | — |
-| [0x1b4e6](0x1b4e6.c) | `QFunnyPlayerSession::position` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x1939c 尾跳到 QFunnyPlayerSessionPrivate::position() const，本件目标 0x1a630。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x1b4e6](0x1b4e6.c) | `QFunnyPlayerSession::position` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x1939c 尾跳到 QFunnyPlayerSessionPrivate::position() const，本件目标 0x1a630。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x1b4ec](0x1b4ec.c) | `QFunnyPlayerSession::playbackRate` | 功能未能确认；可见对 QFunnyPlayerSessionPrivate::playbackRate 的调用。 | 待确认 | — |
 | [0x1b4f2](0x1b4f2.c) | `QFunnyPlayerSession::volume` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 8) + 0x70) 的值。 | 已注释 | — |
 | [0x1b4f8](0x1b4f8.c) | `QFunnyPlayerSession::isMuted` | QFunnyPlayerSession：判断是否为 Muted。 | 已注释 | — |

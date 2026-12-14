@@ -6,7 +6,7 @@
 
 正文 95 · 未确认 19 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0x126bc → 0x12638 → 0x12700 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x12700 → 0x12722 → 0x1276e 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -73,11 +73,11 @@
 | [0x12638](0x12638.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1265c](0x1265c.c) | `FUN_0001265c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x12688](0x12688.c) | `FUN_00012688` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x126bc](0x126bc.c) | `_FINI_0` | ELF 退出清理，0x24104 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x12614 调用 \_\_cxa\_finalize，再调用 0x1265c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x126bc](0x126bc.c) | `_FINI_0` | ELF 退出清理，0x24104 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x12614 调用 \_\_cxa\_finalize，再调用 0x1265c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x126fc](0x126fc.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x12700](0x12700.c) | `splus_detector::DeviceDetectorImpl::SubscriberNotifier::~SubscriberNotifier` | 析构 SubscriberNotifier 对象。 | 已注释 | — |
-| [0x12702](0x12702.c) | `splus_detector::DeviceDetectorImpl::stop` | 功能未能确认；可见对 splus\_pps::Subscriber::self 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00012710） |
-| [0x12712](0x12712.c) | `splus_detector::DeviceDetectorImpl::start` | 功能未能确认；可见对 splus\_pps::Subscriber::self 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00012720） |
+| [0x12702](0x12702.c) | `splus_detector::DeviceDetectorImpl::stop` | 功能未能确认；可见对 splus\_pps::Subscriber::self 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00012710） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x12712](0x12712.c) | `splus_detector::DeviceDetectorImpl::start` | 功能未能确认；可见对 splus\_pps::Subscriber::self 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00012720） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x12722](0x12722.c) | `splus_detector::DeviceDetectorImpl::SubscriberNotifier::~SubscriberNotifier` | 析构 SubscriberNotifier 对象。 | 已注释 | — |
 | [0x12730](0x12730.c) | `FUN_00012730` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
 | [0x12744](0x12744.c) | `splus_shared_ptr::reference_count::dec` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |

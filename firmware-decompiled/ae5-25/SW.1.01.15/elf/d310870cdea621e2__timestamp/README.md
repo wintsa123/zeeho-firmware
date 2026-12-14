@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT。以下功能依据静态注释推断。
+用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x10688](functions/0x10688.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x1072c](functions/0x1072c.c) ELF 退出清理，0x21050 标记非零时直接返回，否则调用 0x106dc 并将该字节置 1。
-- [0x1058c](functions/0x1058c.c) 将调用转交给 FUN\_000106b8，不传入参数。
+- [0x106b8](functions/0x106b8.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+- [0x106dc](functions/0x106dc.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 
@@ -29,3 +29,5 @@
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `d310870cdea621e2` 和地址查找待复核项。

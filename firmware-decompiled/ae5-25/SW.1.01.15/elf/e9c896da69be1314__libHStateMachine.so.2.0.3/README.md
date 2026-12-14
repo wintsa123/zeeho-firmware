@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · shutdown、\_FINI\_0、plt\_\_ZN24HierarchicalStateMachine13WorkQueueImpl8shutdownEv。以下功能依据静态注释推断。
+共享库 · shutdown、\~base、enter。以下功能依据静态注释推断。
 
 - [0x1c96c](functions/0x1c96c.c) 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x181b0 尾跳到 HierarchicalStateMachine::WorkQueueImpl::shutdown()，本件目标 0x1c888。伪代码可能省略透传参数。
-- [0x18a4c](functions/0x18a4c.c) ELF 退出清理，0x2f338 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1895c 调用 \_\_cxa\_finalize，再调用 0x189ec 并将该字节置 1。
-- [0x181b0](functions/0x181b0.c) 0x1c96c 的过程链接表入口，通过槽 0x2f040 转发到 HierarchicalStateMachine::WorkQueueImpl::shutdown()，本件定义在 0x1c888。
+- [0x18a90](functions/0x18a90.c) 析构 base 对象。
+- [0x18a92](functions/0x18a92.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 
-[0x18a4c](functions/0x18a4c.c) → [0x189ec](functions/0x189ec.c) · [0x180f4](functions/0x180f4.c) → [0x189c8](functions/0x189c8.c) · [0x1898c](functions/0x1898c.c) → [0x1ad00](functions/0x1ad00.c) · [0x18b78](functions/0x18b78.c) → [0x18b32](functions/0x18b32.c) · [0x18b8c](functions/0x18b8c.c) → [0x18b32](functions/0x18b32.c)
+[0x180f4](functions/0x180f4.c) → [0x189c8](functions/0x189c8.c) · [0x1898c](functions/0x1898c.c) → [0x1ad00](functions/0x1ad00.c) · [0x18a4c](functions/0x18a4c.c) → [0x189ec](functions/0x189ec.c) · [0x18b78](functions/0x18b78.c) → [0x18b32](functions/0x18b32.c) · [0x18b8c](functions/0x18b8c.c) → [0x18b32](functions/0x18b32.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `e9c896da69be1314` 和地址查找待复核项。

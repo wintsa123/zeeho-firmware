@@ -6,7 +6,7 @@
 
 正文 181 · 未确认 40 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 48 · 已解释 0 · 剩余疑点 48
 
-建议从 0x158c0 → 0x1583c → 0x15904 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x15904 → 0x1590c → 0x15914 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -86,58 +86,58 @@
 | [0x1583c](0x1583c.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x15860](0x15860.c) | `FUN_00015860` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1588c](0x1588c.c) | `FUN_0001588c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x158c0](0x158c0.c) | `_FINI_0` | ELF 退出清理，0x29174 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x15824 调用 \_\_cxa\_finalize，再调用 0x15860 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x158c0](0x158c0.c) | `_FINI_0` | ELF 退出清理，0x29174 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x15824 调用 \_\_cxa\_finalize，再调用 0x15860 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x15900](0x15900.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x15904](0x15904.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_SDK_Version` | 通过表中偏移 0x40 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001590a） |
-| [0x1590c](0x1590c.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_CUST_Version` | 通过表中偏移 0x48 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00015912） |
-| [0x15914](0x15914.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_SDK_Branch` | 通过表中偏移 0x50 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001591a） |
-| [0x1591c](0x1591c.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_UPDT_CUST_Version` | 通过表中偏移 0x54 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001592a） |
-| [0x1592c](0x1592c.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_UPDT_SDK_Version` | 通过表中偏移 0x58 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001593a） |
-| [0x1593c](0x1593c.c) | `spplfctrl::SPPlatformControlImpl::PFC_Verify_UPDT_Checksum` | 通过表中偏移 0x5c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00015942） |
-| [0x15944](0x15944.c) | `spplfctrl::SPPlatformControlImpl::PFC_Software_Reset` | 通过表中偏移 100 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001594a） |
-| [0x1594c](0x1594c.c) | `spplfctrl::SPPlatformControlImpl::PFC_Set_GPIO_Mode` | 通过表中偏移 0x68 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001595a） |
-| [0x1595c](0x1595c.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_GPIO_Level` | 通过表中偏移 0x6c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00015962） |
-| [0x15964](0x15964.c) | `spplfctrl::SPPlatformControlImpl::PFC_Audio_Set_Mic` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001596a） |
-| [0x1596c](0x1596c.c) | `spplfctrl::SPPlatformControlImpl::NET_TCP_Server` | 通过表中偏移 0xb0 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00015974） |
-| [0x15976](0x15976.c) | `spplfctrl::SPPlatformControlImpl::NET_UDP_Server` | 通过表中偏移 0xb4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001597e） |
-| [0x15980](0x15980.c) | `spplfctrl::SPPlatformControlImpl::NET_Stop_iperf` | 通过表中偏移 0xb8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00015988） |
-| [0x1598a](0x1598a.c) | `spplfctrl::SPPlatformControlImpl::NET_UDP_50M` | 通过表中偏移 0xbc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00015992） |
-| [0x15994](0x15994.c) | `spplfctrl::SPPlatformControlImpl::NET_UDP_100M` | 通过表中偏移 0xc0 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001599c） |
-| [0x1599e](0x1599e.c) | `spplfctrl::SPPlatformControlImpl::NET_TCP_Client` | 通过表中偏移 0xc4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000159a6） |
+| [0x15904](0x15904.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_SDK_Version` | 通过表中偏移 0x40 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001590a） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x1590c](0x1590c.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_CUST_Version` | 通过表中偏移 0x48 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00015912） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x15914](0x15914.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_SDK_Branch` | 通过表中偏移 0x50 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001591a） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x1591c](0x1591c.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_UPDT_CUST_Version` | 通过表中偏移 0x54 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001592a） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x1592c](0x1592c.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_UPDT_SDK_Version` | 通过表中偏移 0x58 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001593a） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x1593c](0x1593c.c) | `spplfctrl::SPPlatformControlImpl::PFC_Verify_UPDT_Checksum` | 通过表中偏移 0x5c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00015942） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x15944](0x15944.c) | `spplfctrl::SPPlatformControlImpl::PFC_Software_Reset` | 通过表中偏移 100 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001594a） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x1594c](0x1594c.c) | `spplfctrl::SPPlatformControlImpl::PFC_Set_GPIO_Mode` | 通过表中偏移 0x68 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001595a） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x1595c](0x1595c.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_GPIO_Level` | 通过表中偏移 0x6c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00015962） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x15964](0x15964.c) | `spplfctrl::SPPlatformControlImpl::PFC_Audio_Set_Mic` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001596a） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x1596c](0x1596c.c) | `spplfctrl::SPPlatformControlImpl::NET_TCP_Server` | 通过表中偏移 0xb0 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00015974） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x15976](0x15976.c) | `spplfctrl::SPPlatformControlImpl::NET_UDP_Server` | 通过表中偏移 0xb4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001597e） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x15980](0x15980.c) | `spplfctrl::SPPlatformControlImpl::NET_Stop_iperf` | 通过表中偏移 0xb8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00015988） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x1598a](0x1598a.c) | `spplfctrl::SPPlatformControlImpl::NET_UDP_50M` | 通过表中偏移 0xbc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00015992） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x15994](0x15994.c) | `spplfctrl::SPPlatformControlImpl::NET_UDP_100M` | 通过表中偏移 0xc0 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001599c） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x1599e](0x1599e.c) | `spplfctrl::SPPlatformControlImpl::NET_TCP_Client` | 通过表中偏移 0xc4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000159a6） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x159a8](0x159a8.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x159ac](0x159ac.c) | `spplfctrl::SPPlatformControlImpl::PFC_Audio_Select_Source` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x159dc](0x159dc.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::getInterfaceDescriptor` | 将调用转交给 spplfctrl::IPlfCtrlCallback::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x159e0](0x159e0.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
-| [0x159e8](0x159e8.c) | `spplfctrl::SPPlatformControlImpl::NVM_Initialize` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000159f8） |
-| [0x15a28](0x15a28.c) | `spplfctrl::SPPlatformControlImpl::NVM_Init_Section_Params` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015a38） |
-| [0x15a68](0x15a68.c) | `spplfctrl::SPPlatformControlImpl::NVM_Init_Section_DMem` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015a78） |
-| [0x15aa8](0x15aa8.c) | `spplfctrl::SPPlatformControlImpl::NVM_Write_Section` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015aba） |
-| [0x15ae8](0x15ae8.c) | `spplfctrl::SPPlatformControlImpl::NVM_Read_Section` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015afa） |
-| [0x15b28](0x15b28.c) | `spplfctrl::SPPlatformControlImpl::NVM_Get_Sect_Size` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015b38） |
-| [0x15b68](0x15b68.c) | `spplfctrl::SPPlatformControlImpl::NVM_Remove_Section` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015b78） |
-| [0x15ba8](0x15ba8.c) | `spplfctrl::SPPlatformControlImpl::PFC_Check_Ecos_Timeout` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015bb8） |
-| [0x15be8](0x15be8.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_Unique_Key` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015bf8） |
-| [0x15c28](0x15c28.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_BT_MAC` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015c38） |
-| [0x15c68](0x15c68.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_MAC_Address` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015c78） |
-| [0x15ca8](0x15ca8.c) | `spplfctrl::SPPlatformControlImpl::PFC_VRE_Enable` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015cba） |
-| [0x15cec](0x15cec.c) | `spplfctrl::SPPlatformControlImpl::PFC_VRE_Disable` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015cfe） |
-| [0x15d30](0x15d30.c) | `spplfctrl::SPPlatformControlImpl::Vendor_Data_Read_Bool` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015d7a） |
-| [0x15d94](0x15d94.c) | `spplfctrl::SPPlatformControlImpl::Vendor_Data_Read_Int` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015dde） |
-| [0x15df8](0x15df8.c) | `spplfctrl::SPPlatformControlImpl::Vendor_Data_Read_String` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015e42） |
-| [0x15e5c](0x15e5c.c) | `spplfctrl::SPPlatformControlImpl::Vendor_Data_Write_Bool` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015e6e） |
-| [0x15ea0](0x15ea0.c) | `spplfctrl::SPPlatformControlImpl::Vendor_Data_Write_Int` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015eb4） |
-| [0x15ee4](0x15ee4.c) | `spplfctrl::SPPlatformControlImpl::Vendor_Data_Write_String` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015f2e） |
-| [0x15f48](0x15f48.c) | `spplfctrl::SPPlatformControlImpl::Vendor_Data_Finalize` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015f5a） |
-| [0x15f8c](0x15f8c.c) | `spplfctrl::SPPlatformControlImpl::Hal_TCON_SET_BackLight_OnOff_Ex` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015f9e） |
-| [0x15fd0](0x15fd0.c) | `spplfctrl::SPPlatformControlImpl::Hal_TCON_GET_PWM_Duty` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015fe4） |
-| [0x16014](0x16014.c) | `spplfctrl::SPPlatformControlImpl::Hal_TCON_SET_PWM_Duty` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016028） |
-| [0x16058](0x16058.c) | `spplfctrl::SPPlatformControlImpl::Get_Sar_Data` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001606a） |
-| [0x1609c](0x1609c.c) | `spplfctrl::SPPlatformControlImpl::Stop_Animation_Logo` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000160ae） |
-| [0x160e0](0x160e0.c) | `spplfctrl::SPPlatformControlImpl::Runtime_Cfg_Read_Bool` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001612a） |
-| [0x16144](0x16144.c) | `spplfctrl::SPPlatformControlImpl::Runtime_Cfg_Read_Int` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001618e） |
-| [0x161a8](0x161a8.c) | `spplfctrl::SPPlatformControlImpl::Runtime_Cfg_Read_String` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000161f2） |
-| [0x1620c](0x1620c.c) | `spplfctrl::SPPlatformControlImpl::Draw_Background_From_Nand` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001621e） |
-| [0x16250](0x16250.c) | `spplfctrl::SPPlatformControlImpl::Set_Background_Transparency` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016262） |
+| [0x159e8](0x159e8.c) | `spplfctrl::SPPlatformControlImpl::NVM_Initialize` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000159f8） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15a28](0x15a28.c) | `spplfctrl::SPPlatformControlImpl::NVM_Init_Section_Params` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015a38） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15a68](0x15a68.c) | `spplfctrl::SPPlatformControlImpl::NVM_Init_Section_DMem` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015a78） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15aa8](0x15aa8.c) | `spplfctrl::SPPlatformControlImpl::NVM_Write_Section` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015aba） .text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15ae8](0x15ae8.c) | `spplfctrl::SPPlatformControlImpl::NVM_Read_Section` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015afa） .text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15b28](0x15b28.c) | `spplfctrl::SPPlatformControlImpl::NVM_Get_Sect_Size` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015b38） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15b68](0x15b68.c) | `spplfctrl::SPPlatformControlImpl::NVM_Remove_Section` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015b78） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15ba8](0x15ba8.c) | `spplfctrl::SPPlatformControlImpl::PFC_Check_Ecos_Timeout` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015bb8） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15be8](0x15be8.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_Unique_Key` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015bf8） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15c28](0x15c28.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_BT_MAC` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015c38） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15c68](0x15c68.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_MAC_Address` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015c78） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15ca8](0x15ca8.c) | `spplfctrl::SPPlatformControlImpl::PFC_VRE_Enable` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015cba） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15cec](0x15cec.c) | `spplfctrl::SPPlatformControlImpl::PFC_VRE_Disable` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015cfe） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15d30](0x15d30.c) | `spplfctrl::SPPlatformControlImpl::Vendor_Data_Read_Bool` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015d7a） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15d94](0x15d94.c) | `spplfctrl::SPPlatformControlImpl::Vendor_Data_Read_Int` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015dde） .text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15df8](0x15df8.c) | `spplfctrl::SPPlatformControlImpl::Vendor_Data_Read_String` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015e42） .text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15e5c](0x15e5c.c) | `spplfctrl::SPPlatformControlImpl::Vendor_Data_Write_Bool` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015e6e） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15ea0](0x15ea0.c) | `spplfctrl::SPPlatformControlImpl::Vendor_Data_Write_Int` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015eb4） .text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15ee4](0x15ee4.c) | `spplfctrl::SPPlatformControlImpl::Vendor_Data_Write_String` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015f2e） .text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15f48](0x15f48.c) | `spplfctrl::SPPlatformControlImpl::Vendor_Data_Finalize` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015f5a） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15f8c](0x15f8c.c) | `spplfctrl::SPPlatformControlImpl::Hal_TCON_SET_BackLight_OnOff_Ex` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015f9e） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15fd0](0x15fd0.c) | `spplfctrl::SPPlatformControlImpl::Hal_TCON_GET_PWM_Duty` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015fe4） .text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x16014](0x16014.c) | `spplfctrl::SPPlatformControlImpl::Hal_TCON_SET_PWM_Duty` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016028） .text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x16058](0x16058.c) | `spplfctrl::SPPlatformControlImpl::Get_Sar_Data` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001606a） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1609c](0x1609c.c) | `spplfctrl::SPPlatformControlImpl::Stop_Animation_Logo` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000160ae） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x160e0](0x160e0.c) | `spplfctrl::SPPlatformControlImpl::Runtime_Cfg_Read_Bool` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001612a） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x16144](0x16144.c) | `spplfctrl::SPPlatformControlImpl::Runtime_Cfg_Read_Int` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001618e） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x161a8](0x161a8.c) | `spplfctrl::SPPlatformControlImpl::Runtime_Cfg_Read_String` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000161f2） .text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1620c](0x1620c.c) | `spplfctrl::SPPlatformControlImpl::Draw_Background_From_Nand` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001621e） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
+| [0x16250](0x16250.c) | `spplfctrl::SPPlatformControlImpl::Set_Background_Transparency` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016262） .text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器 |
 | [0x16294](0x16294.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::queryLocalInterface` | BnInterface：查询 LocalInterface。 | 已注释 | — |
 | [0x162ec](0x162ec.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::queryLocalInterface` | 将调用转交给 queryLocalInterface。 | 已注释 | — |
 | [0x162f4](0x162f4.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::BnInterface` | 构造 BnInterface 对象。 | 已注释 | — |
@@ -173,8 +173,8 @@
 | [0x16d8c](0x16d8c.c) | `std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::erase` | \_Rb\_tree：移除指定元素。 | 已注释 | — |
 | [0x16e1c](0x16e1c.c) | `spplfctrl::SPPlatformControlImpl::UnregisterCallback` | 功能未能确认；可见对 getpid、find 的调用。 | 待确认 | — |
 | [0x16ec8](0x16ec8.c) | `spplfctrl::SPPlatformControlImpl::UnregisterCallback` | 将调用转交给 UnregisterCallback。 | 已注释 | — |
-| [0x16ed0](0x16ed0.c) | `spplfctrl::PlfCtrlCallback::DataCallback` | 功能未能确认；可见对 SPPlatformControlImpl::getCallbackObject、\_\_dynamic\_cast 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016f40） |
-| [0x16f68](0x16f68.c) | `spplfctrl::PlfCtrlCallback::resetNotify` | PlfCtrlCallback：重置 Notify。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016fe0） |
+| [0x16ed0](0x16ed0.c) | `spplfctrl::PlfCtrlCallback::DataCallback` | 功能未能确认；可见对 SPPlatformControlImpl::getCallbackObject、\_\_dynamic\_cast 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016f40） .text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x16f68](0x16f68.c) | `spplfctrl::PlfCtrlCallback::resetNotify` | PlfCtrlCallback：重置 Notify。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016fe0） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1707c](0x1707c.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::~BnInterface` | 析构 BnInterface 对象。 | 已注释 | — |
 | [0x17084](0x17084.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::~BnInterface` | 析构 BnInterface 对象。 | 已注释 | — |
 | [0x1708c](0x1708c.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::~BnInterface` | 析构 BnInterface 对象。 | 已注释 | — |

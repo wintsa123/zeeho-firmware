@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、getInterfaceDescriptor、onAsBinder。以下功能依据静态注释推断。
+共享库 · getInterfaceDescriptor、onAsBinder。以下功能依据静态注释推断。
 
-- [0x19954](functions/0x19954.c) ELF 退出清理，0x3120c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x197f0 调用 \_\_cxa\_finalize，再调用 0x198f4 并将该字节置 1。
 - [0x19998](functions/0x19998.c) IVideoIn：读取 InterfaceDescriptor。
 - [0x199b4](functions/0x199b4.c) BpInterface：处理 AsBinder 事件。
+- [0x199b8](functions/0x199b8.c) BnInterface：处理 AsBinder 事件。
 
 ## 调用线索
 
-[0x19954](functions/0x19954.c) → [0x198f4](functions/0x198f4.c) · [0x19364](functions/0x19364.c) → [0x198d0](functions/0x198d0.c) · [0x1d2e8](functions/0x1d2e8.c) → [0x1ca6e](functions/0x1ca6e.c) · [0x1d460](functions/0x1d460.c) → [0x1ca6e](functions/0x1ca6e.c)
+[0x19364](functions/0x19364.c) → [0x198d0](functions/0x198d0.c) · [0x19954](functions/0x19954.c) → [0x198f4](functions/0x198f4.c) · [0x1d2e8](functions/0x1d2e8.c) → [0x1ca6e](functions/0x1ca6e.c) · [0x1d460](functions/0x1d460.c) → [0x1ca6e](functions/0x1ca6e.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `c12692357bc826a3` 和地址查找待复核项。

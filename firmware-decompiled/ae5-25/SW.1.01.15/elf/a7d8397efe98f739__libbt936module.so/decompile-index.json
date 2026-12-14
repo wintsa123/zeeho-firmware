@@ -1812,7 +1812,9 @@
       "sha256": "f6151425d12510238c936894937204465741a7aac06d6b0fb468936e5ccdd893",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00016768）"
+      "flow_review": "跳转目标未完全恢复（0x00016768）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x1676c",

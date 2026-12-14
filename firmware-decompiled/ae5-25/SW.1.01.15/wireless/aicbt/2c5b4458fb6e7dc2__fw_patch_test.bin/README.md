@@ -29,3 +29,5 @@ AIC 蓝牙补丁 · entry\_00100002、entry\_00100004。以下功能依据静态
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../../entry-review.tsv) 用组件摘要前缀 `2c5b4458fb6e7dc2` 和地址查找待复核项。

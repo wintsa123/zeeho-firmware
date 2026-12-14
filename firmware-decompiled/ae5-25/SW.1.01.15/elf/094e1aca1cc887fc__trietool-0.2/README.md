@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT。以下功能依据静态注释推断。
+用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x10f00](functions/0x10f00.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x10fa4](functions/0x10fa4.c) ELF 退出清理，0x220ac 标记非零时直接返回，否则调用 0x10f54 并将该字节置 1。
-- [0x10a6c](functions/0x10a6c.c) 将调用转交给 FUN\_00010f30，不传入参数。
+- [0x10f30](functions/0x10f30.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+- [0x10f54](functions/0x10f54.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 
-[0x10a6c](functions/0x10a6c.c) → [0x10f30](functions/0x10f30.c) · [0x10fa4](functions/0x10fa4.c) → [0x10f54](functions/0x10f54.c) · [0x10c3c](functions/0x10c3c.c) → [0x111c0](functions/0x111c0.c) · [0x10c3c](functions/0x10c3c.c) → [0x10fc0](functions/0x10fc0.c) · [0x10c3c](functions/0x10c3c.c) → [0x116c4](functions/0x116c4.c)
+[0x10a6c](functions/0x10a6c.c) → [0x10f30](functions/0x10f30.c) · [0x10c3c](functions/0x10c3c.c) → [0x111c0](functions/0x111c0.c) · [0x10c3c](functions/0x10c3c.c) → [0x10fc0](functions/0x10fc0.c) · [0x10c3c](functions/0x10c3c.c) → [0x116c4](functions/0x116c4.c) · [0x10c3c](functions/0x10c3c.c) → [0x114c0](functions/0x114c0.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `094e1aca1cc887fc` 和地址查找待复核项。

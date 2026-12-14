@@ -6,7 +6,7 @@
 
 正文 392 · 未确认 84 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x1c96c → 0x18a4c → 0x181b0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1c96c → 0x18a90 → 0x18a92 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -204,7 +204,7 @@
 | [0x189c8](0x189c8.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x189ec](0x189ec.c) | `FUN_000189ec` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x18a18](0x18a18.c) | `FUN_00018a18` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x18a4c](0x18a4c.c) | `_FINI_0` | ELF 退出清理，0x2f338 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1895c 调用 \_\_cxa\_finalize，再调用 0x189ec 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x18a4c](0x18a4c.c) | `_FINI_0` | ELF 退出清理，0x2f338 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1895c 调用 \_\_cxa\_finalize，再调用 0x189ec 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x18a8c](0x18a8c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x18a90](0x18a90.c) | `HierarchicalStateMachine::base::~base` | 析构 base 对象。 | 已注释 | — |
 | [0x18a92](0x18a92.c) | `HierarchicalStateMachine::State::enter` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -390,7 +390,7 @@
 | [0x1c874](0x1c874.c) | `HierarchicalStateMachine::WorkQueueImpl::WorkQueueThread::~WorkQueueThread` | 析构 WorkQueueThread 对象。 | 已注释 | — |
 | [0x1c888](0x1c888.c) | `HierarchicalStateMachine::WorkQueueImpl::shutdown` | 功能未能确认；可见对 Semaphore::up、Thread::join 的调用。 | 待确认 | — |
 | [0x1c8f4](0x1c8f4.c) | `HierarchicalStateMachine::WorkQueue::start` | 功能未能确认；可见对 operator\_new\_\_、Thread::start 的调用。 | 待确认 | — |
-| [0x1c96c](0x1c96c.c) | `HierarchicalStateMachine::WorkQueue::shutdown` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x181b0 尾跳到 HierarchicalStateMachine::WorkQueueImpl::shutdown()，本件目标 0x1c888。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x1c96c](0x1c96c.c) | `HierarchicalStateMachine::WorkQueue::shutdown` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x181b0 尾跳到 HierarchicalStateMachine::WorkQueueImpl::shutdown()，本件目标 0x1c888。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x1c974](0x1c974.c) | `HierarchicalStateMachine::WorkQueue::setName` | WorkQueue：设置 名称。 | 已注释 | — |
 | [0x1c9b8](0x1c9b8.c) | `HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>::shared_ptr` | 构造 shared\_ptr 对象。 | 已注释 | — |
 | [0x1c9d0](0x1c9d0.c) | `HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>::putRef` | 功能未能确认；可见对 atomic::add 的调用。 | 待确认 | — |

@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\_FINI\_0、\_init。以下功能依据静态注释推断。
+用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0xa41c](functions/0xa41c.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0xa4f4](functions/0xa4f4.c) ELF 退出清理，0x15788 标记非零时直接返回，否则调用 0xa47c 并将该字节置 1。
 - [0x9ef8](functions/0x9ef8.c) 调用 FUN\_0000a458 并返回其结果。
+- [0xa458](functions/0xa458.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 
 ## 调用线索
 
@@ -29,3 +29,5 @@
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `d0974f5acc886410` 和地址查找待复核项。

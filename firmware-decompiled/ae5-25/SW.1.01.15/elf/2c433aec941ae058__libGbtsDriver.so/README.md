@@ -14,21 +14,23 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、get\_check\_suc。以下功能依据静态注释推断。
+共享库 · get\_check\_suc、set\_check\_type、is\_goodocom\_dev。以下功能依据静态注释推断。
 
-- [0x17020](functions/0x17020.c) ELF 退出清理，0x13144c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16f40 调用 \_\_cxa\_finalize，再调用 0x16fbc 并将该字节置 1。
-- [0x16f98](functions/0x16f98.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x1708c](functions/0x1708c.c) 读取 check\_suc。
+- [0x17098](functions/0x17098.c) 设置 check\_type。
+- [0x17e40](functions/0x17e40.c) 判断是否为 goodocom\_dev。
 
 ## 调用线索
 
-[0x17020](functions/0x17020.c) → [0x16fbc](functions/0x16fbc.c) · [0x16110](functions/0x16110.c) → [0x16f98](functions/0x16f98.c) · [0x182dc](functions/0x182dc.c) → [0x18298](functions/0x18298.c) · [0x182dc](functions/0x182dc.c) → [0x18128](functions/0x18128.c) · [0x18504](functions/0x18504.c) → [0x18148](functions/0x18148.c)
+[0x16110](functions/0x16110.c) → [0x16f98](functions/0x16f98.c) · [0x17020](functions/0x17020.c) → [0x16fbc](functions/0x16fbc.c) · [0x182dc](functions/0x182dc.c) → [0x18298](functions/0x18298.c) · [0x182dc](functions/0x182dc.c) → [0x18128](functions/0x18128.c) · [0x18504](functions/0x18504.c) → [0x18148](functions/0x18148.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `2c433aec941ae058` 和地址查找待复核项。
 
 | 无正文地址 | 名称 | 诊断依据 |
 | --- | --- | --- |

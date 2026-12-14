@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：尝试获取 Qt 共享引用，计数为零时失败，-1 时直接成功，其余计数用独占访问循环原子加一并返回真。
 // 名称：ref
 // 地址：0x301c0
 // 组件：libmcucommodule.so

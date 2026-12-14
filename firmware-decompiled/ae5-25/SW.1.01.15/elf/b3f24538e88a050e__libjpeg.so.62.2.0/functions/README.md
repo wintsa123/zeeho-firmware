@@ -6,7 +6,7 @@
 
 正文 368 · 未确认 263 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 24 · 已解释 0 · 剩余疑点 24
 
-建议从 0x12b24 → 0x12aa0 → 0x12c10 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x12c10 → 0x12c14 → 0x12dc8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -96,7 +96,7 @@
 | [0x12aa0](0x12aa0.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x12ac4](0x12ac4.c) | `FUN_00012ac4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x12af0](0x12af0.c) | `FUN_00012af0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x12b24](0x12b24.c) | `_FINI_0` | ELF 退出清理，0x57254 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x12700 调用 \_\_cxa\_finalize，再调用 0x12ac4 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x12b24](0x12b24.c) | `_FINI_0` | ELF 退出清理，0x57254 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x12700 调用 \_\_cxa\_finalize，再调用 0x12ac4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x12b64](0x12b64.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x12b68](0x12b68.c) | `jpeg_CreateCompress` | 功能未能确认；可见对 jinit\_memory\_mgr 的调用。 | 待确认 | — |
 | [0x12c10](0x12c10.c) | `jpeg_destroy_compress` | 将调用转交给 jpeg\_destroy，不传入参数。 | 已注释 | — |
@@ -104,9 +104,9 @@
 | [0x12c18](0x12c18.c) | `jpeg_suppress_tables` | 功能未能确认。 | 待确认 | — |
 | [0x12c7c](0x12c7c.c) | `jpeg_finish_compress` | 功能未能确认；可见对 jpeg\_abort 的调用。 | 待确认 | — |
 | [0x12d40](0x12d40.c) | `jpeg_write_marker` | 功能未能确认；检查条件 param\_4 != 0。 | 待确认 | — |
-| [0x12d90](0x12d90.c) | `jpeg_write_m_header` | 功能未能确认；通过 param\_1\[0x57\] + 0x14 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00012dc6） |
-| [0x12dc8](0x12dc8.c) | `jpeg_write_m_byte` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00012dce） |
-| [0x12dd0](0x12dd0.c) | `jpeg_write_tables` | 功能未能确认；可见对 jinit\_marker\_writer 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00012e10） |
+| [0x12d90](0x12d90.c) | `jpeg_write_m_header` | 功能未能确认；通过 param\_1\[0x57\] + 0x14 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00012dc6） .text Thumb，入口 ldr.w r3, \[r0, #0xe0\]。核对间接跳转目标及返回寄存器 |
+| [0x12dc8](0x12dc8.c) | `jpeg_write_m_byte` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00012dce） .text Thumb，入口 ldr.w r3, \[r0, #0x15c\]。核对间接跳转目标及返回寄存器 |
+| [0x12dd0](0x12dd0.c) | `jpeg_write_tables` | 功能未能确认；可见对 jinit\_marker\_writer 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00012e10） .text Thumb，入口 ldr r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
 | [0x12e14](0x12e14.c) | `jpeg_start_compress` | 功能未能确认；可见对 jpeg\_suppress\_tables、jinit\_compress\_master 的调用。 | 待确认 | — |
 | [0x12e70](0x12e70.c) | `jpeg_write_scanlines` | 功能未能确认；可见将 0x7b 写入 iVar2 偏移 0x14 处的操作。 | 待确认 | — |
 | [0x12ef8](0x12ef8.c) | `jpeg_write_raw_data` | 功能未能确认；可见将 0x7b 写入 iVar4 偏移 0x14 处的操作。 | 待确认 | — |
@@ -119,7 +119,7 @@
 | [0x156c0](0x156c0.c) | `FUN_000156c0` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x157b4](0x157b4.c) | `FUN_000157b4` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x15b8c](0x15b8c.c) | `FUN_00015b8c` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x1645c](0x1645c.c) | `jinit_color_converter` | 功能未能确认；根据 iVar2 分派处理分支。 | 待确认 | unresolved 跳转目标未完全恢复（0x000164f2） |
+| [0x1645c](0x1645c.c) | `jinit_color_converter` | 功能未能确认；根据 iVar2 分派处理分支。 | 待确认 | unresolved 跳转目标未完全恢复（0x000164f2） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x169d4](0x169d4.c) | `FUN_000169d4` | 功能未能确认；检查条件 param\_7 != 0。 | 待确认 | — |
 | [0x16e94](0x16e94.c) | `FUN_00016e94` | 功能未能确认；检查条件 param\_7 != 0。 | 待确认 | — |
 | [0x16ef0](0x16ef0.c) | `FUN_00016ef0` | 功能未能确认；检查 param\_1 与掩码 0xff00 按位与的结果是否为零。 | 待确认 | — |
@@ -133,13 +133,13 @@
 | [0x1da30](0x1da30.c) | `jpeg_gen_optimal_table` | 功能未能确认；可见将 1 写入 param\_3 偏移 0x400 处的操作。 | 待确认 | — |
 | [0x1dd24](0x1dd24.c) | `FUN_0001dd24` | 功能未能确认；可见对 jpeg\_alloc\_huff\_table、jpeg\_gen\_optimal\_table 的调用。 | 待确认 | — |
 | [0x1dde0](0x1dde0.c) | `jinit_huff_encoder` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1de24](0x1de24.c) | `jinit_compress_master` | 功能未能确认；可见对 jinit\_c\_master\_control、jinit\_color\_converter 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001de8a） |
+| [0x1de24](0x1de24.c) | `jinit_compress_master` | 功能未能确认；可见对 jinit\_c\_master\_control、jinit\_color\_converter 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001de8a） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1deec](0x1deec.c) | `FUN_0001deec` | 功能未能确认；可见将 1 写入 iVar4 偏移 0x10 处的操作。 | 待确认 | — |
-| [0x1df9c](0x1df9c.c) | `jinit_c_main_controller` | 功能未能确认；检查条件 param\_2 != 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001dffe） |
+| [0x1df9c](0x1df9c.c) | `jinit_c_main_controller` | 功能未能确认；检查条件 param\_2 != 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001dffe） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x1e408](0x1e408.c) | `FUN_0001e408` | 功能未能确认；可见对 VectorCopyLong、SUB168 的调用。 | 待确认 | — |
 | [0x1e5cc](0x1e5cc.c) | `FUN_0001e5cc` | 功能未能确认；可见将 1 写入 iVar9 偏移 0x80 处的操作。 | 待确认 | — |
 | [0x1f6f8](0x1f6f8.c) | `jinit_marker_writer` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1f770](0x1f770.c) | `FUN_0001f770` | 功能未能确认；可见将 0x13 写入 puVar5 偏移 5 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001fbf2） |
+| [0x1f770](0x1f770.c) | `FUN_0001f770` | 功能未能确认；可见将 0x13 写入 puVar5 偏移 5 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001fbf2） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1fca0](0x1fca0.c) | `FUN_0001fca0` | 功能未能确认；可见将 2 写入 iVar2 偏移 0x14 处的操作。 | 待确认 | — |
 | [0x1fd00](0x1fd00.c) | `FUN_0001fd00` | 功能未能确认；可见对 jdiv\_round\_up 的调用。 | 待确认 | — |
 | [0x1fea0](0x1fea0.c) | `FUN_0001fea0` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
@@ -153,9 +153,9 @@
 | [0x203f8](0x203f8.c) | `jpeg_set_linear_quality` | 功能未能确认；可见对 jpeg\_add\_quant\_table 的调用。 | 待确认 | — |
 | [0x2042c](0x2042c.c) | `jpeg_quality_scaling` | 功能未能确认；检查条件 param\_1 &lt; 1。 | 待确认 | — |
 | [0x20458](0x20458.c) | `jpeg_set_quality` | 功能未能确认；可见对 jpeg\_quality\_scaling、jpeg\_add\_quant\_table 的调用。 | 待确认 | — |
-| [0x20474](0x20474.c) | `jpeg_set_colorspace` | 功能未能确认；可见对 SUB168 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002065c） |
-| [0x20680](0x20680.c) | `jpeg_default_colorspace` | 功能未能确认；可见对 jpeg\_set\_colorspace 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000206c0） |
-| [0x206c4](0x206c4.c) | `jpeg_set_defaults` | 功能未能确认；可见对 jpeg\_set\_quality、jpeg\_alloc\_huff\_table 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000206c0） |
+| [0x20474](0x20474.c) | `jpeg_set_colorspace` | 功能未能确认；可见对 SUB168 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002065c） .text Thumb，入口 ldr r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x20680](0x20680.c) | `jpeg_default_colorspace` | 功能未能确认；可见对 jpeg\_set\_colorspace 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000206c0） .text Thumb，入口 ldr r3, \[r0, #0x28\]。核对间接跳转目标及返回寄存器 |
+| [0x206c4](0x206c4.c) | `jpeg_set_defaults` | 功能未能确认；可见对 jpeg\_set\_quality、jpeg\_alloc\_huff\_table 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000206c0） .text Thumb，入口 push.w {r3, r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2094c](0x2094c.c) | `jpeg_simple_progression` | 功能未能确认；检查条件 param\_1\[0x10\] == 3。 | 待确认 | — |
 | [0x20ce0](0x20ce0.c) | `FUN_00020ce0` | 功能未能确认；可见对 jpeg\_make\_c\_derived\_tbl 的调用。 | 待确认 | — |
 | [0x20e34](0x20e34.c) | `FUN_00020e34` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
@@ -176,13 +176,13 @@
 | [0x22548](0x22548.c) | `FUN_00022548` | 功能未能确认；可见对 VectorCopyLong、VectorAdd 的调用。 | 待确认 | — |
 | [0x22a4c](0x22a4c.c) | `FUN_00022a4c` | 功能未能确认；可见对 memset 的调用。 | 待确认 | — |
 | [0x22b84](0x22b84.c) | `FUN_00022b84` | 功能未能确认；可见对 jcopy\_sample\_rows 的调用。 | 待确认 | — |
-| [0x22bd4](0x22bd4.c) | `jinit_downsampler` | 功能未能确认；可见将 99 写入 iVar2 偏移 0x14 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00022d48） |
+| [0x22bd4](0x22bd4.c) | `jinit_downsampler` | 功能未能确认；可见将 99 写入 iVar2 偏移 0x14 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00022d48） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2320c](0x2320c.c) | `jpeg_write_coefficients` | 功能未能确认；可见对 jpeg\_suppress\_tables、jinit\_c\_master\_control 的调用。 | 待确认 | — |
 | [0x23330](0x23330.c) | `jpeg_copy_critical_parameters` | 功能未能确认；可见对 jpeg\_set\_defaults、jpeg\_set\_colorspace 的调用。 | 待确认 | — |
 | [0x234e0](0x234e0.c) | `jpeg_CreateDecompress` | 功能未能确认；可见对 jinit\_memory\_mgr、jinit\_marker\_reader 的调用。 | 待确认 | — |
 | [0x235a0](0x235a0.c) | `jpeg_destroy_decompress` | 将调用转交给 jpeg\_destroy，不传入参数。 | 已注释 | — |
 | [0x235a4](0x235a4.c) | `jpeg_abort_decompress` | 将调用转交给 jpeg\_abort，不传入参数。 | 已注释 | — |
-| [0x235a8](0x235a8.c) | `jpeg_consume_input` | 功能未能确认；根据 iVar1 分派处理分支。 | 待确认 | unresolved 跳转目标未完全恢复（0x000235d2） |
+| [0x235a8](0x235a8.c) | `jpeg_consume_input` | 功能未能确认；根据 iVar1 分派处理分支。 | 待确认 | unresolved 跳转目标未完全恢复（0x000235d2） .text Thumb，入口 ldr r2, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
 | [0x23740](0x23740.c) | `jpeg_read_header` | 功能未能确认；可见对 jpeg\_consume\_input、jpeg\_abort 的调用。 | 待确认 | — |
 | [0x23784](0x23784.c) | `jpeg_input_complete` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x237a8](0x237a8.c) | `jpeg_has_multiple_scans` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
@@ -195,7 +195,7 @@
 | [0x240e8](0x240e8.c) | `jpeg_start_output` | 功能未能确认；检查条件 param\_2 &lt; 1。 | 待确认 | — |
 | [0x2412c](0x2412c.c) | `jpeg_finish_output` | 功能未能确认；检查条件 param\_1\[0x10\] != 0。 | 待确认 | — |
 | [0x24208](0x24208.c) | `FUN_00024208` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x24270](0x24270.c) | `FUN_00024270` | 功能未能确认；可见对 fwrite、fflush 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002429a） |
+| [0x24270](0x24270.c) | `FUN_00024270` | 功能未能确认；可见对 fwrite、fflush 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002429a） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x242bc](0x242bc.c) | `jpeg_stdio_dest` | 功能未能确认；可见将 param\_2 写入 iVar1 偏移 0x14 处的操作。 | 待确认 | — |
 | [0x24310](0x24310.c) | `jpeg_mem_dest` | 功能未能确认；可见将 0xa00000036 写入 puVar3 偏移 5 处的操作。 | 待确认 | — |
 | [0x2448c](0x2448c.c) | `jpeg_stdio_src` | 功能未能确认；可见将 0x24435000243d1 写入 puVar4 偏移 2 处的操作。 | 待确认 | — |
@@ -235,24 +235,24 @@
 | [0x2b9e8](0x2b9e8.c) | `FUN_0002b9e8` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | — |
 | [0x2bda0](0x2bda0.c) | `jinit_d_main_controller` | 功能未能确认；检查条件 param\_2 != 0。 | 待确认 | — |
 | [0x2bed0](0x2bed0.c) | `FUN_0002bed0` | 功能未能确认；可见将 100 写入 iVar6 偏移 0x14 处的操作。 | 待确认 | — |
-| [0x2c134](0x2c134.c) | `FUN_0002c134` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002c15c） |
+| [0x2c134](0x2c134.c) | `FUN_0002c134` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002c15c） .text Thumb，入口 cmp r2, #0xd。核对间接跳转目标及返回寄存器 |
 | [0x2c2a4](0x2c2a4.c) | `FUN_0002c2a4` | 功能未能确认；可见将 0x5b 写入 iVar4 偏移 0x14 处的操作。 | 待确认 | — |
 | [0x2c328](0x2c328.c) | `FUN_0002c328` | 功能未能确认；可见将 0x74 写入 iVar2 偏移 0x14 处的操作。 | 待确认 | — |
 | [0x2c410](0x2c410.c) | `FUN_0002c410` | 功能未能确认；可见对 jpeg\_alloc\_huff\_table、memcpy 的调用。 | 待确认 | — |
 | [0x2c6ac](0x2c6ac.c) | `FUN_0002c6ac` | 功能未能确认；可见对 SUB168、jpeg\_alloc\_quant\_table 的调用。 | 待确认 | — |
-| [0x2cfe8](0x2cfe8.c) | `FUN_0002cfe8` | 功能未能确认；可见将 0x4e 写入 iVar6 偏移 0x14 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002d00e） |
+| [0x2cfe8](0x2cfe8.c) | `FUN_0002cfe8` | 功能未能确认；可见将 0x4e 写入 iVar6 偏移 0x14 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002d00e） .text Thumb，入口 cmp r2, #0xb。核对间接跳转目标及返回寄存器 |
 | [0x2d06c](0x2d06c.c) | `FUN_0002d06c` | 功能未能确认；通过 param\_1\[6\] + 0x10 处的函数指针间接调用。 | 待确认 | — |
 | [0x2d158](0x2d158.c) | `FUN_0002d158` | 功能未能确认；可见将 0 写入 iVar9 偏移 0xa8 处的操作。 | 待确认 | — |
 | [0x2d2e8](0x2d2e8.c) | `FUN_0002d2e8` | 功能未能确认；可见将 0x62 写入 iVar2 偏移 0x14 处的操作。 | 待确认 | — |
 | [0x2d354](0x2d354.c) | `jpeg_resync_to_restart` | 功能未能确认；可见将 param\_2 写入 iVar1 偏移 0x1c 处的操作。 | 待确认 | — |
 | [0x2d414](0x2d414.c) | `jinit_marker_reader` | 功能未能确认；可见将 0 写入 param\_1 偏移 0xd8 处的操作。 | 待确认 | — |
-| [0x2d4c8](0x2d4c8.c) | `jpeg_save_markers` | 功能未能确认；可见将 0 写入 iVar4 偏移 0x60 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002d53c） |
-| [0x2d560](0x2d560.c) | `jpeg_set_marker_processor` | 功能未能确认；检查条件 param\_2 == 0xfe。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002d58a） |
+| [0x2d4c8](0x2d4c8.c) | `jpeg_save_markers` | 功能未能确认；可见将 0 写入 iVar4 偏移 0x60 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002d53c） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x2d560](0x2d560.c) | `jpeg_set_marker_processor` | 功能未能确认；检查条件 param\_2 == 0xfe。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002d58a） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
 | [0x2d590](0x2d590.c) | `FUN_0002d590` | 功能未能确认；可见将 1 写入 iVar6 偏移 8 处的操作。 | 待确认 | — |
 | [0x2d694](0x2d694.c) | `FUN_0002d694` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x2d6b0](0x2d6b0.c) | `FUN_0002d6b0` | 功能未能确认；可见调用方 jpeg\_calc\_output\_dimensions。 | 待确认 | — |
 | [0x2d738](0x2d738.c) | `jpeg_calc_output_dimensions` | 功能未能确认；可见对 jdiv\_round\_up 的调用。 | 待确认 | — |
-| [0x2db80](0x2db80.c) | `jpeg_new_colormap` | 功能未能确认；可见将 0 写入 iVar3 偏移 8 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002dbc8） |
+| [0x2db80](0x2db80.c) | `jpeg_new_colormap` | 功能未能确认；可见将 0 写入 iVar3 偏移 8 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002dbc8） .text Thumb，入口 ldr r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
 | [0x2dbcc](0x2dbcc.c) | `jinit_master_decompress` | 功能未能确认；可见对 jpeg\_calc\_output\_dimensions、memcpy 的调用。 | 待确认 | — |
 | [0x2e020](0x2e020.c) | `FUN_0002e020` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x2e048](0x2e048.c) | `FUN_0002e048` | 功能未能确认；根据 \*(undefined4 \*)(param\_1 + 0x2c) 分派处理分支。 | 待确认 | — |
@@ -304,7 +304,7 @@
 | [0x3adb4](0x3adb4.c) | `FUN_0003adb4` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x3ae1c](0x3ae1c.c) | `FUN_0003ae1c` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x3ae7c](0x3ae7c.c) | `FUN_0003ae7c` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x3af50](0x3af50.c) | `FUN_0003af50` | 功能未能确认；可见对 jzero\_far 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003af7e） |
+| [0x3af50](0x3af50.c) | `FUN_0003af50` | 功能未能确认；可见对 jzero\_far 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003af7e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x3b318](0x3b318.c) | `FUN_0003b318` | 功能未能确认；可见对 jzero\_far 的调用。 | 待确认 | — |
 | [0x3b4e8](0x3b4e8.c) | `FUN_0003b4e8` | 功能未能确认；可见对 jzero\_far 的调用。 | 待确认 | — |
 | [0x3b5f0](0x3b5f0.c) | `jinit_1pass_quantizer` | 功能未能确认；可见对 SUB168、VectorMultiply 的调用。 | 待确认 | — |
@@ -334,13 +334,13 @@
 | [0x3dfec](0x3dfec.c) | `jpeg_get_large` | 分配堆内存（malloc）。 | 已注释 | — |
 | [0x3dff4](0x3dff4.c) | `jpeg_free_large` | 释放堆内存（free）。 | 已注释 | — |
 | [0x3dffc](0x3dffc.c) | `jpeg_mem_available` | 原样返回传入的 param\_3。 | 已注释 | — |
-| [0x3e000](0x3e000.c) | `jpeg_open_backing_store` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003e008） |
+| [0x3e000](0x3e000.c) | `jpeg_open_backing_store` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003e008） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x3e00c](0x3e00c.c) | `jpeg_mem_init` | 直接返回常量 0。 | 已注释 | — |
 | [0x3e010](0x3e010.c) | `jpeg_mem_term` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x3e1a4](0x3e1a4.c) | `FUN_0003e1a4` | 功能未能确认；可见将 0 写入 iVar8 偏移 0x14 处的操作。 | 待确认 | — |
 | [0x3e434](0x3e434.c) | `FUN_0003e434` | 功能未能确认；可见将 0 写入 iVar8 偏移 0x14 处的操作。 | 待确认 | — |
 | [0x3e6c0](0x3e6c0.c) | `FUN_0003e6c0` | 功能未能确认；可见将 0 写入 iVar8 偏移 0x14 处的操作。 | 待确认 | — |
-| [0x3e94c](0x3e94c.c) | `FUN_0003e94c` | 功能未能确认；可见将 0 写入 iVar6 偏移 0x14 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003ebfe） |
+| [0x3e94c](0x3e94c.c) | `FUN_0003e94c` | 功能未能确认；可见将 0 写入 iVar6 偏移 0x14 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003ebfe） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x3ec68](0x3ec68.c) | `FUN_0003ec68` | 功能未能确认；可见将 0x1000000000000 写入 iVar7 偏移 0xc 处的操作。 | 待确认 | — |
 | [0x3f6c0](0x3f6c0.c) | `jinit_arith_encoder` | 调用 memset 按字节填充内存。 | 已注释 | — |
 | [0x3f6fc](0x3f6fc.c) | `FUN_0003f6fc` | 功能未能确认；可见对 SBORROW4 的调用。 | 待确认 | — |
@@ -376,10 +376,10 @@
 | [0x4089c](0x4089c.c) | `thunk_FUN_00043c48` | 将调用转交给 thunk\_FUN\_00043c48，不传入参数。 | 已注释 | — |
 | [0x43a10](0x43a10.c) | `FUN_00043a10` | 功能未能确认；可见对 SUB168、VectorCopyLong 的调用。 | 待确认 | — |
 | [0x43c48](0x43c48.c) | `FUN_00043c48` | 功能未能确认；可见对 VectorCompareGreaterThan、VectorAbsolute 的调用。 | 待确认 | — |
-| [0x44418](0x44418.c) | `FUN_00044418` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00044448） |
+| [0x44418](0x44418.c) | `FUN_00044418` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00044448） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
 | [0x44674](0x44674.c) | `FUN_00044674` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0x44690](0x44690.c) | `FUN_00044690` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000446d0） |
-| [0x44696](0x44696.c) | `FUN_00044696` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000446d0） |
+| [0x44690](0x44690.c) | `FUN_00044690` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000446d0） .text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段 |
+| [0x44696](0x44696.c) | `FUN_00044696` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000446d0） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x44924](0x44924.c) | `FUN_00044924` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
 | [0x449b0](0x449b0.c) | `thunk_FUN_00043c48` | 将调用转交给 thunk\_FUN\_00043c48，不传入参数。 | 已注释 | — |
 | [0x449b4](0x449b4.c) | `thunk_FUN_00043c48` | 将调用转交给 FUN\_00043c48，不传入参数。 | 已注释 | — |

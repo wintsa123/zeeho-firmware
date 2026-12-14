@@ -6,7 +6,7 @@
 
 正文 43 · 未确认 10 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 0 · 剩余疑点 5
 
-建议从 0x10edc → 0x113b4 → 0x11534 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x113b4 → 0x11534 → 0x117f4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -44,18 +44,18 @@
 | [0x10e58](0x10e58.c) | `FUN_00010e58` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x10e7c](0x10e7c.c) | `FUN_00010e7c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10ea8](0x10ea8.c) | `FUN_00010ea8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x10edc](0x10edc.c) | `_FINI_0` | ELF 退出清理，0x23098 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x107dc 调用 \_\_cxa\_finalize，再调用 0x10e7c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x10edc](0x10edc.c) | `_FINI_0` | ELF 退出清理，0x23098 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x107dc 调用 \_\_cxa\_finalize，再调用 0x10e7c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x10f1c](0x10f1c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10f20](0x10f20.c) | `FUN_00010f20` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
 | [0x1113c](0x1113c.c) | `FUN_0001113c` | 功能未能确认；可见对 getenv、strlen 的调用。 | 待确认 | — |
-| [0x113b4](0x113b4.c) | `malloc` | 分配堆内存。 | 已注释 | unresolved 跳转目标未完全恢复（0x000114dc） |
-| [0x11534](0x11534.c) | `realloc` | 调整已分配内存的大小。 | 已注释 | unresolved 跳转目标未完全恢复（0x000116be） |
-| [0x117f4](0x117f4.c) | `calloc` | 分配清零的内存。 | 已注释 | unresolved 跳转目标未完全恢复（0x00011916） |
-| [0x11970](0x11970.c) | `free` | 释放堆内存。 | 已注释 | unresolved 跳转目标未完全恢复（0x00011a04、0x00011a0e） |
+| [0x113b4](0x113b4.c) | `malloc` | 分配堆内存。 | 已注释 | unresolved 跳转目标未完全恢复（0x000114dc） .text Thumb，入口 ldr r3, \[pc, #0x15c\]。核对间接跳转目标及返回寄存器 |
+| [0x11534](0x11534.c) | `realloc` | 调整已分配内存的大小。 | 已注释 | unresolved 跳转目标未完全恢复（0x000116be） .text Thumb，入口 ldr r3, \[pc, #0x288\]。核对间接跳转目标及返回寄存器 |
+| [0x117f4](0x117f4.c) | `calloc` | 分配清零的内存。 | 已注释 | unresolved 跳转目标未完全恢复（0x00011916） .text Thumb，入口 ldr r3, \[pc, #0x15c\]。核对间接跳转目标及返回寄存器 |
+| [0x11970](0x11970.c) | `free` | 释放堆内存。 | 已注释 | unresolved 跳转目标未完全恢复（0x00011a04、0x00011a0e） .text Thumb，入口 ldr r3, \[pc, #0xd0\]。核对间接跳转目标及返回寄存器 |
 | [0x11a50](0x11a50.c) | `mmap` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
 | [0x11c30](0x11c30.c) | `mmap64` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
 | [0x11e14](0x11e14.c) | `mremap` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
 | [0x12038](0x12038.c) | `munmap` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
-| [0x12108](0x12108.c) | `FUN_00012108` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00012138） |
+| [0x12108](0x12108.c) | `FUN_00012108` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00012138） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
 | [0x12364](0x12364.c) | `FUN_00012364` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
 | [0x1238c](0x1238c.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

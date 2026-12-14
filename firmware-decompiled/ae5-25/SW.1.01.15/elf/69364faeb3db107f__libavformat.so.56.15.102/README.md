@@ -16,16 +16,18 @@
 
 音视频处理。以下功能依据静态注释推断。
 
-- [0x21978](functions/0x21978.c) ELF 退出清理，0xec26c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1e888 调用 \_\_cxa\_finalize，再调用 0x21918 并将该字节置 1。
 - [0x2e878](functions/0x2e878.c) 将调用转交给 avio\_seek，不传入参数。
 - [0x2f420](functions/0x2f420.c) 将调用转交给 avio\_open2，不传入参数。
+- [0x2f4a4](functions/0x2f4a4.c) 调用 strlen 计算字符串长度。
 
 ## 调用线索
 
-[0x21978](functions/0x21978.c) → [0x21918](functions/0x21918.c) · [0x2e878](functions/0x2e878.c) → [0x2e5d0](functions/0x2e5d0.c) · [0x2f420](functions/0x2f420.c) → [0x2f3ec](functions/0x2f3ec.c) · [0x1da14](functions/0x1da14.c) → [0x218f4](functions/0x218f4.c) · [0x1ebb0](functions/0x1ebb0.c) → [0x2e88c](functions/0x2e88c.c)
+[0x2e878](functions/0x2e878.c) → [0x2e5d0](functions/0x2e5d0.c) · [0x2f420](functions/0x2f420.c) → [0x2f3ec](functions/0x2f3ec.c) · [0x2f4a4](functions/0x2f4a4.c) → [0x2de9c](functions/0x2de9c.c) · [0x1da14](functions/0x1da14.c) → [0x218f4](functions/0x218f4.c) · [0x1ebb0](functions/0x1ebb0.c) → [0x2e88c](functions/0x2e88c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `69364faeb3db107f` 和地址查找待复核项。

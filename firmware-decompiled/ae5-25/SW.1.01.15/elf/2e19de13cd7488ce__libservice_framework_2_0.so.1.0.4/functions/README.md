@@ -6,7 +6,7 @@
 
 正文 325 · 未确认 181 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 11 · 已解释 0 · 剩余疑点 11
 
-建议从 0x162d8 → 0x16468 → 0x16690 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x16468 → 0x16690 → 0x166d2 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -100,7 +100,7 @@
 | [0x16254](0x16254.c) | `FUN_00016254` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x16278](0x16278.c) | `FUN_00016278` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x162a4](0x162a4.c) | `FUN_000162a4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x162d8](0x162d8.c) | `_FINI_0` | ELF 退出清理，0x2f21c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x161f8 调用 \_\_cxa\_finalize，再调用 0x16278 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x162d8](0x162d8.c) | `_FINI_0` | ELF 退出清理，0x2f21c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x161f8 调用 \_\_cxa\_finalize，再调用 0x16278 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x16318](0x16318.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1631c](0x1631c.c) | `FUN_0001631c` | 功能未能确认；可见对 android::String8::String8、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x163f4](0x163f4.c) | `FUN_000163f4` | 功能未能确认；可见对 \_\_android\_log\_print、gettimeofday 的调用。 | 待确认 | — |
@@ -109,19 +109,19 @@
 | [0x164e4](0x164e4.c) | `FUN_000164e4` | 功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。 | 待确认 | — |
 | [0x16520](0x16520.c) | `service_framework::Discoverer::bindTo` | 功能未能确认；可见对 std::\_\_cxx11::string::string、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
 | [0x165dc](0x165dc.c) | `service_framework::Discoverer::bindTo` | 功能未能确认；可见对 std::\_\_cxx11::string::string、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
-| [0x16690](0x16690.c) | `service_framework::IPCInt32::serialization` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001669a） |
+| [0x16690](0x16690.c) | `service_framework::IPCInt32::serialization` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001669a） .text Thumb，入口 ldr r3, \[r1\]。核对间接跳转目标及返回寄存器 |
 | [0x1669c](0x1669c.c) | `service_framework::IPCInt32::deserialization` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x166ac](0x166ac.c) | `service_framework::IPCInt64::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000166be） |
+| [0x166ac](0x166ac.c) | `service_framework::IPCInt64::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000166be） .text Thumb，入口 ldr r3, \[r1\]。核对间接跳转目标及返回寄存器 |
 | [0x166c0](0x166c0.c) | `service_framework::IPCInt64::deserialization` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x166d2](0x166d2.c) | `service_framework::IPCBool::serialization` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000166dc） |
+| [0x166d2](0x166d2.c) | `service_framework::IPCBool::serialization` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000166dc） .text Thumb，入口 ldr r3, \[r1\]。核对间接跳转目标及返回寄存器 |
 | [0x166de](0x166de.c) | `service_framework::IPCBool::deserialization` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x166f4](0x166f4.c) | `service_framework::IPCDouble::serialization` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000166fe） |
+| [0x166f4](0x166f4.c) | `service_framework::IPCDouble::serialization` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000166fe） .text Thumb，入口 ldr r3, \[r1\]。核对间接跳转目标及返回寄存器 |
 | [0x16700](0x16700.c) | `service_framework::IPCDouble::deserialization` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x16712](0x16712.c) | `service_framework::IPCFileDescriptor::serialization` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001671c） |
+| [0x16712](0x16712.c) | `service_framework::IPCFileDescriptor::serialization` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001671c） .text Thumb，入口 ldr r3, \[r1\]。核对间接跳转目标及返回寄存器 |
 | [0x1671e](0x1671e.c) | `service_framework::IPCBoolArray::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x16748](0x16748.c) | `service_framework::IPCIntArray::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001676c） |
-| [0x16770](0x16770.c) | `service_framework::IPCUIntArray::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016794） |
-| [0x16798](0x16798.c) | `service_framework::IPCUCharArray::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000167ba） |
+| [0x16748](0x16748.c) | `service_framework::IPCIntArray::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001676c） .text Thumb，入口 ldr r3, \[r1\]。核对间接跳转目标及返回寄存器 |
+| [0x16770](0x16770.c) | `service_framework::IPCUIntArray::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016794） .text Thumb，入口 ldr r3, \[r1\]。核对间接跳转目标及返回寄存器 |
+| [0x16798](0x16798.c) | `service_framework::IPCUCharArray::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000167ba） .text Thumb，入口 ldr r3, \[r1\]。核对间接跳转目标及返回寄存器 |
 | [0x167be](0x167be.c) | `service_framework::IPCString::deserialization` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x167da](0x167da.c) | `service_framework::IPCFileDescriptor::~IPCFileDescriptor` | 析构 IPCFileDescriptor 对象。 | 已注释 | — |
 | [0x167dc](0x167dc.c) | `service_framework::IPCBool::~IPCBool` | 析构 IPCBool 对象。 | 已注释 | — |
@@ -146,9 +146,9 @@
 | [0x168f2](0x168f2.c) | `service_framework::IPCString::~IPCString` | 析构 IPCString 对象。 | 已注释 | — |
 | [0x16908](0x16908.c) | `service_framework::IPCString::serialization` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x16930](0x16930.c) | `service_framework::IPCBoolArray::deserialization` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x16988](0x16988.c) | `service_framework::IPCIntArray::deserialization` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000169c8） |
-| [0x169d8](0x169d8.c) | `service_framework::IPCUIntArray::deserialization` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016a18） |
-| [0x16a28](0x16a28.c) | `service_framework::IPCUCharArray::deserialization` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016a66） |
+| [0x16988](0x16988.c) | `service_framework::IPCIntArray::deserialization` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000169c8） .text Thumb，入口 ldr r3, \[r1\]。核对间接跳转目标及返回寄存器 |
+| [0x169d8](0x169d8.c) | `service_framework::IPCUIntArray::deserialization` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016a18） .text Thumb，入口 ldr r3, \[r1\]。核对间接跳转目标及返回寄存器 |
+| [0x16a28](0x16a28.c) | `service_framework::IPCUCharArray::deserialization` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016a66） .text Thumb，入口 ldr r3, \[r1\]。核对间接跳转目标及返回寄存器 |
 | [0x16a78](0x16a78.c) | `service_framework::IPCBoolArray::IPCBoolArray` | 构造 IPCBoolArray 对象。 | 已注释 | — |
 | [0x16a94](0x16a94.c) | `service_framework::IPCBoolArray::base` | 读取并返回 this 偏移 4 处的字段。 | 已注释 | — |
 | [0x16a98](0x16a98.c) | `service_framework::IPCBoolArray::init` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |

@@ -6,7 +6,7 @@
 
 正文 534 · 未确认 228 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
 
-建议从 0x15ea0 → 0x16370 → 0x16398 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x16370 → 0x16398 → 0x17410 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -264,7 +264,7 @@
 | [0x15e1c](0x15e1c.c) | `FUN_00015e1c` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x15e40](0x15e40.c) | `FUN_00015e40` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x15e6c](0x15e6c.c) | `FUN_00015e6c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x15ea0](0x15ea0.c) | `_FINI_0` | ELF 退出清理，0x354e8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1529c 调用 \_\_cxa\_finalize，再调用 0x15e40 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x15ea0](0x15ea0.c) | `_FINI_0` | ELF 退出清理，0x354e8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1529c 调用 \_\_cxa\_finalize，再调用 0x15e40 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x15ee0](0x15ee0.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x15ee4](0x15ee4.c) | `direct_armasm_memcpy` | 功能未能确认；可见对 SCARRY4、SBORROW4 的调用。 | 待确认 | — |
 | [0x16370](0x16370.c) | `direct_clock_get_micros` | 将调用转交给 direct\_clock\_get\_time。 | 已注释 | — |
@@ -329,8 +329,8 @@
 | [0x18e00](0x18e00.c) | `direct_log_printf` | 功能未能确认；可见对 direct\_log\_default、direct\_vsnprintf 的调用。 | 待确认 | — |
 | [0x18ee4](0x18ee4.c) | `direct_log_lock` | 功能未能确认；可见对 direct\_log\_default、direct\_mutex\_lock 的调用。 | 待确认 | — |
 | [0x18efc](0x18efc.c) | `direct_log_unlock` | 功能未能确认；可见对 direct\_log\_default、direct\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x18f14](0x18f14.c) | `direct_log_set_buffer` | 功能未能确认；可见对 direct\_log\_default 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018f36、0x00018f1a） |
-| [0x18f50](0x18f50.c) | `direct_log_flush` | 功能未能确认；可见对 direct\_log\_default 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018f6e、0x00018f56） |
+| [0x18f14](0x18f14.c) | `direct_log_set_buffer` | 功能未能确认；可见对 direct\_log\_default 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018f36、0x00018f1a） .text Thumb，入口 cbz r0, #0x18f1c。核对间接跳转目标及返回寄存器 |
+| [0x18f50](0x18f50.c) | `direct_log_flush` | 功能未能确认；可见对 direct\_log\_default 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018f6e、0x00018f56） .text Thumb，入口 cbz r0, #0x18f58。核对间接跳转目标及返回寄存器 |
 | [0x18f88](0x18f88.c) | `FUN_00018f88` | 功能未能确认；可见对 direct\_mutex\_lock、strchr 的调用。 | 待确认 | — |
 | [0x1908c](0x1908c.c) | `__D_log_domain_init` | 功能未能确认；可见将 1 写入 DAT\_000356b8 的操作。 | 待确认 | — |
 | [0x190a0](0x190a0.c) | `__D_log_domain_deinit` | 将调用转交给 direct\_mutex\_deinit。 | 已注释 | — |
@@ -421,10 +421,10 @@
 | [0x1e228](0x1e228.c) | `direct_stream_mime` | 读取并返回 param\_1 偏移 0x1c 处的字段。 | 已注释 | — |
 | [0x1e22c](0x1e22c.c) | `direct_stream_offset` | 读取并返回 param\_1 偏移 0x14 处的字段。 | 已注释 | — |
 | [0x1e230](0x1e230.c) | `direct_stream_length` | 功能未能确认。 | 待确认 | — |
-| [0x1e23c](0x1e23c.c) | `direct_stream_wait` | 功能未能确认；通过 param\_1 + 0x54 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e242） |
-| [0x1e248](0x1e248.c) | `direct_stream_peek` | 功能未能确认；通过 param\_1 + 0x58 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e264） |
-| [0x1e280](0x1e280.c) | `direct_stream_read` | 功能未能确认；通过 param\_1 + 0x5c 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e296） |
-| [0x1e2b0](0x1e2b0.c) | `direct_stream_seek` | 功能未能确认；通过 param\_1 + 0x60 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e2c6） |
+| [0x1e23c](0x1e23c.c) | `direct_stream_wait` | 功能未能确认；通过 param\_1 + 0x54 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e242） .text Thumb，入口 cbz r1, #0x1e244。核对间接跳转目标及返回寄存器 |
+| [0x1e248](0x1e248.c) | `direct_stream_peek` | 功能未能确认；通过 param\_1 + 0x58 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e264） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
+| [0x1e280](0x1e280.c) | `direct_stream_read` | 功能未能确认；通过 param\_1 + 0x5c 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e296） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x1e2b0](0x1e2b0.c) | `direct_stream_seek` | 功能未能确认；通过 param\_1 + 0x60 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e2c6） .text Thumb，入口 ldr r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
 | [0x1e2d8](0x1e2d8.c) | `direct_stream_destroy` | 功能未能确认；可见对 direct\_free 的调用。 | 待确认 | — |
 | [0x1e2f4](0x1e2f4.c) | `direct_futex_wait` | 功能未能确认；可见对 direct\_futex、direct\_messages\_derror 的调用。 | 待确认 | — |
 | [0x1e36c](0x1e36c.c) | `direct_futex_wait_timed` | 功能未能确认；可见对 direct\_futex、direct\_messages\_derror 的调用。 | 待确认 | — |
@@ -544,7 +544,7 @@
 | [0x20718](0x20718.c) | `direct_strncasecmp` | 调用 strncasecmp 并返回其结果。 | 已注释 | — |
 | [0x2071c](0x2071c.c) | `direct_vsscanf` | 将调用转交给 \_\_isoc99\_vsscanf，不传入参数。 | 已注释 | — |
 | [0x20720](0x20720.c) | `direct_inet_ntop` | 调用 inet\_ntop 并返回其结果。 | 已注释 | — |
-| [0x20728](0x20728.c) | `FUN_00020728` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020758） |
+| [0x20728](0x20728.c) | `FUN_00020728` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020758） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
 | [0x20984](0x20984.c) | `FUN_00020984` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
 | [0x209a0](0x209a0.c) | `FUN_000209a0` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
 | [0x20a4c](0x20a4c.c) | `FUN_00020a4c` | 功能未能确认；可见计算前导零位数、检测 32 位加法进位的操作。 | 待确认 | — |

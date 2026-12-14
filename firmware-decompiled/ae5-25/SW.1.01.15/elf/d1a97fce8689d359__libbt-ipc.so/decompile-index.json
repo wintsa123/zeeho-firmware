@@ -2952,7 +2952,9 @@
       "sha256": "4d9cacef2b8fa7581e472f4542a1a44239cca57eb949894d627653169243a781",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0001ba3c）"
+      "flow_review": "跳转目标未完全恢复（0x0001ba3c）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r1, [pc, #0x6c]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x1ba90",
@@ -4441,7 +4443,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000294a8）"
+      "flow_review": "跳转目标未完全恢复（0x000294a8）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x296fc",

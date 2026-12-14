@@ -6,7 +6,7 @@
 
 正文 282 · 未确认 39 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x15da4 → 0x15d20 → 0x15de8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x15de8 → 0x15e08 → 0x15e28 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -150,7 +150,7 @@
 | [0x15d20](0x15d20.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x15d44](0x15d44.c) | `FUN_00015d44` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x15d70](0x15d70.c) | `FUN_00015d70` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x15da4](0x15da4.c) | `_FINI_0` | ELF 退出清理，0x29260 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x15cec 调用 \_\_cxa\_finalize，再调用 0x15d44 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x15da4](0x15da4.c) | `_FINI_0` | ELF 退出清理，0x29260 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x15cec 调用 \_\_cxa\_finalize，再调用 0x15d44 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x15de4](0x15de4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x15de8](0x15de8.c) | `PList::Node::Node` | 构造 Node 对象。 | 已注释 | — |
 | [0x15e08](0x15e08.c) | `PList::Node::Node` | 构造 Node 对象。 | 已注释 | — |
@@ -184,7 +184,7 @@
 | [0x1660c](0x1660c.c) | `PList::Array::GetNodeIndex` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x1669c](0x1669c.c) | `PList::Array::Append` | 功能未能确认；可见对 Structure::UpdateNodeParent、Node::GetPlist 的调用。 | 待确认 | — |
 | [0x166ec](0x166ec.c) | `PList::Array::Insert` | 功能未能确认；可见对 Structure::UpdateNodeParent、Node::GetPlist 的调用。 | 待确认 | — |
-| [0x1677c](0x1677c.c) | `PList::Array::Remove` | 功能未能确认；可见对 Node::GetPlist、plist\_array\_get\_item\_index 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000167b4） |
+| [0x1677c](0x1677c.c) | `PList::Array::Remove` | 功能未能确认；可见对 Node::GetPlist、plist\_array\_get\_item\_index 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000167b4） .text Thumb，入口 cbz r1, #0x167b8。核对间接跳转目标及返回寄存器 |
 | [0x167bc](0x167bc.c) | `PList::Array::Remove` | 功能未能确认；可见对 plist\_array\_remove\_item、\_M\_erase 的调用。 | 待确认 | — |
 | [0x16804](0x16804.c) | `std::vector<PList::Node*,std::allocator<PList::Node*>>::_M_realloc_insert<PList::Node*const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0x168dc](0x168dc.c) | `std::vector<PList::Node*,std::allocator<PList::Node*>>::_M_erase` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | — |

@@ -6,7 +6,7 @@
 
 正文 280 · 未确认 156 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
-建议从 0x12c8c → 0x12c08 → 0x12d50 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x12d50 → 0x12d58 → 0x12d60 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -117,7 +117,7 @@
 | [0x12c08](0x12c08.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x12c2c](0x12c2c.c) | `FUN_00012c2c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x12c58](0x12c58.c) | `FUN_00012c58` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x12c8c](0x12c8c.c) | `_FINI_0` | ELF 退出清理，0x301f4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x12790 调用 \_\_cxa\_finalize，再调用 0x12c2c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x12c8c](0x12c8c.c) | `_FINI_0` | ELF 退出清理，0x301f4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x12790 调用 \_\_cxa\_finalize，再调用 0x12c2c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x12ccc](0x12ccc.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x12cd0](0x12cd0.c) | `FUN_00012cd0` | 功能未能确认；可见对 getenv、strtol 的调用。 | 待确认 | — |
 | [0x12cf4](0x12cf4.c) | `FUN_00012cf4` | 功能未能确认；检查条件 param\_1 != 0。 | 待确认 | — |
@@ -192,7 +192,7 @@
 | [0x15768](0x15768.c) | `libusb_get_container_id_descriptor` | 功能未能确认；检查条件 param\_2\[2\] == 4。 | 待确认 | — |
 | [0x157f4](0x157f4.c) | `libusb_free_container_id_descriptor` | 释放堆内存（free）。 | 已注释 | — |
 | [0x157f8](0x157f8.c) | `libusb_get_string_descriptor_ascii` | 功能未能确认；可见对 libusb\_control\_transfer 的调用。 | 待确认 | — |
-| [0x158e4](0x158e4.c) | `FUN_000158e4` | 功能未能确认；通过 param\_4 + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001592a） |
+| [0x158e4](0x158e4.c) | `FUN_000158e4` | 功能未能确认；通过 param\_4 + 8 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001592a） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
 | [0x1592c](0x1592c.c) | `FUN_0001592c` | 功能未能确认；可见对 pthread\_mutex\_lock、pthread\_mutex\_unlock 的调用。 | 待确认 | — |
 | [0x15a14](0x15a14.c) | `libusb_hotplug_deregister_callback` | 功能未能确认；可见对 libusb\_has\_capability 的调用。 | 待确认 | — |
 | [0x15af8](0x15af8.c) | `libusb_hotplug_register_callback` | 功能未能确认；可见对 libusb\_has\_capability、calloc 的调用。 | 待确认 | — |
@@ -229,7 +229,7 @@
 | [0x16ee0](0x16ee0.c) | `libusb_set_pollfd_notifiers` | 功能未能确认；可见将 param\_3 写入 iVar1 偏移 0x98 处的操作。 | 待确认 | — |
 | [0x16f14](0x16f14.c) | `FUN_00016f14` | 功能未能确认；通过 param\_1 + 0x94 处的函数指针间接调用。 | 待确认 | — |
 | [0x16fa8](0x16fa8.c) | `FUN_00016fa8` | 功能未能确认；可见对 pthread\_mutex\_init、pthread\_cond\_init 的调用。 | 待确认 | — |
-| [0x1707c](0x1707c.c) | `FUN_0001707c` | 功能未能确认；通过 param\_1 + 0x98 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00017108） |
+| [0x1707c](0x1707c.c) | `FUN_0001707c` | 功能未能确认；通过 param\_1 + 0x98 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00017108） .text Thumb，入口 ldr r2, \[pc, #0xb0\]。核对间接跳转目标及返回寄存器 |
 | [0x17140](0x17140.c) | `FUN_00017140` | 功能未能确认；可见对 close、pthread\_mutex\_destroy 的调用。 | 待确认 | — |
 | [0x17198](0x17198.c) | `libusb_get_pollfds` | 功能未能确认；可见分配清零的内存的操作。 | 待确认 | — |
 | [0x171fc](0x171fc.c) | `libusb_free_pollfds` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
@@ -293,6 +293,6 @@
 | [0x1b0f8](0x1b0f8.c) | `FUN_0001b0f8` | 功能未能确认；可见对 socket、\_\_errno\_location 的调用。 | 待确认 | — |
 | [0x1b354](0x1b354.c) | `FUN_0001b354` | 功能未能确认；可见对 \_\_assert\_fail、write 的调用。 | 待确认 | — |
 | [0x1b3f0](0x1b3f0.c) | `FUN_0001b3f0` | 功能未能确认；可见对 pthread\_mutex\_lock、pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x1b426](0x1b426.c) | `FUN_0001b426` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001b460） |
+| [0x1b426](0x1b426.c) | `FUN_0001b426` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001b460） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x1b6b4](0x1b6b4.c) | `FUN_0001b6b4` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
 | [0x1b6dc](0x1b6dc.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

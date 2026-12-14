@@ -9,7 +9,7 @@
     "external": 89,
     "entries": 289,
     "functions": 200,
-    "unconfirmed": 22,
+    "unconfirmed": 21,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1007,9 +1007,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::deref",
       "relative_path": "functions/0x149f2.c",
-      "sha256": "f7f7e3fdfb0811bfad3b59309aed051d43dd7c6de68f914921cc97078e7cf981",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5df0b5c6ba1377d54ff9ae2e47e88000e3943d10b7f466e1a8da3a5babf0b33e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x149fe 调用 0x14f20，0x14a06 和 0x14a10 检查特殊值，0x14a1e 调用递减函数"
     },
     {
       "address": "0x14a2e",

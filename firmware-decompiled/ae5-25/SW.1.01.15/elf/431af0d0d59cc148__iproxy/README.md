@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\_FINI\_0、close。以下功能依据静态注释推断。
+用户态程序 · entry、close。以下功能依据静态注释推断。
 
 - [0x11694](functions/0x11694.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x11738](functions/0x11738.c) ELF 退出清理，0x240f4 标记非零时直接返回，否则调用 0x116e8 并将该字节置 1。
 - [0x127bc](functions/0x127bc.c) 将调用转发给外部函数 close。
+- [0x116c4](functions/0x116c4.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 
 ## 调用线索
 
-[0x11738](functions/0x11738.c) → [0x116e8](functions/0x116e8.c) · [0x10d88](functions/0x10d88.c) → [0x116c4](functions/0x116c4.c) · [0x11004](functions/0x11004.c) → [0x11af8](functions/0x11af8.c) · [0x11004](functions/0x11004.c) → [0x127a0](functions/0x127a0.c) · [0x11004](functions/0x11004.c) → [0x11ebc](functions/0x11ebc.c)
+[0x10d88](functions/0x10d88.c) → [0x116c4](functions/0x116c4.c) · [0x11004](functions/0x11004.c) → [0x11af8](functions/0x11af8.c) · [0x11004](functions/0x11004.c) → [0x127a0](functions/0x127a0.c) · [0x11004](functions/0x11004.c) → [0x11ebc](functions/0x11ebc.c) · [0x11738](functions/0x11738.c) → [0x116e8](functions/0x116e8.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `431af0d0d59cc148` 和地址查找待复核项。

@@ -5664,7 +5664,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x41f97cb0）"
+      "flow_review": "跳转目标未完全恢复（0x41f97cb0）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x41f97cb4",
@@ -6083,7 +6085,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x41f98448）"
+      "flow_review": "跳转目标未完全恢复（0x41f98448）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x41f9844c",
@@ -6096,7 +6100,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x41f98454）"
+      "flow_review": "跳转目标未完全恢复（0x41f98454）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x41f98458",
@@ -6109,7 +6115,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x41f98460）"
+      "flow_review": "跳转目标未完全恢复（0x41f98460）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x41f98464",
@@ -6122,7 +6130,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x41f9846c）"
+      "flow_review": "跳转目标未完全恢复（0x41f9846c）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x41f98470",
@@ -7589,7 +7599,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x41f9d9a2）"
+      "flow_review": "跳转目标未完全恢复（0x41f9d9a2）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x41f9d9a6",
@@ -7602,7 +7614,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x41f9d9ae）"
+      "flow_review": "跳转目标未完全恢复（0x41f9d9ae）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x41f9d9b2",
@@ -7615,7 +7629,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x41f9d9ba）"
+      "flow_review": "跳转目标未完全恢复（0x41f9d9ba）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x41f9d9be",
@@ -7628,7 +7644,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x41f9d9c6）"
+      "flow_review": "跳转目标未完全恢复（0x41f9d9c6）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x41f9d9ca",
@@ -7641,7 +7659,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x41f9d9d2）"
+      "flow_review": "跳转目标未完全恢复（0x41f9d9d2）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x41f9d9d6",
@@ -7703,7 +7723,9 @@
       "sha256": "5259d36f7d8a659f3717ecc6e881a3dc6ffe7136565fca485ed460fce5fa0bc9",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x41fa597c）"
+      "flow_review": "跳转目标未完全恢复（0x41fa597c）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 push {r4, lr}。核对非连续块和共享尾段"
     },
     {
       "address": "0x41f9da12",
@@ -9084,7 +9106,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x41fa2b44）"
+      "flow_review": "跳转目标未完全恢复（0x41fa2b44）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x41fa2b48",
@@ -9930,7 +9954,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x41fa4928）"
+      "flow_review": "跳转目标未完全恢复（0x41fa4928）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x41fa492c",
@@ -9943,7 +9969,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x41fa4934）"
+      "flow_review": "跳转目标未完全恢复（0x41fa4934）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x41fa4938",
@@ -10196,7 +10224,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x41fa4e82）"
+      "flow_review": "跳转目标未完全恢复（0x41fa4e82）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x41fa4e86",
@@ -10638,7 +10668,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x41fa58a0）"
+      "flow_review": "跳转目标未完全恢复（0x41fa58a0）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x41fa58a4",
@@ -10651,7 +10683,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x41fa58ac）"
+      "flow_review": "跳转目标未完全恢复（0x41fa58ac）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x41fa58b0",
@@ -10694,7 +10728,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x41fa596a）"
+      "flow_review": "跳转目标未完全恢复（0x41fa596a）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x41fa596e",
@@ -10718,7 +10754,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x41fa597c）"
+      "flow_review": "跳转目标未完全恢复（0x41fa597c）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x20]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x41fa5980",
@@ -10743,7 +10781,9 @@
       "unconfirmed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x41fa598e）"
+      "flow_review": "跳转目标未完全恢复（0x41fa598e）",
+      "flow_status": "unresolved",
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x20]。核对间接跳转目标及返回寄存器"
     },
     {
       "address": "0x41fa5992",

@@ -102,7 +102,7 @@
 | [0x13168](0x13168.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1318c](0x1318c.c) | `FUN_0001318c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x131b8](0x131b8.c) | `FUN_000131b8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x131ec](0x131ec.c) | `_FINI_0` | ELF 退出清理，0x2718c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x13134 调用 \_\_cxa\_finalize，再调用 0x1318c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x131ec](0x131ec.c) | `_FINI_0` | ELF 退出清理，0x2718c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x13134 调用 \_\_cxa\_finalize，再调用 0x1318c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1322c](0x1322c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x13230](0x13230.c) | `video::VideoRender::getBrightness` | VideoRender：读取 亮度。 | 已注释 | — |
 | [0x13238](0x13238.c) | `video::VideoRender::getContrast` | VideoRender：读取 Contrast。 | 已注释 | — |
@@ -117,10 +117,10 @@
 | [0x1352c](0x1352c.c) | `video::VideoRender::getVersion` | 将调用转交给 PE\_VPP\_GetVersion，不传入参数。 | 已注释 | — |
 | [0x13530](0x13530.c) | `video::VideoRender::setDispWin` | VideoRender：设置 DispWin。 | 已注释 | — |
 | [0x13538](0x13538.c) | `video::VideoRender::setSrcWin` | VideoRender：设置 SrcWin。 | 已注释 | — |
-| [0x13540](0x13540.c) | `video::VideoRender::putFrame` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x130e8 尾跳到 PE\_VPP\_PutFrame，本件目标 0x15034。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x13548](0x13548.c) | `video::VideoRender::getFrame` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x12f14 尾跳到 PE\_VPP\_GetFrame，本件目标 0x1508c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x13550](0x13550.c) | `video::VideoRender::getDispFbNum` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x13024 尾跳到 PE\_VPP\_DispFbGetNum，本件目标 0x150e4。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
-| [0x13558](0x13558.c) | `video::VideoRender::getDispFbAnchor` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x12d30 尾跳到 PE\_VPP\_DispFbGetAnchor，本件目标 0x15148。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x13540](0x13540.c) | `video::VideoRender::putFrame` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x130e8 尾跳到 PE\_VPP\_PutFrame，本件目标 0x15034。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x13548](0x13548.c) | `video::VideoRender::getFrame` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x12f14 尾跳到 PE\_VPP\_GetFrame，本件目标 0x1508c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x13550](0x13550.c) | `video::VideoRender::getDispFbNum` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x13024 尾跳到 PE\_VPP\_DispFbGetNum，本件目标 0x150e4。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x13558](0x13558.c) | `video::VideoRender::getDispFbAnchor` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x12d30 尾跳到 PE\_VPP\_DispFbGetAnchor，本件目标 0x15148。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x13560](0x13560.c) | `video::VideoRender::anchor2VirtAddr` | 功能未能确认；可见对 open64、LogPrint 的调用。 | 待确认 | — |
 | [0x136bc](0x136bc.c) | `video::VideoRender::VideoRender` | 构造 VideoRender 对象。 | 已注释 | — |
 | [0x137c8](0x137c8.c) | `video::VideoRender::init` | 功能未能确认；可见对 LogPrint、PE\_ES\_Init 的调用。 | 待确认 | — |

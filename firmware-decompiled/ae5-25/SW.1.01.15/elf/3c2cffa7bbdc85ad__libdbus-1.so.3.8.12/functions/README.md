@@ -6,7 +6,7 @@
 
 正文 1,098 · 未确认 807 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 20 · 已解释 0 · 剩余疑点 20
 
-建议从 0x42015d98 → 0x42015e1c → 0x420160e4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x42015d98 → 0x420160e4 → 0x420249c8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -225,7 +225,7 @@
 | [0x42015d98](0x42015d98.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x42015dbc](0x42015dbc.c) | `FUN_42015dbc` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x42015de8](0x42015de8.c) | `FUN_42015de8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x42015e1c](0x42015e1c.c) | `_FINI_0` | ELF 退出清理，0x42049420 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x420153b0 调用 \_\_cxa\_finalize，再调用 0x42015dbc 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x42015e1c](0x42015e1c.c) | `_FINI_0` | ELF 退出清理，0x42049420 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x420153b0 调用 \_\_cxa\_finalize，再调用 0x42015dbc 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x42015e5c](0x42015e5c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x42015e60](0x42015e60.c) | `FUN_42015e60` | 功能未能确认；可见对 dbus\_free 的调用。 | 待确认 | — |
 | [0x42015ec4](0x42015ec4.c) | `FUN_42015ec4` | 功能未能确认；可见对 dbus\_error\_is\_set、dbus\_set\_error\_const 的调用。 | 待确认 | — |
@@ -265,9 +265,9 @@
 | [0x42017b50](0x42017b50.c) | `FUN_42017b50` | 功能未能确认。 | 待确认 | — |
 | [0x42017b5c](0x42017b5c.c) | `FUN_42017b5c` | 功能未能确认。 | 待确认 | — |
 | [0x42017b6c](0x42017b6c.c) | `FUN_42017b6c` | 功能未能确认；可见返回表达式 iVar1 != 0。 | 待确认 | — |
-| [0x42017ba0](0x42017ba0.c) | `FUN_42017ba0` | 功能未能确认；函数体调用了 FUN\_42017b6c、FUN\_4202d858。 | 待确认 | unresolved 跳转目标未完全恢复（0x42017be2、0x42017bda） |
+| [0x42017ba0](0x42017ba0.c) | `FUN_42017ba0` | 功能未能确认；函数体调用了 FUN\_42017b6c、FUN\_4202d858。 | 待确认 | unresolved 跳转目标未完全恢复（0x42017be2、0x42017bda） .text Thumb，入口 ldr r3, \[pc, #0x50\]。核对间接跳转目标及返回寄存器 |
 | [0x42017bfc](0x42017bfc.c) | `FUN_42017bfc` | 功能未能确认；可见返回表达式 iVar1 != 0。 | 待确认 | — |
-| [0x42017c30](0x42017c30.c) | `FUN_42017c30` | 功能未能确认；函数体调用了 FUN\_42017bfc、FUN\_4202d858。 | 待确认 | unresolved 跳转目标未完全恢复（0x42017c72、0x42017c6a） |
+| [0x42017c30](0x42017c30.c) | `FUN_42017c30` | 功能未能确认；函数体调用了 FUN\_42017bfc、FUN\_4202d858。 | 待确认 | unresolved 跳转目标未完全恢复（0x42017c72、0x42017c6a） .text Thumb，入口 ldr r3, \[pc, #0x50\]。核对间接跳转目标及返回寄存器 |
 | [0x42017c8c](0x42017c8c.c) | `FUN_42017c8c` | 功能未能确认；函数体调用了 FUN\_4201d4f8、FUN\_4201d4b4。 | 待确认 | — |
 | [0x42017ca4](0x42017ca4.c) | `FUN_42017ca4` | 读取并返回 param\_1 偏移 0x44 处的字段。 | 已注释 | — |
 | [0x42017ca8](0x42017ca8.c) | `FUN_42017ca8` | 功能未能确认。 | 待确认 | — |
@@ -302,7 +302,7 @@
 | [0x4201916c](0x4201916c.c) | `FUN_4201916c` | 功能未能确认；可见调用方 dbus\_pending\_call\_set\_notify。 | 待确认 | — |
 | [0x42019184](0x42019184.c) | `FUN_42019184` | 功能未能确认；可见对 dbus\_message\_unref 的调用。 | 待确认 | — |
 | [0x420191cc](0x420191cc.c) | `FUN_420191cc` | 功能未能确认；可见对 strlen、dbus\_free\_string\_array 的调用。 | 待确认 | — |
-| [0x42019228](0x42019228.c) | `FUN_42019228` | 功能未能确认；通过 param\_1 + 0x5c 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x42019242） |
+| [0x42019228](0x42019228.c) | `FUN_42019228` | 功能未能确认；通过 param\_1 + 0x5c 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x42019242） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x42019248](0x42019248.c) | `FUN_42019248` | 返回表达式 \*(int \*)(param\_1 + 0x18) != 0 的值。 | 已注释 | — |
 | [0x42019254](0x42019254.c) | `dbus_connection_has_messages_to_send` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
 | [0x420192c0](0x420192c0.c) | `FUN_420192c0` | 功能未能确认。 | 待确认 | — |
@@ -312,7 +312,7 @@
 | [0x42019318](0x42019318.c) | `FUN_42019318` | 功能未能确认；函数体调用了 FUN\_4202b3d4。 | 待确认 | — |
 | [0x42019324](0x42019324.c) | `FUN_42019324` | 功能未能确认；可见调用方 dbus\_connection\_send\_with\_reply。 | 待确认 | — |
 | [0x42019330](0x42019330.c) | `FUN_42019330` | 功能未能确认；通过 iVar1 + 8 处的函数指针间接调用。 | 待确认 | — |
-| [0x4201933c](0x4201933c.c) | `FUN_4201933c` | 功能未能确认；可见对 dbus\_message\_get\_reply\_serial 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x42019360） |
+| [0x4201933c](0x4201933c.c) | `FUN_4201933c` | 功能未能确认；可见对 dbus\_message\_get\_reply\_serial 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x42019360） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x42019394](0x42019394.c) | `FUN_42019394` | 功能未能确认；可见调用方 dbus\_connection\_send\_with\_reply。 | 待确认 | — |
 | [0x420193dc](0x420193dc.c) | `FUN_420193dc` | 功能未能确认；可见对 dbus\_pending\_call\_unref 的调用。 | 待确认 | — |
 | [0x42019408](0x42019408.c) | `FUN_42019408` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x58 处的操作。 | 待确认 | — |
@@ -330,8 +330,8 @@
 | [0x42019c3c](0x42019c3c.c) | `dbus_connection_get_dispatch_status` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
 | [0x42019cac](0x42019cac.c) | `dbus_connection_set_watch_functions` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
 | [0x42019d30](0x42019d30.c) | `dbus_connection_set_timeout_functions` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x42019db4](0x42019db4.c) | `dbus_connection_set_wakeup_main_function` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x42019dfc） |
-| [0x42019e38](0x42019e38.c) | `dbus_connection_set_dispatch_status_function` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x42019e80） |
+| [0x42019db4](0x42019db4.c) | `dbus_connection_set_wakeup_main_function` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x42019dfc） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x42019e38](0x42019e38.c) | `dbus_connection_set_dispatch_status_function` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x42019e80） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x42019ebc](0x42019ebc.c) | `dbus_connection_get_socket` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
 | [0x42019f64](0x42019f64.c) | `dbus_connection_get_unix_fd` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
 | [0x42019fe4](0x42019fe4.c) | `dbus_connection_get_unix_user` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
@@ -343,7 +343,7 @@
 | [0x4201a530](0x4201a530.c) | `FUN_4201a530` | 功能未能确认；可见对 dbus\_connection\_set\_dispatch\_status\_function、dbus\_connection\_set\_wakeup\_main\_function 的调用。 | 待确认 | — |
 | [0x4201a548](0x4201a548.c) | `FUN_4201a548` | 功能未能确认；可见将 1 写入 param\_1 偏移 0x84 处的操作。 | 待确认 | — |
 | [0x4201a5b8](0x4201a5b8.c) | `FUN_4201a5b8` | 功能未能确认；可见对 dbus\_message\_get\_reply\_serial 的调用。 | 待确认 | — |
-| [0x4201a638](0x4201a638.c) | `FUN_4201a638` | 功能未能确认；可见对 dbus\_free、dbus\_message\_ref 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x4201a6ac） |
+| [0x4201a638](0x4201a638.c) | `FUN_4201a638` | 功能未能确认；可见对 dbus\_free、dbus\_message\_ref 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x4201a6ac） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x4201a6c0](0x4201a6c0.c) | `FUN_4201a6c0` | 功能未能确认；可见返回表达式 iVar1 != 0。 | 待确认 | — |
 | [0x4201a6dc](0x4201a6dc.c) | `FUN_4201a6dc` | 功能未能确认；可见调用方 dbus\_connection\_flush。 | 待确认 | — |
 | [0x4201a76c](0x4201a76c.c) | `FUN_4201a76c` | 功能未能确认；可见将 1 写入 param\_1 偏移 0x80 处的操作。 | 待确认 | — |
@@ -599,7 +599,7 @@
 | [0x42024a9c](0x42024a9c.c) | `FUN_42024a9c` | 功能未能确认；可见调用方 dbus\_message\_demarshal。 | 待确认 | — |
 | [0x42024ab0](0x42024ab0.c) | `FUN_42024ab0` | 功能未能确认；可见调用方 dbus\_message\_demarshal。 | 待确认 | — |
 | [0x42024ac0](0x42024ac0.c) | `FUN_42024ac0` | 功能未能确认；可见对 dbus\_realloc 的调用。 | 待确认 | — |
-| [0x42024b08](0x42024b08.c) | `FUN_42024b08` | 功能未能确认；通过 param\_1 + 0x34 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x42024b22） |
+| [0x42024b08](0x42024b08.c) | `FUN_42024b08` | 功能未能确认；通过 param\_1 + 0x34 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x42024b22） .text Thumb，入口 ldr r3, \[r0, #0x30\]。核对间接跳转目标及返回寄存器 |
 | [0x42024b28](0x42024b28.c) | `FUN_42024b28` | 功能未能确认；可见对 dbus\_free、memmove 的调用。 | 待确认 | — |
 | [0x42024d18](0x42024d18.c) | `FUN_42024d18` | 功能未能确认。 | 待确认 | — |
 | [0x42024d20](0x42024d20.c) | `FUN_42024d20` | 将调用转交给 FUN\_4202c72c。 | 已注释 | — |
@@ -666,31 +666,31 @@
 | [0x4202653c](0x4202653c.c) | `dbus_pending_call_unref` | 功能未能确认；可见对 dbus\_message\_unref、dbus\_free 的调用。 | 待确认 | — |
 | [0x42026594](0x42026594.c) | `dbus_pending_call_set_data` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
 | [0x42026638](0x42026638.c) | `dbus_pending_call_get_data` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x420266a4](0x420266a4.c) | `FUN_420266a4` | 功能未能确认；可见对 dbus\_pending\_call\_get\_data 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x420266cc） |
+| [0x420266a4](0x420266a4.c) | `FUN_420266a4` | 功能未能确认；可见对 dbus\_pending\_call\_get\_data 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x420266cc） .text Thumb，入口 ldr r2, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x420266d4](0x420266d4.c) | `FUN_420266d4` | 功能未能确认；可见对 dbus\_malloc0、dbus\_free 的调用。 | 待确认 | — |
 | [0x420266fc](0x420266fc.c) | `FUN_420266fc` | 功能未能确认；函数体调用了 FUN\_42029b3c、FUN\_42029b4c。 | 待确认 | — |
 | [0x42026718](0x42026718.c) | `FUN_42026718` | 功能未能确认；可见对 dbus\_free 的调用。 | 待确认 | — |
 | [0x42026744](0x42026744.c) | `FUN_42026744` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 4 处的操作。 | 待确认 | — |
-| [0x42026784](0x42026784.c) | `FUN_42026784` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x420267ba） |
+| [0x42026784](0x42026784.c) | `FUN_42026784` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x420267ba） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x420267c0](0x420267c0.c) | `FUN_420267c0` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 8 处的操作。 | 待确认 | — |
 | [0x42026800](0x42026800.c) | `FUN_42026800` | 读取并返回 param\_1 偏移 4 处的字段。 | 已注释 | — |
 | [0x42026804](0x42026804.c) | `FUN_42026804` | 读取并返回 param\_1 偏移 8 处的字段。 | 已注释 | — |
 | [0x42026808](0x42026808.c) | `FUN_42026808` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 0xc 处的操作。 | 待确认 | — |
 | [0x42026838](0x42026838.c) | `FUN_42026838` | 功能未能确认；可见对 dbus\_free 的调用。 | 待确认 | — |
 | [0x4202695c](0x4202695c.c) | `thunk_FUN_4202e95c` | 功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。 | 待确认 | — |
-| [0x42026960](0x42026960.c) | `FUN_42026960` | 功能未能确认；函数体调用了 FUN\_4202e978、FUN\_42029b4c。 | 待确认 | unresolved 跳转目标未完全恢复（0x4202698a） |
+| [0x42026960](0x42026960.c) | `FUN_42026960` | 功能未能确认；函数体调用了 FUN\_4202e978、FUN\_42029b4c。 | 待确认 | unresolved 跳转目标未完全恢复（0x4202698a） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x4202698c](0x4202698c.c) | `FUN_4202698c` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x30 处的操作。 | 待确认 | — |
 | [0x420269e4](0x420269e4.c) | `FUN_420269e4` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x2c 处的操作。 | 待确认 | — |
 | [0x42026a80](0x42026a80.c) | `FUN_42026a80` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x2c 处的操作。 | 待确认 | — |
 | [0x42026acc](0x42026acc.c) | `FUN_42026acc` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x30 处的操作。 | 待确认 | — |
 | [0x42026b1c](0x42026b1c.c) | `dbus_server_listen` | 功能未能确认；可见对 dbus\_error\_is\_set、dbus\_parse\_address 的调用。 | 待确认 | — |
 | [0x42026d14](0x42026d14.c) | `dbus_server_ref` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x42026d94](0x42026d94.c) | `dbus_server_unref` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x42026de4） |
+| [0x42026d94](0x42026d94.c) | `dbus_server_unref` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x42026de4） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
 | [0x42026e28](0x42026e28.c) | `dbus_server_disconnect` | 功能未能确认；可见对 dbus\_server\_ref、dbus\_server\_unref 的调用。 | 待确认 | — |
 | [0x42026eb4](0x42026eb4.c) | `dbus_server_get_is_connected` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
 | [0x42026f24](0x42026f24.c) | `dbus_server_get_address` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
 | [0x42026f98](0x42026f98.c) | `dbus_server_get_id` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x42027014](0x42027014.c) | `dbus_server_set_new_connection_function` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x4202705c） |
+| [0x42027014](0x42027014.c) | `dbus_server_set_new_connection_function` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x4202705c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x42027098](0x42027098.c) | `FUN_42027098` | 功能未能确认；可见对 dbus\_server\_set\_new\_connection\_function、dbus\_free 的调用。 | 待确认 | — |
 | [0x420270dc](0x420270dc.c) | `dbus_server_set_watch_functions` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x2c 处的操作。 | 待确认 | — |
 | [0x420271b4](0x420271b4.c) | `dbus_server_set_timeout_functions` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x30 处的操作。 | 待确认 | — |
@@ -739,13 +739,13 @@
 | [0x4202993c](0x4202993c.c) | `FUN_4202993c` | 调用 dbus\_malloc0 并返回其结果。 | 已注释 | — |
 | [0x4202994c](0x4202994c.c) | `FUN_4202994c` | 功能未能确认；检查条件 param\_1\[2\] != 0。 | 待确认 | — |
 | [0x420299e0](0x420299e0.c) | `FUN_420299e0` | 功能未能确认；可见对 dbus\_free 的调用。 | 待确认 | — |
-| [0x42029a20](0x42029a20.c) | `FUN_42029a20` | 功能未能确认；通过 param\_1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x42029a46） |
+| [0x42029a20](0x42029a20.c) | `FUN_42029a20` | 功能未能确认；通过 param\_1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x42029a46） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x42029a50](0x42029a50.c) | `dbus_timeout_get_interval` | 读取并返回 param\_1 偏移 4 处的字段。 | 已注释 | — |
 | [0x42029a54](0x42029a54.c) | `dbus_timeout_get_data` | 读取并返回 param\_1 偏移 0x14 处的字段。 | 已注释 | — |
 | [0x42029a58](0x42029a58.c) | `dbus_timeout_set_data` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 0x14 处的操作。 | 待确认 | — |
 | [0x42029a70](0x42029a70.c) | `FUN_42029a70` | 功能未能确认；可见对 dbus\_timeout\_set\_data、dbus\_free 的调用。 | 待确认 | — |
 | [0x42029a98](0x42029a98.c) | `FUN_42029a98` | 功能未能确认；通过 param\_1 + 4 处的函数指针间接调用。 | 待确认 | — |
-| [0x42029af4](0x42029af4.c) | `dbus_timeout_handle` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x42029af8） |
+| [0x42029af4](0x42029af4.c) | `dbus_timeout_handle` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x42029af8） .text Thumb，入口 ldrd r3, r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x42029afc](0x42029afc.c) | `dbus_timeout_get_enabled` | 返回表达式 \*(byte \*)(param\_1 + 0x1c) &amp; 1 的值。 | 已注释 | — |
 | [0x42029b04](0x42029b04.c) | `FUN_42029b04` | 功能未能确认；函数体调用了 FUN\_42030574。 | 待确认 | — |
 | [0x42029b24](0x42029b24.c) | `FUN_42029b24` | 功能未能确认；可见调用方 dbus\_connection\_unref。 | 待确认 | — |
@@ -770,7 +770,7 @@
 | [0x42029dfc](0x42029dfc.c) | `FUN_42029dfc` | 功能未能确认；可见对 dbus\_address\_entry\_get\_value、dbus\_error\_is\_set 的调用。 | 待确认 | — |
 | [0x42029ed8](0x42029ed8.c) | `FUN_42029ed8` | 功能未能确认；可见对 dbus\_address\_entry\_get\_method、strcmp 的调用。 | 待确认 | — |
 | [0x42029fac](0x42029fac.c) | `FUN_42029fac` | 将 \*param\_1 + 1 写入 \*param\_1。 | 已注释 | — |
-| [0x42029fb4](0x42029fb4.c) | `FUN_42029fb4` | 功能未能确认；可见调用方 dbus\_connection\_unref。 | 待确认 | unresolved 跳转目标未完全恢复（0x42029fc0） |
+| [0x42029fb4](0x42029fb4.c) | `FUN_42029fb4` | 功能未能确认；可见调用方 dbus\_connection\_unref。 | 待确认 | unresolved 跳转目标未完全恢复（0x42029fc0） .text Thumb，入口 ldr r2, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x42029fc4](0x42029fc4.c) | `FUN_42029fc4` | 功能未能确认；函数体调用了 FUN\_4201916c、FUN\_42029fac。 | 待确认 | — |
 | [0x42029ff0](0x42029ff0.c) | `FUN_42029ff0` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x4202a014](0x4202a014.c) | `FUN_4202a014` | 功能未能确认；可见对 dbus\_free 的调用。 | 待确认 | — |
@@ -822,7 +822,7 @@
 | [0x4202b2f0](0x4202b2f0.c) | `FUN_4202b2f0` | 调用 dbus\_malloc0 并返回其结果。 | 已注释 | — |
 | [0x4202b300](0x4202b300.c) | `FUN_4202b300` | 功能未能确认；检查条件 param\_1\[2\] != 0。 | 待确认 | — |
 | [0x4202b394](0x4202b394.c) | `FUN_4202b394` | 功能未能确认；可见对 dbus\_free 的调用。 | 待确认 | — |
-| [0x4202b3d4](0x4202b3d4.c) | `FUN_4202b3d4` | 功能未能确认；通过 param\_1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x4202b3fe） |
+| [0x4202b3d4](0x4202b3d4.c) | `FUN_4202b3d4` | 功能未能确认；通过 param\_1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x4202b3fe） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x4202b408](0x4202b408.c) | `FUN_4202b408` | 功能未能确认；函数体调用了 FUN\_4202c6b8、FUN\_4202b3d4。 | 待确认 | — |
 | [0x4202b430](0x4202b430.c) | `FUN_4202b430` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 0xc 处的操作。 | 待确认 | — |
 | [0x4202b454](0x4202b454.c) | `dbus_watch_get_unix_fd` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
@@ -900,7 +900,7 @@
 | [0x4202c74c](0x4202c74c.c) | `FUN_4202c74c` | 功能未能确认；函数体调用了 FUN\_4202c6bc、FUN\_4202c658。 | 待确认 | — |
 | [0x4202c76c](0x4202c76c.c) | `FUN_4202c76c` | 功能未能确认；可见调用方 dbus\_connection\_dispatch。 | 待确认 | — |
 | [0x4202c7a4](0x4202c7a4.c) | `FUN_4202c7a4` | 功能未能确认；可见调用方 dbus\_parse\_address。 | 待确认 | — |
-| [0x4202c7b8](0x4202c7b8.c) | `FUN_4202c7b8` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x4202c7ec） |
+| [0x4202c7b8](0x4202c7b8.c) | `FUN_4202c7b8` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x4202c7ec） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x4202c804](0x4202c804.c) | `FUN_4202c804` | 功能未能确认；检查条件 param\_1 == 1。 | 待确认 | — |
 | [0x4202c8cc](0x4202c8cc.c) | `FUN_4202c8cc` | 功能未能确认；检查条件 param\_4 != 0x6c。 | 待确认 | — |
 | [0x4202c8e4](0x4202c8e4.c) | `FUN_4202c8e4` | 功能未能确认；根据 param\_3 分派处理分支。 | 待确认 | — |
@@ -1116,6 +1116,6 @@
 | [0x42031ba4](0x42031ba4.c) | `FUN_42031ba4` | 功能未能确认；可见对 \_\_errno\_location 的调用。 | 待确认 | — |
 | [0x42031bb8](0x42031bb8.c) | `FUN_42031bb8` | 功能未能确认；可见对 \_\_errno\_location 的调用。 | 待确认 | — |
 | [0x42031bcc](0x42031bcc.c) | `FUN_42031bcc` | 功能未能确认；可见对 \_\_errno\_location 的调用。 | 待确认 | — |
-| [0x42031be0](0x42031be0.c) | `FUN_42031be0` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x42031c10） |
-| [0x42031e58](0x42031e58.c) | `FUN_42031e58` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x42031e98） |
+| [0x42031be0](0x42031be0.c) | `FUN_42031be0` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x42031c10） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x42031e58](0x42031e58.c) | `FUN_42031e58` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x42031e98） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
 | [0x42032114](0x42032114.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

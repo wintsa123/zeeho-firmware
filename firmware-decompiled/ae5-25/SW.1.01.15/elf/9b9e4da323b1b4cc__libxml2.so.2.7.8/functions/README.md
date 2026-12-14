@@ -6,7 +6,7 @@
 
 正文 2,524 · 未确认 2,089 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 26 · 已解释 0 · 剩余疑点 26
 
-建议从 0x2d764 → 0x2d6e0 → 0x2e3dc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x2e3dc → 0x2e3e2 → 0x2e3f0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -141,7 +141,7 @@
 | [0x2d6e0](0x2d6e0.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x2d704](0x2d704.c) | `FUN_0002d704` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2d730](0x2d730.c) | `FUN_0002d730` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x2d764](0x2d764.c) | `_FINI_0` | ELF 退出清理，0xd6de0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x2d6ac 调用 \_\_cxa\_finalize，再调用 0x2d704 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x2d764](0x2d764.c) | `_FINI_0` | ELF 退出清理，0xd6de0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x2d6ac 调用 \_\_cxa\_finalize，再调用 0x2d704 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x2d7a4](0x2d7a4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2d7a8](0x2d7a8.c) | `initxmlDefaultSAXHandler` | 功能未能确认；检查条件 param\_1\[0x1b\] != 1。 | 待确认 | — |
 | [0x2d8ac](0x2d8ac.c) | `inithtmlDefaultSAXHandler` | 功能未能确认；检查条件 param\_1\[0x1b\] != 1。 | 待确认 | — |
@@ -204,7 +204,7 @@
 | [0x30370](0x30370.c) | `initGenericErrorDefaultFunc` | 初始化 GenericErrorDefaultFunc。 | 已注释 | — |
 | [0x30398](0x30398.c) | `xmlSetGenericErrorFunc` | 功能未能确认；可见对 \_\_xmlGenericErrorContext、\_\_xmlGenericError 的调用。 | 待确认 | — |
 | [0x303c8](0x303c8.c) | `xmlSetStructuredErrorFunc` | 功能未能确认；可见对 \_\_xmlStructuredErrorContext、\_\_xmlStructuredError 的调用。 | 待确认 | — |
-| [0x303dc](0x303dc.c) | `xmlParserPrintFileInfo` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003041a、0x00030400） |
+| [0x303dc](0x303dc.c) | `xmlParserPrintFileInfo` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003041a、0x00030400） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x30428](0x30428.c) | `xmlParserPrintFileContext` | 功能未能确认；可见对 \_\_xmlGenericError、\_\_xmlGenericErrorContext 的调用。 | 待确认 | — |
 | [0x30442](0x30442.c) | `xmlParserError` | 功能未能确认；可见对 xmlParserPrintFileInfo、\_\_xmlGenericError 的调用。 | 待确认 | — |
 | [0x30564](0x30564.c) | `xmlParserWarning` | 功能未能确认；可见对 xmlParserPrintFileInfo、\_\_xmlGenericError 的调用。 | 待确认 | — |
@@ -221,7 +221,7 @@
 | [0x30eb0](0x30eb0.c) | `FUN_00030eb0` | 功能未能确认；可见对 \_\_xmlRaiseError 的调用。 | 待确认 | — |
 | [0x30f08](0x30f08.c) | `FUN_00030f08` | 功能未能确认；可见对 strcmp、xmlBufferShrink 的调用。 | 待确认 | — |
 | [0x31060](0x31060.c) | `FUN_00031060` | 功能未能确认；可见对 \_\_xmlRaiseError 的调用。 | 待确认 | — |
-| [0x310ba](0x310ba.c) | `xmlCheckVersion` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00031138） |
+| [0x310ba](0x310ba.c) | `xmlCheckVersion` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00031138） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x31158](0x31158.c) | `xmlErrMemory` | 功能未能确认；可见对 \_\_xmlRaiseError 的调用。 | 待确认 | — |
 | [0x311ec](0x311ec.c) | `__xmlErrEncoding` | 功能未能确认；可见对 \_\_xmlRaiseError 的调用。 | 待确认 | — |
 | [0x31246](0x31246.c) | `xmlIsLetter` | 功能未能确认；可见对 xmlCharInRange 的调用。 | 待确认 | — |
@@ -258,7 +258,7 @@
 | [0x325b4](0x325b4.c) | `FUN_000325b4` | 功能未能确认；可见调用方 xmlParseElement。 | 待确认 | — |
 | [0x32600](0x32600.c) | `FUN_00032600` | 功能未能确认；可见调用方 xmlParseInNodeContext。 | 待确认 | — |
 | [0x3263e](0x3263e.c) | `FUN_0003263e` | 功能未能确认；可见将 0 写入 param\_1 偏移 0xcc 处的操作。 | 待确认 | — |
-| [0x326b2](0x326b2.c) | `FUN_000326b2` | 功能未能确认；检查函数指针 DAT\_000d6e0c 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x000326ba） |
+| [0x326b2](0x326b2.c) | `FUN_000326b2` | 功能未能确认；检查函数指针 DAT\_000d6e0c 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x000326ba） .text Thumb，入口 ldr r3, \[pc, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x326c4](0x326c4.c) | `FUN_000326c4` | 功能未能确认；可见对 xmlErrMemory 的调用。 | 待确认 | — |
 | [0x32798](0x32798.c) | `FUN_00032798` | 功能未能确认；可见对 xmlErrMemory 的调用。 | 待确认 | — |
 | [0x3282c](0x3282c.c) | `FUN_0003282c` | 功能未能确认；可见对 \_\_xmlRaiseError 的调用。 | 待确认 | — |
@@ -275,7 +275,7 @@
 | [0x33704](0x33704.c) | `FUN_00033704` | 功能未能确认；可见对 xmlErrMemory 的调用。 | 待确认 | — |
 | [0x33774](0x33774.c) | `FUN_00033774` | 功能未能确认；可见对 \_\_xmlRaiseError 的调用。 | 待确认 | — |
 | [0x337d2](0x337d2.c) | `FUN_000337d2` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | — |
-| [0x33858](0x33858.c) | `FUN_00033858` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00033872） |
+| [0x33858](0x33858.c) | `FUN_00033858` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00033872） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x338f4](0x338f4.c) | `FUN_000338f4` | 功能未能确认；可见对 xmlCharInRange 的调用。 | 待确认 | — |
 | [0x33a14](0x33a14.c) | `FUN_00033a14` | 功能未能确认；可见对 xmlCharInRange 的调用。 | 待确认 | — |
 | [0x33b9c](0x33b9c.c) | `FUN_00033b9c` | 功能未能确认；可见对 xmlStringCurrentChar、xmlCopyCharMultiByte 的调用。 | 待确认 | — |
@@ -326,7 +326,7 @@
 | [0x3756a](0x3756a.c) | `xmlParseAttribute` | 功能未能确认；可见对 xmlParseName、xmlSkipBlankChars 的调用。 | 待确认 | — |
 | [0x37670](0x37670.c) | `xmlParseStartTag` | 功能未能确认；可见对 xmlParserInputGrow、xmlParseName 的调用。 | 待确认 | — |
 | [0x3791c](0x3791c.c) | `xmlParseSystemLiteral` | 功能未能确认；可见对 xmlNextChar、xmlErrMemory 的调用。 | 待确认 | — |
-| [0x37e24](0x37e24.c) | `xmlParseCharData` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00037ee8） |
+| [0x37e24](0x37e24.c) | `xmlParseCharData` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00037ee8） .text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对非连续块和共享尾段 |
 | [0x38078](0x38078.c) | `xmlParseExternalID` | 功能未能确认；可见对 xmlParserHandlePEReference、xmlParserInputGrow 的调用。 | 待确认 | — |
 | [0x38270](0x38270.c) | `xmlParseComment` | 功能未能确认；可见对 xmlParserHandlePEReference、xmlParserInputGrow 的调用。 | 待确认 | — |
 | [0x38948](0x38948.c) | `xmlParsePI` | 功能未能确认；可见对 xmlParserHandlePEReference、xmlParserInputGrow 的调用。 | 待确认 | — |
@@ -662,8 +662,8 @@
 | [0x484cc](0x484cc.c) | `xmlAllocOutputBufferInternal` | 功能未能确认；可见对 xmlBufferCreate、xmlBufferCreateSize 的调用。 | 待确认 | — |
 | [0x4855c](0x4855c.c) | `__xmlOutputBufferCreateFilename` | 功能未能确认；可见对 xmlRegisterDefaultOutputCallbacks、xmlParseURI 的调用。 | 待确认 | — |
 | [0x48680](0x48680.c) | `xmlFreeParserInputBuffer` | 功能未能确认；可见对 xmlBufferFree、xmlCharEncCloseFunc 的调用。 | 待确认 | — |
-| [0x486cc](0x486cc.c) | `xmlParserInputBufferCreateFilename` | 功能未能确认；可见对 \_\_xmlParserInputBufferCreateFilenameValue、xmlRegisterDefaultInputCallbacks 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000486e8） |
-| [0x486f6](0x486f6.c) | `xmlOutputBufferCreateFilename` | 功能未能确认；可见对 \_\_xmlOutputBufferCreateFilenameValue、xmlRegisterDefaultOutputCallbacks 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00048716） |
+| [0x486cc](0x486cc.c) | `xmlParserInputBufferCreateFilename` | 功能未能确认；可见对 \_\_xmlParserInputBufferCreateFilenameValue、xmlRegisterDefaultInputCallbacks 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000486e8） .text Thumb，入口 push {r4, r5, r6, lr}。核对非连续块和共享尾段 |
+| [0x486f6](0x486f6.c) | `xmlOutputBufferCreateFilename` | 功能未能确认；可见对 \_\_xmlOutputBufferCreateFilenameValue、xmlRegisterDefaultOutputCallbacks 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00048716） .text Thumb，入口 push {r4, r5, r6, lr}。核对非连续块和共享尾段 |
 | [0x48726](0x48726.c) | `xmlParserInputBufferCreateFile` | 功能未能确认；可见对 xmlRegisterDefaultInputCallbacks、xmlAllocParserInputBuffer 的调用。 | 待确认 | — |
 | [0x48764](0x48764.c) | `xmlOutputBufferCreateFile` | 功能未能确认；可见对 xmlRegisterDefaultOutputCallbacks、xmlAllocOutputBufferInternal 的调用。 | 待确认 | — |
 | [0x487a4](0x487a4.c) | `xmlParserInputBufferCreateFd` | 功能未能确认；可见对 xmlAllocParserInputBuffer 的调用。 | 待确认 | — |
@@ -690,11 +690,11 @@
 | [0x4918c](0x4918c.c) | `xmlCheckHTTPInput` | 功能未能确认；可见对 xmlNanoHTTPReturnCode、xmlNanoHTTPMimeType 的调用。 | 待确认 | — |
 | [0x4928c](0x4928c.c) | `xmlSetExternalEntityLoader` | 将 param\_1 写入 DAT\_000d64d8。 | 已注释 | — |
 | [0x49298](0x49298.c) | `xmlGetExternalEntityLoader` | 返回全局数据 DAT\_000d64d8。 | 已注释 | — |
-| [0x492a4](0x492a4.c) | `xmlLoadExternalEntity` | 功能未能确认；可见对 xmlCanonicPath 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000492fe） |
+| [0x492a4](0x492a4.c) | `xmlLoadExternalEntity` | 功能未能确认；可见对 xmlCanonicPath 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000492fe） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x49314](0x49314.c) | `xmlNoNetExternalEntityLoader` | 功能未能确认；可见对 xmlStrncasecmp 的调用。 | 待确认 | — |
 | [0x4939c](0x4939c.c) | `FUN_0004939c` | 功能未能确认；可见对 xmlNoNetExternalEntityLoader、\_\_xmlLoaderErr 的调用。 | 待确认 | — |
-| [0x49424](0x49424.c) | `FUN_00049424` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00049440） |
-| [0x49448](0x49448.c) | `xmlMallocBreakpoint` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00049466） |
+| [0x49424](0x49424.c) | `FUN_00049424` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00049440） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x49448](0x49448.c) | `xmlMallocBreakpoint` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00049466） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x49470](0x49470.c) | `xmlMemFree` | 功能未能确认；可见对 \_\_xmlGenericError、\_\_xmlGenericErrorContext 的调用。 | 待确认 | — |
 | [0x49554](0x49554.c) | `xmlMemUsed` | 返回全局数据 DAT\_000d7018。 | 已注释 | — |
 | [0x49560](0x49560.c) | `xmlMemBlocks` | 返回全局数据 DAT\_000d701c。 | 已注释 | — |
@@ -853,7 +853,7 @@
 | [0x50ea4](0x50ea4.c) | `FUN_00050ea4` | 功能未能确认；可见对 \_\_xmlRaiseError 的调用。 | 待确认 | — |
 | [0x50f38](0x50f38.c) | `FUN_00050f38` | 功能未能确认；可见对 xmlStrEqual 的调用。 | 待确认 | — |
 | [0x50fc8](0x50fc8.c) | `FUN_00050fc8` | 功能未能确认；可见将 5 写入 param\_1 偏移 0x1c8 处的操作。 | 待确认 | — |
-| [0x51040](0x51040.c) | `FUN_00051040` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000510ea） |
+| [0x51040](0x51040.c) | `FUN_00051040` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000510ea） .text Thumb，入口 ldr.w r3, \[r0, #0x168\]。核对间接跳转目标及返回寄存器 |
 | [0x511e0](0x511e0.c) | `FUN_000511e0` | 功能未能确认；可见对 xmlStrcasestr、xmlStrdup 的调用。 | 待确认 | — |
 | [0x51304](0x51304.c) | `FUN_00051304` | 功能未能确认；可见对 xmlStrEqual、xmlGetIntSubset 的调用。 | 待确认 | — |
 | [0x51430](0x51430.c) | `FUN_00051430` | 功能未能确认；可见对 \_\_xmlRaiseError 的调用。 | 待确认 | — |
@@ -963,7 +963,7 @@
 | [0x57c38](0x57c38.c) | `xmlLsCountNode` | 功能未能确认；可见对 xmlStrlen 的调用。 | 待确认 | — |
 | [0x57c86](0x57c86.c) | `xmlLsOneNode` | 功能未能确认；可见对 fputs、fputc 的调用。 | 待确认 | — |
 | [0x57db0](0x57db0.c) | `xmlBoolToText` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x57dc8](0x57dc8.c) | `xmlShellPrintXPathError` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00057dfc） |
+| [0x57dc8](0x57dc8.c) | `xmlShellPrintXPathError` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00057dfc） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x57eb8](0x57eb8.c) | `xmlShellPrintNode` | 功能未能确认；可见对 xmlDocDump、xmlDebugDumpAttrList 的调用。 | 待确认 | — |
 | [0x57f04](0x57f04.c) | `xmlShellPrintXPathResult` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x57f06](0x57f06.c) | `xmlShellList` | 功能未能确认；可见对 fputs、xmlLsOneNode 的调用。 | 待确认 | — |
@@ -1012,7 +1012,7 @@
 | [0x5a3a0](0x5a3a0.c) | `xmlXPathInit` | 功能未能确认；可见将 1 写入 DAT\_000d71c8 的操作。 | 待确认 | — |
 | [0x5a49c](0x5a49c.c) | `xmlXPathIsNaN` | 功能未能确认；可见对 NAN 的调用。 | 待确认 | — |
 | [0x5a4ac](0x5a4ac.c) | `xmlXPathIsInf` | 功能未能确认；可见对 ABS 的调用。 | 待确认 | — |
-| [0x5a4b0](0x5a4b0.c) | `xmlXPathErr` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005a58a） |
+| [0x5a4b0](0x5a4b0.c) | `xmlXPathErr` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005a58a） .text Thumb，入口 cmp r1, #0x17。核对间接跳转目标及返回寄存器 |
 | [0x5a5cc](0x5a5cc.c) | `FUN_0005a5cc` | 功能未能确认；可见对 xmlXPathErr 的调用。 | 待确认 | — |
 | [0x5aa32](0x5aa32.c) | `xmlXPatherror` | 将调用转交给 xmlXPathErr。 | 已注释 | — |
 | [0x5aa36](0x5aa36.c) | `xmlXPathDebugDumpObject` | 功能未能确认；可见对 fputs、SUB84 的调用。 | 待确认 | — |
@@ -1104,7 +1104,7 @@
 | [0x5d18c](0x5d18c.c) | `xmlXPathObjectCopy` | 功能未能确认；可见对 \_\_xmlGenericError、\_\_xmlGenericErrorContext 的调用。 | 待确认 | — |
 | [0x5d258](0x5d258.c) | `FUN_0005d258` | 功能未能确认；可见对 xmlXPathNodeSetMerge、xmlXPathObjectCopy 的调用。 | 待确认 | — |
 | [0x5d2b4](0x5d2b4.c) | `xmlXPathVariableLookupNS` | 功能未能确认；可见对 xmlHashLookup2 的调用。 | 待确认 | — |
-| [0x5d2ec](0x5d2ec.c) | `xmlXPathVariableLookup` | 功能未能确认；可见对 xmlXPathVariableLookupNS 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005d2fe） |
+| [0x5d2ec](0x5d2ec.c) | `xmlXPathVariableLookup` | 功能未能确认；可见对 xmlXPathVariableLookupNS 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005d2fe） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x5d30e](0x5d30e.c) | `xmlXPathCastBooleanToString` | 功能未能确认；可见对 xmlStrdup 的调用。 | 待确认 | — |
 | [0x5d328](0x5d328.c) | `xmlXPathCastNumberToString` | 功能未能确认；可见对 NAN、VectorSignedToFloat 的调用。 | 待确认 | — |
 | [0x5d4c4](0x5d4c4.c) | `xmlXPathCastNodeToString` | 功能未能确认；可见对 xmlNodeGetContent、xmlStrdup 的调用。 | 待确认 | — |
@@ -1204,7 +1204,7 @@
 | [0x63b94](0x63b94.c) | `FUN_00063b94` | 功能未能确认；检查条件 param\_1 != 0。 | 待确认 | — |
 | [0x63bbe](0x63bbe.c) | `FUN_00063bbe` | 将调用转交给 \_\_xmlRaiseError。 | 已注释 | — |
 | [0x63bfc](0x63bfc.c) | `FUN_00063bfc` | 功能未能确认；函数体调用了 FUN\_00063bbe。 | 待确认 | — |
-| [0x63c5c](0x63c5c.c) | `FUN_00063c5c` | 功能未能确认；可见对 xmlStrdup、\_\_xmlRaiseError 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00063ce6） |
+| [0x63c5c](0x63c5c.c) | `FUN_00063c5c` | 功能未能确认；可见对 xmlStrdup、\_\_xmlRaiseError 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00063ce6） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
 | [0x63d04](0x63d04.c) | `FUN_00063d04` | 功能未能确认；可见对 xmlXPathCmpNodes 的调用。 | 待确认 | — |
 | [0x63d40](0x63d40.c) | `FUN_00063d40` | 功能未能确认；可见对 xmlXPathNewString、valuePush 的调用。 | 待确认 | — |
 | [0x63e24](0x63e24.c) | `xmlXPtrNewRange` | 功能未能确认；函数体调用了 FUN\_00063bbe、FUN\_00063d04。 | 待确认 | — |
@@ -1458,7 +1458,7 @@
 | [0x6e2b4](0x6e2b4.c) | `FUN_0006e2b4` | 功能未能确认；可见对 xmlOutputBufferWriteString 的调用。 | 待确认 | — |
 | [0x6e31c](0x6e31c.c) | `FUN_0006e31c` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x6e350](0x6e350.c) | `FUN_0006e350` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | — |
-| [0x6e3f8](0x6e3f8.c) | `FUN_0006e3f8` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006e4a8） |
+| [0x6e3f8](0x6e3f8.c) | `FUN_0006e3f8` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006e4a8） .text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x6e534](0x6e534.c) | `FUN_0006e534` | 功能未能确认；可见对 xmlStrEqual 的调用。 | 待确认 | — |
 | [0x6e628](0x6e628.c) | `FUN_0006e628` | 功能未能确认；可见对 xmlXPathNodeSetContains 的调用。 | 待确认 | — |
 | [0x6e674](0x6e674.c) | `FUN_0006e674` | 功能未能确认；可见对 xmlHasNsProp 的调用。 | 待确认 | — |
@@ -1633,7 +1633,7 @@
 | [0x7679c](0x7679c.c) | `FUN_0007679c` | 功能未能确认；可见对 xmlStrEqual、xmlHashLookup 的调用。 | 待确认 | — |
 | [0x767f8](0x767f8.c) | `FUN_000767f8` | 功能未能确认；可见对 xmlStrEqual、xmlHashLookup 的调用。 | 待确认 | — |
 | [0x76854](0x76854.c) | `FUN_00076854` | 功能未能确认；可见对 xmlSchemaGetValType、xmlSchemaGetBuiltInType 的调用。 | 待确认 | — |
-| [0x768f6](0x768f6.c) | `FUN_000768f6` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00076a48） |
+| [0x768f6](0x768f6.c) | `FUN_000768f6` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00076a48） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x76a54](0x76a54.c) | `FUN_00076a54` | 功能未能确认；可见对 \_\_xmlRaiseError 的调用。 | 待确认 | — |
 | [0x76aa4](0x76aa4.c) | `FUN_00076aa4` | 功能未能确认；检查条件 param\_3 != 0。 | 待确认 | — |
 | [0x76abc](0x76abc.c) | `FUN_00076abc` | 功能未能确认；可见对 xmlSchemaValueGetNext、xmlSchemaGetValType 的调用。 | 待确认 | — |
@@ -2030,12 +2030,12 @@
 | [0x8ea28](0x8ea28.c) | `xmlUCSIsCatZs` | 功能未能确认；可见返回表达式 param\_1 == 0x3000。 | 待确认 | — |
 | [0x8ea64](0x8ea64.c) | `xmlUCSIsGreekandCoptic` | 返回表达式 param\_1 - 0x370U &lt; 0x90 的值。 | 已注释 | — |
 | [0x8ea72](0x8ea72.c) | `xmlUCSIsCombiningMarksforSymbols` | 返回表达式 param\_1 - 0x20d0U &lt; 0x30 的值。 | 已注释 | — |
-| [0x8ea82](0x8ea82.c) | `xmlUCSIsBlock` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008ea9c） |
-| [0x8eaa8](0x8eaa8.c) | `xmlUCSIsCat` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008eac2） |
+| [0x8ea82](0x8ea82.c) | `xmlUCSIsBlock` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008ea9c） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x8eaa8](0x8eaa8.c) | `xmlUCSIsCat` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008eac2） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x8ead0](0x8ead0.c) | `FUN_0008ead0` | 功能未能确认；可见调用方 xmlTextReaderRead。 | 待确认 | — |
 | [0x8eafe](0x8eafe.c) | `FUN_0008eafe` | 功能未能确认；可见将 1 写入 iVar2 偏移 0x10 处的操作。 | 待确认 | — |
 | [0x8eb3e](0x8eb3e.c) | `FUN_0008eb3e` | 功能未能确认；可见将 1 写入 iVar2 偏移 0x10 处的操作。 | 待确认 | — |
-| [0x8eb88](0x8eb88.c) | `FUN_0008eb88` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008eb9a） |
+| [0x8eb88](0x8eb88.c) | `FUN_0008eb88` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0008eb9a） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
 | [0x8ebdc](0x8ebdc.c) | `FUN_0008ebdc` | 功能未能确认；可见对 xmlParserInputBufferRead、xmlParseChunk 的调用。 | 待确认 | — |
 | [0x8ed0e](0x8ed0e.c) | `FUN_0008ed0e` | 功能未能确认；可见对 xmlValidatePopElement、xmlStrdup 的调用。 | 待确认 | — |
 | [0x8ee00](0x8ee00.c) | `FUN_0008ee00` | 功能未能确认；可见对 \_\_xmlGenericError、\_\_xmlGenericErrorContext 的调用。 | 待确认 | — |
@@ -2161,7 +2161,7 @@
 | [0x928bc](0x928bc.c) | `FUN_000928bc` | 功能未能确认；可见对 snprintf、xmlCharStrdup 的调用。 | 待确认 | — |
 | [0x92ac0](0x92ac0.c) | `FUN_00092ac0` | 功能未能确认；可见对 xmlAutomataNewEpsilon、xmlAutomataNewTransition 的调用。 | 待确认 | — |
 | [0x92e44](0x92e44.c) | `FUN_00092e44` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x84 处的操作。 | 待确认 | — |
-| [0x92ec4](0x92ec4.c) | `FUN_00092ec4` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00093110） |
+| [0x92ec4](0x92ec4.c) | `FUN_00092ec4` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00093110） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x931dc](0x931dc.c) | `FUN_000931dc` | 功能未能确认；函数体调用了 FUN\_00092ec4。 | 待确认 | — |
 | [0x931f2](0x931f2.c) | `FUN_000931f2` | 功能未能确认；可见对 xmlDocGetRootElement、memcpy 的调用。 | 待确认 | — |
 | [0x93324](0x93324.c) | `FUN_00093324` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
@@ -2288,8 +2288,8 @@
 | [0x9c7d6](0x9c7d6.c) | `xmlSAX2NotationDecl` | 功能未能确认；可见对 xmlAddNotationDecl、xmlValidateNotationDecl 的调用。 | 待确认 | — |
 | [0x9c854](0x9c854.c) | `xmlSAX2ElementDecl` | 功能未能确认；可见对 xmlAddElementDecl、xmlValidateElementDecl 的调用。 | 待确认 | — |
 | [0x9c8c0](0x9c8c0.c) | `xmlSAX2AttributeDecl` | 功能未能确认；可见对 xmlStrEqual、xmlSplitQName 的调用。 | 待确认 | — |
-| [0x9c9e4](0x9c9e4.c) | `xmlSAX2UnparsedEntityDecl` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0009ca30） |
-| [0x9ca98](0x9ca98.c) | `xmlSAX2EntityDecl` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0009cb3e） |
+| [0x9c9e4](0x9c9e4.c) | `xmlSAX2UnparsedEntityDecl` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0009ca30） .text Thumb，入口 push {r0, r1, r2, r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
+| [0x9ca98](0x9ca98.c) | `xmlSAX2EntityDecl` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0009cb3e） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
 | [0x9cb7c](0x9cb7c.c) | `xmlSAX2GetEntity` | 功能未能确认；可见对 xmlGetPredefinedEntity、xmlGetDocEntity 的调用。 | 待确认 | — |
 | [0x9cc54](0x9cc54.c) | `xmlSAX2GetPublicId` | 直接返回常量 0。 | 已注释 | — |
 | [0x9cc58](0x9cc58.c) | `xmlSAX2GetSystemId` | 功能未能确认。 | 待确认 | — |
@@ -2543,10 +2543,10 @@
 | [0xa5f5a](0xa5f5a.c) | `xmlSchematronFreeValidCtxt` | 功能未能确认；可见对 xmlXPathFreeContext、xmlDictFree 的调用。 | 待确认 | — |
 | [0xa5f8c](0xa5f8c.c) | `xmlSchematronNewValidCtxt` | 功能未能确认；可见对 \_\_xmlSimpleError、xmlXPathNewContext 的调用。 | 待确认 | — |
 | [0xa6028](0xa6028.c) | `xmlSchematronValidateDoc` | 功能未能确认；可见对 xmlDocGetRootElement、\_\_xmlGenericError 的调用。 | 待确认 | — |
-| [0xa6130](0xa6130.c) | `FUN_000a6130` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a6160） |
+| [0xa6130](0xa6130.c) | `FUN_000a6130` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a6160） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
 | [0xa638c](0xa638c.c) | `FUN_000a638c` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0xa63a8](0xa63a8.c) | `FUN_000a63a8` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a63e8） |
-| [0xa63ae](0xa63ae.c) | `FUN_000a63ae` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a63e8） |
+| [0xa63a8](0xa63a8.c) | `FUN_000a63a8` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a63e8） .text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段 |
+| [0xa63ae](0xa63ae.c) | `FUN_000a63ae` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000a63e8） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
 | [0xa663c](0xa663c.c) | `FUN_000a663c` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
 | [0xa6664](0xa6664.c) | `FUN_000a6664` | 功能未能确认；可见调用方 xmlCheckFilename。 | 待确认 | — |
 | [0xa6670](0xa6670.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

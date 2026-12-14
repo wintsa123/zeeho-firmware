@@ -6,7 +6,7 @@
 
 正文 288 · 未确认 126 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 34 · 已解释 0 · 剩余疑点 34
 
-建议从 0x15090 → 0x14cf4 → 0x148fc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x15090 → 0x15080 → 0x15088 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -128,7 +128,7 @@
 | [0x14c70](0x14c70.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x14c94](0x14c94.c) | `FUN_00014c94` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x14cc0](0x14cc0.c) | `FUN_00014cc0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x14cf4](0x14cf4.c) | `_FINI_0` | ELF 退出清理，0x2c300 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x14c48 调用 \_\_cxa\_finalize，再调用 0x14c94 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x14cf4](0x14cf4.c) | `_FINI_0` | ELF 退出清理，0x2c300 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x14c48 调用 \_\_cxa\_finalize，再调用 0x14c94 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x14d34](0x14d34.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x14d38](0x14d38.c) | `bt_audio_track_create` | 功能未能确认；可见对 abort、audio\_track\_pcm\_cfg 的调用。 | 待确认 | — |
 | [0x14df0](0x14df0.c) | `bt_audio_track_destory` | 功能未能确认；可见对 abort、audio\_track\_impl\_destory 的调用。 | 待确认 | — |
@@ -147,7 +147,7 @@
 | [0x15078](0x15078.c) | `ISettingSourceAdaptor::impl_getInputDestination` | 功能未能确认；可见对 ISettingSourceAdaptee::impl\_getInputDestination 的调用。 | 待确认 | — |
 | [0x15080](0x15080.c) | `ISettingSourceAdaptor::impl_setInputDestination` | 将调用转交给 ISettingSourceAdaptee::impl\_setInputDestination。 | 已注释 | — |
 | [0x15088](0x15088.c) | `ISettingSourceAdaptor::impl_setOutPutSource` | 将调用转交给 ISettingSourceAdaptee::impl\_setOutPutSource。 | 已注释 | — |
-| [0x15090](0x15090.c) | `ISettingSourceAdaptor::impl_enablePcmHwInterface` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x148fc 尾跳到 ISettingSourceAdaptee::impl\_enablePcmHwInterface(bool)，本件目标 0x19510。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x15090](0x15090.c) | `ISettingSourceAdaptor::impl_enablePcmHwInterface` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x148fc 尾跳到 ISettingSourceAdaptee::impl\_enablePcmHwInterface(bool)，本件目标 0x19510。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x15098](0x15098.c) | `ISettingSourceAdaptor::impl_destroy` | 功能未能确认；可见对 ISettingSourceAdaptee::impl\_destroy 的调用。 | 待确认 | — |
 | [0x150a0](0x150a0.c) | `ISettingSourceAdaptor::impl_createSource` | 将调用转交给 ISettingSourceAdaptee::impl\_createSource，不传入参数。 | 已注释 | — |
 | [0x150a8](0x150a8.c) | `ISettingVolumeAdaptor::impl_setMasterVolume` | 功能未能确认；可见对 ISettingVolumeAdaptee::impl\_setMasterVolume 的调用。 | 待确认 | — |
@@ -239,50 +239,50 @@
 | [0x18a3c](0x18a3c.c) | `ImplAudioRecorderAdapter::~ImplAudioRecorderAdapter` | 析构 ImplAudioRecorderAdapter 对象。 | 已注释 | — |
 | [0x18a50](0x18a50.c) | `ImplAudioRecorderAdapter::create` | 功能未能确认；可见对 ISettingSourceAdaptee::impl\_getInputDestination、strcmp 的调用。 | 待确认 | — |
 | [0x18b2c](0x18b2c.c) | `ImplAudioRecorderAdapter::destroy` | 功能未能确认；可见对 ISettingSourceAdaptee::impl\_getInputDestination、strcmp 的调用。 | 待确认 | — |
-| [0x18c14](0x18c14.c) | `ImplAudioRecorderAdapter::clear` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018c1a） |
-| [0x18c1c](0x18c1c.c) | `ImplAudioRecorderAdapter::start` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018c28） |
-| [0x18c2c](0x18c2c.c) | `ImplAudioRecorderAdapter::stop` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018c38） |
-| [0x18c3c](0x18c3c.c) | `ImplAudioRecorderAdapter::read` | 功能未能确认；可见对 abort 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018c4e） |
-| [0x18c74](0x18c74.c) | `ImplAudioRecorderAdapter::setvolume` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018c7a） |
-| [0x18c7c](0x18c7c.c) | `ImplAudioRecorderAdapter::getvolume` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018c82） |
-| [0x18c84](0x18c84.c) | `ImplAudioRecorderAdapter::getloopsize` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018c8a） |
-| [0x18c8c](0x18c8c.c) | `ImplAudioRecorderAdapter::gettotalbufsize` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018c92） |
+| [0x18c14](0x18c14.c) | `ImplAudioRecorderAdapter::clear` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018c1a） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x18c1c](0x18c1c.c) | `ImplAudioRecorderAdapter::start` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018c28） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
+| [0x18c2c](0x18c2c.c) | `ImplAudioRecorderAdapter::stop` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018c38） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
+| [0x18c3c](0x18c3c.c) | `ImplAudioRecorderAdapter::read` | 功能未能确认；可见对 abort 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018c4e） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x18c74](0x18c74.c) | `ImplAudioRecorderAdapter::setvolume` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018c7a） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x18c7c](0x18c7c.c) | `ImplAudioRecorderAdapter::getvolume` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018c82） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x18c84](0x18c84.c) | `ImplAudioRecorderAdapter::getloopsize` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018c8a） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x18c8c](0x18c8c.c) | `ImplAudioRecorderAdapter::gettotalbufsize` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018c92） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x18c94](0x18c94.c) | `ImplAudioRecorderAncient::~ImplAudioRecorderAncient` | 析构 ImplAudioRecorderAncient 对象。 | 已注释 | — |
-| [0x18c98](0x18c98.c) | `ImplAudioRecorderAncient::clear` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018c9e） |
-| [0x18ca0](0x18ca0.c) | `ImplAudioRecorderAncient::start` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018ca6） |
-| [0x18ca8](0x18ca8.c) | `ImplAudioRecorderAncient::stop` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018cae） |
-| [0x18cb0](0x18cb0.c) | `ImplAudioRecorderAncient::read` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018cbe） |
-| [0x18cc0](0x18cc0.c) | `ImplAudioRecorderAncient::setvolume` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018cc6） |
-| [0x18cc8](0x18cc8.c) | `ImplAudioRecorderAncient::getvolume` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018cce） |
-| [0x18cd0](0x18cd0.c) | `ImplAudioRecorderAncient::getloopsize` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018cd6） |
-| [0x18cd8](0x18cd8.c) | `ImplAudioRecorderAncient::gettotalbufsize` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018cde） |
+| [0x18c98](0x18c98.c) | `ImplAudioRecorderAncient::clear` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018c9e） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x18ca0](0x18ca0.c) | `ImplAudioRecorderAncient::start` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018ca6） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x18ca8](0x18ca8.c) | `ImplAudioRecorderAncient::stop` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018cae） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x18cb0](0x18cb0.c) | `ImplAudioRecorderAncient::read` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018cbe） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x18cc0](0x18cc0.c) | `ImplAudioRecorderAncient::setvolume` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018cc6） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x18cc8](0x18cc8.c) | `ImplAudioRecorderAncient::getvolume` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018cce） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x18cd0](0x18cd0.c) | `ImplAudioRecorderAncient::getloopsize` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018cd6） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x18cd8](0x18cd8.c) | `ImplAudioRecorderAncient::gettotalbufsize` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018cde） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x18ce0](0x18ce0.c) | `ImplAudioRecorderAncient::create` | 功能未能确认；可见对 abort、audio::SPAudioRecord::create 的调用。 | 待确认 | — |
 | [0x18de8](0x18de8.c) | `ImplAudioRecorderAncient::destroy` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x18df0](0x18df0.c) | `ImplAudioRecorderAncient::~ImplAudioRecorderAncient` | 析构 ImplAudioRecorderAncient 对象。 | 已注释 | — |
 | [0x18e00](0x18e00.c) | `ImplAudioPlayerAncient::~ImplAudioPlayerAncient` | 析构 ImplAudioPlayerAncient 对象。 | 已注释 | — |
-| [0x18e04](0x18e04.c) | `ImplAudioPlayerAncient::clear` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018e0a） |
-| [0x18e0c](0x18e0c.c) | `ImplAudioPlayerAncient::start` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018e12） |
-| [0x18e14](0x18e14.c) | `ImplAudioPlayerAncient::stop` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018e1a） |
-| [0x18e1c](0x18e1c.c) | `ImplAudioPlayerAncient::write` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018e2a） |
-| [0x18e2c](0x18e2c.c) | `ImplAudioPlayerAncient::setvolume` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018e32） |
-| [0x18e34](0x18e34.c) | `ImplAudioPlayerAncient::getvolume` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018e3a） |
-| [0x18e3c](0x18e3c.c) | `ImplAudioPlayerAncient::getloopsize` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018e42） |
-| [0x18e44](0x18e44.c) | `ImplAudioPlayerAncient::gettotalbufsize` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018e4a） |
+| [0x18e04](0x18e04.c) | `ImplAudioPlayerAncient::clear` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018e0a） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x18e0c](0x18e0c.c) | `ImplAudioPlayerAncient::start` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018e12） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x18e14](0x18e14.c) | `ImplAudioPlayerAncient::stop` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018e1a） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x18e1c](0x18e1c.c) | `ImplAudioPlayerAncient::write` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018e2a） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x18e2c](0x18e2c.c) | `ImplAudioPlayerAncient::setvolume` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018e32） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x18e34](0x18e34.c) | `ImplAudioPlayerAncient::getvolume` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018e3a） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x18e3c](0x18e3c.c) | `ImplAudioPlayerAncient::getloopsize` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018e42） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x18e44](0x18e44.c) | `ImplAudioPlayerAncient::gettotalbufsize` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018e4a） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x18e4c](0x18e4c.c) | `ImplAudioPlayerAncient::create` | 功能未能确认；可见对 abort、access 的调用。 | 待确认 | — |
 | [0x18fb8](0x18fb8.c) | `ImplAudioPlayerAncient::destroy` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x18fc0](0x18fc0.c) | `ImplAudioPlayerAncient::~ImplAudioPlayerAncient` | 析构 ImplAudioPlayerAncient 对象。 | 已注释 | — |
 | [0x18fd0](0x18fd0.c) | `ImplAudioPlayerAdapter::ImplAudioPlayerAdapter` | 构造 ImplAudioPlayerAdapter 对象。 | 已注释 | — |
 | [0x19000](0x19000.c) | `ImplAudioPlayerAdapter::~ImplAudioPlayerAdapter` | 析构 ImplAudioPlayerAdapter 对象。 | 已注释 | — |
-| [0x19014](0x19014.c) | `ImplAudioPlayerAdapter::create` | 功能未能确认；可见对 abort、strcmp 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001906a） |
+| [0x19014](0x19014.c) | `ImplAudioPlayerAdapter::create` | 功能未能确认；可见对 abort、strcmp 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001906a） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x190e0](0x190e0.c) | `ImplAudioPlayerAdapter::destroy` | 功能未能确认；可见将 0 写入 this 偏移 8 处的操作。 | 待确认 | — |
-| [0x190f4](0x190f4.c) | `ImplAudioPlayerAdapter::clear` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000190fa） |
-| [0x190fc](0x190fc.c) | `ImplAudioPlayerAdapter::start` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019108） |
-| [0x1910c](0x1910c.c) | `ImplAudioPlayerAdapter::stop` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019118） |
+| [0x190f4](0x190f4.c) | `ImplAudioPlayerAdapter::clear` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000190fa） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x190fc](0x190fc.c) | `ImplAudioPlayerAdapter::start` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019108） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
+| [0x1910c](0x1910c.c) | `ImplAudioPlayerAdapter::stop` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019118） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
 | [0x1911c](0x1911c.c) | `ImplAudioPlayerAdapter::write` | 功能未能确认；可见对 ISettingSourceAdaptee::impl\_getOutPutSource、abort 的调用。 | 待确认 | — |
-| [0x19210](0x19210.c) | `ImplAudioPlayerAdapter::setvolume` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019216） |
-| [0x19218](0x19218.c) | `ImplAudioPlayerAdapter::getvolume` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001921e） |
-| [0x19220](0x19220.c) | `ImplAudioPlayerAdapter::getloopsize` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019226） |
-| [0x19228](0x19228.c) | `ImplAudioPlayerAdapter::gettotalbufsize` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001922e） |
+| [0x19210](0x19210.c) | `ImplAudioPlayerAdapter::setvolume` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019216） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x19218](0x19218.c) | `ImplAudioPlayerAdapter::getvolume` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001921e） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x19220](0x19220.c) | `ImplAudioPlayerAdapter::getloopsize` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019226） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x19228](0x19228.c) | `ImplAudioPlayerAdapter::gettotalbufsize` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001922e） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x19230](0x19230.c) | `ISettingVolumeAdaptee::impl_createVolume` | 将调用转交给 audio::SPAudioSetting::createVolume，不传入参数。 | 已注释 | — |
 | [0x19234](0x19234.c) | `ISettingVolumeAdaptee::impl_destroy` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x1923c](0x1923c.c) | `ISettingVolumeAdaptee::impl_setMasterVolume` | 功能未能确认；可见对 impl\_createVolume、abort 的调用。 | 待确认 | — |
@@ -302,5 +302,5 @@
 | [0x195a4](0x195a4.c) | `ISettingSourceAdaptee::impl_setInputDestination` | 功能未能确认；可见对 impl\_createSource、abort 的调用。 | 待确认 | — |
 | [0x195f0](0x195f0.c) | `ISettingSourceAdaptee::impl_getInputDestination` | 功能未能确认；可见对 impl\_createSource、abort 的调用。 | 待确认 | — |
 | [0x19638](0x19638.c) | `ISettingSourceAdaptee::impl_getOutPutSource` | 功能未能确认；可见对 impl\_createSource、abort 的调用。 | 待确认 | — |
-| [0x19680](0x19680.c) | `FUN_00019680` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000196c0） |
+| [0x19680](0x19680.c) | `FUN_00019680` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000196c0） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
 | [0x1993c](0x1993c.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

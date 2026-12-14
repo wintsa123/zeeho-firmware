@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getCurrentVolume、QMessageLogger::debug 的调用。
+// 功能：从电话接口读系统音量。原值小于 4 时直接返回，4 至 18 减 2，超过 18 或接口为空返回 -1。
 // 名称：dashclutorModule_getCurrentVolume
 // 地址：0x2b284
 // 组件：libdashclustormodule.so
@@ -31,6 +31,7 @@ int __thiscall DashClustorModule::dashclutorModule_getCurrentVolume(DashClustorM
       iVar3 = iVar1;
       goto LAB_0002b2a6;
     }
+    // 系统值 4、5 映射到 2、3，与直接返回的小音量有重合。
     if (iVar1 < 0x13) {
       iVar3 = iVar1 + -2;
       goto LAB_0002b2a6;

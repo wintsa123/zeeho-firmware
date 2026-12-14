@@ -6,7 +6,7 @@
 
 正文 1,083 · 未确认 111 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0x41fe6728 → 0x41fe6840 → 0x41fe68c8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x41fe6728 → 0x41fe68c8 → 0x41fe6914 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -536,7 +536,7 @@
 | [0x41fe67bc](0x41fe67bc.c) | `FUN_41fe67bc` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x41fe67e0](0x41fe67e0.c) | `FUN_41fe67e0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x41fe680c](0x41fe680c.c) | `FUN_41fe680c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x41fe6840](0x41fe6840.c) | `_FINI_0` | ELF 退出清理，0x42005c4c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x41fe6670 调用 \_\_cxa\_finalize，再调用 0x41fe67e0 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x41fe6840](0x41fe6840.c) | `_FINI_0` | ELF 退出清理，0x42005c4c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x41fe6670 调用 \_\_cxa\_finalize，再调用 0x41fe67e0 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x41fe6880](0x41fe6880.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x41fe6884](0x41fe6884.c) | `qRound` | 功能未能确认；可见对 SUB41、NAN 的调用。 | 待确认 | — |
 | [0x41fe68c8](0x41fe68c8.c) | `SpMaskBackground::SpMaskBackground` | 构造 SpMaskBackground 对象。 | 已注释 | — |
@@ -589,7 +589,7 @@
 | [0x41fe70cc](0x41fe70cc.c) | `SpHomeIcon::mouseReleaseEvent` | SpHomeIcon：处理鼠标释放事件。 | 已注释 | — |
 | [0x41fe7116](0x41fe7116.c) | `QRectF::QRectF` | 构造 QRectF 对象。 | 已注释 | — |
 | [0x41fe715a](0x41fe715a.c) | `QPainter::drawImage` | QPainter：绘制 Image。 | 已注释 | — |
-| [0x41fe71b0](0x41fe71b0.c) | `SpIconButton::ReleaseInstance` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fe71b6） |
+| [0x41fe71b0](0x41fe71b0.c) | `SpIconButton::ReleaseInstance` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fe71b6） .text Thumb，入口 cbz r0, #0x41fe71b8。核对间接跳转目标及返回寄存器 |
 | [0x41fe71ba](0x41fe71ba.c) | `SpIconButton::showMode` | SpIconButton：显示 模式。 | 已注释 | — |
 | [0x41fe71be](0x41fe71be.c) | `SpIconButton::setShowMode` | SpIconButton：设置 ShowMode。 | 已注释 | — |
 | [0x41fe71c4](0x41fe71c4.c) | `SpIconButton::disableMode` | SpIconButton：禁用 模式。 | 已注释 | — |
@@ -639,7 +639,7 @@
 | [0x41fe799c](0x41fe799c.c) | `SpIconButton::mouseReleaseEvent` | SpIconButton：处理鼠标释放事件。 | 已注释 | — |
 | [0x41fe7a20](0x41fe7a20.c) | `SpDisLabel::SpDisLabel` | 构造 SpDisLabel 对象。 | 已注释 | — |
 | [0x41fe7b00](0x41fe7b00.c) | `SpDisLabel::GetInstance` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x41fe7b22](0x41fe7b22.c) | `SpDisLabel::ReleaseInstance` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fe7b28） |
+| [0x41fe7b22](0x41fe7b22.c) | `SpDisLabel::ReleaseInstance` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fe7b28） .text Thumb，入口 cbz r0, #0x41fe7b2a。核对间接跳转目标及返回寄存器 |
 | [0x41fe7b2c](0x41fe7b2c.c) | `SpDisLabel::displayMode` | 读取并返回 this 偏移 0x18 处的字段。 | 已注释 | — |
 | [0x41fe7b30](0x41fe7b30.c) | `SpDisLabel::setDisplayMode` | SpDisLabel：设置 显示模式。 | 已注释 | — |
 | [0x41fe7b36](0x41fe7b36.c) | `SpDisLabel::fontColor` | 功能未能确认。 | 待确认 | — |

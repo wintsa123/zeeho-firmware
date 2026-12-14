@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、readyToRun、onAsBinder。以下功能依据静态注释推断。
+共享库 · readyToRun、onAsBinder。以下功能依据静态注释推断。
 
-- [0x2cc58](functions/0x2cc58.c) ELF 退出清理，0x5f31c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x2cb3c 调用 \_\_cxa\_finalize，再调用 0x2cbf8 并将该字节置 1。
 - [0x2cc9c](functions/0x2cc9c.c) 直接返回常量 0。
 - [0x2cca0](functions/0x2cca0.c) BpInterface：处理 AsBinder 事件。
+- [0x2cca4](functions/0x2cca4.c) BnInterface：处理 AsBinder 事件。
 
 ## 调用线索
 
-[0x2cc58](functions/0x2cc58.c) → [0x2cbf8](functions/0x2cbf8.c) · [0x2c4d4](functions/0x2c4d4.c) → [0x2cbd4](functions/0x2cbd4.c) · [0x37578](functions/0x37578.c) → [0x2f94a](functions/0x2f94a.c) · [0x375b0](functions/0x375b0.c) → [0x2f94a](functions/0x2f94a.c) · [0x375e8](functions/0x375e8.c) → [0x2f94a](functions/0x2f94a.c)
+[0x2c4d4](functions/0x2c4d4.c) → [0x2cbd4](functions/0x2cbd4.c) · [0x2cc58](functions/0x2cc58.c) → [0x2cbf8](functions/0x2cbf8.c) · [0x37578](functions/0x37578.c) → [0x2f94a](functions/0x2f94a.c) · [0x375b0](functions/0x375b0.c) → [0x2f94a](functions/0x2f94a.c) · [0x375e8](functions/0x375e8.c) → [0x2f94a](functions/0x2f94a.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `e924c936f5afb939` 和地址查找待复核项。

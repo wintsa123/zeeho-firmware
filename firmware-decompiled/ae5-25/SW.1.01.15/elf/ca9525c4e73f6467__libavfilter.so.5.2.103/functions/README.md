@@ -6,7 +6,7 @@
 
 正文 676 · 未确认 405 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 6 · 已解释 0 · 剩余疑点 6
 
-建议从 0x27324 → 0x38760 → 0x38a4c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x38760 → 0x38a4c → 0x38a54 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -260,7 +260,7 @@
 | [0x1f398](0x1f398.c) | `<EXTERNAL>::av_fifo_space` | 通过过程链接表转发对 av\_fifo\_space 的调用。 | 已注释 | — |
 | [0x1f3a4](0x1f3a4.c) | `<EXTERNAL>::sws_isSupportedOutput` | 通过过程链接表转发对 sws\_isSupportedOutput 的调用。 | 已注释 | — |
 | [0x1f3b0](0x1f3b0.c) | `<EXTERNAL>::av_get_pix_fmt_name` | 通过过程链接表转发对 av\_get\_pix\_fmt\_name 的调用。 | 已注释 | — |
-| [0x1f3c0](0x1f3c0.c) | `entry` | 功能未能确认；在 .text 按 ARM 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | unresolved 跳转目标未完全恢复（0x0001f3d0） |
+| [0x1f3c0](0x1f3c0.c) | `entry` | 功能未能确认；在 .text 按 ARM 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | unresolved 跳转目标未完全恢复（0x0001f3d0） .text ARM，入口 strhs fp, \[r0\], #-0x570。比较末端指令与相邻入口 |
 | [0x1f710](0x1f710.c) | `FUN_0001f710` | 功能未能确认；可见对 strchr、av\_log 的调用。 | 待确认 | — |
 | [0x1f8a8](0x1f8a8.c) | `FUN_0001f8a8` | 功能未能确认；可见对 av\_frame\_free、av\_freep 的调用。 | 待确认 | — |
 | [0x1f928](0x1f928.c) | `FUN_0001f928` | 功能未能确认；可见对 av\_calloc、av\_asprintf 的调用。 | 待确认 | — |
@@ -282,7 +282,7 @@
 | [0x272a0](0x272a0.c) | `FUN_000272a0` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x272c4](0x272c4.c) | `FUN_000272c4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x272f0](0x272f0.c) | `FUN_000272f0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x27324](0x27324.c) | `_FINI_0` | ELF 退出清理，0xb8914 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1f34c 调用 \_\_cxa\_finalize，再调用 0x272c4 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x27324](0x27324.c) | `_FINI_0` | ELF 退出清理，0xb8914 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1f34c 调用 \_\_cxa\_finalize，再调用 0x272c4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x27364](0x27364.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x27858](0x27858.c) | `FUN_00027858` | 功能未能确认；可见对 av\_frame\_copy\_props、VectorSignedToFloat 的调用。 | 待确认 | — |
 | [0x279c0](0x279c0.c) | `FUN_000279c0` | 功能未能确认；函数体调用了 FUN\_0003fffc、FUN\_00040188。 | 待确认 | — |
@@ -366,7 +366,7 @@
 | [0x38a5c](0x38a5c.c) | `avfilter_insert_filter` | 功能未能确认；可见对 av\_log、avfilter\_link 的调用。 | 待确认 | — |
 | [0x38b1c](0x38b1c.c) | `avfilter_config_links` | 功能未能确认；可见对 av\_log、avfilter\_config\_links 的调用。 | 待确认 | — |
 | [0x38d34](0x38d34.c) | `FUN_00038d34` | 功能未能确认；可见对 av\_get\_channel\_layout\_string 的调用。 | 待确认 | — |
-| [0x38d58](0x38d58.c) | `FUN_00038d58` | 功能未能确认；通过 param\_1\[1\] + 0x28 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00038d66） |
+| [0x38d58](0x38d58.c) | `FUN_00038d58` | 功能未能确认；通过 param\_1\[1\] + 0x28 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00038d66） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x38d9c](0x38d9c.c) | `FUN_00038d9c` | 功能未能确认；可见对 av\_rescale\_q、SBORROW4 的调用。 | 待确认 | — |
 | [0x38df4](0x38df4.c) | `avfilter_process_command` | 功能未能确认；可见对 strcmp、av\_strlcatf 的调用。 | 待确认 | — |
 | [0x38ec0](0x38ec0.c) | `FUN_00038ec0` | 功能未能确认；可见对 av\_frame\_free、av\_frame\_is\_writable 的调用。 | 待确认 | — |
@@ -381,7 +381,7 @@
 | [0x39410](0x39410.c) | `FUN_00039410` | 功能未能确认；可见对 av\_mallocz、av\_strdup 的调用。 | 待确认 | — |
 | [0x39570](0x39570.c) | `avfilter_open` | 功能未能确认；函数体调用了 FUN\_00039410。 | 待确认 | — |
 | [0x3958c](0x3958c.c) | `avfilter_free` | 功能未能确认；可见对 av\_opt\_free、av\_freep 的调用。 | 待确认 | — |
-| [0x39650](0x39650.c) | `avfilter_init_dict` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003969e、0x000396ba） |
+| [0x39650](0x39650.c) | `avfilter_init_dict` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003969e、0x000396ba） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x396f0](0x396f0.c) | `avfilter_init_str` | 功能未能确认；可见对 av\_log、strcmp 的调用。 | 待确认 | — |
 | [0x39994](0x39994.c) | `avfilter_init_filter` | 功能未能确认；可见对 av\_log、strcmp 的调用。 | 待确认 | — |
 | [0x39998](0x39998.c) | `avfilter_pad_get_name` | 返回表达式 \*(undefined4 \*)(param\_1 + param\_2 \* 0x3c) 的值。 | 已注释 | — |
@@ -678,10 +678,10 @@
 | [0x7a524](0x7a524.c) | `FUN_0007a524` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x7ba78](0x7ba78.c) | `FUN_0007ba78` | 功能未能确认；函数体调用了 FUN\_0003d86c。 | 待确认 | — |
 | [0x7bc50](0x7bc50.c) | `FUN_0007bc50` | 功能未能确认；函数体调用了 FUN\_0003fd80、FUN\_000402b8。 | 待确认 | — |
-| [0x7cd68](0x7cd68.c) | `FUN_0007cd68` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007cd98） |
+| [0x7cd68](0x7cd68.c) | `FUN_0007cd68` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007cd98） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
 | [0x7cfc4](0x7cfc4.c) | `FUN_0007cfc4` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0x7cfe0](0x7cfe0.c) | `FUN_0007cfe0` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007d020） |
-| [0x7cfe6](0x7cfe6.c) | `FUN_0007cfe6` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007d020） |
+| [0x7cfe0](0x7cfe0.c) | `FUN_0007cfe0` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007d020） .text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段 |
+| [0x7cfe6](0x7cfe6.c) | `FUN_0007cfe6` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007d020） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x7d274](0x7d274.c) | `FUN_0007d274` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
 | [0x7d59c](0x7d59c.c) | `FUN_0007d59c` | 功能未能确认；可见对 CARRY4、LZCOUNT 的调用。 | 待确认 | — |
 | [0x7d5ac](0x7d5ac.c) | `FUN_0007d5ac` | 功能未能确认；可见对 CARRY4、LZCOUNT 的调用。 | 待确认 | — |

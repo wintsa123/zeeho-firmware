@@ -6,7 +6,7 @@
 
 正文 367 · 未确认 237 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
 
-建议从 0x420f4ed4 → 0x420f4a14 → 0x420f5fa0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x420f4ed4 → 0x420f5fa0 → 0x420f6bd0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -111,7 +111,7 @@
 | [0x420f498c](0x420f498c.c) | `<EXTERNAL>::__sched_get_priority_max` | 通过过程链接表转发对 \_\_sched\_get\_priority\_max 的调用。 | 已注释 | — |
 | [0x420f49b4](0x420f49b4.c) | `FUN_420f49b4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x420f49e0](0x420f49e0.c) | `FUN_420f49e0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x420f4a14](0x420f4a14.c) | `_FINI_0` | ELF 退出清理，0x421122d4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x420f45ac 调用 \_\_cxa\_finalize，再调用 0x420f49b4 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x420f4a14](0x420f4a14.c) | `_FINI_0` | ELF 退出清理，0x421122d4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x420f45ac 调用 \_\_cxa\_finalize，再调用 0x420f49b4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x420f4a54](0x420f4a54.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x420f4a72](0x420f4a72.c) | `FUN_420f4a72` | 功能未能确认；可见对 \_\_getpid、coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x420f4af6](0x420f4af6.c) | `FUN_420f4af6` | 功能未能确认；可见对 \_\_getpid、coprocessor\_movefromRt 的调用。 | 待确认 | — |
@@ -277,13 +277,13 @@
 | [0x420fd67c](0x420fd67c.c) | `__pthread_register_cancel_defer` | 功能未能确认；可见对 coprocessor\_movefromRt、ExclusiveAccess 的调用。 | 待确认 | — |
 | [0x420fd6d4](0x420fd6d4.c) | `__pthread_unregister_cancel_restore` | 功能未能确认；可见对 coprocessor\_movefromRt、ExclusiveAccess 的调用。 | 待确认 | — |
 | [0x420fd758](0x420fd758.c) | `_pthread_cleanup_push` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x420fd774](0x420fd774.c) | `_pthread_cleanup_pop` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x420fd786） |
+| [0x420fd774](0x420fd774.c) | `_pthread_cleanup_pop` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x420fd786） .text Thumb，入口 ldr r2, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x420fd78c](0x420fd78c.c) | `_pthread_cleanup_push_defer` | 功能未能确认；可见对 coprocessor\_movefromRt、ExclusiveAccess 的调用。 | 待确认 | — |
-| [0x420fd7e0](0x420fd7e0.c) | `_pthread_cleanup_pop_restore` | 功能未能确认；可见对 coprocessor\_movefromRt、ExclusiveAccess 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x420fd7fc） |
+| [0x420fd7e0](0x420fd7e0.c) | `_pthread_cleanup_pop_restore` | 功能未能确认；可见对 coprocessor\_movefromRt、ExclusiveAccess 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x420fd7fc） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x420fd868](0x420fd868.c) | `FUN_420fd868` | 功能未能确认；可见对 coprocessor\_movefromRt、\_\_libc\_longjmp 的调用。 | 待确认 | — |
 | [0x420fd92c](0x420fd92c.c) | `__pthread_unwind` | 功能未能确认；可见对 coprocessor\_movefromRt、abort 的调用。 | 待确认 | — |
 | [0x420fd960](0x420fd960.c) | `__pthread_unwind_next` | 功能未能确认；可见对 \_\_pthread\_unwind 的调用。 | 待确认 | — |
-| [0x420fd96c](0x420fd96c.c) | `longjmp` | 功能未能确认；可见对 \_\_libc\_longjmp、coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x420fd9bc、0x420fd9c4） |
+| [0x420fd96c](0x420fd96c.c) | `longjmp` | 功能未能确认；可见对 \_\_libc\_longjmp、coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x420fd9bc、0x420fd9c4） .text Thumb，入口 push {r3, lr}。核对间接跳转目标及返回寄存器 |
 | [0x420fd9d0](0x420fd9d0.c) | `FUN_420fd9d0` | 功能未能确认；可见对 coprocessor\_movefromRt、ExclusiveAccess 的调用。 | 待确认 | — |
 | [0x420fda40](0x420fda40.c) | `FUN_420fda40` | 功能未能确认；可见对 coprocessor\_movefromRt、ExclusiveAccess 的调用。 | 待确认 | — |
 | [0x420fdabc](0x420fdabc.c) | `FUN_420fdabc` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
@@ -339,10 +339,10 @@
 | [0x420fedf0](0x420fedf0.c) | `pthread_mutexattr_getrobust_np` | 功能未能确认。 | 待确认 | — |
 | [0x420fedfc](0x420fedfc.c) | `pthread_mutexattr_setrobust` | 功能未能确认。 | 待确认 | — |
 | [0x420fee20](0x420fee20.c) | `pthread_mutex_consistent` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x420fee48](0x420fee48.c) | `__pthread_cleanup_routine` | 功能未能确认；检查条件 param\_1\[2\] == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x420fee50） |
+| [0x420fee48](0x420fee48.c) | `__pthread_cleanup_routine` | 功能未能确认；检查条件 param\_1\[2\] == 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x420fee50） .text Thumb，入口 ldr r3, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x420fee54](0x420fee54.c) | `FUN_420fee54` | 功能未能确认；可见对 \_\_libc\_dlopen\_mode、\_\_libc\_dlsym 的调用。 | 待确认 | — |
-| [0x420fef70](0x420fef70.c) | `FUN_420fef70` | 功能未能确认；可见使用内存屏障的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x420fef98） |
-| [0x420fefbc](0x420fefbc.c) | `FUN_420fefbc` | 功能未能确认；可见使用内存屏障的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x420fefe4） |
+| [0x420fef70](0x420fef70.c) | `FUN_420fef70` | 功能未能确认；可见使用内存屏障的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x420fef98） .text Thumb，入口 ldr r3, \[pc, #0x38\]。核对间接跳转目标及返回寄存器 |
+| [0x420fefbc](0x420fefbc.c) | `FUN_420fefbc` | 功能未能确认；可见使用内存屏障的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x420fefe4） .text Thumb，入口 ldr r3, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
 | [0x420ff000](0x420ff000.c) | `pthread_mutexattr_getprotocol` | 功能未能确认。 | 待确认 | — |
 | [0x420ff00c](0x420ff00c.c) | `pthread_mutexattr_setprotocol` | 功能未能确认。 | 待确认 | — |
 | [0x420ff028](0x420ff028.c) | `pthread_mutexattr_getprioceiling` | 功能未能确认；函数体调用了 FUN\_420ff0c0。 | 待确认 | — |
@@ -380,6 +380,6 @@
 | [0x420ffc0c](0x420ffc0c.c) | `FUN_420ffc0c` | 功能未能确认；可见对 \_\_tunable\_get\_val 的调用。 | 待确认 | — |
 | [0x420ffc30](0x420ffc30.c) | `FUN_420ffc30` | 将调用转交给 software\_interrupt。 | 已注释 | — |
 | [0x420ffc38](0x420ffc38.c) | `__errno_location` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x420ffca0](0x420ffca0.c) | `FUN_420ffca0` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x420ffcd0） |
+| [0x420ffca0](0x420ffca0.c) | `FUN_420ffca0` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x420ffcd0） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
 | [0x420ffefc](0x420ffefc.c) | `FUN_420ffefc` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
 | [0x420fff24](0x420fff24.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

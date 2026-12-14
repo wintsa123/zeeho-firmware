@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、unwind\_backtrace\_ptrace。以下功能依据静态注释推断。
+共享库 · unwind\_backtrace\_ptrace、free\_backtrace\_symbols、add\_backtrace\_entry。以下功能依据静态注释推断。
 
-- [0x1156c](functions/0x1156c.c) ELF 退出清理，0x23120 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1120c 调用 \_\_cxa\_finalize，再调用 0x1150c 并将该字节置 1。
-- [0x114e8](functions/0x114e8.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x117bc](functions/0x117bc.c) 将调用转交给 unwind\_backtrace\_ptrace\_arch，不传入参数。
+- [0x118ae](functions/0x118ae.c) 调用 free 释放堆内存。
+- [0x11960](functions/0x11960.c) 添加 backtrace\_entry。
 
 ## 调用线索
 
-[0x1156c](functions/0x1156c.c) → [0x1150c](functions/0x1150c.c) · [0x111ac](functions/0x111ac.c) → [0x114e8](functions/0x114e8.c) · [0x11b70](functions/0x11b70.c) → [0x11b0c](functions/0x11b0c.c) · [0x11c30](functions/0x11c30.c) → [0x11b0c](functions/0x11b0c.c) · [0x11c58](functions/0x11c58.c) → [0x11b0c](functions/0x11b0c.c)
+[0x111ac](functions/0x111ac.c) → [0x114e8](functions/0x114e8.c) · [0x1156c](functions/0x1156c.c) → [0x1150c](functions/0x1150c.c) · [0x11b70](functions/0x11b70.c) → [0x11b0c](functions/0x11b0c.c) · [0x11c30](functions/0x11c30.c) → [0x11b0c](functions/0x11b0c.c) · [0x11c58](functions/0x11c58.c) → [0x11b0c](functions/0x11b0c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `8342156c0f5f4778` 和地址查找待复核项。

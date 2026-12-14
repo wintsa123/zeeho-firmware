@@ -14,7 +14,7 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · hid\_menu\_click、CsrBtMapcGetOwnerStatusReqHandler、CsrBtHfXStateHfSetClipHandler。以下功能依据静态注释推断。
+共享库 · hid\_menu\_click、CsrBtMapcGetOwnerStatusReqHandler、CsrBtHfXStateHfSetClipHandler。以下功能依据静态注释推断。
 
 - [0x104b4c](functions/0x104b4c.c) 处理 HID 菜单单击，先提交按键值 8，成功时再提交零值释放。汇编中 r0 带回状态，伪代码的 void 签名待核。
 - [0x156394](functions/0x156394.c) 构造 MAP 客户端查询所有者状态所需的 OBEX 应用参数并释放旧缓冲区。
@@ -29,6 +29,8 @@
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `0b91e9d5c91d2773` 和地址查找待复核项。
 
 | 无正文地址 | 名称 | 诊断依据 |
 | --- | --- | --- |

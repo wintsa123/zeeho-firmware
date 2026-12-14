@@ -6,7 +6,7 @@
 
 正文 66 · 未确认 8 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
-建议从 0x115b0 → 0x11654 → 0x17ce8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x115b0 → 0x17ce8 → 0x17cf0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -67,7 +67,7 @@
 | [0x115e0](0x115e0.c) | `FUN_000115e0` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x11604](0x11604.c) | `FUN_00011604` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11628](0x11628.c) | `FUN_00011628` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11654](0x11654.c) | `_FINI_0` | ELF 退出清理，0x2e108 标记非零时直接返回，否则调用 0x11604 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x11654](0x11654.c) | `_FINI_0` | ELF 退出清理，0x2e108 标记非零时直接返回，否则调用 0x11604 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1166c](0x1166c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11770](0x11770.c) | `FUN_00011770` | 功能未能确认；可见对 sigaction、perror 的调用。 | 待确认 | — |
 | [0x11870](0x11870.c) | `FUN_00011870` | 功能未能确认；可见对 fputc、fwrite 的调用。 | 待确认 | — |
@@ -75,10 +75,10 @@
 | [0x11d1c](0x11d1c.c) | `FUN_00011d1c` | 功能未能确认；可见对 fputc、fwrite 的调用。 | 待确认 | — |
 | [0x120b0](0x120b0.c) | `FUN_000120b0` | 功能未能确认；可见对 fputc、fwrite 的调用。 | 待确认 | — |
 | [0x15e14](0x15e14.c) | `FUN_00015e14` | 功能未能确认；可见对 fputc、fwrite 的调用。 | 待确认 | — |
-| [0x17ce8](0x17ce8.c) | `AudioAppSetting::setLoudness` | AudioAppSetting：设置 Loudness。 | 已注释 | unresolved 跳转目标未完全恢复（0x00017cee） |
-| [0x17cf0](0x17cf0.c) | `AudioAppSetting::getLoudness` | 通过表中偏移 0xe0 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00017cf6） |
-| [0x17d28](0x17d28.c) | `AudioSourceSetting::setInputMuxPin` | AudioSourceSetting：设置 InputMuxPin。 | 已注释 | unresolved 跳转目标未完全恢复（0x00017d2e） |
-| [0x17d30](0x17d30.c) | `AudioSourceSetting::getInputMuxPin` | 通过表中偏移 0x98 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00017d36） |
+| [0x17ce8](0x17ce8.c) | `AudioAppSetting::setLoudness` | AudioAppSetting：设置 Loudness。 | 已注释 | unresolved 跳转目标未完全恢复（0x00017cee） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x17cf0](0x17cf0.c) | `AudioAppSetting::getLoudness` | 通过表中偏移 0xe0 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00017cf6） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x17d28](0x17d28.c) | `AudioSourceSetting::setInputMuxPin` | AudioSourceSetting：设置 InputMuxPin。 | 已注释 | unresolved 跳转目标未完全恢复（0x00017d2e） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x17d30](0x17d30.c) | `AudioSourceSetting::getInputMuxPin` | 通过表中偏移 0x98 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00017d36） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x17d3c](0x17d3c.c) | `FUN_00017d3c` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
 | [0x17d70](0x17d70.c) | `FUN_00017d70` | 功能未能确认；可见对 \_DT\_INIT 的调用。 | 待确认 | — |
 | [0x17db4](0x17db4.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

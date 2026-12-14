@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：把手机信号强度字节写入仪表对象 +0x11，再发出 m_signal_mbtSignal。
 // 名称：dashclutorModule_btphoneSignal
 // 地址：0x29320
 // 组件：libdashclustormodule.so

@@ -6,7 +6,7 @@
 
 正文 301 · 未确认 245 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 72 · 已解释 0 · 剩余疑点 72
 
-建议从 0x13e00 → 0x1d9b8 → 0x139a4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x13d7c → 0x13da0 → 0x13dcc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -64,7 +64,7 @@
 | [0x13d7c](0x13d7c.c) | `FUN_00013d7c` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x13da0](0x13da0.c) | `FUN_00013da0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x13dcc](0x13dcc.c) | `FUN_00013dcc` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x13e00](0x13e00.c) | `_FINI_0` | ELF 退出清理，0x30140 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x139d0 调用 \_\_cxa\_finalize，再调用 0x13da0 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x13e00](0x13e00.c) | `_FINI_0` | ELF 退出清理，0x30140 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x139d0 调用 \_\_cxa\_finalize，再调用 0x13da0 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x13e40](0x13e40.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x13ed4](0x13ed4.c) | `FUN_00013ed4` | 功能未能确认；函数体调用了 FUN\_00013ed4。 | 待确认 | — |
 | [0x13f38](0x13f38.c) | `FUN_00013f38` | 功能未能确认；检查条件 \*param\_1 == 0。 | 待确认 | — |
@@ -89,76 +89,76 @@
 | [0x144b4](0x144b4.c) | `delete` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x144f0](0x144f0.c) | `operator_delete(void*,unsigned_int,std::nothrow_t_const&)` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x1451c](0x1451c.c) | `FUN_0001451c` | 功能未能确认；可见调用方 \_ITM\_memmoveRnWt。 | 待确认 | — |
-| [0x14564](0x14564.c) | `_ITM_RU1` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014578） |
-| [0x14580](0x14580.c) | `_ITM_RaRU1` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014594） |
-| [0x1459c](0x1459c.c) | `_ITM_RaWU1` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000145b0） |
-| [0x145b8](0x145b8.c) | `_ITM_RfWU1` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000145cc） |
-| [0x145d4](0x145d4.c) | `_ITM_WU1` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000145f0） |
-| [0x145f8](0x145f8.c) | `_ITM_WaRU1` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014614） |
-| [0x1461c](0x1461c.c) | `_ITM_WaWU1` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014638） |
-| [0x14640](0x14640.c) | `_ITM_RU2` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014654） |
-| [0x1465c](0x1465c.c) | `_ITM_RaRU2` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014670） |
-| [0x14678](0x14678.c) | `_ITM_RaWU2` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001468c） |
-| [0x14694](0x14694.c) | `_ITM_RfWU2` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000146a8） |
-| [0x146b0](0x146b0.c) | `_ITM_WU2` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000146cc） |
-| [0x146d4](0x146d4.c) | `_ITM_WaRU2` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000146f0） |
-| [0x146f8](0x146f8.c) | `_ITM_WaWU2` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014714） |
-| [0x1471c](0x1471c.c) | `_ITM_RU4` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014730） |
-| [0x14738](0x14738.c) | `_ITM_RaRU4` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001474c） |
-| [0x14754](0x14754.c) | `_ITM_RaWU4` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014768） |
-| [0x14770](0x14770.c) | `_ITM_RfWU4` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014784） |
-| [0x1478c](0x1478c.c) | `_ITM_WU4` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000147a8） |
-| [0x147b0](0x147b0.c) | `_ITM_WaRU4` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000147cc） |
-| [0x147d4](0x147d4.c) | `_ITM_WaWU4` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000147f0） |
-| [0x147f8](0x147f8.c) | `_ITM_RU8` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001480c） |
-| [0x14814](0x14814.c) | `_ITM_RaRU8` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014828） |
-| [0x14830](0x14830.c) | `_ITM_RaWU8` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014844） |
-| [0x1484c](0x1484c.c) | `_ITM_RfWU8` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014860） |
-| [0x14868](0x14868.c) | `_ITM_WU8` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014882） |
-| [0x14888](0x14888.c) | `_ITM_WaRU8` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000148a4） |
-| [0x148ac](0x148ac.c) | `_ITM_WaWU8` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000148c8） |
-| [0x148d0](0x148d0.c) | `_ITM_RF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000148e6） |
-| [0x148ec](0x148ec.c) | `_ITM_RaRF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014902） |
-| [0x14908](0x14908.c) | `_ITM_RaWF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001491e） |
-| [0x14924](0x14924.c) | `_ITM_RfWF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001493a） |
-| [0x14940](0x14940.c) | `_ITM_WF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014956） |
-| [0x1495c](0x1495c.c) | `_ITM_WaRF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014972） |
-| [0x14978](0x14978.c) | `_ITM_WaWF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001498e） |
-| [0x14994](0x14994.c) | `_ITM_RD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000149aa） |
-| [0x149b0](0x149b0.c) | `_ITM_RaRD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000149c6） |
-| [0x149cc](0x149cc.c) | `_ITM_RaWD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000149e2） |
-| [0x149e8](0x149e8.c) | `_ITM_RfWD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000149fe） |
-| [0x14a04](0x14a04.c) | `_ITM_WD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014a1a） |
-| [0x14a20](0x14a20.c) | `_ITM_WaRD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014a36） |
-| [0x14a3c](0x14a3c.c) | `_ITM_WaWD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014a52） |
-| [0x14a58](0x14a58.c) | `_ITM_RE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014a6e） |
-| [0x14a74](0x14a74.c) | `_ITM_RaRE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014a8a） |
-| [0x14a90](0x14a90.c) | `_ITM_RaWE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014aa6） |
-| [0x14aac](0x14aac.c) | `_ITM_RfWE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014ac2） |
-| [0x14ac8](0x14ac8.c) | `_ITM_WE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014ade） |
-| [0x14ae4](0x14ae4.c) | `_ITM_WaRE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014afa） |
-| [0x14b00](0x14b00.c) | `_ITM_WaWE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014b16） |
-| [0x14b1c](0x14b1c.c) | `_ITM_RCF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014b32） |
-| [0x14b38](0x14b38.c) | `_ITM_RaRCF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014b4e） |
-| [0x14b54](0x14b54.c) | `_ITM_RaWCF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014b6a） |
-| [0x14b70](0x14b70.c) | `_ITM_RfWCF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014b86） |
-| [0x14b8c](0x14b8c.c) | `_ITM_WCF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014ba2） |
-| [0x14ba8](0x14ba8.c) | `_ITM_WaRCF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014bbe） |
-| [0x14bc4](0x14bc4.c) | `_ITM_WaWCF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014bda） |
-| [0x14be0](0x14be0.c) | `_ITM_RCD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014bf6） |
-| [0x14bfc](0x14bfc.c) | `_ITM_RaRCD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014c12） |
-| [0x14c18](0x14c18.c) | `_ITM_RaWCD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014c2e） |
-| [0x14c34](0x14c34.c) | `_ITM_RfWCD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014c4a） |
-| [0x14c50](0x14c50.c) | `_ITM_WCD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014c66） |
-| [0x14c6c](0x14c6c.c) | `_ITM_WaRCD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014c82） |
-| [0x14c88](0x14c88.c) | `_ITM_WaWCD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014c9e） |
-| [0x14ca4](0x14ca4.c) | `_ITM_RCE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014cba） |
-| [0x14cc0](0x14cc0.c) | `_ITM_RaRCE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014cd6） |
-| [0x14cdc](0x14cdc.c) | `_ITM_RaWCE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014cf2） |
-| [0x14cf8](0x14cf8.c) | `_ITM_RfWCE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014d0e） |
-| [0x14d14](0x14d14.c) | `_ITM_WCE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014d2a） |
-| [0x14d30](0x14d30.c) | `_ITM_WaRCE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014d46） |
-| [0x14d4c](0x14d4c.c) | `_ITM_WaWCE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014d62） |
+| [0x14564](0x14564.c) | `_ITM_RU1` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014578） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14580](0x14580.c) | `_ITM_RaRU1` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014594） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x1459c](0x1459c.c) | `_ITM_RaWU1` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000145b0） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x145b8](0x145b8.c) | `_ITM_RfWU1` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000145cc） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x145d4](0x145d4.c) | `_ITM_WU1` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000145f0） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x145f8](0x145f8.c) | `_ITM_WaRU1` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014614） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x1461c](0x1461c.c) | `_ITM_WaWU1` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014638） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x14640](0x14640.c) | `_ITM_RU2` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014654） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x1465c](0x1465c.c) | `_ITM_RaRU2` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014670） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14678](0x14678.c) | `_ITM_RaWU2` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001468c） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14694](0x14694.c) | `_ITM_RfWU2` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000146a8） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x146b0](0x146b0.c) | `_ITM_WU2` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000146cc） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x146d4](0x146d4.c) | `_ITM_WaRU2` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000146f0） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x146f8](0x146f8.c) | `_ITM_WaWU2` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014714） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x1471c](0x1471c.c) | `_ITM_RU4` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014730） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14738](0x14738.c) | `_ITM_RaRU4` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001474c） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14754](0x14754.c) | `_ITM_RaWU4` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014768） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14770](0x14770.c) | `_ITM_RfWU4` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014784） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x1478c](0x1478c.c) | `_ITM_WU4` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000147a8） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x147b0](0x147b0.c) | `_ITM_WaRU4` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000147cc） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x147d4](0x147d4.c) | `_ITM_WaWU4` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000147f0） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x147f8](0x147f8.c) | `_ITM_RU8` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001480c） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14814](0x14814.c) | `_ITM_RaRU8` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014828） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14830](0x14830.c) | `_ITM_RaWU8` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014844） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x1484c](0x1484c.c) | `_ITM_RfWU8` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014860） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14868](0x14868.c) | `_ITM_WU8` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014882） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x14888](0x14888.c) | `_ITM_WaRU8` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000148a4） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x148ac](0x148ac.c) | `_ITM_WaWU8` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000148c8） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x148d0](0x148d0.c) | `_ITM_RF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000148e6） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x148ec](0x148ec.c) | `_ITM_RaRF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014902） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14908](0x14908.c) | `_ITM_RaWF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001491e） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14924](0x14924.c) | `_ITM_RfWF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001493a） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14940](0x14940.c) | `_ITM_WF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014956） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x1495c](0x1495c.c) | `_ITM_WaRF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014972） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14978](0x14978.c) | `_ITM_WaWF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001498e） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14994](0x14994.c) | `_ITM_RD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000149aa） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x149b0](0x149b0.c) | `_ITM_RaRD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000149c6） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x149cc](0x149cc.c) | `_ITM_RaWD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000149e2） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x149e8](0x149e8.c) | `_ITM_RfWD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000149fe） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14a04](0x14a04.c) | `_ITM_WD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014a1a） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14a20](0x14a20.c) | `_ITM_WaRD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014a36） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14a3c](0x14a3c.c) | `_ITM_WaWD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014a52） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14a58](0x14a58.c) | `_ITM_RE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014a6e） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14a74](0x14a74.c) | `_ITM_RaRE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014a8a） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14a90](0x14a90.c) | `_ITM_RaWE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014aa6） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14aac](0x14aac.c) | `_ITM_RfWE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014ac2） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14ac8](0x14ac8.c) | `_ITM_WE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014ade） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14ae4](0x14ae4.c) | `_ITM_WaRE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014afa） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14b00](0x14b00.c) | `_ITM_WaWE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014b16） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14b1c](0x14b1c.c) | `_ITM_RCF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014b32） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14b38](0x14b38.c) | `_ITM_RaRCF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014b4e） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14b54](0x14b54.c) | `_ITM_RaWCF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014b6a） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14b70](0x14b70.c) | `_ITM_RfWCF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014b86） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14b8c](0x14b8c.c) | `_ITM_WCF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014ba2） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14ba8](0x14ba8.c) | `_ITM_WaRCF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014bbe） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14bc4](0x14bc4.c) | `_ITM_WaWCF` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014bda） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14be0](0x14be0.c) | `_ITM_RCD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014bf6） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14bfc](0x14bfc.c) | `_ITM_RaRCD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014c12） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14c18](0x14c18.c) | `_ITM_RaWCD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014c2e） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14c34](0x14c34.c) | `_ITM_RfWCD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014c4a） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14c50](0x14c50.c) | `_ITM_WCD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014c66） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14c6c](0x14c6c.c) | `_ITM_WaRCD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014c82） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14c88](0x14c88.c) | `_ITM_WaWCD` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014c9e） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14ca4](0x14ca4.c) | `_ITM_RCE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014cba） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14cc0](0x14cc0.c) | `_ITM_RaRCE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014cd6） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14cdc](0x14cdc.c) | `_ITM_RaWCE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014cf2） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14cf8](0x14cf8.c) | `_ITM_RfWCE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014d0e） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14d14](0x14d14.c) | `_ITM_WCE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014d2a） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14d30](0x14d30.c) | `_ITM_WaRCE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014d46） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x14d4c](0x14d4c.c) | `_ITM_WaWCE` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014d62） .text Thumb，入口 ldr r2, \[pc, #0x14\]。核对间接跳转目标及返回寄存器 |
 | [0x14d68](0x14d68.c) | `_ITM_memcpyRnWt` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x14d9c](0x14d9c.c) | `_ITM_memmoveRnWt` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x14de0](0x14de0.c) | `_ITM_memcpyRnWtaR` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
@@ -235,7 +235,7 @@
 | [0x166f0](0x166f0.c) | `_ITM_inTransaction` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x1671c](0x1671c.c) | `_ITM_getTransactionId` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x16740](0x16740.c) | `FUN_00016740` | 功能未能确认；可见对 software\_udf 的调用。 | 待确认 | — |
-| [0x167e0](0x167e0.c) | `FUN_000167e0` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016894） |
+| [0x167e0](0x167e0.c) | `FUN_000167e0` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016894） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
 | [0x16994](0x16994.c) | `FUN_00016994` | 功能未能确认；可见对 DataMemoryBarrier、getenv 的调用。 | 待确认 | — |
 | [0x16bb8](0x16bb8.c) | `FUN_00016bb8` | 功能未能确认；可见使用内存屏障的操作。 | 待确认 | — |
 | [0x16c34](0x16c34.c) | `FUN_00016c34` | 调用 DataMemoryBarrier 执行内存屏障。 | 已注释 | — |
@@ -256,7 +256,7 @@
 | [0x16fec](0x16fec.c) | `FUN_00016fec` | 功能未能确认；可见分配清零的内存的操作。 | 待确认 | — |
 | [0x1700c](0x1700c.c) | `FUN_0001700c` | 功能未能确认；可见调整已分配内存的大小的操作。 | 待确认 | — |
 | [0x17028](0x17028.c) | `_ITM_beginTransaction` | 功能未能确认；可见对 coprocessor\_storelong 的调用。 | 待确认 | — |
-| [0x17070](0x17070.c) | `FUN_00017070` | 功能未能确认；在 .text 按 ARM 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | unresolved 跳转目标未完全恢复（0x00017070） |
+| [0x17070](0x17070.c) | `FUN_00017070` | 功能未能确认；在 .text 按 ARM 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | unresolved 跳转目标未完全恢复（0x00017070） .text ARM，入口 addseq pc, ip, #0x90000004。比较末端指令与相邻入口 |
 | [0x170b0](0x170b0.c) | `FUN_000170b0` | 功能未能确认。 | 待确认 | — |
 | [0x171d4](0x171d4.c) | `FUN_000171d4` | 返回表达式 &amp;DAT\_00030200 的值。 | 已注释 | — |
 | [0x171e0](0x171e0.c) | `FUN_000171e0` | 返回表达式 &amp;DAT\_000301f0 的值。 | 已注释 | — |
@@ -316,4 +316,4 @@
 | [0x1d848](0x1d848.c) | `FUN_0001d848` | 功能未能确认；函数体调用了 FUN\_0001700c。 | 待确认 | — |
 | [0x1d898](0x1d898.c) | `FUN_0001d898` | 功能未能确认；可见对 syscall、\_\_errno\_location 的调用。 | 待确认 | — |
 | [0x1d938](0x1d938.c) | `FUN_0001d938` | 功能未能确认；可见对 syscall、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x1d9b8](0x1d9b8.c) | `_DT_FINI` | ELF 终止入口，保存 r3、lr 后恢复 r3 并返回，无额外操作。 | 已注释、指令复核、重点复核 | — |
+| [0x1d9b8](0x1d9b8.c) | `_DT_FINI` | ELF 终止入口，保存 r3、lr 后恢复 r3 并返回，无额外操作。 | 已确认（静态）、重点复核 | — |

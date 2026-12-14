@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · send\_calllog\_cancel、\_FINI\_0、entry。以下功能依据静态注释推断。
+用户态程序 · send\_calllog\_cancel、start\_with、send\_cgmm。以下功能依据静态注释推断。
 
 - [0x2417c](functions/0x2417c.c) 组装并提交通话记录取消消息，状态为 3 时保存参数并设置调度定时器。
-- [0x1e510](functions/0x1e510.c) ELF 退出清理，0xbbbf8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1dd88 调用 \_\_cxa\_finalize，再调用 0x1e4ac 并将该字节置 1。
-- [0x1e440](functions/0x1e440.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x218ac](functions/0x218ac.c) 启动 with。
+- [0x21d84](functions/0x21d84.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 
-[0x1e510](functions/0x1e510.c) → [0x1e4ac](functions/0x1e4ac.c) · [0x2417c](functions/0x2417c.c) → [0x1e62c](functions/0x1e62c.c) · [0x2417c](functions/0x2417c.c) → [0x23c6c](functions/0x23c6c.c) · [0x2417c](functions/0x2417c.c) → [0x232d0](functions/0x232d0.c) · [0x2417c](functions/0x2417c.c) → [0x21644](functions/0x21644.c)
+[0x2417c](functions/0x2417c.c) → [0x1e62c](functions/0x1e62c.c) · [0x2417c](functions/0x2417c.c) → [0x23c6c](functions/0x23c6c.c) · [0x2417c](functions/0x2417c.c) → [0x232d0](functions/0x232d0.c) · [0x2417c](functions/0x2417c.c) → [0x21644](functions/0x21644.c) · [0x1c7dc](functions/0x1c7dc.c) → [0x1e488](functions/0x1e488.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `37a84ae70d966a04` 和地址查找待复核项。

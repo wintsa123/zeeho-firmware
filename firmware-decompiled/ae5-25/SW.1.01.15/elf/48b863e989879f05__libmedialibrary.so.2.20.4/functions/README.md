@@ -6,7 +6,7 @@
 
 正文 270 · 未确认 61 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
-建议从 0x16de8 → 0x18d74 → 0x18d76 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x18d74 → 0x18d76 → 0x18d7a 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -126,7 +126,7 @@
 | [0x16d64](0x16d64.c) | `FUN_00016d64` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x16d88](0x16d88.c) | `FUN_00016d88` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x16db4](0x16db4.c) | `FUN_00016db4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x16de8](0x16de8.c) | `_FINI_0` | ELF 退出清理，0x2f244 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16cf0 调用 \_\_cxa\_finalize，再调用 0x16d88 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x16de8](0x16de8.c) | `_FINI_0` | ELF 退出清理，0x2f244 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16cf0 调用 \_\_cxa\_finalize，再调用 0x16d88 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x16e28](0x16e28.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x16e2c](0x16e2c.c) | `FUN_00016e2c` | 功能未能确认；可见对 atoi 的调用。 | 待确认 | — |
 | [0x16e3c](0x16e3c.c) | `FUN_00016e3c` | 功能未能确认；可见对 \_\_assert\_fail、strcpy 的调用。 | 待确认 | — |
@@ -216,15 +216,15 @@
 | [0x19350](0x19350.c) | `media_library::MediaLibDBImpl::updatePlaylist` | MediaLibDBImpl：更新 Playlist。 | 已注释 | — |
 | [0x19390](0x19390.c) | `media_library::MediaLibDBManagerImpl::setDBFileMaxNum` | MediaLibDBManagerImpl：设置 DBFileMaxNum。 | 已注释 | — |
 | [0x193c4](0x193c4.c) | `media_library::MediaLibDBManagerImpl::setDBFileMaxSize` | MediaLibDBManagerImpl：设置 DBFileMaxSize。 | 已注释 | — |
-| [0x193f8](0x193f8.c) | `media_library::MediaLibDBImpl::destoryMediaItemGroup` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019438） |
-| [0x19454](0x19454.c) | `media_library::MediaLibDBImpl::destoryMediaItemCollectionGroup` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019494） |
-| [0x194b0](0x194b0.c) | `media_library::MediaLibDBImpl::destoryPlaylistGroup` | 功能未能确认；可见对 \_\_assert\_fail、\_\_dynamic\_cast 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000194f0） |
+| [0x193f8](0x193f8.c) | `media_library::MediaLibDBImpl::destoryMediaItemGroup` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019438） .text Thumb，入口 ldr r3, \[pc, #0x40\]。核对间接跳转目标及返回寄存器 |
+| [0x19454](0x19454.c) | `media_library::MediaLibDBImpl::destoryMediaItemCollectionGroup` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019494） .text Thumb，入口 ldr r3, \[pc, #0x40\]。核对间接跳转目标及返回寄存器 |
+| [0x194b0](0x194b0.c) | `media_library::MediaLibDBImpl::destoryPlaylistGroup` | 功能未能确认；可见对 \_\_assert\_fail、\_\_dynamic\_cast 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000194f0） .text Thumb，入口 ldr r3, \[pc, #0x44\]。核对间接跳转目标及返回寄存器 |
 | [0x19510](0x19510.c) | `media_library::MediaLibDBManagerImpl::setDBDirPath` | MediaLibDBManagerImpl：设置 DBDirPath。 | 已注释 | — |
 | [0x19540](0x19540.c) | `FUN_00019540` | 功能未能确认；可见对 strlen、std::\_\_cxx11::string::\_M\_create 的调用。 | 待确认 | — |
 | [0x19594](0x19594.c) | `media_library::iAP2MediaItemGroupImpl::getMediaItem` | iAP2MediaItemGroupImpl：读取 MediaItem。 | 已注释 | — |
 | [0x195bc](0x195bc.c) | `media_library::MediaCollectionGroupImpl::getCollectionName` | MediaCollectionGroupImpl：读取 CollectionName。 | 已注释 | — |
 | [0x195e4](0x195e4.c) | `media_library::MediaCollectionGroupImpl::getCollectionNameId` | MediaCollectionGroupImpl：读取 CollectionNameId。 | 已注释 | — |
-| [0x19612](0x19612.c) | `std::_Sp_counted_ptr_inplace<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019618） |
+| [0x19612](0x19612.c) | `std::_Sp_counted_ptr_inplace<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019618） .text Thumb，入口 ldr r3, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x1961c](0x1961c.c) | `FUN_0001961c` | 功能未能确认；可见对 \_\_assert\_fail、sqlite3\_mprintf 的调用。 | 待确认 | — |
 | [0x196ec](0x196ec.c) | `media_library::playlistValueToStringCallback` | 功能未能确认；可见对 \_\_assert\_fail、sprintf 的调用。 | 待确认 | — |
 | [0x198b0](0x198b0.c) | `media_library::valueToString` | 功能未能确认；可见对 \_\_assert\_fail、sprintf 的调用。 | 待确认 | — |

@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、core\_sysdep\_free。以下功能依据静态注释推断。
+共享库 · core\_sysdep\_free、utils\_md5\_init、mbedtls\_asn1\_get\_alg\_null。以下功能依据静态注释推断。
 
-- [0x1a3dc](functions/0x1a3dc.c) ELF 退出清理，0x53704 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x19204 调用 \_\_cxa\_finalize，再调用 0x1a37c 并将该字节置 1。
-- [0x1a358](functions/0x1a358.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x1a4cc](functions/0x1a4cc.c) 释放堆内存（free）。
+- [0x1d4d4](functions/0x1d4d4.c) 按字节填充内存（memset）。
+- [0x1ef32](functions/0x1ef32.c) 调用 mbedtls\_asn1\_get\_alg 并返回其结果。
 
 ## 调用线索
 
-[0x1a3dc](functions/0x1a3dc.c) → [0x1a37c](functions/0x1a37c.c) · [0x19074](functions/0x19074.c) → [0x1a358](functions/0x1a358.c) · [0x1a4b0](functions/0x1a4b0.c) → [0x1a44a](functions/0x1a44a.c) · [0x1a4d0](functions/0x1a4d0.c) → [0x38900](functions/0x38900.c) · [0x1a578](functions/0x1a578.c) → [0x1a44a](functions/0x1a44a.c)
+[0x19074](functions/0x19074.c) → [0x1a358](functions/0x1a358.c) · [0x1a3dc](functions/0x1a3dc.c) → [0x1a37c](functions/0x1a37c.c) · [0x1a4b0](functions/0x1a4b0.c) → [0x1a44a](functions/0x1a44a.c) · [0x1a4d0](functions/0x1a4d0.c) → [0x38900](functions/0x38900.c) · [0x1a578](functions/0x1a578.c) → [0x1a44a](functions/0x1a44a.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `c5a3fe2dd5f6061a` 和地址查找待复核项。

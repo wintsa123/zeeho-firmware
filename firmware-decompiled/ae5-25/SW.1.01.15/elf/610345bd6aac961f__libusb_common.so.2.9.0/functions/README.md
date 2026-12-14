@@ -6,7 +6,7 @@
 
 正文 790 · 未确认 148 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 45 · 已解释 0 · 剩余疑点 45
 
-建议从 0x288dc → 0x28920 → 0x2898c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x28920 → 0x2898c → 0x28a2e 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -215,43 +215,43 @@
 | [0x28858](0x28858.c) | `FUN_00028858` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x2887c](0x2887c.c) | `FUN_0002887c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x288a8](0x288a8.c) | `FUN_000288a8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x288dc](0x288dc.c) | `_FINI_0` | ELF 退出清理，0x48454 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x28728 调用 \_\_cxa\_finalize，再调用 0x2887c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x288dc](0x288dc.c) | `_FINI_0` | ELF 退出清理，0x48454 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x28728 调用 \_\_cxa\_finalize，再调用 0x2887c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x2891c](0x2891c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x28920](0x28920.c) | `usb::IUsbManager::getInterfaceDescriptor` | IUsbManager：读取 InterfaceDescriptor。 | 已注释 | — |
-| [0x2893c](0x2893c.c) | `usb::BnUsbManager::startup` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002894c） |
-| [0x2894e](0x2894e.c) | `usb::BnUsbManager::shutdown` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002895e） |
-| [0x28960](0x28960.c) | `usb::BnUsbManager::configUsbEnumerateScheme` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028970） |
-| [0x28972](0x28972.c) | `usb::BnUsbManager::configHostEnumFeature` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002898a） |
-| [0x2898c](0x2898c.c) | `usb::BnUsbManager::checkAoaModeSupport` | BnUsbManager：检查 AoaModeSupport。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002899c） |
-| [0x2899e](0x2899e.c) | `usb::BnUsbManager::configAoaFeature` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000289ae） |
-| [0x289b0](0x289b0.c) | `usb::BnUsbManager::aoaModeSwitchFilter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000289c0） |
-| [0x289c2](0x289c2.c) | `usb::BnUsbManager::configAoaTimeoutAction` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000289d2） |
-| [0x289d4](0x289d4.c) | `usb::BnUsbManager::configAoaEnable` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000289e4） |
-| [0x289e6](0x289e6.c) | `usb::BnUsbManager::configAppleFunction` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000289f6） |
-| [0x289f8](0x289f8.c) | `usb::BnUsbManager::configUsbFunction` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028a08） |
-| [0x28a0a](0x28a0a.c) | `usb::BnUsbManager::configAppleIapNodeName` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028a1a） |
-| [0x28a1c](0x28a1c.c) | `usb::BnUsbManager::configAppleEanNodeName` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028a2c） |
-| [0x28a2e](0x28a2e.c) | `usb::BnUsbManager::setAutoAppleRoleSwitch` | BnUsbManager：设置 AutoAppleRoleSwitch。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028a3e） |
-| [0x28a40](0x28a40.c) | `usb::BnUsbManager::appleRoleSwitch` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028a50） |
-| [0x28a52](0x28a52.c) | `usb::BnUsbManager::isAppleCarplaySupport` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028a62） |
-| [0x28a64](0x28a64.c) | `usb::BnUsbManager::configAppleEanStringName` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028a74） |
-| [0x28a76](0x28a76.c) | `usb::BnUsbManager::requestHiCarNcmSwitch` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028a8c） |
+| [0x2893c](0x2893c.c) | `usb::BnUsbManager::startup` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002894c） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x2894e](0x2894e.c) | `usb::BnUsbManager::shutdown` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002895e） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28960](0x28960.c) | `usb::BnUsbManager::configUsbEnumerateScheme` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028970） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28972](0x28972.c) | `usb::BnUsbManager::configHostEnumFeature` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002898a） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x2898c](0x2898c.c) | `usb::BnUsbManager::checkAoaModeSupport` | BnUsbManager：检查 AoaModeSupport。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002899c） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x2899e](0x2899e.c) | `usb::BnUsbManager::configAoaFeature` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000289ae） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x289b0](0x289b0.c) | `usb::BnUsbManager::aoaModeSwitchFilter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000289c0） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x289c2](0x289c2.c) | `usb::BnUsbManager::configAoaTimeoutAction` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000289d2） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x289d4](0x289d4.c) | `usb::BnUsbManager::configAoaEnable` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000289e4） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x289e6](0x289e6.c) | `usb::BnUsbManager::configAppleFunction` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000289f6） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x289f8](0x289f8.c) | `usb::BnUsbManager::configUsbFunction` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028a08） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28a0a](0x28a0a.c) | `usb::BnUsbManager::configAppleIapNodeName` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028a1a） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28a1c](0x28a1c.c) | `usb::BnUsbManager::configAppleEanNodeName` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028a2c） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28a2e](0x28a2e.c) | `usb::BnUsbManager::setAutoAppleRoleSwitch` | BnUsbManager：设置 AutoAppleRoleSwitch。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028a3e） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28a40](0x28a40.c) | `usb::BnUsbManager::appleRoleSwitch` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028a50） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28a52](0x28a52.c) | `usb::BnUsbManager::isAppleCarplaySupport` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028a62） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28a64](0x28a64.c) | `usb::BnUsbManager::configAppleEanStringName` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028a74） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28a76](0x28a76.c) | `usb::BnUsbManager::requestHiCarNcmSwitch` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028a8c） .text Thumb，入口 ldr.w r0, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
 | [0x28a8e](0x28a8e.c) | `usb::BnUsbManager::getUsbSerialNumber[abi:cxx11]` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x28aa8](0x28aa8.c) | `usb::BnUsbManager::power` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028ac0） |
-| [0x28ac2](0x28ac2.c) | `usb::BnUsbManager::reset` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028ad2） |
-| [0x28ad4](0x28ad4.c) | `usb::BnUsbManager::getUsbDeviceCount` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028ae4） |
+| [0x28aa8](0x28aa8.c) | `usb::BnUsbManager::power` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028ac0） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28ac2](0x28ac2.c) | `usb::BnUsbManager::reset` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028ad2） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28ad4](0x28ad4.c) | `usb::BnUsbManager::getUsbDeviceCount` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028ae4） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
 | [0x28ae6](0x28ae6.c) | `usb::BnUsbManager::getUsbDevice` | BnUsbManager：读取 UsbDevice。 | 已注释 | — |
-| [0x28b00](0x28b00.c) | `usb::BnUsbManager::usbDeviceIsActived` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028b10） |
+| [0x28b00](0x28b00.c) | `usb::BnUsbManager::usbDeviceIsActived` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028b10） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
 | [0x28b12](0x28b12.c) | `usb::BnUsbManager::getServerVersion` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x28b2c](0x28b2c.c) | `usb::BnUsbManager::configMessageEvent` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028b3c） |
-| [0x28b3e](0x28b3e.c) | `usb::BnUsbManager::setUsbTestMode` | BnUsbManager：设置 UsbTestMode。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028b4e） |
-| [0x28b50](0x28b50.c) | `usb::BnUsbManager::setUsbBcMode` | BnUsbManager：设置 UsbBcMode。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028b68） |
-| [0x28b6a](0x28b6a.c) | `usb::BnUsbManager::getUsbBcMode` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028b7a） |
-| [0x28b7c](0x28b7c.c) | `usb::BnUsbManager::setMaxHubTier` | BnUsbManager：设置 MaxHubTier。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028b8c） |
-| [0x28b8e](0x28b8e.c) | `usb::BnUsbManager::addSupportClass` | BnUsbManager：添加 SupportClass。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028ba0） |
-| [0x28ba2](0x28ba2.c) | `usb::BnUsbManager::removeSupportClass` | BnUsbManager：移除 SupportClass。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028bb4） |
-| [0x28bb6](0x28bb6.c) | `usb::BnUsbManager::setUsbCertification` | BnUsbManager：设置 UsbCertification。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028bc8） |
-| [0x28bca](0x28bca.c) | `usb::BnUsbManager::getUsbCertificationSetting` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028bdc） |
+| [0x28b2c](0x28b2c.c) | `usb::BnUsbManager::configMessageEvent` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028b3c） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28b3e](0x28b3e.c) | `usb::BnUsbManager::setUsbTestMode` | BnUsbManager：设置 UsbTestMode。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028b4e） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28b50](0x28b50.c) | `usb::BnUsbManager::setUsbBcMode` | BnUsbManager：设置 UsbBcMode。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028b68） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28b6a](0x28b6a.c) | `usb::BnUsbManager::getUsbBcMode` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028b7a） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28b7c](0x28b7c.c) | `usb::BnUsbManager::setMaxHubTier` | BnUsbManager：设置 MaxHubTier。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028b8c） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28b8e](0x28b8e.c) | `usb::BnUsbManager::addSupportClass` | BnUsbManager：添加 SupportClass。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028ba0） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28ba2](0x28ba2.c) | `usb::BnUsbManager::removeSupportClass` | BnUsbManager：移除 SupportClass。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028bb4） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28bb6](0x28bb6.c) | `usb::BnUsbManager::setUsbCertification` | BnUsbManager：设置 UsbCertification。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028bc8） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28bca](0x28bca.c) | `usb::BnUsbManager::getUsbCertificationSetting` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028bdc） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
 | [0x28bde](0x28bde.c) | `android::BnInterface<usb::IUsbManager>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x28be2](0x28be2.c) | `android::BnInterface<usb::IUsbManager>::getInterfaceDescriptor` | 将调用转交给 usb::IUsbManager::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x28be6](0x28be6.c) | `android::BnInterface<usb::IUsbManager>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
@@ -500,7 +500,7 @@
 | [0x2d0c8](0x2d0c8.c) | `android::sp<usb::UsbDevice>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x2d0e4](0x2d0e4.c) | `usb::deserializeUsbDevice` | 功能未能确认；可见对 android::Parcel::readInt32、UsbConfig::UsbConfig 的调用。 | 待确认 | — |
 | [0x2d29c](0x2d29c.c) | `usb::IUsbManagerNotifier::getInterfaceDescriptor` | IUsbManagerNotifier：读取 InterfaceDescriptor。 | 已注释 | — |
-| [0x2d2b8](0x2d2b8.c) | `usb::BnUsbManagerNotifier::onEvent` | BnUsbManagerNotifier：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002d2be） |
+| [0x2d2b8](0x2d2b8.c) | `usb::BnUsbManagerNotifier::onEvent` | BnUsbManagerNotifier：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002d2be） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x2d2c0](0x2d2c0.c) | `android::BnInterface<usb::IUsbManagerNotifier>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x2d2c4](0x2d2c4.c) | `android::BnInterface<usb::IUsbManagerNotifier>::getInterfaceDescriptor` | 将调用转交给 usb::IUsbManagerNotifier::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x2d2c8](0x2d2c8.c) | `android::BnInterface<usb::IUsbManagerNotifier>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
@@ -580,7 +580,7 @@
 | [0x2df38](0x2df38.c) | `android::ReferenceMover::move_references<usb::UsbManagerNotifierItf>` | 调用 memmove 移动可重叠的内存区间。 | 已注释 | — |
 | [0x2df6c](0x2df6c.c) | `android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_move_backward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x2df76](0x2df76.c) | `android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_move_forward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x2df80](0x2df80.c) | `usb::UsbManagerNotifierWapper::onEvent` | UsbManagerNotifierWapper：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002df86） |
+| [0x2df80](0x2df80.c) | `usb::UsbManagerNotifierWapper::onEvent` | UsbManagerNotifierWapper：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002df86） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x2df88](0x2df88.c) | `usb::UsbManagerNotifierWapper::onEvent` | UsbManagerNotifierWapper：处理 Event 事件。 | 已注释 | — |
 | [0x2df9a](0x2df9a.c) | `android::sp<usb::IUsbManagerNotifier>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x2e030](0x2e030.c) | `usb::UsbManagerNotifierWapper::~UsbManagerNotifierWapper` | 析构 UsbManagerNotifierWapper 对象。 | 已注释 | — |
@@ -593,9 +593,9 @@
 | [0x2e1b8](0x2e1b8.c) | `usb::UsbManagerNotifierWapper::UsbManagerNotifierWapper` | 构造 UsbManagerNotifierWapper 对象。 | 已注释 | — |
 | [0x2e1c2](0x2e1c2.c) | `usb::UsbManagerNotifierWapper::UsbManagerNotifierWapper` | 构造 UsbManagerNotifierWapper 对象。 | 已注释 | — |
 | [0x2e1cc](0x2e1cc.c) | `usb::IUsbHostNotifier::getInterfaceDescriptor` | IUsbHostNotifier：读取 InterfaceDescriptor。 | 已注释 | — |
-| [0x2e1e8](0x2e1e8.c) | `usb::BnUsbHostNotifier::onEvent` | BnUsbHostNotifier：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002e1ee） |
-| [0x2e1f0](0x2e1f0.c) | `usb::BnUsbHostNotifier::attach` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e1f6） |
-| [0x2e1f8](0x2e1f8.c) | `usb::BnUsbHostNotifier::detach` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002e1fe） |
+| [0x2e1e8](0x2e1e8.c) | `usb::BnUsbHostNotifier::onEvent` | BnUsbHostNotifier：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002e1ee） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0x2e1f0](0x2e1f0.c) | `usb::BnUsbHostNotifier::attach` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e1f6） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0x2e1f8](0x2e1f8.c) | `usb::BnUsbHostNotifier::detach` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002e1fe） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x2e200](0x2e200.c) | `android::BnInterface<usb::IUsbHostNotifier>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x2e204](0x2e204.c) | `android::BnInterface<usb::IUsbHostNotifier>::getInterfaceDescriptor` | 将调用转交给 usb::IUsbHostNotifier::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x2e208](0x2e208.c) | `android::BnInterface<usb::IUsbHostNotifier>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
@@ -682,11 +682,11 @@
 | [0x2f0ac](0x2f0ac.c) | `android::ReferenceMover::move_references<usb::UsbHostNotifierItf>` | 调用 memmove 移动可重叠的内存区间。 | 已注释 | — |
 | [0x2f0e0](0x2f0e0.c) | `android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_move_backward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x2f0ea](0x2f0ea.c) | `android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_move_forward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x2f0f4](0x2f0f4.c) | `usb::UsbHostNotifierWapper::onEvent` | UsbHostNotifierWapper：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002f0fa） |
+| [0x2f0f4](0x2f0f4.c) | `usb::UsbHostNotifierWapper::onEvent` | UsbHostNotifierWapper：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002f0fa） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x2f0fc](0x2f0fc.c) | `usb::UsbHostNotifierWapper::onEvent` | UsbHostNotifierWapper：处理 Event 事件。 | 已注释 | — |
-| [0x2f10e](0x2f10e.c) | `usb::UsbHostNotifierWapper::attach` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002f114） |
+| [0x2f10e](0x2f10e.c) | `usb::UsbHostNotifierWapper::attach` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002f114） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x2f116](0x2f116.c) | `usb::UsbHostNotifierWapper::attach` | 将调用转交给 attach。 | 已注释 | — |
-| [0x2f128](0x2f128.c) | `usb::UsbHostNotifierWapper::detach` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002f12e） |
+| [0x2f128](0x2f128.c) | `usb::UsbHostNotifierWapper::detach` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002f12e） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x2f130](0x2f130.c) | `usb::UsbHostNotifierWapper::detach` | 将调用转交给 detach。 | 已注释 | — |
 | [0x2f142](0x2f142.c) | `android::sp<usb::IUsbHostNotifier>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x2f1d8](0x2f1d8.c) | `usb::UsbHostNotifierWapper::~UsbHostNotifierWapper` | 析构 UsbHostNotifierWapper 对象。 | 已注释 | — |
@@ -699,9 +699,9 @@
 | [0x2f360](0x2f360.c) | `usb::UsbHostNotifierWapper::UsbHostNotifierWapper` | 构造 UsbHostNotifierWapper 对象。 | 已注释 | — |
 | [0x2f36a](0x2f36a.c) | `usb::UsbHostNotifierWapper::UsbHostNotifierWapper` | 构造 UsbHostNotifierWapper 对象。 | 已注释 | — |
 | [0x2f374](0x2f374.c) | `usb::IUsbDeviceNotifier::getInterfaceDescriptor` | IUsbDeviceNotifier：读取 InterfaceDescriptor。 | 已注释 | — |
-| [0x2f390](0x2f390.c) | `usb::BnUsbDeviceNotifier::onEvent` | BnUsbDeviceNotifier：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002f396） |
-| [0x2f398](0x2f398.c) | `usb::BnUsbDeviceNotifier::attach` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002f39e） |
-| [0x2f3a0](0x2f3a0.c) | `usb::BnUsbDeviceNotifier::detach` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002f3a6） |
+| [0x2f390](0x2f390.c) | `usb::BnUsbDeviceNotifier::onEvent` | BnUsbDeviceNotifier：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002f396） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0x2f398](0x2f398.c) | `usb::BnUsbDeviceNotifier::attach` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002f39e） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0x2f3a0](0x2f3a0.c) | `usb::BnUsbDeviceNotifier::detach` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002f3a6） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x2f3a8](0x2f3a8.c) | `android::BnInterface<usb::IUsbDeviceNotifier>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x2f3ac](0x2f3ac.c) | `android::BnInterface<usb::IUsbDeviceNotifier>::getInterfaceDescriptor` | 将调用转交给 usb::IUsbDeviceNotifier::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x2f3b0](0x2f3b0.c) | `android::BnInterface<usb::IUsbDeviceNotifier>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
@@ -789,11 +789,11 @@
 | [0x302a0](0x302a0.c) | `android::ReferenceMover::move_references<usb::UsbDeviceNotifierItf>` | 调用 memmove 移动可重叠的内存区间。 | 已注释 | — |
 | [0x302d4](0x302d4.c) | `android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_move_backward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x302de](0x302de.c) | `android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_move_forward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x302e8](0x302e8.c) | `usb::UsbDeviceNotifierWapper::onEvent` | UsbDeviceNotifierWapper：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x000302ee） |
+| [0x302e8](0x302e8.c) | `usb::UsbDeviceNotifierWapper::onEvent` | UsbDeviceNotifierWapper：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x000302ee） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x302f0](0x302f0.c) | `usb::UsbDeviceNotifierWapper::onEvent` | UsbDeviceNotifierWapper：处理 Event 事件。 | 已注释 | — |
-| [0x30302](0x30302.c) | `usb::UsbDeviceNotifierWapper::attach` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00030308） |
+| [0x30302](0x30302.c) | `usb::UsbDeviceNotifierWapper::attach` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00030308） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x3030a](0x3030a.c) | `usb::UsbDeviceNotifierWapper::attach` | 将调用转交给 attach。 | 已注释 | — |
-| [0x3031c](0x3031c.c) | `usb::UsbDeviceNotifierWapper::detach` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00030322） |
+| [0x3031c](0x3031c.c) | `usb::UsbDeviceNotifierWapper::detach` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00030322） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x30324](0x30324.c) | `usb::UsbDeviceNotifierWapper::detach` | 将调用转交给 detach。 | 已注释 | — |
 | [0x30336](0x30336.c) | `android::sp<usb::IUsbDeviceNotifier>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x303cc](0x303cc.c) | `usb::UsbDeviceNotifierWapper::~UsbDeviceNotifierWapper` | 析构 UsbDeviceNotifierWapper 对象。 | 已注释 | — |

@@ -14,18 +14,20 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、getInterfaceDescriptor、getVolume。以下功能依据静态注释推断。
+共享库 · getInterfaceDescriptor、getVolume、setConfigFile。以下功能依据静态注释推断。
 
-- [0x1c5b0](functions/0x1c5b0.c) ELF 退出清理，0x342b4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1c484 调用 \_\_cxa\_finalize，再调用 0x1c550 并将该字节置 1。
 - [0x1c5f4](functions/0x1c5f4.c) IVolumeManager：读取 InterfaceDescriptor。
 - [0x1c640](functions/0x1c640.c) BnVolumeManager：读取 音量。
+- [0x1c658](functions/0x1c658.c) BnVolumeManager：设置 ConfigFile。
 
 ## 调用线索
 
-[0x1c5b0](functions/0x1c5b0.c) → [0x1c550](functions/0x1c550.c) · [0x1be48](functions/0x1be48.c) → [0x1c52c](functions/0x1c52c.c) · [0x1cbcc](functions/0x1cbcc.c) → [0x1cba0](functions/0x1cba0.c) · [0x1d2c4](functions/0x1d2c4.c) → [0x1d1e4](functions/0x1d1e4.c) · [0x1d2d8](functions/0x1d2d8.c) → [0x1d1e4](functions/0x1d1e4.c)
+[0x1be48](functions/0x1be48.c) → [0x1c52c](functions/0x1c52c.c) · [0x1c5b0](functions/0x1c5b0.c) → [0x1c550](functions/0x1c550.c) · [0x1cbcc](functions/0x1cbcc.c) → [0x1cba0](functions/0x1cba0.c) · [0x1d2c4](functions/0x1d2c4.c) → [0x1d1e4](functions/0x1d1e4.c) · [0x1d2d8](functions/0x1d2d8.c) → [0x1d1e4](functions/0x1d1e4.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `efafeff9cf118705` 和地址查找待复核项。

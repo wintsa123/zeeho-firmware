@@ -6,7 +6,7 @@
 
 正文 511 · 未确认 66 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
 
-建议从 0x20d08 → 0x20bf4 → 0x20d56 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x20d56 → 0x20d5c → 0x20d84 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -199,20 +199,20 @@
 | [0x20c84](0x20c84.c) | `FUN_00020c84` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x20ca8](0x20ca8.c) | `FUN_00020ca8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x20cd4](0x20cd4.c) | `FUN_00020cd4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x20d08](0x20d08.c) | `_FINI_0` | ELF 退出清理，0x3a3a4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x20bc4 调用 \_\_cxa\_finalize，再调用 0x20ca8 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x20d08](0x20d08.c) | `_FINI_0` | ELF 退出清理，0x3a3a4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x20bc4 调用 \_\_cxa\_finalize，再调用 0x20ca8 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x20d48](0x20d48.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x20d4c](0x20d4c.c) | `resourcemanager::Atomic::add` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x20d56](0x20d56.c) | `resourcemanager::CResourceHolder::setHolderName` | CResourceHolder：设置 HolderName。 | 已注释 | — |
 | [0x20d5c](0x20d5c.c) | `resourcemanager::CResourceHolder::setHolderName` | CResourceHolder：设置 HolderName。 | 已注释 | — |
-| [0x20d74](0x20d74.c) | `resourcemanager::CResourceHolder::taked` | 功能未能确认；可见对 RMTLogError 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020d82） |
+| [0x20d74](0x20d74.c) | `resourcemanager::CResourceHolder::taked` | 功能未能确认；可见对 RMTLogError 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020d82） .text Thumb，入口 ldrb r2, \[r0, #0xc\]。核对非连续块和共享尾段 |
 | [0x20d84](0x20d84.c) | `resourcemanager::CResourceHolder::taked` | 将调用转交给 taked。 | 已注释 | — |
-| [0x20d8c](0x20d8c.c) | `resourcemanager::CResourceHolder::untaked` | 功能未能确认；可见对 RMTLogError 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020d9a） |
+| [0x20d8c](0x20d8c.c) | `resourcemanager::CResourceHolder::untaked` | 功能未能确认；可见对 RMTLogError 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020d9a） .text Thumb，入口 ldrb r2, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x20d9c](0x20d9c.c) | `resourcemanager::CResourceHolder::untaked` | 将调用转交给 untaked。 | 已注释 | — |
-| [0x20da4](0x20da4.c) | `resourcemanager::CResourceHolder::borrowed` | 功能未能确认；可见对 RMTLogError 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020db2） |
+| [0x20da4](0x20da4.c) | `resourcemanager::CResourceHolder::borrowed` | 功能未能确认；可见对 RMTLogError 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020db2） .text Thumb，入口 ldrb r2, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x20db4](0x20db4.c) | `resourcemanager::CResourceHolder::borrowed` | 将调用转交给 borrowed。 | 已注释 | — |
-| [0x20dbc](0x20dbc.c) | `resourcemanager::CResourceHolder::unborrowed` | 功能未能确认；可见对 RMTLogError 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020dca） |
+| [0x20dbc](0x20dbc.c) | `resourcemanager::CResourceHolder::unborrowed` | 功能未能确认；可见对 RMTLogError 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020dca） .text Thumb，入口 ldrb r2, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x20dcc](0x20dcc.c) | `resourcemanager::CResourceHolder::unborrowed` | 将调用转交给 unborrowed。 | 已注释 | — |
-| [0x20dd4](0x20dd4.c) | `resourcemanager::CResourceHolder::action` | 功能未能确认；可见对 RMTLogError 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020de2） |
+| [0x20dd4](0x20dd4.c) | `resourcemanager::CResourceHolder::action` | 功能未能确认；可见对 RMTLogError 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020de2） .text Thumb，入口 ldrb r2, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x20de4](0x20de4.c) | `resourcemanager::CResourceHolder::action` | 将调用转交给 action。 | 已注释 | — |
 | [0x20dec](0x20dec.c) | `android::Mutex::Autolock::~Autolock` | 析构 Autolock 对象。 | 已注释 | — |
 | [0x20dfa](0x20dfa.c) | `android::Mutex::lock` | 调用 pthread\_mutex\_lock 获取互斥锁。 | 已注释 | — |
@@ -233,7 +233,7 @@
 | [0x213e8](0x213e8.c) | `resourcemanager::CResourceHolder::state` | 功能未能确认；可见对 AutoTrace::AutoTrace、android::Mutex::lock 的调用。 | 待确认 | — |
 | [0x215f4](0x215f4.c) | `resourcemanager::CResourceHolder::state` | 将调用转交给 state，不传入参数。 | 已注释 | — |
 | [0x215fc](0x215fc.c) | `android::sp<resourcemanager::Transmitter>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x21618](0x21618.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | \_Sp\_counted\_base：释放一次共享引用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00021674） |
+| [0x21618](0x21618.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | \_Sp\_counted\_base：释放一次共享引用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00021674） .text Thumb，入口 ldr r3, \[pc, #0x6c\]。核对间接跳转目标及返回寄存器 |
 | [0x21690](0x21690.c) | `resourcemanager::CResourceHolder::CResourceHolder` | 构造 CResourceHolder 对象。 | 已注释 | — |
 | [0x21760](0x21760.c) | `resourcemanager::CResourceHolder::~CResourceHolder` | 析构 CResourceHolder 对象。 | 已注释 | — |
 | [0x217ac](0x217ac.c) | `resourcemanager::CResourceHolder::~CResourceHolder` | 析构 CResourceHolder 对象。 | 已注释 | — |
@@ -241,16 +241,16 @@
 | [0x217b8](0x217b8.c) | `resourcemanager::CResourceHolder::~CResourceHolder` | 析构 CResourceHolder 对象。 | 已注释 | — |
 | [0x217ca](0x217ca.c) | `resourcemanager::CResourceHolder::~CResourceHolder` | 析构 CResourceHolder 对象。 | 已注释 | — |
 | [0x217d0](0x217d0.c) | `resourcemanager::CResourceHolder::~CResourceHolder` | 析构 CResourceHolder 对象。 | 已注释 | — |
-| [0x217d6](0x217d6.c) | `resourcemanager::ResourceManagerReceiver::disconnected` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000217dc） |
+| [0x217d6](0x217d6.c) | `resourcemanager::ResourceManagerReceiver::disconnected` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000217dc） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x217de](0x217de.c) | `resourcemanager::ResourceManagerReceiver::reconnect` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x217e0](0x217e0.c) | `std::_Sp_counted_ptr<resourcemanager::CResourceManager*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr` | 析构 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x217e2](0x217e2.c) | `std::_Sp_counted_ptr<resourcemanager::CResourceArbiter*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr` | 析构 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x217e4](0x217e4.c) | `std::_Sp_counted_ptr<resourcemanager::CResourceHolder*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr` | 析构 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
-| [0x217e6](0x217e6.c) | `std::_Sp_counted_ptr<resourcemanager::CResourceManager*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x000217ee） |
+| [0x217e6](0x217e6.c) | `std::_Sp_counted_ptr<resourcemanager::CResourceManager*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x000217ee） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x217f2](0x217f2.c) | `std::_Sp_counted_ptr<resourcemanager::CResourceManager*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr：查询对象的删除器。 | 已注释 | — |
-| [0x217f6](0x217f6.c) | `std::_Sp_counted_ptr<resourcemanager::CResourceArbiter*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x000217fe） |
+| [0x217f6](0x217f6.c) | `std::_Sp_counted_ptr<resourcemanager::CResourceArbiter*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x000217fe） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x21802](0x21802.c) | `std::_Sp_counted_ptr<resourcemanager::CResourceArbiter*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr：查询对象的删除器。 | 已注释 | — |
-| [0x21806](0x21806.c) | `std::_Sp_counted_ptr<resourcemanager::CResourceHolder*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002180e） |
+| [0x21806](0x21806.c) | `std::_Sp_counted_ptr<resourcemanager::CResourceHolder*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002180e） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x21812](0x21812.c) | `std::_Sp_counted_ptr<resourcemanager::CResourceHolder*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr：查询对象的删除器。 | 已注释 | — |
 | [0x21816](0x21816.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x21830](0x21830.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |

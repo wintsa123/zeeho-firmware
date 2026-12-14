@@ -6,7 +6,7 @@
 
 正文 1,064 · 未确认 175 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0x28d60 → 0x28da4 → 0x28db4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x28da4 → 0x28db4 → 0x28dd0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -402,7 +402,7 @@
 | [0x28cdc](0x28cdc.c) | `FUN_00028cdc` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x28d00](0x28d00.c) | `FUN_00028d00` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x28d2c](0x28d2c.c) | `FUN_00028d2c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x28d60](0x28d60.c) | `_FINI_0` | ELF 退出清理，0x48778 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x289dc 调用 \_\_cxa\_finalize，再调用 0x28d00 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x28d60](0x28d60.c) | `_FINI_0` | ELF 退出清理，0x48778 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x289dc 调用 \_\_cxa\_finalize，再调用 0x28d00 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x28da0](0x28da0.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x28da4](0x28da4.c) | `android::IInterface::IInterface` | 构造 IInterface 对象。 | 已注释 | — |
 | [0x28db4](0x28db4.c) | `android::IInterface::IInterface` | 构造 IInterface 对象。 | 已注释 | — |
@@ -514,7 +514,7 @@
 | [0x29f6e](0x29f6e.c) | `android::sp<android::IBinder::DeathRecipient>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x29f88](0x29f88.c) | `android::wp<android::IBinder>::wp<android::BpBinder>` | 构造 wp 对象。 | 已注释 | — |
 | [0x29faa](0x29faa.c) | `android::BpBinder::reportOneDeath` | 功能未能确认；可见对 android::RefBase::weakref\_type::attemptIncStrong、android::RefBase::weakref\_type::decWeak 的调用。 | 待确认 | — |
-| [0x2a01c](0x2a01c.c) | `android::BpBinder::sendObituary` | BpBinder：发送 Obituary。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002a084） |
+| [0x2a01c](0x2a01c.c) | `android::BpBinder::sendObituary` | BpBinder：发送 Obituary。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002a084） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2a08a](0x2a08a.c) | `android::wp<android::IBinder::DeathRecipient>::wp` | 构造 wp 对象。 | 已注释 | — |
 | [0x2a0a2](0x2a0a2.c) | `android::Vector<android::BpBinder::Obituary>::do_move_forward` | 功能未能确认；可见对 wp 的调用。 | 待确认 | — |
 | [0x2a0d0](0x2a0d0.c) | `android::Vector<android::BpBinder::Obituary>::do_splat` | 功能未能确认；可见对 wp 的调用。 | 待确认 | — |
@@ -810,7 +810,7 @@
 | [0x2e642](0x2e642.c) | `android::BpServiceManager::~BpServiceManager` | 析构 BpServiceManager 对象。 | 已注释 | — |
 | [0x2e648](0x2e648.c) | `android::BpServiceManager::~BpServiceManager` | 析构 BpServiceManager 对象。 | 已注释 | — |
 | [0x2e658](0x2e658.c) | `android::BpServiceManager::~BpServiceManager` | 析构 BpServiceManager 对象。 | 已注释 | — |
-| [0x2e660](0x2e660.c) | `FUN_0002e660` | 调用 strlen 计算字符串长度。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002e67a） |
+| [0x2e660](0x2e660.c) | `FUN_0002e660` | 调用 strlen 计算字符串长度。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002e67a） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x2e67c](0x2e67c.c) | `FUN_0002e67c` | 功能未能确认；可见对 sprintf、strchr 的调用。 | 待确认 | — |
 | [0x2e6dc](0x2e6dc.c) | `android::TextOutput::TextOutput` | 构造 TextOutput 对象。 | 已注释 | — |
 | [0x2e6f4](0x2e6f4.c) | `android::TextOutput::~TextOutput` | 析构 TextOutput 对象。 | 已注释 | — |

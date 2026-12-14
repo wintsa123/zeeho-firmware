@@ -14,7 +14,7 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · show\_sensordata\_value、show\_chipinfo\_value、show\_layout\_value。以下功能依据静态注释推断。
+内核模块 · show\_sensordata\_value、show\_chipinfo\_value、show\_layout\_value。以下功能依据静态注释推断。
 
 - [0x10228](functions/0x10228.c) 显示 sensordata\_value。
 - [0x10270](functions/0x10270.c) 显示 chipinfo\_value。
@@ -29,3 +29,5 @@
 ## 待复核
 
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
+
+在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `ffbe434de58c05ce` 和地址查找待复核项。

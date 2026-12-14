@@ -6,7 +6,7 @@
 
 正文 37 · 未确认 7 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0x10e38 → 0x10edc → 0x1091c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x10e38 → 0x10e68 → 0x10e8c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -43,12 +43,12 @@
 | [0x10e68](0x10e68.c) | `FUN_00010e68` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x10e8c](0x10e8c.c) | `FUN_00010e8c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10eb0](0x10eb0.c) | `FUN_00010eb0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x10edc](0x10edc.c) | `_FINI_0` | ELF 退出清理，0x270f0 标记非零时直接返回，否则调用 0x10e8c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
+| [0x10edc](0x10edc.c) | `_FINI_0` | ELF 退出清理，0x270f0 标记非零时直接返回，否则调用 0x10e8c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x10ef4](0x10ef4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10ef8](0x10ef8.c) | `FUN_00010ef8` | 功能未能确认；可见对 AudioCreator::createAudioSourceSetting、strcmp 的调用。 | 待确认 | — |
-| [0x115fc](0x115fc.c) | `FUN_000115fc` | 功能未能确认；可见对 AudioCreator::createAudioCodecSetting、strcmp 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00011648） |
+| [0x115fc](0x115fc.c) | `FUN_000115fc` | 功能未能确认；可见对 AudioCreator::createAudioCodecSetting、strcmp 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00011648） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1172c](0x1172c.c) | `FUN_0001172c` | 功能未能确认；可见对 AudioCreator::createAudioMixerSetting、strcmp 的调用。 | 待确认 | — |
-| [0x11a08](0x11a08.c) | `FUN_00011a08` | 功能未能确认；可见对 AudioCreator::createAudioMicSetting、strcmp 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00011a48） |
+| [0x11a08](0x11a08.c) | `FUN_00011a08` | 功能未能确认；可见对 AudioCreator::createAudioMicSetting、strcmp 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00011a48） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x11a8c](0x11a8c.c) | `FUN_00011a8c` | 功能未能确认；可见对 AudioCreator::createAudioToolSetting、strcmp 的调用。 | 待确认 | — |
 | [0x14d00](0x14d00.c) | `FUN_00014d00` | 功能未能确认；可见比较两个字符串的操作。 | 待确认 | — |
 | [0x14dc0](0x14dc0.c) | `FUN_00014dc0` | 功能未能确认；可见对 \_DT\_INIT 的调用。 | 待确认 | — |
