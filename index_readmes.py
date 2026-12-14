@@ -328,7 +328,16 @@ def generate():
                       '[蓝牙内嵌载荷](firmware-decompiled/ae5-25/SW.1.01.15/elf/embedded-review.md) · [Realtek 无线载荷](firmware-decompiled/ae5-25/SW.1.01.15/wireless/realtek/realtek-review.md)',
                       '[ELF 截断复核](firmware-decompiled/ae5-25/SW.1.01.15/elf/recovery.md) · [libnl 归档](firmware-decompiled/ae5-25/SW.1.01.15/archives/libnl-review.md) · [AIC 蓝牙与闪存驱动](firmware-decompiled/ae5-25/SW.1.01.15/wireless/aicbt/aicbt-review.md)',
                       '基线 `7e2cfc87037` 的 165 个无正文地址中，29 个恢复、136 个证实误识别。397 份截断正文中，209 份补全、188 处证实误识别。以上统计只覆盖原有索引，未验证实机行为。',
-                      '“未确认”统计已有正文但功能尚未核实的项。“已解释”和“剩余疑点”只统计控制流警告。误识别地址保留在组件页和诊断表中。',
+                      '## 未完成项',
+                      f"- **功能注释**。还有 {total['unconfirmed']:,} 份正文的职责待确认，应结合原始指令、调用方和数据结构补注。按范围统计如下。",
+                      table(['范围', '功能待确认'], [
+                          [GROUP[group.rsplit('/', 1)[-1]], f"{counts['unconfirmed']:,}"]
+                          for group, counts in sorted(groups.items(), key=lambda item: -item[1]['unconfirmed'])
+                          if counts['unconfirmed']
+                      ]),
+                      f"- **控制流**。还需复核 {flow['unresolved']:,} 条未解析、{flow['partial']:,} 条部分解析和 {flow['conditional']:,} 条依赖运行条件的警告。控制流和功能注释可能落在同一个入口，数量不相加。",
+                      f"- **代码归属与验证**。{total['candidates']:,} 处只读段候选仍需核实装载地址和调用来源。无正文和截断计数仅覆盖已索引入口。未发现的入口、间接调用的运行时目标及真机行为仍需验证。",
+                      '逐项复核可按组件 SHA-256 前缀和地址查找。误识别地址及判定依据保留在组件页和诊断表中。',
                       '[本轮复核结果](firmware-decompiled/review.md) · [电量链路](firmware-decompiled/battery-review.md) · [逐入口复查](firmware-decompiled/entry-review.tsv)',
                       '更新正文、组件索引、复查记录和总清单的摘要与计数后，在仓库根运行 `python3 index_readmes.py` 更新变化的页面，再运行 `python3 index_readmes.py --check`。']
         if folder.name == 'firmware':
