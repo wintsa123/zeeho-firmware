@@ -1,0 +1,31 @@
+<!-- index_readmes.py -->
+
+# 8821cs.ko · ARM:LE:32:v8 · ada32b7a26d1
+
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+
+正文 4,571 · 未确认 3,568 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+
+原件路径 `filesystems/spsdk/drivers/8821cs.ko`
+
+原件 SHA-256 `ada32b7a26d1b5f57c97d32a9eb18110c73e31f3a5ed7f6570764c9d01ea115b`
+
+分析输入 SHA-256 `ada32b7a26d1b5f57c97d32a9eb18110c73e31f3a5ed7f6570764c9d01ea115b`
+
+## 建议阅读顺序
+
+应用、系统库和驱动 · rtw\_mesh\_set\_plink\_state\_cmd\_hdl、rtw\_init\_cmd\_priv、rtw\_init\_evt\_priv。以下功能依据静态注释推断。
+
+- [0x10028](functions/0x10028.c) 直接返回常量 10。
+- [0x102c0](functions/0x102c0.c) 将调用转交给 \_rtw\_init\_cmd\_priv，不传入参数。
+- [0x102c8](functions/0x102c8.c) 将调用转交给 \_rtw\_init\_evt\_priv，不传入参数。
+
+## 调用线索
+
+[0x102c0](functions/0x102c0.c) → [0x1017c](functions/0x1017c.c) · [0x102c8](functions/0x102c8.c) → [0x101f8](functions/0x101f8.c) · [0x1002c](functions/0x1002c.c) → [0x1154f8](functions/0x1154f8.c) · [0x1002c](functions/0x1002c.c) → [0x6b9d6](functions/0x6b9d6.c) · [0x1002c](functions/0x1002c.c) → [0x92d66](functions/0x92d66.c)
+
+仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
+
+## 待复核
+
+在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。

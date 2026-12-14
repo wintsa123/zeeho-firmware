@@ -1,3 +1,33 @@
+# AE5i 原厂反编译索引
+
+[上级目录](../README.md)
+
+正文 358,631 · 未确认 161,523 · 截断正文 400 · 无正文 165 · 候选 3,398 · 原始警告 6,236 · 已解释 0 · 剩余疑点 6,236
+
+AE5i · SW.1.01.15 · ARM:LE:32:Cortex、ARM:LE:32:v7、ARM:LE:32:v8、MIPS:LE:32:16e、NDS32:LE:32:default
+
+原厂包 SHA-256 `a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1`
+
+| 目录 | 职责或入口线索 | 正文 | 未确认 | 截断正文 | 无正文 | 候选 | 原始警告 | 已解释 | 剩余疑点 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [ae5-25](ae5-25/README.md) | 原厂反编译 | 358631 | 161523 | 400 | 165 | 3398 | 6236 | 0 | 6236 |
+
+从目录表进入组件，先读推荐入口，再查函数表的状态和控制流。统计按组件内地址去重，注释中的推断仍需复核。
+
+用 `rg -n "待确认|截断|unresolved" -g README.md .` 找到待复核项。
+
+[组件清单](decompile-manifest.json) · [逐项诊断](function-diagnostics.tsv)
+
+`resolved` 0 · `conditional` 0 · `partial` 0 · `unresolved` 6,236 · `misidentified` 0
+
+已解释包括 resolved（目标及行为有证据）与 misidentified（证实误识别）。疑点包括 conditional（依赖运行条件）、partial（部分恢复）、unresolved（证据不足，含未标状态）。原始警告保留。
+
+## 历史分析记录
+
+下文保留基线 `04a09b08142` 的分析方法、示例及当时统计。当前数量见页首。
+
+<!-- index_readmes.py -->
+
 # AE5i 原厂 SW.1.01.15 反编译
 
 输入：`images/GEMINI_PACK..BIN`，SHA-256 `a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1`。这里只统计原厂包；不含修改版固件的分析结果。原厂包名是输入标识，不要求仓库包含该 BIN。

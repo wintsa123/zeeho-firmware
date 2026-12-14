@@ -1,0 +1,112 @@
+<!-- index_readmes.py -->
+
+# liblog.so · ARM:LE:32:v8 · 78deb020e57a 函数索引
+
+[上级组件](../README.md) · [机器索引](../decompile-index.json)
+
+正文 94 · 未确认 35 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
+
+建议从 0x421a12a8 → 0x421a1a8c → 0x421a1abc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+
+用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
+
+[0x421a1018–0x421a2fe8](#range-0)
+
+<a id="range-0"></a>
+
+| 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
+| --- | --- | --- | --- | --- |
+| [0x421a1018](0x421a1018.c) | `_DT_INIT` | 将调用转交给 entry。 | 已注释 | — |
+| [0x421a1038](0x421a1038.c) | `<EXTERNAL>::pthread_mutex_unlock` | 通过过程链接表转发对 pthread\_mutex\_unlock 的调用。 | 已注释 | — |
+| [0x421a1044](0x421a1044.c) | `android_closeEventTagMap` | 通过过程链接表转发对 android\_closeEventTagMap 的调用。 | 已注释 | — |
+| [0x421a1050](0x421a1050.c) | `<EXTERNAL>::calloc` | 通过过程链接表转发对 calloc 的调用。 | 已注释 | — |
+| [0x421a105c](0x421a105c.c) | `<EXTERNAL>::raise` | 通过过程链接表转发对 raise 的调用。 | 已注释 | — |
+| [0x421a1068](0x421a1068.c) | `<EXTERNAL>::strcmp` | 通过过程链接表转发对 strcmp 的调用。 | 已注释 | — |
+| [0x421a1074](0x421a1074.c) | `__android_log_buf_write` | 通过过程链接表转发对 \_\_android\_log\_buf\_write 的调用。 | 已注释 | — |
+| [0x421a1080](0x421a1080.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
+| [0x421a108c](0x421a108c.c) | `<EXTERNAL>::strcspn` | 通过过程链接表转发对 strcspn 的调用。 | 已注释 | — |
+| [0x421a109c](0x421a109c.c) | `<EXTERNAL>::free` | 通过过程链接表转发对 free 的调用。 | 已注释 | — |
+| [0x421a10a8](0x421a10a8.c) | `<EXTERNAL>::pthread_mutex_lock` | 通过过程链接表转发对 pthread\_mutex\_lock 的调用。 | 已注释 | — |
+| [0x421a10b4](0x421a10b4.c) | `<EXTERNAL>::memcpy` | 通过过程链接表转发对 memcpy 的调用。 | 已注释 | — |
+| [0x421a10c0](0x421a10c0.c) | `__android_log_write` | 通过过程链接表转发对 \_\_android\_log\_write 的调用。 | 已注释 | — |
+| [0x421a10cc](0x421a10cc.c) | `<EXTERNAL>::mmap64` | 通过过程链接表转发对 mmap64 的调用。 | 已注释 | — |
+| [0x421a10d8](0x421a10d8.c) | `<EXTERNAL>::time` | 通过过程链接表转发对 time 的调用。 | 已注释 | — |
+| [0x421a10e4](0x421a10e4.c) | `<EXTERNAL>::strdup` | 通过过程链接表转发对 strdup 的调用。 | 已注释 | — |
+| [0x421a10f0](0x421a10f0.c) | `<EXTERNAL>::localtime_r` | 通过过程链接表转发对 localtime\_r 的调用。 | 已注释 | — |
+| [0x421a10fc](0x421a10fc.c) | `android_log_addFilterRule` | 通过过程链接表转发对 android\_log\_addFilterRule 的调用。 | 已注释 | — |
+| [0x421a1108](0x421a1108.c) | `<EXTERNAL>::strcat` | 通过过程链接表转发对 strcat 的调用。 | 已注释 | — |
+| [0x421a1114](0x421a1114.c) | `<EXTERNAL>::lseek64` | 通过过程链接表转发对 lseek64 的调用。 | 已注释 | — |
+| [0x421a1120](0x421a1120.c) | `<EXTERNAL>::strcpy` | 通过过程链接表转发对 strcpy 的调用。 | 已注释 | — |
+| [0x421a112c](0x421a112c.c) | `<EXTERNAL>::open64` | 通过过程链接表转发对 open64 的调用。 | 已注释 | — |
+| [0x421a1138](0x421a1138.c) | `<EXTERNAL>::getenv` | 通过过程链接表转发对 getenv 的调用。 | 已注释 | — |
+| [0x421a1144](0x421a1144.c) | `<EXTERNAL>::malloc` | 通过过程链接表转发对 malloc 的调用。 | 已注释 | — |
+| [0x421a1150](0x421a1150.c) | `<EXTERNAL>::strerror` | 通过过程链接表转发对 strerror 的调用。 | 已注释 | — |
+| [0x421a115c](0x421a115c.c) | `<EXTERNAL>::strftime` | 通过过程链接表转发对 strftime 的调用。 | 已注释 | — |
+| [0x421a1168](0x421a1168.c) | `<EXTERNAL>::strsep` | 通过过程链接表转发对 strsep 的调用。 | 已注释 | — |
+| [0x421a1174](0x421a1174.c) | `<EXTERNAL>::__ctype_tolower_loc` | 通过过程链接表转发对 \_\_ctype\_tolower\_loc 的调用。 | 已注释 | — |
+| [0x421a118c](0x421a118c.c) | `<EXTERNAL>::__ctype_b_loc` | 通过过程链接表转发对 \_\_ctype\_b\_loc 的调用。 | 已注释 | — |
+| [0x421a1198](0x421a1198.c) | `<EXTERNAL>::getpid` | 通过过程链接表转发对 getpid 的调用。 | 已注释 | — |
+| [0x421a11a4](0x421a11a4.c) | `<EXTERNAL>::strtoul` | 通过过程链接表转发对 strtoul 的调用。 | 已注释 | — |
+| [0x421a11b0](0x421a11b0.c) | `<EXTERNAL>::strlen` | 通过过程链接表转发对 strlen 的调用。 | 已注释 | — |
+| [0x421a11bc](0x421a11bc.c) | `<EXTERNAL>::fprintf` | 通过过程链接表转发对 fprintf 的调用。 | 已注释 | — |
+| [0x421a11c8](0x421a11c8.c) | `<EXTERNAL>::__errno_location` | 通过过程链接表转发对 \_\_errno\_location 的调用。 | 已注释 | — |
+| [0x421a11d4](0x421a11d4.c) | `<EXTERNAL>::snprintf` | 通过过程链接表转发对 snprintf 的调用。 | 已注释 | — |
+| [0x421a11e0](0x421a11e0.c) | `android_lookupEventTag` | 通过过程链接表转发对 android\_lookupEventTag 的调用。 | 已注释 | — |
+| [0x421a11ec](0x421a11ec.c) | `<EXTERNAL>::write` | 通过过程链接表转发对 write 的调用。 | 已注释 | — |
+| [0x421a11f8](0x421a11f8.c) | `<EXTERNAL>::fileno` | 通过过程链接表转发对 fileno 的调用。 | 已注释 | — |
+| [0x421a1204](0x421a1204.c) | `<EXTERNAL>::access` | 通过过程链接表转发对 access 的调用。 | 已注释 | — |
+| [0x421a1210](0x421a1210.c) | `<EXTERNAL>::writev` | 通过过程链接表转发对 writev 的调用。 | 已注释 | — |
+| [0x421a121c](0x421a121c.c) | `android_log_format_new` | 通过过程链接表转发对 android\_log\_format\_new 的调用。 | 已注释 | — |
+| [0x421a1228](0x421a1228.c) | `android_log_addFilterString` | 通过过程链接表转发对 android\_log\_addFilterString 的调用。 | 已注释 | — |
+| [0x421a1234](0x421a1234.c) | `<EXTERNAL>::munmap` | 通过过程链接表转发对 munmap 的调用。 | 已注释 | — |
+| [0x421a1240](0x421a1240.c) | `android_log_formatLogLine` | 通过过程链接表转发对 android\_log\_formatLogLine 的调用。 | 已注释 | — |
+| [0x421a124c](0x421a124c.c) | `<EXTERNAL>::vsnprintf` | 通过过程链接表转发对 vsnprintf 的调用。 | 已注释 | — |
+| [0x421a1258](0x421a1258.c) | `<EXTERNAL>::atoi` | 通过过程链接表转发对 atoi 的调用。 | 已注释 | — |
+| [0x421a1264](0x421a1264.c) | `<EXTERNAL>::qsort` | 通过过程链接表转发对 qsort 的调用。 | 已注释 | — |
+| [0x421a1270](0x421a1270.c) | `<EXTERNAL>::strncat` | 通过过程链接表转发对 strncat 的调用。 | 已注释 | — |
+| [0x421a1280](0x421a1280.c) | `<EXTERNAL>::fputs` | 通过过程链接表转发对 fputs 的调用。 | 已注释 | — |
+| [0x421a128c](0x421a128c.c) | `<EXTERNAL>::strncmp` | 通过过程链接表转发对 strncmp 的调用。 | 已注释 | — |
+| [0x421a1298](0x421a1298.c) | `<EXTERNAL>::close` | 通过过程链接表转发对 close 的调用。 | 已注释 | — |
+| [0x421a12a8](0x421a12a8.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
+| [0x421a12cc](0x421a12cc.c) | `FUN_421a12cc` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x421a12f8](0x421a12f8.c) | `FUN_421a12f8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x421a132c](0x421a132c.c) | `_FINI_0` | 功能未能确认；函数体调用了 FUN\_421a12cc。 | 待确认 | — |
+| [0x421a136c](0x421a136c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x421a1378](0x421a1378.c) | `FUN_421a1378` | 功能未能确认；可见对 open64 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x421a1418） |
+| [0x421a14c4](0x421a14c4.c) | `__android_log_dev_available` | 功能未能确认；可见对 access 的调用。 | 待确认 | — |
+| [0x421a14fc](0x421a14fc.c) | `__android_log_write` | 功能未能确认；可见比较两个字符串、在给定长度内比较字符串的操作。 | 待确认 | — |
+| [0x421a15fc](0x421a15fc.c) | `__android_log_buf_write` | 功能未能确认；可见比较两个字符串、在给定长度内比较字符串的操作。 | 待确认 | — |
+| [0x421a170c](0x421a170c.c) | `__android_log_vprint` | 功能未能确认；可见对 vsnprintf、\_\_android\_log\_write 的调用。 | 待确认 | — |
+| [0x421a1732](0x421a1732.c) | `__android_log_print` | 功能未能确认；可见对 vsnprintf、\_\_android\_log\_write 的调用。 | 待确认 | — |
+| [0x421a176a](0x421a176a.c) | `__android_log_buf_print` | 功能未能确认；可见对 vsnprintf、\_\_android\_log\_buf\_write 的调用。 | 待确认 | — |
+| [0x421a17a8](0x421a17a8.c) | `__android_log_assert` | 功能未能确认；可见对 strcpy、snprintf 的调用。 | 待确认 | — |
+| [0x421a1800](0x421a1800.c) | `__android_log_bwrite` | 功能未能确认。 | 待确认 | — |
+| [0x421a1828](0x421a1828.c) | `__android_log_btwrite` | 功能未能确认。 | 待确认 | — |
+| [0x421a1860](0x421a1860.c) | `__android_log_bswrite` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
+| [0x421a18a8](0x421a18a8.c) | `FUN_421a18a8` | 读取并返回 param\_1 指向的值。 | 已注释 | — |
+| [0x421a18ac](0x421a18ac.c) | `FUN_421a18ac` | 功能未能确认；可见向有长度限制的缓冲区写入格式化文本、复制指定字节数的内存的操作。 | 待确认 | — |
+| [0x421a1a60](0x421a1a60.c) | `android_log_shouldPrintLine` | 功能未能确认；可见比较两个字符串的操作。 | 待确认 | — |
+| [0x421a1a8c](0x421a1a8c.c) | `android_log_format_new` | 调用 calloc 分配清零的内存。 | 已注释 | — |
+| [0x421a1aa0](0x421a1aa0.c) | `android_log_format_free` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
+| [0x421a1abc](0x421a1abc.c) | `android_log_setPrintFormat` | 将 param\_2 写入 param\_1 偏移 8 处的字段。 | 已注释 | — |
+| [0x421a1ac0](0x421a1ac0.c) | `android_log_formatFromString` | 功能未能确认；可见比较两个字符串的操作。 | 待确认 | — |
+| [0x421a1bbc](0x421a1bbc.c) | `android_log_addFilterRule` | 功能未能确认；可见对 strcspn、\_\_ctype\_tolower\_loc 的调用。 | 待确认 | — |
+| [0x421a1c94](0x421a1c94.c) | `android_log_addFilterString` | 功能未能确认；可见对 strdup、strsep 的调用。 | 待确认 | — |
+| [0x421a1ce8](0x421a1ce8.c) | `android_log_processLogBuffer` | 功能未能确认；可见对 fputs 的调用。 | 待确认 | — |
+| [0x421a1d84](0x421a1d84.c) | `android_log_processBinaryLogBuffer` | 功能未能确认；可见对 snprintf、android\_lookupEventTag 的调用。 | 待确认 | — |
+| [0x421a1e98](0x421a1e98.c) | `android_log_formatLogLine` | 功能未能确认；可见对 localtime\_r、strftime 的调用。 | 待确认 | — |
+| [0x421a21b8](0x421a21b8.c) | `android_log_printLogLine` | 功能未能确认；可见对 android\_log\_formatLogLine、write 的调用。 | 待确认 | — |
+| [0x421a2248](0x421a2248.c) | `logprint_run_tests` | 功能未能确认；可见对 android\_log\_format\_new、fputs 的调用。 | 待确认 | — |
+| [0x421a233c](0x421a233c.c) | `FUN_421a233c` | 功能未能确认；可见返回表达式 uVar1 ^ 1。 | 待确认 | — |
+| [0x421a235c](0x421a235c.c) | `android_closeEventTagMap` | 功能未能确认；可见对 munmap 的调用。 | 待确认 | — |
+| [0x421a2378](0x421a2378.c) | `android_openEventTagMap` | 功能未能确认；可见对 calloc、open64 的调用。 | 待确认 | — |
+| [0x421a26ec](0x421a26ec.c) | `android_lookupEventTag` | 功能未能确认。 | 待确认 | — |
+| [0x421a2720](0x421a2720.c) | `FUN_421a2720` | 功能未能确认；可见对 time、getpid 的调用。 | 待确认 | — |
+| [0x421a2c34](0x421a2c34.c) | `FUN_421a2c34` | 功能未能确认；可见对 pthread\_mutex\_lock、free 的调用。 | 待确认 | — |
+| [0x421a2c80](0x421a2c80.c) | `FUN_421a2c80` | 功能未能确认；可见对 strcmp、\_\_errno\_location 的调用。 | 待确认 | — |
+| [0x421a2d30](0x421a2d30.c) | `fakeLogOpen` | 功能未能确认；检查函数指针 DAT\_421b4190 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x421a2d80） |
+| [0x421a2de0](0x421a2de0.c) | `fakeLogClose` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_421b418c 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x421a2de6） |
+| [0x421a2dec](0x421a2dec.c) | `fakeLogWritev` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_421b4194 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x421a2df2） |
+| [0x421a2e98](0x421a2e98.c) | `FUN_421a2e98` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
+| [0x421a2ed4](0x421a2ed4.c) | `FUN_421a2ed4` | 功能未能确认；可见计算前导零位数、检测 32 位加法进位的操作。 | 待确认 | — |
+| [0x421a2fe8](0x421a2fe8.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

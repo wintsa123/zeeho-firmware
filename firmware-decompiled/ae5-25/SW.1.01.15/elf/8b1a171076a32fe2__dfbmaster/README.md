@@ -1,0 +1,31 @@
+<!-- index_readmes.py -->
+
+# dfbmaster · ARM:LE:32:v8 · 8b1a171076a3
+
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+
+正文 21 · 未确认 5 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+
+原件路径 `filesystems/spsdk/bin/dfbmaster`
+
+原件 SHA-256 `8b1a171076a32fe2bf4b17d70b42730215acff9c4b46634ab50679c91dbf23f2`
+
+分析输入 SHA-256 `8b1a171076a32fe2bf4b17d70b42730215acff9c4b46634ab50679c91dbf23f2`
+
+## 建议阅读顺序
+
+应用、系统库和驱动 · entry、\_DT\_INIT、\_INIT\_1。以下功能依据静态注释推断。
+
+- [0x106f0](functions/0x106f0.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x105dc](functions/0x105dc.c) 将调用转交给 FUN\_00010778，不传入参数。
+- [0x106e0](functions/0x106e0.c) 直接返回，伪代码中未见其他操作。
+
+## 调用线索
+
+[0x105dc](functions/0x105dc.c) → [0x10778](functions/0x10778.c) · [0x107ec](functions/0x107ec.c) → [0x1079c](functions/0x1079c.c) · [0x10808](functions/0x10808.c) → [0x105dc](functions/0x105dc.c)
+
+仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
+
+## 待复核
+
+在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。

@@ -1,0 +1,31 @@
+<!-- index_readmes.py -->
+
+# gst-discoverer-1.0 · ARM:LE:32:v8 · d0974f5acc88
+
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+
+正文 139 · 未确认 24 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+
+原件路径 `filesystems/spsdk/bin/gst-discoverer-1.0`
+
+原件 SHA-256 `d0974f5acc886410214eeee400d12685eaf8de2f5bc9f25461d1ad29031d3e2f`
+
+分析输入 SHA-256 `d0974f5acc886410214eeee400d12685eaf8de2f5bc9f25461d1ad29031d3e2f`
+
+## 建议阅读顺序
+
+应用、系统库和驱动 · entry、\_init。以下功能依据静态注释推断。
+
+- [0xa41c](functions/0xa41c.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x9ef8](functions/0x9ef8.c) 调用 FUN\_0000a458 并返回其结果。
+- [0xa458](functions/0xa458.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+
+## 调用线索
+
+[0x9ef8](functions/0x9ef8.c) → [0xa458](functions/0xa458.c) · [0xa4f4](functions/0xa4f4.c) → [0xa47c](functions/0xa47c.c) · [0xa5d8](functions/0xa5d8.c) → [0xa570](functions/0xa570.c) · [0xa5d8](functions/0xa5d8.c) → [0xa550](functions/0xa550.c) · [0xa9f4](functions/0xa9f4.c) → [0xa5d8](functions/0xa5d8.c)
+
+仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
+
+## 待复核
+
+在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。

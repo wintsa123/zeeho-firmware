@@ -1,0 +1,31 @@
+<!-- index_readmes.py -->
+
+# glib-genmarshal · ARM:LE:32:v8 · a9f396b59cfb
+
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+
+正文 65 · 未确认 16 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+
+原件路径 `filesystems/spsdk/bin/glib-genmarshal`
+
+原件 SHA-256 `a9f396b59cfbb8976102abe52acae42a47789eaa266cd51514789c3fc64ef1e1`
+
+分析输入 SHA-256 `a9f396b59cfbb8976102abe52acae42a47789eaa266cd51514789c3fc64ef1e1`
+
+## 建议阅读顺序
+
+应用、系统库和驱动 · entry、\_init。以下功能依据静态注释推断。
+
+- [0x8f54](functions/0x8f54.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x8d24](functions/0x8d24.c) 调用 FUN\_00008f90 并返回其结果。
+- [0x8f90](functions/0x8f90.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+
+## 调用线索
+
+[0x8d24](functions/0x8d24.c) → [0x8f90](functions/0x8f90.c) · [0x902c](functions/0x902c.c) → [0x8fb4](functions/0x8fb4.c) · [0x9b54](functions/0x9b54.c) → [0x9aa0](functions/0x9aa0.c) · [0x9b54](functions/0x9b54.c) → [0x9904](functions/0x9904.c) · [0xaff4](functions/0xaff4.c) → [0x97ec](functions/0x97ec.c)
+
+仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
+
+## 待复核
+
+在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。

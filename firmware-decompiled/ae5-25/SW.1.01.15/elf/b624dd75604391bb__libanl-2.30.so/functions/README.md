@@ -1,0 +1,96 @@
+<!-- index_readmes.py -->
+
+# libanl-2.30.so · ARM:LE:32:v8 · b624dd756043 函数索引
+
+[上级组件](../README.md) · [机器索引](../decompile-index.json)
+
+正文 78 · 未确认 32 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+
+建议从 0x11210 → 0x10b40 → 0x10988 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+
+用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
+
+[0x10988–0x125b8](#range-0)
+
+<a id="range-0"></a>
+
+| 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
+| --- | --- | --- | --- | --- |
+| [0x10988](0x10988.c) | `_DT_INIT` | 将调用转交给 FUN\_00010b4c，不传入参数。 | 已注释 | — |
+| [0x109a8](0x109a8.c) | `<EXTERNAL>::pthread_mutex_unlock` | 通过过程链接表转发对 pthread\_mutex\_unlock 的调用。 | 已注释 | — |
+| [0x109b4](0x109b4.c) | `<EXTERNAL>::calloc` | 通过过程链接表转发对 calloc 的调用。 | 已注释 | — |
+| [0x109c0](0x109c0.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
+| [0x109cc](0x109cc.c) | `<EXTERNAL>::pthread_attr_destroy` | 通过过程链接表转发对 pthread\_attr\_destroy 的调用。 | 已注释 | — |
+| [0x109d8](0x109d8.c) | `<EXTERNAL>::__libc_fatal` | 通过过程链接表转发对 \_\_libc\_fatal 的调用。 | 已注释 | — |
+| [0x109e8](0x109e8.c) | `<EXTERNAL>::free` | 通过过程链接表转发对 free 的调用。 | 已注释 | — |
+| [0x109f4](0x109f4.c) | `<EXTERNAL>::pthread_mutex_lock` | 通过过程链接表转发对 pthread\_mutex\_lock 的调用。 | 已注释 | — |
+| [0x10a00](0x10a00.c) | `<EXTERNAL>::memcpy` | 通过过程链接表转发对 memcpy 的调用。 | 已注释 | — |
+| [0x10a0c](0x10a0c.c) | `<EXTERNAL>::__assert_perror_fail` | 通过过程链接表转发对 \_\_assert\_perror\_fail 的调用。 | 已注释 | — |
+| [0x10a18](0x10a18.c) | `<EXTERNAL>::pthread_attr_setstacksize` | 通过过程链接表转发对 pthread\_attr\_setstacksize 的调用。 | 已注释 | — |
+| [0x10a24](0x10a24.c) | `<EXTERNAL>::pthread_setcancelstate` | 通过过程链接表转发对 pthread\_setcancelstate 的调用。 | 已注释 | — |
+| [0x10a30](0x10a30.c) | `<EXTERNAL>::realloc` | 通过过程链接表转发对 realloc 的调用。 | 已注释 | — |
+| [0x10a3c](0x10a3c.c) | `<EXTERNAL>::gettimeofday` | 通过过程链接表转发对 gettimeofday 的调用。 | 已注释 | — |
+| [0x10a48](0x10a48.c) | `<EXTERNAL>::pthread_sigmask` | 通过过程链接表转发对 pthread\_sigmask 的调用。 | 已注释 | — |
+| [0x10a54](0x10a54.c) | `<EXTERNAL>::pthread_create` | 通过过程链接表转发对 pthread\_create 的调用。 | 已注释 | — |
+| [0x10a60](0x10a60.c) | `<EXTERNAL>::__pthread_get_minstack` | 通过过程链接表转发对 \_\_pthread\_get\_minstack 的调用。 | 已注释 | — |
+| [0x10a6c](0x10a6c.c) | `<EXTERNAL>::__gnu_Unwind_Find_exidx` | 通过过程链接表转发对 \_\_gnu\_Unwind\_Find\_exidx 的调用。 | 已注释 | — |
+| [0x10a78](0x10a78.c) | `<EXTERNAL>::malloc` | 通过过程链接表转发对 malloc 的调用。 | 已注释 | — |
+| [0x10a84](0x10a84.c) | `<EXTERNAL>::__cxa_begin_cleanup` | 通过过程链接表转发对 \_\_cxa\_begin\_cleanup 的调用。 | 已注释 | — |
+| [0x10a9c](0x10a9c.c) | `<EXTERNAL>::getpid` | 通过过程链接表转发对 getpid 的调用。 | 已注释 | — |
+| [0x10aa8](0x10aa8.c) | `<EXTERNAL>::__cxa_type_match` | 通过过程链接表转发对 \_\_cxa\_type\_match 的调用。 | 已注释 | — |
+| [0x10ab4](0x10ab4.c) | `<EXTERNAL>::pthread_attr_init` | 通过过程链接表转发对 pthread\_attr\_init 的调用。 | 已注释 | — |
+| [0x10ac0](0x10ac0.c) | `<EXTERNAL>::sigfillset` | 通过过程链接表转发对 sigfillset 的调用。 | 已注释 | — |
+| [0x10acc](0x10acc.c) | `<EXTERNAL>::pthread_exit` | 通过过程链接表转发对 pthread\_exit 的调用。 | 已注释 | — |
+| [0x10ad8](0x10ad8.c) | `<EXTERNAL>::pthread_cond_timedwait` | 通过过程链接表转发对 pthread\_cond\_timedwait 的调用。 | 已注释 | — |
+| [0x10ae4](0x10ae4.c) | `<EXTERNAL>::sigemptyset` | 通过过程链接表转发对 sigemptyset 的调用。 | 已注释 | — |
+| [0x10af0](0x10af0.c) | `<EXTERNAL>::__gai_sigqueue` | 通过过程链接表转发对 \_\_gai\_sigqueue 的调用。 | 已注释 | — |
+| [0x10afc](0x10afc.c) | `<EXTERNAL>::getaddrinfo` | 通过过程链接表转发对 getaddrinfo 的调用。 | 已注释 | — |
+| [0x10b08](0x10b08.c) | `<EXTERNAL>::pthread_attr_setdetachstate` | 通过过程链接表转发对 pthread\_attr\_setdetachstate 的调用。 | 已注释 | — |
+| [0x10b14](0x10b14.c) | `<EXTERNAL>::pthread_cond_signal` | 通过过程链接表转发对 pthread\_cond\_signal 的调用。 | 已注释 | — |
+| [0x10b20](0x10b20.c) | `<EXTERNAL>::abort` | 通过过程链接表转发对 abort 的调用。 | 已注释 | — |
+| [0x10b2c](0x10b2c.c) | `<EXTERNAL>::__assert_fail` | 通过过程链接表转发对 \_\_assert\_fail 的调用。 | 已注释 | — |
+| [0x10b40](0x10b40.c) | `entry` | 按 Thumb 解码后可见直接调用 abort 终止进程。 | 已注释 | — |
+| [0x10b4c](0x10b4c.c) | `FUN_00010b4c` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
+| [0x10b70](0x10b70.c) | `FUN_00010b70` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x10b9c](0x10b9c.c) | `FUN_00010b9c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x10bd0](0x10bd0.c) | `_FINI_0` | 功能未能确认；函数体调用了 FUN\_00010b70。 | 待确认 | — |
+| [0x10c10](0x10c10.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x10c14](0x10c14.c) | `gai_cancel` | 功能未能确认；可见对 pthread\_mutex\_lock、pthread\_mutex\_unlock 的调用。 | 待确认 | — |
+| [0x10c54](0x10c54.c) | `gai_error` | 功能未能确认。 | 待确认 | — |
+| [0x10e30](0x10e30.c) | `FUN_00010e30` | 功能未能确认。 | 待确认 | — |
+| [0x10e4c](0x10e4c.c) | `FUN_00010e4c` | 功能未能确认；可见调用方 gai\_cancel。 | 待确认 | — |
+| [0x10ea4](0x10ea4.c) | `FUN_00010ea4` | 使用互斥锁并通过条件变量通知等待者。 | 已注释 | — |
+| [0x110ec](0x110ec.c) | `FUN_000110ec` | 功能未能确认；可见对 sigemptyset、pthread\_sigmask 的调用。 | 待确认 | — |
+| [0x11134](0x11134.c) | `FUN_00011134` | 功能未能确认；可见对 pthread\_attr\_init、pthread\_attr\_setdetachstate 的调用。 | 待确认 | — |
+| [0x111ac](0x111ac.c) | `FUN_000111ac` | 功能未能确认；可见对 \_\_libc\_fatal、pthread\_setcancelstate 的调用。 | 待确认 | — |
+| [0x11210](0x11210.c) | `gai_suspend` | 等待异步地址解析请求，使用互斥锁和 futex 协调等待与清理；重试后参数类型仍有不确定性。 | 已注释、重点复核 | — |
+| [0x113bc](0x113bc.c) | `getaddrinfo_a` | 功能未能确认；可见对 getpid、pthread\_setcancelstate 的调用。 | 待确认 | — |
+| [0x115e0](0x115e0.c) | `FUN_000115e0` | 将调用转交给 software\_interrupt。 | 已注释 | — |
+| [0x115e8](0x115e8.c) | `FUN_000115e8` | 功能未能确认。 | 待确认 | — |
+| [0x115fc](0x115fc.c) | `FUN_000115fc` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | — |
+| [0x1165c](0x1165c.c) | `FUN_0001165c` | 功能未能确认；检查条件 param\_1 == 1。 | 待确认 | — |
+| [0x11690](0x11690.c) | `FUN_00011690` | 功能未能确认；可见对 \_\_gnu\_Unwind\_Find\_exidx 的调用。 | 待确认 | — |
+| [0x11794](0x11794.c) | `FUN_00011794` | 功能未能确认；检查条件 \*param\_1 != 0。 | 待确认 | — |
+| [0x117a4](0x117a4.c) | `FUN_000117a4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x117a8](0x117a8.c) | `FUN_000117a8` | 功能未能确认；可见对 abort 的调用。 | 待确认 | — |
+| [0x119a8](0x119a8.c) | `FUN_000119a8` | 功能未能确认；检查条件 param\_2 == 1。 | 待确认 | — |
+| [0x119e0](0x119e0.c) | `FUN_000119e0` | 功能未能确认；函数体调用了 FUN\_000119a8。 | 待确认 | — |
+| [0x119f8](0x119f8.c) | `FUN_000119f8` | 功能未能确认；检查条件 param\_2 == 1。 | 待确认 | — |
+| [0x11a30](0x11a30.c) | `FUN_00011a30` | 功能未能确认；函数体调用了 FUN\_000119f8。 | 待确认 | — |
+| [0x11acc](0x11acc.c) | `FUN_00011acc` | 功能未能确认；可见将 0 写入 param\_2 偏移 0x2c 处的操作。 | 待确认 | — |
+| [0x11db8](0x11db8.c) | `FUN_00011db8` | 功能未能确认；根据 param\_2 分派处理分支。 | 待确认 | — |
+| [0x12078](0x12078.c) | `FUN_00012078` | 功能未能确认。 | 待确认 | — |
+| [0x12090](0x12090.c) | `FUN_00012090` | 返回表达式 (int)\*param\_1 的值。 | 已注释 | — |
+| [0x12098](0x12098.c) | `FUN_00012098` | 功能未能确认。 | 待确认 | — |
+| [0x120a0](0x120a0.c) | `FUN_000120a0` | 返回表达式 (int)\*param\_1 的值。 | 已注释 | — |
+| [0x120a8](0x120a8.c) | `FUN_000120a8` | 功能未能确认。 | 待确认 | — |
+| [0x120b0](0x120b0.c) | `FUN_000120b0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x120b8](0x120b8.c) | `FUN_000120b8` | 功能未能确认。 | 待确认 | — |
+| [0x120c0](0x120c0.c) | `FUN_000120c0` | 功能未能确认；可见对 coprocessor\_loadlong 的调用。 | 待确认 | — |
+| [0x12104](0x12104.c) | `FUN_00012104` | 功能未能确认；可见对 coprocessor\_storelong 的调用。 | 待确认 | — |
+| [0x12148](0x12148.c) | `FUN_00012148` | 功能未能确认；可见对 coprocessor\_load 的调用。 | 待确认 | — |
+| [0x1215c](0x1215c.c) | `FUN_0001215c` | 功能未能确认；可见对 coprocessor\_store 的调用。 | 待确认 | — |
+| [0x12224](0x12224.c) | `FUN_00012224` | 功能未能确认；可见将 3 写入 param\_1 偏移 2 处的操作。 | 待确认 | — |
+| [0x1225c](0x1225c.c) | `FUN_0001225c` | 功能未能确认；函数体调用了 FUN\_000119a8。 | 待确认 | — |
+| [0x1227c](0x1227c.c) | `FUN_0001227c` | 功能未能确认；检查 uVar4 与掩码 0x8000 按位与的结果是否为零。 | 待确认 | — |
+| [0x125b8](0x125b8.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

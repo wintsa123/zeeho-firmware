@@ -1,0 +1,119 @@
+<!-- index_readmes.py -->
+
+# libvideo.so · ARM:LE:32:v8 · bf16e3500ba5 函数索引
+
+[上级组件](../README.md) · [机器索引](../decompile-index.json)
+
+正文 101 · 未确认 12 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+
+建议从 0x123d0 → 0x12498 → 0x125b0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+
+用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
+
+[0x12158–0x14994](#range-0)
+
+<a id="range-0"></a>
+
+| 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
+| --- | --- | --- | --- | --- |
+| [0x12158](0x12158.c) | `_DT_INIT` | 将调用转交给 entry。 | 已注释 | — |
+| [0x12178](0x12178.c) | `<EXTERNAL>::Parameter::read` | 通过过程链接表转发对 Parameter::read 的调用。 | 已注释 | — |
+| [0x12184](0x12184.c) | `<EXTERNAL>::XOSAL::RemoteCall::RemoteCall` | 通过过程链接表转发对 XOSAL::RemoteCall::RemoteCall 的调用。 | 已注释 | — |
+| [0x12190](0x12190.c) | `video::ClientDecoder::ClientDecoder` | 通过过程链接表转发对 video::ClientDecoder::ClientDecoder 的调用。 | 已注释 | — |
+| [0x1219c](0x1219c.c) | `video::ClientRender::ClientRender` | 通过过程链接表转发对 video::ClientRender::ClientRender 的调用。 | 已注释 | — |
+| [0x121a8](0x121a8.c) | `video::ClientUiRender::~ClientUiRender` | 通过过程链接表转发对 video::ClientUiRender::\~ClientUiRender 的调用。 | 已注释 | — |
+| [0x121c0](0x121c0.c) | `<EXTERNAL>::XOSAL::RemoteCall::allocParameter` | 通过过程链接表转发对 XOSAL::RemoteCall::allocParameter 的调用。 | 已注释 | — |
+| [0x121cc](0x121cc.c) | `<EXTERNAL>::Parameter::Parameter` | 通过过程链接表转发对 Parameter::Parameter 的调用。 | 已注释 | — |
+| [0x121d8](0x121d8.c) | `libxosal.so::XOSAL::Mutex::~Mutex` | 通过过程链接表转发对 libxosal.so::XOSAL::Mutex::\~Mutex 的调用。 | 已注释 | — |
+| [0x121e4](0x121e4.c) | `<EXTERNAL>::Parameter::writeByte` | 通过过程链接表转发对 Parameter::writeByte 的调用。 | 已注释 | — |
+| [0x121f0](0x121f0.c) | `<EXTERNAL>::operator.delete` | 通过过程链接表转发对 operator.delete 的调用。 | 已注释 | — |
+| [0x121fc](0x121fc.c) | `video::ClientRender::~ClientRender` | 通过过程链接表转发对 video::ClientRender::\~ClientRender 的调用。 | 已注释 | — |
+| [0x12208](0x12208.c) | `<EXTERNAL>::XOSAL::RemoteCall::initCheck` | 通过过程链接表转发对 XOSAL::RemoteCall::initCheck 的调用。 | 已注释 | — |
+| [0x12214](0x12214.c) | `video::ClientUiRender::ClientUiRender` | 通过过程链接表转发对 video::ClientUiRender::ClientUiRender 的调用。 | 已注释 | — |
+| [0x12220](0x12220.c) | `libxosal.so::XOSAL::Mutex::lock` | 通过过程链接表转发对 libxosal.so::XOSAL::Mutex::lock 的调用。 | 已注释 | — |
+| [0x1222c](0x1222c.c) | `<EXTERNAL>::Parameter::write` | 通过过程链接表转发对 Parameter::write 的调用。 | 已注释 | — |
+| [0x12238](0x12238.c) | `<EXTERNAL>::__gxx_personality_v0` | 通过过程链接表转发对 \_\_gxx\_personality\_v0 的调用。 | 已注释 | — |
+| [0x12244](0x12244.c) | `<EXTERNAL>::Parameter::readInt` | 通过过程链接表转发对 Parameter::readInt 的调用。 | 已注释 | — |
+| [0x12250](0x12250.c) | `<EXTERNAL>::Parameter::writeLongLong` | 通过过程链接表转发对 Parameter::writeLongLong 的调用。 | 已注释 | — |
+| [0x1225c](0x1225c.c) | `<EXTERNAL>::Parameter::readUint` | 通过过程链接表转发对 Parameter::readUint 的调用。 | 已注释 | — |
+| [0x12268](0x12268.c) | `libxosal.so::chunkmem_mmap` | 通过过程链接表转发对 libxosal.so::chunkmem\_mmap 的调用。 | 已注释 | — |
+| [0x12274](0x12274.c) | `<EXTERNAL>::memcpy` | 通过过程链接表转发对 memcpy 的调用。 | 已注释 | — |
+| [0x12280](0x12280.c) | `<EXTERNAL>::XOSAL::RemoteCall::freeParameter` | 通过过程链接表转发对 XOSAL::RemoteCall::freeParameter 的调用。 | 已注释 | — |
+| [0x1228c](0x1228c.c) | `libxosal.so::chunkmem_close` | 通过过程链接表转发对 libxosal.so::chunkmem\_close 的调用。 | 已注释 | — |
+| [0x12298](0x12298.c) | `<EXTERNAL>::__cxa_end_cleanup` | 通过过程链接表转发对 \_\_cxa\_end\_cleanup 的调用。 | 已注释 | — |
+| [0x122a4](0x122a4.c) | `<EXTERNAL>::Parameter::writeInt` | 通过过程链接表转发对 Parameter::writeInt 的调用。 | 已注释 | — |
+| [0x122b0](0x122b0.c) | `<EXTERNAL>::printf` | 通过过程链接表转发对 printf 的调用。 | 已注释 | — |
+| [0x122bc](0x122bc.c) | `<EXTERNAL>::open64` | 通过过程链接表转发对 open64 的调用。 | 已注释 | — |
+| [0x122c8](0x122c8.c) | `<EXTERNAL>::Parameter::readString` | 通过过程链接表转发对 Parameter::readString 的调用。 | 已注释 | — |
+| [0x122d4](0x122d4.c) | `video::ClientDecoder::initCheck` | 通过过程链接表转发对 video::ClientDecoder::initCheck 的调用。 | 已注释 | — |
+| [0x122e0](0x122e0.c) | `libxosal.so::XOSAL::Mutex::Mutex` | 通过过程链接表转发对 libxosal.so::XOSAL::Mutex::Mutex 的调用。 | 已注释 | — |
+| [0x122ec](0x122ec.c) | `<EXTERNAL>::close` | 通过过程链接表转发对 close 的调用。 | 已注释 | — |
+| [0x122f8](0x122f8.c) | `libxosal.so::chunkmem_open` | 通过过程链接表转发对 libxosal.so::chunkmem\_open 的调用。 | 已注释 | — |
+| [0x12304](0x12304.c) | `<EXTERNAL>::strdup` | 通过过程链接表转发对 strdup 的调用。 | 已注释 | — |
+| [0x12310](0x12310.c) | `<EXTERNAL>::mmap64` | 通过过程链接表转发对 mmap64 的调用。 | 已注释 | — |
+| [0x1231c](0x1231c.c) | `<EXTERNAL>::XOSAL::RemoteCall::trigger` | 通过过程链接表转发对 XOSAL::RemoteCall::trigger 的调用。 | 已注释 | — |
+| [0x12328](0x12328.c) | `libxosal.so::XOSAL::Mutex::unlock` | 通过过程链接表转发对 libxosal.so::XOSAL::Mutex::unlock 的调用。 | 已注释 | — |
+| [0x12334](0x12334.c) | `<EXTERNAL>::std::__detail::_List_node_base::_M_hook` | 通过过程链接表转发对 std::\_\_detail::\_List\_node\_base::\_M\_hook 的调用。 | 已注释 | — |
+| [0x12340](0x12340.c) | `<EXTERNAL>::Parameter::readByte` | 通过过程链接表转发对 Parameter::readByte 的调用。 | 已注释 | — |
+| [0x1234c](0x1234c.c) | `<EXTERNAL>::puts` | 通过过程链接表转发对 puts 的调用。 | 已注释 | — |
+| [0x12358](0x12358.c) | `<EXTERNAL>::munmap` | 通过过程链接表转发对 munmap 的调用。 | 已注释 | — |
+| [0x12364](0x12364.c) | `video::ClientRender::initCheck` | 通过过程链接表转发对 video::ClientRender::initCheck 的调用。 | 已注释 | — |
+| [0x12370](0x12370.c) | `libxosal.so::LogPrint` | 通过过程链接表转发对 libxosal.so::LogPrint 的调用。 | 已注释 | — |
+| [0x1237c](0x1237c.c) | `video::ClientDecoder::~ClientDecoder` | 通过过程链接表转发对 video::ClientDecoder::\~ClientDecoder 的调用。 | 已注释 | — |
+| [0x12388](0x12388.c) | `<EXTERNAL>::operator.delete` | 通过过程链接表转发对 operator.delete 的调用。 | 已注释 | — |
+| [0x12394](0x12394.c) | `<EXTERNAL>::operator.new` | 通过过程链接表转发对 operator.new 的调用。 | 已注释 | — |
+| [0x123a0](0x123a0.c) | `<EXTERNAL>::exit` | 通过过程链接表转发对 exit 的调用。 | 已注释 | — |
+| [0x123ac](0x123ac.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
+| [0x123b8](0x123b8.c) | `video::ClientUiRender::initCheck` | 通过过程链接表转发对 video::ClientUiRender::initCheck 的调用。 | 已注释 | — |
+| [0x123c4](0x123c4.c) | `<EXTERNAL>::getpagesize` | 通过过程链接表转发对 getpagesize 的调用。 | 已注释 | — |
+| [0x123d0](0x123d0.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
+| [0x123f4](0x123f4.c) | `FUN_000123f4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x12420](0x12420.c) | `FUN_00012420` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x12454](0x12454.c) | `_FINI_0` | 功能未能确认；函数体调用了 FUN\_000123f4。 | 待确认 | — |
+| [0x12494](0x12494.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x12498](0x12498.c) | `video::ClientDecoder::~ClientDecoder` | 析构 ClientDecoder 对象。 | 已注释 | — |
+| [0x125b0](0x125b0.c) | `video::ClientDecoder::~ClientDecoder` | 析构 ClientDecoder 对象。 | 已注释 | — |
+| [0x125c4](0x125c4.c) | `video::ClientDecoder::getVersion` | ClientDecoder：读取 Version。 | 已注释 | — |
+| [0x12658](0x12658.c) | `video::ClientDecoder::configFrameBuffer` | 功能未能确认；可见对 XOSAL::RemoteCall::allocParameter、LogPrint 的调用。 | 待确认 | — |
+| [0x126f4](0x126f4.c) | `video::ClientDecoder::clearOutFrame` | ClientDecoder：清除 OutFrame。 | 已注释 | — |
+| [0x12790](0x12790.c) | `video::ClientDecoder::clearDecFrame` | ClientDecoder：清除 DecFrame。 | 已注释 | — |
+| [0x12824](0x12824.c) | `video::ClientDecoder::setEndOfStream` | ClientDecoder：设置 EndOfStream。 | 已注释 | — |
+| [0x128c4](0x128c4.c) | `video::ClientDecoder::getInputBuffer` | ClientDecoder：读取 InputBuffer。 | 已注释 | — |
+| [0x12a60](0x12a60.c) | `video::ClientDecoder::getInitialInfo` | ClientDecoder：读取 InitialInfo。 | 已注释 | — |
+| [0x12b1c](0x12b1c.c) | `video::ClientDecoder::decodeFrame` | 功能未能确认；可见对 XOSAL::RemoteCall::allocParameter、LogPrint 的调用。 | 待确认 | — |
+| [0x12bd8](0x12bd8.c) | `video::ClientDecoder::ClientDecoder` | 构造 ClientDecoder 对象。 | 已注释 | — |
+| [0x12c6c](0x12c6c.c) | `video::ClientDecoder::initCheck` | ClientDecoder：初始化 Check。 | 已注释 | — |
+| [0x12cbc](0x12cbc.c) | `video::ClientRender::~ClientRender` | 析构 ClientRender 对象。 | 已注释 | — |
+| [0x12dc0](0x12dc0.c) | `video::ClientRender::~ClientRender` | 析构 ClientRender 对象。 | 已注释 | — |
+| [0x12dd4](0x12dd4.c) | `video::ClientRender::getVersion` | ClientRender：读取 Version。 | 已注释 | — |
+| [0x12ea4](0x12ea4.c) | `video::ClientRender::setDispWin` | ClientRender：设置 DispWin。 | 已注释 | — |
+| [0x12fa4](0x12fa4.c) | `video::ClientRender::setSrcWin` | ClientRender：设置 SrcWin。 | 已注释 | — |
+| [0x130a4](0x130a4.c) | `video::ClientRender::getDispFbNum` | ClientRender：读取 DispFbNum。 | 已注释 | — |
+| [0x13224](0x13224.c) | `video::ClientRender::setHue` | ClientRender：设置 Hue。 | 已注释 | — |
+| [0x13308](0x13308.c) | `video::ClientRender::getHue` | ClientRender：读取 Hue。 | 已注释 | — |
+| [0x133ec](0x133ec.c) | `video::ClientRender::putFrame` | 功能未能确认；可见对 LogPrint、exit 的调用。 | 待确认 | — |
+| [0x1350c](0x1350c.c) | `video::ClientRender::getFrame` | ClientRender：读取 Frame。 | 已注释 | — |
+| [0x1362c](0x1362c.c) | `video::ClientRender::getDispFbAnchor` | ClientRender：读取 DispFbAnchor。 | 已注释 | — |
+| [0x13778](0x13778.c) | `video::ClientRender::anchor2VirtAddr` | 功能未能确认；可见对 open64、LogPrint 的调用。 | 待确认 | — |
+| [0x138dc](0x138dc.c) | `video::ClientRender::setBrightness` | ClientRender：设置 亮度。 | 已注释 | — |
+| [0x139c0](0x139c0.c) | `video::ClientRender::setContrast` | ClientRender：设置 Contrast。 | 已注释 | — |
+| [0x13aa4](0x13aa4.c) | `video::ClientRender::setSaturation` | ClientRender：设置 Saturation。 | 已注释 | — |
+| [0x13b88](0x13b88.c) | `video::ClientRender::getBrightness` | ClientRender：读取 亮度。 | 已注释 | — |
+| [0x13c6c](0x13c6c.c) | `video::ClientRender::getContrast` | ClientRender：读取 Contrast。 | 已注释 | — |
+| [0x13d50](0x13d50.c) | `video::ClientRender::getSaturation` | ClientRender：读取 Saturation。 | 已注释 | — |
+| [0x13e34](0x13e34.c) | `video::ClientRender::ClientRender` | 构造 ClientRender 对象。 | 已注释 | — |
+| [0x13f1c](0x13f1c.c) | `video::ClientRender::initCheck` | ClientRender：初始化 Check。 | 已注释 | — |
+| [0x13f20](0x13f20.c) | `video::ClientUiRender::~ClientUiRender` | 析构 ClientUiRender 对象。 | 已注释 | — |
+| [0x13f64](0x13f64.c) | `video::ClientUiRender::~ClientUiRender` | 析构 ClientUiRender 对象。 | 已注释 | — |
+| [0x13f78](0x13f78.c) | `video::ClientUiRender::getFrameShareBuffer` | ClientUiRender：读取 FrameShareBuffer。 | 已注释 | — |
+| [0x14160](0x14160.c) | `video::ClientUiRender::control` | 功能未能确认；可见对 XOSAL::Mutex::lock、XOSAL::RemoteCall::allocParameter 的调用。 | 待确认 | — |
+| [0x1427c](0x1427c.c) | `video::ClientUiRender::writeFrame` | ClientUiRender：写入 Frame。 | 已注释 | — |
+| [0x1440c](0x1440c.c) | `video::ClientUiRender::ClientUiRender` | 构造 ClientUiRender 对象。 | 已注释 | — |
+| [0x14510](0x14510.c) | `video::ClientUiRender::initCheck` | ClientUiRender：初始化 Check。 | 已注释 | — |
+| [0x14514](0x14514.c) | `video::SPVideoDecoder::create` | 功能未能确认；可见对 LogPrint、ClientDecoder::ClientDecoder 的调用。 | 待确认 | — |
+| [0x14610](0x14610.c) | `video::SPVideoDecoder::destroy` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001464c） |
+| [0x14688](0x14688.c) | `video::SPVideoRender::create` | 功能未能确认；可见对 LogPrint、ClientRender::ClientRender 的调用。 | 待确认 | — |
+| [0x1478c](0x1478c.c) | `video::SPVideoRender::destroy` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000147c8） |
+| [0x14804](0x14804.c) | `video::SPVideoUiRender::create` | 功能未能确认；可见对 LogPrint、ClientUiRender::ClientUiRender 的调用。 | 待确认 | — |
+| [0x1491c](0x1491c.c) | `video::SPVideoUiRender::destroy` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014958） |
+| [0x14994](0x14994.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

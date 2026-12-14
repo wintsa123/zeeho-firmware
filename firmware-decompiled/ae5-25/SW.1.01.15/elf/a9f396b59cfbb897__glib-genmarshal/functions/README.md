@@ -1,0 +1,83 @@
+<!-- index_readmes.py -->
+
+# glib-genmarshal · ARM:LE:32:v8 · a9f396b59cfb 函数索引
+
+[上级组件](../README.md) · [机器索引](../decompile-index.json)
+
+正文 65 · 未确认 16 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+
+建议从 0x8f54 → 0x8d24 → 0x8f90 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+
+用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
+
+[0x8d24–0xc4a0](#range-0)
+
+<a id="range-0"></a>
+
+| 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
+| --- | --- | --- | --- | --- |
+| [0x8d24](0x8d24.c) | `_init` | 调用 FUN\_00008f90 并返回其结果。 | 已注释 | — |
+| [0x8d44](0x8d44.c) | `<EXTERNAL>::g_list_append` | 通过过程链接表转发对 g\_list\_append 的调用。 | 已注释 | — |
+| [0x8d50](0x8d50.c) | `<EXTERNAL>::strcmp` | 通过过程链接表转发对 strcmp 的调用。 | 已注释 | — |
+| [0x8d5c](0x8d5c.c) | `<EXTERNAL>::g_fprintf` | 通过过程链接表转发对 g\_fprintf 的调用。 | 已注释 | — |
+| [0x8d68](0x8d68.c) | `<EXTERNAL>::g_scanner_peek_next_token` | 通过过程链接表转发对 g\_scanner\_peek\_next\_token 的调用。 | 已注释 | — |
+| [0x8d74](0x8d74.c) | `<EXTERNAL>::g_free` | 通过过程链接表转发对 g\_free 的调用。 | 已注释 | — |
+| [0x8d80](0x8d80.c) | `<EXTERNAL>::g_scanner_destroy` | 通过过程链接表转发对 g\_scanner\_destroy 的调用。 | 已注释 | — |
+| [0x8d8c](0x8d8c.c) | `<EXTERNAL>::g_str_equal` | 通过过程链接表转发对 g\_str\_equal 的调用。 | 已注释 | — |
+| [0x8d98](0x8d98.c) | `<EXTERNAL>::memcpy` | 通过过程链接表转发对 memcpy 的调用。 | 已注释 | — |
+| [0x8da4](0x8da4.c) | `<EXTERNAL>::g_slist_free` | 通过过程链接表转发对 g\_slist\_free 的调用。 | 已注释 | — |
+| [0x8db0](0x8db0.c) | `<EXTERNAL>::g_slist_reverse` | 通过过程链接表转发对 g\_slist\_reverse 的调用。 | 已注释 | — |
+| [0x8dbc](0x8dbc.c) | `<EXTERNAL>::g_hash_table_lookup` | 通过过程链接表转发对 g\_hash\_table\_lookup 的调用。 | 已注释 | — |
+| [0x8dc8](0x8dc8.c) | `<EXTERNAL>::g_scanner_unexp_token` | 通过过程链接表转发对 g\_scanner\_unexp\_token 的调用。 | 已注释 | — |
+| [0x8dd4](0x8dd4.c) | `<EXTERNAL>::dup` | 通过过程链接表转发对 dup 的调用。 | 已注释 | — |
+| [0x8de0](0x8de0.c) | `<EXTERNAL>::g_return_if_fail_warning` | 通过过程链接表转发对 g\_return\_if\_fail\_warning 的调用。 | 已注释 | — |
+| [0x8dec](0x8dec.c) | `<EXTERNAL>::g_strerror` | 通过过程链接表转发对 g\_strerror 的调用。 | 已注释 | — |
+| [0x8df8](0x8df8.c) | `<EXTERNAL>::fwrite` | 通过过程链接表转发对 fwrite 的调用。 | 已注释 | — |
+| [0x8e04](0x8e04.c) | `<EXTERNAL>::g_scanner_new` | 通过过程链接表转发对 g\_scanner\_new 的调用。 | 已注释 | — |
+| [0x8e10](0x8e10.c) | `<EXTERNAL>::g_strconcat` | 通过过程链接表转发对 g\_strconcat 的调用。 | 已注释 | — |
+| [0x8e1c](0x8e1c.c) | `<EXTERNAL>::g_hash_table_new` | 通过过程链接表转发对 g\_hash\_table\_new 的调用。 | 已注释 | — |
+| [0x8e28](0x8e28.c) | `<EXTERNAL>::g_scanner_input_file` | 通过过程链接表转发对 g\_scanner\_input\_file 的调用。 | 已注释 | — |
+| [0x8e34](0x8e34.c) | `<EXTERNAL>::g_scanner_get_next_token` | 通过过程链接表转发对 g\_scanner\_get\_next\_token 的调用。 | 已注释 | — |
+| [0x8e40](0x8e40.c) | `<EXTERNAL>::g_slist_prepend` | 通过过程链接表转发对 g\_slist\_prepend 的调用。 | 已注释 | — |
+| [0x8e4c](0x8e4c.c) | `<EXTERNAL>::open64` | 通过过程链接表转发对 open64 的调用。 | 已注释 | — |
+| [0x8e58](0x8e58.c) | `<EXTERNAL>::__libc_start_main` | 通过过程链接表转发对 \_\_libc\_start\_main 的调用。 | 已注释 | — |
+| [0x8e64](0x8e64.c) | `<EXTERNAL>::g_strdup_printf` | 通过过程链接表转发对 g\_strdup\_printf 的调用。 | 已注释 | — |
+| [0x8e7c](0x8e7c.c) | `<EXTERNAL>::exit` | 通过过程链接表转发对 exit 的调用。 | 已注释 | — |
+| [0x8e88](0x8e88.c) | `<EXTERNAL>::strlen` | 通过过程链接表转发对 strlen 的调用。 | 已注释 | — |
+| [0x8e94](0x8e94.c) | `<EXTERNAL>::__errno_location` | 通过过程链接表转发对 \_\_errno\_location 的调用。 | 已注释 | — |
+| [0x8ea0](0x8ea0.c) | `<EXTERNAL>::g_malloc_n` | 通过过程链接表转发对 g\_malloc\_n 的调用。 | 已注释 | — |
+| [0x8eac](0x8eac.c) | `<EXTERNAL>::memset` | 通过过程链接表转发对 memset 的调用。 | 已注释 | — |
+| [0x8eb8](0x8eb8.c) | `<EXTERNAL>::g_hash_table_insert` | 通过过程链接表转发对 g\_hash\_table\_insert 的调用。 | 已注释 | — |
+| [0x8ec4](0x8ec4.c) | `<EXTERNAL>::g_log` | 通过过程链接表转发对 g\_log 的调用。 | 已注释 | — |
+| [0x8ed0](0x8ed0.c) | `<EXTERNAL>::g_hash_table_destroy` | 通过过程链接表转发对 g\_hash\_table\_destroy 的调用。 | 已注释 | — |
+| [0x8edc](0x8edc.c) | `<EXTERNAL>::g_list_free` | 通过过程链接表转发对 g\_list\_free 的调用。 | 已注释 | — |
+| [0x8ee8](0x8ee8.c) | `<EXTERNAL>::g_str_hash` | 通过过程链接表转发对 g\_str\_hash 的调用。 | 已注释 | — |
+| [0x8ef4](0x8ef4.c) | `<EXTERNAL>::g_malloc0_n` | 通过过程链接表转发对 g\_malloc0\_n 的调用。 | 已注释 | — |
+| [0x8f00](0x8f00.c) | `<EXTERNAL>::fputc` | 通过过程链接表转发对 fputc 的调用。 | 已注释 | — |
+| [0x8f0c](0x8f0c.c) | `<EXTERNAL>::g_log_set_always_fatal` | 通过过程链接表转发对 g\_log\_set\_always\_fatal 的调用。 | 已注释 | — |
+| [0x8f18](0x8f18.c) | `<EXTERNAL>::g_strdup` | 通过过程链接表转发对 g\_strdup 的调用。 | 已注释 | — |
+| [0x8f24](0x8f24.c) | `<EXTERNAL>::g_hash_table_foreach_remove` | 通过过程链接表转发对 g\_hash\_table\_foreach\_remove 的调用。 | 已注释 | — |
+| [0x8f30](0x8f30.c) | `<EXTERNAL>::strncmp` | 通过过程链接表转发对 strncmp 的调用。 | 已注释 | — |
+| [0x8f3c](0x8f3c.c) | `<EXTERNAL>::abort` | 通过过程链接表转发对 abort 的调用。 | 已注释 | — |
+| [0x8f48](0x8f48.c) | `<EXTERNAL>::close` | 通过过程链接表转发对 close 的调用。 | 已注释 | — |
+| [0x8f54](0x8f54.c) | `entry` | 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。 | 已注释 | — |
+| [0x8f90](0x8f90.c) | `FUN_00008f90` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
+| [0x8fb4](0x8fb4.c) | `FUN_00008fb4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x902c](0x902c.c) | `_FINI_0` | 功能未能确认；可见将 1 写入 DAT\_00016ee0 的操作。 | 待确认 | — |
+| [0x9054](0x9054.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x9088](0x9088.c) | `FUN_00009088` | 功能未能确认；可见对 fputc、fwrite 的调用。 | 待确认 | — |
+| [0x95ac](0x95ac.c) | `FUN_000095ac` | 功能未能确认；可见对 g\_return\_if\_fail\_warning、strcmp 的调用。 | 待确认 | — |
+| [0x97ec](0x97ec.c) | `FUN_000097ec` | 功能未能确认；可见对 g\_return\_if\_fail\_warning、strcmp 的调用。 | 待确认 | — |
+| [0x9904](0x9904.c) | `FUN_00009904` | 功能未能确认；可见对 g\_return\_if\_fail\_warning、g\_malloc\_n 的调用。 | 待确认 | — |
+| [0x9aa0](0x9aa0.c) | `FUN_00009aa0` | 功能未能确认；可见对 g\_free、g\_malloc\_n 的调用。 | 待确认 | — |
+| [0x9b54](0x9b54.c) | `FUN_00009b54` | 功能未能确认；可见对 g\_strconcat、g\_hash\_table\_lookup 的调用。 | 待确认 | — |
+| [0xaff4](0xaff4.c) | `FUN_0000aff4` | 功能未能确认；可见对 g\_log、g\_strconcat 的调用。 | 待确认 | — |
+| [0xb398](0xb398.c) | `FUN_0000b398` | 功能未能确认；可见对 g\_malloc0\_n、g\_strdup 的调用。 | 待确认 | — |
+| [0xb3e4](0xb3e4.c) | `FUN_0000b3e4` | 功能未能确认；可见对 g\_malloc0\_n、g\_strdup 的调用。 | 待确认 | — |
+| [0xb430](0xb430.c) | `FUN_0000b430` | 功能未能确认；可见对 g\_scanner\_get\_next\_token、g\_strdup\_printf 的调用。 | 待确认 | — |
+| [0xb5c8](0xb5c8.c) | `FUN_0000b5c8` | 功能未能确认；可见对 g\_free 的调用。 | 待确认 | — |
+| [0xb5f8](0xb5f8.c) | `FUN_0000b5f8` | 功能未能确认；可见对 memcpy、g\_slist\_prepend 的调用。 | 待确认 | — |
+| [0xbbbc](0xbbbc.c) | `FUN_0000bbbc` | 功能未能确认；可见对 strcmp、strncmp 的调用。 | 待确认 | — |
+| [0xc278](0xc278.c) | `FUN_0000c278` | 功能未能确认；可见对 g\_fprintf 的调用。 | 待确认 | — |
+| [0xc438](0xc438.c) | `FUN_0000c438` | 功能未能确认；可见对 \_init 的调用。 | 待确认 | — |
+| [0xc4a0](0xc4a0.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

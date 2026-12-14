@@ -1,0 +1,164 @@
+<!-- index_readmes.py -->
+
+# libnss_files-2.30.so · ARM:LE:32:v8 · 83f07417e682 函数索引
+
+[上级组件](../README.md) · [机器索引](../decompile-index.json)
+
+正文 146 · 未确认 90 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+
+建议从 0x11a4c → 0x11804 → 0x11a70 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+
+用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
+
+[0x11804–0x15a4c](#range-0)
+
+<a id="range-0"></a>
+
+| 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
+| --- | --- | --- | --- | --- |
+| [0x11804](0x11804.c) | `_DT_INIT` | 将调用转交给 entry。 | 已注释 | — |
+| [0x11824](0x11824.c) | `<EXTERNAL>::__libc_alloc_buffer_alloc_array` | 通过过程链接表转发对 \_\_libc\_alloc\_buffer\_alloc\_array 的调用。 | 已注释 | — |
+| [0x11830](0x11830.c) | `<EXTERNAL>::__getdelim` | 通过过程链接表转发对 \_\_getdelim 的调用。 | 已注释 | — |
+| [0x1183c](0x1183c.c) | `<EXTERNAL>::strcmp` | 通过过程链接表转发对 strcmp 的调用。 | 已注释 | — |
+| [0x11848](0x11848.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
+| [0x11854](0x11854.c) | `<EXTERNAL>::inet_network` | 通过过程链接表转发对 inet\_network 的调用。 | 已注释 | — |
+| [0x11860](0x11860.c) | `<EXTERNAL>::fgetpos` | 通过过程链接表转发对 fgetpos 的调用。 | 已注释 | — |
+| [0x1186c](0x1186c.c) | `<EXTERNAL>::fopen` | 通过过程链接表转发对 fopen 的调用。 | 已注释 | — |
+| [0x11878](0x11878.c) | `<EXTERNAL>::free` | 通过过程链接表转发对 free 的调用。 | 已注释 | — |
+| [0x11884](0x11884.c) | `<EXTERNAL>::__pthread_mutex_unlock` | 通过过程链接表转发对 \_\_pthread\_mutex\_unlock 的调用。 | 已注释 | — |
+| [0x11890](0x11890.c) | `<EXTERNAL>::inet_pton` | 通过过程链接表转发对 inet\_pton 的调用。 | 已注释 | — |
+| [0x1189c](0x1189c.c) | `<EXTERNAL>::memcpy` | 通过过程链接表转发对 memcpy 的调用。 | 已注释 | — |
+| [0x118a8](0x118a8.c) | `<EXTERNAL>::__libc_scratch_buffer_grow` | 通过过程链接表转发对 \_\_libc\_scratch\_buffer\_grow 的调用。 | 已注释 | — |
+| [0x118b4](0x118b4.c) | `<EXTERNAL>::_nss_files_parse_pwent` | 通过过程链接表转发对 \_nss\_files\_parse\_pwent 的调用。 | 已注释 | — |
+| [0x118c0](0x118c0.c) | `<EXTERNAL>::__strtok_r` | 通过过程链接表转发对 \_\_strtok\_r 的调用。 | 已注释 | — |
+| [0x118cc](0x118cc.c) | `<EXTERNAL>::memcmp` | 通过过程链接表转发对 memcmp 的调用。 | 已注释 | — |
+| [0x118d8](0x118d8.c) | `<EXTERNAL>::strdup` | 通过过程链接表转发对 strdup 的调用。 | 已注释 | — |
+| [0x118e4](0x118e4.c) | `<EXTERNAL>::rewind` | 通过过程链接表转发对 rewind 的调用。 | 已注释 | — |
+| [0x118f0](0x118f0.c) | `<EXTERNAL>::realloc` | 通过过程链接表转发对 realloc 的调用。 | 已注释 | — |
+| [0x118fc](0x118fc.c) | `<EXTERNAL>::xdecrypt` | 通过过程链接表转发对 xdecrypt 的调用。 | 已注释 | — |
+| [0x11908](0x11908.c) | `<EXTERNAL>::strcpy` | 通过过程链接表转发对 strcpy 的调用。 | 已注释 | — |
+| [0x11914](0x11914.c) | `<EXTERNAL>::__pthread_mutex_lock` | 通过过程链接表转发对 \_\_pthread\_mutex\_lock 的调用。 | 已注释 | — |
+| [0x1192c](0x1192c.c) | `<EXTERNAL>::__ctype_b_loc` | 通过过程链接表转发对 \_\_ctype\_b\_loc 的调用。 | 已注释 | — |
+| [0x11938](0x11938.c) | `_nss_files_gethostbyname3_r` | 通过过程链接表转发对 \_nss\_files\_gethostbyname3\_r 的调用。 | 已注释 | — |
+| [0x11944](0x11944.c) | `<EXTERNAL>::strtoul` | 通过过程链接表转发对 strtoul 的调用。 | 已注释 | — |
+| [0x11950](0x11950.c) | `<EXTERNAL>::strlen` | 通过过程链接表转发对 strlen 的调用。 | 已注释 | — |
+| [0x1195c](0x1195c.c) | `<EXTERNAL>::strchr` | 通过过程链接表转发对 strchr 的调用。 | 已注释 | — |
+| [0x11968](0x11968.c) | `<EXTERNAL>::__strcasecmp` | 通过过程链接表转发对 \_\_strcasecmp 的调用。 | 已注释 | — |
+| [0x11974](0x11974.c) | `<EXTERNAL>::ungetc` | 通过过程链接表转发对 ungetc 的调用。 | 已注释 | — |
+| [0x11980](0x11980.c) | `<EXTERNAL>::__libc_dynarray_emplace_enlarge` | 通过过程链接表转发对 \_\_libc\_dynarray\_emplace\_enlarge 的调用。 | 已注释 | — |
+| [0x1198c](0x1198c.c) | `<EXTERNAL>::__libc_alloc_buffer_copy_string` | 通过过程链接表转发对 \_\_libc\_alloc\_buffer\_copy\_string 的调用。 | 已注释 | — |
+| [0x11998](0x11998.c) | `<EXTERNAL>::strncpy` | 通过过程链接表转发对 strncpy 的调用。 | 已注释 | — |
+| [0x119a4](0x119a4.c) | `<EXTERNAL>::fclose` | 通过过程链接表转发对 fclose 的调用。 | 已注释 | — |
+| [0x119b0](0x119b0.c) | `<EXTERNAL>::fsetpos` | 通过过程链接表转发对 fsetpos 的调用。 | 已注释 | — |
+| [0x119bc](0x119bc.c) | `<EXTERNAL>::__uflow` | 通过过程链接表转发对 \_\_uflow 的调用。 | 已注释 | — |
+| [0x119c8](0x119c8.c) | `<EXTERNAL>::__libc_readline_unlocked` | 通过过程链接表转发对 \_\_libc\_readline\_unlocked 的调用。 | 已注释 | — |
+| [0x119d4](0x119d4.c) | `<EXTERNAL>::__libc_alloc_buffer_create_failure` | 通过过程链接表转发对 \_\_libc\_alloc\_buffer\_create\_failure 的调用。 | 已注释 | — |
+| [0x119e0](0x119e0.c) | `<EXTERNAL>::strpbrk` | 通过过程链接表转发对 strpbrk 的调用。 | 已注释 | — |
+| [0x119ec](0x119ec.c) | `<EXTERNAL>::_nss_files_parse_sgent` | 通过过程链接表转发对 \_nss\_files\_parse\_sgent 的调用。 | 已注释 | — |
+| [0x119f8](0x119f8.c) | `<EXTERNAL>::fgets_unlocked` | 通过过程链接表转发对 fgets\_unlocked 的调用。 | 已注释 | — |
+| [0x11a04](0x11a04.c) | `<EXTERNAL>::__stpcpy` | 通过过程链接表转发对 \_\_stpcpy 的调用。 | 已注释 | — |
+| [0x11a10](0x11a10.c) | `<EXTERNAL>::strncmp` | 通过过程链接表转发对 strncmp 的调用。 | 已注释 | — |
+| [0x11a1c](0x11a1c.c) | `<EXTERNAL>::_nss_files_parse_spent` | 通过过程链接表转发对 \_nss\_files\_parse\_spent 的调用。 | 已注释 | — |
+| [0x11a28](0x11a28.c) | `<EXTERNAL>::_nss_files_parse_grent` | 通过过程链接表转发对 \_nss\_files\_parse\_grent 的调用。 | 已注释 | — |
+| [0x11a34](0x11a34.c) | `<EXTERNAL>::__fseeko64` | 通过过程链接表转发对 \_\_fseeko64 的调用。 | 已注释 | — |
+| [0x11a40](0x11a40.c) | `<EXTERNAL>::__assert_fail` | 通过过程链接表转发对 \_\_assert\_fail 的调用。 | 已注释 | — |
+| [0x11a4c](0x11a4c.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
+| [0x11a70](0x11a70.c) | `FUN_00011a70` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x11a9c](0x11a9c.c) | `FUN_00011a9c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x11ad0](0x11ad0.c) | `_FINI_0` | 功能未能确认；函数体调用了 FUN\_00011a70。 | 待确认 | — |
+| [0x11b10](0x11b10.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x11b14](0x11b14.c) | `FUN_00011b14` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
+| [0x11b60](0x11b60.c) | `_nss_files_parse_protoent` | 功能未能确认；可见对 strlen、strpbrk 的调用。 | 待确认 | — |
+| [0x11ce0](0x11ce0.c) | `FUN_00011ce0` | 功能未能确认；可见对 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x11db8](0x11db8.c) | `_nss_files_setprotoent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
+| [0x11e00](0x11e00.c) | `_nss_files_endprotoent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
+| [0x11e50](0x11e50.c) | `_nss_files_getprotoent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x11ef4](0x11ef4.c) | `_nss_files_getprotobyname_r` | 功能未能确认；可见比较两个字符串、关闭文件流的操作。 | 待确认 | — |
+| [0x11f6c](0x11f6c.c) | `_nss_files_getprotobynumber_r` | 功能未能确认；可见关闭文件流的操作。 | 待确认 | — |
+| [0x11fc4](0x11fc4.c) | `FUN_00011fc4` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
+| [0x12010](0x12010.c) | `_nss_files_parse_servent` | 功能未能确认；可见对 strlen、strpbrk 的调用。 | 待确认 | — |
+| [0x121ac](0x121ac.c) | `FUN_000121ac` | 功能未能确认；可见对 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x12284](0x12284.c) | `_nss_files_setservent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
+| [0x122cc](0x122cc.c) | `_nss_files_endservent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
+| [0x1231c](0x1231c.c) | `_nss_files_getservent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x123c0](0x123c0.c) | `_nss_files_getservbyname_r` | 功能未能确认；可见比较两个字符串、关闭文件流的操作。 | 待确认 | — |
+| [0x1244c](0x1244c.c) | `_nss_files_getservbyport_r` | 功能未能确认；可见比较两个字符串、关闭文件流的操作。 | 待确认 | — |
+| [0x124bc](0x124bc.c) | `FUN_000124bc` | 功能未能确认；可见对 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x127f4](0x127f4.c) | `FUN_000127f4` | 功能未能确认；可见对 \_\_libc\_dynarray\_emplace\_enlarge 的调用。 | 待确认 | — |
+| [0x12830](0x12830.c) | `FUN_00012830` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
+| [0x1287c](0x1287c.c) | `FUN_0001287c` | 功能未能确认；可见对 \_\_assert\_fail、CARRY4 的调用。 | 待确认 | — |
+| [0x12cfc](0x12cfc.c) | `_nss_files_sethostent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
+| [0x12d44](0x12d44.c) | `_nss_files_endhostent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
+| [0x12d94](0x12d94.c) | `_nss_files_gethostent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x12e40](0x12e40.c) | `_nss_files_gethostbyaddr_r` | 功能未能确认；可见逐字节比较两段内存、关闭文件流的操作。 | 待确认 | — |
+| [0x12eb4](0x12eb4.c) | `_nss_files_gethostbyname3_r` | 功能未能确认；可见对 \_\_strcasecmp、fclose 的调用。 | 待确认 | — |
+| [0x12fb4](0x12fb4.c) | `_nss_files_gethostbyname_r` | 将调用转交给 \_nss\_files\_gethostbyname3\_r。 | 已注释 | — |
+| [0x12fd8](0x12fd8.c) | `_nss_files_gethostbyname2_r` | 将调用转交给 \_nss\_files\_gethostbyname3\_r，不传入参数。 | 已注释 | — |
+| [0x12ff8](0x12ff8.c) | `_nss_files_gethostbyname4_r` | 功能未能确认；可见对 \_\_strcasecmp、\_\_assert\_fail 的调用。 | 待确认 | — |
+| [0x13210](0x13210.c) | `FUN_00013210` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
+| [0x1325c](0x1325c.c) | `_nss_files_parse_netent` | 功能未能确认；可见对 strlen、strpbrk 的调用。 | 待确认 | — |
+| [0x13464](0x13464.c) | `FUN_00013464` | 功能未能确认；可见对 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x13568](0x13568.c) | `_nss_files_setnetent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
+| [0x135b0](0x135b0.c) | `_nss_files_endnetent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
+| [0x13600](0x13600.c) | `_nss_files_getnetent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x136a8](0x136a8.c) | `_nss_files_getnetbyname_r` | 功能未能确认；可见对 \_\_strcasecmp、fclose 的调用。 | 待确认 | — |
+| [0x1372c](0x1372c.c) | `_nss_files_getnetbyaddr_r` | 功能未能确认；可见关闭文件流的操作。 | 待确认 | — |
+| [0x1379c](0x1379c.c) | `FUN_0001379c` | 功能未能确认；可见对 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x13874](0x13874.c) | `FUN_00013874` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
+| [0x138c0](0x138c0.c) | `_nss_files_setgrent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
+| [0x1390c](0x1390c.c) | `_nss_files_endgrent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
+| [0x1395c](0x1395c.c) | `_nss_files_getgrent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x13a00](0x13a00.c) | `_nss_files_getgrnam_r` | 功能未能确认；可见比较两个字符串、关闭文件流的操作。 | 待确认 | — |
+| [0x13a68](0x13a68.c) | `_nss_files_getgrgid_r` | 功能未能确认；可见关闭文件流的操作。 | 待确认 | — |
+| [0x13ad0](0x13ad0.c) | `FUN_00013ad0` | 功能未能确认；可见对 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x13ba8](0x13ba8.c) | `FUN_00013ba8` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
+| [0x13bf4](0x13bf4.c) | `_nss_files_setpwent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
+| [0x13c40](0x13c40.c) | `_nss_files_endpwent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
+| [0x13c90](0x13c90.c) | `_nss_files_getpwent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x13d34](0x13d34.c) | `_nss_files_getpwnam_r` | 功能未能确认；可见比较两个字符串、关闭文件流的操作。 | 待确认 | — |
+| [0x13d9c](0x13d9c.c) | `_nss_files_getpwuid_r` | 功能未能确认；可见关闭文件流的操作。 | 待确认 | — |
+| [0x13e04](0x13e04.c) | `FUN_00013e04` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
+| [0x13e50](0x13e50.c) | `_nss_files_parse_etherent` | 功能未能确认；可见对 strpbrk、strtoul 的调用。 | 待确认 | — |
+| [0x13f18](0x13f18.c) | `FUN_00013f18` | 功能未能确认；可见对 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x13ff0](0x13ff0.c) | `_nss_files_setetherent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
+| [0x14038](0x14038.c) | `_nss_files_endetherent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
+| [0x14088](0x14088.c) | `_nss_files_getetherent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x1412c](0x1412c.c) | `_nss_files_gethostton_r` | 功能未能确认；可见对 \_\_strcasecmp、fclose 的调用。 | 待确认 | — |
+| [0x14188](0x14188.c) | `_nss_files_getntohost_r` | 功能未能确认；可见逐字节比较两段内存、关闭文件流的操作。 | 待确认 | — |
+| [0x141ec](0x141ec.c) | `FUN_000141ec` | 功能未能确认；可见对 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x142c4](0x142c4.c) | `FUN_000142c4` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
+| [0x14310](0x14310.c) | `_nss_files_setspent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
+| [0x1435c](0x1435c.c) | `_nss_files_endspent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
+| [0x143ac](0x143ac.c) | `_nss_files_getspent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x14450](0x14450.c) | `_nss_files_getspnam_r` | 功能未能确认；可见比较两个字符串、关闭文件流的操作。 | 待确认 | — |
+| [0x144b8](0x144b8.c) | `FUN_000144b8` | 功能未能确认；可见对 \_\_ctype\_b\_loc 的调用。 | 待确认 | — |
+| [0x144f8](0x144f8.c) | `_nss_files_setnetgrent` | 功能未能确认；可见对 fopen、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x14708](0x14708.c) | `_nss_files_endnetgrent` | 调用 free 释放堆内存。 | 已注释 | — |
+| [0x14720](0x14720.c) | `_nss_netgroup_parseline` | 功能未能确认；可见对 \_\_ctype\_b\_loc、memcpy 的调用。 | 待确认 | — |
+| [0x14840](0x14840.c) | `_nss_files_getnetgrent_r` | 将调用转交给 \_nss\_netgroup\_parseline。 | 已注释 | — |
+| [0x14858](0x14858.c) | `FUN_00014858` | 功能未能确认；可见对 fgets\_unlocked、\_\_ctype\_b\_loc 的调用。 | 待确认 | — |
+| [0x14bf0](0x14bf0.c) | `FUN_00014bf0` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
+| [0x14c3c](0x14c3c.c) | `_nss_files_setaliasent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
+| [0x14c84](0x14c84.c) | `_nss_files_endaliasent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
+| [0x14cd4](0x14cd4.c) | `_nss_files_getaliasent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
+| [0x14d70](0x14d70.c) | `_nss_files_getaliasbyname_r` | 功能未能确认；可见对 coprocessor\_movefromRt、fclose 的调用。 | 待确认 | — |
+| [0x14ddc](0x14ddc.c) | `FUN_00014ddc` | 功能未能确认；可见对 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x14eb4](0x14eb4.c) | `FUN_00014eb4` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
+| [0x14f00](0x14f00.c) | `_nss_files_setsgent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
+| [0x14f4c](0x14f4c.c) | `_nss_files_endsgent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
+| [0x14f9c](0x14f9c.c) | `_nss_files_getsgent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x15040](0x15040.c) | `_nss_files_getsgnam_r` | 功能未能确认；可见比较两个字符串、关闭文件流的操作。 | 待确认 | — |
+| [0x150a8](0x150a8.c) | `FUN_000150a8` | 功能未能确认；可见对 fopen、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x151c8](0x151c8.c) | `_nss_files_getpublickey` | 将调用转交给 FUN\_000150a8，不传入参数。 | 已注释 | — |
+| [0x151cc](0x151cc.c) | `_nss_files_getsecretkey` | 功能未能确认；可见对 xdecrypt、strcpy 的调用。 | 待确认 | — |
+| [0x15234](0x15234.c) | `FUN_00015234` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
+| [0x15280](0x15280.c) | `_nss_files_parse_rpcent` | 功能未能确认；可见对 strlen、strpbrk 的调用。 | 待确认 | — |
+| [0x15400](0x15400.c) | `FUN_00015400` | 功能未能确认；可见对 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x154d8](0x154d8.c) | `_nss_files_setrpcent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
+| [0x15520](0x15520.c) | `_nss_files_endrpcent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
+| [0x15570](0x15570.c) | `_nss_files_getrpcent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x15614](0x15614.c) | `_nss_files_getrpcbyname_r` | 功能未能确认；可见比较两个字符串、关闭文件流的操作。 | 待确认 | — |
+| [0x1568c](0x1568c.c) | `_nss_files_getrpcbynumber_r` | 功能未能确认；可见关闭文件流的操作。 | 待确认 | — |
+| [0x156e4](0x156e4.c) | `_nss_files_initgroups_dyn` | 功能未能确认；可见对 fopen、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x158b8](0x158b8.c) | `_nss_files_init` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015a18） |
+| [0x15a4c](0x15a4c.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

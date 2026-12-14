@@ -1,0 +1,31 @@
+<!-- index_readmes.py -->
+
+# gst-play-1.0 · ARM:LE:32:v8 · c0b017a7ed67
+
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+
+正文 190 · 未确认 57 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+
+原件路径 `filesystems/spsdk/bin/gst-play-1.0`
+
+原件 SHA-256 `c0b017a7ed67ea19270726c0894def6cc674cd5cc8729f64b35f49ea1c5de3df`
+
+分析输入 SHA-256 `c0b017a7ed67ea19270726c0894def6cc674cd5cc8729f64b35f49ea1c5de3df`
+
+## 建议阅读顺序
+
+应用、系统库和驱动 · entry、\_init。以下功能依据静态注释推断。
+
+- [0xa558](functions/0xa558.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x9fa0](functions/0x9fa0.c) 调用 FUN\_0000a594 并返回其结果。
+- [0xa594](functions/0xa594.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+
+## 调用线索
+
+[0x9fa0](functions/0x9fa0.c) → [0xa594](functions/0xa594.c) · [0xa630](functions/0xa630.c) → [0xa5b8](functions/0xa5b8.c) · [0xa7cc](functions/0xa7cc.c) → [0xad0c](functions/0xad0c.c) · [0xabfc](functions/0xabfc.c) → [0xacb4](functions/0xacb4.c) · [0xad0c](functions/0xad0c.c) → [0xa738](functions/0xa738.c)
+
+仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
+
+## 待复核
+
+在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。

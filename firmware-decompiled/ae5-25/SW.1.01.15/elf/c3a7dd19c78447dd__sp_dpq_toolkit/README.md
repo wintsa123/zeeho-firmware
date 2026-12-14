@@ -1,0 +1,31 @@
+<!-- index_readmes.py -->
+
+# sp_dpq_toolkit · ARM:LE:32:v8 · c3a7dd19c784
+
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+
+正文 35 · 未确认 6 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+
+原件路径 `filesystems/spsdk/bin/sp_dpq_toolkit`
+
+原件 SHA-256 `c3a7dd19c78447ddecef4ff3939f17c03996eb85ebd3d799ab0eeb5d6a7d4b12`
+
+分析输入 SHA-256 `c3a7dd19c78447ddecef4ff3939f17c03996eb85ebd3d799ab0eeb5d6a7d4b12`
+
+## 建议阅读顺序
+
+应用、系统库和驱动 · entry、\_DT\_INIT。以下功能依据静态注释推断。
+
+- [0x10a40](functions/0x10a40.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x10838](functions/0x10838.c) 将调用转交给 FUN\_00010a70，不传入参数。
+- [0x10a70](functions/0x10a70.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+
+## 调用线索
+
+[0x10838](functions/0x10838.c) → [0x10a70](functions/0x10a70.c) · [0x10ae4](functions/0x10ae4.c) → [0x10a94](functions/0x10a94.c) · [0x10b80](functions/0x10b80.c) → [0x10b7c](functions/0x10b7c.c) · [0x10cb4](functions/0x10cb4.c) → [0x10cb0](functions/0x10cb0.c) · [0x10de4](functions/0x10de4.c) → [0x10b00](functions/0x10b00.c)
+
+仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
+
+## 待复核
+
+在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。

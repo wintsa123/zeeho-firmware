@@ -1,0 +1,335 @@
+<!-- index_readmes.py -->
+
+# libgost.so · ARM:LE:32:v8 · 25af32e2cc76 函数索引
+
+[上级组件](../README.md) · [机器索引](../decompile-index.json)
+
+正文 317 · 未确认 106 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+
+建议从 0x14ad8 → 0x180a0 → 0x1afc8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+
+用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
+
+[0x14248–0x20028](#range-0)
+
+<a id="range-0"></a>
+
+| 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
+| --- | --- | --- | --- | --- |
+| [0x14248](0x14248.c) | `_init` | 调用 entry 并返回其结果。 | 已注释 | — |
+| [0x14268](0x14268.c) | `<EXTERNAL>::ASN1_TYPE_set` | 通过过程链接表转发对 ASN1\_TYPE\_set 的调用。 | 已注释 | — |
+| [0x14274](0x14274.c) | `<EXTERNAL>::OBJ_txt2nid` | 通过过程链接表转发对 OBJ\_txt2nid 的调用。 | 已注释 | — |
+| [0x14280](0x14280.c) | `<EXTERNAL>::DSA_free` | 通过过程链接表转发对 DSA\_free 的调用。 | 已注释 | — |
+| [0x1428c](0x1428c.c) | `<EXTERNAL>::__ctype_toupper_loc` | 通过过程链接表转发对 \_\_ctype\_toupper\_loc 的调用。 | 已注释 | — |
+| [0x14298](0x14298.c) | `<EXTERNAL>::EVP_PKEY_CTX_get0_pkey` | 通过过程链接表转发对 EVP\_PKEY\_CTX\_get0\_pkey 的调用。 | 已注释 | — |
+| [0x142a4](0x142a4.c) | `<EXTERNAL>::ENGINE_set_id` | 通过过程链接表转发对 ENGINE\_set\_id 的调用。 | 已注释 | — |
+| [0x142b0](0x142b0.c) | `<EXTERNAL>::DSA_SIG_new` | 通过过程链接表转发对 DSA\_SIG\_new 的调用。 | 已注释 | — |
+| [0x142c8](0x142c8.c) | `<EXTERNAL>::BIO_indent` | 通过过程链接表转发对 BIO\_indent 的调用。 | 已注释 | — |
+| [0x142d4](0x142d4.c) | `<EXTERNAL>::memcmp` | 通过过程链接表转发对 memcmp 的调用。 | 已注释 | — |
+| [0x142e0](0x142e0.c) | `<EXTERNAL>::ASN1_OCTET_STRING_free` | 通过过程链接表转发对 ASN1\_OCTET\_STRING\_free 的调用。 | 已注释 | — |
+| [0x142ec](0x142ec.c) | `<EXTERNAL>::BN_num_bits` | 通过过程链接表转发对 BN\_num\_bits 的调用。 | 已注释 | — |
+| [0x142f8](0x142f8.c) | `<EXTERNAL>::EVP_PKEY_base_id` | 通过过程链接表转发对 EVP\_PKEY\_base\_id 的调用。 | 已注释 | — |
+| [0x14304](0x14304.c) | `<EXTERNAL>::EVP_CIPHER_CTX_iv_length` | 通过过程链接表转发对 EVP\_CIPHER\_CTX\_iv\_length 的调用。 | 已注释 | — |
+| [0x14310](0x14310.c) | `<EXTERNAL>::DSA_new` | 通过过程链接表转发对 DSA\_new 的调用。 | 已注释 | — |
+| [0x1431c](0x1431c.c) | `<EXTERNAL>::EVP_PKEY_asn1_set_free` | 通过过程链接表转发对 EVP\_PKEY\_asn1\_set\_free 的调用。 | 已注释 | — |
+| [0x14328](0x14328.c) | `<EXTERNAL>::OBJ_nid2ln` | 通过过程链接表转发对 OBJ\_nid2ln 的调用。 | 已注释 | — |
+| [0x14334](0x14334.c) | `<EXTERNAL>::CRYPTO_set_locking_callback` | 通过过程链接表转发对 CRYPTO\_set\_locking\_callback 的调用。 | 已注释 | — |
+| [0x14340](0x14340.c) | `<EXTERNAL>::EVP_add_cipher` | 通过过程链接表转发对 EVP\_add\_cipher 的调用。 | 已注释 | — |
+| [0x1434c](0x1434c.c) | `<EXTERNAL>::BN_mod_inverse` | 通过过程链接表转发对 BN\_mod\_inverse 的调用。 | 已注释 | — |
+| [0x14358](0x14358.c) | `<EXTERNAL>::EVP_PKEY_derive_set_peer` | 通过过程链接表转发对 EVP\_PKEY\_derive\_set\_peer 的调用。 | 已注释 | — |
+| [0x14370](0x14370.c) | `<EXTERNAL>::EVP_PKEY_meth_set_encrypt` | 通过过程链接表转发对 EVP\_PKEY\_meth\_set\_encrypt 的调用。 | 已注释 | — |
+| [0x1437c](0x1437c.c) | `<EXTERNAL>::EC_POINT_get_affine_coordinates_GFp` | 通过过程链接表转发对 EC\_POINT\_get\_affine\_coordinates\_GFp 的调用。 | 已注释 | — |
+| [0x14388](0x14388.c) | `<EXTERNAL>::ENGINE_register_pkey_meths` | 通过过程链接表转发对 ENGINE\_register\_pkey\_meths 的调用。 | 已注释 | — |
+| [0x14394](0x14394.c) | `<EXTERNAL>::EC_POINT_set_affine_coordinates_GFp` | 通过过程链接表转发对 EC\_POINT\_set\_affine\_coordinates\_GFp 的调用。 | 已注释 | — |
+| [0x143ac](0x143ac.c) | `<EXTERNAL>::ASN1_OCTET_STRING_set` | 通过过程链接表转发对 ASN1\_OCTET\_STRING\_set 的调用。 | 已注释 | — |
+| [0x143b8](0x143b8.c) | `<EXTERNAL>::ENGINE_set_init_function` | 通过过程链接表转发对 ENGINE\_set\_init\_function 的调用。 | 已注释 | — |
+| [0x143c4](0x143c4.c) | `<EXTERNAL>::getenv` | 通过过程链接表转发对 getenv 的调用。 | 已注释 | — |
+| [0x143d0](0x143d0.c) | `<EXTERNAL>::BN_hex2bn` | 通过过程链接表转发对 BN\_hex2bn 的调用。 | 已注释 | — |
+| [0x143dc](0x143dc.c) | `<EXTERNAL>::ENGINE_get_static_state` | 通过过程链接表转发对 ENGINE\_get\_static\_state 的调用。 | 已注释 | — |
+| [0x143e8](0x143e8.c) | `<EXTERNAL>::CRYPTO_set_dynlock_destroy_callback` | 通过过程链接表转发对 CRYPTO\_set\_dynlock\_destroy\_callback 的调用。 | 已注释 | — |
+| [0x143f4](0x143f4.c) | `<EXTERNAL>::X509_ALGOR_set0` | 通过过程链接表转发对 X509\_ALGOR\_set0 的调用。 | 已注释 | — |
+| [0x14400](0x14400.c) | `<EXTERNAL>::CRYPTO_set_dynlock_lock_callback` | 通过过程链接表转发对 CRYPTO\_set\_dynlock\_lock\_callback 的调用。 | 已注释 | — |
+| [0x1440c](0x1440c.c) | `<EXTERNAL>::EVP_PKEY_asn1_set_param` | 通过过程链接表转发对 EVP\_PKEY\_asn1\_set\_param 的调用。 | 已注释 | — |
+| [0x14418](0x14418.c) | `<EXTERNAL>::EVP_PKEY_CTX_set_data` | 通过过程链接表转发对 EVP\_PKEY\_CTX\_set\_data 的调用。 | 已注释 | — |
+| [0x14424](0x14424.c) | `<EXTERNAL>::EVP_PKEY_meth_set_verify` | 通过过程链接表转发对 EVP\_PKEY\_meth\_set\_verify 的调用。 | 已注释 | — |
+| [0x14430](0x14430.c) | `<EXTERNAL>::CRYPTO_set_dynlock_create_callback` | 通过过程链接表转发对 CRYPTO\_set\_dynlock\_create\_callback 的调用。 | 已注释 | — |
+| [0x1443c](0x1443c.c) | `<EXTERNAL>::i2d_ASN1_OCTET_STRING` | 通过过程链接表转发对 i2d\_ASN1\_OCTET\_STRING 的调用。 | 已注释 | — |
+| [0x14448](0x14448.c) | `<EXTERNAL>::EVP_PKEY_meth_set_ctrl` | 通过过程链接表转发对 EVP\_PKEY\_meth\_set\_ctrl 的调用。 | 已注释 | — |
+| [0x14454](0x14454.c) | `<EXTERNAL>::d2i_ASN1_OCTET_STRING` | 通过过程链接表转发对 d2i\_ASN1\_OCTET\_STRING 的调用。 | 已注释 | — |
+| [0x14460](0x14460.c) | `<EXTERNAL>::CRYPTO_malloc` | 通过过程链接表转发对 CRYPTO\_malloc 的调用。 | 已注释 | — |
+| [0x1446c](0x1446c.c) | `<EXTERNAL>::EC_KEY_free` | 通过过程链接表转发对 EC\_KEY\_free 的调用。 | 已注释 | — |
+| [0x14478](0x14478.c) | `<EXTERNAL>::BN_sub_word` | 通过过程链接表转发对 BN\_sub\_word 的调用。 | 已注释 | — |
+| [0x14484](0x14484.c) | `<EXTERNAL>::memset` | 通过过程链接表转发对 memset 的调用。 | 已注释 | — |
+| [0x14490](0x14490.c) | `<EXTERNAL>::BN_rand_range` | 通过过程链接表转发对 BN\_rand\_range 的调用。 | 已注释 | — |
+| [0x1449c](0x1449c.c) | `<EXTERNAL>::BN_set_word` | 通过过程链接表转发对 BN\_set\_word 的调用。 | 已注释 | — |
+| [0x144a8](0x144a8.c) | `<EXTERNAL>::BN_bn2bin` | 通过过程链接表转发对 BN\_bn2bin 的调用。 | 已注释 | — |
+| [0x144b4](0x144b4.c) | `<EXTERNAL>::EVP_PKEY_asn1_set_public` | 通过过程链接表转发对 EVP\_PKEY\_asn1\_set\_public 的调用。 | 已注释 | — |
+| [0x144c0](0x144c0.c) | `<EXTERNAL>::BN_CTX_free` | 通过过程链接表转发对 BN\_CTX\_free 的调用。 | 已注释 | — |
+| [0x144cc](0x144cc.c) | `<EXTERNAL>::EVP_PKEY_meth_set_copy` | 通过过程链接表转发对 EVP\_PKEY\_meth\_set\_copy 的调用。 | 已注释 | — |
+| [0x144d8](0x144d8.c) | `<EXTERNAL>::EVP_PKEY_missing_parameters` | 通过过程链接表转发对 EVP\_PKEY\_missing\_parameters 的调用。 | 已注释 | — |
+| [0x144e4](0x144e4.c) | `<EXTERNAL>::ERR_set_implementation` | 通过过程链接表转发对 ERR\_set\_implementation 的调用。 | 已注释 | — |
+| [0x144f0](0x144f0.c) | `<EXTERNAL>::X509_PUBKEY_set0_param` | 通过过程链接表转发对 X509\_PUBKEY\_set0\_param 的调用。 | 已注释 | — |
+| [0x144fc](0x144fc.c) | `<EXTERNAL>::OpenSSLDie` | 通过过程链接表转发对 OpenSSLDie 的调用。 | 已注释 | — |
+| [0x14508](0x14508.c) | `<EXTERNAL>::EVP_add_digest` | 通过过程链接表转发对 EVP\_add\_digest 的调用。 | 已注释 | — |
+| [0x14514](0x14514.c) | `<EXTERNAL>::EVP_PKEY_meth_set_derive` | 通过过程链接表转发对 EVP\_PKEY\_meth\_set\_derive 的调用。 | 已注释 | — |
+| [0x14520](0x14520.c) | `<EXTERNAL>::EVP_PKEY_get0` | 通过过程链接表转发对 EVP\_PKEY\_get0 的调用。 | 已注释 | — |
+| [0x1452c](0x1452c.c) | `<EXTERNAL>::ENGINE_set_pkey_asn1_meths` | 通过过程链接表转发对 ENGINE\_set\_pkey\_asn1\_meths 的调用。 | 已注释 | — |
+| [0x14538](0x14538.c) | `<EXTERNAL>::ENGINE_set_finish_function` | 通过过程链接表转发对 ENGINE\_set\_finish\_function 的调用。 | 已注释 | — |
+| [0x14544](0x14544.c) | `<EXTERNAL>::EVP_PKEY_asn1_new` | 通过过程链接表转发对 EVP\_PKEY\_asn1\_new 的调用。 | 已注释 | — |
+| [0x14550](0x14550.c) | `<EXTERNAL>::EC_KEY_get0_group` | 通过过程链接表转发对 EC\_KEY\_get0\_group 的调用。 | 已注释 | — |
+| [0x14568](0x14568.c) | `<EXTERNAL>::EVP_PKEY_meth_set_init` | 通过过程链接表转发对 EVP\_PKEY\_meth\_set\_init 的调用。 | 已注释 | — |
+| [0x14574](0x14574.c) | `<EXTERNAL>::EVP_PKEY_meth_new` | 通过过程链接表转发对 EVP\_PKEY\_meth\_new 的调用。 | 已注释 | — |
+| [0x14580](0x14580.c) | `<EXTERNAL>::CRYPTO_free` | 通过过程链接表转发对 CRYPTO\_free 的调用。 | 已注释 | — |
+| [0x1458c](0x1458c.c) | `<EXTERNAL>::ENGINE_register_digests` | 通过过程链接表转发对 ENGINE\_register\_digests 的调用。 | 已注释 | — |
+| [0x14598](0x14598.c) | `<EXTERNAL>::i2d_ASN1_OBJECT` | 通过过程链接表转发对 i2d\_ASN1\_OBJECT 的调用。 | 已注释 | — |
+| [0x145a4](0x145a4.c) | `<EXTERNAL>::EVP_PKEY_asn1_set_private` | 通过过程链接表转发对 EVP\_PKEY\_asn1\_set\_private 的调用。 | 已注释 | — |
+| [0x145b0](0x145b0.c) | `<EXTERNAL>::ENGINE_set_cmd_defns` | 通过过程链接表转发对 ENGINE\_set\_cmd\_defns 的调用。 | 已注释 | — |
+| [0x145c8](0x145c8.c) | `<EXTERNAL>::RAND_bytes` | 通过过程链接表转发对 RAND\_bytes 的调用。 | 已注释 | — |
+| [0x145d4](0x145d4.c) | `<EXTERNAL>::DSA_SIG_free` | 通过过程链接表转发对 DSA\_SIG\_free 的调用。 | 已注释 | — |
+| [0x145e0](0x145e0.c) | `<EXTERNAL>::EC_KEY_set_private_key` | 通过过程链接表转发对 EC\_KEY\_set\_private\_key 的调用。 | 已注释 | — |
+| [0x145ec](0x145ec.c) | `<EXTERNAL>::EVP_PKEY_meth_set_cleanup` | 通过过程链接表转发对 EVP\_PKEY\_meth\_set\_cleanup 的调用。 | 已注释 | — |
+| [0x145f8](0x145f8.c) | `<EXTERNAL>::BN_bin2bn` | 通过过程链接表转发对 BN\_bin2bn 的调用。 | 已注释 | — |
+| [0x14604](0x14604.c) | `<EXTERNAL>::DH_new` | 通过过程链接表转发对 DH\_new 的调用。 | 已注释 | — |
+| [0x14610](0x14610.c) | `<EXTERNAL>::EVP_PKEY_set_type` | 通过过程链接表转发对 EVP\_PKEY\_set\_type 的调用。 | 已注释 | — |
+| [0x1461c](0x1461c.c) | `<EXTERNAL>::EVP_PKEY_meth_set_decrypt` | 通过过程链接表转发对 EVP\_PKEY\_meth\_set\_decrypt 的调用。 | 已注释 | — |
+| [0x14628](0x14628.c) | `<EXTERNAL>::strlen` | 通过过程链接表转发对 strlen 的调用。 | 已注释 | — |
+| [0x14634](0x14634.c) | `<EXTERNAL>::EC_KEY_get0_public_key` | 通过过程链接表转发对 EC\_KEY\_get0\_public\_key 的调用。 | 已注释 | — |
+| [0x14640](0x14640.c) | `<EXTERNAL>::ASN1_OCTET_STRING_new` | 通过过程链接表转发对 ASN1\_OCTET\_STRING\_new 的调用。 | 已注释 | — |
+| [0x1464c](0x1464c.c) | `<EXTERNAL>::EC_POINT_cmp` | 通过过程链接表转发对 EC\_POINT\_cmp 的调用。 | 已注释 | — |
+| [0x14658](0x14658.c) | `<EXTERNAL>::BUF_strdup` | 通过过程链接表转发对 BUF\_strdup 的调用。 | 已注释 | — |
+| [0x14664](0x14664.c) | `<EXTERNAL>::memcpy` | 通过过程链接表转发对 memcpy 的调用。 | 已注释 | — |
+| [0x14670](0x14670.c) | `<EXTERNAL>::ERR_get_next_error_library` | 通过过程链接表转发对 ERR\_get\_next\_error\_library 的调用。 | 已注释 | — |
+| [0x1467c](0x1467c.c) | `<EXTERNAL>::BN_nnmod` | 通过过程链接表转发对 BN\_nnmod 的调用。 | 已注释 | — |
+| [0x14688](0x14688.c) | `<EXTERNAL>::EC_GROUP_free` | 通过过程链接表转发对 EC\_GROUP\_free 的调用。 | 已注释 | — |
+| [0x14694](0x14694.c) | `<EXTERNAL>::EVP_PKEY_meth_set_keygen` | 通过过程链接表转发对 EVP\_PKEY\_meth\_set\_keygen 的调用。 | 已注释 | — |
+| [0x146a0](0x146a0.c) | `<EXTERNAL>::PKCS8_pkey_set0` | 通过过程链接表转发对 PKCS8\_pkey\_set0 的调用。 | 已注释 | — |
+| [0x146b8](0x146b8.c) | `<EXTERNAL>::d2i_ASN1_INTEGER` | 通过过程链接表转发对 d2i\_ASN1\_INTEGER 的调用。 | 已注释 | — |
+| [0x146c4](0x146c4.c) | `<EXTERNAL>::ENGINE_set_pkey_meths` | 通过过程链接表转发对 ENGINE\_set\_pkey\_meths 的调用。 | 已注释 | — |
+| [0x146d0](0x146d0.c) | `<EXTERNAL>::BN_CTX_end` | 通过过程链接表转发对 BN\_CTX\_end 的调用。 | 已注释 | — |
+| [0x146dc](0x146dc.c) | `<EXTERNAL>::string_to_hex` | 通过过程链接表转发对 string\_to\_hex 的调用。 | 已注释 | — |
+| [0x146e8](0x146e8.c) | `<EXTERNAL>::EVP_MD_type` | 通过过程链接表转发对 EVP\_MD\_type 的调用。 | 已注释 | — |
+| [0x146f4](0x146f4.c) | `<EXTERNAL>::ASN1_STRING_new` | 通过过程链接表转发对 ASN1\_STRING\_new 的调用。 | 已注释 | — |
+| [0x14700](0x14700.c) | `<EXTERNAL>::EC_KEY_new` | 通过过程链接表转发对 EC\_KEY\_new 的调用。 | 已注释 | — |
+| [0x1470c](0x1470c.c) | `<EXTERNAL>::BN_new` | 通过过程链接表转发对 BN\_new 的调用。 | 已注释 | — |
+| [0x14718](0x14718.c) | `<EXTERNAL>::EC_KEY_set_public_key` | 通过过程链接表转发对 EC\_KEY\_set\_public\_key 的调用。 | 已注释 | — |
+| [0x14724](0x14724.c) | `<EXTERNAL>::ASN1_INTEGER_free` | 通过过程链接表转发对 ASN1\_INTEGER\_free 的调用。 | 已注释 | — |
+| [0x14730](0x14730.c) | `<EXTERNAL>::BN_CTX_new` | 通过过程链接表转发对 BN\_CTX\_new 的调用。 | 已注释 | — |
+| [0x1473c](0x1473c.c) | `<EXTERNAL>::CRYPTO_set_add_lock_callback` | 通过过程链接表转发对 CRYPTO\_set\_add\_lock\_callback 的调用。 | 已注释 | — |
+| [0x14748](0x14748.c) | `<EXTERNAL>::ENGINE_register_ciphers` | 通过过程链接表转发对 ENGINE\_register\_ciphers 的调用。 | 已注释 | — |
+| [0x14754](0x14754.c) | `<EXTERNAL>::EVP_PKEY_meth_set_signctx` | 通过过程链接表转发对 EVP\_PKEY\_meth\_set\_signctx 的调用。 | 已注释 | — |
+| [0x14760](0x14760.c) | `<EXTERNAL>::PKCS7_SIGNER_INFO_get0_algs` | 通过过程链接表转发对 PKCS7\_SIGNER\_INFO\_get0\_algs 的调用。 | 已注释 | — |
+| [0x1476c](0x1476c.c) | `<EXTERNAL>::CRYPTO_set_mem_functions` | 通过过程链接表转发对 CRYPTO\_set\_mem\_functions 的调用。 | 已注释 | — |
+| [0x14778](0x14778.c) | `<EXTERNAL>::ENGINE_set_ciphers` | 通过过程链接表转发对 ENGINE\_set\_ciphers 的调用。 | 已注释 | — |
+| [0x14784](0x14784.c) | `<EXTERNAL>::ASN1_STRING_data` | 通过过程链接表转发对 ASN1\_STRING\_data 的调用。 | 已注释 | — |
+| [0x14790](0x14790.c) | `<EXTERNAL>::EC_GROUP_new_curve_GFp` | 通过过程链接表转发对 EC\_GROUP\_new\_curve\_GFp 的调用。 | 已注释 | — |
+| [0x1479c](0x1479c.c) | `<EXTERNAL>::EVP_PKEY_free` | 通过过程链接表转发对 EVP\_PKEY\_free 的调用。 | 已注释 | — |
+| [0x147a8](0x147a8.c) | `<EXTERNAL>::EC_GROUP_set_generator` | 通过过程链接表转发对 EC\_GROUP\_set\_generator 的调用。 | 已注释 | — |
+| [0x147b4](0x147b4.c) | `<EXTERNAL>::PKCS8_pkey_get0` | 通过过程链接表转发对 PKCS8\_pkey\_get0 的调用。 | 已注释 | — |
+| [0x147c0](0x147c0.c) | `<EXTERNAL>::fwrite` | 通过过程链接表转发对 fwrite 的调用。 | 已注释 | — |
+| [0x147cc](0x147cc.c) | `<EXTERNAL>::ENGINE_set_name` | 通过过程链接表转发对 ENGINE\_set\_name 的调用。 | 已注释 | — |
+| [0x147d8](0x147d8.c) | `<EXTERNAL>::ASN1_INTEGER_to_BN` | 通过过程链接表转发对 ASN1\_INTEGER\_to\_BN 的调用。 | 已注释 | — |
+| [0x147e4](0x147e4.c) | `<EXTERNAL>::ENGINE_set_digests` | 通过过程链接表转发对 ENGINE\_set\_digests 的调用。 | 已注释 | — |
+| [0x147f0](0x147f0.c) | `<EXTERNAL>::X509_ALGOR_get0` | 通过过程链接表转发对 X509\_ALGOR\_get0 的调用。 | 已注释 | — |
+| [0x147fc](0x147fc.c) | `<EXTERNAL>::PKCS7_RECIP_INFO_get0_alg` | 通过过程链接表转发对 PKCS7\_RECIP\_INFO\_get0\_alg 的调用。 | 已注释 | — |
+| [0x14808](0x14808.c) | `<EXTERNAL>::BN_dec2bn` | 通过过程链接表转发对 BN\_dec2bn 的调用。 | 已注释 | — |
+| [0x14814](0x14814.c) | `<EXTERNAL>::malloc` | 通过过程链接表转发对 malloc 的调用。 | 已注释 | — |
+| [0x14820](0x14820.c) | `<EXTERNAL>::DH_compute_key` | 通过过程链接表转发对 DH\_compute\_key 的调用。 | 已注释 | — |
+| [0x1482c](0x1482c.c) | `<EXTERNAL>::EC_GROUP_set_curve_name` | 通过过程链接表转发对 EC\_GROUP\_set\_curve\_name 的调用。 | 已注释 | — |
+| [0x14838](0x14838.c) | `<EXTERNAL>::EC_POINT_new` | 通过过程链接表转发对 EC\_POINT\_new 的调用。 | 已注释 | — |
+| [0x14844](0x14844.c) | `<EXTERNAL>::BN_mod_add` | 通过过程链接表转发对 BN\_mod\_add 的调用。 | 已注释 | — |
+| [0x14850](0x14850.c) | `<EXTERNAL>::BIO_printf` | 通过过程链接表转发对 BIO\_printf 的调用。 | 已注释 | — |
+| [0x1485c](0x1485c.c) | `<EXTERNAL>::BN_dup` | 通过过程链接表转发对 BN\_dup 的调用。 | 已注释 | — |
+| [0x14868](0x14868.c) | `<EXTERNAL>::EVP_PKEY_meth_set_sign` | 通过过程链接表转发对 EVP\_PKEY\_meth\_set\_sign 的调用。 | 已注释 | — |
+| [0x14874](0x14874.c) | `<EXTERNAL>::d2i_ASN1_OBJECT` | 通过过程链接表转发对 d2i\_ASN1\_OBJECT 的调用。 | 已注释 | — |
+| [0x14880](0x14880.c) | `<EXTERNAL>::X509_PUBKEY_set` | 通过过程链接表转发对 X509\_PUBKEY\_set 的调用。 | 已注释 | — |
+| [0x1488c](0x1488c.c) | `<EXTERNAL>::i2d_ASN1_INTEGER` | 通过过程链接表转发对 i2d\_ASN1\_INTEGER 的调用。 | 已注释 | — |
+| [0x14898](0x14898.c) | `<EXTERNAL>::ENGINE_set_ctrl_function` | 通过过程链接表转发对 ENGINE\_set\_ctrl\_function 的调用。 | 已注释 | — |
+| [0x148a4](0x148a4.c) | `<EXTERNAL>::ENGINE_set_destroy_function` | 通过过程链接表转发对 ENGINE\_set\_destroy\_function 的调用。 | 已注释 | — |
+| [0x148b0](0x148b0.c) | `<EXTERNAL>::memmove` | 通过过程链接表转发对 memmove 的调用。 | 已注释 | — |
+| [0x148bc](0x148bc.c) | `<EXTERNAL>::ERR_load_strings` | 通过过程链接表转发对 ERR\_load\_strings 的调用。 | 已注释 | — |
+| [0x148c8](0x148c8.c) | `<EXTERNAL>::OBJ_nid2obj` | 通过过程链接表转发对 OBJ\_nid2obj 的调用。 | 已注释 | — |
+| [0x148d4](0x148d4.c) | `<EXTERNAL>::BN_sub` | 通过过程链接表转发对 BN\_sub 的调用。 | 已注释 | — |
+| [0x148e0](0x148e0.c) | `<EXTERNAL>::puts` | 通过过程链接表转发对 puts 的调用。 | 已注释 | — |
+| [0x148ec](0x148ec.c) | `<EXTERNAL>::X509_PUBKEY_get` | 通过过程链接表转发对 X509\_PUBKEY\_get 的调用。 | 已注释 | — |
+| [0x148f8](0x148f8.c) | `<EXTERNAL>::EVP_PKEY_new` | 通过过程链接表转发对 EVP\_PKEY\_new 的调用。 | 已注释 | — |
+| [0x14904](0x14904.c) | `<EXTERNAL>::EVP_PKEY_CTX_ctrl` | 通过过程链接表转发对 EVP\_PKEY\_CTX\_ctrl 的调用。 | 已注释 | — |
+| [0x14910](0x14910.c) | `<EXTERNAL>::ASN1_BIT_STRING_free` | 通过过程链接表转发对 ASN1\_BIT\_STRING\_free 的调用。 | 已注释 | — |
+| [0x1491c](0x1491c.c) | `<EXTERNAL>::EC_POINT_mul` | 通过过程链接表转发对 EC\_POINT\_mul 的调用。 | 已注释 | — |
+| [0x14928](0x14928.c) | `<EXTERNAL>::CMS_RecipientInfo_ktri_get0_algs` | 通过过程链接表转发对 CMS\_RecipientInfo\_ktri\_get0\_algs 的调用。 | 已注释 | — |
+| [0x14934](0x14934.c) | `<EXTERNAL>::BN_CTX_start` | 通过过程链接表转发对 BN\_CTX\_start 的调用。 | 已注释 | — |
+| [0x14940](0x14940.c) | `<EXTERNAL>::EC_GROUP_get_curve_name` | 通过过程链接表转发对 EC\_GROUP\_get\_curve\_name 的调用。 | 已注释 | — |
+| [0x1494c](0x1494c.c) | `<EXTERNAL>::BN_CTX_get` | 通过过程链接表转发对 BN\_CTX\_get 的调用。 | 已注释 | — |
+| [0x14958](0x14958.c) | `<EXTERNAL>::CRYPTO_set_ex_data_implementation` | 通过过程链接表转发对 CRYPTO\_set\_ex\_data\_implementation 的调用。 | 已注释 | — |
+| [0x14964](0x14964.c) | `<EXTERNAL>::ASN1_STRING_set` | 通过过程链接表转发对 ASN1\_STRING\_set 的调用。 | 已注释 | — |
+| [0x14970](0x14970.c) | `<EXTERNAL>::EVP_PKEY_copy_parameters` | 通过过程链接表转发对 EVP\_PKEY\_copy\_parameters 的调用。 | 已注释 | — |
+| [0x1497c](0x1497c.c) | `<EXTERNAL>::EVP_DigestFinal_ex` | 通过过程链接表转发对 EVP\_DigestFinal\_ex 的调用。 | 已注释 | — |
+| [0x14988](0x14988.c) | `<EXTERNAL>::EVP_PKEY_assign` | 通过过程链接表转发对 EVP\_PKEY\_assign 的调用。 | 已注释 | — |
+| [0x14994](0x14994.c) | `<EXTERNAL>::EVP_PKEY_meth_set_paramgen` | 通过过程链接表转发对 EVP\_PKEY\_meth\_set\_paramgen 的调用。 | 已注释 | — |
+| [0x149a0](0x149a0.c) | `<EXTERNAL>::EC_KEY_set_group` | 通过过程链接表转发对 EC\_KEY\_set\_group 的调用。 | 已注释 | — |
+| [0x149ac](0x149ac.c) | `<EXTERNAL>::BN_print` | 通过过程链接表转发对 BN\_print 的调用。 | 已注释 | — |
+| [0x149b8](0x149b8.c) | `<EXTERNAL>::ASN1_STRING_free` | 通过过程链接表转发对 ASN1\_STRING\_free 的调用。 | 已注释 | — |
+| [0x149c4](0x149c4.c) | `<EXTERNAL>::ERR_unload_strings` | 通过过程链接表转发对 ERR\_unload\_strings 的调用。 | 已注释 | — |
+| [0x149d0](0x149d0.c) | `<EXTERNAL>::DH_free` | 通过过程链接表转发对 DH\_free 的调用。 | 已注释 | — |
+| [0x149dc](0x149dc.c) | `<EXTERNAL>::EVP_PKEY_CTX_get0_peerkey` | 通过过程链接表转发对 EVP\_PKEY\_CTX\_get0\_peerkey 的调用。 | 已注释 | — |
+| [0x149e8](0x149e8.c) | `<EXTERNAL>::EVP_PKEY_CTX_get_data` | 通过过程链接表转发对 EVP\_PKEY\_CTX\_get\_data 的调用。 | 已注释 | — |
+| [0x149f4](0x149f4.c) | `<EXTERNAL>::BN_free` | 通过过程链接表转发对 BN\_free 的调用。 | 已注释 | — |
+| [0x14a00](0x14a00.c) | `<EXTERNAL>::BN_mod_exp` | 通过过程链接表转发对 BN\_mod\_exp 的调用。 | 已注释 | — |
+| [0x14a0c](0x14a0c.c) | `<EXTERNAL>::ASN1_TYPE_get` | 通过过程链接表转发对 ASN1\_TYPE\_get 的调用。 | 已注释 | — |
+| [0x14a18](0x14a18.c) | `<EXTERNAL>::strcmp` | 通过过程链接表转发对 strcmp 的调用。 | 已注释 | — |
+| [0x14a24](0x14a24.c) | `<EXTERNAL>::BN_to_ASN1_INTEGER` | 通过过程链接表转发对 BN\_to\_ASN1\_INTEGER 的调用。 | 已注释 | — |
+| [0x14a30](0x14a30.c) | `<EXTERNAL>::BN_copy` | 通过过程链接表转发对 BN\_copy 的调用。 | 已注释 | — |
+| [0x14a3c](0x14a3c.c) | `<EXTERNAL>::EC_GROUP_get_order` | 通过过程链接表转发对 EC\_GROUP\_get\_order 的调用。 | 已注释 | — |
+| [0x14a48](0x14a48.c) | `<EXTERNAL>::ERR_put_error` | 通过过程链接表转发对 ERR\_put\_error 的调用。 | 已注释 | — |
+| [0x14a54](0x14a54.c) | `<EXTERNAL>::X509_PUBKEY_get0_param` | 通过过程链接表转发对 X509\_PUBKEY\_get0\_param 的调用。 | 已注释 | — |
+| [0x14a60](0x14a60.c) | `<EXTERNAL>::ASN1_OBJECT_free` | 通过过程链接表转发对 ASN1\_OBJECT\_free 的调用。 | 已注释 | — |
+| [0x14a6c](0x14a6c.c) | `<EXTERNAL>::OBJ_obj2nid` | 通过过程链接表转发对 OBJ\_obj2nid 的调用。 | 已注释 | — |
+| [0x14a78](0x14a78.c) | `<EXTERNAL>::BN_div` | 通过过程链接表转发对 BN\_div 的调用。 | 已注释 | — |
+| [0x14a84](0x14a84.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
+| [0x14a90](0x14a90.c) | `<EXTERNAL>::EC_POINT_free` | 通过过程链接表转发对 EC\_POINT\_free 的调用。 | 已注释 | — |
+| [0x14a9c](0x14a9c.c) | `<EXTERNAL>::BN_cmp` | 通过过程链接表转发对 BN\_cmp 的调用。 | 已注释 | — |
+| [0x14aa8](0x14aa8.c) | `<EXTERNAL>::CMS_SignerInfo_get0_algs` | 通过过程链接表转发对 CMS\_SignerInfo\_get0\_algs 的调用。 | 已注释 | — |
+| [0x14ab4](0x14ab4.c) | `<EXTERNAL>::EC_KEY_get0_private_key` | 通过过程链接表转发对 EC\_KEY\_get0\_private\_key 的调用。 | 已注释 | — |
+| [0x14ac0](0x14ac0.c) | `<EXTERNAL>::EVP_PKEY_asn1_set_ctrl` | 通过过程链接表转发对 EVP\_PKEY\_asn1\_set\_ctrl 的调用。 | 已注释 | — |
+| [0x14acc](0x14acc.c) | `<EXTERNAL>::BN_mod_mul` | 通过过程链接表转发对 BN\_mod\_mul 的调用。 | 已注释 | — |
+| [0x14ad8](0x14ad8.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
+| [0x14afc](0x14afc.c) | `FUN_00014afc` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x14bac](0x14bac.c) | `_FINI_0` | 功能未能确认；函数体调用了 FUN\_00014afc。 | 待确认 | — |
+| [0x14c14](0x14c14.c) | `_INIT_0` | 功能未能确认；可见对 \_Jv\_RegisterClasses 的调用。 | 待确认 | — |
+| [0x14c5c](0x14c5c.c) | `ERR_load_GOST_strings` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_load\_strings 的调用。 | 待确认 | — |
+| [0x14cd8](0x14cd8.c) | `ERR_unload_GOST_strings` | 功能未能确认；可见对 ERR\_unload\_strings 的调用。 | 待确认 | — |
+| [0x14d30](0x14d30.c) | `ERR_GOST_error` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
+| [0x14d8c](0x14d8c.c) | `FUN_00014d8c` | 功能未能确认；可见对 EC\_KEY\_get0\_private\_key、EC\_KEY\_get0\_group 的调用。 | 待确认 | — |
+| [0x14f78](0x14f78.c) | `pkey_gost2001_derive` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_pkey、EVP\_PKEY\_CTX\_get0\_peerkey 的调用。 | 待确认 | — |
+| [0x15020](0x15020.c) | `pkey_GOST01cp_encrypt` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_pkey、EVP\_PKEY\_CTX\_get\_data 的调用。 | 待确认 | — |
+| [0x15440](0x15440.c) | `pkey_GOST01cp_decrypt` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_pkey、d2i\_GOST\_KEY\_TRANSPORT 的调用。 | 待确认 | — |
+| [0x15770](0x15770.c) | `fill_GOST2001_params` | 功能未能确认；可见对 BN\_CTX\_new、ERR\_GOST\_error 的调用。 | 待确认 | — |
+| [0x15af0](0x15af0.c) | `gost2001_do_sign` | 功能未能确认；可见对 hashsum2bn、BN\_CTX\_new 的调用。 | 待确认 | — |
+| [0x16120](0x16120.c) | `gost2001_do_verify` | 功能未能确认；可见对 BN\_CTX\_new、EC\_KEY\_get0\_group 的调用。 | 待确认 | — |
+| [0x165bc](0x165bc.c) | `gost2001_compute_public` | 功能未能确认；可见对 EC\_KEY\_get0\_group、ERR\_GOST\_error 的调用。 | 待确认 | — |
+| [0x16734](0x16734.c) | `gost2001_keygen` | 功能未能确认；可见对 BN\_new、EC\_KEY\_get0\_group 的调用。 | 待确认 | — |
+| [0x1685c](0x1685c.c) | `gostcrypt` | 功能未能确认。 | 待确认 | — |
+| [0x171a4](0x171a4.c) | `gostdecrypt` | 功能未能确认。 | 待确认 | — |
+| [0x17aec](0x17aec.c) | `gost_enc` | 功能未能确认；可见对 gostcrypt 的调用。 | 待确认 | — |
+| [0x17b30](0x17b30.c) | `gost_dec` | 功能未能确认；可见对 gostdecrypt 的调用。 | 待确认 | — |
+| [0x17b74](0x17b74.c) | `gost_enc_cfb` | 功能未能确认；可见对 gostcrypt 的调用。 | 待确认 | — |
+| [0x17c80](0x17c80.c) | `gost_dec_cfb` | 功能未能确认；可见对 gostcrypt 的调用。 | 待确认 | — |
+| [0x17d8c](0x17d8c.c) | `gost_key` | 功能未能确认。 | 待确认 | — |
+| [0x17eb8](0x17eb8.c) | `gost_enc_with_key` | 功能未能确认；可见对 gost\_key、gostcrypt 的调用。 | 待确认 | — |
+| [0x17ee0](0x17ee0.c) | `gost_get_key` | 功能未能确认。 | 待确认 | — |
+| [0x18004](0x18004.c) | `gost_init` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0x180a0](0x180a0.c) | `gost_destroy` | 按字节填充内存（memset）。 | 已注释 | — |
+| [0x180ac](0x180ac.c) | `mac_block` | 功能未能确认。 | 待确认 | — |
+| [0x18670](0x18670.c) | `get_mac` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0x18768](0x18768.c) | `gost_mac` | 功能未能确认；可见对 mac\_block、memcpy 的调用。 | 待确认 | — |
+| [0x18860](0x18860.c) | `gost_mac_iv` | 功能未能确认；可见对 mac\_block、memcpy 的调用。 | 待确认 | — |
+| [0x18960](0x18960.c) | `cryptopro_key_meshing` | 功能未能确认；可见对 gost\_dec、gost\_key 的调用。 | 待确认 | — |
+| [0x189cc](0x189cc.c) | `FUN_000189cc` | 功能未能确认；可见对 DH\_new、BN\_dup 的调用。 | 待确认 | — |
+| [0x18af4](0x18af4.c) | `pkey_gost94_derive` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_peerkey、EVP\_PKEY\_CTX\_get0\_pkey 的调用。 | 待确认 | — |
+| [0x18b40](0x18b40.c) | `pkey_GOST94cp_encrypt` | 功能未能确认；可见对 get\_encryption\_params、EVP\_PKEY\_CTX\_get0\_pkey 的调用。 | 待确认 | — |
+| [0x18fa8](0x18fa8.c) | `pkey_GOST94cp_decrypt` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_pkey、d2i\_GOST\_KEY\_TRANSPORT 的调用。 | 待确认 | — |
+| [0x192d0](0x192d0.c) | `FUN_000192d0` | 功能未能确认；可见对 EVP\_PKEY\_get0、BN\_cmp 的调用。 | 待确认 | — |
+| [0x19338](0x19338.c) | `FUN_00019338` | 功能未能确认；可见对 EVP\_PKEY\_get0、BN\_cmp 的调用。 | 待确认 | — |
+| [0x19368](0x19368.c) | `FUN_00019368` | 功能未能确认；可见对 EVP\_PKEY\_get0 的调用。 | 待确认 | — |
+| [0x193a0](0x193a0.c) | `FUN_000193a0` | 功能未能确认；可见对 EVP\_PKEY\_get0、EC\_KEY\_get0\_group 的调用。 | 待确认 | — |
+| [0x193c8](0x193c8.c) | `FUN_000193c8` | 功能未能确认；可见对 EVP\_PKEY\_get0、EC\_KEY\_get0\_group 的调用。 | 待确认 | — |
+| [0x19400](0x19400.c) | `FUN_00019400` | 功能未能确认；可见对 EVP\_PKEY\_get0、EC\_KEY\_get0\_public\_key 的调用。 | 待确认 | — |
+| [0x19480](0x19480.c) | `FUN_00019480` | 功能未能确认；可见对 X509\_ALGOR\_get0、ERR\_GOST\_error 的调用。 | 待确认 | — |
+| [0x19628](0x19628.c) | `FUN_00019628` | 功能未能确认；可见对 X509\_PUBKEY\_get0\_param、OBJ\_obj2nid 的调用。 | 待确认 | — |
+| [0x19860](0x19860.c) | `FUN_00019860` | 功能未能确认；可见对 EVP\_PKEY\_get0、EVP\_PKEY\_base\_id 的调用。 | 待确认 | — |
+| [0x199f4](0x199f4.c) | `FUN_000199f4` | 功能未能确认；可见对 EVP\_PKEY\_get0、d2i\_ASN1\_OBJECT 的调用。 | 待确认 | — |
+| [0x19a98](0x19a98.c) | `FUN_00019a98` | 功能未能确认；可见对 EVP\_PKEY\_get0、d2i\_ASN1\_OBJECT 的调用。 | 待确认 | — |
+| [0x19b4c](0x19b4c.c) | `FUN_00019b4c` | 功能未能确认；可见对 X509\_PUBKEY\_get0\_param、OBJ\_obj2nid 的调用。 | 待确认 | — |
+| [0x19cb0](0x19cb0.c) | `FUN_00019cb0` | 功能未能确认；可见对 EVP\_PKEY\_get0、EVP\_PKEY\_base\_id 的调用。 | 待确认 | — |
+| [0x19dec](0x19dec.c) | `FUN_00019dec` | 功能未能确认；可见对 PKCS8\_pkey\_get0、d2i\_ASN1\_OCTET\_STRING 的调用。 | 待确认 | — |
+| [0x1a040](0x1a040.c) | `gost94_nid_by_params` | 功能未能确认；可见对 BN\_new、BN\_dec2bn 的调用。 | 待确认 | — |
+| [0x1a0d8](0x1a0d8.c) | `FUN_0001a0d8` | 功能未能确认；可见对 ASN1\_STRING\_new、GOST\_KEY\_PARAMS\_new 的调用。 | 待确认 | — |
+| [0x1a21c](0x1a21c.c) | `FUN_0001a21c` | 功能未能确认；可见对 EVP\_PKEY\_get0、EVP\_PKEY\_base\_id 的调用。 | 待确认 | — |
+| [0x1a6c4](0x1a6c4.c) | `FUN_0001a6c4` | 功能未能确认；可见对 EVP\_PKEY\_get0、EVP\_PKEY\_base\_id 的调用。 | 待确认 | — |
+| [0x1a818](0x1a818.c) | `gost_get0_priv_key` | 功能未能确认；可见对 EVP\_PKEY\_base\_id、EVP\_PKEY\_get0 的调用。 | 待确认 | — |
+| [0x1a878](0x1a878.c) | `FUN_0001a878` | 功能未能确认；可见对 BIO\_indent、BIO\_printf 的调用。 | 待确认 | — |
+| [0x1aad0](0x1aad0.c) | `FUN_0001aad0` | 功能未能确认；可见对 BIO\_indent、BIO\_printf 的调用。 | 待确认 | — |
+| [0x1abdc](0x1abdc.c) | `FUN_0001abdc` | 功能未能确认；可见对 EVP\_PKEY\_base\_id、OBJ\_nid2obj 的调用。 | 待确认 | — |
+| [0x1ac6c](0x1ac6c.c) | `FUN_0001ac6c` | 功能未能确认；可见对 EVP\_PKEY\_get0、gost94\_nid\_by\_params 的调用。 | 待确认 | — |
+| [0x1acc0](0x1acc0.c) | `FUN_0001acc0` | 功能未能确认；可见对 EVP\_PKEY\_get0、EC\_KEY\_get0\_group 的调用。 | 待确认 | — |
+| [0x1ad20](0x1ad20.c) | `FUN_0001ad20` | 功能未能确认；可见对 EVP\_PKEY\_get0、BIO\_indent 的调用。 | 待确认 | — |
+| [0x1adc8](0x1adc8.c) | `FUN_0001adc8` | 功能未能确认；可见对 BN\_CTX\_new、ERR\_GOST\_error 的调用。 | 待确认 | — |
+| [0x1afc8](0x1afc8.c) | `register_ameth_gost` | 注册 ameth\_gost。 | 已注释 | — |
+| [0x1b250](0x1b250.c) | `d2i_GOST_KEY_TRANSPORT` | 将调用转交给 ASN1\_item\_d2i。 | 已注释 | — |
+| [0x1b26c](0x1b26c.c) | `i2d_GOST_KEY_TRANSPORT` | 将调用转交给 ASN1\_item\_i2d。 | 已注释 | — |
+| [0x1b288](0x1b288.c) | `GOST_KEY_TRANSPORT_new` | 将调用转交给 ASN1\_item\_new。 | 已注释 | — |
+| [0x1b2a4](0x1b2a4.c) | `GOST_KEY_TRANSPORT_free` | 将调用转交给 ASN1\_item\_free。 | 已注释 | — |
+| [0x1b2c0](0x1b2c0.c) | `d2i_GOST_KEY_INFO` | 将调用转交给 ASN1\_item\_d2i。 | 已注释 | — |
+| [0x1b2dc](0x1b2dc.c) | `i2d_GOST_KEY_INFO` | 将调用转交给 ASN1\_item\_i2d。 | 已注释 | — |
+| [0x1b2f8](0x1b2f8.c) | `GOST_KEY_INFO_new` | 将调用转交给 ASN1\_item\_new。 | 已注释 | — |
+| [0x1b314](0x1b314.c) | `GOST_KEY_INFO_free` | 将调用转交给 ASN1\_item\_free。 | 已注释 | — |
+| [0x1b330](0x1b330.c) | `d2i_GOST_KEY_AGREEMENT_INFO` | 将调用转交给 ASN1\_item\_d2i。 | 已注释 | — |
+| [0x1b34c](0x1b34c.c) | `i2d_GOST_KEY_AGREEMENT_INFO` | 将调用转交给 ASN1\_item\_i2d。 | 已注释 | — |
+| [0x1b368](0x1b368.c) | `GOST_KEY_AGREEMENT_INFO_new` | 将调用转交给 ASN1\_item\_new。 | 已注释 | — |
+| [0x1b384](0x1b384.c) | `GOST_KEY_AGREEMENT_INFO_free` | 将调用转交给 ASN1\_item\_free。 | 已注释 | — |
+| [0x1b3a0](0x1b3a0.c) | `d2i_GOST_KEY_PARAMS` | 将调用转交给 ASN1\_item\_d2i。 | 已注释 | — |
+| [0x1b3bc](0x1b3bc.c) | `i2d_GOST_KEY_PARAMS` | 将调用转交给 ASN1\_item\_i2d。 | 已注释 | — |
+| [0x1b3d8](0x1b3d8.c) | `GOST_KEY_PARAMS_new` | 将调用转交给 ASN1\_item\_new。 | 已注释 | — |
+| [0x1b3f4](0x1b3f4.c) | `GOST_KEY_PARAMS_free` | 将调用转交给 ASN1\_item\_free。 | 已注释 | — |
+| [0x1b410](0x1b410.c) | `d2i_GOST_CIPHER_PARAMS` | 将调用转交给 ASN1\_item\_d2i。 | 已注释 | — |
+| [0x1b42c](0x1b42c.c) | `i2d_GOST_CIPHER_PARAMS` | 将调用转交给 ASN1\_item\_i2d。 | 已注释 | — |
+| [0x1b448](0x1b448.c) | `GOST_CIPHER_PARAMS_new` | 将调用转交给 ASN1\_item\_new。 | 已注释 | — |
+| [0x1b464](0x1b464.c) | `GOST_CIPHER_PARAMS_free` | 将调用转交给 ASN1\_item\_free。 | 已注释 | — |
+| [0x1b480](0x1b480.c) | `d2i_GOST_CLIENT_KEY_EXCHANGE_PARAMS` | 将调用转交给 ASN1\_item\_d2i。 | 已注释 | — |
+| [0x1b49c](0x1b49c.c) | `i2d_GOST_CLIENT_KEY_EXCHANGE_PARAMS` | 将调用转交给 ASN1\_item\_i2d。 | 已注释 | — |
+| [0x1b4b8](0x1b4b8.c) | `GOST_CLIENT_KEY_EXCHANGE_PARAMS_new` | 将调用转交给 ASN1\_item\_new。 | 已注释 | — |
+| [0x1b4d4](0x1b4d4.c) | `GOST_CLIENT_KEY_EXCHANGE_PARAMS_free` | 将调用转交给 ASN1\_item\_free。 | 已注释 | — |
+| [0x1b50c](0x1b50c.c) | `FUN_0001b50c` | 功能未能确认；可见对 GOST\_CIPHER\_PARAMS\_new、ERR\_GOST\_error 的调用。 | 待确认 | — |
+| [0x1b6c8](0x1b6c8.c) | `FUN_0001b6c8` | 功能未能确认；可见对 cryptopro\_key\_meshing、gostcrypt 的调用。 | 待确认 | — |
+| [0x1b814](0x1b814.c) | `FUN_0001b814` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x50 处的操作。 | 待确认 | — |
+| [0x1bb78](0x1bb78.c) | `FUN_0001bb78` | 功能未能确认；可见对 gost\_init、gost\_key 的调用。 | 待确认 | — |
+| [0x1c6e8](0x1c6e8.c) | `get_encryption_params` | 读取 encryption\_params。 | 已注释 | — |
+| [0x1c7d8](0x1c7d8.c) | `FUN_0001c7d8` | 功能未能确认；可见对 get\_encryption\_params、gost\_init 的调用。 | 待确认 | — |
+| [0x1c890](0x1c890.c) | `FUN_0001c890` | 功能未能确认；可见对 ASN1\_TYPE\_get、d2i\_GOST\_CIPHER\_PARAMS 的调用。 | 待确认 | — |
+| [0x1c998](0x1c998.c) | `gost_param_free` | 功能未能确认；可见对 CRYPTO\_free 的调用。 | 待确认 | — |
+| [0x1c9c4](0x1c9c4.c) | `get_gost_engine_param` | 读取 gost\_engine\_param。 | 已注释 | — |
+| [0x1ca18](0x1ca18.c) | `gost_set_default_param` | 功能未能确认；可见对 getenv、CRYPTO\_free 的调用。 | 待确认 | — |
+| [0x1ca90](0x1ca90.c) | `gost_control_func` | 功能未能确认；可见对 gost\_set\_default\_param 的调用。 | 待确认 | — |
+| [0x1cd08](0x1cd08.c) | `FUN_0001cd08` | 功能未能确认；可见对 gost\_param\_free 的调用。 | 待确认 | — |
+| [0x1cd40](0x1cd40.c) | `bind_engine` | 功能未能确认；可见对 ENGINE\_get\_static\_state、CRYPTO\_set\_mem\_functions 的调用。 | 待确认 | — |
+| [0x1d198](0x1d198.c) | `v_check` | 功能未能确认；检查条件 param\_1 &lt; 0x20000。 | 待确认 | — |
+| [0x1d1a8](0x1d1a8.c) | `FUN_0001d1a8` | 功能未能确认；可见对 gost\_enc\_with\_key、memmove 的调用。 | 待确认 | — |
+| [0x1dd98](0x1dd98.c) | `init_gost_hash_ctx` | 初始化 gost\_hash\_ctx。 | 已注释 | — |
+| [0x1ddd8](0x1ddd8.c) | `done_gost_hash_ctx` | 释放堆内存（free）。 | 已注释 | — |
+| [0x1dde0](0x1dde0.c) | `start_hash` | 启动 hash。 | 已注释 | — |
+| [0x1de30](0x1de30.c) | `hash_block` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
+| [0x1dfb0](0x1dfb0.c) | `finish_hash` | 功能未能确认；可见对 memcpy、CARRY4 的调用。 | 待确认 | — |
+| [0x1e188](0x1e188.c) | `keyDiversifyCryptoPro` | 功能未能确认；可见对 gost\_key、gost\_enc\_cfb 的调用。 | 待确认 | — |
+| [0x1e2bc](0x1e2bc.c) | `keyWrapCryptoPro` | 功能未能确认；可见对 keyDiversifyCryptoPro、gost\_key 的调用。 | 待确认 | — |
+| [0x1e33c](0x1e33c.c) | `keyUnwrapCryptoPro` | 功能未能确认；可见对 keyDiversifyCryptoPro、gost\_key 的调用。 | 待确认 | — |
+| [0x1e3e0](0x1e3e0.c) | `FUN_0001e3e0` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
+| [0x1e490](0x1e490.c) | `FUN_0001e490` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get\_data、CRYPTO\_free 的调用。 | 待确认 | — |
+| [0x1e4c8](0x1e4c8.c) | `FUN_0001e4c8` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_pkey、CRYPTO\_malloc 的调用。 | 待确认 | — |
+| [0x1e5cc](0x1e5cc.c) | `FUN_0001e5cc` | 功能未能确认；可见对 EVP\_DigestFinal\_ex 的调用。 | 待确认 | — |
+| [0x1e610](0x1e610.c) | `FUN_0001e610` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get\_data、EVP\_MD\_type 的调用。 | 待确认 | — |
+| [0x1e7e4](0x1e7e4.c) | `FUN_0001e7e4` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get\_data、EVP\_MD\_type 的调用。 | 待确认 | — |
+| [0x1e918](0x1e918.c) | `FUN_0001e918` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_pkey、unpack\_cp\_signature 的调用。 | 待确认 | — |
+| [0x1e984](0x1e984.c) | `FUN_0001e984` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_pkey、EVP\_PKEY\_get0 的调用。 | 待确认 | — |
+| [0x1e9f4](0x1e9f4.c) | `FUN_0001e9f4` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_pkey、unpack\_cp\_signature 的调用。 | 待确认 | — |
+| [0x1ea60](0x1ea60.c) | `FUN_0001ea60` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_pkey、EVP\_PKEY\_get0 的调用。 | 待确认 | — |
+| [0x1ead0](0x1ead0.c) | `FUN_0001ead0` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get\_data、ERR\_GOST\_error 的调用。 | 待确认 | — |
+| [0x1eb94](0x1eb94.c) | `FUN_0001eb94` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get\_data、ERR\_GOST\_error 的调用。 | 待确认 | — |
+| [0x1ec18](0x1ec18.c) | `FUN_0001ec18` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get\_data、ERR\_GOST\_error 的调用。 | 待确认 | — |
+| [0x1ec9c](0x1ec9c.c) | `FUN_0001ec9c` | 功能未能确认；可见对 strcmp、strlen 的调用。 | 待确认 | — |
+| [0x1ee1c](0x1ee1c.c) | `FUN_0001ee1c` | 功能未能确认；可见对 strcmp、strlen 的调用。 | 待确认 | — |
+| [0x1efcc](0x1efcc.c) | `FUN_0001efcc` | 功能未能确认；可见对 strlen、EVP\_PKEY\_CTX\_get\_data 的调用。 | 待确认 | — |
+| [0x1f17c](0x1f17c.c) | `FUN_0001f17c` | 功能未能确认；可见对 CRYPTO\_malloc、EVP\_PKEY\_CTX\_set\_data 的调用。 | 待确认 | — |
+| [0x1f200](0x1f200.c) | `FUN_0001f200` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get\_data、ERR\_GOST\_error 的调用。 | 待确认 | — |
+| [0x1f28c](0x1f28c.c) | `FUN_0001f28c` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get\_data、ERR\_GOST\_error 的调用。 | 待确认 | — |
+| [0x1f318](0x1f318.c) | `FUN_0001f318` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_pkey、CRYPTO\_malloc 的调用。 | 待确认 | — |
+| [0x1f404](0x1f404.c) | `register_pmeth_gost` | 注册 pmeth\_gost。 | 已注释 | — |
+| [0x1f6f0](0x1f6f0.c) | `gost94_compute_public` | 功能未能确认；可见对 ERR\_GOST\_error、BN\_CTX\_new 的调用。 | 待确认 | — |
+| [0x1f7c8](0x1f7c8.c) | `fill_GOST94_params` | 功能未能确认；可见对 ERR\_GOST\_error、BN\_free 的调用。 | 待确认 | — |
+| [0x1f8bc](0x1f8bc.c) | `gost_sign_keygen` | 功能未能确认；可见对 BN\_new、ERR\_GOST\_error 的调用。 | 待确认 | — |
+| [0x1f910](0x1f910.c) | `getbnfrombuf` | 功能未能确认；可见对 BN\_bin2bn、BN\_new 的调用。 | 待确认 | — |
+| [0x1f97c](0x1f97c.c) | `unpack_cp_signature` | 功能未能确认；可见对 DSA\_SIG\_new、ERR\_GOST\_error 的调用。 | 待确认 | — |
+| [0x1f9e0](0x1f9e0.c) | `hashsum2bn` | 功能未能确认；可见对 getbnfrombuf 的调用。 | 待确认 | — |
+| [0x1fa18](0x1fa18.c) | `gost_do_sign` | 功能未能确认；可见对 hashsum2bn、BN\_CTX\_new 的调用。 | 待确认 | — |
+| [0x1fc8c](0x1fc8c.c) | `gost_do_verify` | 功能未能确认；可见对 BN\_CTX\_new、ERR\_GOST\_error 的调用。 | 待确认 | — |
+| [0x1ff78](0x1ff78.c) | `store_bignum` | 功能未能确认；可见对 BN\_num\_bits、BN\_bn2bin 的调用。 | 待确认 | — |
+| [0x1ffd4](0x1ffd4.c) | `pack_sign_cp` | 调用 memset 按字节填充内存。 | 已注释 | — |
+| [0x20028](0x20028.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

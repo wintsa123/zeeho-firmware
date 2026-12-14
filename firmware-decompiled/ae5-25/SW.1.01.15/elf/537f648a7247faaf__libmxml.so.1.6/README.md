@@ -1,0 +1,31 @@
+<!-- index_readmes.py -->
+
+# libmxml.so.1.6 · ARM:LE:32:v8 · 537f648a7247
+
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+
+正文 165 · 未确认 98 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+
+原件路径 `filesystems/spsdk/lib/libmxml.so.1.6`
+
+原件 SHA-256 `537f648a7247faafc32853161221796ad83ff4cda2a2384342ba7cbe9ce80e99`
+
+分析输入 SHA-256 `537f648a7247faafc32853161221796ad83ff4cda2a2384342ba7cbe9ce80e99`
+
+## 建议阅读顺序
+
+应用、系统库和驱动 · mxmlLoadFd、mxmlLoadFile、mxmlSAXLoadFd。以下功能依据静态注释推断。
+
+- [0x14228](functions/0x14228.c) 将调用转交给 FUN\_00012f48，不传入参数。
+- [0x14258](functions/0x14258.c) 将调用转交给 FUN\_00012f48，不传入参数。
+- [0x143e8](functions/0x143e8.c) 将调用转交给 FUN\_00012f48，不传入参数。
+
+## 调用线索
+
+[0x14228](functions/0x14228.c) → [0x12f48](functions/0x12f48.c) · [0x14258](functions/0x14258.c) → [0x12f48](functions/0x12f48.c) · [0x143e8](functions/0x143e8.c) → [0x12f48](functions/0x12f48.c) · [0x120d0](functions/0x120d0.c) → [0x123d4](functions/0x123d4.c) · [0x12458](functions/0x12458.c) → [0x123f8](functions/0x123f8.c)
+
+仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
+
+## 待复核
+
+在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。

@@ -1,0 +1,90 @@
+<!-- index_readmes.py -->
+
+# djpeg · ARM:LE:32:v8 · 5003583ba806 函数索引
+
+[上级组件](../README.md) · [机器索引](../decompile-index.json)
+
+正文 72 · 未确认 29 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+
+建议从 0x112b4 → 0x10be8 → 0x112e4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+
+用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
+
+[0x10be8–0x14560](#range-0)
+
+<a id="range-0"></a>
+
+| 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
+| --- | --- | --- | --- | --- |
+| [0x10be8](0x10be8.c) | `_DT_INIT` | 将调用转交给 FUN\_000112e4，不传入参数。 | 已注释 | — |
+| [0x10c08](0x10c08.c) | `<EXTERNAL>::raise` | 通过过程链接表转发对 raise 的调用。 | 已注释 | — |
+| [0x10c14](0x10c14.c) | `<EXTERNAL>::jpeg_stdio_src` | 通过过程链接表转发对 jpeg\_stdio\_src 的调用。 | 已注释 | — |
+| [0x10c20](0x10c20.c) | `<EXTERNAL>::jpeg_skip_scanlines` | 通过过程链接表转发对 jpeg\_skip\_scanlines 的调用。 | 已注释 | — |
+| [0x10c2c](0x10c2c.c) | `<EXTERNAL>::fopen` | 通过过程链接表转发对 fopen 的调用。 | 已注释 | — |
+| [0x10c38](0x10c38.c) | `<EXTERNAL>::fflush` | 通过过程链接表转发对 fflush 的调用。 | 已注释 | — |
+| [0x10c44](0x10c44.c) | `<EXTERNAL>::free` | 通过过程链接表转发对 free 的调用。 | 已注释 | — |
+| [0x10c50](0x10c50.c) | `<EXTERNAL>::ferror` | 通过过程链接表转发对 ferror 的调用。 | 已注释 | — |
+| [0x10c5c](0x10c5c.c) | `<EXTERNAL>::jpeg_add_quant_table` | 通过过程链接表转发对 jpeg\_add\_quant\_table 的调用。 | 已注释 | — |
+| [0x10c68](0x10c68.c) | `<EXTERNAL>::memcpy` | 通过过程链接表转发对 memcpy 的调用。 | 已注释 | — |
+| [0x10c74](0x10c74.c) | `<EXTERNAL>::jpeg_start_decompress` | 通过过程链接表转发对 jpeg\_start\_decompress 的调用。 | 已注释 | — |
+| [0x10c80](0x10c80.c) | `<EXTERNAL>::realloc` | 通过过程链接表转发对 realloc 的调用。 | 已注释 | — |
+| [0x10c90](0x10c90.c) | `<EXTERNAL>::fwrite` | 通过过程链接表转发对 fwrite 的调用。 | 已注释 | — |
+| [0x10c9c](0x10c9c.c) | `<EXTERNAL>::fread` | 通过过程链接表转发对 fread 的调用。 | 已注释 | — |
+| [0x10ca8](0x10ca8.c) | `<EXTERNAL>::jpeg_std_error` | 通过过程链接表转发对 jpeg\_std\_error 的调用。 | 已注释 | — |
+| [0x10cb4](0x10cb4.c) | `<EXTERNAL>::jpeg_destroy_decompress` | 通过过程链接表转发对 jpeg\_destroy\_decompress 的调用。 | 已注释 | — |
+| [0x10cc0](0x10cc0.c) | `<EXTERNAL>::__libc_start_main` | 通过过程链接表转发对 \_\_libc\_start\_main 的调用。 | 已注释 | — |
+| [0x10ccc](0x10ccc.c) | `<EXTERNAL>::jpeg_calc_output_dimensions` | 通过过程链接表转发对 jpeg\_calc\_output\_dimensions 的调用。 | 已注释 | — |
+| [0x10cd8](0x10cd8.c) | `<EXTERNAL>::__ctype_tolower_loc` | 通过过程链接表转发对 \_\_ctype\_tolower\_loc 的调用。 | 已注释 | — |
+| [0x10cf0](0x10cf0.c) | `<EXTERNAL>::__ctype_b_loc` | 通过过程链接表转发对 \_\_ctype\_b\_loc 的调用。 | 已注释 | — |
+| [0x10cfc](0x10cfc.c) | `<EXTERNAL>::exit` | 通过过程链接表转发对 exit 的调用。 | 已注释 | — |
+| [0x10d08](0x10d08.c) | `<EXTERNAL>::jpeg_set_marker_processor` | 通过过程链接表转发对 jpeg\_set\_marker\_processor 的调用。 | 已注释 | — |
+| [0x10d14](0x10d14.c) | `<EXTERNAL>::fprintf` | 通过过程链接表转发对 fprintf 的调用。 | 已注释 | — |
+| [0x10d20](0x10d20.c) | `<EXTERNAL>::jpeg_mem_src` | 通过过程链接表转发对 jpeg\_mem\_src 的调用。 | 已注释 | — |
+| [0x10d2c](0x10d2c.c) | `<EXTERNAL>::ungetc` | 通过过程链接表转发对 ungetc 的调用。 | 已注释 | — |
+| [0x10d38](0x10d38.c) | `<EXTERNAL>::jpeg_quality_scaling` | 通过过程链接表转发对 jpeg\_quality\_scaling 的调用。 | 已注释 | — |
+| [0x10d44](0x10d44.c) | `<EXTERNAL>::__isoc99_sscanf` | 通过过程链接表转发对 \_\_isoc99\_sscanf 的调用。 | 已注释 | — |
+| [0x10d60](0x10d60.c) | `<EXTERNAL>::fclose` | 通过过程链接表转发对 fclose 的调用。 | 已注释 | — |
+| [0x10d6c](0x10d6c.c) | `<EXTERNAL>::jpeg_finish_decompress` | 通过过程链接表转发对 jpeg\_finish\_decompress 的调用。 | 已注释 | — |
+| [0x10d78](0x10d78.c) | `<EXTERNAL>::jpeg_crop_scanline` | 通过过程链接表转发对 jpeg\_crop\_scanline 的调用。 | 已注释 | — |
+| [0x10d84](0x10d84.c) | `<EXTERNAL>::fputc` | 通过过程链接表转发对 fputc 的调用。 | 已注释 | — |
+| [0x10d90](0x10d90.c) | `<EXTERNAL>::putc` | 通过过程链接表转发对 putc 的调用。 | 已注释 | — |
+| [0x10d9c](0x10d9c.c) | `<EXTERNAL>::jpeg_read_header` | 通过过程链接表转发对 jpeg\_read\_header 的调用。 | 已注释 | — |
+| [0x10da8](0x10da8.c) | `<EXTERNAL>::jpeg_CreateDecompress` | 通过过程链接表转发对 jpeg\_CreateDecompress 的调用。 | 已注释 | — |
+| [0x10db4](0x10db4.c) | `<EXTERNAL>::abort` | 通过过程链接表转发对 abort 的调用。 | 已注释 | — |
+| [0x10dc0](0x10dc0.c) | `<EXTERNAL>::getc` | 通过过程链接表转发对 getc 的调用。 | 已注释 | — |
+| [0x10dcc](0x10dcc.c) | `<EXTERNAL>::jpeg_read_scanlines` | 通过过程链接表转发对 jpeg\_read\_scanlines 的调用。 | 已注释 | — |
+| [0x112b4](0x112b4.c) | `entry` | 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。 | 已注释 | — |
+| [0x112e4](0x112e4.c) | `FUN_000112e4` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
+| [0x11308](0x11308.c) | `FUN_00011308` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x1132c](0x1132c.c) | `FUN_0001132c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x11358](0x11358.c) | `_FINI_0` | 功能未能确认；函数体调用了 FUN\_00011308。 | 待确认 | — |
+| [0x11370](0x11370.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x11374](0x11374.c) | `FUN_00011374` | 功能未能确认；可见对 \_\_ctype\_b\_loc、\_\_ctype\_tolower\_loc 的调用。 | 待确认 | — |
+| [0x113f0](0x113f0.c) | `FUN_000113f0` | 功能未能确认。 | 待确认 | — |
+| [0x113fc](0x113fc.c) | `FUN_000113fc` | 功能未能确认。 | 待确认 | — |
+| [0x11408](0x11408.c) | `FUN_00011408` | 功能未能确认；可见对 fwrite、exit 的调用。 | 待确认 | — |
+| [0x1164c](0x1164c.c) | `FUN_0001164c` | 功能未能确认；可见对 exit、\_\_isoc99\_sscanf 的调用。 | 待确认 | — |
+| [0x11cd0](0x11cd0.c) | `FUN_00011cd0` | 功能未能确认；可见对 fputc、fwrite 的调用。 | 待确认 | — |
+| [0x11e68](0x11e68.c) | `FUN_00011e68` | 功能未能确认；可见将 0x10000000039 写入 puVar5 偏移 5 处的操作。 | 待确认 | — |
+| [0x11f08](0x11f08.c) | `FUN_00011f08` | 功能未能确认；可见对 getc 的调用。 | 待确认 | — |
+| [0x11fc4](0x11fc4.c) | `FUN_00011fc4` | 功能未能确认；可见对 getc 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000120e2） |
+| [0x12228](0x12228.c) | `FUN_00012228` | 功能未能确认；可见对 getc、\_\_ctype\_b\_loc 的调用。 | 待确认 | — |
+| [0x122d4](0x122d4.c) | `FUN_000122d4` | 功能未能确认；可见对 \_\_ctype\_b\_loc、ungetc 的调用。 | 待确认 | — |
+| [0x12354](0x12354.c) | `FUN_00012354` | 功能未能确认；可见对 fopen、fclose 的调用。 | 待确认 | — |
+| [0x12470](0x12470.c) | `FUN_00012470` | 功能未能确认；可见打开文件流、关闭文件流的操作。 | 待确认 | — |
+| [0x126c8](0x126c8.c) | `FUN_000126c8` | 功能未能确认；可见对 jpeg\_quality\_scaling、\_\_isoc99\_sscanf 的调用。 | 待确认 | — |
+| [0x128e8](0x128e8.c) | `FUN_000128e8` | 功能未能确认；可见向文件流写入数据的操作。 | 待确认 | — |
+| [0x12a0c](0x12a0c.c) | `FUN_00012a0c` | 功能未能确认；可见对 putc、fwrite 的调用。 | 待确认 | — |
+| [0x12df0](0x12df0.c) | `FUN_00012df0` | 功能未能确认；可见对 jpeg\_calc\_output\_dimensions 的调用。 | 待确认 | — |
+| [0x12ff0](0x12ff0.c) | `FUN_00012ff0` | 功能未能确认；可见对 fflush、ferror 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00013012） |
+| [0x13074](0x13074.c) | `FUN_00013074` | 功能未能确认；可见对 jpeg\_calc\_output\_dimensions 的调用。 | 待确认 | — |
+| [0x13124](0x13124.c) | `FUN_00013124` | 功能未能确认；可见对 VectorShiftRight、VectorCopyNarrow 的调用。 | 待确认 | — |
+| [0x1367c](0x1367c.c) | `FUN_0001367c` | 功能未能确认；可见对 memset 的调用。 | 待确认 | — |
+| [0x13780](0x13780.c) | `FUN_00013780` | 功能未能确认；可见对 putc 的调用。 | 待确认 | — |
+| [0x13954](0x13954.c) | `FUN_00013954` | 功能未能确认；可见对 fwrite、putc 的调用。 | 待确认 | — |
+| [0x13c44](0x13c44.c) | `FUN_00013c44` | 功能未能确认；可见对 jpeg\_calc\_output\_dimensions 的调用。 | 待确认 | — |
+| [0x1407c](0x1407c.c) | `FUN_0001407c` | 功能未能确认；可见向文件流写入数据的操作。 | 待确认 | — |
+| [0x14204](0x14204.c) | `FUN_00014204` | 功能未能确认；可见对 jpeg\_calc\_output\_dimensions 的调用。 | 待确认 | — |
+| [0x14260](0x14260.c) | `FUN_00014260` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000142a0） |
+| [0x1451c](0x1451c.c) | `FUN_0001451c` | 功能未能确认；可见对 \_DT\_INIT 的调用。 | 待确认 | — |
+| [0x14560](0x14560.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

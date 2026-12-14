@@ -1,0 +1,31 @@
+<!-- index_readmes.py -->
+
+# libmcucommodule.so · ARM:LE:32:v8 · ea7e5f266773
+
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+
+正文 1,985 · 未确认 254 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
+
+原件路径 `filesystems/spapp/lib/module/default/libmcucommodule.so`
+
+原件 SHA-256 `ea7e5f26677355a8bc9722a7dd443aba13f1d2362812a3150eb39d5fc53f58e2`
+
+分析输入 SHA-256 `ea7e5f26677355a8bc9722a7dd443aba13f1d2362812a3150eb39d5fc53f58e2`
+
+## 建议阅读顺序
+
+MCU 通信及报文分派。以下功能依据静态注释推断。
+
+- [0x4796c](functions/0x4796c.c) 处理 MCU 动力电池报文，接收长度与预期的 16 字节不符时记录实际长度。
+- [0x63d44](functions/0x63d44.c) 由 MCUCOMModule::qt\_metacall（0x6792c）转入，按元方法编号分派调用，支持按信号指针反查编号。
+- [0x416d8](functions/0x416d8.c) 从对象偏移 0x120 开始复制 11 个 32 位车辆设置字段到返回缓冲区，参数由寄存器传入。
+
+## 调用线索
+
+[0x2cc0c](functions/0x2cc0c.c) → [0x2fde0](functions/0x2fde0.c) · [0x2fe64](functions/0x2fe64.c) → [0x2fe04](functions/0x2fe04.c) · [0x30148](functions/0x30148.c) → [0x30140](functions/0x30140.c) · [0x3014e](functions/0x3014e.c) → [0x30140](functions/0x30140.c) · [0x3189e](functions/0x3189e.c) → [0x302c6](functions/0x302c6.c)
+
+仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
+
+## 待复核
+
+在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。

@@ -1,0 +1,199 @@
+<!-- index_readmes.py -->
+
+# libsppfc.so · ARM:LE:32:v8 · 8f07c527f2e7 函数索引
+
+[上级组件](../README.md) · [机器索引](../decompile-index.json)
+
+正文 181 · 未确认 41 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 48 · 已解释 0 · 剩余疑点 48
+
+建议从 0x1583c → 0x15904 → 0x1590c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+
+用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
+
+[0x15508–0x1722c](#range-0)
+
+<a id="range-0"></a>
+
+| 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
+| --- | --- | --- | --- | --- |
+| [0x15508](0x15508.c) | `_DT_INIT` | 将调用转交给 entry。 | 已注释 | — |
+| [0x15528](0x15528.c) | `<EXTERNAL>::android::RefBase::incStrong` | 通过过程链接表转发对 android::RefBase::incStrong 的调用。 | 已注释 | — |
+| [0x15534](0x15534.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::BnInterface` | 通过过程链接表转发对 android::BnInterface::BnInterface 的调用。 | 已注释 | — |
+| [0x15540](0x15540.c) | `<EXTERNAL>::__cxa_get_exception_ptr` | 通过过程链接表转发对 \_\_cxa\_get\_exception\_ptr 的调用。 | 已注释 | — |
+| [0x1554c](0x1554c.c) | `std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::_M_erase` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_erase 的调用。 | 已注释 | — |
+| [0x15558](0x15558.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::~BnInterface` | 通过过程链接表转发对 android::BnInterface::\~BnInterface 的调用。 | 已注释 | — |
+| [0x15564](0x15564.c) | `<EXTERNAL>::spplfctrl::IPlatformControl::asInterface` | 通过过程链接表转发对 spplfctrl::IPlatformControl::asInterface 的调用。 | 已注释 | — |
+| [0x15570](0x15570.c) | `android::sp<android::IBinder>::~sp` | 通过过程链接表转发对 android::sp::\~sp 的调用。 | 已注释 | — |
+| [0x1557c](0x1557c.c) | `<EXTERNAL>::strzcmp16` | 通过过程链接表转发对 strzcmp16 的调用。 | 已注释 | — |
+| [0x15588](0x15588.c) | `<EXTERNAL>::__cxa_begin_catch` | 通过过程链接表转发对 \_\_cxa\_begin\_catch 的调用。 | 已注释 | — |
+| [0x15594](0x15594.c) | `<EXTERNAL>::std::_Rb_tree_rebalance_for_erase` | 通过过程链接表转发对 std::\_Rb\_tree\_rebalance\_for\_erase 的调用。 | 已注释 | — |
+| [0x155a0](0x155a0.c) | `spplfctrl::PlfCtrlCallback::PlfCtrlCallback` | 通过过程链接表转发对 spplfctrl::PlfCtrlCallback::PlfCtrlCallback 的调用。 | 已注释 | — |
+| [0x155ac](0x155ac.c) | `spplfctrl::PlfCtrlCallback::~PlfCtrlCallback` | 通过过程链接表转发对 spplfctrl::PlfCtrlCallback::\~PlfCtrlCallback 的调用。 | 已注释 | — |
+| [0x155b8](0x155b8.c) | `android::sp<spplfctrl::IPlatformControl>::operator=` | 通过过程链接表转发对 android::sp::operator= 的调用。 | 已注释 | — |
+| [0x155c4](0x155c4.c) | `android::sp<spplfctrl::IPlatformControl>::~sp` | 通过过程链接表转发对 android::sp::\~sp 的调用。 | 已注释 | — |
+| [0x155dc](0x155dc.c) | `<EXTERNAL>::spplfctrl::IPlfCtrlCallback::getInterfaceDescriptor` | 通过过程链接表转发对 spplfctrl::IPlfCtrlCallback::getInterfaceDescriptor 的调用。 | 已注释 | — |
+| [0x155e0](0x155e0.c) | `<EXTERNAL>::spplfctrl::IPlfCtrlCallback::getInterfaceDescriptor` | 通过过程链接表转发对 spplfctrl::IPlfCtrlCallback::getInterfaceDescriptor 的调用。 | 已注释 | — |
+| [0x155ec](0x155ec.c) | `<EXTERNAL>::PFC_Get_Key_Priv` | 通过过程链接表转发对 PFC\_Get\_Key\_Priv 的调用。 | 已注释 | — |
+| [0x155f0](0x155f0.c) | `<EXTERNAL>::PFC_Get_Key_Priv` | 通过过程链接表转发对 PFC\_Get\_Key\_Priv 的调用。 | 已注释 | — |
+| [0x155fc](0x155fc.c) | `std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::clear` | 通过过程链接表转发对 std::\_Rb\_tree::clear 的调用。 | 已注释 | — |
+| [0x15608](0x15608.c) | `<EXTERNAL>::mktime` | 通过过程链接表转发对 mktime 的调用。 | 已注释 | — |
+| [0x15614](0x15614.c) | `spplfctrl::BnPlfCtrlCallback::~BnPlfCtrlCallback` | 通过过程链接表转发对 spplfctrl::BnPlfCtrlCallback::\~BnPlfCtrlCallback 的调用。 | 已注释 | — |
+| [0x15620](0x15620.c) | `<EXTERNAL>::operator.delete` | 通过过程链接表转发对 operator.delete 的调用。 | 已注释 | — |
+| [0x1562c](0x1562c.c) | `spplfctrl::BnPlfCtrlCallback::BnPlfCtrlCallback` | 通过过程链接表转发对 spplfctrl::BnPlfCtrlCallback::BnPlfCtrlCallback 的调用。 | 已注释 | — |
+| [0x15638](0x15638.c) | `libbinder.so::android::defaultServiceManager` | 通过过程链接表转发对 libbinder.so::android::defaultServiceManager 的调用。 | 已注释 | — |
+| [0x15644](0x15644.c) | `<EXTERNAL>::usleep` | 通过过程链接表转发对 usleep 的调用。 | 已注释 | — |
+| [0x15650](0x15650.c) | `spplfctrl::SPPlatformControlImpl::getCallbackObject` | 通过过程链接表转发对 spplfctrl::SPPlatformControlImpl::getCallbackObject 的调用。 | 已注释 | — |
+| [0x1565c](0x1565c.c) | `libbinder.so::android::BBinder::BBinder` | 通过过程链接表转发对 libbinder.so::android::BBinder::BBinder 的调用。 | 已注释 | — |
+| [0x15668](0x15668.c) | `<EXTERNAL>::__cxa_allocate_exception` | 通过过程链接表转发对 \_\_cxa\_allocate\_exception 的调用。 | 已注释 | — |
+| [0x15674](0x15674.c) | `<EXTERNAL>::__android_log_print` | 通过过程链接表转发对 \_\_android\_log\_print 的调用。 | 已注释 | — |
+| [0x15680](0x15680.c) | `libbinder.so::android::ProcessState::startThreadPool` | 通过过程链接表转发对 libbinder.so::android::ProcessState::startThreadPool 的调用。 | 已注释 | — |
+| [0x1568c](0x1568c.c) | `<EXTERNAL>::__gxx_personality_v0` | 通过过程链接表转发对 \_\_gxx\_personality\_v0 的调用。 | 已注释 | — |
+| [0x15698](0x15698.c) | `<EXTERNAL>::android::String16::~String16` | 通过过程链接表转发对 android::String16::\~String16 的调用。 | 已注释 | — |
+| [0x156a4](0x156a4.c) | `<EXTERNAL>::std::_Rb_tree_insert_and_rebalance` | 通过过程链接表转发对 std::\_Rb\_tree\_insert\_and\_rebalance 的调用。 | 已注释 | — |
+| [0x156b0](0x156b0.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::~BnInterface` | 通过过程链接表转发对 android::BnInterface::\~BnInterface 的调用。 | 已注释 | — |
+| [0x156bc](0x156bc.c) | `<EXTERNAL>::__cxa_throw` | 通过过程链接表转发对 \_\_cxa\_throw 的调用。 | 已注释 | — |
+| [0x156c8](0x156c8.c) | `<EXTERNAL>::android::RefBase::decStrong` | 通过过程链接表转发对 android::RefBase::decStrong 的调用。 | 已注释 | — |
+| [0x156d4](0x156d4.c) | `<EXTERNAL>::android::String16::String16` | 通过过程链接表转发对 android::String16::String16 的调用。 | 已注释 | — |
+| [0x156e0](0x156e0.c) | `std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::erase` | 通过过程链接表转发对 std::\_Rb\_tree::erase 的调用。 | 已注释 | — |
+| [0x156ec](0x156ec.c) | `<EXTERNAL>::spplfctrl::IPlfCtrlCallback::~IPlfCtrlCallback` | 通过过程链接表转发对 spplfctrl::IPlfCtrlCallback::\~IPlfCtrlCallback 的调用。 | 已注释 | — |
+| [0x156f8](0x156f8.c) | `<EXTERNAL>::__cxa_end_cleanup` | 通过过程链接表转发对 \_\_cxa\_end\_cleanup 的调用。 | 已注释 | — |
+| [0x15704](0x15704.c) | `spplfctrl::SPPlatformControlImpl::destroyCallback` | 通过过程链接表转发对 spplfctrl::SPPlatformControlImpl::destroyCallback 的调用。 | 已注释 | — |
+| [0x15710](0x15710.c) | `spplfctrl::SPPlatformControlImpl::SPPlatformControlImpl` | 通过过程链接表转发对 spplfctrl::SPPlatformControlImpl::SPPlatformControlImpl 的调用。 | 已注释 | — |
+| [0x1571c](0x1571c.c) | `spplfctrl::SPPlatformControlImpl::~SPPlatformControlImpl` | 通过过程链接表转发对 spplfctrl::SPPlatformControlImpl::\~SPPlatformControlImpl 的调用。 | 已注释 | — |
+| [0x15728](0x15728.c) | `<EXTERNAL>::std::_Rb_tree_increment` | 通过过程链接表转发对 std::\_Rb\_tree\_increment 的调用。 | 已注释 | — |
+| [0x15734](0x15734.c) | `<EXTERNAL>::__cxa_end_catch` | 通过过程链接表转发对 \_\_cxa\_end\_catch 的调用。 | 已注释 | — |
+| [0x15740](0x15740.c) | `<EXTERNAL>::android::RefBase::~RefBase` | 通过过程链接表转发对 android::RefBase::\~RefBase 的调用。 | 已注释 | — |
+| [0x1574c](0x1574c.c) | `std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::find` | 通过过程链接表转发对 std::\_Rb\_tree::find 的调用。 | 已注释 | — |
+| [0x15758](0x15758.c) | `spplfctrl::SPPlatformControlImpl::getPlfCtrlService` | 通过过程链接表转发对 spplfctrl::SPPlatformControlImpl::getPlfCtrlService 的调用。 | 已注释 | — |
+| [0x15764](0x15764.c) | `<EXTERNAL>::time` | 通过过程链接表转发对 time 的调用。 | 已注释 | — |
+| [0x15770](0x15770.c) | `<EXTERNAL>::android::RefBase::RefBase` | 通过过程链接表转发对 android::RefBase::RefBase 的调用。 | 已注释 | — |
+| [0x1577c](0x1577c.c) | `<EXTERNAL>::__dynamic_cast` | 通过过程链接表转发对 \_\_dynamic\_cast 的调用。 | 已注释 | — |
+| [0x15788](0x15788.c) | `libbinder.so::android::BBinder::~BBinder` | 通过过程链接表转发对 libbinder.so::android::BBinder::\~BBinder 的调用。 | 已注释 | — |
+| [0x15794](0x15794.c) | `<EXTERNAL>::std::_Rb_tree_decrement` | 通过过程链接表转发对 std::\_Rb\_tree\_decrement 的调用。 | 已注释 | — |
+| [0x157a0](0x157a0.c) | `<EXTERNAL>::getpid` | 通过过程链接表转发对 getpid 的调用。 | 已注释 | — |
+| [0x157ac](0x157ac.c) | `android::sp<android::ProcessState>::~sp` | 通过过程链接表转发对 android::sp::\~sp 的调用。 | 已注释 | — |
+| [0x157b8](0x157b8.c) | `android::sp<spplfctrl::IPlfCtrlCallback>::~sp` | 通过过程链接表转发对 android::sp::\~sp 的调用。 | 已注释 | — |
+| [0x157c4](0x157c4.c) | `libbinder.so::android::ProcessState::self` | 通过过程链接表转发对 libbinder.so::android::ProcessState::self 的调用。 | 已注释 | — |
+| [0x157d0](0x157d0.c) | `<EXTERNAL>::spplfctrl::IPlfCtrlCallback::IPlfCtrlCallback` | 通过过程链接表转发对 spplfctrl::IPlfCtrlCallback::IPlfCtrlCallback 的调用。 | 已注释 | — |
+| [0x157dc](0x157dc.c) | `android::sp<android::IServiceManager>::~sp` | 通过过程链接表转发对 android::sp::\~sp 的调用。 | 已注释 | — |
+| [0x157e8](0x157e8.c) | `<EXTERNAL>::operator.delete` | 通过过程链接表转发对 operator.delete 的调用。 | 已注释 | — |
+| [0x157f4](0x157f4.c) | `<EXTERNAL>::operator.new` | 通过过程链接表转发对 operator.new 的调用。 | 已注释 | — |
+| [0x15800](0x15800.c) | `spplfctrl::SPPlatformControlImpl::establishCallback` | 通过过程链接表转发对 spplfctrl::SPPlatformControlImpl::establishCallback 的调用。 | 已注释 | — |
+| [0x1580c](0x1580c.c) | `<EXTERNAL>::difftime` | 通过过程链接表转发对 difftime 的调用。 | 已注释 | — |
+| [0x15818](0x15818.c) | `std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::_M_emplace_unique<std::pair<int,SPCallbackBase*>>` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_emplace\_unique 的调用。 | 已注释 | — |
+| [0x15824](0x15824.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
+| [0x15830](0x15830.c) | `spplfctrl::BnPlfCtrlCallback::~BnPlfCtrlCallback` | 通过过程链接表转发对 spplfctrl::BnPlfCtrlCallback::\~BnPlfCtrlCallback 的调用。 | 已注释 | — |
+| [0x1583c](0x1583c.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
+| [0x15860](0x15860.c) | `FUN_00015860` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x1588c](0x1588c.c) | `FUN_0001588c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x158c0](0x158c0.c) | `_FINI_0` | 功能未能确认；函数体调用了 FUN\_00015860。 | 待确认 | — |
+| [0x15900](0x15900.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x15904](0x15904.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_SDK_Version` | 通过表中偏移 0x40 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001590a） |
+| [0x1590c](0x1590c.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_CUST_Version` | 通过表中偏移 0x48 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00015912） |
+| [0x15914](0x15914.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_SDK_Branch` | 通过表中偏移 0x50 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001591a） |
+| [0x1591c](0x1591c.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_UPDT_CUST_Version` | 通过表中偏移 0x54 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001592a） |
+| [0x1592c](0x1592c.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_UPDT_SDK_Version` | 通过表中偏移 0x58 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001593a） |
+| [0x1593c](0x1593c.c) | `spplfctrl::SPPlatformControlImpl::PFC_Verify_UPDT_Checksum` | 通过表中偏移 0x5c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00015942） |
+| [0x15944](0x15944.c) | `spplfctrl::SPPlatformControlImpl::PFC_Software_Reset` | 通过表中偏移 100 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001594a） |
+| [0x1594c](0x1594c.c) | `spplfctrl::SPPlatformControlImpl::PFC_Set_GPIO_Mode` | 通过表中偏移 0x68 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001595a） |
+| [0x1595c](0x1595c.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_GPIO_Level` | 通过表中偏移 0x6c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00015962） |
+| [0x15964](0x15964.c) | `spplfctrl::SPPlatformControlImpl::PFC_Audio_Set_Mic` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001596a） |
+| [0x1596c](0x1596c.c) | `spplfctrl::SPPlatformControlImpl::NET_TCP_Server` | 通过表中偏移 0xb0 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00015974） |
+| [0x15976](0x15976.c) | `spplfctrl::SPPlatformControlImpl::NET_UDP_Server` | 通过表中偏移 0xb4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001597e） |
+| [0x15980](0x15980.c) | `spplfctrl::SPPlatformControlImpl::NET_Stop_iperf` | 通过表中偏移 0xb8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00015988） |
+| [0x1598a](0x1598a.c) | `spplfctrl::SPPlatformControlImpl::NET_UDP_50M` | 通过表中偏移 0xbc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00015992） |
+| [0x15994](0x15994.c) | `spplfctrl::SPPlatformControlImpl::NET_UDP_100M` | 通过表中偏移 0xc0 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001599c） |
+| [0x1599e](0x1599e.c) | `spplfctrl::SPPlatformControlImpl::NET_TCP_Client` | 通过表中偏移 0xc4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000159a6） |
+| [0x159a8](0x159a8.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
+| [0x159ac](0x159ac.c) | `spplfctrl::SPPlatformControlImpl::PFC_Audio_Select_Source` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x159dc](0x159dc.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::getInterfaceDescriptor` | 将调用转交给 spplfctrl::IPlfCtrlCallback::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
+| [0x159e0](0x159e0.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
+| [0x159e8](0x159e8.c) | `spplfctrl::SPPlatformControlImpl::NVM_Initialize` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000159f8） |
+| [0x15a28](0x15a28.c) | `spplfctrl::SPPlatformControlImpl::NVM_Init_Section_Params` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015a38） |
+| [0x15a68](0x15a68.c) | `spplfctrl::SPPlatformControlImpl::NVM_Init_Section_DMem` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015a78） |
+| [0x15aa8](0x15aa8.c) | `spplfctrl::SPPlatformControlImpl::NVM_Write_Section` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015aba） |
+| [0x15ae8](0x15ae8.c) | `spplfctrl::SPPlatformControlImpl::NVM_Read_Section` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015afa） |
+| [0x15b28](0x15b28.c) | `spplfctrl::SPPlatformControlImpl::NVM_Get_Sect_Size` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015b38） |
+| [0x15b68](0x15b68.c) | `spplfctrl::SPPlatformControlImpl::NVM_Remove_Section` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015b78） |
+| [0x15ba8](0x15ba8.c) | `spplfctrl::SPPlatformControlImpl::PFC_Check_Ecos_Timeout` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015bb8） |
+| [0x15be8](0x15be8.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_Unique_Key` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015bf8） |
+| [0x15c28](0x15c28.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_BT_MAC` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015c38） |
+| [0x15c68](0x15c68.c) | `spplfctrl::SPPlatformControlImpl::PFC_Get_MAC_Address` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015c78） |
+| [0x15ca8](0x15ca8.c) | `spplfctrl::SPPlatformControlImpl::PFC_VRE_Enable` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015cba） |
+| [0x15cec](0x15cec.c) | `spplfctrl::SPPlatformControlImpl::PFC_VRE_Disable` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015cfe） |
+| [0x15d30](0x15d30.c) | `spplfctrl::SPPlatformControlImpl::Vendor_Data_Read_Bool` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015d7a） |
+| [0x15d94](0x15d94.c) | `spplfctrl::SPPlatformControlImpl::Vendor_Data_Read_Int` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015dde） |
+| [0x15df8](0x15df8.c) | `spplfctrl::SPPlatformControlImpl::Vendor_Data_Read_String` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015e42） |
+| [0x15e5c](0x15e5c.c) | `spplfctrl::SPPlatformControlImpl::Vendor_Data_Write_Bool` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015e6e） |
+| [0x15ea0](0x15ea0.c) | `spplfctrl::SPPlatformControlImpl::Vendor_Data_Write_Int` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015eb4） |
+| [0x15ee4](0x15ee4.c) | `spplfctrl::SPPlatformControlImpl::Vendor_Data_Write_String` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015f2e） |
+| [0x15f48](0x15f48.c) | `spplfctrl::SPPlatformControlImpl::Vendor_Data_Finalize` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015f5a） |
+| [0x15f8c](0x15f8c.c) | `spplfctrl::SPPlatformControlImpl::Hal_TCON_SET_BackLight_OnOff_Ex` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015f9e） |
+| [0x15fd0](0x15fd0.c) | `spplfctrl::SPPlatformControlImpl::Hal_TCON_GET_PWM_Duty` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015fe4） |
+| [0x16014](0x16014.c) | `spplfctrl::SPPlatformControlImpl::Hal_TCON_SET_PWM_Duty` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016028） |
+| [0x16058](0x16058.c) | `spplfctrl::SPPlatformControlImpl::Get_Sar_Data` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001606a） |
+| [0x1609c](0x1609c.c) | `spplfctrl::SPPlatformControlImpl::Stop_Animation_Logo` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000160ae） |
+| [0x160e0](0x160e0.c) | `spplfctrl::SPPlatformControlImpl::Runtime_Cfg_Read_Bool` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001612a） |
+| [0x16144](0x16144.c) | `spplfctrl::SPPlatformControlImpl::Runtime_Cfg_Read_Int` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001618e） |
+| [0x161a8](0x161a8.c) | `spplfctrl::SPPlatformControlImpl::Runtime_Cfg_Read_String` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000161f2） |
+| [0x1620c](0x1620c.c) | `spplfctrl::SPPlatformControlImpl::Draw_Background_From_Nand` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001621e） |
+| [0x16250](0x16250.c) | `spplfctrl::SPPlatformControlImpl::Set_Background_Transparency` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016262） |
+| [0x16294](0x16294.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::queryLocalInterface` | BnInterface：查询 LocalInterface。 | 已注释 | — |
+| [0x162ec](0x162ec.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::queryLocalInterface` | 将调用转交给 queryLocalInterface。 | 已注释 | — |
+| [0x162f4](0x162f4.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::BnInterface` | 构造 BnInterface 对象。 | 已注释 | — |
+| [0x16330](0x16330.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::BnInterface` | 构造 BnInterface 对象。 | 已注释 | — |
+| [0x16380](0x16380.c) | `spplfctrl::BnPlfCtrlCallback::BnPlfCtrlCallback` | 构造 BnPlfCtrlCallback 对象。 | 已注释 | — |
+| [0x163a0](0x163a0.c) | `spplfctrl::BnPlfCtrlCallback::BnPlfCtrlCallback` | 构造 BnPlfCtrlCallback 对象。 | 已注释 | — |
+| [0x163d8](0x163d8.c) | `spplfctrl::PlfCtrlCallback::PlfCtrlCallback` | 构造 PlfCtrlCallback 对象。 | 已注释 | — |
+| [0x163fc](0x163fc.c) | `spplfctrl::PlfCtrlCallback::PlfCtrlCallback` | 构造 PlfCtrlCallback 对象。 | 已注释 | — |
+| [0x16450](0x16450.c) | `spplfctrl::SPPlatformControl::ReleaseInstance` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x164f0](0x164f0.c) | `spplfctrl::SPPlatformControlImpl::establishCallback` | 功能未能确认；可见对 \_\_android\_log\_print、PlfCtrlCallback::PlfCtrlCallback 的调用。 | 待确认 | — |
+| [0x16580](0x16580.c) | `spplfctrl::SPPlatformControlImpl::destroyCallback` | SPPlatformControlImpl：销毁 Callback。 | 已注释 | — |
+| [0x165dc](0x165dc.c) | `PFC_Get_Key` | 将调用转交给 PFC\_Get\_Key\_Priv，不传入参数。 | 已注释 | — |
+| [0x165e0](0x165e0.c) | `spplfctrl::SPSoftwareResetCallback::SPSoftwareResetCallback` | 构造 SPSoftwareResetCallback 对象。 | 已注释 | — |
+| [0x16618](0x16618.c) | `spplfctrl::SPPlfCtrlCallback::SPPlfCtrlCallback` | 构造 SPPlfCtrlCallback 对象。 | 已注释 | — |
+| [0x1668c](0x1668c.c) | `android::sp<android::ProcessState>::~sp` | 析构 sp 对象。 | 已注释 | — |
+| [0x166a6](0x166a6.c) | `android::sp<android::IServiceManager>::~sp` | 析构 sp 对象。 | 已注释 | — |
+| [0x166c0](0x166c0.c) | `android::sp<android::IBinder>::~sp` | 析构 sp 对象。 | 已注释 | — |
+| [0x166da](0x166da.c) | `android::sp<spplfctrl::IPlatformControl>::~sp` | 析构 sp 对象。 | 已注释 | — |
+| [0x166f4](0x166f4.c) | `spplfctrl::SPPlatformControlImpl::getPlfCtrlService` | SPPlatformControlImpl：读取 PlfCtrlService。 | 已注释 | — |
+| [0x16884](0x16884.c) | `android::sp<spplfctrl::IPlfCtrlCallback>::~sp` | 析构 sp 对象。 | 已注释 | — |
+| [0x1689e](0x1689e.c) | `android::sp<spplfctrl::IPlatformControl>::operator=` | sp：执行赋值操作。 | 已注释 | — |
+| [0x168cc](0x168cc.c) | `std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::find` | \_Rb\_tree：查找指定内容。 | 已注释 | — |
+| [0x168f8](0x168f8.c) | `spplfctrl::SPPlatformControlImpl::getCallbackObject` | SPPlatformControlImpl：读取 CallbackObject。 | 已注释 | — |
+| [0x1696c](0x1696c.c) | `std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::_M_emplace_unique<std::pair<int,SPCallbackBase*>>` | 功能未能确认；可见对 std::\_Rb\_tree\_decrement、std::\_Rb\_tree\_insert\_and\_rebalance 的调用。 | 待确认 | — |
+| [0x16a04](0x16a04.c) | `spplfctrl::SPPlatformControlImpl::RegisterCallback` | 功能未能确认；可见对 find、getpid 的调用。 | 待确认 | — |
+| [0x16abc](0x16abc.c) | `spplfctrl::SPPlatformControlImpl::RegisterCallback` | 将调用转交给 RegisterCallback。 | 已注释 | — |
+| [0x16ac4](0x16ac4.c) | `std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::_M_erase` | 功能未能确认；可见对 \_M\_erase 的调用。 | 待确认 | — |
+| [0x16ae2](0x16ae2.c) | `std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::clear` | \_Rb\_tree：清除内容。 | 已注释 | — |
+| [0x16afc](0x16afc.c) | `spplfctrl::SPPlatformControlImpl::SPPlatformControlImpl` | 构造 SPPlatformControlImpl 对象。 | 已注释 | — |
+| [0x16c20](0x16c20.c) | `spplfctrl::SPPlatformControl::GetInstance` | 功能未能确认；可见对 android::ProcessState::self、android::ProcessState::startThreadPool 的调用。 | 待确认 | — |
+| [0x16d0c](0x16d0c.c) | `spplfctrl::SPPlatformControlImpl::~SPPlatformControlImpl` | 析构 SPPlatformControlImpl 对象。 | 已注释 | — |
+| [0x16d78](0x16d78.c) | `spplfctrl::SPPlatformControlImpl::~SPPlatformControlImpl` | 析构 SPPlatformControlImpl 对象。 | 已注释 | — |
+| [0x16d8c](0x16d8c.c) | `std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::erase` | \_Rb\_tree：移除指定元素。 | 已注释 | — |
+| [0x16e1c](0x16e1c.c) | `spplfctrl::SPPlatformControlImpl::UnregisterCallback` | 功能未能确认；可见对 getpid、find 的调用。 | 待确认 | — |
+| [0x16ec8](0x16ec8.c) | `spplfctrl::SPPlatformControlImpl::UnregisterCallback` | 将调用转交给 UnregisterCallback。 | 已注释 | — |
+| [0x16ed0](0x16ed0.c) | `spplfctrl::PlfCtrlCallback::DataCallback` | 功能未能确认；可见对 SPPlatformControlImpl::getCallbackObject、\_\_dynamic\_cast 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016f40） |
+| [0x16f68](0x16f68.c) | `spplfctrl::PlfCtrlCallback::resetNotify` | PlfCtrlCallback：重置 Notify。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016fe0） |
+| [0x1707c](0x1707c.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::~BnInterface` | 析构 BnInterface 对象。 | 已注释 | — |
+| [0x17084](0x17084.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::~BnInterface` | 析构 BnInterface 对象。 | 已注释 | — |
+| [0x1708c](0x1708c.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::~BnInterface` | 析构 BnInterface 对象。 | 已注释 | — |
+| [0x1709c](0x1709c.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::~BnInterface` | 析构 BnInterface 对象。 | 已注释 | — |
+| [0x170a2](0x170a2.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::~BnInterface` | 析构 BnInterface 对象。 | 已注释 | — |
+| [0x170b6](0x170b6.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::~BnInterface` | 析构 BnInterface 对象。 | 已注释 | — |
+| [0x170c6](0x170c6.c) | `android::BnInterface<spplfctrl::IPlfCtrlCallback>::~BnInterface` | 析构 BnInterface 对象。 | 已注释 | — |
+| [0x17124](0x17124.c) | `spplfctrl::BnPlfCtrlCallback::~BnPlfCtrlCallback` | 析构 BnPlfCtrlCallback 对象。 | 已注释 | — |
+| [0x1712c](0x1712c.c) | `spplfctrl::BnPlfCtrlCallback::~BnPlfCtrlCallback` | 析构 BnPlfCtrlCallback 对象。 | 已注释 | — |
+| [0x17134](0x17134.c) | `spplfctrl::BnPlfCtrlCallback::~BnPlfCtrlCallback` | 析构 BnPlfCtrlCallback 对象。 | 已注释 | — |
+| [0x17144](0x17144.c) | `spplfctrl::BnPlfCtrlCallback::~BnPlfCtrlCallback` | 析构 BnPlfCtrlCallback 对象。 | 已注释 | — |
+| [0x1714a](0x1714a.c) | `spplfctrl::BnPlfCtrlCallback::~BnPlfCtrlCallback` | 析构 BnPlfCtrlCallback 对象。 | 已注释 | — |
+| [0x1715e](0x1715e.c) | `spplfctrl::BnPlfCtrlCallback::~BnPlfCtrlCallback` | 析构 BnPlfCtrlCallback 对象。 | 已注释 | — |
+| [0x1716e](0x1716e.c) | `spplfctrl::BnPlfCtrlCallback::~BnPlfCtrlCallback` | 析构 BnPlfCtrlCallback 对象。 | 已注释 | — |
+| [0x171dc](0x171dc.c) | `spplfctrl::PlfCtrlCallback::~PlfCtrlCallback` | 析构 PlfCtrlCallback 对象。 | 已注释 | — |
+| [0x171e4](0x171e4.c) | `spplfctrl::PlfCtrlCallback::~PlfCtrlCallback` | 析构 PlfCtrlCallback 对象。 | 已注释 | — |
+| [0x171ea](0x171ea.c) | `spplfctrl::PlfCtrlCallback::~PlfCtrlCallback` | 析构 PlfCtrlCallback 对象。 | 已注释 | — |
+| [0x171fa](0x171fa.c) | `spplfctrl::PlfCtrlCallback::~PlfCtrlCallback` | 析构 PlfCtrlCallback 对象。 | 已注释 | — |
+| [0x1720e](0x1720e.c) | `spplfctrl::PlfCtrlCallback::~PlfCtrlCallback` | 析构 PlfCtrlCallback 对象。 | 已注释 | — |
+| [0x17214](0x17214.c) | `spplfctrl::PlfCtrlCallback::~PlfCtrlCallback` | 析构 PlfCtrlCallback 对象。 | 已注释 | — |
+| [0x17224](0x17224.c) | `spplfctrl::PlfCtrlCallback::~PlfCtrlCallback` | 析构 PlfCtrlCallback 对象。 | 已注释 | — |
+| [0x1722c](0x1722c.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

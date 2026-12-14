@@ -1,0 +1,31 @@
+<!-- index_readmes.py -->
+
+# capi.so · ARM:LE:32:v8 · f212aa779813
+
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+
+正文 10 · 未确认 2 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+
+原件路径 `filesystems/spsdk/lib/engines-1.1/capi.so`、`filesystems/spsdk/lib/engines-1.1/padlock.so`
+
+原件 SHA-256 `f212aa779813dd9ca8a2308336775b8740289f76b58e7da36b15d66dc8c0630c`
+
+分析输入 SHA-256 `f212aa779813dd9ca8a2308336775b8740289f76b58e7da36b15d66dc8c0630c`
+
+## 建议阅读顺序
+
+应用、系统库和驱动 · entry、bind\_engine、\_DT\_INIT。以下功能依据静态注释推断。
+
+- [0x1031c](functions/0x1031c.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+- [0x103e4](functions/0x103e4.c) 直接返回常量 0。
+- [0x102e4](functions/0x102e4.c) 将调用转交给 entry。
+
+## 调用线索
+
+[0x102e4](functions/0x102e4.c) → [0x1031c](functions/0x1031c.c) · [0x103a0](functions/0x103a0.c) → [0x10340](functions/0x10340.c)
+
+仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
+
+## 待复核
+
+在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。

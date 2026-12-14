@@ -1,0 +1,31 @@
+<!-- index_readmes.py -->
+
+# gst-typefind-1.0 · ARM:LE:32:v8 · 642787a9e160
+
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+
+正文 61 · 未确认 6 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+
+原件路径 `filesystems/spsdk/bin/gst-typefind-1.0`
+
+原件 SHA-256 `642787a9e160e6f045c28895d79055bcaba60833c6a9bcd01902764f967636b1`
+
+分析输入 SHA-256 `642787a9e160e6f045c28895d79055bcaba60833c6a9bcd01902764f967636b1`
+
+## 建议阅读顺序
+
+应用、系统库和驱动 · entry、\_init。以下功能依据静态注释推断。
+
+- [0x9148](functions/0x9148.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x8ef4](functions/0x8ef4.c) 调用 FUN\_00009184 并返回其结果。
+- [0x9184](functions/0x9184.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+
+## 调用线索
+
+[0x8ef4](functions/0x8ef4.c) → [0x9184](functions/0x9184.c) · [0x9220](functions/0x9220.c) → [0x91a8](functions/0x91a8.c) · [0x936c](functions/0x936c.c) → [0x929c](functions/0x929c.c) · [0x93b0](functions/0x93b0.c) → [0x92c4](functions/0x92c4.c) · [0x93b0](functions/0x93b0.c) → [0x927c](functions/0x927c.c)
+
+仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
+
+## 待复核
+
+在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。

@@ -1,0 +1,31 @@
+<!-- index_readmes.py -->
+
+# realtek-bt-chip-3 · MIPS:LE:32:16e · 9c3f9fd7ab0d
+
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+
+正文 261 · 未确认 257 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 237 · 已解释 0 · 剩余疑点 237
+
+原件路径 `filesystems/spsdk/etc/bluetooth/rtl8733bs_8723fs_fw`
+
+原件 SHA-256 `9c3f9fd7ab0dd1fe343f28d4f931b475cb5a9ac410b7d67c494baadaa29bcbc7`
+
+分析输入 SHA-256 `54cd34e684006908b918b99fc263a0c7fb99cf4e71e068060a61af4a536e3599`
+
+## 建议阅读顺序
+
+Realtek 无线固件。以下功能依据静态注释推断。
+
+- [0x80113730](functions/0x80113730.c) 功能未能确认；可见将 0 写入 \*DAT\_80113b70 的操作。
+- [0x80118020](functions/0x80118020.c) 通过函数指针 \*DAT\_8011805c 转发调用。
+- [0x8011ba60](functions/0x8011ba60.c) 直接返回，伪代码中未见其他操作。
+
+## 调用线索
+
+未提取到唯一匹配的本地调用。
+
+仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
+
+## 待复核
+
+在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。

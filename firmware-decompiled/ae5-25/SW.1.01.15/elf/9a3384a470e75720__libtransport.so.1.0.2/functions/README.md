@@ -1,0 +1,56 @@
+<!-- index_readmes.py -->
+
+# libtransport.so.1.0.2 · ARM:LE:32:v8 · 9a3384a470e7 函数索引
+
+[上级组件](../README.md) · [机器索引](../decompile-index.json)
+
+正文 38 · 未确认 10 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+
+建议从 0x10828 → 0x106f0 → 0x1084c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+
+用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
+
+[0x106f0–0x1146c](#range-0)
+
+<a id="range-0"></a>
+
+| 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
+| --- | --- | --- | --- | --- |
+| [0x106f0](0x106f0.c) | `_DT_INIT` | 将调用转交给 entry。 | 已注释 | — |
+| [0x10710](0x10710.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
+| [0x1071c](0x1071c.c) | `<EXTERNAL>::read` | 通过过程链接表转发对 read 的调用。 | 已注释 | — |
+| [0x10728](0x10728.c) | `<EXTERNAL>::socket_local_client` | 通过过程链接表转发对 socket\_local\_client 的调用。 | 已注释 | — |
+| [0x10738](0x10738.c) | `<EXTERNAL>::free` | 通过过程链接表转发对 free 的调用。 | 已注释 | — |
+| [0x10744](0x10744.c) | `<EXTERNAL>::poll` | 通过过程链接表转发对 poll 的调用。 | 已注释 | — |
+| [0x10750](0x10750.c) | `<EXTERNAL>::accept` | 通过过程链接表转发对 accept 的调用。 | 已注释 | — |
+| [0x1075c](0x1075c.c) | `<EXTERNAL>::strcpy` | 通过过程链接表转发对 strcpy 的调用。 | 已注释 | — |
+| [0x10768](0x10768.c) | `<EXTERNAL>::pthread_create` | 通过过程链接表转发对 pthread\_create 的调用。 | 已注释 | — |
+| [0x10774](0x10774.c) | `<EXTERNAL>::malloc` | 通过过程链接表转发对 malloc 的调用。 | 已注释 | — |
+| [0x10780](0x10780.c) | `<EXTERNAL>::strerror` | 通过过程链接表转发对 strerror 的调用。 | 已注释 | — |
+| [0x1078c](0x1078c.c) | `<EXTERNAL>::__android_log_print` | 通过过程链接表转发对 \_\_android\_log\_print 的调用。 | 已注释 | — |
+| [0x107a4](0x107a4.c) | `tc_get_status` | 通过过程链接表转发对 tc\_get\_status 的调用。 | 已注释 | — |
+| [0x107b0](0x107b0.c) | `<EXTERNAL>::__errno_location` | 通过过程链接表转发对 \_\_errno\_location 的调用。 | 已注释 | — |
+| [0x107bc](0x107bc.c) | `<EXTERNAL>::memset` | 通过过程链接表转发对 memset 的调用。 | 已注释 | — |
+| [0x107c8](0x107c8.c) | `<EXTERNAL>::prctl` | 通过过程链接表转发对 prctl 的调用。 | 已注释 | — |
+| [0x107d4](0x107d4.c) | `<EXTERNAL>::write` | 通过过程链接表转发对 write 的调用。 | 已注释 | — |
+| [0x107e0](0x107e0.c) | `<EXTERNAL>::fcntl64` | 通过过程链接表转发对 fcntl64 的调用。 | 已注释 | — |
+| [0x107ec](0x107ec.c) | `<EXTERNAL>::pthread_join` | 通过过程链接表转发对 pthread\_join 的调用。 | 已注释 | — |
+| [0x107f8](0x107f8.c) | `<EXTERNAL>::remove` | 通过过程链接表转发对 remove 的调用。 | 已注释 | — |
+| [0x10804](0x10804.c) | `<EXTERNAL>::socket_local_server` | 通过过程链接表转发对 socket\_local\_server 的调用。 | 已注释 | — |
+| [0x10810](0x10810.c) | `<EXTERNAL>::close` | 通过过程链接表转发对 close 的调用。 | 已注释 | — |
+| [0x1081c](0x1081c.c) | `<EXTERNAL>::__assert_fail` | 通过过程链接表转发对 \_\_assert\_fail 的调用。 | 已注释 | — |
+| [0x10828](0x10828.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
+| [0x1084c](0x1084c.c) | `FUN_0001084c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x10878](0x10878.c) | `FUN_00010878` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x108ac](0x108ac.c) | `_FINI_0` | 功能未能确认；函数体调用了 FUN\_0001084c。 | 待确认 | — |
+| [0x108ec](0x108ec.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x108f0](0x108f0.c) | `FUN_000108f0` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00010940） |
+| [0x10960](0x10960.c) | `FUN_00010960` | 功能未能确认；可见对 prctl、\_\_errno\_location 的调用。 | 待确认 | — |
+| [0x109a8](0x109a8.c) | `FUN_000109a8` | 功能未能确认；可见对 fcntl64、\_\_errno\_location 的调用。 | 待确认 | — |
+| [0x10a30](0x10a30.c) | `FUN_00010a30` | 功能未能确认；可见对 read、\_\_errno\_location 的调用。 | 待确认 | — |
+| [0x10ae4](0x10ae4.c) | `FUN_00010ae4` | 功能未能确认；可见对 socket\_local\_server、poll 的调用。 | 待确认 | — |
+| [0x10fa8](0x10fa8.c) | `tc_get_status` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
+| [0x10fd0](0x10fd0.c) | `tc_data_send` | 功能未能确认；可见对 \_\_assert\_fail、tc\_get\_status 的调用。 | 待确认 | — |
+| [0x11104](0x11104.c) | `tc_create` | 功能未能确认；可见对 \_\_android\_log\_print、strcpy 的调用。 | 待确认 | — |
+| [0x11334](0x11334.c) | `tc_destroy` | 功能未能确认；可见对 \_\_assert\_fail、\_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x1146c](0x1146c.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

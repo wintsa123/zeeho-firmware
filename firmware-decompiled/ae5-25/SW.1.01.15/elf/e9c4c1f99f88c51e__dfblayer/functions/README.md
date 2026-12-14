@@ -1,0 +1,51 @@
+<!-- index_readmes.py -->
+
+# dfblayer · ARM:LE:32:v8 · e9c4c1f99f88 函数索引
+
+[上级组件](../README.md) · [机器索引](../decompile-index.json)
+
+正文 33 · 未确认 9 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+
+建议从 0x11150 → 0x107b4 → 0x11140 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+
+用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
+
+[0x107b4–0x11a38](#range-0)
+
+<a id="range-0"></a>
+
+| 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
+| --- | --- | --- | --- | --- |
+| [0x107b4](0x107b4.c) | `_DT_INIT` | 将调用转交给 FUN\_000111d8，不传入参数。 | 已注释 | — |
+| [0x107d4](0x107d4.c) | `<EXTERNAL>::abort` | 通过过程链接表转发对 abort 的调用。 | 已注释 | — |
+| [0x107e0](0x107e0.c) | `<EXTERNAL>::__libc_start_main` | 通过过程链接表转发对 \_\_libc\_start\_main 的调用。 | 已注释 | — |
+| [0x107ec](0x107ec.c) | `<EXTERNAL>::__isoc99_sscanf` | 通过过程链接表转发对 \_\_isoc99\_sscanf 的调用。 | 已注释 | — |
+| [0x107f8](0x107f8.c) | `<EXTERNAL>::putchar` | 通过过程链接表转发对 putchar 的调用。 | 已注释 | — |
+| [0x10804](0x10804.c) | `<EXTERNAL>::strcasecmp` | 通过过程链接表转发对 strcasecmp 的调用。 | 已注释 | — |
+| [0x10820](0x10820.c) | `<EXTERNAL>::DirectFBCreate` | 通过过程链接表转发对 DirectFBCreate 的调用。 | 已注释 | — |
+| [0x1082c](0x1082c.c) | `<EXTERNAL>::DirectFBError` | 通过过程链接表转发对 DirectFBError 的调用。 | 已注释 | — |
+| [0x10838](0x10838.c) | `<EXTERNAL>::printf` | 通过过程链接表转发对 printf 的调用。 | 已注释 | — |
+| [0x10844](0x10844.c) | `<EXTERNAL>::raise` | 通过过程链接表转发对 raise 的调用。 | 已注释 | — |
+| [0x10850](0x10850.c) | `<EXTERNAL>::__monstartup` | 通过过程链接表转发对 \_\_monstartup 的调用。 | 已注释 | — |
+| [0x1085c](0x1085c.c) | `<EXTERNAL>::fprintf` | 通过过程链接表转发对 fprintf 的调用。 | 已注释 | — |
+| [0x1086c](0x1086c.c) | `<EXTERNAL>::fputc` | 通过过程链接表转发对 fputc 的调用。 | 已注释 | — |
+| [0x10878](0x10878.c) | `<EXTERNAL>::puts` | 通过过程链接表转发对 puts 的调用。 | 已注释 | — |
+| [0x10884](0x10884.c) | `<EXTERNAL>::DirectFBInit` | 通过过程链接表转发对 DirectFBInit 的调用。 | 已注释 | — |
+| [0x10890](0x10890.c) | `<EXTERNAL>::strcmp` | 通过过程链接表转发对 strcmp 的调用。 | 已注释 | — |
+| [0x1089c](0x1089c.c) | `<EXTERNAL>::__gnu_mcount_nc` | 通过过程链接表转发对 \_\_gnu\_mcount\_nc 的调用。 | 已注释 | — |
+| [0x108a8](0x108a8.c) | `<EXTERNAL>::fputs` | 通过过程链接表转发对 fputs 的调用。 | 已注释 | — |
+| [0x108b8](0x108b8.c) | `FUN_000108b8` | 功能未能确认；可见对 \_\_gnu\_mcount\_nc、DirectFBInit 的调用。 | 待确认 | — |
+| [0x11140](0x11140.c) | `_INIT_1` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x11150](0x11150.c) | `entry` | 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。 | 已注释 | — |
+| [0x11198](0x11198.c) | `__gmon_start__` | 功能未能确认；可见对 \_\_monstartup 的调用。 | 待确认 | — |
+| [0x111d8](0x111d8.c) | `FUN_000111d8` | 功能未能确认；可见对 \_\_monstartup 的调用。 | 待确认 | — |
+| [0x111fc](0x111fc.c) | `FUN_000111fc` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x11220](0x11220.c) | `FUN_00011220` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x1124c](0x1124c.c) | `_FINI_0` | 功能未能确认；函数体调用了 FUN\_000111fc。 | 待确认 | — |
+| [0x11264](0x11264.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x11268](0x11268.c) | `FUN_00011268` | 功能未能确认；可见对 \_\_gnu\_mcount\_nc、fputs 的调用。 | 待确认 | — |
+| [0x11460](0x11460.c) | `FUN_00011460` | 功能未能确认；可见对 \_\_gnu\_mcount\_nc、\_\_isoc99\_sscanf 的调用。 | 待确认 | — |
+| [0x11726](0x11726.c) | `FUN_00011726` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00011760） |
+| [0x119b4](0x119b4.c) | `FUN_000119b4` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
+| [0x119dc](0x119dc.c) | `FUN_000119dc` | 功能未能确认；可见对 \_DT\_INIT 的调用。 | 待确认 | — |
+| [0x11a38](0x11a38.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

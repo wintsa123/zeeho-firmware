@@ -1,0 +1,31 @@
+<!-- index_readmes.py -->
+
+# dumpsys · ARM:LE:32:v8 · 2482a33be4b4
+
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+
+正文 47 · 未确认 10 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+
+原件路径 `filesystems/spsdk/bin/dumpsys`
+
+原件 SHA-256 `2482a33be4b4f9a51e793588c959c9c268f6160825993de4b1eb3fb558b9e6ea`
+
+分析输入 SHA-256 `2482a33be4b4f9a51e793588c959c9c268f6160825993de4b1eb3fb558b9e6ea`
+
+## 建议阅读顺序
+
+应用、系统库和驱动 · entry、\~Vector、\~Vector。以下功能依据静态注释推断。
+
+- [0x114b4](functions/0x114b4.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x115ec](functions/0x115ec.c) 析构 Vector 对象。
+- [0x11614](functions/0x11614.c) 析构 Vector 对象。
+
+## 调用线索
+
+[0x1102c](functions/0x1102c.c) → [0x114e4](functions/0x114e4.c) · [0x111a4](functions/0x111a4.c) → [0x1164c](functions/0x1164c.c) · [0x11558](functions/0x11558.c) → [0x11508](functions/0x11508.c) · [0x116b4](functions/0x116b4.c) → [0x1102c](functions/0x1102c.c)
+
+仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
+
+## 待复核
+
+在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。

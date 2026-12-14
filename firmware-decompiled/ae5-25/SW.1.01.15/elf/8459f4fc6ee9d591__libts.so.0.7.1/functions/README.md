@@ -1,0 +1,72 @@
+<!-- index_readmes.py -->
+
+# libts.so.0.7.1 · ARM:LE:32:v8 · 8459f4fc6ee9 函数索引
+
+[上级组件](../README.md) · [机器索引](../decompile-index.json)
+
+正文 54 · 未确认 18 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
+
+建议从 0x10a94 → 0x10e80 → 0x1107c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+
+用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
+
+[0x1091c–0x111b0](#range-0)
+
+<a id="range-0"></a>
+
+| 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
+| --- | --- | --- | --- | --- |
+| [0x1091c](0x1091c.c) | `_DT_INIT` | 将调用转交给 entry。 | 已注释 | — |
+| [0x1093c](0x1093c.c) | `<EXTERNAL>::calloc` | 通过过程链接表转发对 calloc 的调用。 | 已注释 | — |
+| [0x10948](0x10948.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
+| [0x10954](0x10954.c) | `<EXTERNAL>::fopen` | 通过过程链接表转发对 fopen 的调用。 | 已注释 | — |
+| [0x10960](0x10960.c) | `<EXTERNAL>::free` | 通过过程链接表转发对 free 的调用。 | 已注释 | — |
+| [0x1096c](0x1096c.c) | `<EXTERNAL>::fgets` | 通过过程链接表转发对 fgets 的调用。 | 已注释 | — |
+| [0x10978](0x10978.c) | `<EXTERNAL>::strdup` | 通过过程链接表转发对 strdup 的调用。 | 已注释 | — |
+| [0x10984](0x10984.c) | `<EXTERNAL>::dlclose` | 通过过程链接表转发对 dlclose 的调用。 | 已注释 | — |
+| [0x10994](0x10994.c) | `ts_config` | 通过过程链接表转发对 ts\_config 的调用。 | 已注释 | — |
+| [0x109a0](0x109a0.c) | `<EXTERNAL>::strcasecmp` | 通过过程链接表转发对 strcasecmp 的调用。 | 已注释 | — |
+| [0x109ac](0x109ac.c) | `<EXTERNAL>::dlopen` | 通过过程链接表转发对 dlopen 的调用。 | 已注释 | — |
+| [0x109b8](0x109b8.c) | `<EXTERNAL>::getenv` | 通过过程链接表转发对 getenv 的调用。 | 已注释 | — |
+| [0x109c4](0x109c4.c) | `<EXTERNAL>::strerror` | 通过过程链接表转发对 strerror 的调用。 | 已注释 | — |
+| [0x109d0](0x109d0.c) | `<EXTERNAL>::strsep` | 通过过程链接表转发对 strsep 的调用。 | 已注释 | — |
+| [0x109e8](0x109e8.c) | `<EXTERNAL>::open` | 通过过程链接表转发对 open 的调用。 | 已注释 | — |
+| [0x109f4](0x109f4.c) | `<EXTERNAL>::strlen` | 通过过程链接表转发对 strlen 的调用。 | 已注释 | — |
+| [0x10a00](0x10a00.c) | `<EXTERNAL>::strchr` | 通过过程链接表转发对 strchr 的调用。 | 已注释 | — |
+| [0x10a0c](0x10a0c.c) | `<EXTERNAL>::__errno_location` | 通过过程链接表转发对 \_\_errno\_location 的调用。 | 已注释 | — |
+| [0x10a18](0x10a18.c) | `<EXTERNAL>::snprintf` | 通过过程链接表转发对 snprintf 的调用。 | 已注释 | — |
+| [0x10a24](0x10a24.c) | `<EXTERNAL>::strncpy` | 通过过程链接表转发对 strncpy 的调用。 | 已注释 | — |
+| [0x10a30](0x10a30.c) | `ts_load_module` | 通过过程链接表转发对 ts\_load\_module 的调用。 | 已注释 | — |
+| [0x10a3c](0x10a3c.c) | `ts_open` | 通过过程链接表转发对 ts\_open 的调用。 | 已注释 | — |
+| [0x10a48](0x10a48.c) | `<EXTERNAL>::fclose` | 通过过程链接表转发对 fclose 的调用。 | 已注释 | — |
+| [0x10a64](0x10a64.c) | `<EXTERNAL>::strpbrk` | 通过过程链接表转发对 strpbrk 的调用。 | 已注释 | — |
+| [0x10a70](0x10a70.c) | `ts_close` | 通过过程链接表转发对 ts\_close 的调用。 | 已注释 | — |
+| [0x10a7c](0x10a7c.c) | `<EXTERNAL>::close` | 通过过程链接表转发对 close 的调用。 | 已注释 | — |
+| [0x10a88](0x10a88.c) | `<EXTERNAL>::dlsym` | 通过过程链接表转发对 dlsym 的调用。 | 已注释 | — |
+| [0x10a94](0x10a94.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
+| [0x10ab8](0x10ab8.c) | `FUN_00010ab8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x10ae4](0x10ae4.c) | `FUN_00010ae4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x10b18](0x10b18.c) | `_FINI_0` | 功能未能确认；函数体调用了 FUN\_00010ab8。 | 待确认 | — |
+| [0x10b58](0x10b58.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x10b5c](0x10b5c.c) | `FUN_00010b5c` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 4 处的操作。 | 待确认 | — |
+| [0x10b6c](0x10b6c.c) | `FUN_00010b6c` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 8 处的操作。 | 待确认 | — |
+| [0x10b94](0x10b94.c) | `ts_close` | 功能未能确认；可见对 dlclose、close 的调用。 | 待确认 | — |
+| [0x10bd0](0x10bd0.c) | `FUN_00010bd0` | 功能未能确认；可见对 strsep 的调用。 | 待确认 | — |
+| [0x10c00](0x10c00.c) | `ts_config` | 功能未能确认；可见对 getenv、strdup 的调用。 | 待确认 | — |
+| [0x10df4](0x10df4.c) | `ts_reconfig` | 功能未能确认；可见对 dlclose、ts\_config 的调用。 | 待确认 | — |
+| [0x10e34](0x10e34.c) | `FUN_00010e34` | 通过函数指针 0x10a58 转发调用。 | 已注释 | — |
+| [0x10e54](0x10e54.c) | `FUN_00010e54` | 功能未能确认；可见调用方 ts\_config。 | 待确认 | — |
+| [0x10e80](0x10e80.c) | `ts_fd` | 读取并返回 param\_1 指向的值。 | 已注释 | — |
+| [0x10e84](0x10e84.c) | `FUN_00010e84` | 功能未能确认；可见对 getenv、strlen 的调用。 | 待确认 | — |
+| [0x10f60](0x10f60.c) | `ts_load_module` | 功能未能确认；可见对 dlclose 的调用。 | 待确认 | — |
+| [0x10f64](0x10f64.c) | `FUN_00010f64` | 功能未能确认；可见对 dlclose 的调用。 | 待确认 | — |
+| [0x10f68](0x10f68.c) | `ts_open` | 功能未能确认；可见对 calloc、open 的调用。 | 待确认 | — |
+| [0x10fcc](0x10fcc.c) | `tslib_parse_vars` | 功能未能确认；可见对 strncpy、strsep 的调用。 | 待确认 | — |
+| [0x11074](0x11074.c) | `ts_read` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001107a） |
+| [0x1107c](0x1107c.c) | `ts_read_mt` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001108a） |
+| [0x1108c](0x1108c.c) | `ts_read_raw` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00011092） |
+| [0x11094](0x11094.c) | `ts_read_raw_mt` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000110a2） |
+| [0x110a4](0x110a4.c) | `ts_option` | 功能未能确认；可见将 param\_3 写入 param\_1 偏移 0xc 处的操作。 | 待确认 | — |
+| [0x110d4](0x110d4.c) | `ts_setup` | 功能未能确认；可见对 getenv、ts\_open 的调用。 | 待确认 | — |
+| [0x11158](0x11158.c) | `ts_libversion` | 功能未能确认；可见将 1 写入 DAT\_000224ac 的操作。 | 待确认 | — |
+| [0x111b0](0x111b0.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

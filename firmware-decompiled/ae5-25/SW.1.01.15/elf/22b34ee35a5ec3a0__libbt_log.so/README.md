@@ -1,0 +1,31 @@
+<!-- index_readmes.py -->
+
+# libbt_log.so · ARM:LE:32:v8 · 22b34ee35a5e
+
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+
+正文 18 · 未确认 3 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+
+原件路径 `filesystems/spsdk/lib/BW2231/libbt_log.so`
+
+原件 SHA-256 `22b34ee35a5ec3a03df2edfd12810a5bfee1f501966feb8074e1a782cca15e0f`
+
+分析输入 SHA-256 `22b34ee35a5ec3a03df2edfd12810a5bfee1f501966feb8074e1a782cca15e0f`
+
+## 建议阅读顺序
+
+蓝牙服务。以下功能依据静态注释推断。
+
+- [0x1058c](functions/0x1058c.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+- [0x10664](functions/0x10664.c) 返回全局数据 DAT\_00021044。
+- [0x10500](functions/0x10500.c) 将调用转交给 entry。
+
+## 调用线索
+
+[0x10500](functions/0x10500.c) → [0x1058c](functions/0x1058c.c) · [0x10610](functions/0x10610.c) → [0x105b0](functions/0x105b0.c)
+
+仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
+
+## 待复核
+
+在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。

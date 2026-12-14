@@ -1,0 +1,31 @@
+<!-- index_readmes.py -->
+
+# basic.so · ARM:LE:32:v8 · d1fdfb867afa
+
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+
+正文 20 · 未确认 4 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+
+原件路径 `filesystems/spsdk/lib/libnl/cli/cls/basic.so`
+
+原件 SHA-256 `d1fdfb867afaea03ab88f241a5b70606ec5bffc91ed2ea5d68aaa826669075a1`
+
+分析输入 SHA-256 `d1fdfb867afaea03ab88f241a5b70606ec5bffc91ed2ea5d68aaa826669075a1`
+
+## 建议阅读顺序
+
+应用、系统库和驱动 · \_DT\_INIT。以下功能依据静态注释推断。
+
+- [0x104dc](functions/0x104dc.c) 将调用转交给 FUN\_000105c0，不传入参数。
+- [0x105c0](functions/0x105c0.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+- [0x105e4](functions/0x105e4.c) 直接返回，伪代码中未见其他操作。
+
+## 调用线索
+
+[0x104dc](functions/0x104dc.c) → [0x105c0](functions/0x105c0.c) · [0x10644](functions/0x10644.c) → [0x105e4](functions/0x105e4.c)
+
+仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
+
+## 待复核
+
+在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。

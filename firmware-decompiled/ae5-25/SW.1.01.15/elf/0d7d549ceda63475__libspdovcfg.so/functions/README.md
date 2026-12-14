@@ -1,0 +1,46 @@
+<!-- index_readmes.py -->
+
+# libspdovcfg.so · ARM:LE:32:v8 · 0d7d549ceda6 函数索引
+
+[上级组件](../README.md) · [机器索引](../decompile-index.json)
+
+正文 28 · 未确认 8 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+
+建议从 0x105e0 → 0x10708 → 0x1072a 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+
+用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
+
+[0x10528–0x10f90](#range-0)
+
+<a id="range-0"></a>
+
+| 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
+| --- | --- | --- | --- | --- |
+| [0x10528](0x10528.c) | `_DT_INIT` | 将调用转交给 entry。 | 已注释 | — |
+| [0x10548](0x10548.c) | `MD5Init` | 通过过程链接表转发对 MD5Init 的调用。 | 已注释 | — |
+| [0x10564](0x10564.c) | `<EXTERNAL>::memset` | 通过过程链接表转发对 memset 的调用。 | 已注释 | — |
+| [0x10570](0x10570.c) | `MD5Update` | 通过过程链接表转发对 MD5Update 的调用。 | 已注释 | — |
+| [0x1057c](0x1057c.c) | `<EXTERNAL>::__android_log_print` | 通过过程链接表转发对 \_\_android\_log\_print 的调用。 | 已注释 | — |
+| [0x10588](0x10588.c) | `MD5Final` | 通过过程链接表转发对 MD5Final 的调用。 | 已注释 | — |
+| [0x10594](0x10594.c) | `<EXTERNAL>::IPC_FunctionCall` | 通过过程链接表转发对 IPC\_FunctionCall 的调用。 | 已注释 | — |
+| [0x105a4](0x105a4.c) | `<EXTERNAL>::memmove` | 通过过程链接表转发对 memmove 的调用。 | 已注释 | — |
+| [0x105b0](0x105b0.c) | `getBTMAC` | 通过过程链接表转发对 getBTMAC 的调用。 | 已注释 | — |
+| [0x105bc](0x105bc.c) | `dov_send_cmd` | 通过过程链接表转发对 dov\_send\_cmd 的调用。 | 已注释 | — |
+| [0x105c8](0x105c8.c) | `md5` | 通过过程链接表转发对 md5 的调用。 | 已注释 | — |
+| [0x105d4](0x105d4.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
+| [0x105e0](0x105e0.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
+| [0x10604](0x10604.c) | `FUN_00010604` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x10630](0x10630.c) | `FUN_00010630` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x10664](0x10664.c) | `_FINI_0` | 功能未能确认；函数体调用了 FUN\_00010604。 | 待确认 | — |
+| [0x106a4](0x106a4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x106a8](0x106a8.c) | `dov_send_cmd` | 功能未能确认；可见对 IPC\_FunctionCall、\_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x10708](0x10708.c) | `getBTMAC` | 读取 BTMAC。 | 已注释 | — |
+| [0x1072a](0x1072a.c) | `getUniqueKey` | 读取 UniqueKey。 | 已注释 | — |
+| [0x10758](0x10758.c) | `getSwingLevel` | 读取 SwingLevel。 | 已注释 | — |
+| [0x1077c](0x1077c.c) | `FUN_0001077c` | 功能未能确认；可见调用方 MD5Update。 | 待确认 | — |
+| [0x10e18](0x10e18.c) | `MD5Init` | 功能未能确认。 | 待确认 | — |
+| [0x10e44](0x10e44.c) | `MD5Update` | 功能未能确认；可见对 CARRY4、memmove 的调用。 | 待确认 | — |
+| [0x10ed6](0x10ed6.c) | `MD5Final` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | — |
+| [0x10f3e](0x10f3e.c) | `md5` | 功能未能确认；可见对 MD5Init、MD5Update 的调用。 | 待确认 | — |
+| [0x10f66](0x10f66.c) | `md5_wd` | 功能未能确认；可见对 MD5Init、MD5Update 的调用。 | 待确认 | — |
+| [0x10f90](0x10f90.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

@@ -1,0 +1,31 @@
+<!-- index_readmes.py -->
+
+# gdbus · ARM:LE:32:v8 · 4446ee5181d6
+
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+
+正文 134 · 未确认 31 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+
+原件路径 `filesystems/spsdk/bin/gdbus`
+
+原件 SHA-256 `4446ee5181d6ee8c4cf120fdf6d8682607d5a7fdfcefb9d035c0cecb507977b8`
+
+分析输入 SHA-256 `4446ee5181d6ee8c4cf120fdf6d8682607d5a7fdfcefb9d035c0cecb507977b8`
+
+## 建议阅读顺序
+
+应用、系统库和驱动 · entry、\_init。以下功能依据静态注释推断。
+
+- [0x9f2c](functions/0x9f2c.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x9a74](functions/0x9a74.c) 调用 FUN\_00009f68 并返回其结果。
+- [0x9f68](functions/0x9f68.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+
+## 调用线索
+
+[0x9a74](functions/0x9a74.c) → [0x9f68](functions/0x9f68.c) · [0xa004](functions/0xa004.c) → [0x9f8c](functions/0x9f8c.c) · [0xa320](functions/0xa320.c) → [0xa11c](functions/0xa11c.c) · [0xb06c](functions/0xb06c.c) → [0xa060](functions/0xa060.c) · [0xb160](functions/0xb160.c) → [0xa320](functions/0xa320.c)
+
+仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
+
+## 待复核
+
+在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。

@@ -1,0 +1,31 @@
+<!-- index_readmes.py -->
+
+# libECSink.so · ARM:LE:32:v8 · 016cef0b4c21
+
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+
+正文 2,519 · 未确认 155 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+
+原件路径 `filesystems/spsdk/lib/libECSink.so`
+
+原件 SHA-256 `016cef0b4c2158334ff9c84e2d6ada3c7843a99d205df938520214ae71422dbf`
+
+分析输入 SHA-256 `016cef0b4c2158334ff9c84e2d6ada3c7843a99d205df938520214ae71422dbf`
+
+## 建议阅读顺序
+
+应用、系统库和驱动 · entry、ECIntegration、\~ECIntegration。以下功能依据静态注释推断。
+
+- [0x4e104](functions/0x4e104.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+- [0x4e1f8](functions/0x4e1f8.c) 构造 ECIntegration 对象。
+- [0x4e634](functions/0x4e634.c) 析构 ECIntegration 对象。
+
+## 调用线索
+
+[0x4aad8](functions/0x4aad8.c) → [0x4e104](functions/0x4e104.c) · [0x4e188](functions/0x4e188.c) → [0x4e128](functions/0x4e128.c) · [0x4f5cc](functions/0x4f5cc.c) → [0x4e1cc](functions/0x4e1cc.c) · [0x4f5cc](functions/0x4f5cc.c) → [0x4f580](functions/0x4f580.c) · [0x4f5cc](functions/0x4f5cc.c) → [0x4f51a](functions/0x4f51a.c)
+
+仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
+
+## 待复核
+
+在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。

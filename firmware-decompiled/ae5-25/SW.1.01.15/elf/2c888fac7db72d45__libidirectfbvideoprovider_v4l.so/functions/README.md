@@ -1,0 +1,74 @@
+<!-- index_readmes.py -->
+
+# libidirectfbvideoprovider_v4l.so · ARM:LE:32:v8 · 2c888fac7db7 函数索引
+
+[上级组件](../README.md) · [机器索引](../decompile-index.json)
+
+正文 56 · 未确认 11 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+
+建议从 0x10d7c → 0x10fc8 → 0x10fec 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+
+用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
+
+[0x10d7c–0x123e4](#range-0)
+
+<a id="range-0"></a>
+
+| 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
+| --- | --- | --- | --- | --- |
+| [0x10d7c](0x10d7c.c) | `_DT_INIT` | 将调用转交给 FUN\_00010fc8，不传入参数。 | 已注释 | — |
+| [0x10d9c](0x10d9c.c) | `<EXTERNAL>::dfb_rectangle_intersect` | 通过过程链接表转发对 dfb\_rectangle\_intersect 的调用。 | 已注释 | — |
+| [0x10da8](0x10da8.c) | `<EXTERNAL>::open` | 通过过程链接表转发对 open 的调用。 | 已注释 | — |
+| [0x10db4](0x10db4.c) | `<EXTERNAL>::dfb_surface_set_field` | 通过过程链接表转发对 dfb\_surface\_set\_field 的调用。 | 已注释 | — |
+| [0x10dc0](0x10dc0.c) | `<EXTERNAL>::mmap` | 通过过程链接表转发对 mmap 的调用。 | 已注释 | — |
+| [0x10dcc](0x10dcc.c) | `<EXTERNAL>::dfb_surface_lock_buffer` | 通过过程链接表转发对 dfb\_surface\_lock\_buffer 的调用。 | 已注释 | — |
+| [0x10dd8](0x10dd8.c) | `<EXTERNAL>::direct_thread_destroy` | 通过过程链接表转发对 direct\_thread\_destroy 的调用。 | 已注释 | — |
+| [0x10df0](0x10df0.c) | `<EXTERNAL>::sched_yield` | 通过过程链接表转发对 sched\_yield 的调用。 | 已注释 | — |
+| [0x10dfc](0x10dfc.c) | `<EXTERNAL>::dfb_primary_layer_pixelformat` | 通过过程链接表转发对 dfb\_primary\_layer\_pixelformat 的调用。 | 已注释 | — |
+| [0x10e08](0x10e08.c) | `<EXTERNAL>::getenv` | 通过过程链接表转发对 getenv 的调用。 | 已注释 | — |
+| [0x10e14](0x10e14.c) | `<EXTERNAL>::direct_thread_join` | 通过过程链接表转发对 direct\_thread\_join 的调用。 | 已注释 | — |
+| [0x10e20](0x10e20.c) | `<EXTERNAL>::dfb_surface_unlock_buffer` | 通过过程链接表转发对 dfb\_surface\_unlock\_buffer 的调用。 | 已注释 | — |
+| [0x10e2c](0x10e2c.c) | `<EXTERNAL>::fusion_reactor_attach` | 通过过程链接表转发对 fusion\_reactor\_attach 的调用。 | 已注释 | — |
+| [0x10e38](0x10e38.c) | `<EXTERNAL>::direct_messages_error` | 通过过程链接表转发对 direct\_messages\_error 的调用。 | 已注释 | — |
+| [0x10e44](0x10e44.c) | `<EXTERNAL>::direct_util_recursive_pthread_mutex_init` | 通过过程链接表转发对 direct\_util\_recursive\_pthread\_mutex\_init 的调用。 | 已注释 | — |
+| [0x10e60](0x10e60.c) | `<EXTERNAL>::direct_thread_create` | 通过过程链接表转发对 direct\_thread\_create 的调用。 | 已注释 | — |
+| [0x10e6c](0x10e6c.c) | `<EXTERNAL>::pthread_mutex_unlock` | 通过过程链接表转发对 pthread\_mutex\_unlock 的调用。 | 已注释 | — |
+| [0x10e78](0x10e78.c) | `<EXTERNAL>::fusion_reactor_detach` | 通过过程链接表转发对 fusion\_reactor\_detach 的调用。 | 已注释 | — |
+| [0x10e84](0x10e84.c) | `<EXTERNAL>::ioctl` | 通过过程链接表转发对 ioctl 的调用。 | 已注释 | — |
+| [0x10e90](0x10e90.c) | `<EXTERNAL>::dfb_gfxcard_memory_physical` | 通过过程链接表转发对 dfb\_gfxcard\_memory\_physical 的调用。 | 已注释 | — |
+| [0x10e9c](0x10e9c.c) | `<EXTERNAL>::fusion_ref_down` | 通过过程链接表转发对 fusion\_ref\_down 的调用。 | 已注释 | — |
+| [0x10ea8](0x10ea8.c) | `<EXTERNAL>::dfb_core_cleanup_remove` | 通过过程链接表转发对 dfb\_core\_cleanup\_remove 的调用。 | 已注释 | — |
+| [0x10eb4](0x10eb4.c) | `<EXTERNAL>::pthread_mutex_lock` | 通过过程链接表转发对 pthread\_mutex\_lock 的调用。 | 已注释 | — |
+| [0x10ec0](0x10ec0.c) | `<EXTERNAL>::fusion_ref_up` | 通过过程链接表转发对 fusion\_ref\_up 的调用。 | 已注释 | — |
+| [0x10ecc](0x10ecc.c) | `<EXTERNAL>::direct_messages_perror` | 通过过程链接表转发对 direct\_messages\_perror 的调用。 | 已注释 | — |
+| [0x10ed8](0x10ed8.c) | `<EXTERNAL>::pthread_mutex_destroy` | 通过过程链接表转发对 pthread\_mutex\_destroy 的调用。 | 已注释 | — |
+| [0x10ee4](0x10ee4.c) | `<EXTERNAL>::raise` | 通过过程链接表转发对 raise 的调用。 | 已注释 | — |
+| [0x10ef0](0x10ef0.c) | `<EXTERNAL>::direct_calloc` | 通过过程链接表转发对 direct\_calloc 的调用。 | 已注释 | — |
+| [0x10efc](0x10efc.c) | `<EXTERNAL>::direct_messages_warn` | 通过过程链接表转发对 direct\_messages\_warn 的调用。 | 已注释 | — |
+| [0x10f08](0x10f08.c) | `<EXTERNAL>::select` | 通过过程链接表转发对 select 的调用。 | 已注释 | — |
+| [0x10f14](0x10f14.c) | `<EXTERNAL>::close` | 通过过程链接表转发对 close 的调用。 | 已注释 | — |
+| [0x10f20](0x10f20.c) | `<EXTERNAL>::direct_strdup` | 通过过程链接表转发对 direct\_strdup 的调用。 | 已注释 | — |
+| [0x10f2c](0x10f2c.c) | `<EXTERNAL>::errno2result` | 通过过程链接表转发对 errno2result 的调用。 | 已注释 | — |
+| [0x10f48](0x10f48.c) | `<EXTERNAL>::dfb_core_cleanup_add` | 通过过程链接表转发对 dfb\_core\_cleanup\_add 的调用。 | 已注释 | — |
+| [0x10f64](0x10f64.c) | `<EXTERNAL>::munmap` | 通过过程链接表转发对 munmap 的调用。 | 已注释 | — |
+| [0x10f70](0x10f70.c) | `<EXTERNAL>::strncmp` | 通过过程链接表转发对 strncmp 的调用。 | 已注释 | — |
+| [0x10f7c](0x10f7c.c) | `<EXTERNAL>::__errno_location` | 通过过程链接表转发对 \_\_errno\_location 的调用。 | 已注释 | — |
+| [0x10f88](0x10f88.c) | `<EXTERNAL>::direct_messages_info` | 通过过程链接表转发对 direct\_messages\_info 的调用。 | 已注释 | — |
+| [0x10f94](0x10f94.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
+| [0x10fa0](0x10fa0.c) | `<EXTERNAL>::direct_free` | 通过过程链接表转发对 direct\_free 的调用。 | 已注释 | — |
+| [0x10fb0](0x10fb0.c) | `IDirectFBVideoProvider_V4L_dtor` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x10fbc](0x10fbc.c) | `IDirectFBVideoProvider_V4L_ctor` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x10fc8](0x10fc8.c) | `FUN_00010fc8` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
+| [0x10fec](0x10fec.c) | `FUN_00010fec` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x11018](0x11018.c) | `FUN_00011018` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x1104c](0x1104c.c) | `_FINI_0` | 功能未能确认；函数体调用了 FUN\_00010fec。 | 待确认 | — |
+| [0x1108c](0x1108c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x11214](0x11214.c) | `FUN_00011214` | 功能未能确认；可见对 direct\_free 的调用。 | 待确认 | — |
+| [0x11230](0x11230.c) | `FUN_00011230` | 功能未能确认；可见对 ioctl、\_\_errno\_location 的调用。 | 待确认 | — |
+| [0x11540](0x11540.c) | `FUN_00011540` | 功能未能确认；可见对 direct\_thread\_join、direct\_thread\_destroy 的调用。 | 待确认 | — |
+| [0x11648](0x11648.c) | `FUN_00011648` | 功能未能确认；可见对 ioctl、fusion\_ref\_up 的调用。 | 待确认 | — |
+| [0x119f8](0x119f8.c) | `FUN_000119f8` | 功能未能确认；可见在给定长度内比较字符串的操作。 | 待确认 | — |
+| [0x11a3c](0x11a3c.c) | `FUN_00011a3c` | 功能未能确认；可见对 munmap、close 的调用。 | 待确认 | — |
+| [0x11b08](0x11b08.c) | `FUN_00011b08` | 功能未能确认；可见对 dfb\_rectangle\_intersect、getenv 的调用。 | 待确认 | — |
+| [0x12160](0x12160.c) | `FUN_00012160` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00012190） |
+| [0x123e4](0x123e4.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

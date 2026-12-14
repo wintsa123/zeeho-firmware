@@ -1,0 +1,55 @@
+<!-- index_readmes.py -->
+
+# as_ctrl · ARM:LE:32:v8 · f0ea2528ed2e 函数索引
+
+[上级组件](../README.md) · [机器索引](../decompile-index.json)
+
+正文 37 · 未确认 8 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+
+建议从 0x10e38 → 0x1091c → 0x10e68 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+
+用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
+
+[0x1091c–0x14e04](#range-0)
+
+<a id="range-0"></a>
+
+| 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
+| --- | --- | --- | --- | --- |
+| [0x1091c](0x1091c.c) | `_DT_INIT` | 将调用转交给 FUN\_00010e68，不传入参数。 | 已注释 | — |
+| [0x1093c](0x1093c.c) | `<EXTERNAL>::AudioCreator::createAudioVolumeSetting` | 通过过程链接表转发对 AudioCreator::createAudioVolumeSetting 的调用。 | 已注释 | — |
+| [0x10948](0x10948.c) | `<EXTERNAL>::abort` | 通过过程链接表转发对 abort 的调用。 | 已注释 | — |
+| [0x10954](0x10954.c) | `<EXTERNAL>::__libc_start_main` | 通过过程链接表转发对 \_\_libc\_start\_main 的调用。 | 已注释 | — |
+| [0x1096c](0x1096c.c) | `<EXTERNAL>::strtod` | 通过过程链接表转发对 strtod 的调用。 | 已注释 | — |
+| [0x10978](0x10978.c) | `<EXTERNAL>::putchar` | 通过过程链接表转发对 putchar 的调用。 | 已注释 | — |
+| [0x10984](0x10984.c) | `<EXTERNAL>::memset` | 通过过程链接表转发对 memset 的调用。 | 已注释 | — |
+| [0x10990](0x10990.c) | `<EXTERNAL>::AudioCreator::createAudioSourceSetting` | 通过过程链接表转发对 AudioCreator::createAudioSourceSetting 的调用。 | 已注释 | — |
+| [0x1099c](0x1099c.c) | `<EXTERNAL>::free` | 通过过程链接表转发对 free 的调用。 | 已注释 | — |
+| [0x109a8](0x109a8.c) | `<EXTERNAL>::audioPrint` | 通过过程链接表转发对 audioPrint 的调用。 | 已注释 | — |
+| [0x109b4](0x109b4.c) | `<EXTERNAL>::AudioCreator::createAudioAppSetting` | 通过过程链接表转发对 AudioCreator::createAudioAppSetting 的调用。 | 已注释 | — |
+| [0x109c0](0x109c0.c) | `<EXTERNAL>::strtol` | 通过过程链接表转发对 strtol 的调用。 | 已注释 | — |
+| [0x109cc](0x109cc.c) | `<EXTERNAL>::printf` | 通过过程链接表转发对 printf 的调用。 | 已注释 | — |
+| [0x109d8](0x109d8.c) | `<EXTERNAL>::strtof` | 通过过程链接表转发对 strtof 的调用。 | 已注释 | — |
+| [0x109e4](0x109e4.c) | `<EXTERNAL>::fwrite` | 通过过程链接表转发对 fwrite 的调用。 | 已注释 | — |
+| [0x109f0](0x109f0.c) | `<EXTERNAL>::AudioCreator::createAudioToolSetting` | 通过过程链接表转发对 AudioCreator::createAudioToolSetting 的调用。 | 已注释 | — |
+| [0x109fc](0x109fc.c) | `<EXTERNAL>::AudioCreator::createAudioCodecSetting` | 通过过程链接表转发对 AudioCreator::createAudioCodecSetting 的调用。 | 已注释 | — |
+| [0x10a08](0x10a08.c) | `<EXTERNAL>::malloc` | 通过过程链接表转发对 malloc 的调用。 | 已注释 | — |
+| [0x10a14](0x10a14.c) | `<EXTERNAL>::puts` | 通过过程链接表转发对 puts 的调用。 | 已注释 | — |
+| [0x10a20](0x10a20.c) | `<EXTERNAL>::AudioCreator::createAudioMixerSetting` | 通过过程链接表转发对 AudioCreator::createAudioMixerSetting 的调用。 | 已注释 | — |
+| [0x10a2c](0x10a2c.c) | `<EXTERNAL>::strncmp` | 通过过程链接表转发对 strncmp 的调用。 | 已注释 | — |
+| [0x10a38](0x10a38.c) | `<EXTERNAL>::AudioCreator::createAudioMicSetting` | 通过过程链接表转发对 AudioCreator::createAudioMicSetting 的调用。 | 已注释 | — |
+| [0x10a44](0x10a44.c) | `<EXTERNAL>::strcmp` | 通过过程链接表转发对 strcmp 的调用。 | 已注释 | — |
+| [0x10e38](0x10e38.c) | `entry` | 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。 | 已注释 | — |
+| [0x10e68](0x10e68.c) | `FUN_00010e68` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
+| [0x10e8c](0x10e8c.c) | `FUN_00010e8c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x10eb0](0x10eb0.c) | `FUN_00010eb0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x10edc](0x10edc.c) | `_FINI_0` | 功能未能确认；函数体调用了 FUN\_00010e8c。 | 待确认 | — |
+| [0x10ef4](0x10ef4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x10ef8](0x10ef8.c) | `FUN_00010ef8` | 功能未能确认；可见对 AudioCreator::createAudioSourceSetting、strcmp 的调用。 | 待确认 | — |
+| [0x115fc](0x115fc.c) | `FUN_000115fc` | 功能未能确认；可见对 AudioCreator::createAudioCodecSetting、strcmp 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00011648） |
+| [0x1172c](0x1172c.c) | `FUN_0001172c` | 功能未能确认；可见对 AudioCreator::createAudioMixerSetting、strcmp 的调用。 | 待确认 | — |
+| [0x11a08](0x11a08.c) | `FUN_00011a08` | 功能未能确认；可见对 AudioCreator::createAudioMicSetting、strcmp 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00011a48） |
+| [0x11a8c](0x11a8c.c) | `FUN_00011a8c` | 功能未能确认；可见对 AudioCreator::createAudioToolSetting、strcmp 的调用。 | 待确认 | — |
+| [0x14d00](0x14d00.c) | `FUN_00014d00` | 功能未能确认；可见比较两个字符串的操作。 | 待确认 | — |
+| [0x14dc0](0x14dc0.c) | `FUN_00014dc0` | 功能未能确认；可见对 \_DT\_INIT 的调用。 | 待确认 | — |
+| [0x14e04](0x14e04.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

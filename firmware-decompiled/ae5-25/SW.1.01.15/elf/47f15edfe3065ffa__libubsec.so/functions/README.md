@@ -1,0 +1,78 @@
+<!-- index_readmes.py -->
+
+# libubsec.so · ARM:LE:32:v8 · 47f15edfe306 函数索引
+
+[上级组件](../README.md) · [机器索引](../decompile-index.json)
+
+正文 60 · 未确认 13 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+
+建议从 0x1102c → 0x10dfc → 0x11050 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+
+用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
+
+[0x10dfc–0x12fd0](#range-0)
+
+<a id="range-0"></a>
+
+| 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
+| --- | --- | --- | --- | --- |
+| [0x10dfc](0x10dfc.c) | `_init` | 调用 entry 并返回其结果。 | 已注释 | — |
+| [0x10e1c](0x10e1c.c) | `<EXTERNAL>::ENGINE_set_id` | 通过过程链接表转发对 ENGINE\_set\_id 的调用。 | 已注释 | — |
+| [0x10e28](0x10e28.c) | `<EXTERNAL>::DSA_SIG_new` | 通过过程链接表转发对 DSA\_SIG\_new 的调用。 | 已注释 | — |
+| [0x10e34](0x10e34.c) | `<EXTERNAL>::BN_init` | 通过过程链接表转发对 BN\_init 的调用。 | 已注释 | — |
+| [0x10e40](0x10e40.c) | `<EXTERNAL>::BN_num_bits` | 通过过程链接表转发对 BN\_num\_bits 的调用。 | 已注释 | — |
+| [0x10e4c](0x10e4c.c) | `<EXTERNAL>::CRYPTO_set_locking_callback` | 通过过程链接表转发对 CRYPTO\_set\_locking\_callback 的调用。 | 已注释 | — |
+| [0x10e64](0x10e64.c) | `<EXTERNAL>::ENGINE_set_init_function` | 通过过程链接表转发对 ENGINE\_set\_init\_function 的调用。 | 已注释 | — |
+| [0x10e70](0x10e70.c) | `<EXTERNAL>::ENGINE_get_static_state` | 通过过程链接表转发对 ENGINE\_get\_static\_state 的调用。 | 已注释 | — |
+| [0x10e7c](0x10e7c.c) | `<EXTERNAL>::CRYPTO_set_dynlock_destroy_callback` | 通过过程链接表转发对 CRYPTO\_set\_dynlock\_destroy\_callback 的调用。 | 已注释 | — |
+| [0x10e88](0x10e88.c) | `<EXTERNAL>::DH_OpenSSL` | 通过过程链接表转发对 DH\_OpenSSL 的调用。 | 已注释 | — |
+| [0x10e94](0x10e94.c) | `<EXTERNAL>::CRYPTO_set_dynlock_lock_callback` | 通过过程链接表转发对 CRYPTO\_set\_dynlock\_lock\_callback 的调用。 | 已注释 | — |
+| [0x10ea0](0x10ea0.c) | `<EXTERNAL>::CRYPTO_set_dynlock_create_callback` | 通过过程链接表转发对 CRYPTO\_set\_dynlock\_create\_callback 的调用。 | 已注释 | — |
+| [0x10eac](0x10eac.c) | `<EXTERNAL>::BN_rand_range` | 通过过程链接表转发对 BN\_rand\_range 的调用。 | 已注释 | — |
+| [0x10eb8](0x10eb8.c) | `<EXTERNAL>::ERR_set_implementation` | 通过过程链接表转发对 ERR\_set\_implementation 的调用。 | 已注释 | — |
+| [0x10ec4](0x10ec4.c) | `<EXTERNAL>::ENGINE_set_finish_function` | 通过过程链接表转发对 ENGINE\_set\_finish\_function 的调用。 | 已注释 | — |
+| [0x10ed0](0x10ed0.c) | `<EXTERNAL>::RSA_PKCS1_SSLeay` | 通过过程链接表转发对 RSA\_PKCS1\_SSLeay 的调用。 | 已注释 | — |
+| [0x10edc](0x10edc.c) | `<EXTERNAL>::CRYPTO_free` | 通过过程链接表转发对 CRYPTO\_free 的调用。 | 已注释 | — |
+| [0x10ee8](0x10ee8.c) | `<EXTERNAL>::ENGINE_set_DSA` | 通过过程链接表转发对 ENGINE\_set\_DSA 的调用。 | 已注释 | — |
+| [0x10ef4](0x10ef4.c) | `<EXTERNAL>::ENGINE_set_cmd_defns` | 通过过程链接表转发对 ENGINE\_set\_cmd\_defns 的调用。 | 已注释 | — |
+| [0x10f00](0x10f00.c) | `<EXTERNAL>::BN_bin2bn` | 通过过程链接表转发对 BN\_bin2bn 的调用。 | 已注释 | — |
+| [0x10f0c](0x10f0c.c) | `<EXTERNAL>::DSO_load` | 通过过程链接表转发对 DSO\_load 的调用。 | 已注释 | — |
+| [0x10f18](0x10f18.c) | `<EXTERNAL>::BUF_strdup` | 通过过程链接表转发对 BUF\_strdup 的调用。 | 已注释 | — |
+| [0x10f24](0x10f24.c) | `<EXTERNAL>::ERR_get_next_error_library` | 通过过程链接表转发对 ERR\_get\_next\_error\_library 的调用。 | 已注释 | — |
+| [0x10f30](0x10f30.c) | `<EXTERNAL>::DSA_OpenSSL` | 通过过程链接表转发对 DSA\_OpenSSL 的调用。 | 已注释 | — |
+| [0x10f3c](0x10f3c.c) | `<EXTERNAL>::bn_expand2` | 通过过程链接表转发对 bn\_expand2 的调用。 | 已注释 | — |
+| [0x10f48](0x10f48.c) | `<EXTERNAL>::BN_new` | 通过过程链接表转发对 BN\_new 的调用。 | 已注释 | — |
+| [0x10f54](0x10f54.c) | `<EXTERNAL>::BN_clear_free` | 通过过程链接表转发对 BN\_clear\_free 的调用。 | 已注释 | — |
+| [0x10f60](0x10f60.c) | `<EXTERNAL>::CRYPTO_set_add_lock_callback` | 通过过程链接表转发对 CRYPTO\_set\_add\_lock\_callback 的调用。 | 已注释 | — |
+| [0x10f6c](0x10f6c.c) | `<EXTERNAL>::CRYPTO_set_mem_functions` | 通过过程链接表转发对 CRYPTO\_set\_mem\_functions 的调用。 | 已注释 | — |
+| [0x10f78](0x10f78.c) | `<EXTERNAL>::ENGINE_set_name` | 通过过程链接表转发对 ENGINE\_set\_name 的调用。 | 已注释 | — |
+| [0x10f84](0x10f84.c) | `<EXTERNAL>::ENGINE_set_ctrl_function` | 通过过程链接表转发对 ENGINE\_set\_ctrl\_function 的调用。 | 已注释 | — |
+| [0x10f90](0x10f90.c) | `<EXTERNAL>::ENGINE_set_destroy_function` | 通过过程链接表转发对 ENGINE\_set\_destroy\_function 的调用。 | 已注释 | — |
+| [0x10f9c](0x10f9c.c) | `<EXTERNAL>::ERR_load_strings` | 通过过程链接表转发对 ERR\_load\_strings 的调用。 | 已注释 | — |
+| [0x10fa8](0x10fa8.c) | `<EXTERNAL>::CRYPTO_set_ex_data_implementation` | 通过过程链接表转发对 CRYPTO\_set\_ex\_data\_implementation 的调用。 | 已注释 | — |
+| [0x10fb4](0x10fb4.c) | `<EXTERNAL>::DSO_bind_func` | 通过过程链接表转发对 DSO\_bind\_func 的调用。 | 已注释 | — |
+| [0x10fc0](0x10fc0.c) | `<EXTERNAL>::DSO_free` | 通过过程链接表转发对 DSO\_free 的调用。 | 已注释 | — |
+| [0x10fcc](0x10fcc.c) | `<EXTERNAL>::ENGINE_set_DH` | 通过过程链接表转发对 ENGINE\_set\_DH 的调用。 | 已注释 | — |
+| [0x10fd8](0x10fd8.c) | `<EXTERNAL>::ERR_unload_strings` | 通过过程链接表转发对 ERR\_unload\_strings 的调用。 | 已注释 | — |
+| [0x10fe4](0x10fe4.c) | `<EXTERNAL>::ENGINE_set_RSA` | 通过过程链接表转发对 ENGINE\_set\_RSA 的调用。 | 已注释 | — |
+| [0x10ff0](0x10ff0.c) | `<EXTERNAL>::BN_free` | 通过过程链接表转发对 BN\_free 的调用。 | 已注释 | — |
+| [0x10ffc](0x10ffc.c) | `<EXTERNAL>::BN_mod_exp` | 通过过程链接表转发对 BN\_mod\_exp 的调用。 | 已注释 | — |
+| [0x11008](0x11008.c) | `<EXTERNAL>::strcmp` | 通过过程链接表转发对 strcmp 的调用。 | 已注释 | — |
+| [0x11014](0x11014.c) | `<EXTERNAL>::ERR_put_error` | 通过过程链接表转发对 ERR\_put\_error 的调用。 | 已注释 | — |
+| [0x11020](0x11020.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
+| [0x1102c](0x1102c.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
+| [0x11050](0x11050.c) | `FUN_00011050` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
+| [0x11100](0x11100.c) | `_FINI_0` | 功能未能确认；函数体调用了 FUN\_00011050。 | 待确认 | — |
+| [0x11168](0x11168.c) | `_INIT_0` | 功能未能确认；可见对 \_Jv\_RegisterClasses 的调用。 | 待确认 | — |
+| [0x111b0](0x111b0.c) | `FUN_000111b0` | 功能未能确认；可见对 CRYPTO\_free、ERR\_unload\_strings 的调用。 | 待确认 | — |
+| [0x11238](0x11238.c) | `FUN_00011238` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
+| [0x114a0](0x114a0.c) | `FUN_000114a0` | 功能未能确认；可见对 BN\_num\_bits、ERR\_get\_next\_error\_library 的调用。 | 待确认 | — |
+| [0x11634](0x11634.c) | `FUN_00011634` | 功能未能确认；可见对 BN\_new、BN\_num\_bits 的调用。 | 待确认 | — |
+| [0x11bbc](0x11bbc.c) | `FUN_00011bbc` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
+| [0x11e8c](0x11e8c.c) | `FUN_00011e8c` | 功能未能确认；可见对 DSO\_load、ERR\_get\_next\_error\_library 的调用。 | 待确认 | — |
+| [0x1228c](0x1228c.c) | `FUN_0001228c` | 功能未能确认；可见对 BN\_init、BN\_new 的调用。 | 待确认 | — |
+| [0x12658](0x12658.c) | `FUN_00012658` | 功能未能确认；可见对 BN\_num\_bits、RSA\_PKCS1\_SSLeay 的调用。 | 待确认 | — |
+| [0x12974](0x12974.c) | `FUN_00012974` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
+| [0x12d40](0x12d40.c) | `v_check` | 功能未能确认；检查条件 param\_1 &lt; 0x20000。 | 待确认 | — |
+| [0x12d50](0x12d50.c) | `bind_engine` | 功能未能确认；可见对 ENGINE\_get\_static\_state、CRYPTO\_set\_mem\_functions 的调用。 | 待确认 | — |
+| [0x12fd0](0x12fd0.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

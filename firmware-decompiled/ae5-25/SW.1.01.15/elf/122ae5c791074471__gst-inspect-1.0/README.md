@@ -1,0 +1,31 @@
+<!-- index_readmes.py -->
+
+# gst-inspect-1.0 · ARM:LE:32:v8 · 122ae5c79107
+
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+
+正文 194 · 未确认 35 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+
+原件路径 `filesystems/spsdk/bin/gst-inspect-1.0`
+
+原件 SHA-256 `122ae5c791074471c2f8c4c7618089f47ad9cf95cc601163eb33153bf9e3271e`
+
+分析输入 SHA-256 `122ae5c791074471c2f8c4c7618089f47ad9cf95cc601163eb33153bf9e3271e`
+
+## 建议阅读顺序
+
+应用、系统库和驱动 · entry、\_init。以下功能依据静态注释推断。
+
+- [0xae64](functions/0xae64.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0xa718](functions/0xa718.c) 调用 FUN\_0000aea0 并返回其结果。
+- [0xaea0](functions/0xaea0.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+
+## 调用线索
+
+[0xa718](functions/0xa718.c) → [0xaea0](functions/0xaea0.c) · [0xaf3c](functions/0xaf3c.c) → [0xaec4](functions/0xaec4.c) · [0xb140](functions/0xb140.c) → [0xb0e0](functions/0xb0e0.c) · [0xb1a4](functions/0xb1a4.c) → [0xb0e0](functions/0xb0e0.c) · [0xb468](functions/0xb468.c) → [0xb0e0](functions/0xb0e0.c)
+
+仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
+
+## 待复核
+
+在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。

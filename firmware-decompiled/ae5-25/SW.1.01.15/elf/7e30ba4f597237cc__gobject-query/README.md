@@ -1,0 +1,31 @@
+<!-- index_readmes.py -->
+
+# gobject-query · ARM:LE:32:v8 · 7e30ba4f5972
+
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+
+正文 26 · 未确认 5 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+
+原件路径 `filesystems/spsdk/bin/gobject-query`
+
+原件 SHA-256 `7e30ba4f597237cc92ede19d66981820ca035659f1263b27a06c53a36ce897e3`
+
+分析输入 SHA-256 `7e30ba4f597237cc92ede19d66981820ca035659f1263b27a06c53a36ce897e3`
+
+## 建议阅读顺序
+
+应用、系统库和驱动 · entry、\_init。以下功能依据静态注释推断。
+
+- [0x892c](functions/0x892c.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x884c](functions/0x884c.c) 调用 FUN\_00008968 并返回其结果。
+- [0x8968](functions/0x8968.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+
+## 调用线索
+
+[0x884c](functions/0x884c.c) → [0x8968](functions/0x8968.c) · [0x8a04](functions/0x8a04.c) → [0x898c](functions/0x898c.c) · [0x8dfc](functions/0x8dfc.c) → [0x8a60](functions/0x8a60.c) · [0x8dfc](functions/0x8dfc.c) → [0x8cd8](functions/0x8cd8.c) · [0x93c8](functions/0x93c8.c) → [0x884c](functions/0x884c.c)
+
+仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
+
+## 待复核
+
+在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。

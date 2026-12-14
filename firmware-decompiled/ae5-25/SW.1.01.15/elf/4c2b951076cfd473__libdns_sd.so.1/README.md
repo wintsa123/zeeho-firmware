@@ -1,0 +1,31 @@
+<!-- index_readmes.py -->
+
+# libdns_sd.so.1 · ARM:LE:32:v8 · 4c2b951076cf
+
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+
+正文 96 · 未确认 48 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+
+原件路径 `filesystems/spsdk/lib/libdns_sd.so.1`
+
+原件 SHA-256 `4c2b951076cfd473bc11ea0763b3ee63ce502a267a8527e47257086a02a3728b`
+
+分析输入 SHA-256 `4c2b951076cfd473bc11ea0763b3ee63ce502a267a8527e47257086a02a3728b`
+
+## 建议阅读顺序
+
+应用、系统库和驱动 · TXTRecordGetLength、TXTRecordGetBytesPtr、get\_uint32。以下功能依据静态注释推断。
+
+- [0x1133c](functions/0x1133c.c) 读取并返回 param\_1 偏移 6 处的字段。
+- [0x11340](functions/0x11340.c) 读取并返回 param\_1 指向的值。
+- [0x1336a](functions/0x1336a.c) 读取 uint32。
+
+## 调用线索
+
+[0x110bc](functions/0x110bc.c) → [0x11034](functions/0x11034.c) · [0x11214](functions/0x11214.c) → [0x1106c](functions/0x1106c.c) · [0x11344](functions/0x11344.c) → [0x1106c](functions/0x1106c.c) · [0x11358](functions/0x11358.c) → [0x1106c](functions/0x1106c.c) · [0x11b14](functions/0x11b14.c) → [0x11608](functions/0x11608.c)
+
+仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
+
+## 待复核
+
+在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
