@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零且配置字节 +0x19 的位 6 置位时请求显示自动锁车指示，否则请求隐藏。
 // 名称：slots_lamp_autolock_status
 // 地址：0x109fb0
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_lamp_autolock_status(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x4ec viewHideLockLight，五种视图 0xf65d8。
+  // 主题虚表 +0x4e8 viewShowLockLight，五种视图 0xf64c8。
   QDebug *pQVar1;
   int iVar2;
   code *pcVar3;

@@ -1,4 +1,4 @@
-// 功能：收到镜像状态后通过对象方法表偏移 0x14 转发，具体接收方法未解析。
+// 功能：转发镜像状态。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x14 指向 ECCallBack::OnMirrorStatus（0x2f534），再转交 0x2f24c 处理显示和停止状态。
 // 名称：onMirrorStatus
 // 地址：0x26af4
 // 组件：libeasyconnectmodule.so

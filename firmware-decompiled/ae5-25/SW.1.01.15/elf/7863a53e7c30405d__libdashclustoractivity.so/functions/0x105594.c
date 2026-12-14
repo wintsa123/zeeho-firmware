@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入为零或配置字节 +0x19 的位 5 未置位时请求隐藏 ABS 关闭灯，否则把原值传给显示方法。
 // 名称：slots_lamp_abs_off
 // 地址：0x105594
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_lamp_abs_off(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x2ac viewHideABSCloseLight，01/04/升级 0xf0d8c，密码页 0x17d802（空实现）。
+  // 主题虚表 +0x2a8 viewShowABSCloseLight，五种视图 0xf0ae0。
   QDebug *pQVar1;
   int iVar2;
   QDebug aQStack_54 [4];

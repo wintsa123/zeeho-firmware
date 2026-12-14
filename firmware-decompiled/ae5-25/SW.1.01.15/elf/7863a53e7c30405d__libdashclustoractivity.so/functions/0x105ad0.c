@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：转发倒车辅助状态，由当前主题更新显示。
 // 名称：slots_lamp_reverse_assist
 // 地址：0x105ad0
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,7 @@
 void __thiscall BaseWidget::slots_lamp_reverse_assist(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x458 updateReverseAssist，01 0xcdb50，04/升级 0x169f4a，密码页 0x17d8d2（空实现）。
   QDebug *pQVar1;
   QDebug aQStack_54 [4];
   QDateTime aQStack_50 [4];

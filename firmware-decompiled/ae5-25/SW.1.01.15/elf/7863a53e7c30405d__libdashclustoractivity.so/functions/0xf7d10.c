@@ -1,4 +1,4 @@
-// 功能：BaseWidget：更新 rpm_data。
+// 功能：转发电机转速，小于 501 时清零缓存并请求隐藏手把档位，501 至 2000 范围仅在差值超过 79 时改写缓存。
 // 名称：update_rpm_data
 // 地址：0xf7d10
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,9 @@
 void __thiscall BaseWidget::update_rpm_data(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x190 updateViewMotoRpm，01/04/升级 0x17ca74（空实现），密码页 0x17d778（空实现）。
+  // 主题虚表 +0x2e8 viewHideHandlebarLevel，01/04/升级 0x17cae4（空实现），密码页 0x17d820（空实现）。
+  // 主题虚表 +0x2e4 viewShowHandlebarLevel，01/04/升级 0x17cae2（空实现），密码页 0x17d81e（空实现）。
   int iVar1;
   byte local_19;
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：EPS 状态 1 或 2 时保存对应状态并请求显示故障灯，其他值清零并请求隐藏。
 // 名称：slots_lamp_eps_fault
 // 地址：0x103ee4
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_lamp_eps_fault(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x36c viewShowEPSFaultLight，01/04/升级 0x17cb0e（空实现），密码页 0x17d85e（空实现）。
+  // 主题虚表 +0x370 viewHideEPSFaultLight，01/04/升级 0x17cb10（空实现），密码页 0x17d860（空实现）。
   QDebug *pQVar1;
   int iVar2;
   code *pcVar3;

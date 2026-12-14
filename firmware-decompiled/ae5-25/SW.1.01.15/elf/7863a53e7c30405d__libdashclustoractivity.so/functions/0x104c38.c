@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求显示右转指示，其余请求隐藏。
 // 名称：slots_lamp_turn_right
 // 地址：0x104c38
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_lamp_turn_right(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x348 viewHideTurnRightLight，01/04/升级 0xf18d8，密码页 0x17d84c（空实现）。
+  // 主题虚表 +0x344 viewShowTurnRightLight，01/04/升级 0xf17cc，密码页 0x17d84a（空实现）。
   QDebug *pQVar1;
   code *pcVar2;
   QDebug aQStack_54 [4];

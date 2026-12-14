@@ -1,4 +1,4 @@
-// 功能：ToolKitListener：处理 BulkDataReceived 事件。
+// 功能：转发批量数据。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x6c 指向 easyconnect_service::SPECCallback::OnBulkDataReceived（0x2ab62）。沿用基类实现，未见业务处理。
 // 名称：onBulkDataReceived
 // 地址：0x280e4
 // 组件：libeasyconnectmodule.so

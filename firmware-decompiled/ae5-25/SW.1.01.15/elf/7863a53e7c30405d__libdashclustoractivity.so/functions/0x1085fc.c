@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入为 1时请求显示充电连接指示，其余请求隐藏。
 // 名称：slots_lamp_electricity_connect
 // 地址：0x1085fc
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_lamp_electricity_connect(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x31c viewShowChargingLight，01 0xc38c4，04/升级 0x16b5c4，密码页 0x17d83a（空实现）。
+  // 主题虚表 +0x320 viewHideChargingLight，01 0xc49e4，04/升级 0x16b990，密码页 0x17d83c（空实现）。
   QDebug *pQVar1;
   code *pcVar2;
   QDebug aQStack_54 [4];

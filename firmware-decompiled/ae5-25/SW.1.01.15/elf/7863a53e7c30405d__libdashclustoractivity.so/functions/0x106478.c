@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：后碰撞预警状态非零且配置字节 +0x12 的位 7 置位时，先请求显示 RCW 灯再传递状态，否则请求隐藏。
 // 名称：slots_lamp_rcw_state
 // 地址：0x106478
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,9 @@
 void __thiscall BaseWidget::slots_lamp_rcw_state(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x40c viewHideRCWLight，01/04/升级 0xf3164，密码页 0x17d8ae（空实现）。
+  // 主题虚表 +0x408 viewShowRCWLight，01/04/升级 0xf3064，密码页 0x17d8ac（空实现）。
+  // 主题虚表 +0x410 updateRCWLightState，01/04/升级 0xf6f50，密码页 0x17d8b0（空实现）。
   QDebug *pQVar1;
   int iVar2;
   QDebug aQStack_54 [4];

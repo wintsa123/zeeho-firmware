@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::ConfigWord、PasswordULFB70::PasswordULFB70 的调用。
+// 功能：选择 PasswordULFB70 或 PasswordULAE4，设置父窗口及显示区域并返回主题对象，供 0xbbc44 的编号 6 分支使用。
 // 名称：ShowPasswordUI
 // 地址：0xde848
 // 组件：libdashclustoractivity.so

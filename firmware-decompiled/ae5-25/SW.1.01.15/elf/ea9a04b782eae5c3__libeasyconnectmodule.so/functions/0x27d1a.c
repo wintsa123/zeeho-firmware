@@ -1,4 +1,4 @@
-// 功能：OTAListener：处理 OTAUpdateError 事件。
+// 功能：转发升级错误。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x60 指向 ECCallBack::OnOTAUpdateError（0x2afd0）。
 // 名称：onOTAUpdateError
 // 地址：0x27d1a
 // 组件：libeasyconnectmodule.so

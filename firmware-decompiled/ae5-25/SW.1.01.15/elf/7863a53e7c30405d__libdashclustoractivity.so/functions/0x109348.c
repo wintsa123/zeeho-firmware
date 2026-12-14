@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：配置字节 +0x12 的位 2 置位且输入为 1 时显示 ACC 跟车目标并更新状态，其余请求隐藏。
 // 名称：slots_lamp_acc_follow_car_dest
 // 地址：0x109348
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,9 @@
 void __thiscall BaseWidget::slots_lamp_acc_follow_car_dest(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x4d4 viewHideACCFollowCarDest，五种视图 0xf69f8。
+  // 主题虚表 +0x4d0 viewShowACCFollowCarDest，五种视图 0xf68e8。
+  // 主题虚表 +0x4d8 updateACCFollowCarDestState，五种视图 0x17cb4e（空实现）。
   QDebug *pQVar1;
   int iVar2;
   QDebug aQStack_54 [4];

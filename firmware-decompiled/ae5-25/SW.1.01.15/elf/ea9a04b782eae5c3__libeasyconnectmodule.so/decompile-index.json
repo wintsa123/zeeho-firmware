@@ -9,7 +9,7 @@
     "external": 178,
     "entries": 928,
     "functions": 750,
-    "unconfirmed": 91,
+    "unconfirmed": 87,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -3875,10 +3875,11 @@
       "mode": "Thumb",
       "qualified_name": "SDKListener::onSdkConnectStatus",
       "relative_path": "functions/0x26998.c",
-      "sha256": "e39d2e3a134a2912aaae2722b52946d09b86aa63fc248047550fddcef7a2376d",
+      "sha256": "0bb8851bca5d797f26a66023760605709a2562551d0aa34a301dfb4b3d0b89d7",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0002699e）"
+      "flow_review": "0x2699e 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x8 指向 ECCallBack::OnSdkConnectStatus（0x2f090）",
+      "reviewed": true
     },
     {
       "address": "0x269a0",
@@ -3887,8 +3888,9 @@
       "mode": "Thumb",
       "qualified_name": "SDKListener::onLicenseAuthFail",
       "relative_path": "functions/0x269a0.c",
-      "sha256": "3fb46d3946cc49bcf202e202dc41cb1f72e9e8626f56fb40cf7d109beab363df",
-      "status": "written"
+      "sha256": "895501f8f4e34c5c364fec206135127655fbc5666cc209ecb848c1493e769fd8",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x269d2",
@@ -3897,8 +3899,9 @@
       "mode": "Thumb",
       "qualified_name": "SDKListener::onLicenseAuthSuccess",
       "relative_path": "functions/0x269d2.c",
-      "sha256": "77fe5690977d4ccb441ef5c703fb04f26c887864e1815473f091549eea439a75",
-      "status": "written"
+      "sha256": "994239cb773ee0d2222b9d5f38a1b001b69447fbc9486d7cebc495b329d13c9a",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x26a04",
@@ -3937,11 +3940,11 @@
       "mode": "Thumb",
       "qualified_name": "MirrorListener::onMirrorStatus",
       "relative_path": "functions/0x26af4.c",
-      "sha256": "b2ea1d61b2a6270b04c4f14b9936bb8254fdbc1cb2f97a36494bb3d6dc9da8dc",
+      "sha256": "e7841c4b63c3e973db2efd48fcf05f152bef3bbb2dd0cc1784315247c450ef61",
       "reviewed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00026afa）"
+      "flow_review": "0x26afa 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x14 指向 ECCallBack::OnMirrorStatus（0x2f534）"
     },
     {
       "address": "0x26afc",
@@ -3950,7 +3953,7 @@
       "mode": "Thumb",
       "qualified_name": "MirrorListener::onMirrorInfoChanged",
       "relative_path": "functions/0x26afc.c",
-      "sha256": "4c88d4ee75c7200c58941556233ef34e353e53198ee64b53abcb0f374a4dde3a",
+      "sha256": "87c669ef04f5b1116ab4e030b6e2ea9bfefdfe7d459532eeb1064f49f7fd1b88",
       "status": "written",
       "reviewed": true
     },
@@ -3961,8 +3964,9 @@
       "mode": "Thumb",
       "qualified_name": "MirrorListener::MirrorListener",
       "relative_path": "functions/0x26b28.c",
-      "sha256": "3d9dcf9ba44ff9785d60be702873c0751c24ad6630ef4efb03808abac5e50df1",
-      "status": "written"
+      "sha256": "a211127c57f139a9845aa433655ffdc8688dfa396f15a6c0ea41d775aca0136d",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x26b78",
@@ -4268,10 +4272,11 @@
       "mode": "Thumb",
       "qualified_name": "APPListener::onECStatusMessage",
       "relative_path": "functions/0x275aa.c",
-      "sha256": "53cf8d5d3c3f390e55c066fec782a5cac0445619b9f9b55c5125e8024fae9849",
+      "sha256": "4b8a26bb3efdc1e546f8033f08f63646f26745a575ed6d3e483dca181d1b3eff",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000275b0）"
+      "flow_review": "0x275b0 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x1c 指向 ECCallBack::OnECStatusMessage（0x2eebc）",
+      "reviewed": true
     },
     {
       "address": "0x275b2",
@@ -4280,10 +4285,11 @@
       "mode": "Thumb",
       "qualified_name": "APPListener::onInputCancel",
       "relative_path": "functions/0x275b2.c",
-      "sha256": "5ef85bd8385f3afbe9d39ae927c5e8fd7ef4f3d6f6ccb90e8d506ceadd283fca",
+      "sha256": "c8ed23ca9ee6e2e8cfcb517dbb2824ff9d4da5475c1dbb6ea0be1bec6eb5346b",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000275b8）"
+      "flow_review": "0x275b8 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x30 指向 easyconnect_service::SPECCallback::OnInputCancel（0x2ab4e）",
+      "reviewed": true
     },
     {
       "address": "0x275ba",
@@ -4292,10 +4298,11 @@
       "mode": "Thumb",
       "qualified_name": "APPListener::onInputSelection",
       "relative_path": "functions/0x275ba.c",
-      "sha256": "9a44080270ee6638dad35db59c8757400ebab022880d7924f7f8c8d8d1505e5c",
+      "sha256": "f9eaf73cb53f8592e897a02c5498d25f69333a9adb594d4ffbe77fc5d1d26b51",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000275c0）"
+      "flow_review": "0x275c0 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x34 指向 easyconnect_service::SPECCallback::OnInputSelection（0x2ab50）",
+      "reviewed": true
     },
     {
       "address": "0x275c2",
@@ -4304,8 +4311,9 @@
       "mode": "Thumb",
       "qualified_name": "APPListener::onPhoneAppInfo",
       "relative_path": "functions/0x275c2.c",
-      "sha256": "12fe5017b2985407375da1310fbec575e5b1c5417616a4b42fd7114521816742",
-      "status": "written"
+      "sha256": "566e75626e56aa49d2818c22723ead7c8eda2f66ad64082c1fd224f78dc2e8c8",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x275ee",
@@ -4314,8 +4322,9 @@
       "mode": "Thumb",
       "qualified_name": "APPListener::onCallAction",
       "relative_path": "functions/0x275ee.c",
-      "sha256": "a512de1cd1190f6f794a5d612e1bfdc39cd08c2f4ddeca3f7721085cb32027ba",
-      "status": "written"
+      "sha256": "3a797eef6f81ce6d2d1a4e3e7073147ce191a9387c993ef6eb4ae15ad87c39b3",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x27646",
@@ -4324,8 +4333,9 @@
       "mode": "Thumb",
       "qualified_name": "APPListener::onInputStart",
       "relative_path": "functions/0x27646.c",
-      "sha256": "6e4a6a835a0a19a0bab8c916e223b69903aae23e8d8b4d650f19ec946cb89283",
-      "status": "written"
+      "sha256": "233bd780cddba2a700d93feba03d5de9cdbc278d4c42424d9c9c3ea08287d7a6",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x2768e",
@@ -4334,8 +4344,9 @@
       "mode": "Thumb",
       "qualified_name": "APPListener::onWeatherReceived",
       "relative_path": "functions/0x2768e.c",
-      "sha256": "ae3360c0402ccae2f7eb13c3b0423292334bad88b97abf8d944d1712213594d7",
-      "status": "written"
+      "sha256": "3a0bce1bfea7c74ec2440cbd8544ce693ae844b53974526c4ec1fe4e4867938d",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x276ba",
@@ -4344,8 +4355,9 @@
       "mode": "Thumb",
       "qualified_name": "APPListener::onVRTipsReceived",
       "relative_path": "functions/0x276ba.c",
-      "sha256": "b4f678af419cb37412546ec1aaa4eb27fe5f4d0c7fc664ea3cf0b0b7705a1610",
-      "status": "written"
+      "sha256": "f15a5f96cf6f00ce899c552e641780d114fd646fde62ca40c7a41e69e13ed689",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x276e8",
@@ -4354,8 +4366,9 @@
       "mode": "Thumb",
       "qualified_name": "APPListener::onInputText",
       "relative_path": "functions/0x276e8.c",
-      "sha256": "4fa145b1004a40f944f7f639b2187a56e0ae1761c2deac37fc9e2a33356c191a",
-      "status": "written"
+      "sha256": "bf5ce2173690c2715d386349cc40b77b300109cea365943ba092923bbd567681",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x2775c",
@@ -4384,8 +4397,9 @@
       "mode": "Thumb",
       "qualified_name": "APPListener::onVRTextReceived",
       "relative_path": "functions/0x277fa.c",
-      "sha256": "1bcb0f2b3d4146ef6839f5fb2395ddd36ce08dbeead8200b1ef8203f02a3a476",
-      "status": "written"
+      "sha256": "78a31b6fe953dec2757468a258287a54355f48e04d2780d415df48393fb8cc7d",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x27858",
@@ -4414,8 +4428,9 @@
       "mode": "Thumb",
       "qualified_name": "APPListener::onPhoneAppHUD",
       "relative_path": "functions/0x278cc.c",
-      "sha256": "468eeb20242ae5072bf3a4c7bab93f2cd8967f5ef766733f85defd7b8bc04a94",
-      "status": "written"
+      "sha256": "971787ca82819823b6b1a78db50bcc0b0d8be4d78198fd65514361418caec057",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x27974",
@@ -4434,8 +4449,9 @@
       "mode": "Thumb",
       "qualified_name": "APPListener::onCarCmdNotified",
       "relative_path": "functions/0x27990.c",
-      "sha256": "128936b330a67ed3e4cf0b4003368e807fdb28e22b0a906d9c15524c6c627f42",
-      "status": "written"
+      "sha256": "d284324536c4121c28031e41e791b08ee5fdff0d6862551077e13be24f172469",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x27a04",
@@ -4464,8 +4480,9 @@
       "mode": "Thumb",
       "qualified_name": "APPListener::onPageListReceived",
       "relative_path": "functions/0x27aee.c",
-      "sha256": "377db5622dd3c82acb8135bca51ff653f0b8de581f38c7478339d63a43b86cc8",
-      "status": "written"
+      "sha256": "c577dadb3379e17f1039f03c6321e1cb51799343f8391f1de8be85114e28f1a4",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x27b18",
@@ -4506,8 +4523,9 @@
       "mode": "Thumb",
       "qualified_name": "APPListener::onPageIconReceived",
       "relative_path": "functions/0x27bcc.c",
-      "sha256": "9ac999f0e2966e9cc5eaf0047c43afeccea0c26eaff3f274dc11c3978f5684ba",
-      "status": "written"
+      "sha256": "afaee2f6fd0945ff3997d1c16adb3c0e8d9a6b70665159c79019590a59fba23e",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x27c44",
@@ -4516,8 +4534,9 @@
       "mode": "Thumb",
       "qualified_name": "OTAListener::onOTAUpdateProgress",
       "relative_path": "functions/0x27c44.c",
-      "sha256": "86d8908dc64c00a39aac0ea0101c276d0efa00636c33a1e178c3a3aee5f1155e",
-      "status": "written"
+      "sha256": "cea146ee4710ca79ab75597f0654539269da644ba5a1a5fe64f3444bbe6fcab4",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x27c8e",
@@ -4526,8 +4545,9 @@
       "mode": "Thumb",
       "qualified_name": "OTAListener::onOTAUpdateCompleted",
       "relative_path": "functions/0x27c8e.c",
-      "sha256": "8cd5d7d962586820f546c53e15d0f6c154140abdf9bdff99af2d9a6c91f4261d",
-      "status": "written"
+      "sha256": "89347d921a3cd93d0d94edce2528d9dfebfa76dfe7421e5234ec34dc8dac3a9d",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x27d1a",
@@ -4536,8 +4556,9 @@
       "mode": "Thumb",
       "qualified_name": "OTAListener::onOTAUpdateError",
       "relative_path": "functions/0x27d1a.c",
-      "sha256": "ba44bdcdd4e14b67302a615b6f7b67e526e0b22f06e95621ed38ed514d50993c",
-      "status": "written"
+      "sha256": "69f8d780d42f954648357e19ec656c56999f0774b39e0eb3ce9b068a137e4134",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x27d4c",
@@ -4616,8 +4637,9 @@
       "mode": "Thumb",
       "qualified_name": "OTAListener::onOTAUpdateCheckResult",
       "relative_path": "functions/0x2803c.c",
-      "sha256": "728f33da43d567ec81cd5fd28cdd5d6d8fc9d2394e0ba47af12aa29e9ec41cfe",
-      "status": "written"
+      "sha256": "6194e2e7b10b5e96f1497190ed2849565a798c70c057c57bc78be0087f6b402f",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x2808a",
@@ -4626,8 +4648,9 @@
       "mode": "Thumb",
       "qualified_name": "OTAListener::onOTAUpdateRequestDownload",
       "relative_path": "functions/0x2808a.c",
-      "sha256": "cf9c65a0148f12ae4d9199239e8ec7158fecb0c2e0041f6357a45f95b2fc028f",
-      "status": "written"
+      "sha256": "8879d31703266589d7aaa27e10099b1f6f6e558f86eb4c42954b3073ce8a4f6e",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x280b4",
@@ -4796,11 +4819,11 @@
       "mode": "Thumb",
       "qualified_name": "ToolKitListener::onQueryTime",
       "relative_path": "functions/0x280d4.c",
-      "sha256": "c339a17ca7244f2310f72aab1a6445e9f0a8dcb72e31c6a5e1da209f9d6b9571",
-      "unconfirmed": true,
+      "sha256": "d2d2931bc36bf16bf014ccf32b6339af88e460d42dd4db423a485a077a76bdfe",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000280da）"
+      "flow_review": "0x280da 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x64 指向 easyconnect_service::SPECCallback::OnQueryTime（0x2ab5e）",
+      "reviewed": true
     },
     {
       "address": "0x280dc",
@@ -4809,10 +4832,11 @@
       "mode": "Thumb",
       "qualified_name": "ToolKitListener::onQueryGPS",
       "relative_path": "functions/0x280dc.c",
-      "sha256": "80a4859c8193ed67f60dac50d63ad3033e01991e3d0627bd69eadbf25c008ef6",
+      "sha256": "cb26237babcc84efab4fec922ca16e3c642d0a6fc68c1e11d8bd08ca51223264",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000280e2）"
+      "flow_review": "0x280e2 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x68 指向 easyconnect_service::SPECCallback::OnQueryGPS（0x2ab60）",
+      "reviewed": true
     },
     {
       "address": "0x280e4",
@@ -4821,10 +4845,11 @@
       "mode": "Thumb",
       "qualified_name": "ToolKitListener::onBulkDataReceived",
       "relative_path": "functions/0x280e4.c",
-      "sha256": "72ed6f98c1f46604a35efda06141dd038c3cea516681b487871506ed02f4bc1b",
+      "sha256": "e093a11aad5adbaa04fa8bd214912eb63e3783cc98616af26372e4691a033daf",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000280ea）"
+      "flow_review": "0x280ea 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x6c 指向 easyconnect_service::SPECCallback::OnBulkDataReceived（0x2ab62）",
+      "reviewed": true
     },
     {
       "address": "0x280ec",
@@ -4833,8 +4858,9 @@
       "mode": "Thumb",
       "qualified_name": "ToolKitListener::onGenerateQRCodeUrl",
       "relative_path": "functions/0x280ec.c",
-      "sha256": "e6c69e74787aab40d0c23766c2726ee3e1cb55cc6deb4a942e65544fcc9de0f5",
-      "status": "written"
+      "sha256": "ac397c8ce6a91c1fdb4a7220b3ba20ad3e00a463e1a73fa3119b1b2883338fb7",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x28118",
@@ -5419,11 +5445,11 @@
       "mode": "Thumb",
       "qualified_name": "easyconnect_service::ECIntegration::realse",
       "relative_path": "functions/0x2858c.c",
-      "sha256": "174a18ff41d07906bfa37eca7bce060e7907adda08f00df9255c4b00ad45097f",
-      "unconfirmed": true,
+      "sha256": "20552932a6397fdb5e918fa0127774ad13e083ad577916c814993f766934568a",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000285c2）"
+      "flow_review": "0x285c2 尾跳到框架实例的虚表 +4。管理器类型见 0x2a0e4，外部 SDK 槽位实现未确认",
+      "reviewed": true
     },
     {
       "address": "0x285c4",
@@ -5995,8 +6021,9 @@
       "mode": "Thumb",
       "qualified_name": "easyconnect_service::ECIntegration::ECIntegration",
       "relative_path": "functions/0x2a0e4.c",
-      "sha256": "48cbbe57350556aa55ab35dee29d6a72acbd2e531ba14ee5df6d29e2c406825a",
-      "status": "written"
+      "sha256": "f157df073d8aadb8c557880a33adc14110f58cd2de68f1b234a0a7015b70d2aa",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x2ab3c",
@@ -7223,8 +7250,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::Activate_EasyConnctctrl",
       "relative_path": "functions/0x2ea6c.c",
-      "sha256": "0ec03e19004edff35111c22f59357dd85cdfeeb45121a15bb0abe5575bdc8d76",
-      "status": "written"
+      "sha256": "ee822ca104059899ed26b4c0d962b30fd5ed282abb77f2dae779f583901512ce",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x2eb68",
@@ -7275,9 +7303,9 @@
       "mode": "Thumb",
       "qualified_name": "ECCallBack::OnSdkConnectStatus",
       "relative_path": "functions/0x2f090.c",
-      "sha256": "ac5a045f437062f6bbcc68b6e0e1df858dc0c6eadcbf931087a6007000a4bbe0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9cc04a6f4f404866a37c25c2944e7a04004156c5b4bdd4f75d0c20ee0040997b",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x2f0e0",
@@ -7307,8 +7335,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::OnMirrorStatusHandler",
       "relative_path": "functions/0x2f24c.c",
-      "sha256": "c677b70c310862a4c15839fff5ac59cee6888551d1ace37840147f18d3e9f709",
-      "status": "written"
+      "sha256": "aa570022f1a32dd962ea85e7ceb4b7068ad596eb39231d368146dff03bbbdf35",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x2f534",
@@ -7317,9 +7346,9 @@
       "mode": "Thumb",
       "qualified_name": "ECCallBack::OnMirrorStatus",
       "relative_path": "functions/0x2f534.c",
-      "sha256": "998b1c43c85bd19e77caf95497a3b3492aa7b2d3d50d8aff78ca49c20b714a05",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b4b813ec82602737732819327ad5817f1ae1f6b5baaad98578b2419be14c2f34",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x2f580",
@@ -7459,8 +7488,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x301cc.c",
-      "sha256": "c1863c47d3d8024fa17f82428508369a0a0818f3e4e12c9a4016bcb0ead74c90",
-      "status": "written"
+      "sha256": "040c334a794055aedcc63e269cfbd105368a14468af6fef8795d2980bc941cd9",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x3037c",

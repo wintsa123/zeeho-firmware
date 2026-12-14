@@ -1,4 +1,4 @@
-// 功能：构造 ECIntegration 对象。
+// 功能：取得各 SDK 管理器，将同一共享回调传给镜像、应用、升级、工具和连接监听器。0x2ea6c 创建的回调实例为 ECCallBack。
 // 名称：ECIntegration
 // 地址：0x2a0e4
 // 组件：libeasyconnectmodule.so

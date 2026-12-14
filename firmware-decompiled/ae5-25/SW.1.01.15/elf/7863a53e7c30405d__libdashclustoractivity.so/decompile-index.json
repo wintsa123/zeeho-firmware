@@ -9,7 +9,7 @@
     "external": 1157,
     "entries": 8618,
     "functions": 7461,
-    "unconfirmed": 1476,
+    "unconfirmed": 1429,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -28975,10 +28975,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(CustomFunction::*)(int,bool),QtPrivate::List<int,bool>,void>::impl",
       "relative_path": "functions/0xba0ca.c",
-      "sha256": "6a9ab57048b3c68309600895a90aabd02efdbe306b3cfe81d28b63d79d622f25",
+      "sha256": "3303fd23eb863a3b5ada969d6d6c2fef516af8e3b8673e58d8b67d6b9fa276f3",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000ba104）"
+      "flow_review": "0xba104 按 CustomFunction 的槽（int,bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xba130",
@@ -28987,10 +28988,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(CustomFunction::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0xba130.c",
-      "sha256": "ee58660926b2cce6f6fa267652de1a113b482a2a356eaf2099753e37bbb22375",
+      "sha256": "a68f39bea533f0de305a87b248b9341ae12fbfef62695a5254551029286144af",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000ba162）"
+      "flow_review": "0xba162 按 CustomFunction 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xba18e",
@@ -29742,8 +29744,9 @@
       "mode": "Thumb",
       "qualified_name": "Widget::changeTheme",
       "relative_path": "functions/0xbbc44.c",
-      "sha256": "23d114ec544eeeffe5b7467f8cf17e893d97fced745e2ca66bc9034516d0cb1a",
-      "status": "written"
+      "sha256": "e6ae3ab46e924e7640cf6e23830f08e5c657064784bcba325cca4d1026753d66",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0xbbfe4",
@@ -29963,10 +29966,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DashTheme01::*)(int),QtPrivate::List<int>,void>::impl",
       "relative_path": "functions/0xbd0e6.c",
-      "sha256": "85efedc3ecb1f681ad68f2848f1912e874b3511cfa7bafb41a2a71dfe006951d",
+      "sha256": "9d1d116df73f57f5767942d999cbd18734869035de1e703a7bd59ad4193db2ae",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000bd11c）"
+      "flow_review": "0xbd11c 按 DashTheme01 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xbd148",
@@ -29975,10 +29979,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DashTheme01::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0xbd148.c",
-      "sha256": "a81ed7b0422c1c6a9897ff1d74f05ba0112d1f1203264e985e644376e21ae3a6",
+      "sha256": "553fc569ef8933a95b4975feea4e8c1a5921db28878d4e593a0e710f845e056c",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000bd17a）"
+      "flow_review": "0xbd17a 按 DashTheme01 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xbd1a6",
@@ -29987,10 +29992,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DrawSportMode::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0xbd1a6.c",
-      "sha256": "23c5e4beb81afe4fea567dcffc4d7e92d786bf28d52dbaf8d56d57319228f649",
+      "sha256": "8eff238db98012f353256f126d8139f73e725e3e58d5e505b40a402efab6f7ad",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000bd1d8）"
+      "flow_review": "0xbd1d8 按 DrawSportMode 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xbd204",
@@ -31878,10 +31884,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(platformtheme::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0xcd01a.c",
-      "sha256": "a75f8128e08ae52562da27b8337a610169aa98f6c41dd52b1938e5740fa13924",
+      "sha256": "99a21edb238bb608d8bdf036b30a0df5adc15d211f884dcfeb73f526ec7ff676",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000cd04c）"
+      "flow_review": "0xcd04c 按 platformtheme 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xcd078",
@@ -31890,10 +31897,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(platformtheme::*)(int),QtPrivate::List<int>,void>::impl",
       "relative_path": "functions/0xcd078.c",
-      "sha256": "dc544bf310caecd388241e234d0f2cfb14198432e8a6a4a81a1d51c28607830a",
+      "sha256": "6614849a5453c7a949ceca08f500c380c668759afc85fdd6bcd088c96d314dfa",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000cd0ae）"
+      "flow_review": "0xcd0ae 按 platformtheme 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xcd0da",
@@ -31902,10 +31910,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(platformtheme::*)(_tStrInfo_SetIt6),QtPrivate::List<_tStrInfo_SetIt6>,void>::impl",
       "relative_path": "functions/0xcd0da.c",
-      "sha256": "acb75a6c9b3299c7da7058434eb70e2fcaa328cce47f343c88ea73cca69eb0c8",
+      "sha256": "aac43b1caa8e7db6c6b33283797cb8afd47ac1303c4bb9c9a6af7235f834db26",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000cd11a）"
+      "flow_review": "0xcd11a 按 platformtheme 的槽（_tStrInfo_SetIt6）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xcd146",
@@ -33292,10 +33301,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(PasswordUL::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0xdb792.c",
-      "sha256": "3148f907d5f7f0a78d6df0da5b48e346a3bbb8fd515fc3b14e75c8e55c1fe54c",
+      "sha256": "64836d559a3d01562cdb7ebb347ab03c0b36522ff25c9c4999aba4616770c381",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000db7c4）"
+      "flow_review": "0xdb7c4 按 PasswordUL 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xdb7f0",
@@ -33304,10 +33314,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(StateDisable::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0xdb7f0.c",
-      "sha256": "78c130d0b51f15e40431bea1b522f0f40b67e8ca13a54e4fabe3e908f53504dd",
+      "sha256": "3df6cacadba2a21873948c5e5a4a1f6028f1da2ea35d20dae8ac0260e7191d0d",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000db822）"
+      "flow_review": "0xdb822 按 StateDisable 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xdb84e",
@@ -33316,10 +33327,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(StateStop::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0xdb84e.c",
-      "sha256": "363be369b867742cc3382a1b5677575c762cd0ca054f5a8c7a796c36d142f4d7",
+      "sha256": "c6319197c3bc92355e6541ba9a873714d8a27614f78d44b8ab82322a592176bf",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000db880）"
+      "flow_review": "0xdb880 按 StateStop 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xdb8ac",
@@ -33328,10 +33340,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(PasswordULFB70::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0xdb8ac.c",
-      "sha256": "bad67bc46217cce00e4f36dd5b8e294b329cb1b334fdbea11a1db6c4c8fc1499",
+      "sha256": "0e7a678805e76d706dd1229a3af695f77ae4c5362f52aa318585045635edab48",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000db8de）"
+      "flow_review": "0xdb8de 按 PasswordULFB70 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xdb90a",
@@ -33340,10 +33353,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(PasswordULFB70::*)(int),QtPrivate::List<int>,void>::impl",
       "relative_path": "functions/0xdb90a.c",
-      "sha256": "d006faf07f41b6b294a41efaea2f9d411bf7b1b0a41af27f9dd207708510ca12",
+      "sha256": "6d9cfe31d315ab4ea5ec271c647b5be24bdb055f3d6cbed022d26c1257c05b94",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000db940）"
+      "flow_review": "0xdb940 按 PasswordULFB70 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xdb96c",
@@ -34270,9 +34284,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xde848.c",
-      "sha256": "895bc34498b5af888aba9f60c8c4003a7951cb393c29d67069e2fc4d5b3c45e9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c3906469be5be2a6c1fe0dfb2ea23fdbe599ed04a20e1bb37f4dcb1fecbd460e",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0xde944",
@@ -34381,10 +34395,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(KeyDelegate::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0xdf830.c",
-      "sha256": "1884bf2fdbec0afd0ede5417feb6212a2b3522c00b2eda2f61ce97675639e9f0",
+      "sha256": "f410639adde6fe215e69d00791e5d85ce644c0daf9df21ffd368ba675c55aa1e",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000df862）"
+      "flow_review": "0xdf862 按 KeyDelegate 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xdf88e",
@@ -34724,10 +34739,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(ChargeWidget::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0xe0ab4.c",
-      "sha256": "8ce204dccf82cb263444a27d9e27f944a4e6429ffad76397650ccb0d904911a7",
+      "sha256": "e5fd0b2d394152a1e8517baf41e3543c1f9515c42124f139b4c7188eec222d08",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000e0ae6）"
+      "flow_review": "0xe0ae6 按 ChargeWidget 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xe0b12",
@@ -35474,10 +35490,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(BaseDialog::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0xe6a1e.c",
-      "sha256": "36dbdcc1013ce3a208fcf4025da179c7d07f9361f61d7e024c739a1671bdcc54",
+      "sha256": "1c88ff904b42af666cd9709fef5481728a6553ef12a2512dc94ac4e9be2d026b",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000e6a50）"
+      "flow_review": "0xe6a50 按 BaseDialog 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xe6a7c",
@@ -35486,10 +35503,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DialogControl::*)(int,bool),QtPrivate::List<int,bool>,void>::impl",
       "relative_path": "functions/0xe6a7c.c",
-      "sha256": "952f9a34beda3f4ffa9e347ced31b1f8ff4a67982634b7cf5996e38b5fdfed6a",
+      "sha256": "36dabfc374781ce6b30e8649ed2132e99bb321f64252de59bf37c5e010451fde",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000e6ab6）"
+      "flow_review": "0xe6ab6 按 DialogControl 的槽（int,bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xe6ae2",
@@ -35498,10 +35516,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DialogControl::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0xe6ae2.c",
-      "sha256": "180281de5512a099f4dc32c52a6d64e0281d92bd44e8d0a7e2b75db996b995d5",
+      "sha256": "db327bdb2b339c5ae48130ebac5a7f4d38dd2a1f1bd9851e98250176110050e3",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000e6b14）"
+      "flow_review": "0xe6b14 按 DialogControl 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xe6b40",
@@ -35510,10 +35529,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DialogControl::*)(int,int,int,int),QtPrivate::List<int,int,int,int>,void>::impl",
       "relative_path": "functions/0xe6b40.c",
-      "sha256": "a32ad8f457a1190e42f3a920be287de1950e02dc2a33ae39d30851dd1f145eeb",
+      "sha256": "c18435d3180921cbfa956c49597afd02d567b918f186fe0268a55f58b788c85a",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000e6b84）"
+      "flow_review": "0xe6b84 按 DialogControl 的槽（int,int,int,int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xe6bb0",
@@ -35522,10 +35542,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DialogControl::*)(bool,bool),QtPrivate::List<bool,bool>,void>::impl",
       "relative_path": "functions/0xe6bb0.c",
-      "sha256": "5d43bc2ca7492b7321113bf328eff4400bd72227832bf34037a60724babd02d0",
+      "sha256": "e5e5af185fdf6f11d79bd95b70fb0092ae1660bef58cb76f12db302101556099",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000e6bea）"
+      "flow_review": "0xe6bea 按 DialogControl 的槽（bool,bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xe6c16",
@@ -35534,10 +35555,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DialogControl::*)(int),QtPrivate::List<int>,void>::impl",
       "relative_path": "functions/0xe6c16.c",
-      "sha256": "db7e55cad6e57cb34b5b654e65da49aaf1c2b4393f21d6a1e38471b391659491",
+      "sha256": "68b005b21cbf2bdfab00d9e8d6b9fdf2920c4b60ca2793c652462c0a5722b796",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000e6c4c）"
+      "flow_review": "0xe6c4c 按 DialogControl 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xe6c78",
@@ -38314,10 +38336,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(BaseWidget::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0xf75ca.c",
-      "sha256": "23ba5f74b25d847d2cbda3a98c9d907dd1bc854fabd43c641b6054e20e880023",
+      "sha256": "9a86241ffebc4f1cfe95f826aa3f601932e72e96f325e9bc835e153e17717375",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000f75fc）"
+      "flow_review": "0xf75fc 按 BaseWidget 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xf7628",
@@ -38326,10 +38349,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(BaseWidget::*)(bool),QtPrivate::List<bool>,void>::impl",
       "relative_path": "functions/0xf7628.c",
-      "sha256": "5db98615c0362751247b69505703dd5e21b22a142398b16543d0309b2900a47c",
+      "sha256": "e0a16df38967c253c5ad38a901facddc38acf6a5efb076de94153713e04bc5a4",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000f765e）"
+      "flow_review": "0xf765e 按 BaseWidget 的槽（bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0xf768a",
@@ -38400,11 +38424,11 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::ABS_close_show",
       "relative_path": "functions/0xf76fc.c",
-      "sha256": "d4975f1eefe6f039f797342568c0785fdc420518bf832a2c60aca1aae6392e18",
-      "unconfirmed": true,
+      "sha256": "c4ade3780b53a561cb72c4f6752c3c545d18b53de1f6f7959414fd3bbf8331d8",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000f772a）"
+      "flow_review": "0xf772a 为虚方法尾调用。主题虚表 +0x2ac viewHideABSCloseLight，01/04/升级 0xf0d8c，密码页 0x17d802（空实现）；+0x2a8 viewShowABSCloseLight，五种视图 0xf0ae0",
+      "reviewed": true
     },
     {
       "address": "0xf7730",
@@ -38413,11 +38437,11 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::refresh_speed",
       "relative_path": "functions/0xf7730.c",
-      "sha256": "8e11dfbd589dbe99870f348d1841cf9da20ab845239664af3ea8da8fd5469513",
+      "sha256": "6864b51c3b84195285a4e0ca22b53418543cde9c99f83507ba99daeef631ae1d",
       "control_flow_warning": true,
       "status": "written",
       "reviewed": true,
-      "flow_review": "跳转目标未完全恢复（0x000f77a2）"
+      "flow_review": "0xf77a2 为虚方法尾调用。主题虚表 +0x194 updateViewSpeed，01 0xcb4bc，04/升级 0x16a184，密码页 0x17d77a（空实现）"
     },
     {
       "address": "0xf78fc",
@@ -38517,10 +38541,11 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::app_phone_level",
       "relative_path": "functions/0xf7c5e.c",
-      "sha256": "f931cd12f40833b1f2c7e801ace4829b676e5016b3c77f046c8cbe204f332f66",
+      "sha256": "3681462e60e3c492097caa8fdeb1c81405db6b14262f2471dd8f7a7684e2a3f5",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000f7c66）"
+      "flow_review": "0xf7c66 为虚方法尾调用。主题虚表 +0x128 updatePhoneLevel，01/04/升级 0x17ca5e（空实现），密码页 0x17d744（空实现）",
+      "reviewed": true
     },
     {
       "address": "0xf7c68",
@@ -38539,10 +38564,11 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::appCallidle",
       "relative_path": "functions/0xf7c6a.c",
-      "sha256": "8ec6fa075d975a530b1e990015ecfe676ee32ecde0c5de7aca9c055e77ab35fe",
+      "sha256": "859c81dff2fda86d2c7dbea1835269be0407fb867cb6e2e51ff62b1eb96deb34",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000f7c72）"
+      "flow_review": "0xf7c72 为虚方法尾调用。主题虚表 +0x124 callIdle，01 0xc936a，04/升级/密码页 0x17cfc0（空实现）",
+      "reviewed": true
     },
     {
       "address": "0xf7c74",
@@ -38551,10 +38577,11 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::app_helmet_1_level",
       "relative_path": "functions/0xf7c74.c",
-      "sha256": "8befb768eda5adf639e91206a140ecf1593676aed2a537ffd64d5bff7f765d5e",
+      "sha256": "103b84c8bd31a5a738a3ff484a10643174cb42c7846f9424744eef8025253161",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000f7c7c）"
+      "flow_review": "0xf7c7c 为虚方法尾调用。主题虚表 +0x134 updateHelmet1Level，01/04/升级 0xedca0（空实现），密码页 0x17d74a（空实现）",
+      "reviewed": true
     },
     {
       "address": "0xf7c7e",
@@ -38563,11 +38590,11 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::app_helmet_1_status",
       "relative_path": "functions/0xf7c7e.c",
-      "sha256": "b3b41b3f81e8a864abba6da716ce399441ea2f5ac528b32ce074c8d19c8a076a",
-      "unconfirmed": true,
+      "sha256": "cd1e746ad222a38d2b6c4389dc274e7befde29e39807514c898a1a22ccee47a4",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000f7c8e）"
+      "flow_review": "0xf7c8e 为虚方法尾调用。主题虚表 +0x138 updateHelmet1Connected，01/04/升级 0xf66e8，密码页 0x17d74c（空实现）；+0x13c updateHelmet1DisConnected，01/04/升级 0xf67e8，密码页 0x17d74e（空实现）",
+      "reviewed": true
     },
     {
       "address": "0xf7c90",
@@ -38576,10 +38603,11 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::app_helmet_2_level",
       "relative_path": "functions/0xf7c90.c",
-      "sha256": "6bf6805dea01906c2b7749dcea652b950d25a548ab43db4b5895a747b76c0223",
+      "sha256": "d398266630a9e5b5f165e84dfd9af268b46f73514238ad453b851abc9c9202fe",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000f7c98）"
+      "flow_review": "0xf7c98 为虚方法尾调用。主题虚表 +0x140 updateHelmet2Level，01/04/升级 0x17ca60（空实现），密码页 0x17d750（空实现）",
+      "reviewed": true
     },
     {
       "address": "0xf7c9a",
@@ -38588,11 +38616,11 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::app_helmet_2_status",
       "relative_path": "functions/0xf7c9a.c",
-      "sha256": "87c90901bda0b4cb020ba8717644ee1982551e0c389b91902d6a6a4e659dad2e",
-      "unconfirmed": true,
+      "sha256": "6e980a10948335fd8c6cf8a3efb1ef2bc396ba7811b3d86104beaacc9497c6fe",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000f7caa）"
+      "flow_review": "0xf7caa 为虚方法尾调用。主题虚表 +0x138 updateHelmet1Connected，01/04/升级 0xf66e8，密码页 0x17d74c（空实现）；+0x13c updateHelmet1DisConnected，01/04/升级 0xf67e8，密码页 0x17d74e（空实现）",
+      "reviewed": true
     },
     {
       "address": "0xf7cac",
@@ -38611,11 +38639,11 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_setItem3_data",
       "relative_path": "functions/0xf7cb8.c",
-      "sha256": "416baea5f5c69b39cffb3b764b7515ce8f1a8a5dfabf961703d0417c49fe8569",
-      "unconfirmed": true,
+      "sha256": "c263f8621c199a72985e6f5a8f0572e0c26ff83e7f128f5dd19cc763c1fecfb5",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000f7cd4）"
+      "flow_review": "0xf7cd4 为虚方法尾调用。主题虚表 +0x228 updateViewLimitSpeed，01/04/升级 0x17caa6（空实现），密码页 0x17d7c0（空实现）",
+      "reviewed": true
     },
     {
       "address": "0xf7cd6",
@@ -38624,11 +38652,11 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::signal_indLight",
       "relative_path": "functions/0xf7cd6.c",
-      "sha256": "5fff7fd9de83214493c199eb41a698ba7422e6a276b957b5c897061d013460b5",
-      "unconfirmed": true,
+      "sha256": "af6f6da0b7f105434b638848c9d98f7589545ea1149e127db5db1e5c2493871a",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000f7cfa）"
+      "flow_review": "0xf7cfa 为虚方法尾调用。主题虚表 +0x288 viewShowQSLight，01/04/升级 0x17cace（空实现），密码页 0x17d7f0（空实现）；+0x28c viewHideQSLight，01/04/升级 0x17cad0（空实现），密码页 0x17d7f2（空实现）",
+      "reviewed": true
     },
     {
       "address": "0xf7d10",
@@ -38637,10 +38665,11 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::update_rpm_data",
       "relative_path": "functions/0xf7d10.c",
-      "sha256": "10e796978fc5d6d0581c78716a36219d312ff26dec51d20474acfebaa517e5ab",
+      "sha256": "64b4c8bb841a686a5aa3fb4d408be175eebf9f0417dddf717fa4748db547dc61",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000f7d84、0x000f7d6e）"
+      "flow_review": "0xf7d84、0xf7d6e 为虚方法尾调用。主题虚表 +0x190 updateViewMotoRpm，01/04/升级 0x17ca74（空实现），密码页 0x17d778（空实现）；+0x2e8 viewHideHandlebarLevel，01/04/升级 0x17cae4（空实现），密码页 0x17d820（空实现）；+0x2e4 viewShowHandlebarLevel，01/04/升级 0x17cae2（空实现），密码页 0x17d81e（空实现）",
+      "reviewed": true
     },
     {
       "address": "0xf7d90",
@@ -38669,11 +38698,11 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::refresh_rpm",
       "relative_path": "functions/0xf7e50.c",
-      "sha256": "2399402a38abcce8fdec9557a5c5229223cb89e98b669eee246565d279aa2267",
-      "unconfirmed": true,
+      "sha256": "a2ca82be77c93af14f20cba5520b910ccee383f9b9e3b4dac82759d797f73158",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000f7ec0）"
+      "flow_review": "0xf7ec0 为虚方法尾调用。主题虚表 +0x27c viewHideShiftReminder，01/04/升级 0x17cac8（空实现），密码页 0x17d7ea（空实现）；+0x18c updateViewRpm，01/04/升级 0x17ca72（空实现），密码页 0x17d776（空实现）",
+      "reviewed": true
     },
     {
       "address": "0xf7edc",
@@ -38692,11 +38721,11 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::update_app_iconId_FaultIPK",
       "relative_path": "functions/0xf7f5c.c",
-      "sha256": "e2e812d506cd1c825ee6fd89a21b2e8b1d3ebf17bff56ab4c0988be41984558f",
-      "unconfirmed": true,
+      "sha256": "e3b0f0d951fdf21171c161809c15294f1cf6493b03d4f70dac8737e61278cec1",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000f7f6c）"
+      "flow_review": "0xf7f6c 为虚方法尾调用。主题虚表 +0x280 viewShowOffEngineLight，01/04/升级 0x17caca（空实现），密码页 0x17d7ec（空实现）；+0x284 viewHideOffEngineLight，01/04/升级 0x17cacc（空实现），密码页 0x17d7ee（空实现）",
+      "reviewed": true
     },
     {
       "address": "0xf7f6e",
@@ -38705,11 +38734,11 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::update_side_stand",
       "relative_path": "functions/0xf7f6e.c",
-      "sha256": "46993751d5ce75455b48ffe5db544827ecdd12b764bf38341cdd3432e5b064a4",
-      "unconfirmed": true,
+      "sha256": "a86c246c8dfa4479ab24f12eeef1577186d825d0d571f4b05850c66fcc4e25a7",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x000f7f7e）"
+      "flow_review": "0xf7f7e 为虚方法尾调用。主题虚表 +0x298 viewShowSideStandLight，01/04/升级 0xf08c0，密码页 0x17d7f8（空实现）；+0x29c viewHideSideStandLight，01/04/升级 0xf09d0，密码页 0x17d7fa（空实现）",
+      "reviewed": true
     },
     {
       "address": "0xf7f80",
@@ -38718,10 +38747,11 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::update_OFF_ROAD_show",
       "relative_path": "functions/0xf7f80.c",
-      "sha256": "6b0fa3fa8b502c7a0f3822a9e026d098c4f74964ff425b4d974ada1bd605552c",
+      "sha256": "5771303aae90dd7d4b374fd00fb52ac8f053a8707a8e9c3098ebec6679caed16",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000f7fcc）"
+      "flow_review": "0xf7fcc 为虚方法尾调用。主题虚表 +0x2a0 viewShowOFFROADLight，01/04/升级 0x17cad2（空实现），密码页 0x17d7fc（空实现）；+0x2a4 viewHideOFFROADLight，01/04/升级 0x17cad4（空实现），密码页 0x17d7fe（空实现）；+0x2ac viewHideABSCloseLight，01/04/升级 0xf0d8c，密码页 0x17d802（空实现）",
+      "reviewed": true
     },
     {
       "address": "0xf7fd0",
@@ -38730,10 +38760,11 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::update_fuel",
       "relative_path": "functions/0xf7fd0.c",
-      "sha256": "d3f66a48a6e252be5c82ae807cedb549ee89cdbe3b30c9a4423b668190cb61ae",
+      "sha256": "a65f879020e1165ab71e429e85038867d6244ed7211bea1a8e9003d22ecfa6f5",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000f8006）"
+      "flow_review": "0xf8006 为虚方法尾调用。主题虚表 +0x188 updateViewFuel，01/04/升级 0x17ca70（空实现），密码页 0x17d774（空实现）；+0x258 viewShowFuelWhileLight，01/04/升级 0x17cabe（空实现），密码页 0x17d7d8（空实现）；+0x254 viewShowFuelYellowLight，01/04/升级 0x17cabc（空实现），密码页 0x17d7d6（空实现）",
+      "reviewed": true
     },
     {
       "address": "0xf8012",
@@ -38792,10 +38823,11 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_auto_light",
       "relative_path": "functions/0xf807e.c",
-      "sha256": "1f9eb08bcb89332a0e311444ba6da5f1a6ead53f159db6b7e80466bcd44d2592",
+      "sha256": "8ddd6ef39b0d7da20b55e99d9d6e2613a4a34aed38116c642b6c378a636fe7a1",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x000f8086）"
+      "flow_review": "0xf8086 为虚方法尾调用。主题虚表 +0x46c SetAutoLight，五种视图 0xf3e74",
+      "reviewed": true
     },
     {
       "address": "0xf8088",
@@ -40275,9 +40307,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_power_limiting",
       "relative_path": "functions/0x1039a4.c",
-      "sha256": "d2cf81b6ad6cc9e2f53fe59d505ce3c1d7929c544e13fda36b6cd43250711393",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a9bd2f8ce4c470d81669c5f125a7fde0ba3f7c1ed144df13ff7349ee3d549af",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x103af4",
@@ -40286,9 +40318,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_power_battery_cut",
       "relative_path": "functions/0x103af4.c",
-      "sha256": "f3eaeb4aa8eeb100ce02c4de07bdea21f9ea55cba119c2bd072847fbaefcf26f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a7c44aa8ff32ca9bacb3a3dd6da5a47008b729141c3adaec74c2ae1a1c35827c",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x103c44",
@@ -40297,9 +40329,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_power_battery_fault",
       "relative_path": "functions/0x103c44.c",
-      "sha256": "ec3c36bbd8a9f90d345bada879d4094a17b8c17794bf972121ce30b8147a3d82",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e9351498aa3531a7f7fb079d4d0d75a19a09ce564c8bf13c88018551ae78c487",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x103d94",
@@ -40308,9 +40340,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_low_brake_fluid",
       "relative_path": "functions/0x103d94.c",
-      "sha256": "61de3fa7c355012324ca47b0f1bde15986ed2a8881ee933df05cf3d9d9e377cf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "060cdd7eb400510b1bcde6818f1f4130ef61241f61c3fe906414ace6d8d828bd",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x103ee4",
@@ -40319,9 +40351,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_eps_fault",
       "relative_path": "functions/0x103ee4.c",
-      "sha256": "9c4e089b9230339be875c0869e381fc0ce34088d366353b072ac82a036819f03",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0e5db7ae4be17aa1faa72fd342491bd21362f9f1d0510798dded03c8e8023706",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x104050",
@@ -40330,9 +40362,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_low_engline_oil",
       "relative_path": "functions/0x104050.c",
-      "sha256": "dbce00d89a817905c7ba94b3d17f59bf08cd31ca0be9484f5d6af70e860ee206",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f20756c054f5712755538574c4f2b5630436a8578245e82c04f2915884afe0ed",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x1041a0",
@@ -40341,9 +40373,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_boosting",
       "relative_path": "functions/0x1041a0.c",
-      "sha256": "fcd050892f34e8b7a5de739c9939be4bbf0c3540d7e545621b58ab7ce7325d3f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0e272eb236aeb417fb7ce925a90fb94e54c433e2504a8065dc10733e2d03633e",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x1042f0",
@@ -40352,9 +40384,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_parking",
       "relative_path": "functions/0x1042f0.c",
-      "sha256": "bdb8fe4bc083013ceeb6b21892ca0bd4a05b36a7689290c1971f816d6f3f0ff5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "409e4e672a41454f3f22c8e284d805eea29d7e73175197bd8e430c08ac4885b3",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x104440",
@@ -40363,9 +40395,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_OPC_alarm",
       "relative_path": "functions/0x104440.c",
-      "sha256": "3b3abfb27ebf1ddaf3b7d7af2e831cecdef2df42ca0e2f7ac41ee5a863b86a6e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e8aca1f1d4b3b21ea0bc71fba8a24b0b3ffac7fbec66fa006841334fb303411",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x104590",
@@ -40374,9 +40406,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_batter_fault",
       "relative_path": "functions/0x104590.c",
-      "sha256": "e71178f959ad8e3890314930b4847a542fa186e0484c8305bc0be15ab8b40551",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cbc842ddc1840cba27562ac44120b83f69fa424afb3c5f690da4728eebe3f86a",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x1046f0",
@@ -40385,9 +40417,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_low_charge",
       "relative_path": "functions/0x1046f0.c",
-      "sha256": "bb13a628231c67af8e9b4d1a508cb028dbb771084b98c60658b5c069e2fab4f8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0a66c911451548cbe34cebad5631f20903fce24ec66205b9028234d634828225",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x104840",
@@ -40396,9 +40428,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_ready",
       "relative_path": "functions/0x104840.c",
-      "sha256": "34bff5698ba7b80a81a0084356b8e3fca86b16af9c0005afc0944a61660e2d29",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "351c7e853c8060152a9495679390efa4012151f5c2ca31b578d9e5b3ac9b7110",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x104990",
@@ -40407,9 +40439,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_low_voltage",
       "relative_path": "functions/0x104990.c",
-      "sha256": "2af3cfdb7f95d8b49cd80a82658477d3b7daece56f1df77bbe124992927978f9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ff5015f01e47805ad025616e478fd1111f5e502aff2cffe391e109d3f6fc2a56",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x104ae4",
@@ -40418,9 +40450,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_turn_left",
       "relative_path": "functions/0x104ae4.c",
-      "sha256": "c4c3e487780ccff4061163b8757883e3b1fb3d89a427c6301ac655f47d2fd65e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b5f591d134a403b703e4a56755b459ea4424eb235440e327685495dfdd5a8720",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x104c38",
@@ -40429,9 +40461,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_turn_right",
       "relative_path": "functions/0x104c38.c",
-      "sha256": "7de28592dbdd490f9c0a3261a2044e75342fcd349d15e21fbec52f1baf652294",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "901357b0bd4cfb59c8d50affbf0cc35bbd928867a667728c7b8b9c37aa0da2ae",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x104d8c",
@@ -40440,9 +40472,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_pos_light",
       "relative_path": "functions/0x104d8c.c",
-      "sha256": "afd683948f13d340672e3a9b3f4361d4658b06f40bebf08a2baa55faf4247d18",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e4910ded40e143924c2fbd24910f0d422326bd22d912921109d6fb3007ba3427",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x104ee0",
@@ -40451,9 +40483,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_engine_fault",
       "relative_path": "functions/0x104ee0.c",
-      "sha256": "8502a78e070b1d7ddc179db3785bf86af1c53710242b783b9d1c9b762b8a693f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f97727f2397bfd753fbee97e75b6e2323992f2b490a5d9f50d7790311ef87288",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x105034",
@@ -40462,9 +40494,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_abs_fault",
       "relative_path": "functions/0x105034.c",
-      "sha256": "98e2a0b38ab19002ec363e699e37eca97b5a83678063776059603216bc8899ee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a33f390b4fbbca1d4c5319ac8e9ca89b6a486ee318ba742eb5584618621943ef",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x105198",
@@ -40473,9 +40505,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_high_beam",
       "relative_path": "functions/0x105198.c",
-      "sha256": "ca7d03d347beb3fbffbbcfdfda0cea9b359c68b9750e3a9a954ef02d9baa2bd3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "07c6bf0d8d41e94793acb83d6e5e0c54e5bd9743b4052e6ad62cb2a5d266d0e9",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x1052ec",
@@ -40484,9 +40516,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_auto_light",
       "relative_path": "functions/0x1052ec.c",
-      "sha256": "46b8cd1d69a7ab7f4564dc8b8490371031c178fb905dba76662fa377a030bb84",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "87ad095851d5af7d9450f4301ae2fb8381c189151c69599ad0eb76f67a4a43af",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x105440",
@@ -40495,9 +40527,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_big_light",
       "relative_path": "functions/0x105440.c",
-      "sha256": "0cc0fa06632410ff83deb722953df87419bb46809296063aec29a05fcf91347b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "48c9cbb99e388fcb8bd58dc407d9547b1bd31ad1f5482b533d4408ac8fa90785",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x105594",
@@ -40506,9 +40538,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_abs_off",
       "relative_path": "functions/0x105594.c",
-      "sha256": "df7c6d75eb3d60506c4f1f50c16db3e98bf16096918cd22354062e5aa54ac121",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "98f39ea1274bf0a96c110309a5e5875837f465a0b0ec85bbcae7ac6d6e769822",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x1056f8",
@@ -40517,9 +40549,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_battery_all",
       "relative_path": "functions/0x1056f8.c",
-      "sha256": "3339325f5ac633c312089806ae96ee5f605cdd305ea052ac261c5dfa5785efa0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "62db550d890c3caffd66f17330fc173656c243a8230c44132ed703a7c7779c57",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x105840",
@@ -40528,9 +40560,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_driving_mode",
       "relative_path": "functions/0x105840.c",
-      "sha256": "53f4343c47f9427c80c788317e8569e5eb40e12a3f8a90e11de64414f7b71a29",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7fb120b8c232ff0d1e0785b020e396392cd4231691c3085b12820ca61363b736",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x105988",
@@ -40539,9 +40571,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_promotion_assist",
       "relative_path": "functions/0x105988.c",
-      "sha256": "e866c3e45969d5c60652a6a2d998c4c262f4b2d9ee48c99214cbcc19a0c9e407",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d22ea54fd0ac7d53bc893ca0271e53ac3d11908d2cdd9dda17d63b2724712a1",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x105ad0",
@@ -40550,9 +40582,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_reverse_assist",
       "relative_path": "functions/0x105ad0.c",
-      "sha256": "5e503658b8abcb5daebb1b1877cb651aef35e9b252fa8d7679226646038d3fbf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1d837e9dd3141eb5323ef8c80a2fd5cad0f3506ab4c61a6fbeeb7d6edb56abee",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x105c18",
@@ -40561,9 +40593,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_ccs_light",
       "relative_path": "functions/0x105c18.c",
-      "sha256": "5826f5aca11e90c964991c4433161e57e04bf7c03f62183e5231f450e1945034",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ade765bc22988e3d8a7640b7b6bfff5f26b432cb724564b6e10f072892314286",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x105d80",
@@ -40572,9 +40604,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_css_speed",
       "relative_path": "functions/0x105d80.c",
-      "sha256": "c93bc91fe3c00a9a3176e8a3022c91cc4345b54fac3b97c5941a20b934778c32",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "01abdaa4a751757da84259fcc6d760ea9f5c9be8e441c3e6df323509cd435f69",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x105f74",
@@ -40780,9 +40812,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_bluetooth_key",
       "relative_path": "functions/0x1061b8.c",
-      "sha256": "391ec72b6f7f76f3caf64d94a2ea078d6b3cc2352a07c76b374370c7b011a0ae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "95bc4ac543fa0720710fb5afa336824e890820eb86ae43f050581a8a245b99f8",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x10630c",
@@ -40791,9 +40823,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_bsd_state",
       "relative_path": "functions/0x10630c.c",
-      "sha256": "b7f76f5e17f7ff7ee05c1d1bc9ad5ea6d66ee9638633b09438d666ececbe6a99",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "290bc72be16778e9ea0c4db473df9c1f7d5aa42a8304815b3b0d598fe59ffc6b",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x106478",
@@ -40802,9 +40834,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_rcw_state",
       "relative_path": "functions/0x106478.c",
-      "sha256": "05322daca6b28729ccddf6ab5ce9a5614df85443375dafe2922e3b91aa53f154",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9f60befa3b4c7809534fe41d04f0f9ec787c2c39118e237aeab7a05cad80c466",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x1065e4",
@@ -41041,9 +41073,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_electricity_connect",
       "relative_path": "functions/0x1085fc.c",
-      "sha256": "4f541a37e69f116fe30ea59e366c31a48609148b72a3d4fb6055a4773f41805a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f000802ca64d3a3f0d6ef3d01777ec0e5542e8856b5a75396137e55f67742ea1",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x10874c",
@@ -41083,9 +41115,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_fcw_state",
       "relative_path": "functions/0x108a78.c",
-      "sha256": "87039c0e1838eb00aa7efd697ee890b7c1a6565cf57d359b6d6147003f03fade",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "334d35122be53e728c7a52a2f970795acbab24ff95254283a200629f548e54a9",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x108be0",
@@ -41148,9 +41180,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_acc_follow_car_dest",
       "relative_path": "functions/0x109348.c",
-      "sha256": "dfd6ff4943a7316fe852fa2bcf40fb2e9e403c33002ce2a9a2d832b2799d7248",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c2a27253cd3753e9a461a97913acc3557ff9bbba5e19cdde7f84aefcbf85cf2c",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x1094b8",
@@ -41213,9 +41245,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_acc_follow_car_distance",
       "relative_path": "functions/0x109bfc.c",
-      "sha256": "223f0e11858e76e16b583a8aa906d02a64ee3d4e02cd0d382de86eabeecb51c4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a6782bd0add83a103bd38540632b37d59704e5038b58e6c2f661bce4ae72b58e",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x109d64",
@@ -41224,9 +41256,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_tire_pressure_warn",
       "relative_path": "functions/0x109d64.c",
-      "sha256": "f3ee25c6496ff1a4f0f4590c5e3d6f5a431ea83266187e5118b72cf0be33ff1f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "df77d546e9609d048061557c464f22eddbba71fc541fd2abf3b7dadaa548c643",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x109ec8",
@@ -41245,9 +41277,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_autolock_status",
       "relative_path": "functions/0x109fb0.c",
-      "sha256": "a98f62d11fdc505213638d46df8676af16b34ef5534a9ce5e0c71f7c03bb3a25",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d2c8f7d29f4e6ab6fc3642126748226b28d6a59f2ecc24913a3ffb13e6497f7d",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x10a114",
@@ -41256,9 +41288,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_lamp_systemFault",
       "relative_path": "functions/0x10a114.c",
-      "sha256": "3ae1c438e53f74b6695fbbe8b7956bf9f43e2a31ec08daf21535f7779bd486f5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d1f003894e81b47438fa2cbcc31b3fb3c53becaadb2c62130e2767c6a18c92f",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x10a268",
@@ -41392,8 +41424,9 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::slots_theme_chage",
       "relative_path": "functions/0x10cb48.c",
-      "sha256": "dd7986ca014da7565d9d7b2c5658ee86ecf5ca177cb198d9e3e2f08c11e41c89",
-      "status": "written"
+      "sha256": "5e68af4e5840e16b91e873529e4bf3d079e2f51e479a5ad332aafa6b6335d0eb",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x10cca8",
@@ -41497,10 +41530,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(FnClickDialog::*)(_tStrInfo_SetIt2),QtPrivate::List<_tStrInfo_SetIt2>,void>::impl",
       "relative_path": "functions/0x10e2b0.c",
-      "sha256": "02d67c100d4dce632b597a44e87d9743cbcfe08f644c8853218b4e64bed4a393",
+      "sha256": "42cbf815dc07f85cf56a48c142410f97f62fd4977ccc0bcc0597b5293d7fc4a4",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0010e2f2）"
+      "flow_review": "0x10e2f2 按 FnClickDialog 的槽（_tStrInfo_SetIt2）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x10e31e",
@@ -45421,10 +45455,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(Music::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x11dc8c.c",
-      "sha256": "6ee3cf9e3d3d976e8a764d7880736ff23eaa325c7843be68980002da231d89f5",
+      "sha256": "11b601ad1e3d837cac4ca741eab1421c30bca0273f63ed66d8fdd51fb3ea1952",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0011dcbe）"
+      "flow_review": "0x11dcbe 按 Music 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x11dcea",
@@ -45433,10 +45468,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(MusicThread::*)(BtMusicInfo*),QtPrivate::List<BtMusicInfo*>,void>::impl",
       "relative_path": "functions/0x11dcea.c",
-      "sha256": "ce5a737d65cd07f28722f478da89896583d6b0db694da5badf09219a61ffa3d8",
+      "sha256": "aab024b477056ed9a414b7c1c9185472c1af5f7d03050694bbbe50e64594129f",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0011dd20）"
+      "flow_review": "0x11dd20 按 MusicThread 的槽（BtMusicInfo*）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x11dd4c",
@@ -45445,10 +45481,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(Music::*)(int),QtPrivate::List<int>,void>::impl",
       "relative_path": "functions/0x11dd4c.c",
-      "sha256": "da3363d4139eb3ba816bbb705083d4649ff693b9bb923426ef9272c68aeaaa98",
+      "sha256": "a0d39d0eaea37594857c422253878b017c38232b6844d710ea2ee6de6bd22f9f",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0011dd82）"
+      "flow_review": "0x11dd82 按 Music 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x11ddae",
@@ -46827,10 +46864,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(CallInfo::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x12386a.c",
-      "sha256": "181c807963ea6a6bff656ebcd68cffa20262b39e27f8030a2e9a61157335a543",
+      "sha256": "bab346c477c0d0a701000f1de93d6d117c46c1e744a0a99eb717cb436e9adf38",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0012389c）"
+      "flow_review": "0x12389c 按 CallInfo 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x1238c8",
@@ -47247,10 +47285,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(ZeehoSet::*)(bool),QtPrivate::List<bool>,void>::impl",
       "relative_path": "functions/0x124f7c.c",
-      "sha256": "60e273cae4e4b05701e36c4941396b42f3d8f5ed74b94985cfb085b7afb5975f",
+      "sha256": "b578de480f15302f786d8aab2eff03a98ee15f852aa8d97bd63cdd81067dcaa7",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00124fb2）"
+      "flow_review": "0x124fb2 按 ZeehoSet 的槽（bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x124fe0",
@@ -47531,10 +47570,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(CurrentDataInfo::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x126810.c",
-      "sha256": "89c1a5862d747157a0a86ef10f79bb88ffe4052ef488f6e42d264da96fefbd3b",
+      "sha256": "cf3cebacf6317aec209561ec09a88c351a1cb58776ff630bffe76595070ee7b7",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00126842）"
+      "flow_review": "0x126842 按 CurrentDataInfo 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x126870",
@@ -47595,10 +47635,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(CurrentDataInfo::*)(int,int),QtPrivate::List<int,int>,void>::impl",
       "relative_path": "functions/0x1272e4.c",
-      "sha256": "e9e128205a78f20e1747095bdef9b0d8842c892364426ed977eb08adc9bdc9e0",
+      "sha256": "dae6f72ad713ca89df65d13e32cb10146a1def13c71f66792460ff5df2ec1f9d",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0012731e）"
+      "flow_review": "0x12731e 按 CurrentDataInfo 的槽（int,int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x12734a",
@@ -47607,10 +47648,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(CurrentDataInfo::*)(int),QtPrivate::List<int>,void>::impl",
       "relative_path": "functions/0x12734a.c",
-      "sha256": "d69fc6e72253aec0216600fb5d2ea66cb50cc65e372adece69cba416970c0d42",
+      "sha256": "f7f2fec9c1f6874d1bd4b5dfc30ac5139775677bbc879afb9e882055679fadbf",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00127380）"
+      "flow_review": "0x127380 按 CurrentDataInfo 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x1273ac",
@@ -47619,10 +47661,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(CurrentDataInfo::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::impl",
       "relative_path": "functions/0x1273ac.c",
-      "sha256": "53da29931080c2c5437f7af01b59ab6fe5e87505374eb83c87840a276b06cbca",
+      "sha256": "b0d75e7591b632cf356b2c58ca7c7f7d58a2557a116ce1bbac8a355227cacb6d",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x001273f6）"
+      "flow_review": "0x1273f6 按 CurrentDataInfo 的槽（_tStrInfo_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x127422",
@@ -47931,10 +47974,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(RideDataInfo::*)(int,int),QtPrivate::List<int,int>,void>::impl",
       "relative_path": "functions/0x12aa8a.c",
-      "sha256": "6c29feda129f3ff705c4a04a33bfc560c47f7e9d47625e4394b886c8cceb013e",
+      "sha256": "3db2c2cc37cac4cc30ed9b97db52b924c11fec1c6ae0568a0d48a5c4f3604259",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0012aac4）"
+      "flow_review": "0x12aac4 按 RideDataInfo 的槽（int,int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x12aaf0",
@@ -47943,10 +47987,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(RideDataInfo::*)(int),QtPrivate::List<int>,void>::impl",
       "relative_path": "functions/0x12aaf0.c",
-      "sha256": "c2037aed4b99735b1714caef4db31f4fc20cc66ab19e292d9f11444d77d60464",
+      "sha256": "8bd3cd65a7da09e6f9bf28656b8ddc32768473db2587e0f4f40eba28ea1da88a",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0012ab26）"
+      "flow_review": "0x12ab26 按 RideDataInfo 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x12ab52",
@@ -47955,10 +48000,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(RideDataInfo::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::impl",
       "relative_path": "functions/0x12ab52.c",
-      "sha256": "a8cf1becaefebb95f7d2d1f4f59c053ec69cbf9a88cafacb82b131849b7d88d9",
+      "sha256": "febd544f7422d50a99f04c08dc0cf7bd2046f3d137624c3ea3abbb47073a7c09",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0012ab9c）"
+      "flow_review": "0x12ab9c 按 RideDataInfo 的槽（_tStrInfo_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x12abc8",
@@ -47967,10 +48013,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(RideDataInfo::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x12abc8.c",
-      "sha256": "231e0fc074c2b940fdde91a25b737722b476bacbc12187d2a60d5aecf118e0e5",
+      "sha256": "1f28bdedff9f554a7597144df5d8e7ea16bbfa0afed129d5b9c61f70d09b49b1",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0012abfa）"
+      "flow_review": "0x12abfa 按 RideDataInfo 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x12ac26",
@@ -48735,10 +48782,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(PkwhDataInfo::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::impl",
       "relative_path": "functions/0x1307ae.c",
-      "sha256": "d38917f13cebf433fd1a6e34c5b985f4c4dbc38b26e4d089434c5ee464523042",
+      "sha256": "36afc5dd0d87476eac7e84b28f1a56f41eaab298b641143d1f99d8f053ee7dfa",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x001307f8）"
+      "flow_review": "0x1307f8 按 PkwhDataInfo 的槽（_tStrInfo_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x130824",
@@ -49088,10 +49136,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(StatusDataInfo::*)(bool),QtPrivate::List<bool>,void>::impl",
       "relative_path": "functions/0x13314a.c",
-      "sha256": "e7f4883074206ff79468c34b086f6e4a1117039f5f726353ecc640c0e7c4d65a",
+      "sha256": "70d2e46d335de1a4eb1190ddcd05151c9af4416f8d6b792784d0b0a9c08a1be8",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00133180）"
+      "flow_review": "0x133180 按 StatusDataInfo 的槽（bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x1331ac",
@@ -49328,10 +49377,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DialogConnect::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x135a0a.c",
-      "sha256": "caf87d8aa728fa71e967a2f245e072c98fba09e44a5cb5073a7c3246ca591306",
+      "sha256": "f9fb148cd1585ddd30aab1ea053e48b55dfa711ab8c11302614c847662987c7c",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00135a3c）"
+      "flow_review": "0x135a3c 按 DialogConnect 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x135a68",
@@ -49629,10 +49679,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(MenuSet::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x13768a.c",
-      "sha256": "3b06f222c20fd8660593af59644415a71cfac63e25f4ac06b76e50000058a373",
+      "sha256": "1d854a74d3739a9b5c4cc18dc8f6eaab79a0e48ac417de74e7128344bc20567b",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x001376bc）"
+      "flow_review": "0x1376bc 按 MenuSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x1376e8",
@@ -49766,10 +49817,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(MotoSet::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x1381fa.c",
-      "sha256": "4ef1e0a11b828b11031dd5bdbb1e9accdf07feb9dd1ff5afb64a7ac5784afc2a",
+      "sha256": "9642bf2f1cec9cc6a35d5b384fb91d5a36eb13341b2ae27e6d19d797e8951601",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0013822c）"
+      "flow_review": "0x13822c 按 MotoSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x138258",
@@ -49778,10 +49830,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(MotoSet::*)(_tStrInfo_SetIt2),QtPrivate::List<_tStrInfo_SetIt2>,void>::impl",
       "relative_path": "functions/0x138258.c",
-      "sha256": "99f93af600075db28a304bce505c80129c569ff17c69313b6c8fc5984f981ff5",
+      "sha256": "8e4e919a813d6dfd0e9ef6af9b630a775d8b803df1951ae3f5a274608ed62d6e",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0013829a）"
+      "flow_review": "0x13829a 按 MotoSet 的槽（_tStrInfo_SetIt2）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x1382c6",
@@ -49962,10 +50015,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(AmbientLight::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x139bb4.c",
-      "sha256": "f1e9048337870d3482917187b682c6b7e62081db2ec98d15809a7a009969503b",
+      "sha256": "04734c27164717c92fdddafe5a3bd97f7980dc3436ac834ed0539327c8bb142e",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00139be6）"
+      "flow_review": "0x139be6 按 AmbientLight 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x139c12",
@@ -50272,10 +50326,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(RideSet::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x13b6d2.c",
-      "sha256": "3630e8ca5a5f59dfa27cdc51329bc3da16ac7220dc55088e9d96711e67dcedd4",
+      "sha256": "83f8718bb52773fa6650be415075eadfb7e53b7ce014c151f37d2ee93713a621",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0013b704）"
+      "flow_review": "0x13b704 按 RideSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x13b730",
@@ -50634,10 +50689,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(LockSet::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x13db12.c",
-      "sha256": "666c856fc5957583fb015e14a52835197b5915e65170fed7d1d3d819ba3363f3",
+      "sha256": "7f983ad8eec0cd0ba29c48ace1287b07e8961cb75d7acb3126bfb81e79c6e04d",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0013db44）"
+      "flow_review": "0x13db44 按 LockSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x13db70",
@@ -50795,10 +50851,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(CommonMessageBox::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x13e58a.c",
-      "sha256": "8c21ff580c42cc8c1e1c1f3d81be0ec30e61fea9be224bdc72c2e91cb74bd311",
+      "sha256": "aa6c4f501f5999037b4b79b148351b7644f55a9938f46669a719d576df71eea0",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0013e5bc）"
+      "flow_review": "0x13e5bc 按 CommonMessageBox 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x13e5e8",
@@ -50807,10 +50864,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(SystemSet::*)(int),QtPrivate::List<int>,void>::impl",
       "relative_path": "functions/0x13e5e8.c",
-      "sha256": "dc96ba3d37f9840c328b0526539daa60e9363bf88588c638082e761cb028bc14",
+      "sha256": "9921f300d5b0b0cc726dd07b85c39abea25b899c325f6f2e5e91b643ac237e45",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0013e61e）"
+      "flow_review": "0x13e61e 按 SystemSet 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x13e64a",
@@ -50819,10 +50877,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(SystemSet::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x13e64a.c",
-      "sha256": "657f335265a8db026ef27208f7a8b688f52d1a28ac6bfb77c3d48ef0eeab8657",
+      "sha256": "97d98635958dabf1a69ecb5328cd2227c70007fb1901abac11d99d8645b0ac7c",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0013e67c）"
+      "flow_review": "0x13e67c 按 SystemSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x13e6a8",
@@ -50831,10 +50890,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(SystemSet::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::impl",
       "relative_path": "functions/0x13e6a8.c",
-      "sha256": "c8bd0a4d709458e6ceaaef906b6bfb552836594bafe7718cf9037d0a0a149274",
+      "sha256": "e633f1f6694b86060722f1f77535b203a469f2c8155e7c12f553c7aaab21bcac",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0013e6f2）"
+      "flow_review": "0x13e6f2 按 SystemSet 的槽（_tStrInfo_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x13e71e",
@@ -51292,10 +51352,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(LanguageSet::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::impl",
       "relative_path": "functions/0x1412e8.c",
-      "sha256": "710e96aeb0b9397bd9bef09e7acde65e3defd27d564c36f8fd618d73138db14e",
+      "sha256": "b397a71b198f45ab84641cbd75fe283d8abe155b3d3933dc939ce608988c97c6",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00141332）"
+      "flow_review": "0x141332 按 LanguageSet 的槽（_tStrInfo_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x14135e",
@@ -51441,10 +51502,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(UnitSet::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::impl",
       "relative_path": "functions/0x141bf4.c",
-      "sha256": "92e3a703cf4a08e116865ba5e73df703c3cf37d0eb21ac516a7c9792642f5fb5",
+      "sha256": "c59b91094e5ad023a6a1b8c6ce5ef42aab15691fb74bab7fa31ea2391aecce8b",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00141c3e）"
+      "flow_review": "0x141c3e 按 UnitSet 的槽（_tStrInfo_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x141c6a",
@@ -51453,10 +51515,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(UnitSet::*)(bool),QtPrivate::List<bool>,void>::impl",
       "relative_path": "functions/0x141c6a.c",
-      "sha256": "ec391af7db8339b8b7d06443416a325900edc34a158a97cf12b595a2fe59affd",
+      "sha256": "3049739ab694393c19c01cfe4bc36e925ab05c671c9efbe57523956fcb9cb0f6",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00141ca0）"
+      "flow_review": "0x141ca0 按 UnitSet 的槽（bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x141ccc",
@@ -51624,10 +51687,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(TimeSet::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x142966.c",
-      "sha256": "76f766dc7df063002a4eda3b3e9b64ddf1a23883da231f85c88885c7aa3dd48b",
+      "sha256": "dab5277fefe53ae25eee2f10b0ce4042f9ba7798cb3dcf66fa31954d305440b8",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00142998）"
+      "flow_review": "0x142998 按 TimeSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x1429c4",
@@ -51636,10 +51700,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(TimeSet::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::impl",
       "relative_path": "functions/0x1429c4.c",
-      "sha256": "a751341f0d0d172d068088f4ffea3b27443654a86fa415978580fd71e57a0981",
+      "sha256": "eb26f48ec8173398bbe2bb7b7d45f96851c7d7843b8e5013adfc4ae5886da7ae",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00142a0e）"
+      "flow_review": "0x142a0e 按 TimeSet 的槽（_tStrInfo_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x142a3a",
@@ -51648,10 +51713,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(TimeSet::*)(int),QtPrivate::List<int>,void>::impl",
       "relative_path": "functions/0x142a3a.c",
-      "sha256": "4ed5fc1419dd8f6d8706baf021960c76825586cee85e995a6e21fcb84c31bc12",
+      "sha256": "9f14e91fa99c41674c5f87948460a23ebde40a4b3ed1a8fd55b1cd47a503d00f",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00142a70）"
+      "flow_review": "0x142a70 按 TimeSet 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x142a9c",
@@ -52120,10 +52186,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(CustomFunction::*)(int),QtPrivate::List<int>,void>::impl",
       "relative_path": "functions/0x145c14.c",
-      "sha256": "9965cc22d800602517559cb6ab2a9ba5d2ec6af68292e656be9180ad443199d5",
+      "sha256": "1e029ca6d7de0115c32121037d95fa35a7f4acae0dd726e99140d50bd788ad01",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00145c4a）"
+      "flow_review": "0x145c4a 按 CustomFunction 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x145c76",
@@ -52607,10 +52674,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(ProblemFeedback::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x14895e.c",
-      "sha256": "6c3679209951974918982549b289e599ba088d4c561ca724ac319393e5b21c7b",
+      "sha256": "a5298deb4b9cf12492b0f3813d848da0a344fe3e6d913ac088d8a0c2004454b4",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00148990）"
+      "flow_review": "0x148990 按 ProblemFeedback 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x1489bc",
@@ -52619,10 +52687,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(ProblemFeedback::*)(int),QtPrivate::List<int>,void>::impl",
       "relative_path": "functions/0x1489bc.c",
-      "sha256": "852c519603ab613c00d67ea0f1f3f10e87c1c9b635ade2b2a04a49a1eef42e72",
+      "sha256": "56c2d66048b817a42358f297714d1d284f331a0106c3a59b6575816fe21361ba",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x001489f2）"
+      "flow_review": "0x1489f2 按 ProblemFeedback 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x148a26",
@@ -52973,10 +53042,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(SystemInfo::*)(int),QtPrivate::List<int>,void>::impl",
       "relative_path": "functions/0x14bdcc.c",
-      "sha256": "248f27d5fb9a8dae2c80677cb88b4db0abb0e9c721e98672abcfe896b2f54719",
+      "sha256": "4a10813e1e4723802371b2b39399935e44b5f9c9d41f7f644b286eb0a3893220",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0014be02）"
+      "flow_review": "0x14be02 按 SystemInfo 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x14be2e",
@@ -52985,10 +53055,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(SystemInfo::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x14be2e.c",
-      "sha256": "c71c477f6ca452d5f515f9d2accfff4d2966d49742139442944eedc15edd8311",
+      "sha256": "5e3757833c0dc3b132e0bde2163b852d20e3eaf29dc484d023351005d9a54d9b",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0014be60）"
+      "flow_review": "0x14be60 按 SystemInfo 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x14be94",
@@ -53296,10 +53367,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(Connection::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x14e448.c",
-      "sha256": "024af8b12be8a0acd7f25de63723f22cb9146f9f393655bc14713595f898824d",
+      "sha256": "de130fbe16566607954689d74aec4155742fbf5433eb79ca2cebdf82e7b7820e",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0014e47a）"
+      "flow_review": "0x14e47a 按 Connection 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x14e4a6",
@@ -53308,10 +53380,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(Connection::*)(int),QtPrivate::List<int>,void>::impl",
       "relative_path": "functions/0x14e4a6.c",
-      "sha256": "15d74c9fbda1f21408f5b8f9b5f946793681a5e3df57d7034251a939471b7d03",
+      "sha256": "b5383a454a4d97fdc5e7660b1718ecf84dca14af93762b81b7227b49cb06bd93",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0014e4dc）"
+      "flow_review": "0x14e4dc 按 Connection 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x14e508",
@@ -53854,10 +53927,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(BtPhone::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x150424.c",
-      "sha256": "cdf6ee18d29492faee06f736d842ef2ba709707467143a757f4368c1335239c3",
+      "sha256": "dba1ef986850607ad4b0b716438ac16edb1d226cf3ae7d16457cd9935294478d",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00150456）"
+      "flow_review": "0x150456 按 BtPhone 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x150482",
@@ -54640,10 +54714,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(WifiDevice::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x154426.c",
-      "sha256": "d7a71f8e574c3ae1d864216b093b97047900c17bc71a5570c754f1ad2260cead",
+      "sha256": "8e94030eb40404fbb3f0c1f033304a02c5f21e076abc111303673339e9903aa8",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00154458）"
+      "flow_review": "0x154458 按 WifiDevice 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x154484",
@@ -54652,10 +54727,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(WifiDevice::*)(std::__cxx11::string_const&,std::__cxx11::string_const&,bool),QtPrivate::List<std::__cxx11::string_const&,std::__cxx11::string_const&,bool>,void>::impl",
       "relative_path": "functions/0x154484.c",
-      "sha256": "ff811b6da46a4ae4521576b40c8930edc13d61768386a91d32c66bac7addc6ee",
+      "sha256": "89fbb516c5297a201284ef3c9e8d218ffb93d84c70abb6fe94cf073c86ca7a9b",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x001544c0）"
+      "flow_review": "0x1544c0 按 WifiDevice 的槽（std::__cxx11::string_const&,std::__cxx11::string_const&,bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x1544ec",
@@ -54664,10 +54740,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(WifiDevice::*)(int),QtPrivate::List<int>,void>::impl",
       "relative_path": "functions/0x1544ec.c",
-      "sha256": "df34408cc429f371fcdb3ce1b23c1934bcb906310d442eb772ef5a8bcb2085b5",
+      "sha256": "e2009657afec91a68b8ea1c219263e87d8f86a4a9ba09bdafa0bcf356e992f43",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00154522）"
+      "flow_review": "0x154522 按 WifiDevice 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x15454e",
@@ -55306,10 +55383,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(WifiConnect::*)(std::__cxx11::string_const&,std::__cxx11::string_const&,bool),QtPrivate::List<std::__cxx11::string_const&,std::__cxx11::string_const&,bool>,void>::impl",
       "relative_path": "functions/0x158c36.c",
-      "sha256": "ded902bb27e475156676658a645a0400997be7574a88b941b30d84748a8149e1",
+      "sha256": "bdb48baf8dd18566bd759fa37caafd53a414cc3c0397df5b0f2f075a4dcee7ac",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00158c72）"
+      "flow_review": "0x158c72 按 WifiConnect 的槽（std::__cxx11::string_const&,std::__cxx11::string_const&,bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x158c9e",
@@ -55318,10 +55396,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(WifiConnect::*)(int),QtPrivate::List<int>,void>::impl",
       "relative_path": "functions/0x158c9e.c",
-      "sha256": "ece4721282ec4982e3f45b3ef23609c7ae08b8153008133fe8d3451f54e1f4d4",
+      "sha256": "57feac213d220383d871552125c3adec966a3a5e0802d9e23052fea2231d1f86",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00158cd4）"
+      "flow_review": "0x158cd4 按 WifiConnect 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x158d00",
@@ -55330,10 +55409,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(WifiConnect::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x158d00.c",
-      "sha256": "057f259850bfc4670d236778eabdf11490d04699b8d6c9cfc01e8a0fe0717973",
+      "sha256": "6b0b4f7aa57e50700ebe0d47db52e8a1974139dea3448c4dc9f1c2cca24925ac",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00158d32）"
+      "flow_review": "0x158d32 按 WifiConnect 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x158d5e",
@@ -56696,10 +56776,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(Upgrade::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x15ff1a.c",
-      "sha256": "0a0ca0868fc67836490734b36d5856d177e50b3cbad915ef01c2cf51f2f1ef81",
+      "sha256": "8ad9110e3a428218da7a3d481766903a37fbc80e37db00791d04fce7afabc5c9",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x0015ff4c）"
+      "flow_review": "0x15ff4c 按 Upgrade 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x15ff78",
@@ -57770,10 +57851,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(LoadAnima::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x166570.c",
-      "sha256": "4c9e29f1a4d4fed2cac58c51eb640753986fd3d2bcb674dfab722c041fa03812",
+      "sha256": "074f15acd45af397cfd0371cd28425b94d09a7f8c95d8323ac8f49b1f243fea1",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x001665a2）"
+      "flow_review": "0x1665a2 按 LoadAnima 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x1665d0",
@@ -57915,10 +57997,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(BtFindDevice::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x166976.c",
-      "sha256": "455ff91f5a570e5d8898c253db91c06cc3dbc0f1944ffe4849d414ef75ba2ebe",
+      "sha256": "001e8f88e2858415b73d24766429325bc0b361183356550d78e5c8d93f1b7830",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x001669a8）"
+      "flow_review": "0x1669a8 按 BtFindDevice 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x1669d4",
@@ -57927,10 +58010,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(BtFindDevice::*)(unsigned_int,unsigned_int,unsigned_int),QtPrivate::List<unsigned_int,unsigned_int,unsigned_int>,void>::impl",
       "relative_path": "functions/0x1669d4.c",
-      "sha256": "d07ffa4fedac8fd85862b385bc1d99f5b47545450f749c85149cb0fe206ad800",
+      "sha256": "2d48cf379443e35bc72ea3cd044f773c9b219247c25c39e1efe5ad4e189d4b8f",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00166a14）"
+      "flow_review": "0x166a14 按 BtFindDevice 的槽（unsigned_int,unsigned_int,unsigned_int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x166a40",
@@ -58589,10 +58673,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DashTheme04::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x169d8e.c",
-      "sha256": "e4e5d8d0a85f58c7e05328859d8265f58cf924f9bf1339f8b9d6b7bb271aefeb",
+      "sha256": "af2d36a580ac01bf78e62cb0c68ec4af9709b3badfe506891f5a9f72957173b9",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00169dc0）"
+      "flow_review": "0x169dc0 按 DashTheme04 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x169dec",
@@ -58601,10 +58686,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DashTheme04::*)(CommonMessageBox::BtnId),QtPrivate::List<CommonMessageBox::BtnId>,void>::impl",
       "relative_path": "functions/0x169dec.c",
-      "sha256": "9d0e4f5707982e89a7f376aba01712bc70a3e9e1bc5800847d0561380ef24dd9",
+      "sha256": "a5972126ba21dccb26ba8e885424612d9658f34be0f8eb9e6281fc00170e6407",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00169e22）"
+      "flow_review": "0x169e22 按 DashTheme04 的槽（CommonMessageBox::BtnId）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x169e4e",
@@ -60056,10 +60142,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(SetMessageBox::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x173a42.c",
-      "sha256": "5de561ad040654e7b88be0fc0b5467fb7d052a154edf0d0dd4d3c2ac13c0be52",
+      "sha256": "232650f939407b9d953c9f4ddd85f7c9fc75e436314484b24642b624f63a6685",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00173a74）"
+      "flow_review": "0x173a74 按 SetMessageBox 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x173aa0",
@@ -70325,10 +70412,11 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DoubleClickDelegate::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x181698.c",
-      "sha256": "04afee496bd0754301bc443636634ed68d61933ad65e773227a23a310b402957",
+      "sha256": "766c4ab4e40645302b377583d0c13f588e74c12b35fad00cf57975eab7849374",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x001816ca）"
+      "flow_review": "0x1816ca 按 DoubleClickDelegate 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
+      "reviewed": true
     },
     {
       "address": "0x1816f6",

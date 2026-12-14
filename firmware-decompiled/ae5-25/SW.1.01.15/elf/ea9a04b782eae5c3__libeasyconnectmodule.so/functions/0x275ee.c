@@ -1,4 +1,4 @@
-// 功能：APPListener：处理 CallAction 事件。
+// 功能：转发蓝牙通话请求。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x70 指向 ECCallBack::BluetoothCallRequest（0x2e5c0）。
 // 名称：onCallAction
 // 地址：0x275ee
 // 组件：libeasyconnectmodule.so

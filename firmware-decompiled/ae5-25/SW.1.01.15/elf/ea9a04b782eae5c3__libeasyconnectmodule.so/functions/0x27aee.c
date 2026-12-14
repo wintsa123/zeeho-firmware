@@ -1,4 +1,4 @@
-// 功能：APPListener：处理 PageListReceived 事件。
+// 功能：转发页面列表。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x40 指向 easyconnect_service::SPECCallback::OnPageListReceived（0x2ab56）。沿用基类实现，未见业务处理。
 // 名称：onPageListReceived
 // 地址：0x27aee
 // 组件：libeasyconnectmodule.so

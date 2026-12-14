@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：转发时间查询。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x64 指向 easyconnect_service::SPECCallback::OnQueryTime（0x2ab5e）。沿用基类实现，未见业务处理。
 // 名称：onQueryTime
 // 地址：0x280d4
 // 组件：libeasyconnectmodule.so

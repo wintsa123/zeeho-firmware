@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求显示系统故障指示，其余请求隐藏。
 // 名称：slots_lamp_systemFault
 // 地址：0x10a114
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_lamp_systemFault(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x3f0 viewHideGeneralFaultLight，01/04/升级 0xf2b48，密码页 0x17d8a0（空实现）。
+  // 主题虚表 +0x3ec viewShowGeneralFaultLight，01/04/升级 0xf2a2c，密码页 0x17d89e（空实现）。
   QDebug *pQVar1;
   code *pcVar2;
   QDebug aQStack_54 [4];

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入为 1时请求显示机油不足指示，其余请求隐藏。
 // 名称：slots_lamp_low_engline_oil
 // 地址：0x104050
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_lamp_low_engline_oil(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x374 viewShowLowEnglineOilLight，01/04/升级 0x17cb12（空实现），密码页 0x17d862（空实现）。
+  // 主题虚表 +0x378 viewHideLowEnglineOilLight，01/04/升级 0x17cb14（空实现），密码页 0x17d864（空实现）。
   QDebug *pQVar1;
   code *pcVar2;
   QDebug aQStack_54 [4];

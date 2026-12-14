@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零且配置字节 +0xc 的高两位不全为零时请求显示胎压警告灯，否则请求隐藏。
 // 名称：slots_lamp_tire_pressure_warn
 // 地址：0x109d64
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_lamp_tire_pressure_warn(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x16c viewHideTireLight，01/04/升级 0xf63a8，密码页 0x17d766（空实现）。
+  // 主题虚表 +0x168 viewShowTireLight，01/04/升级 0xf6288，密码页 0x17d764（空实现）。
   QDebug *pQVar1;
   int iVar2;
   code *pcVar3;

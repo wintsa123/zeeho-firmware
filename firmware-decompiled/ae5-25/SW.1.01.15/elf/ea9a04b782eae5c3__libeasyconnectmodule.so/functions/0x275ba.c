@@ -1,4 +1,4 @@
-// 功能：APPListener：处理 InputSelection 事件。
+// 功能：转发选区变化。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x34 指向 easyconnect_service::SPECCallback::OnInputSelection（0x2ab50）。沿用基类实现，未见业务处理。
 // 名称：onInputSelection
 // 地址：0x275ba
 // 组件：libeasyconnectmodule.so

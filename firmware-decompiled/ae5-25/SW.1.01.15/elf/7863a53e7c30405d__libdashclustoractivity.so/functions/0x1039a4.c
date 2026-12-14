@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入为 1时请求显示限功率指示，其余请求隐藏。
 // 名称：slots_power_limiting
 // 地址：0x1039a4
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_power_limiting(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x2cc viewShowLimitPowerLight，01/04/升级 0xf117c，密码页 0x17d812（空实现）。
+  // 主题虚表 +0x2d0 viewHideLimitPowerLight，01/04/升级 0xf1288，密码页 0x17d814（空实现）。
   QDebug *pQVar1;
   code *pcVar2;
   QDebug aQStack_54 [4];

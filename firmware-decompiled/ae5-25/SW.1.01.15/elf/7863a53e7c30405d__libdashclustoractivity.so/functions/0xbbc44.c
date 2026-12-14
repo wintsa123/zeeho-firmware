@@ -1,4 +1,4 @@
-// 功能：Widget changeTheme（主题） 中可见隐藏控件、显示控件。
+// 功能：隐藏原视图，编号 4 取 DashTheme04，5 创建或复用升级视图并刷新，6 转入 0xde848 的密码界面，其余取 DashTheme01。选中的对象保存在偏移 0x44。
 // 名称：changeTheme
 // 地址：0xbbc44
 // 组件：libdashclustoractivity.so

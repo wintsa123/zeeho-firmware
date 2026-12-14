@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入为 1时请求显示电量低指示，其余请求隐藏。
 // 名称：slots_lamp_low_charge
 // 地址：0x1046f0
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_lamp_low_charge(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x2dc viewShowLowerBatterLight，01/04/升级 0x17cade（空实现），密码页 0x17d81a（空实现）。
+  // 主题虚表 +0x2e0 viewHideLowerBatterLight，01/04/升级 0x17cae0（空实现），密码页 0x17d81c（空实现）。
   QDebug *pQVar1;
   code *pcVar2;
   QDebug aQStack_54 [4];

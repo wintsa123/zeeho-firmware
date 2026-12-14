@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：配置字节 +0x12 的位 6 置位时请求显示前碰撞预警灯并传入原状态，否则请求隐藏。
 // 名称：slots_lamp_fcw_state
 // 地址：0x108a78
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,9 @@
 void __thiscall BaseWidget::slots_lamp_fcw_state(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x4b0 viewHideFCWLight，五种视图 0xf56b8。
+  // 主题虚表 +0x4ac viewShowFCWLight，五种视图 0xf55b8。
+  // 主题虚表 +0x4b4 updateFCWLightState，五种视图 0xf6ba0。
   QDebug *pQVar1;
   int iVar2;
   QDebug aQStack_54 [4];

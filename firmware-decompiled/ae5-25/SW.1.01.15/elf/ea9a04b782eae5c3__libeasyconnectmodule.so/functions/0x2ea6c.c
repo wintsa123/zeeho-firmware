@@ -1,4 +1,4 @@
-// 功能：投屏服务 Activate_EasyConnctctrl 中可见停止镜像、通知活动切换、更新投屏状态。
+// 功能：启用时创建 ECCallBack（虚表地址点 0x48cb4），把模块指针保存在回调对象 +4，交给 ECIntegration。关闭时停止镜像、切换活动并调用 realse。
 // 名称：Activate_EasyConnctctrl
 // 地址：0x2ea6c
 // 组件：libeasyconnectmodule.so

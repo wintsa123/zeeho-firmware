@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 ABS_close_show 中可见停止定时器，间接调用目标待核。
+// 功能：配置字节 +0x19 的位 5 为零时请求隐藏 ABS 关闭灯，否则传入 1 请求显示并停止定时器。
 // 名称：ABS_close_show
 // 地址：0xf76fc
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::ABS_close_show(BaseWidget *this)
 
 {
+  // 主题虚表 +0x2ac viewHideABSCloseLight，01/04/升级 0xf0d8c，密码页 0x17d802（空实现）。
+  // 主题虚表 +0x2a8 viewShowABSCloseLight，五种视图 0xf0ae0。
   int iVar1;
   int iVar2;
 

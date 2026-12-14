@@ -1,4 +1,4 @@
-// 功能：通过监听对象方法表偏移 0x18 转发镜像视频参数，具体接收方法待核。
+// 功能：转发镜像视频参数。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x18 指向 easyconnect_service::SPECCallback::OnMirrorInfoChanged（0x2ab3c）。沿用基类实现，未见业务处理。
 // 名称：onMirrorInfoChanged
 // 地址：0x26afc
 // 组件：libeasyconnectmodule.so

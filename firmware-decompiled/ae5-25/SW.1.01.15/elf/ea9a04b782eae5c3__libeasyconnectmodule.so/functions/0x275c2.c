@@ -1,4 +1,4 @@
-// 功能：APPListener：处理 PhoneAppInfo 事件。
+// 功能：转发手机应用信息。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x20 指向 ECCallBack::OnPhoneAppInfo（0x30014）。
 // 名称：onPhoneAppInfo
 // 地址：0x275c2
 // 组件：libeasyconnectmodule.so

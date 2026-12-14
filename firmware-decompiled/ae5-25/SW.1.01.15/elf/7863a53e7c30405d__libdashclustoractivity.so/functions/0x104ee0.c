@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求显示发动机故障指示，其余请求隐藏。
 // 名称：slots_lamp_engine_fault
 // 地址：0x104ee0
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_lamp_engine_fault(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x360 viewHideEngineFaultLight，01/04/升级 0x17cb0c（空实现），密码页 0x17d858（空实现）。
+  // 主题虚表 +0x35c viewShowEngineFaultLight，01/04/升级 0x17cb0a（空实现），密码页 0x17d856（空实现）。
   QDebug *pQVar1;
   code *pcVar2;
   QDebug aQStack_54 [4];

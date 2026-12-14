@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：状态为 1 时通知第一副头盔已连接，其他值通知断开。
 // 名称：app_helmet_1_status
 // 地址：0xf7c7e
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::app_helmet_1_status(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x138 updateHelmet1Connected，01/04/升级 0xf66e8，密码页 0x17d74c（空实现）。
+  // 主题虚表 +0x13c updateHelmet1DisConnected，01/04/升级 0xf67e8，密码页 0x17d74e（空实现）。
   code *UNRECOVERED_JUMPTABLE;
 
   if (param_1 == 1) {

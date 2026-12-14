@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求显示远光指示，其余请求隐藏。
 // 名称：slots_lamp_high_beam
 // 地址：0x105198
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_lamp_high_beam(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x2c8 viewHideDiatanceLight，01/04/升级 0xf1b4c，密码页 0x17d810（空实现）。
+  // 主题虚表 +0x2c4 viewShowDiatanceLight，01/04/升级 0xf19e4，密码页 0x17d80e（空实现）。
   QDebug *pQVar1;
   code *pcVar2;
   QDebug aQStack_54 [4];

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：取 r2 的位 8 至 9，值 1 请求显示 QS 灯，0 请求隐藏，其他值原样返回。
 // 名称：signal_indLight
 // 地址：0xf7cd6
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void BaseWidget::signal_indLight(int param_1,undefined4 param_2,uint param_3)
 
 {
+  // 主题虚表 +0x288 viewShowQSLight，01/04/升级 0x17cace（空实现），密码页 0x17d7f0（空实现）。
+  // 主题虚表 +0x28c viewHideQSLight，01/04/升级 0x17cad0（空实现），密码页 0x17d7f2（空实现）。
   code *UNRECOVERED_JUMPTABLE;
   byte local_7;
 

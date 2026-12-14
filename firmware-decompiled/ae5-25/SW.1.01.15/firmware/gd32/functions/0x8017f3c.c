@@ -1,0 +1,57 @@
+// 功能：功能未能确认；按输入缓冲区和传输上下文更新记录长度及计数，帧类型待核。
+// 名称：FUN_08017f3c
+// 地址：0x8017f3c
+// 组件：GD32_APP
+// 反编译器：Ghidra 12.2
+
+void FUN_08017f3c(int param_1,ushort *param_2,int *param_3,undefined4 param_4)
+
+{
+  byte bVar1;
+  int iVar2;
+  byte bVar3;
+
+  if (*(char *)(param_1 + 6) == '\0') {
+    if ((uint)*(byte *)*param_3 != **(uint **)(param_1 + 0x18)) {
+      return;
+    }
+    iVar2 = 1;
+  }
+  else {
+    iVar2 = 0;
+  }
+  if ((char)param_2[8] == '\b') {
+    bVar1 = *(byte *)(*param_3 + iVar2);
+    bVar3 = bVar1 & 0xf;
+    if (bVar3 == 1) {
+      *(uint *)(param_2 + 2) = *(ushort *)(param_1 + 10) + 1;
+      *(undefined1 *)(param_2 + 8) = 8;
+    }
+    else if (bVar3 == 2) {
+      FUN_08014374(*(undefined2 *)(param_1 + 2),10,param_3,2,param_4);
+      *(undefined1 *)(param_2 + 8) = 1;
+      param_2[0x14] = 0xffff;
+      *(undefined1 *)(param_2 + 0x12) = 2;
+    }
+    else if ((bVar1 & 0xf) == 0) {
+      bVar1 = *(byte *)(*param_3 + iVar2 + 1);
+      *(byte *)(param_2 + 5) = bVar1;
+      *param_2 = (ushort)bVar1;
+      *(undefined1 *)((int)param_2 + 9) = *(undefined1 *)(iVar2 + *param_3 + 2);
+      param_2[2] = 0;
+      param_2[3] = 0;
+      *(undefined1 *)(param_2 + 8) = 6;
+    }
+    else {
+      FUN_08014374(*(undefined2 *)(param_1 + 2),6,param_3,bVar3,param_4);
+      *(undefined1 *)(param_2 + 8) = 1;
+      param_2[0x14] = 0xffff;
+      *(undefined1 *)(param_2 + 0x12) = 2;
+    }
+  }
+  else if (((char)param_2[8] == '\x06') && ((*(byte *)(*param_3 + iVar2) & 0xf) == 1)) {
+    *(uint *)(param_2 + 2) = *(ushort *)(param_1 + 10) + 1;
+    *(undefined1 *)(param_2 + 8) = 8;
+  }
+  return;
+}

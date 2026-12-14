@@ -1,4 +1,4 @@
-// 功能：OTAListener：处理 OTAUpdateRequestDownload 事件。
+// 功能：转发升级下载请求。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x54 指向 ECCallBack::OnOTAUpdateRequestDownload（0x2b784）。
 // 名称：onOTAUpdateRequestDownload
 // 地址：0x2808a
 // 组件：libeasyconnectmodule.so

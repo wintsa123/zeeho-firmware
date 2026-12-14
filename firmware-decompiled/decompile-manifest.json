@@ -7,11 +7,11 @@
   "legacy_entries": 400270,
   "component_count": 464,
   "counts": {
-    "written": 357430,
+    "written": 358631,
     "external": 38034,
-    "entries": 395742,
-    "functions": 357430,
-    "unconfirmed": 161629,
+    "entries": 396943,
+    "functions": 358631,
+    "unconfirmed": 161523,
     "truncated": 564,
     "candidates": 3398,
     "truncated_bodies": 400,
@@ -20,8 +20,8 @@
     "failed": 165,
     "misidentified": 113,
     "stops_only": 164,
-    "valid_non_candidate": 354032,
-    "annotated": 357430,
+    "valid_non_candidate": 355233,
+    "annotated": 358631,
     "annotation_coverage_percent": 100
   },
   "by_group": {
@@ -30,7 +30,7 @@
       "external": 38034,
       "entries": 362987,
       "functions": 324830,
-      "unconfirmed": 135252,
+      "unconfirmed": 135201,
       "truncated": 349,
       "candidates": 3398,
       "truncated_bodies": 232,
@@ -64,11 +64,11 @@
       "flow_warnings": 31
     },
     "firmware": {
-      "written": 29991,
+      "written": 31192,
       "failed": 24,
-      "entries": 30023,
-      "functions": 29991,
-      "unconfirmed": 23920,
+      "entries": 31224,
+      "functions": 31192,
+      "unconfirmed": 23865,
       "truncated": 85,
       "candidates": 0,
       "truncated_bodies": 62,
@@ -92,28 +92,28 @@
     }
   },
   "comparison": {
-    "identical": 345600,
+    "identical": 345590,
     "external": 38034,
-    "changed": 11746,
+    "changed": 11756,
     "failed": 165,
     "misidentified": 109,
     "legacy": 35,
-    "added": 53
+    "added": 1254
   },
   "body_sources": {
-    "fresh": 357250,
+    "fresh": 357240,
     "relaxed": 72,
     "thumb": 22,
     "legacy": 35,
     "section": 31,
-    "independent": 11,
+    "independent": 1222,
     "angr": 2,
     "raw": 7
   },
   "diagnostics": {
     "output": "function-diagnostics.tsv",
-    "sha256": "89772eb2bdb0f28624fd9d3995e1f85782182a41070b817db9576a49ba60a102",
-    "rows": 39858,
+    "sha256": "13595599900e5778b6d8fc2cf2f0baac47ad6bee8614e897fa6f61fdb29432c2",
+    "rows": 41059,
     "legacy_results": {
       "truncated": {
         "external": 38947,
@@ -9475,7 +9475,7 @@
         "elf_entry": "0x9a8c0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/decompile-index.json",
-      "index_sha256": "bc1c0318c0a98cd62c7d86efeb975435491b80b96202ba5bb4cadd383b9be4d6",
+      "index_sha256": "0889deb13cf4366fe3aefe874c2692ec4aff9f37241e09843665be5ea0227d99",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/activity/default/libdashclustoractivity.so.c"
       ],
@@ -9491,7 +9491,7 @@
         "external": 1157,
         "entries": 8618,
         "functions": 7461,
-        "unconfirmed": 1476,
+        "unconfirmed": 1429,
         "truncated": 0
       },
       "body_sources": {
@@ -17336,7 +17336,7 @@
         "elf_entry": "0x14830"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ea9a04b782eae5c3__libeasyconnectmodule.so/decompile-index.json",
-      "index_sha256": "697cdaf138050bb68a013c9b8a73e06660ed48b99f19eca3f4d8e6328c40ae77",
+      "index_sha256": "a72e45b8bab3ebd33220646d5db416996e83cc10d059915d6fe7a53238fc5cc3",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/libeasyconnectmodule.so.c"
       ],
@@ -17352,7 +17352,7 @@
         "external": 178,
         "entries": 928,
         "functions": 750,
-        "unconfirmed": 91,
+        "unconfirmed": 87,
         "truncated": 0
       },
       "body_sources": {
@@ -18944,7 +18944,7 @@
         "input_sha256": "6bf63fbd7485ea1023d34ed7090304278c5ec716a3db674ace2d7fd466f481f7"
       },
       "index_file": "ae5-25/SW.1.01.15/firmware/gd32/decompile-index.json",
-      "index_sha256": "37967b45c6ec0b7211a05f58e57913f3b974227c53c3156264560862fc73f27b",
+      "index_sha256": "0a6b2c2d4f8280de2ebb8c24200bad89e798b5be89816044c08b917f017fd869",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/firmware/GD32_APP.c"
       ],
@@ -18952,20 +18952,20 @@
       "old_entries": 1474,
       "fresh_entries": 1474,
       "comparison": {
-        "identical": 1458,
-        "changed": 16,
-        "added": 2
+        "identical": 1448,
+        "changed": 26,
+        "added": 1203
       },
       "function_counts": {
-        "written": 1476,
-        "entries": 1476,
-        "functions": 1476,
-        "unconfirmed": 153,
+        "written": 2677,
+        "entries": 2677,
+        "functions": 2677,
+        "unconfirmed": 98,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 1468,
-        "independent": 8
+        "fresh": 1458,
+        "independent": 1219
       },
       "body_details": {
         "candidates": 0,

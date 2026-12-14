@@ -1,0 +1,15 @@
+// 功能：读取 0x200013bf 后清零该字节，返回清零前的值。
+// 名称：FUN_0801bba4
+// 地址：0x801bba4
+// 组件：GD32_APP
+// 反编译器：Ghidra 12.2
+
+undefined1 FUN_0801bba4(void)
+
+{
+  undefined1 uVar1;
+
+  uVar1 = DAT_200013bf;
+  DAT_200013bf = 0;
+  return uVar1;
+}

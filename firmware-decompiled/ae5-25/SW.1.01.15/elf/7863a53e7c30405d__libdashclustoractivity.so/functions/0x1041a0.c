@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入为 1时请求显示助力指示，其余请求隐藏。
 // 名称：slots_lamp_boosting
 // 地址：0x1041a0
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_lamp_boosting(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x304 viewShowBoostingLight，01/04/升级 0x17caf2（空实现），密码页 0x17d82e（空实现）。
+  // 主题虚表 +0x308 viewHideBoostingLight，01/04/升级 0x17caf4（空实现），密码页 0x17d830（空实现）。
   QDebug *pQVar1;
   code *pcVar2;
   QDebug aQStack_54 [4];

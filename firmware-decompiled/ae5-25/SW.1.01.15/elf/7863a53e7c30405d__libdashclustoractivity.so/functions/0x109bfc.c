@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：配置字节 +0x12 的位 2 置位时请求显示并更新 ACC 跟车距离，否则请求隐藏。
 // 名称：slots_lamp_acc_follow_car_distance
 // 地址：0x109bfc
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,9 @@
 void __thiscall BaseWidget::slots_lamp_acc_follow_car_distance(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x4e0 viewHideACCFollowCarDistance，五种视图 0xf605c。
+  // 主题虚表 +0x4dc viewShowACCFollowCarDistance，五种视图 0xf5f5c。
+  // 主题虚表 +0x4e4 updateACCFollowCarDistance，01 0xd6748，04/升级/密码页 0xf615c。
   QDebug *pQVar1;
   int iVar2;
   QDebug aQStack_54 [4];

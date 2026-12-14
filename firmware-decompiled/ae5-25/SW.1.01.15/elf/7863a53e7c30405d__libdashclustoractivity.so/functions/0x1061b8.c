@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求显示蓝牙钥匙指示，其余请求隐藏。
 // 名称：slots_lamp_bluetooth_key
 // 地址：0x1061b8
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_lamp_bluetooth_key(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x3f8 viewHideBluetoothKey，01/04/升级 0xf2d64，密码页 0x17d8a4（空实现）。
+  // 主题虚表 +0x3f4 viewShowBluetoothKey，01/04/升级 0xf2c64，密码页 0x17d8a2（空实现）。
   QDebug *pQVar1;
   code *pcVar2;
   QDebug aQStack_54 [4];

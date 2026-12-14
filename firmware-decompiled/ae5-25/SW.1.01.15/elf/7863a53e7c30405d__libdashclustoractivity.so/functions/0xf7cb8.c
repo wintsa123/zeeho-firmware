@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：从设置数据提取 r2 的位 8 至 15，交给主题更新限速显示。
 // 名称：slots_setItem3_data
 // 地址：0xf7cb8
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,7 @@
 void BaseWidget::slots_setItem3_data(int param_1,undefined4 param_2,undefined4 param_3)
 
 {
+  // 主题虚表 +0x228 updateViewLimitSpeed，01/04/升级 0x17caa6（空实现），密码页 0x17d7c0（空实现）。
   undefined1 local_7;
 
   local_7 = (undefined1)((uint)param_3 >> 8);

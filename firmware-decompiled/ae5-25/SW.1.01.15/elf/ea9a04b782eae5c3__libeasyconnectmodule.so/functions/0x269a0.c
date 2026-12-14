@@ -1,4 +1,4 @@
-// 功能：SDKListener：处理 LicenseAuthFail 事件。
+// 功能：转发授权失败。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0xc 指向 ECCallBack::OnLicenseAuthFail（0x2f1e0）。
 // 名称：onLicenseAuthFail
 // 地址：0x269a0
 // 组件：libeasyconnectmodule.so

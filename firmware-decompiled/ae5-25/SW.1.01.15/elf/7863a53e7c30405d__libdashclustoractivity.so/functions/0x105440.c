@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求显示大灯指示，其余请求隐藏。
 // 名称：slots_lamp_big_light
 // 地址：0x105440
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_lamp_big_light(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x350 viewHideBigLightLight，01/04/升级 0xf2164，密码页 0x17d850（空实现）。
+  // 主题虚表 +0x34c viewShowBigLightLight，01/04/升级 0xf1fe4，密码页 0x17d84e（空实现）。
   QDebug *pQVar1;
   code *pcVar2;
   QDebug aQStack_54 [4];

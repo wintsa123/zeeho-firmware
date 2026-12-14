@@ -1,4 +1,4 @@
-// 功能：由 EasyConnectModule::qt_metacall（0x3050c）转入，按元方法编号分派调用，支持按信号指针反查编号。
+// 功能：由 0x3050c 的 qt_metacall 转入，按元方法编号分派调用或按信号指针反查编号。分支 5 至 10 的目标按 EasyConnectModule 虚表 0x48d7c 标注。
 // 名称：FUN_000301cc
 // 地址：0x301cc
 // 组件：libeasyconnectmodule.so
@@ -64,7 +64,7 @@ LAB_00030226:
   case 4:
     EasyConnectModule::ecPhoneControlMirrorSigal(SUB41(param_1,0));
     break;
-  // 复制触摸点列表后调用虚表偏移0x34。
+  // 复制并分发多点触摸列表，虚表 +0x34 对应 multiPointsDispatch（0x25f14）。
   case 5:
     pcVar2 = *(code **)(*(int *)param_1 + 0x34);
     QList<QTouchEvent::TouchPoint>::QList
@@ -72,28 +72,28 @@ LAB_00030226:
     (*pcVar2)(param_1,local_28);
     QList<QTouchEvent::TouchPoint>::~QList((QList<QTouchEvent::TouchPoint> *)local_28);
     break;
-  // 选择虚表偏移0x38并跳转到公共调用段。
+  // 显示投屏画面，虚表 +0x38 对应 showScreen（0x25aa4）。
   case 6:
     pcVar2 = *(code **)(*(int *)param_1 + 0x38);
     goto LAB_0003026a;
-  // 选择虚表偏移0x3c并进入公共调用段。
+  // 隐藏投屏画面，虚表 +0x3c 对应 hideScreen（0x25c64）。
   case 7:
     pcVar2 = *(code **)(*(int *)param_1 + 0x3c);
 LAB_0003026a:
     (*pcVar2)(param_1);
     break;
-  // 将两个短整型和一个附加参数交给虚表偏移0x40。
+  // 分发单点坐标和事件参数，虚表 +0x40 对应 pointDispatch（0x25fb8）。
   case 8:
     (**(code **)(*(int *)param_1 + 0x40))
               (param_1,(int)*(short *)param_4[1],(int)*(short *)param_4[2],*(undefined4 *)param_4[3]
               );
     break;
-  // 将数值和单字节参数交给虚表偏移0x44。
+  // 分发按键值和单字节状态，虚表 +0x44 对应 keyDispatch（0x26064）。
   case 9:
     (**(code **)(*(int *)param_1 + 0x44))
               (param_1,*(undefined4 *)param_4[1],*(undefined1 *)param_4[2]);
     break;
-  // 将单字节参数交给虚表偏移0x48。
+  // 切换投屏启用状态，虚表 +0x48 对应 Activate_EasyConnct（0x259c0）。
   case 10:
     (**(code **)(*(int *)param_1 + 0x48))(param_1,*(undefined1 *)param_4[1]);
     break;

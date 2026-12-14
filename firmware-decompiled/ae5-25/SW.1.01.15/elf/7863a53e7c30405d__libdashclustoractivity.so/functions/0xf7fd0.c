@@ -1,4 +1,4 @@
-// 功能：BaseWidget：更新 fuel。
+// 功能：根据输入更新提示灯与偏移 0xcc 的状态，最后将原值交给主题的 updateViewFuel。
 // 名称：update_fuel
 // 地址：0xf7fd0
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,9 @@
 void __thiscall BaseWidget::update_fuel(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x188 updateViewFuel，01/04/升级 0x17ca70（空实现），密码页 0x17d774（空实现）。
+  // 主题虚表 +0x258 viewShowFuelWhileLight，01/04/升级 0x17cabe（空实现），密码页 0x17d7d8（空实现）。
+  // 主题虚表 +0x254 viewShowFuelYellowLight，01/04/升级 0x17cabc（空实现），密码页 0x17d7d6（空实现）。
   int iVar1;
   undefined4 uVar2;
 

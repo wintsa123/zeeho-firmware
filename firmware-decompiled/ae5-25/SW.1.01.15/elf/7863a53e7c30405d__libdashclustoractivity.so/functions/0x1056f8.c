@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：把总电量传给当前主题的 updateViewEleLevel。
 // 名称：slots_battery_all
 // 地址：0x1056f8
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,7 @@
 void __thiscall BaseWidget::slots_battery_all(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x1b4 updateViewEleLevel，01 0xcb554，04/升级 0x16e4c4，密码页 0x17d78a（空实现）。
   QDebug *pQVar1;
   QDebug aQStack_54 [4];
   QDateTime aQStack_50 [4];

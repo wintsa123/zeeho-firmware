@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：仅在偏移 0x1d8 为零时更新巡航指示，输入 1 则显示并设置模式 1，其余隐藏。
 // 名称：slots_lamp_ccs_light
 // 地址：0x105c18
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,9 @@
 void __thiscall BaseWidget::slots_lamp_ccs_light(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x428 viewShowCCSLight，01 0xf367c，04/升级 0x16e190，密码页 0x17d8ba（空实现）。
+  // 主题虚表 +0x430 updateCCSMode，01 0xf3900，04/升级 0x16e304，密码页 0x17d8be（空实现）。
+  // 主题虚表 +0x42c viewHideCCSLight，01/04/升级 0xf37e0，密码页 0x17d8bc（空实现）。
   QDebug *pQVar1;
   QDebug aQStack_54 [4];
   QDateTime aQStack_50 [4];

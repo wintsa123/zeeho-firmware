@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入为 1时请求显示动力电池切断指示，其余请求隐藏。
 // 名称：slots_power_battery_cut
 // 地址：0x103af4
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_power_battery_cut(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x2d4 viewShowPowerCurOffLight，01/04/升级 0x17cada（空实现），密码页 0x17d816（空实现）。
+  // 主题虚表 +0x2d8 viewHidePowerCurOffLight，01/04/升级 0x17cadc（空实现），密码页 0x17d818（空实现）。
   QDebug *pQVar1;
   code *pcVar2;
   QDebug aQStack_54 [4];

@@ -1,4 +1,4 @@
-// 功能：PendSV 入口，保存任务的 r4 至 r11 及进程栈指针，调用调度例程后读取新的任务栈位置。
+// 功能：PendSV 保存 r4 至 r11 并把 PSP 写入当前任务，调用 0x803e7bc 选择下个任务，恢复其寄存器与 PSP 后异常返回。
 // 名称：entry_0803d6f0
 // 地址：0x803d6f0
 // 组件：GD32_APP
@@ -6,7 +6,7 @@
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-int entry_0803d6f0(void)
+void entry_0803d6f0(void)
 
 {
   bool bVar1;
@@ -47,5 +47,5 @@ int entry_0803d6f0(void)
     setProcessStackPointer(*_DAT_2000e39c + 0x20);
   }
   InstructionSynchronizationBarrier(0xf);
-  return *_DAT_2000e39c + 0x20;
+  return;
 }

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入为 1时请求显示制动液位低指示，其余请求隐藏。
 // 名称：slots_lamp_low_brake_fluid
 // 地址：0x103d94
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_lamp_low_brake_fluid(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x30c viewShowLowBrakeFluidLight，01/04/升级 0x17caf6（空实现），密码页 0x17d832（空实现）。
+  // 主题虚表 +0x310 viewHideLowBrakeFluidLight，01/04/升级 0x17caf8（空实现），密码页 0x17d834（空实现）。
   QDebug *pQVar1;
   code *pcVar2;
   QDebug aQStack_54 [4];

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入为 1时请求显示READY指示，其余请求隐藏。
 // 名称：slots_lamp_ready
 // 地址：0x104840
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_lamp_ready(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x32c viewShowReadyLight，01/04/升级 0xf1394，密码页 0x17d83e（空实现）。
+  // 主题虚表 +0x330 viewHideReadyLight，01/04/升级 0xf14a4，密码页 0x17d840（空实现）。
   QDebug *pQVar1;
   code *pcVar2;
   QDebug aQStack_54 [4];

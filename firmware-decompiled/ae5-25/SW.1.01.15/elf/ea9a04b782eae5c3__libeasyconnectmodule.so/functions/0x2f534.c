@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、EasyConnectModuleImpl::OnMirrorStatusHandler 的调用。
+// 功能：记录镜像状态，把回调对象 +4 的模块指针和状态值转交 0x2f24c 的 OnMirrorStatusHandler。
 // 名称：OnMirrorStatus
 // 地址：0x2f534
 // 组件：libeasyconnectmodule.so

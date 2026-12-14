@@ -1,4 +1,4 @@
-// 功能：OTAListener：处理 OTAUpdateProgress 事件。
+// 功能：转发升级进度。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x58 指向 ECCallBack::OnOTAUpdateProgress（0x2ae6c）。
 // 名称：onOTAUpdateProgress
 // 地址：0x27c44
 // 组件：libeasyconnectmodule.so

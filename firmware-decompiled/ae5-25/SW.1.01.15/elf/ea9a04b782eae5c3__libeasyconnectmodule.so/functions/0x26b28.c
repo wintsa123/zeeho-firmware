@@ -1,4 +1,4 @@
-// 功能：构造 MirrorListener 对象。
+// 功能：保存集成对象和共享回调，偏移 8 存放 SPECCallback 实例指针，偏移 0xc 存放引用计数控制块。
 // 名称：MirrorListener
 // 地址：0x26b28
 // 组件：libeasyconnectmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入为 1时请求显示电池故障指示，其余请求隐藏。同时把显示状态记在偏移 0x1d0。
 // 名称：slots_lamp_batter_fault
 // 地址：0x104590
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_lamp_batter_fault(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x2f4 viewShowBatterFaultLight，01/04/升级 0x17caea（空实现），密码页 0x17d826（空实现）。
+  // 主题虚表 +0x2f8 viewHideBatterFaultLight，01/04/升级 0x17caec（空实现），密码页 0x17d828（空实现）。
   QDebug *pQVar1;
   code *pcVar2;
   QDebug aQStack_54 [4];

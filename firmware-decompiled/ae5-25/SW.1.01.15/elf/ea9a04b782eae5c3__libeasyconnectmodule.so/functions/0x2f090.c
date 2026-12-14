@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、EasyConnectModuleImpl::OnSdkConnectStatusHandler 的调用。
+// 功能：把 SDK 的连接状态和连接类型交给回调对象 +4 所指模块的 OnSdkConnectStatusHandler。
 // 名称：OnSdkConnectStatus
 // 地址：0x2f090
 // 组件：libeasyconnectmodule.so

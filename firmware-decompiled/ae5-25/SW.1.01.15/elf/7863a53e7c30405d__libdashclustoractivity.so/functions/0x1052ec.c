@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求显示自动灯光指示，其余请求隐藏。
 // 名称：slots_lamp_auto_light
 // 地址：0x1052ec
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_lamp_auto_light(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x294 viewHideAutoLightLight，01/04/升级 0xf1e6c，密码页 0x17d7f6（空实现）。
+  // 主题虚表 +0x290 viewShowAutoLightLight，01/04/升级 0xf1cf8，密码页 0x17d7f4（空实现）。
   QDebug *pQVar1;
   code *pcVar2;
   QDebug aQStack_54 [4];

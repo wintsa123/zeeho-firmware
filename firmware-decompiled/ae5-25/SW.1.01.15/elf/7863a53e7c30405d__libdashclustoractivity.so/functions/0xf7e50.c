@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_damping、get_rpm 的调用。
+// 功能：把负转速按零处理，经阻尼和转速函数更新缓存。按阈值及车辆状态决定是否隐藏换挡提醒，最后把计算值交给主题。
 // 名称：refresh_rpm
 // 地址：0xf7e50
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::refresh_rpm(BaseWidget *this)
 
 {
+  // 主题虚表 +0x27c viewHideShiftReminder，01/04/升级 0x17cac8（空实现），密码页 0x17d7ea（空实现）。
+  // 主题虚表 +0x18c updateViewRpm，01/04/升级 0x17ca72（空实现），密码页 0x17d776（空实现）。
   int iVar1;
   char local_3c;
   byte local_24;

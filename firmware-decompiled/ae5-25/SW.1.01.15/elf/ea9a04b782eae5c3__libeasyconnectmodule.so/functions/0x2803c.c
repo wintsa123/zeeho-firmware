@@ -1,4 +1,4 @@
-// 功能：OTAListener：处理 OTAUpdateCheckResult 事件。
+// 功能：转发升级检查结果。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x50 指向 ECCallBack::OnOTAUpdateCheckResult（0x2b684）。
 // 名称：onOTAUpdateCheckResult
 // 地址：0x2803c
 // 组件：libeasyconnectmodule.so

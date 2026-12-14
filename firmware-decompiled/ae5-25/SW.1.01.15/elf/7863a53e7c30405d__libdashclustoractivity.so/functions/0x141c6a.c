@@ -1,4 +1,4 @@
-// 功能：管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。
+// 功能：UnitSet 的槽（bool）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。
 // 名称：impl
 // 地址：0x141c6a
 // 组件：libdashclustoractivity.so
@@ -15,6 +15,7 @@ void QtPrivate::QSlotObject<void(UnitSet::*)(bool),QtPrivate::List<bool>,void>::
   code *UNRECOVERED_JUMPTABLE;
   int iVar2;
 
+  // 槽对象 +0xc 的有符号值右移一位得到接收者调整量。最低位为 1 时 +8 是虚表偏移，否则是直接调用地址。
   if (param_1 == 1) {
     UNRECOVERED_JUMPTABLE = *(code **)(param_2 + 8);
     iVar2 = *(int *)(param_2 + 0xc) >> 1;

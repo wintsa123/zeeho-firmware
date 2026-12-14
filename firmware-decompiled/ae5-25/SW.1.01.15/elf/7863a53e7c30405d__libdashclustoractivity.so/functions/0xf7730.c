@@ -1,4 +1,4 @@
-// 功能：从对象偏移 0x1c0 读取车速，跳过 0xffff，按配置分段换算并按需转换英里单位，最后由主题对象间接刷新，具体目标待核。
+// 功能：从偏移 0x1c0 读取车速，跳过 0xffff，按配置分段换算并按需转为英里单位。0xf77a2 尾跳到当前主题的 updateViewSpeed。
 // 名称：refresh_speed
 // 地址：0xf7730
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,7 @@
 void __thiscall BaseWidget::refresh_speed(BaseWidget *this)
 
 {
+  // 主题虚表 +0x194 updateViewSpeed，01 0xcb4bc，04/升级 0x16a184，密码页 0x17d77a（空实现）。
   int iVar1;
   int *piVar2;
   code *UNRECOVERED_JUMPTABLE;

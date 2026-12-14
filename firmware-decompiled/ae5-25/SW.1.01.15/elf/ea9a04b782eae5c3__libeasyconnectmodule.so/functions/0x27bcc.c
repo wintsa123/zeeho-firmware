@@ -1,4 +1,4 @@
-// 功能：APPListener：处理 PageIconReceived 事件。
+// 功能：转发页面图标。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x44 指向 easyconnect_service::SPECCallback::OnPageIconReceived（0x2ab58）。沿用基类实现，未见业务处理。
 // 名称：onPageIconReceived
 // 地址：0x27bcc
 // 组件：libeasyconnectmodule.so

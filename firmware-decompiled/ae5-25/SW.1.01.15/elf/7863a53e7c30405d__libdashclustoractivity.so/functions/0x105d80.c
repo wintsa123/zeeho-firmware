@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：按车型配置限制巡航速度，英里模式按 0.621 换算后向上取整，交给主题更新。
 // 名称：slots_lamp_css_speed
 // 地址：0x105d80
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_lamp_css_speed(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x42c viewHideCCSLight，01/04/升级 0xf37e0，密码页 0x17d8bc（空实现）。
+  // 主题虚表 +0x434 updateCCSSpeed，01/04/升级 0xee044，密码页 0x17d8c0（空实现）。
   QDebug *pQVar1;
   int iVar2;
   uint uVar3;

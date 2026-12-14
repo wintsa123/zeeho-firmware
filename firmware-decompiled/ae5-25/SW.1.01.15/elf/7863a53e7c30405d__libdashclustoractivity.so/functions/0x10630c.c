@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：盲区状态非零且配置字节 +0x12 的位 5 置位时，先请求显示 BSD 灯再传递状态，否则请求隐藏。
 // 名称：slots_lamp_bsd_state
 // 地址：0x10630c
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,9 @@
 void __thiscall BaseWidget::slots_lamp_bsd_state(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x400 viewHideBSDLight，01/04/升级 0xf2f64，密码页 0x17d8a8（空实现）。
+  // 主题虚表 +0x3fc viewShowBSDLight，01/04/升级 0xf2e64，密码页 0x17d8a6（空实现）。
+  // 主题虚表 +0x404 updateBSDLightState，01/04/升级 0xf6d78，密码页 0x17d8aa（空实现）。
   QDebug *pQVar1;
   int iVar2;
   QDebug aQStack_54 [4];

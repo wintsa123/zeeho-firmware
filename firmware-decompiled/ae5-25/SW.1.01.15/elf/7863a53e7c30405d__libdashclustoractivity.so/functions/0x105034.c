@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：仅在输入非零且配置字节 +0x19 的位 5 置位时请求显示 ABS 故障灯。
 // 名称：slots_lamp_abs_fault
 // 地址：0x105034
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_lamp_abs_fault(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x368 viewHideABSFaultLight，01/04/升级 0xf23f4，密码页 0x17d85c（空实现）。
+  // 主题虚表 +0x364 viewShowABSFaultLight，01/04/升级 0xf2298，密码页 0x17d85a（空实现）。
   QDebug *pQVar1;
   int iVar2;
   code *pcVar3;

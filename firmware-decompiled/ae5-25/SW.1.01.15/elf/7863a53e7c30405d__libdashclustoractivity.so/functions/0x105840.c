@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：把驾驶模式传给当前主题的 updateViewDrivingMode。
 // 名称：slots_driving_mode
 // 地址：0x105840
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,7 @@
 void __thiscall BaseWidget::slots_driving_mode(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x1b0 updateViewDrivingMode，01/04/升级 0xf02d8，密码页 0x17d788（空实现）。
   QDebug *pQVar1;
   QDebug aQStack_54 [4];
   QDateTime aQStack_50 [4];

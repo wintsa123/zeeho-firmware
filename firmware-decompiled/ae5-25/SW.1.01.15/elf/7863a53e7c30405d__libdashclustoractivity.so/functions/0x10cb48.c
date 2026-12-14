@@ -1,4 +1,4 @@
-// 功能：仪表主控件 slots_theme_chage 中可见隐藏控件、显示控件，间接调用目标待核。
+// 功能：当主题编号变化且原编号不为 3 时，调用 Widget::changeTheme（虚表 +0xc8），保存返回的主题对象，再调用该对象的 initViewUi（同为 +0xc8）并刷新数据。
 // 名称：slots_theme_chage
 // 地址：0x10cb48
 // 组件：libdashclustoractivity.so

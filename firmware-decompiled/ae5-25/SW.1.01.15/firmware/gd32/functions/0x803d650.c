@@ -1,4 +1,4 @@
-// 功能：SVC 入口，按权限从当前任务记录设置进程栈指针，执行指令同步并恢复基础优先级。
+// 功能：SVC 向量处理，从当前任务栈恢复 r4 至 r11、设置 PSP 并清 BASEPRI。末尾把 LR 与 0xd 按位或后执行 BX LR，从任务栈异常返回，伪代码省略了寄存器恢复。
 // 名称：entry_0803d650
 // 地址：0x803d650
 // 组件：GD32_APP
@@ -6,7 +6,7 @@
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-undefined4 entry_0803d650(void)
+void entry_0803d650(void)
 
 {
   bool bVar1;
@@ -20,5 +20,5 @@ undefined4 entry_0803d650(void)
   if (bVar1) {
     setBasePriority(0);
   }
-  return 0;
+  return;
 }

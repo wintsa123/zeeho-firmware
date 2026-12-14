@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求显示位置灯指示，其余请求隐藏。
 // 名称：slots_lamp_pos_light
 // 地址：0x104d8c
 // 组件：libdashclustoractivity.so
@@ -9,6 +9,8 @@
 void __thiscall BaseWidget::slots_lamp_pos_light(BaseWidget *this,int param_1)
 
 {
+  // 主题虚表 +0x358 viewHidePosLightLight，01/04/升级 0x17cb08（空实现），密码页 0x17d854（空实现）。
+  // 主题虚表 +0x354 viewShowPosLightLight，01/04/升级 0x17cb06（空实现），密码页 0x17d852（空实现）。
   QDebug *pQVar1;
   code *pcVar2;
   QDebug aQStack_54 [4];
