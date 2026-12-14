@@ -132,6 +132,11 @@ def component(c, diag, pages):
         for x in records:
             require(x['result'] in ('written','partial','recovered','legacy','truncated') and (x['result']=='truncated') == trunc and x['source']==source, x)
         note, body = body_info(folder / (a+'.c'), r, name)
+        if 'arm_continuation' in r:
+            require(r['mode'] == 'Thumb' and r['block'] == '.plt' and len(bytes.fromhex(r['entry_bytes'])) == 16
+                    and r['entry_bytes'].startswith('7847fde7') and int(r['arm_continuation'],16) == int(a,16)+4
+                    and r['target_address'] in written and written[r['target_address']]['block'] == '.text'
+                    and 'WARNING:' in body, (prefix, a))
         if a in picks:
             notes[a] = note
         if len(edges) < 6 or a in picks:

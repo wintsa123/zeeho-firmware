@@ -5,11 +5,11 @@
   "language": "ARM:LE:32:v8",
   "image_base": "00010000",
   "function_counts": {
-    "written": 750,
+    "written": 751,
     "external": 178,
-    "entries": 928,
-    "functions": 750,
-    "unconfirmed": 85,
+    "entries": 929,
+    "functions": 751,
+    "unconfirmed": 84,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -723,6 +723,26 @@
       "relative_path": "functions/0x23c58.c",
       "sha256": "9e415dd36cb77678216275c8b606c99968070579b42e0e2b751e43366f15b7eb",
       "status": "written"
+    },
+    {
+      "address": "0x23c74",
+      "name": "plt__ZN21EasyConnectModuleImpl24OnECStatusMessageHandlerEN14ECSDKFrameWork15ECStatusMessageE",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x23c74.c",
+      "sha256": "318f5736704708a410a10768f042f2e5094f95f61d465bb1bf565e947073cf47",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2eebe 的 B.W 指向 0x23c74，BX PC 在 0x23c78 切到 ARM，0x23c80 经 0x4912c 的 R_ARM_JUMP_SLOT 转给 EasyConnectModuleImpl::OnECStatusMessageHandler(ECSDKFrameWork::ECStatusMessage)，本件定义 0x2ed28",
+      "control_flow_warning": true,
+      "flow_review": "0x23c80 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x2ed28，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe225ca8ce2acf4bce5",
+      "arm_continuation": "0x23c78",
+      "target_address": "0x2ed28"
     },
     {
       "address": "0x23c84",
@@ -7301,9 +7321,10 @@
       "mode": "Thumb",
       "qualified_name": "ECCallBack::OnECStatusMessage",
       "relative_path": "functions/0x2eebc.c",
-      "sha256": "69f27836945a22b5bc35d95d370bf2de9d2edb56e1b644dbd1daa0545fefaff9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b8022e7b6e69fad92a3eb7d89c99388b834b6b811255180a3a1ce715833d75b5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2eebe 的 B.W 指向 0x23c74，BX PC 在 0x23c78 切到 ARM，0x23c80 经 0x4912c 的 R_ARM_JUMP_SLOT 转给 EasyConnectModuleImpl::OnECStatusMessageHandler(ECSDKFrameWork::ECStatusMessage)，本件定义 0x2ed28"
     },
     {
       "address": "0x2eec4",

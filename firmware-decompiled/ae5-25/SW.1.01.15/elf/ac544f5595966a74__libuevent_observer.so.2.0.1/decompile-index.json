@@ -5,11 +5,11 @@
   "language": "ARM:LE:32:v8",
   "image_base": "00010000",
   "function_counts": {
-    "written": 124,
+    "written": 126,
     "external": 56,
-    "entries": 180,
-    "functions": 124,
-    "unconfirmed": 22,
+    "entries": 182,
+    "functions": 126,
+    "unconfirmed": 20,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -475,6 +475,26 @@
       "status": "written"
     },
     {
+      "address": "0x13068",
+      "name": "plt__ZN13service_utils11EventLooper4stopEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13068.c",
+      "sha256": "02596e96bb88e0375f89cfec0abbfa8662c2477d252d821fcbe3c841d72d89be",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x13276 的 B.W 指向 0x13068，BX PC 在 0x1306c 切到 ARM，0x13074 经 0x250c4 的 R_ARM_JUMP_SLOT 转给 service_utils::EventLooper::stop()，本件定义 0x13944",
+      "control_flow_warning": true,
+      "flow_review": "0x13074 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x13944，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe212ca8ce250f0bce5",
+      "arm_continuation": "0x1306c",
+      "target_address": "0x13944"
+    },
+    {
       "address": "0x13078",
       "name": "SortedVectorImpl",
       "block": ".plt",
@@ -595,6 +615,26 @@
       "status": "written"
     },
     {
+      "address": "0x13118",
+      "name": "plt__ZN13service_utils11EventLooper5startEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x13118.c",
+      "sha256": "63cb9837a1228129e28756c27dfdb1f0f97f016a1fed519c70d1da62af84ff0b",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x13270 的 B.W 指向 0x13118，BX PC 在 0x1311c 切到 ARM，0x13124 经 0x250fc 的 R_ARM_JUMP_SLOT 转给 service_utils::EventLooper::start()，本件定义 0x13924",
+      "control_flow_warning": true,
+      "flow_review": "0x13124 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x13924，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe211ca8ce2d8ffbce5",
+      "arm_continuation": "0x1311c",
+      "target_address": "0x13924"
+    },
+    {
       "address": "0x13128",
       "name": "__cxa_finalize",
       "block": ".plt",
@@ -710,9 +750,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::UeventObserver::start",
       "relative_path": "functions/0x1326e.c",
-      "sha256": "81795f924807d4abf258eb4902b83f9caaa66212f29976f32332078a95636610",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5341c3954f363a4198dd163e40c84f3a59a1cbc2106f0e404b138c7d37a35614",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x13270 的 B.W 指向 0x13118，BX PC 在 0x1311c 切到 ARM，0x13124 经 0x250fc 的 R_ARM_JUMP_SLOT 转给 service_utils::EventLooper::start()，本件定义 0x13924"
     },
     {
       "address": "0x13274",
@@ -721,9 +762,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::UeventObserver::stop",
       "relative_path": "functions/0x13274.c",
-      "sha256": "ad204c5ec1880e319f5df24e5b0351f8c0ede13b851445b7a39d2929a40e0b89",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "143121cd22103ad580bdfc45786bf97488b7933c6f324f7f98cd9d14697e3f4b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x13276 的 B.W 指向 0x13068，BX PC 在 0x1306c 切到 ARM，0x13074 经 0x250c4 的 R_ARM_JUMP_SLOT 转给 service_utils::EventLooper::stop()，本件定义 0x13944"
     },
     {
       "address": "0x1327a",

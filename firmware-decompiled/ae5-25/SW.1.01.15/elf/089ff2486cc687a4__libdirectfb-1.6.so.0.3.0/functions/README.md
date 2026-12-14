@@ -4,19 +4,20 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 2,631 · 未确认 1,348 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 64 · 已解释 0 · 剩余疑点 64
+正文 2,680 · 未确认 1,298 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 113 · 已解释 0 · 剩余疑点 113
 
-建议从 0x33d04 → 0x361d8 → 0x36cc8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x3825c → 0x3c37c → 0x3c408 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
-[0x2fc90–0x33430](#range-0) · [0x3343c–0x547dc](#range-1000) · [0x547fc–0x98850](#range-2000)
+[0x2fc90–0x331f8](#range-0) · [0x33204–0x51d54](#range-1000) · [0x51dac–0x98850](#range-2000)
 
 <a id="range-0"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
 | [0x2fc90](0x2fc90.c) | `_DT_INIT` | 将调用转交给 FUN\_00033c80，不传入参数。 | 已注释 | — |
+| [0x2fcb0](0x2fcb0.c) | `plt_dfb_window_set_colorkey` | 0x441fc 的过程链接表入口，通过槽 0xbe00c 转发到 dfb\_window\_set\_colorkey，本件定义在 0x5dd38。 | 已注释、重点复核 | conditional 0x2fcbc 通过 PLT 间接跳转 重定位指向本件 0x5dd38，实际绑定由动态链接器决定 |
 | [0x2fcc0](0x2fcc0.c) | `DirectFB::IWindow_Requestor::SetBounds` | 通过过程链接表转发对 DirectFB::IWindow\_Requestor::SetBounds 的调用。 | 已注释 | — |
 | [0x2fccc](0x2fccc.c) | `DirectFB::ISurface_Requestor::GetPalette` | 通过过程链接表转发对 DirectFB::ISurface\_Requestor::GetPalette 的调用。 | 已注释 | — |
 | [0x2fcd8](0x2fcd8.c) | `CoreLayerContext_FindWindow` | 通过过程链接表转发对 CoreLayerContext\_FindWindow 的调用。 | 已注释 | — |
@@ -51,12 +52,14 @@
 | [0x2fe5c](0x2fe5c.c) | `dfb_surface_buffer_lock` | 通过过程链接表转发对 dfb\_surface\_buffer\_lock 的调用。 | 已注释 | — |
 | [0x2fe68](0x2fe68.c) | `CoreGraphicsState_SetColorKey` | 通过过程链接表转发对 CoreGraphicsState\_SetColorKey 的调用。 | 已注释 | — |
 | [0x2fe74](0x2fe74.c) | `DirectFB::ICore_Requestor::CreatePalette` | 通过过程链接表转发对 DirectFB::ICore\_Requestor::CreatePalette 的调用。 | 已注释 | — |
+| [0x2fe80](0x2fe80.c) | `plt_dfb_windowstack_set_background_mode` | 0x44e94 的过程链接表入口，通过槽 0xbe0a0 转发到 dfb\_windowstack\_set\_background\_mode，本件定义在 0x5ee24。 | 已注释、重点复核 | conditional 0x2fe8c 通过 PLT 间接跳转 重定位指向本件 0x5ee24，实际绑定由动态链接器决定 |
 | [0x2fe90](0x2fe90.c) | `<EXTERNAL>::fusion_object_has_access` | 通过过程链接表转发对 fusion\_object\_has\_access 的调用。 | 已注释 | — |
 | [0x2fe9c](0x2fe9c.c) | `gGetDeviceInfo` | 通过过程链接表转发对 gGetDeviceInfo 的调用。 | 已注释 | — |
 | [0x2fea8](0x2fea8.c) | `DirectFB::IWindow_Requestor::GetInsets` | 通过过程链接表转发对 DirectFB::IWindow\_Requestor::GetInsets 的调用。 | 已注释 | — |
 | [0x2feb4](0x2feb4.c) | `<EXTERNAL>::direct_map_insert` | 通过过程链接表转发对 direct\_map\_insert 的调用。 | 已注释 | — |
 | [0x2fec0](0x2fec0.c) | `DataBuffer_GetPosition` | 通过过程链接表转发对 DataBuffer\_GetPosition 的调用。 | 已注释 | — |
 | [0x2fecc](0x2fecc.c) | `DirectFB::IGraphicsState_Requestor::SetSrcBlend` | 通过过程链接表转发对 DirectFB::IGraphicsState\_Requestor::SetSrcBlend 的调用。 | 已注释 | — |
+| [0x2fed8](0x2fed8.c) | `plt_dfb_windowstack_cursor_set_acceleration` | 0x44e78 的过程链接表入口，通过槽 0xbe0bc 转发到 dfb\_windowstack\_cursor\_set\_acceleration，本件定义在 0x5f34c。 | 已注释、重点复核 | conditional 0x2fee4 通过 PLT 间接跳转 重定位指向本件 0x5f34c，实际绑定由动态链接器决定 |
 | [0x2fee8](0x2fee8.c) | `DirectFB::ISurface_Real::SetPalette` | 通过过程链接表转发对 DirectFB::ISurface\_Real::SetPalette 的调用。 | 已注释 | — |
 | [0x2fef4](0x2fef4.c) | `CoreGraphicsState_StretchBlit` | 通过过程链接表转发对 CoreGraphicsState\_StretchBlit 的调用。 | 已注释 | — |
 | [0x2ff00](0x2ff00.c) | `DirectFB::IGraphicsState_Real::Blit2` | 通过过程链接表转发对 DirectFB::IGraphicsState\_Real::Blit2 的调用。 | 已注释 | — |
@@ -72,7 +75,9 @@
 | [0x2ff78](0x2ff78.c) | `dfb_surface_buffer_deallocate` | 通过过程链接表转发对 dfb\_surface\_buffer\_deallocate 的调用。 | 已注释 | — |
 | [0x2ff84](0x2ff84.c) | `dfb_surface_pool_deallocate` | 通过过程链接表转发对 dfb\_surface\_pool\_deallocate 的调用。 | 已注释 | — |
 | [0x2ff90](0x2ff90.c) | `DirectFB::ILayer_Requestor::WaitVSync` | 通过过程链接表转发对 DirectFB::ILayer\_Requestor::WaitVSync 的调用。 | 已注释 | — |
+| [0x2ff9c](0x2ff9c.c) | `plt_dfb_surface_set_field` | 0x416d4 的过程链接表入口，通过槽 0xbe0fc 转发到 dfb\_surface\_set\_field，本件定义在 0x58e50。 | 已注释、重点复核 | conditional 0x2ffa8 通过 PLT 间接跳转 重定位指向本件 0x58e50，实际绑定由动态链接器决定 |
 | [0x2ffac](0x2ffac.c) | `<EXTERNAL>::mmap` | 通过过程链接表转发对 mmap 的调用。 | 已注释 | — |
+| [0x2ffb8](0x2ffb8.c) | `plt_dfb_layer_context_set_opacity` | 0x3eb8c 的过程链接表入口，通过槽 0xbe104 转发到 dfb\_layer\_context\_set\_opacity，本件定义在 0x51ae4。 | 已注释、重点复核 | conditional 0x2ffc4 通过 PLT 间接跳转 重定位指向本件 0x51ae4，实际绑定由动态链接器决定 |
 | [0x2ffc8](0x2ffc8.c) | `containers_attach_device` | 通过过程链接表转发对 containers\_attach\_device 的调用。 | 已注释 | — |
 | [0x2ffd4](0x2ffd4.c) | `dfb_surface_write_buffer` | 通过过程链接表转发对 dfb\_surface\_write\_buffer 的调用。 | 已注释 | — |
 | [0x2fff0](0x2fff0.c) | `DirectFB::IDataBuffer_Requestor::GetData` | 通过过程链接表转发对 DirectFB::IDataBuffer\_Requestor::GetData 的调用。 | 已注释 | — |
@@ -91,6 +96,7 @@
 | [0x300a0](0x300a0.c) | `DirectFB::ILayerContext_Requestor::GetPrimaryRegion` | 通过过程链接表转发对 DirectFB::ILayerContext\_Requestor::GetPrimaryRegion 的调用。 | 已注释 | — |
 | [0x300ac](0x300ac.c) | `dfb_layer_context_deallocate_surface` | 通过过程链接表转发对 dfb\_layer\_context\_deallocate\_surface 的调用。 | 已注释 | — |
 | [0x300b8](0x300b8.c) | `<EXTERNAL>::fusion_call_set_quota` | 通过过程链接表转发对 fusion\_call\_set\_quota 的调用。 | 已注释 | — |
+| [0x300c4](0x300c4.c) | `plt_CoreGraphicsState_ReleaseSource` | 0x3c408 的过程链接表入口，通过槽 0xbe158 转发到 CoreGraphicsState\_ReleaseSource，本件定义在 0x3aad8。 | 已注释、重点复核 | conditional 0x300d0 通过 PLT 间接跳转 重定位指向本件 0x3aad8，实际绑定由动态链接器决定 |
 | [0x300d4](0x300d4.c) | `dfb_surface_pool_leave` | 通过过程链接表转发对 dfb\_surface\_pool\_leave 的调用。 | 已注释 | — |
 | [0x300e0](0x300e0.c) | `DirectFB::IGraphicsState_Requestor::TextureTriangles` | 通过过程链接表转发对 DirectFB::IGraphicsState\_Requestor::TextureTriangles 的调用。 | 已注释 | — |
 | [0x300ec](0x300ec.c) | `dfb_surface_pool_bridge_join` | 通过过程链接表转发对 dfb\_surface\_pool\_bridge\_join 的调用。 | 已注释 | — |
@@ -162,6 +168,8 @@
 | [0x30464](0x30464.c) | `<EXTERNAL>::direct_map_create` | 通过过程链接表转发对 direct\_map\_create 的调用。 | 已注释 | — |
 | [0x30470](0x30470.c) | `DirectFB::ILayerContext_Real::SetConfiguration` | 通过过程链接表转发对 DirectFB::ILayerContext\_Real::SetConfiguration 的调用。 | 已注释 | — |
 | [0x3047c](0x3047c.c) | `CoreGraphicsState_SetDstBlend` | 通过过程链接表转发对 CoreGraphicsState\_SetDstBlend 的调用。 | 已注释 | — |
+| [0x30488](0x30488.c) | `plt_dfb_layer_context_set_clip_regions` | 0x3ebb4 的过程链接表入口，通过槽 0xbe28c 转发到 dfb\_layer\_context\_set\_clip\_regions，本件定义在 0x51be0。 | 已注释、重点复核 | conditional 0x30494 通过 PLT 间接跳转 重定位指向本件 0x51be0，实际绑定由动态链接器决定 |
+| [0x30498](0x30498.c) | `plt_dfb_screen_set_mixer_config` | 0x403e8 的过程链接表入口，通过槽 0xbe290 转发到 dfb\_screen\_set\_mixer\_config，本件定义在 0x55414。 | 已注释、重点复核 | conditional 0x304a4 通过 PLT 间接跳转 重定位指向本件 0x55414，实际绑定由动态链接器决定 |
 | [0x304a8](0x304a8.c) | `dfb_gfxcard_lock` | 通过过程链接表转发对 dfb\_gfxcard\_lock 的调用。 | 已注释 | — |
 | [0x304b4](0x304b4.c) | `dfb_config_usage` | 通过过程链接表转发对 dfb\_config\_usage 的调用。 | 已注释 | — |
 | [0x304b8](0x304b8.c) | `dfb_config_usage` | 通过过程链接表转发对 dfb\_config\_usage 的调用。 | 已注释 | — |
@@ -241,6 +249,7 @@
 | [0x308a4](0x308a4.c) | `<EXTERNAL>::fusion_reactor_direct` | 通过过程链接表转发对 fusion\_reactor\_direct 的调用。 | 已注释 | — |
 | [0x308b0](0x308b0.c) | `CorePalette_Deinit_Dispatch` | 通过过程链接表转发对 CorePalette\_Deinit\_Dispatch 的调用。 | 已注释 | — |
 | [0x308bc](0x308bc.c) | `DirectFB::IDataBuffer_Requestor::WaitForDataWithTimeout` | 通过过程链接表转发对 DirectFB::IDataBuffer\_Requestor::WaitForDataWithTimeout 的调用。 | 已注释 | — |
+| [0x308c8](0x308c8.c) | `plt_dfb_window_repaint` | 0x43fe0 的过程链接表入口，通过槽 0xbe3e8 转发到 dfb\_window\_repaint，本件定义在 0x5e110。 | 已注释、重点复核 | conditional 0x308d4 通过 PLT 间接跳转 重定位指向本件 0x5e110，实际绑定由动态链接器决定 |
 | [0x308e8](0x308e8.c) | `<EXTERNAL>::fusion_ref_stat` | 通过过程链接表转发对 fusion\_ref\_stat 的调用。 | 已注释 | — |
 | [0x30904](0x30904.c) | `dfb_clear_depth` | 通过过程链接表转发对 dfb\_clear\_depth 的调用。 | 已注释 | — |
 | [0x30910](0x30910.c) | `gStretchBlit` | 通过过程链接表转发对 gStretchBlit 的调用。 | 已注释 | — |
@@ -271,8 +280,11 @@
 | [0x30a4c](0x30a4c.c) | `DirectFB::ILayer_Requestor::CreateContext` | 通过过程链接表转发对 DirectFB::ILayer\_Requestor::CreateContext 的调用。 | 已注释 | — |
 | [0x30a58](0x30a58.c) | `DirectFB::IImageProvider_Real::Dispose` | 通过过程链接表转发对 DirectFB::IImageProvider\_Real::Dispose 的调用。 | 已注释 | — |
 | [0x30a64](0x30a64.c) | `dfb_state_set_source2` | 通过过程链接表转发对 dfb\_state\_set\_source2 的调用。 | 已注释 | — |
+| [0x30a90](0x30a90.c) | `plt_dfb_layer_context_set_coloradjustment` | 0x3eb9c 的过程链接表入口，通过槽 0xbe478 转发到 dfb\_layer\_context\_set\_coloradjustment，本件定义在 0x51240。 | 已注释、重点复核 | conditional 0x30a9c 通过 PLT 间接跳转 重定位指向本件 0x51240，实际绑定由动态链接器决定 |
 | [0x30aa4](0x30aa4.c) | `dfb_layer_context_get_configuration` | 通过过程链接表转发对 dfb\_layer\_context\_get\_configuration 的调用。 | 已注释 | — |
+| [0x30ab0](0x30ab0.c) | `plt_dfb_input_device_set_configuration` | 0x3cf6c 的过程链接表入口，通过槽 0xbe480 转发到 dfb\_input\_device\_set\_configuration，本件定义在 0x50588。 | 已注释、重点复核 | conditional 0x30abc 通过 PLT 间接跳转 重定位指向本件 0x50588，实际绑定由动态链接器决定 |
 | [0x30ac0](0x30ac0.c) | `DirectFB::ISurface_Requestor::PreWriteBuffer` | 通过过程链接表转发对 DirectFB::ISurface\_Requestor::PreWriteBuffer 的调用。 | 已注释 | — |
+| [0x30adc](0x30adc.c) | `plt_dfb_layer_context_test_configuration` | 0x3eb28 的过程链接表入口，通过槽 0xbe48c 转发到 dfb\_layer\_context\_test\_configuration，本件定义在 0x5171c。 | 已注释、重点复核 | conditional 0x30ae8 通过 PLT 间接跳转 重定位指向本件 0x5171c，实际绑定由动态链接器决定 |
 | [0x30aec](0x30aec.c) | `<EXTERNAL>::operator.delete` | 通过过程链接表转发对 operator.delete 的调用。 | 已注释 | — |
 | [0x30af8](0x30af8.c) | `DirectFB::IScreen_Real::GetVSyncCount` | 通过过程链接表转发对 DirectFB::IScreen\_Real::GetVSyncCount 的调用。 | 已注释 | — |
 | [0x30b08](0x30b08.c) | `<EXTERNAL>::memset` | 通过过程链接表转发对 memset 的调用。 | 已注释 | — |
@@ -282,6 +294,7 @@
 | [0x30b48](0x30b48.c) | `<EXTERNAL>::pthread_cond_timedwait` | 通过过程链接表转发对 pthread\_cond\_timedwait 的调用。 | 已注释 | — |
 | [0x30b54](0x30b54.c) | `DirectFB::IGraphicsState_Real::SetFrom` | 通过过程链接表转发对 DirectFB::IGraphicsState\_Real::SetFrom 的调用。 | 已注释 | — |
 | [0x30b60](0x30b60.c) | `dfb_wm_close_all_stacks` | 通过过程链接表转发对 dfb\_wm\_close\_all\_stacks 的调用。 | 已注释 | — |
+| [0x30b6c](0x30b6c.c) | `plt_dfb_window_grab_key` | 0x440e0 的过程链接表入口，通过槽 0xbe4b8 转发到 dfb\_window\_grab\_key，本件定义在 0x5e050。 | 已注释、重点复核 | conditional 0x30b78 通过 PLT 间接跳转 重定位指向本件 0x5e050，实际绑定由动态链接器决定 |
 | [0x30b8c](0x30b8c.c) | `CoreWindow_SetConfig` | 通过过程链接表转发对 CoreWindow\_SetConfig 的调用。 | 已注释 | — |
 | [0x30b98](0x30b98.c) | `dfb_window_pool_create` | 通过过程链接表转发对 dfb\_window\_pool\_create 的调用。 | 已注释 | — |
 | [0x30ba4](0x30ba4.c) | `<EXTERNAL>::fusion_reactor_destroy` | 通过过程链接表转发对 fusion\_reactor\_destroy 的调用。 | 已注释 | — |
@@ -363,6 +376,7 @@
 | [0x30fac](0x30fac.c) | `dfb_core_part_join` | 通过过程链接表转发对 dfb\_core\_part\_join 的调用。 | 已注释 | — |
 | [0x30fc8](0x30fc8.c) | `DirectFB::IScreen_Requestor::SetEncoderConfig` | 通过过程链接表转发对 DirectFB::IScreen\_Requestor::SetEncoderConfig 的调用。 | 已注释 | — |
 | [0x30fe4](0x30fe4.c) | `dfb_clipboard_set` | 通过过程链接表转发对 dfb\_clipboard\_set 的调用。 | 已注释 | — |
+| [0x30ff0](0x30ff0.c) | `plt_dfb_screen_wait_vsync` | 0x403bc 的过程链接表入口，通过槽 0xbe624 转发到 dfb\_screen\_wait\_vsync，本件定义在 0x55364。 | 已注释、重点复核 | conditional 0x30ffc 通过 PLT 间接跳转 重定位指向本件 0x55364，实际绑定由动态链接器决定 |
 | [0x31000](0x31000.c) | `DirectFB::ILayer_Real::SetLevel` | 通过过程链接表转发对 DirectFB::ILayer\_Real::SetLevel 的调用。 | 已注释 | — |
 | [0x3100c](0x3100c.c) | `<EXTERNAL>::fusion_shcalloc` | 通过过程链接表转发对 fusion\_shcalloc 的调用。 | 已注释 | — |
 | [0x3101c](0x3101c.c) | `dfb_layer_activate_context` | 通过过程链接表转发对 dfb\_layer\_activate\_context 的调用。 | 已注释 | — |
@@ -376,8 +390,10 @@
 | [0x3109c](0x3109c.c) | `DirectFB::IWindowStack_Requestor::BackgroundSetColor` | 通过过程链接表转发对 DirectFB::IWindowStack\_Requestor::BackgroundSetColor 的调用。 | 已注释 | — |
 | [0x310a8](0x310a8.c) | `DirectFB::IGraphicsState_Requestor::SetRenderOptions` | 通过过程链接表转发对 DirectFB::IGraphicsState\_Requestor::SetRenderOptions 的调用。 | 已注释 | — |
 | [0x310b4](0x310b4.c) | `dfb_window_set_config` | 通过过程链接表转发对 dfb\_window\_set\_config 的调用。 | 已注释 | — |
+| [0x310c0](0x310c0.c) | `plt_dfb_layer_set_level` | 0x3d724 的过程链接表入口，通过槽 0xbe660 转发到 dfb\_layer\_set\_level，本件定义在 0x52cc0。 | 已注释、重点复核 | conditional 0x310cc 通过 PLT 间接跳转 重定位指向本件 0x52cc0，实际绑定由动态链接器决定 |
 | [0x310d0](0x310d0.c) | `CoreLayerContext_GetPrimaryRegion` | 通过过程链接表转发对 CoreLayerContext\_GetPrimaryRegion 的调用。 | 已注释 | — |
 | [0x310ec](0x310ec.c) | `DirectFB::CoreSurfaceClientDispatch__Dispatch` | 通过过程链接表转发对 DirectFB::CoreSurfaceClientDispatch\_\_Dispatch 的调用。 | 已注释 | — |
+| [0x310f8](0x310f8.c) | `plt_dfb_layer_context_set_sourcerectangle` | 0x3eb68 的过程链接表入口，通过槽 0xbe670 转发到 dfb\_layer\_context\_set\_sourcerectangle，本件定义在 0x518b8。 | 已注释、重点复核 | conditional 0x31104 通过 PLT 间接跳转 重定位指向本件 0x518b8，实际绑定由动态链接器决定 |
 | [0x31108](0x31108.c) | `CoreDFB_ClipboardGetTimestamp` | 通过过程链接表转发对 CoreDFB\_ClipboardGetTimestamp 的调用。 | 已注释 | — |
 | [0x31114](0x31114.c) | `DirectFB::ISurface_Requestor::CreateClient` | 通过过程链接表转发对 DirectFB::ISurface\_Requestor::CreateClient 的调用。 | 已注释 | — |
 | [0x31120](0x31120.c) | `dfb_surface_pool_write` | 通过过程链接表转发对 dfb\_surface\_pool\_write 的调用。 | 已注释 | — |
@@ -397,6 +413,7 @@
 | [0x311ec](0x311ec.c) | `<EXTERNAL>::write` | 通过过程链接表转发对 write 的调用。 | 已注释 | — |
 | [0x311f8](0x311f8.c) | `DirectFB::CoreDFBDispatch__Dispatch` | 通过过程链接表转发对 DirectFB::CoreDFBDispatch\_\_Dispatch 的调用。 | 已注释 | — |
 | [0x31208](0x31208.c) | `<EXTERNAL>::direct_messages_derror` | 通过过程链接表转发对 direct\_messages\_derror 的调用。 | 已注释 | — |
+| [0x31214](0x31214.c) | `plt_dfb_window_change_stacking` | 0x44214 的过程链接表入口，通过槽 0xbe6c8 转发到 dfb\_window\_change\_stacking，本件定义在 0x5d598。 | 已注释、重点复核 | conditional 0x31220 通过 PLT 间接跳转 重定位指向本件 0x5d598，实际绑定由动态链接器决定 |
 | [0x31224](0x31224.c) | `CoreWindowStack_CursorGetPosition` | 通过过程链接表转发对 CoreWindowStack\_CursorGetPosition 的调用。 | 已注释 | — |
 | [0x31230](0x31230.c) | `DirectFB::IWindow_Real::SetColorKey` | 通过过程链接表转发对 DirectFB::IWindow\_Real::SetColorKey 的调用。 | 已注释 | — |
 | [0x3123c](0x3123c.c) | `dfb_config_parse_pixelformat` | 通过过程链接表转发对 dfb\_config\_parse\_pixelformat 的调用。 | 已注释 | — |
@@ -442,11 +459,14 @@
 | [0x3144c](0x3144c.c) | `dfb_state_set_index_translation` | 通过过程链接表转发对 dfb\_state\_set\_index\_translation 的调用。 | 已注释 | — |
 | [0x31458](0x31458.c) | `CoreGraphicsStateClient_Blit` | 通过过程链接表转发对 CoreGraphicsStateClient\_Blit 的调用。 | 已注释 | — |
 | [0x31464](0x31464.c) | `DirectFB::IDataBuffer_Requestor::PutData` | 通过过程链接表转发对 DirectFB::IDataBuffer\_Requestor::PutData 的调用。 | 已注释 | — |
+| [0x31470](0x31470.c) | `plt_dfb_layer_context_set_rotation` | 0x3eb94 的过程链接表入口，通过槽 0xbe788 转发到 dfb\_layer\_context\_set\_rotation，本件定义在 0x51b4c。 | 已注释、重点复核 | conditional 0x3147c 通过 PLT 间接跳转 重定位指向本件 0x51b4c，实际绑定由动态链接器决定 |
 | [0x31484](0x31484.c) | `dfb_gfxcard_batchstretchblit` | 通过过程链接表转发对 dfb\_gfxcard\_batchstretchblit 的调用。 | 已注释 | — |
 | [0x31490](0x31490.c) | `dfb_gfx_copy_stereo` | 通过过程链接表转发对 dfb\_gfx\_copy\_stereo 的调用。 | 已注释 | — |
+| [0x3149c](0x3149c.c) | `plt_dfb_window_change_events` | 0x441e4 的过程链接表入口，通过槽 0xbe794 转发到 dfb\_window\_change\_events，本件定义在 0x5df10。 | 已注释、重点复核 | conditional 0x314a8 通过 PLT 间接跳转 重定位指向本件 0x5df10，实际绑定由动态链接器决定 |
 | [0x314ac](0x314ac.c) | `dfb_core_get_window` | 通过过程链接表转发对 dfb\_core\_get\_window 的调用。 | 已注释 | — |
 | [0x314b8](0x314b8.c) | `<EXTERNAL>::direct_file_get_info` | 通过过程链接表转发对 direct\_file\_get\_info 的调用。 | 已注释 | — |
 | [0x314c4](0x314c4.c) | `dfb_layer_region_deactivate` | 通过过程链接表转发对 dfb\_layer\_region\_deactivate 的调用。 | 已注释 | — |
+| [0x314d0](0x314d0.c) | `plt_dfb_window_bind` | 0x440c0 的过程链接表入口，通过槽 0xbe7a4 转发到 dfb\_window\_bind，本件定义在 0x5dbc8。 | 已注释、重点复核 | conditional 0x314dc 通过 PLT 间接跳转 重定位指向本件 0x5dbc8，实际绑定由动态链接器决定 |
 | [0x314e0](0x314e0.c) | `CoreSurface_Flip` | 通过过程链接表转发对 CoreSurface\_Flip 的调用。 | 已注释 | — |
 | [0x314ec](0x314ec.c) | `<EXTERNAL>::direct_stream_seekable` | 通过过程链接表转发对 direct\_stream\_seekable 的调用。 | 已注释 | — |
 | [0x314f8](0x314f8.c) | `CoreLayerContext_Init_Dispatch` | 通过过程链接表转发对 CoreLayerContext\_Init\_Dispatch 的调用。 | 已注释 | — |
@@ -468,6 +488,7 @@
 | [0x315e8](0x315e8.c) | `CoreGraphicsState_SetSourceMask` | 通过过程链接表转发对 CoreGraphicsState\_SetSourceMask 的调用。 | 已注释 | — |
 | [0x315f4](0x315f4.c) | `DirectFB::IInputDevice_Real::SetKeymapEntry` | 通过过程链接表转发对 DirectFB::IInputDevice\_Real::SetKeymapEntry 的调用。 | 已注释 | — |
 | [0x31600](0x31600.c) | `dfb_pixelformat_name` | 通过过程链接表转发对 dfb\_pixelformat\_name 的调用。 | 已注释 | — |
+| [0x3160c](0x3160c.c) | `plt_dfb_windowstack_cursor_set_opacity` | 0x44e70 的过程链接表入口，通过槽 0xbe808 转发到 dfb\_windowstack\_cursor\_set\_opacity，本件定义在 0x5f18c。 | 已注释、重点复核 | conditional 0x31618 通过 PLT 间接跳转 重定位指向本件 0x5f18c，实际绑定由动态链接器决定 |
 | [0x3161c](0x3161c.c) | `DirectFBError` | 通过过程链接表转发对 DirectFBError 的调用。 | 已注释 | — |
 | [0x3162c](0x3162c.c) | `<EXTERNAL>::fusion_ref_down` | 通过过程链接表转发对 fusion\_ref\_down 的调用。 | 已注释 | — |
 | [0x31638](0x31638.c) | `<EXTERNAL>::pthread_key_delete` | 通过过程链接表转发对 pthread\_key\_delete 的调用。 | 已注释 | — |
@@ -534,6 +555,7 @@
 | [0x3195c](0x3195c.c) | `DirectFB::IGraphicsState_Real::DrawLines` | 通过过程链接表转发对 DirectFB::IGraphicsState\_Real::DrawLines 的调用。 | 已注释 | — |
 | [0x31968](0x31968.c) | `<EXTERNAL>::fusion_reactor_attach_channel` | 通过过程链接表转发对 fusion\_reactor\_attach\_channel 的调用。 | 已注释 | — |
 | [0x31974](0x31974.c) | `CoreScreen_TestMixerConfig` | 通过过程链接表转发对 CoreScreen\_TestMixerConfig 的调用。 | 已注释 | — |
+| [0x31980](0x31980.c) | `plt_dfb_window_set_rotation` | 0x4423c 的过程链接表入口，通过槽 0xbe920 转发到 dfb\_window\_set\_rotation，本件定义在 0x5e578。 | 已注释、重点复核 | conditional 0x3198c 通过 PLT 间接跳转 重定位指向本件 0x5e578，实际绑定由动态链接器决定 |
 | [0x31990](0x31990.c) | `CoreScreen_SetOutputConfig` | 通过过程链接表转发对 CoreScreen\_SetOutputConfig 的调用。 | 已注释 | — |
 | [0x3199c](0x3199c.c) | `DirectFBErrorString` | 通过过程链接表转发对 DirectFBErrorString 的调用。 | 已注释 | — |
 | [0x319a8](0x319a8.c) | `DirectFB::IWindow_Real::SetCursorShape` | 通过过程链接表转发对 DirectFB::IWindow\_Real::SetCursorShape 的调用。 | 已注释 | — |
@@ -549,12 +571,14 @@
 | [0x31a34](0x31a34.c) | `dfb_surface_create` | 通过过程链接表转发对 dfb\_surface\_create 的调用。 | 已注释 | — |
 | [0x31a40](0x31a40.c) | `CoreGraphicsState_SetSrcColorKey` | 通过过程链接表转发对 CoreGraphicsState\_SetSrcColorKey 的调用。 | 已注释 | — |
 | [0x31a4c](0x31a4c.c) | `DirectFB::ILayerContext_Requestor::SetScreenLocation` | 通过过程链接表转发对 DirectFB::ILayerContext\_Requestor::SetScreenLocation 的调用。 | 已注释 | — |
+| [0x31a58](0x31a58.c) | `plt_dfb_input_device_set_keymap_entry` | 0x3cf5c 的过程链接表入口，通过槽 0xbe964 转发到 dfb\_input\_device\_set\_keymap\_entry，本件定义在 0x5047c。 | 已注释、重点复核 | conditional 0x31a64 通过 PLT 间接跳转 重定位指向本件 0x5047c，实际绑定由动态链接器决定 |
 | [0x31a78](0x31a78.c) | `dfb_surface_pool_bridge_destroy` | 通过过程链接表转发对 dfb\_surface\_pool\_bridge\_destroy 的调用。 | 已注释 | — |
 | [0x31a84](0x31a84.c) | `dfb_windowstack_destroy` | 通过过程链接表转发对 dfb\_windowstack\_destroy 的调用。 | 已注释 | — |
 | [0x31a90](0x31a90.c) | `dfb_core_is_master` | 通过过程链接表转发对 dfb\_core\_is\_master 的调用。 | 已注释 | — |
 | [0x31aa0](0x31aa0.c) | `CoreWindowStack_BackgroundSetImage` | 通过过程链接表转发对 CoreWindowStack\_BackgroundSetImage 的调用。 | 已注释 | — |
 | [0x31aac](0x31aac.c) | `dfb_input_detach` | 通过过程链接表转发对 dfb\_input\_detach 的调用。 | 已注释 | — |
 | [0x31ab8](0x31ab8.c) | `CoreGraphicsState_SetColor` | 通过过程链接表转发对 CoreGraphicsState\_SetColor 的调用。 | 已注释 | — |
+| [0x31ad4](0x31ad4.c) | `plt_dfb_screen_test_mixer_config` | 0x403e0 的过程链接表入口，通过槽 0xbe988 转发到 dfb\_screen\_test\_mixer\_config，本件定义在 0x553ec。 | 已注释、重点复核 | conditional 0x31ae0 通过 PLT 间接跳转 重定位指向本件 0x553ec，实际绑定由动态链接器决定 |
 | [0x31ae4](0x31ae4.c) | `dfb_rectangle_intersect_by_region` | 通过过程链接表转发对 dfb\_rectangle\_intersect\_by\_region 的调用。 | 已注释 | — |
 | [0x31af0](0x31af0.c) | `DirectFB::IWindow_Requestor::GrabKey` | 通过过程链接表转发对 DirectFB::IWindow\_Requestor::GrabKey 的调用。 | 已注释 | — |
 | [0x31b00](0x31b00.c) | `CoreInputDevice_SetKeymapEntry` | 通过过程链接表转发对 CoreInputDevice\_SetKeymapEntry 的调用。 | 已注释 | — |
@@ -579,6 +603,7 @@
 | [0x31be4](0x31be4.c) | `dfb_font_cache_get_row` | 通过过程链接表转发对 dfb\_font\_cache\_get\_row 的调用。 | 已注释 | — |
 | [0x31bf0](0x31bf0.c) | `<EXTERNAL>::fusion_object_activate` | 通过过程链接表转发对 fusion\_object\_activate 的调用。 | 已注释 | — |
 | [0x31bfc](0x31bfc.c) | `CoreDFB_Register` | 通过过程链接表转发对 CoreDFB\_Register 的调用。 | 已注释 | — |
+| [0x31c08](0x31c08.c) | `plt_dfb_layer_region_flip_update` | 0x3f178 的过程链接表入口，通过槽 0xbe9ec 转发到 dfb\_layer\_region\_flip\_update，本件定义在 0x53a78。 | 已注释、重点复核 | conditional 0x31c14 通过 PLT 间接跳转 重定位指向本件 0x53a78，实际绑定由动态链接器决定 |
 | [0x31c1c](0x31c1c.c) | `IDirectFBVideoProvider_CreateFromBuffer` | 通过过程链接表转发对 IDirectFBVideoProvider\_CreateFromBuffer 的调用。 | 已注释 | — |
 | [0x31c28](0x31c28.c) | `<EXTERNAL>::direct_thread_sleep` | 通过过程链接表转发对 direct\_thread\_sleep 的调用。 | 已注释 | — |
 | [0x31c54](0x31c54.c) | `dfb_font_cache_create` | 通过过程链接表转发对 dfb\_font\_cache\_create 的调用。 | 已注释 | — |
@@ -593,6 +618,7 @@
 | [0x31cc4](0x31cc4.c) | `dfb_surface_notify` | 通过过程链接表转发对 dfb\_surface\_notify 的调用。 | 已注释 | — |
 | [0x31cd0](0x31cd0.c) | `DirectFB::ILayerContext_Real::FindWindow` | 通过过程链接表转发对 DirectFB::ILayerContext\_Real::FindWindow 的调用。 | 已注释 | — |
 | [0x31cdc](0x31cdc.c) | `<EXTERNAL>::__cxa_end_cleanup` | 通过过程链接表转发对 \_\_cxa\_end\_cleanup 的调用。 | 已注释 | — |
+| [0x31ce8](0x31ce8.c) | `plt_dfb_window_ungrab_key` | 0x440e8 的过程链接表入口，通过槽 0xbea30 转发到 dfb\_window\_ungrab\_key，本件定义在 0x5e0b0。 | 已注释、重点复核 | conditional 0x31cf4 通过 PLT 间接跳转 重定位指向本件 0x5e0b0，实际绑定由动态链接器决定 |
 | [0x31cf8](0x31cf8.c) | `dfb_config_read` | 通过过程链接表转发对 dfb\_config\_read 的调用。 | 已注释 | — |
 | [0x31d04](0x31d04.c) | `DirectFB::ICore_Real::CreateState` | 通过过程链接表转发对 DirectFB::ICore\_Real::CreateState 的调用。 | 已注释 | — |
 | [0x31d10](0x31d10.c) | `Genefx_Aop_xy` | 通过过程链接表转发对 Genefx\_Aop\_xy 的调用。 | 已注释 | — |
@@ -609,6 +635,7 @@
 | [0x31da8](0x31da8.c) | `CoreLayerContext_Deinit_Dispatch` | 通过过程链接表转发对 CoreLayerContext\_Deinit\_Dispatch 的调用。 | 已注释 | — |
 | [0x31db4](0x31db4.c) | `<EXTERNAL>::fusion_object_get` | 通过过程链接表转发对 fusion\_object\_get 的调用。 | 已注释 | — |
 | [0x31dc0](0x31dc0.c) | `<EXTERNAL>::printf` | 通过过程链接表转发对 printf 的调用。 | 已注释 | — |
+| [0x31dcc](0x31dcc.c) | `plt_dfb_screen_set_encoder_config` | 0x403f8 的过程链接表入口，通过槽 0xbea78 转发到 dfb\_screen\_set\_encoder\_config，本件定义在 0x554e8。 | 已注释、重点复核 | conditional 0x31dd8 通过 PLT 间接跳转 重定位指向本件 0x554e8，实际绑定由动态链接器决定 |
 | [0x31ddc](0x31ddc.c) | `<EXTERNAL>::direct_trace_lookup_file` | 通过过程链接表转发对 direct\_trace\_lookup\_file 的调用。 | 已注释 | — |
 | [0x31de8](0x31de8.c) | `<EXTERNAL>::direct_log_domain_check` | 通过过程链接表转发对 direct\_log\_domain\_check 的调用。 | 已注释 | — |
 | [0x31df4](0x31df4.c) | `dfb_core_create_layer_region` | 通过过程链接表转发对 dfb\_core\_create\_layer\_region 的调用。 | 已注释 | — |
@@ -688,12 +715,14 @@
 | [0x321e8](0x321e8.c) | `DirectFB::IScreen_Real::TestOutputConfig` | 通过过程链接表转发对 DirectFB::IScreen\_Real::TestOutputConfig 的调用。 | 已注释 | — |
 | [0x321f4](0x321f4.c) | `<EXTERNAL>::pthread_setspecific` | 通过过程链接表转发对 pthread\_setspecific 的调用。 | 已注释 | — |
 | [0x32200](0x32200.c) | `dfb_surface_pools_allocate` | 通过过程链接表转发对 dfb\_surface\_pools\_allocate 的调用。 | 已注释 | — |
+| [0x3220c](0x3220c.c) | `plt_CoreGraphicsState_SetColorAndIndex` | 0x3c410 的过程链接表入口，通过槽 0xbebd0 转发到 CoreGraphicsState\_SetColorAndIndex，本件定义在 0x3a0b8。 | 已注释、重点复核 | conditional 0x32218 通过 PLT 间接跳转 重定位指向本件 0x3a0b8，实际绑定由动态链接器决定 |
 | [0x3221c](0x3221c.c) | `CoreLayerContext_SetScreenRectangle` | 通过过程链接表转发对 CoreLayerContext\_SetScreenRectangle 的调用。 | 已注释 | — |
 | [0x32228](0x32228.c) | `<EXTERNAL>::close` | 通过过程链接表转发对 close 的调用。 | 已注释 | — |
 | [0x32234](0x32234.c) | `CoreSurface_SetConfig` | 通过过程链接表转发对 CoreSurface\_SetConfig 的调用。 | 已注释 | — |
 | [0x32240](0x32240.c) | `<EXTERNAL>::fusion_call_add_permissions` | 通过过程链接表转发对 fusion\_call\_add\_permissions 的调用。 | 已注释 | — |
 | [0x3224c](0x3224c.c) | `dfb_system_lookup` | 通过过程链接表转发对 dfb\_system\_lookup 的调用。 | 已注释 | — |
 | [0x32258](0x32258.c) | `CoreInputHub_Destroy` | 通过过程链接表转发对 CoreInputHub\_Destroy 的调用。 | 已注释 | — |
+| [0x32264](0x32264.c) | `plt_dfb_window_set_opaque` | 0x44204 的过程链接表入口，通过槽 0xbebec 转发到 dfb\_window\_set\_opaque，本件定义在 0x5de6c。 | 已注释、重点复核 | conditional 0x32270 通过 PLT 间接跳转 重定位指向本件 0x5de6c，实际绑定由动态链接器决定 |
 | [0x32274](0x32274.c) | `DirectFB::ILayerContext_Requestor::TestConfiguration` | 通过过程链接表转发对 DirectFB::ILayerContext\_Requestor::TestConfiguration 的调用。 | 已注释 | — |
 | [0x32280](0x32280.c) | `DirectFB::IWindow_Requestor::SetKeySelection` | 通过过程链接表转发对 DirectFB::IWindow\_Requestor::SetKeySelection 的调用。 | 已注释 | — |
 | [0x3228c](0x3228c.c) | `dfb_wm_set_window_property` | 通过过程链接表转发对 dfb\_wm\_set\_window\_property 的调用。 | 已注释 | — |
@@ -715,6 +744,7 @@
 | [0x32360](0x32360.c) | `<EXTERNAL>::fusion_world_get_root` | 通过过程链接表转发对 fusion\_world\_get\_root 的调用。 | 已注释 | — |
 | [0x3236c](0x3236c.c) | `DirectFB::ICore_Real::Initialize` | 通过过程链接表转发对 DirectFB::ICore\_Real::Initialize 的调用。 | 已注释 | — |
 | [0x32378](0x32378.c) | `DirectFB::IWindow_Real::ChangeEvents` | 通过过程链接表转发对 DirectFB::IWindow\_Real::ChangeEvents 的调用。 | 已注释 | — |
+| [0x32394](0x32394.c) | `plt_dfb_screen_set_powermode` | 0x403b4 的过程链接表入口，通过槽 0xbec4c 转发到 dfb\_screen\_set\_powermode，本件定义在 0x55344。 | 已注释、重点复核 | conditional 0x323a0 通过 PLT 间接跳转 重定位指向本件 0x55344，实际绑定由动态链接器决定 |
 | [0x323a4](0x323a4.c) | `dfb_font_manager_lock` | 通过过程链接表转发对 dfb\_font\_manager\_lock 的调用。 | 已注释 | — |
 | [0x323b0](0x323b0.c) | `<EXTERNAL>::closedir` | 通过过程链接表转发对 closedir 的调用。 | 已注释 | — |
 | [0x323bc](0x323bc.c) | `IDirectFBScreen_Construct` | 通过过程链接表转发对 IDirectFBScreen\_Construct 的调用。 | 已注释 | — |
@@ -725,6 +755,7 @@
 | [0x323f8](0x323f8.c) | `DirectFB::IDataBuffer_Requestor::SeekTo` | 通过过程链接表转发对 DirectFB::IDataBuffer\_Requestor::SeekTo 的调用。 | 已注释 | — |
 | [0x32404](0x32404.c) | `DirectFB::IWindow_Requestor::Unbind` | 通过过程链接表转发对 DirectFB::IWindow\_Requestor::Unbind 的调用。 | 已注释 | — |
 | [0x32410](0x32410.c) | `dfb_core_create_surface_client` | 通过过程链接表转发对 dfb\_core\_create\_surface\_client 的调用。 | 已注释 | — |
+| [0x3241c](0x3241c.c) | `plt_dfb_layer_context_set_field_parity` | 0x3ebac 的过程链接表入口，通过槽 0xbec78 转发到 dfb\_layer\_context\_set\_field\_parity，本件定义在 0x51b90。 | 已注释、重点复核 | conditional 0x32428 通过 PLT 间接跳转 重定位指向本件 0x51b90，实际绑定由动态链接器决定 |
 | [0x3242c](0x3242c.c) | `<EXTERNAL>::direct_hash_lookup` | 通过过程链接表转发对 direct\_hash\_lookup 的调用。 | 已注释 | — |
 | [0x32438](0x32438.c) | `<EXTERNAL>::__aeabi_uidivmod` | 通过过程链接表转发对 \_\_aeabi\_uidivmod 的调用。 | 已注释 | — |
 | [0x32444](0x32444.c) | `DirectFB::IWindow_Requestor::Restack` | 通过过程链接表转发对 DirectFB::IWindow\_Requestor::Restack 的调用。 | 已注释 | — |
@@ -733,7 +764,9 @@
 | [0x32468](0x32468.c) | `DirectFB::IGraphicsState_Real::Flush` | 通过过程链接表转发对 DirectFB::IGraphicsState\_Real::Flush 的调用。 | 已注释 | — |
 | [0x32474](0x32474.c) | `dfb_surface_pool_bridge_initialize` | 通过过程链接表转发对 dfb\_surface\_pool\_bridge\_initialize 的调用。 | 已注释 | — |
 | [0x32480](0x32480.c) | `DirectFB::ILayerContext_Real::SetOpacity` | 通过过程链接表转发对 DirectFB::ILayerContext\_Real::SetOpacity 的调用。 | 已注释 | — |
+| [0x3248c](0x3248c.c) | `plt_dfb_window_change_grab` | 0x440d8 的过程链接表入口，通过槽 0xbec9c 转发到 dfb\_window\_change\_grab，本件定义在 0x5dff0。 | 已注释、重点复核 | conditional 0x32498 通过 PLT 间接跳转 重定位指向本件 0x5dff0，实际绑定由动态链接器决定 |
 | [0x3249c](0x3249c.c) | `DirectFB::IWindow_Real::GetInsets` | 通过过程链接表转发对 DirectFB::IWindow\_Real::GetInsets 的调用。 | 已注释 | — |
+| [0x324b8](0x324b8.c) | `plt_dfb_window_set_key_selection` | 0x44234 的过程链接表入口，通过槽 0xbeca8 转发到 dfb\_window\_set\_key\_selection，本件定义在 0x5df84。 | 已注释、重点复核 | conditional 0x324c4 通过 PLT 间接跳转 重定位指向本件 0x5df84，实际绑定由动态链接器决定 |
 | [0x324cc](0x324cc.c) | `CorePalette_SetEntries` | 通过过程链接表转发对 CorePalette\_SetEntries 的调用。 | 已注释 | — |
 | [0x324d8](0x324d8.c) | `CoreGraphicsState_SetClip` | 通过过程链接表转发对 CoreGraphicsState\_SetClip 的调用。 | 已注释 | — |
 | [0x324e4](0x324e4.c) | `DirectFB::ISurface_Real::PreReadBuffer` | 通过过程链接表转发对 DirectFB::ISurface\_Real::PreReadBuffer 的调用。 | 已注释 | — |
@@ -763,6 +796,7 @@
 | [0x3264c](0x3264c.c) | `dfb_layer_context_deactivate` | 通过过程链接表转发对 dfb\_layer\_context\_deactivate 的调用。 | 已注释 | — |
 | [0x32658](0x32658.c) | `dfb_core_world` | 通过过程链接表转发对 dfb\_core\_world 的调用。 | 已注释 | — |
 | [0x32674](0x32674.c) | `CoreGraphicsStateClient_SetColorAndIndex` | 通过过程链接表转发对 CoreGraphicsStateClient\_SetColorAndIndex 的调用。 | 已注释 | — |
+| [0x32680](0x32680.c) | `plt_dfb_layer_get_primary_context` | 0x3d70c 的过程链接表入口，通过槽 0xbed34 转发到 dfb\_layer\_get\_primary\_context，本件定义在 0x52a90。 | 已注释、重点复核 | conditional 0x3268c 通过 PLT 间接跳转 重定位指向本件 0x52a90，实际绑定由动态链接器决定 |
 | [0x32694](0x32694.c) | `<EXTERNAL>::fusion_reactor_dispatch` | 通过过程链接表转发对 fusion\_reactor\_dispatch 的调用。 | 已注释 | — |
 | [0x326a0](0x326a0.c) | `dfb_surface_pool_notify` | 通过过程链接表转发对 dfb\_surface\_pool\_notify 的调用。 | 已注释 | — |
 | [0x326ac](0x326ac.c) | `DirectFB::IDataBuffer_Real::PutData` | 通过过程链接表转发对 DirectFB::IDataBuffer\_Real::PutData 的调用。 | 已注释 | — |
@@ -786,6 +820,7 @@
 | [0x327a0](0x327a0.c) | `dfb_system_videoram_length` | 通过过程链接表转发对 dfb\_system\_videoram\_length 的调用。 | 已注释 | — |
 | [0x327ac](0x327ac.c) | `CoreGraphicsStateClient_DrawLines` | 通过过程链接表转发对 CoreGraphicsStateClient\_DrawLines 的调用。 | 已注释 | — |
 | [0x327b8](0x327b8.c) | `DirectFB::IGraphicsState_Requestor::TileBlit` | 通过过程链接表转发对 DirectFB::IGraphicsState\_Requestor::TileBlit 的调用。 | 已注释 | — |
+| [0x327c4](0x327c4.c) | `plt_dfb_screen_set_output_config` | 0x40408 的过程链接表入口，通过槽 0xbed98 转发到 dfb\_screen\_set\_output\_config，本件定义在 0x555b8。 | 已注释、重点复核 | conditional 0x327d0 通过 PLT 间接跳转 重定位指向本件 0x555b8，实际绑定由动态链接器决定 |
 | [0x327d4](0x327d4.c) | `<EXTERNAL>::chdir` | 通过过程链接表转发对 chdir 的调用。 | 已注释 | — |
 | [0x327e0](0x327e0.c) | `DirectFB::IWindow_Requestor::Repaint` | 通过过程链接表转发对 DirectFB::IWindow\_Requestor::Repaint 的调用。 | 已注释 | — |
 | [0x327ec](0x327ec.c) | `DirectFB::ICoreSlave_Real::PutData` | 通过过程链接表转发对 DirectFB::ICoreSlave\_Real::PutData 的调用。 | 已注释 | — |
@@ -804,11 +839,13 @@
 | [0x32888](0x32888.c) | `CoreSurfaceClient_Deinit_Dispatch` | 通过过程链接表转发对 CoreSurfaceClient\_Deinit\_Dispatch 的调用。 | 已注释 | — |
 | [0x32894](0x32894.c) | `DirectFB::IWindow_Real::Bind` | 通过过程链接表转发对 DirectFB::IWindow\_Real::Bind 的调用。 | 已注释 | — |
 | [0x328a0](0x328a0.c) | `CoreWindowStack_Init_Dispatch` | 通过过程链接表转发对 CoreWindowStack\_Init\_Dispatch 的调用。 | 已注释 | — |
+| [0x328ac](0x328ac.c) | `plt_dfb_window_change_options` | 0x441ec 的过程链接表入口，通过槽 0xbede4 转发到 dfb\_window\_change\_options，本件定义在 0x5ddf8。 | 已注释、重点复核 | conditional 0x328b8 通过 PLT 间接跳转 重定位指向本件 0x5ddf8，实际绑定由动态链接器决定 |
 | [0x328bc](0x328bc.c) | `CoreLayerRegion_FlipUpdateStereo` | 通过过程链接表转发对 CoreLayerRegion\_FlipUpdateStereo 的调用。 | 已注释 | — |
 | [0x328c8](0x328c8.c) | `DataBuffer_WaitForDataWithTimeout` | 通过过程链接表转发对 DataBuffer\_WaitForDataWithTimeout 的调用。 | 已注释 | — |
 | [0x328d4](0x328d4.c) | `DirectFB::IGraphicsState_Requestor::SetSrcColorKey` | 通过过程链接表转发对 DirectFB::IGraphicsState\_Requestor::SetSrcColorKey 的调用。 | 已注释 | — |
 | [0x328e0](0x328e0.c) | `DirectFB::ICore_Requestor::GetSurface` | 通过过程链接表转发对 DirectFB::ICore\_Requestor::GetSurface 的调用。 | 已注释 | — |
 | [0x328ec](0x328ec.c) | `<EXTERNAL>::std::__detail::_List_node_base::_M_hook` | 通过过程链接表转发对 std::\_\_detail::\_List\_node\_base::\_M\_hook 的调用。 | 已注释 | — |
+| [0x328f8](0x328f8.c) | `plt_dfb_layer_context_set_screenrectangle` | 0x3eb78 的过程链接表入口，通过槽 0xbedfc 转发到 dfb\_layer\_context\_set\_screenrectangle，本件定义在 0x51a00。 | 已注释、重点复核 | conditional 0x32904 通过 PLT 间接跳转 重定位指向本件 0x51a00，实际绑定由动态链接器决定 |
 | [0x32908](0x32908.c) | `CoreSurface_PreLockBuffer3` | 通过过程链接表转发对 CoreSurface\_PreLockBuffer3 的调用。 | 已注释 | — |
 | [0x32914](0x32914.c) | `CoreWindow_SetOpaque` | 通过过程链接表转发对 CoreWindow\_SetOpaque 的调用。 | 已注释 | — |
 | [0x32920](0x32920.c) | `<EXTERNAL>::direct_kill` | 通过过程链接表转发对 direct\_kill 的调用。 | 已注释 | — |
@@ -869,6 +906,7 @@
 | [0x32bfc](0x32bfc.c) | `dfb_system_surface_data_destroy` | 通过过程链接表转发对 dfb\_system\_surface\_data\_destroy 的调用。 | 已注释 | — |
 | [0x32c08](0x32c08.c) | `DirectFB::IWindow_Real::UngrabKey` | 通过过程链接表转发对 DirectFB::IWindow\_Real::UngrabKey 的调用。 | 已注释 | — |
 | [0x32c14](0x32c14.c) | `dfb_layer_context_activate` | 通过过程链接表转发对 dfb\_layer\_context\_activate 的调用。 | 已注释 | — |
+| [0x32c20](0x32c20.c) | `plt_dfb_windowstack_set_background_image` | 0x44e9c 的过程链接表入口，通过槽 0xbeefc 转发到 dfb\_windowstack\_set\_background\_image，本件定义在 0x5ee78。 | 已注释、重点复核 | conditional 0x32c2c 通过 PLT 间接跳转 重定位指向本件 0x5ee78，实际绑定由动态链接器决定 |
 | [0x32c30](0x32c30.c) | `<EXTERNAL>::fusion_vector_remove` | 通过过程链接表转发对 fusion\_vector\_remove 的调用。 | 已注释 | — |
 | [0x32c3c](0x32c3c.c) | `Core_Resource_UpdateSurface` | 通过过程链接表转发对 Core\_Resource\_UpdateSurface 的调用。 | 已注释 | — |
 | [0x32c4c](0x32c4c.c) | `<EXTERNAL>::memmove` | 通过过程链接表转发对 memmove 的调用。 | 已注释 | — |
@@ -943,6 +981,7 @@
 | [0x32fd4](0x32fd4.c) | `dfb_screen_suspend` | 通过过程链接表转发对 dfb\_screen\_suspend 的调用。 | 已注释 | — |
 | [0x32ff0](0x32ff0.c) | `DirectFB::ILayerContext_Real::SetStereoDepth` | 通过过程链接表转发对 DirectFB::ILayerContext\_Real::SetStereoDepth 的调用。 | 已注释 | — |
 | [0x32ffc](0x32ffc.c) | `DirectFB::IWindow_Requestor::GetSurface` | 通过过程链接表转发对 DirectFB::IWindow\_Requestor::GetSurface 的调用。 | 已注释 | — |
+| [0x33008](0x33008.c) | `plt_dfb_layer_context_set_screenlocation` | 0x3eb70 的过程链接表入口，通过槽 0xbf03c 转发到 dfb\_layer\_context\_set\_screenlocation，本件定义在 0x5198c。 | 已注释、重点复核 | conditional 0x33014 通过 PLT 间接跳转 重定位指向本件 0x5198c，实际绑定由动态链接器决定 |
 | [0x33018](0x33018.c) | `DirectFB::IWindow_Real::Unbind` | 通过过程链接表转发对 DirectFB::IWindow\_Real::Unbind 的调用。 | 已注释 | — |
 | [0x33024](0x33024.c) | `dfb_clip_triangle` | 通过过程链接表转发对 dfb\_clip\_triangle 的调用。 | 已注释 | — |
 | [0x33044](0x33044.c) | `dfb_screen_get_encoder_config` | 通过过程链接表转发对 dfb\_screen\_get\_encoder\_config 的调用。 | 已注释 | — |
@@ -966,6 +1005,7 @@
 | [0x33130](0x33130.c) | `CoreInputDevice_Deinit_Dispatch` | 通过过程链接表转发对 CoreInputDevice\_Deinit\_Dispatch 的调用。 | 已注释 | — |
 | [0x3314c](0x3314c.c) | `DirectFB::IWindow_Requestor::SetColorKey` | 通过过程链接表转发对 DirectFB::IWindow\_Requestor::SetColorKey 的调用。 | 已注释 | — |
 | [0x3315c](0x3315c.c) | `dfb_layer_context_lock` | 通过过程链接表转发对 dfb\_layer\_context\_lock 的调用。 | 已注释 | — |
+| [0x33168](0x33168.c) | `plt_dfb_windowstack_set_background_color` | 0x44ea4 的过程链接表入口，通过槽 0xbf0a8 转发到 dfb\_windowstack\_set\_background\_color，本件定义在 0x5ef08。 | 已注释、重点复核 | conditional 0x33174 通过 PLT 间接跳转 重定位指向本件 0x5ef08，实际绑定由动态链接器决定 |
 | [0x33178](0x33178.c) | `CoreInputHub_Create` | 通过过程链接表转发对 CoreInputHub\_Create 的调用。 | 已注释 | — |
 | [0x33184](0x33184.c) | `gGetDriverInfo` | 通过过程链接表转发对 gGetDriverInfo 的调用。 | 已注释 | — |
 | [0x33194](0x33194.c) | `dfb_surface_buffer_unlock` | 通过过程链接表转发对 dfb\_surface\_buffer\_unlock 的调用。 | 已注释 | — |
@@ -976,6 +1016,11 @@
 | [0x331e0](0x331e0.c) | `DirectFB::ILayer_Real::GetPrimaryContext` | 通过过程链接表转发对 DirectFB::ILayer\_Real::GetPrimaryContext 的调用。 | 已注释 | — |
 | [0x331ec](0x331ec.c) | `stack_containers_attach_device` | 通过过程链接表转发对 stack\_containers\_attach\_device 的调用。 | 已注释 | — |
 | [0x331f8](0x331f8.c) | `<EXTERNAL>::munmap` | 通过过程链接表转发对 munmap 的调用。 | 已注释 | — |
+
+<a id="range-1000"></a>
+
+| 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
+| --- | --- | --- | --- | --- |
 | [0x33204](0x33204.c) | `dfb_gfxcard_state_check` | 通过过程链接表转发对 dfb\_gfxcard\_state\_check 的调用。 | 已注释 | — |
 | [0x33210](0x33210.c) | `dfb_font_manager_destroy` | 通过过程链接表转发对 dfb\_font\_manager\_destroy 的调用。 | 已注释 | — |
 | [0x3321c](0x3321c.c) | `DirectFB::IDataBuffer_Real::WaitForData` | 通过过程链接表转发对 DirectFB::IDataBuffer\_Real::WaitForData 的调用。 | 已注释 | — |
@@ -990,9 +1035,11 @@
 | [0x3328c](0x3328c.c) | `CoreGraphicsState_SetDestination` | 通过过程链接表转发对 CoreGraphicsState\_SetDestination 的调用。 | 已注释 | — |
 | [0x33298](0x33298.c) | `dfb_input_device_at` | 通过过程链接表转发对 dfb\_input\_device\_at 的调用。 | 已注释 | — |
 | [0x332a4](0x332a4.c) | `DirectFB::IWindowStack_Requestor::CursorSetAcceleration` | 通过过程链接表转发对 DirectFB::IWindowStack\_Requestor::CursorSetAcceleration 的调用。 | 已注释 | — |
+| [0x332b0](0x332b0.c) | `plt_dfb_input_device_reload_keymap` | 0x3cf64 的过程链接表入口，通过槽 0xbf110 转发到 dfb\_input\_device\_reload\_keymap，本件定义在 0x504c0。 | 已注释、重点复核 | conditional 0x332bc 通过 PLT 间接跳转 重定位指向本件 0x504c0，实际绑定由动态链接器决定 |
 | [0x332c0](0x332c0.c) | `<EXTERNAL>::fusion_object_pool_destroy` | 通过过程链接表转发对 fusion\_object\_pool\_destroy 的调用。 | 已注释 | — |
 | [0x332cc](0x332cc.c) | `CoreGraphicsStateClient_Deinit` | 通过过程链接表转发对 CoreGraphicsStateClient\_Deinit 的调用。 | 已注释 | — |
 | [0x332d8](0x332d8.c) | `dfb_layer_context_remove_region` | 通过过程链接表转发对 dfb\_layer\_context\_remove\_region 的调用。 | 已注释 | — |
+| [0x332f4](0x332f4.c) | `plt_dfb_window_request_focus` | 0x440d0 的过程链接表入口，通过槽 0xbf124 转发到 dfb\_window\_request\_focus，本件定义在 0x5e520。 | 已注释、重点复核 | conditional 0x33300 通过 PLT 间接跳转 重定位指向本件 0x5e520，实际绑定由动态链接器决定 |
 | [0x33304](0x33304.c) | `dfb_window_set_bounds` | 通过过程链接表转发对 dfb\_window\_set\_bounds 的调用。 | 已注释 | — |
 | [0x33310](0x33310.c) | `DirectFB::ILayerContext_Requestor::SetOpacity` | 通过过程链接表转发对 DirectFB::ILayerContext\_Requestor::SetOpacity 的调用。 | 已注释 | — |
 | [0x3331c](0x3331c.c) | `dfb_wm_grab` | 通过过程链接表转发对 dfb\_wm\_grab 的调用。 | 已注释 | — |
@@ -1001,6 +1048,7 @@
 | [0x33340](0x33340.c) | `CoreScreen_SetMixerConfig` | 通过过程链接表转发对 CoreScreen\_SetMixerConfig 的调用。 | 已注释 | — |
 | [0x3334c](0x3334c.c) | `DirectFB::IWindowStack_Requestor::BackgroundSetImage` | 通过过程链接表转发对 DirectFB::IWindowStack\_Requestor::BackgroundSetImage 的调用。 | 已注释 | — |
 | [0x33358](0x33358.c) | `IDirectFBSurface_Destruct` | 通过过程链接表转发对 IDirectFBSurface\_Destruct 的调用。 | 已注释 | — |
+| [0x33364](0x33364.c) | `plt_dfb_screen_test_output_config` | 0x40400 的过程链接表入口，通过槽 0xbf148 转发到 dfb\_screen\_test\_output\_config，本件定义在 0x55590。 | 已注释、重点复核 | conditional 0x33370 通过 PLT 间接跳转 重定位指向本件 0x55590，实际绑定由动态链接器决定 |
 | [0x33374](0x33374.c) | `<EXTERNAL>::snprintf` | 通过过程链接表转发对 snprintf 的调用。 | 已注释 | — |
 | [0x33380](0x33380.c) | `DirectFB::IWindow_Requestor::SetColor` | 通过过程链接表转发对 DirectFB::IWindow\_Requestor::SetColor 的调用。 | 已注释 | — |
 | [0x3338c](0x3338c.c) | `<EXTERNAL>::fread` | 通过过程链接表转发对 fread 的调用。 | 已注释 | — |
@@ -1016,11 +1064,6 @@
 | [0x33418](0x33418.c) | `<EXTERNAL>::direct_thread_testcancel` | 通过过程链接表转发对 direct\_thread\_testcancel 的调用。 | 已注释 | — |
 | [0x33424](0x33424.c) | `DirectFB::ICoreSlave_Requestor::GetData` | 通过过程链接表转发对 DirectFB::ICoreSlave\_Requestor::GetData 的调用。 | 已注释 | — |
 | [0x33430](0x33430.c) | `DirectFB::IGraphicsState_Real::SetDrawingFlags` | 通过过程链接表转发对 DirectFB::IGraphicsState\_Real::SetDrawingFlags 的调用。 | 已注释 | — |
-
-<a id="range-1000"></a>
-
-| 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
-| --- | --- | --- | --- | --- |
 | [0x3343c](0x3343c.c) | `IDirectFBDisplayLayer_Construct` | 通过过程链接表转发对 IDirectFBDisplayLayer\_Construct 的调用。 | 已注释 | — |
 | [0x33448](0x33448.c) | `dfb_wm_update_stack` | 通过过程链接表转发对 dfb\_wm\_update\_stack 的调用。 | 已注释 | — |
 | [0x33454](0x33454.c) | `<EXTERNAL>::direct_mutex_lock` | 通过过程链接表转发对 direct\_mutex\_lock 的调用。 | 已注释 | — |
@@ -1034,6 +1077,7 @@
 | [0x334c4](0x334c4.c) | `dfb_gfxcard_drawrectangle` | 通过过程链接表转发对 dfb\_gfxcard\_drawrectangle 的调用。 | 已注释 | — |
 | [0x334d0](0x334d0.c) | `dfb_palette_equal` | 通过过程链接表转发对 dfb\_palette\_equal 的调用。 | 已注释 | — |
 | [0x334dc](0x334dc.c) | `DirectFB::IWindow_Requestor::SetStacking` | 通过过程链接表转发对 DirectFB::IWindow\_Requestor::SetStacking 的调用。 | 已注释 | — |
+| [0x334e8](0x334e8.c) | `plt_dfb_layer_get_current_output_field` | 0x3d71c 的过程链接表入口，通过槽 0xbf1c4 转发到 dfb\_layer\_get\_current\_output\_field，本件定义在 0x52c80。 | 已注释、重点复核 | conditional 0x334f4 通过 PLT 间接跳转 重定位指向本件 0x52c80，实际绑定由动态链接器决定 |
 | [0x334f8](0x334f8.c) | `<EXTERNAL>::direct_snprintf` | 通过过程链接表转发对 direct\_snprintf 的调用。 | 已注释 | — |
 | [0x33504](0x33504.c) | `<EXTERNAL>::direct_hash_insert` | 通过过程链接表转发对 direct\_hash\_insert 的调用。 | 已注释 | — |
 | [0x33510](0x33510.c) | `DirectFB::IGraphicsState_Requestor::Flush` | 通过过程链接表转发对 DirectFB::IGraphicsState\_Requestor::Flush 的调用。 | 已注释 | — |
@@ -1049,6 +1093,7 @@
 | [0x3359c](0x3359c.c) | `dfb_gfxcard_flush_texture_cache` | 通过过程链接表转发对 dfb\_gfxcard\_flush\_texture\_cache 的调用。 | 已注释 | — |
 | [0x335a8](0x335a8.c) | `dfb_gfxcard_get_driver_info` | 通过过程链接表转发对 dfb\_gfxcard\_get\_driver\_info 的调用。 | 已注释 | — |
 | [0x335b4](0x335b4.c) | `dfb_gfxcard_start_drawing` | 通过过程链接表转发对 dfb\_gfxcard\_start\_drawing 的调用。 | 已注释 | — |
+| [0x335c0](0x335c0.c) | `plt_dfb_layer_context_set_stereo_depth` | 0x3eba4 的过程链接表入口，通过槽 0xbf208 转发到 dfb\_layer\_context\_set\_stereo\_depth，本件定义在 0x512e8。 | 已注释、重点复核 | conditional 0x335cc 通过 PLT 间接跳转 重定位指向本件 0x512e8，实际绑定由动态链接器决定 |
 | [0x335d0](0x335d0.c) | `CoreGraphicsState_SetIndexTranslation` | 通过过程链接表转发对 CoreGraphicsState\_SetIndexTranslation 的调用。 | 已注释 | — |
 | [0x335dc](0x335dc.c) | `dfb_palette_generate_rgb121_map` | 通过过程链接表转发对 dfb\_palette\_generate\_rgb121\_map 的调用。 | 已注释 | — |
 | [0x335e8](0x335e8.c) | `DirectFB::IWindow_Real::Restack` | 通过过程链接表转发对 DirectFB::IWindow\_Real::Restack 的调用。 | 已注释 | — |
@@ -1062,6 +1107,7 @@
 | [0x3364c](0x3364c.c) | `DirectFB::ISurface_Real::SetField` | 通过过程链接表转发对 DirectFB::ISurface\_Real::SetField 的调用。 | 已注释 | — |
 | [0x33658](0x33658.c) | `DirectFB::ISurface_Requestor::PreLockBuffer` | 通过过程链接表转发对 DirectFB::ISurface\_Requestor::PreLockBuffer 的调用。 | 已注释 | — |
 | [0x33668](0x33668.c) | `dfb_config_set` | 通过过程链接表转发对 dfb\_config\_set 的调用。 | 已注释 | — |
+| [0x33674](0x33674.c) | `plt_dfb_graphics_state_create` | 0x3825c 的过程链接表入口，通过槽 0xbf240 转发到 dfb\_graphics\_state\_create，本件定义在 0x4e840。 | 已注释、重点复核 | conditional 0x33680 通过 PLT 间接跳转 重定位指向本件 0x4e840，实际绑定由动态链接器决定 |
 | [0x33684](0x33684.c) | `DirectFB::IDataBuffer_Requestor::PeekData` | 通过过程链接表转发对 DirectFB::IDataBuffer\_Requestor::PeekData 的调用。 | 已注释 | — |
 | [0x33690](0x33690.c) | `DirectFB::IWindow_Requestor::AllowFocus` | 通过过程链接表转发对 DirectFB::IWindow\_Requestor::AllowFocus 的调用。 | 已注释 | — |
 | [0x3369c](0x3369c.c) | `dfb_state_set_source_2` | 通过过程链接表转发对 dfb\_state\_set\_source\_2 的调用。 | 已注释 | — |
@@ -1103,11 +1149,13 @@
 | [0x3386c](0x3386c.c) | `<EXTERNAL>::fusion_stop_dispatcher` | 通过过程链接表转发对 fusion\_stop\_dispatcher 的调用。 | 已注释 | — |
 | [0x33878](0x33878.c) | `DirectFB::CoreSurfaceDispatch__Dispatch` | 通过过程链接表转发对 DirectFB::CoreSurfaceDispatch\_\_Dispatch 的调用。 | 已注释 | — |
 | [0x33884](0x33884.c) | `DirectFB::ILayerContext_Real::SetColorAdjustment` | 通过过程链接表转发对 DirectFB::ILayerContext\_Real::SetColorAdjustment 的调用。 | 已注释 | — |
+| [0x33890](0x33890.c) | `plt_dfb_windowstack_set_background_color_index` | 0x44eac 的过程链接表入口，通过槽 0xbf2ec 转发到 dfb\_windowstack\_set\_background\_color\_index，本件定义在 0x5ef6c。 | 已注释、重点复核 | conditional 0x3389c 通过 PLT 间接跳转 重定位指向本件 0x5ef6c，实际绑定由动态链接器决定 |
 | [0x338a4](0x338a4.c) | `<EXTERNAL>::fusion_object_destroy` | 通过过程链接表转发对 fusion\_object\_destroy 的调用。 | 已注释 | — |
 | [0x338b0](0x338b0.c) | `DirectFB::IScreen_Requestor::GetScreenSize` | 通过过程链接表转发对 DirectFB::IScreen\_Requestor::GetScreenSize 的调用。 | 已注释 | — |
 | [0x338bc](0x338bc.c) | `DirectFB::IScreen_Real::TestEncoderConfig` | 通过过程链接表转发对 DirectFB::IScreen\_Real::TestEncoderConfig 的调用。 | 已注释 | — |
 | [0x338c8](0x338c8.c) | `dfb_surface_clear_buffers` | 通过过程链接表转发对 dfb\_surface\_clear\_buffers 的调用。 | 已注释 | — |
 | [0x338d4](0x338d4.c) | `DirectFB::IGraphicsState_Real::SetSource` | 通过过程链接表转发对 DirectFB::IGraphicsState\_Real::SetSource 的调用。 | 已注释 | — |
+| [0x338e0](0x338e0.c) | `plt_CoreGraphicsState_Flush` | 0x3c37c 的过程链接表入口，通过槽 0xbf304 转发到 CoreGraphicsState\_Flush，本件定义在 0x3aa7c。 | 已注释、重点复核 | conditional 0x338ec 通过 PLT 间接跳转 重定位指向本件 0x3aa7c，实际绑定由动态链接器决定 |
 | [0x33900](0x33900.c) | `IDirectFBWindow_Construct` | 通过过程链接表转发对 IDirectFBWindow\_Construct 的调用。 | 已注释 | — |
 | [0x3390c](0x3390c.c) | `DirectFB::IGraphicsState_Real::StretchBlit` | 通过过程链接表转发对 DirectFB::IGraphicsState\_Real::StretchBlit 的调用。 | 已注释 | — |
 | [0x33928](0x33928.c) | `DirectFB::IGraphicsState_Real::SetDestination` | 通过过程链接表转发对 DirectFB::IGraphicsState\_Real::SetDestination 的调用。 | 已注释 | — |
@@ -1115,6 +1163,7 @@
 | [0x33940](0x33940.c) | `DirectFB::ICore_Real::Register` | 通过过程链接表转发对 DirectFB::ICore\_Real::Register 的调用。 | 已注释 | — |
 | [0x3394c](0x3394c.c) | `DirectFB::ILayerContext_Requestor::FindWindow` | 通过过程链接表转发对 DirectFB::ILayerContext\_Requestor::FindWindow 的调用。 | 已注释 | — |
 | [0x33958](0x33958.c) | `DirectFB::IWindowStack_Real::RepaintAll` | 通过过程链接表转发对 DirectFB::IWindowStack\_Real::RepaintAll 的调用。 | 已注释 | — |
+| [0x33964](0x33964.c) | `plt_dfb_screen_test_encoder_config` | 0x403f0 的过程链接表入口，通过槽 0xbf32c 转发到 dfb\_screen\_test\_encoder\_config，本件定义在 0x554c0。 | 已注释、重点复核 | conditional 0x33970 通过 PLT 间接跳转 重定位指向本件 0x554c0，实际绑定由动态链接器决定 |
 | [0x33974](0x33974.c) | `DirectFB::ICore_Requestor::ClipboardSet` | 通过过程链接表转发对 DirectFB::ICore\_Requestor::ClipboardSet 的调用。 | 已注释 | — |
 | [0x33980](0x33980.c) | `IDirectFBDataBuffer_Streamed_Construct` | 通过过程链接表转发对 IDirectFBDataBuffer\_Streamed\_Construct 的调用。 | 已注释 | — |
 | [0x3398c](0x3398c.c) | `<EXTERNAL>::direct_trace_print_stacks` | 通过过程链接表转发对 direct\_trace\_print\_stacks 的调用。 | 已注释 | — |
@@ -1245,7 +1294,7 @@
 | [0x38218](0x38218.c) | `FUN_00038218` | 功能未能确认；可见对 DirectFB::CoreDFBDispatch\_\_Dispatch 的调用。 | 待确认 | — |
 | [0x38240](0x38240.c) | `DirectFB::ICore_Real::Register` | 功能未能确认；可见对 Core\_GetIdentity、fusion\_get\_fusionee\_path 的调用。 | 待确认 | — |
 | [0x38254](0x38254.c) | `DirectFB::ICore_Real::CreatePalette` | 将调用转交给 dfb\_palette\_create。 | 已注释 | — |
-| [0x3825c](0x3825c.c) | `DirectFB::ICore_Real::CreateState` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x3825c](0x3825c.c) | `DirectFB::ICore_Real::CreateState` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x33674 尾跳到 dfb\_graphics\_state\_create，本件目标 0x4e840。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x38264](0x38264.c) | `DirectFB::ICore_Real::WaitIdle` | 将调用转交给 dfb\_gfxcard\_sync，不传入参数。 | 已注释 | — |
 | [0x38268](0x38268.c) | `DirectFB::ICore_Real::CreateImageProvider` | 功能未能确认；可见对 direct\_calloc、direct\_messages\_warn 的调用。 | 待确认 | — |
 | [0x38320](0x38320.c) | `DirectFB::ICore_Real::AllowSurface` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
@@ -1379,11 +1428,11 @@
 | [0x3c27c](0x3c27c.c) | `DirectFB::IGraphicsState_Real::Flush` | 功能未能确认；可见对 dfb\_gfxcard\_flush 的调用。 | 待确认 | — |
 | [0x3c2c0](0x3c2c0.c) | `CoreGraphicsStateClient_Init` | 功能未能确认；可见对 CoreDFB\_CreateState、direct\_mutex\_lock 的调用。 | 待确认 | — |
 | [0x3c30c](0x3c30c.c) | `CoreGraphicsStateClient_Deinit` | 功能未能确认；可见对 fusion\_ref\_down、direct\_mutex\_lock 的调用。 | 待确认 | — |
-| [0x3c37c](0x3c37c.c) | `CoreGraphicsStateClient_Flush` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x3c37c](0x3c37c.c) | `CoreGraphicsStateClient_Flush` | 从首参数 +0xc 取出转发对象，保留 r1 至 r3，经 0x338e0 尾跳到 CoreGraphicsState\_Flush，本件目标 0x3aa7c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x3c384](0x3c384.c) | `CoreGraphicsStateClient_FlushAll` | 功能未能确认；可见对 direct\_mutex\_lock、CoreGraphicsStateClient\_Flush 的调用。 | 待确认 | — |
 | [0x3c3bc](0x3c3bc.c) | `CoreGraphicsStateClient_FlushAllDst` | 功能未能确认；可见对 direct\_mutex\_lock、CoreGraphicsStateClient\_Flush 的调用。 | 待确认 | — |
-| [0x3c408](0x3c408.c) | `CoreGraphicsStateClient_ReleaseSource` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x3c410](0x3c410.c) | `CoreGraphicsStateClient_SetColorAndIndex` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x3c408](0x3c408.c) | `CoreGraphicsStateClient_ReleaseSource` | 从首参数 +0xc 取出转发对象，保留 r1 至 r3，经 0x300c4 尾跳到 CoreGraphicsState\_ReleaseSource，本件目标 0x3aad8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3c410](0x3c410.c) | `CoreGraphicsStateClient_SetColorAndIndex` | 从首参数 +0xc 取出转发对象，保留 r1 至 r3，经 0x3220c 尾跳到 CoreGraphicsState\_SetColorAndIndex，本件目标 0x3a0b8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x3c418](0x3c418.c) | `CoreGraphicsStateClient_SetState` | 功能未能确认；可见对 CoreGraphicsState\_SetDrawingFlags、CoreGraphicsState\_SetBlittingFlags 的调用。 | 待确认 | — |
 | [0x3c5d4](0x3c5d4.c) | `CoreGraphicsStateClient_Update` | 功能未能确认；可见对 CoreGraphicsStateClient\_SetState 的调用。 | 待确认 | — |
 | [0x3c694](0x3c694.c) | `CoreGraphicsStateClient_DrawRectangles` | 功能未能确认；可见对 dfb\_core\_is\_master、CoreGraphicsStateClient\_Update 的调用。 | 待确认 | — |
@@ -1408,9 +1457,9 @@
 | [0x3ce90](0x3ce90.c) | `CoreInputDevice_Deinit_Dispatch` | 将调用转交给 fusion\_call\_destroy，不传入参数。 | 已注释 | — |
 | [0x3ce94](0x3ce94.c) | `DirectFB::CoreInputDeviceDispatch__Dispatch` | 功能未能确认；可见对 Core\_PushIdentity、IInputDevice\_Real::ReloadKeymap 的调用。 | 待确认 | — |
 | [0x3cf34](0x3cf34.c) | `FUN_0003cf34` | 功能未能确认；可见对 DirectFB::CoreInputDeviceDispatch\_\_Dispatch 的调用。 | 待确认 | — |
-| [0x3cf5c](0x3cf5c.c) | `DirectFB::IInputDevice_Real::SetKeymapEntry` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x3cf64](0x3cf64.c) | `DirectFB::IInputDevice_Real::ReloadKeymap` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x3cf6c](0x3cf6c.c) | `DirectFB::IInputDevice_Real::SetConfiguration` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x3cf5c](0x3cf5c.c) | `DirectFB::IInputDevice_Real::SetKeymapEntry` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31a58 尾跳到 dfb\_input\_device\_set\_keymap\_entry，本件目标 0x5047c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3cf64](0x3cf64.c) | `DirectFB::IInputDevice_Real::ReloadKeymap` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x332b0 尾跳到 dfb\_input\_device\_reload\_keymap，本件目标 0x504c0。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3cf6c](0x3cf6c.c) | `DirectFB::IInputDevice_Real::SetConfiguration` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x30ab0 尾跳到 dfb\_input\_device\_set\_configuration，本件目标 0x50588。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x3cf74](0x3cf74.c) | `DirectFB::ILayer_Requestor::ActivateContext` | 功能未能确认；可见对 fusion\_call\_execute3、direct\_messages\_derror 的调用。 | 待确认 | — |
 | [0x3cfec](0x3cfec.c) | `DirectFB::ILayer_Requestor::GetCurrentOutputField` | 功能未能确认；可见对 fusion\_call\_execute3、direct\_messages\_derror 的调用。 | 待确认 | — |
 | [0x3d06c](0x3d06c.c) | `DirectFB::ILayer_Requestor::SetLevel` | 功能未能确认；可见对 fusion\_call\_execute3、direct\_messages\_derror 的调用。 | 待确认 | — |
@@ -1428,10 +1477,10 @@
 | [0x3d528](0x3d528.c) | `DirectFB::CoreLayerDispatch__Dispatch` | 功能未能确认；可见对 Core\_PushIdentity、ILayer\_Real::CreateContext 的调用。 | 待确认 | — |
 | [0x3d6d8](0x3d6d8.c) | `FUN_0003d6d8` | 功能未能确认；可见对 DirectFB::CoreLayerDispatch\_\_Dispatch 的调用。 | 待确认 | — |
 | [0x3d700](0x3d700.c) | `DirectFB::ILayer_Real::CreateContext` | 将调用转交给 dfb\_layer\_create\_context。 | 已注释 | — |
-| [0x3d70c](0x3d70c.c) | `DirectFB::ILayer_Real::GetPrimaryContext` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x3d70c](0x3d70c.c) | `DirectFB::ILayer_Real::GetPrimaryContext` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x32680 尾跳到 dfb\_layer\_get\_primary\_context，本件目标 0x52a90。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x3d714](0x3d714.c) | `DirectFB::ILayer_Real::ActivateContext` | 将调用转交给 dfb\_layer\_activate\_context。 | 已注释 | — |
-| [0x3d71c](0x3d71c.c) | `DirectFB::ILayer_Real::GetCurrentOutputField` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x3d724](0x3d724.c) | `DirectFB::ILayer_Real::SetLevel` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x3d71c](0x3d71c.c) | `DirectFB::ILayer_Real::GetCurrentOutputField` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x334e8 尾跳到 dfb\_layer\_get\_current\_output\_field，本件目标 0x52c80。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3d724](0x3d724.c) | `DirectFB::ILayer_Real::SetLevel` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x310c0 尾跳到 dfb\_layer\_set\_level，本件目标 0x52cc0。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x3d72c](0x3d72c.c) | `DirectFB::ILayer_Real::WaitVSync` | 将调用转交给 dfb\_layer\_wait\_vsync。 | 已注释 | — |
 | [0x3d734](0x3d734.c) | `DirectFB::ILayerContext_Requestor::TestConfiguration` | 功能未能确认；可见对 fusion\_call\_execute3、direct\_messages\_derror 的调用。 | 待确认 | — |
 | [0x3d7e0](0x3d7e0.c) | `DirectFB::ILayerContext_Requestor::SetConfiguration` | 功能未能确认；可见对 fusion\_call\_execute3、direct\_messages\_derror 的调用。 | 待确认 | — |
@@ -1474,20 +1523,20 @@
 | [0x3e8ac](0x3e8ac.c) | `DirectFB::CoreLayerContextDispatch__Dispatch` | 功能未能确认；可见对 Core\_PushIdentity、ILayerContext\_Real::GetPrimaryRegion 的调用。 | 待确认 | — |
 | [0x3eadc](0x3eadc.c) | `FUN_0003eadc` | 功能未能确认；可见对 DirectFB::CoreLayerContextDispatch\_\_Dispatch 的调用。 | 待确认 | — |
 | [0x3eb20](0x3eb20.c) | `DirectFB::ILayerContext_Real::GetPrimaryRegion` | 将调用转交给 dfb\_layer\_context\_get\_primary\_region。 | 已注释 | — |
-| [0x3eb28](0x3eb28.c) | `DirectFB::ILayerContext_Real::TestConfiguration` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x3eb28](0x3eb28.c) | `DirectFB::ILayerContext_Real::TestConfiguration` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x30adc 尾跳到 dfb\_layer\_context\_test\_configuration，本件目标 0x5171c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x3eb30](0x3eb30.c) | `DirectFB::ILayerContext_Real::SetConfiguration` | 将调用转交给 dfb\_layer\_context\_set\_configuration。 | 已注释 | — |
 | [0x3eb38](0x3eb38.c) | `DirectFB::ILayerContext_Real::SetSrcColorKey` | 功能未能确认；可见对 dfb\_layer\_context\_set\_src\_colorkey 的调用。 | 待确认 | — |
 | [0x3eb50](0x3eb50.c) | `DirectFB::ILayerContext_Real::SetDstColorKey` | 功能未能确认；可见对 dfb\_layer\_context\_set\_dst\_colorkey 的调用。 | 待确认 | — |
-| [0x3eb68](0x3eb68.c) | `DirectFB::ILayerContext_Real::SetSourceRectangle` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x3eb70](0x3eb70.c) | `DirectFB::ILayerContext_Real::SetScreenLocation` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x3eb78](0x3eb78.c) | `DirectFB::ILayerContext_Real::SetScreenRectangle` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x3eb68](0x3eb68.c) | `DirectFB::ILayerContext_Real::SetSourceRectangle` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x310f8 尾跳到 dfb\_layer\_context\_set\_sourcerectangle，本件目标 0x518b8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3eb70](0x3eb70.c) | `DirectFB::ILayerContext_Real::SetScreenLocation` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x33008 尾跳到 dfb\_layer\_context\_set\_screenlocation，本件目标 0x5198c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3eb78](0x3eb78.c) | `DirectFB::ILayerContext_Real::SetScreenRectangle` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x328f8 尾跳到 dfb\_layer\_context\_set\_screenrectangle，本件目标 0x51a00。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x3eb80](0x3eb80.c) | `DirectFB::ILayerContext_Real::SetScreenPosition` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x3eb8c](0x3eb8c.c) | `DirectFB::ILayerContext_Real::SetOpacity` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x3eb94](0x3eb94.c) | `DirectFB::ILayerContext_Real::SetRotation` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x3eb9c](0x3eb9c.c) | `DirectFB::ILayerContext_Real::SetColorAdjustment` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x3eba4](0x3eba4.c) | `DirectFB::ILayerContext_Real::SetStereoDepth` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x3ebac](0x3ebac.c) | `DirectFB::ILayerContext_Real::SetFieldParity` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x3ebb4](0x3ebb4.c) | `DirectFB::ILayerContext_Real::SetClipRegions` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x3eb8c](0x3eb8c.c) | `DirectFB::ILayerContext_Real::SetOpacity` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2ffb8 尾跳到 dfb\_layer\_context\_set\_opacity，本件目标 0x51ae4。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3eb94](0x3eb94.c) | `DirectFB::ILayerContext_Real::SetRotation` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31470 尾跳到 dfb\_layer\_context\_set\_rotation，本件目标 0x51b4c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3eb9c](0x3eb9c.c) | `DirectFB::ILayerContext_Real::SetColorAdjustment` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x30a90 尾跳到 dfb\_layer\_context\_set\_coloradjustment，本件目标 0x51240。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3eba4](0x3eba4.c) | `DirectFB::ILayerContext_Real::SetStereoDepth` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x335c0 尾跳到 dfb\_layer\_context\_set\_stereo\_depth，本件目标 0x512e8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3ebac](0x3ebac.c) | `DirectFB::ILayerContext_Real::SetFieldParity` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x3241c 尾跳到 dfb\_layer\_context\_set\_field\_parity，本件目标 0x51b90。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x3ebb4](0x3ebb4.c) | `DirectFB::ILayerContext_Real::SetClipRegions` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x30488 尾跳到 dfb\_layer\_context\_set\_clip\_regions，本件目标 0x51be0。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x3ebbc](0x3ebbc.c) | `DirectFB::ILayerContext_Real::CreateWindow` | 功能未能确认；可见对 dfb\_core\_get\_window、Core\_GetIdentity 的调用。 | 待确认 | — |
 | [0x3ec58](0x3ec58.c) | `DirectFB::ILayerContext_Real::FindWindow` | 功能未能确认；可见对 dfb\_layer\_context\_find\_window 的调用。 | 待确认 | — |
 | [0x3ec74](0x3ec74.c) | `DirectFB::ILayerContext_Real::FindWindowByResourceID` | 功能未能确认；可见对 dfb\_layer\_context\_lock、dfb\_wm\_enum\_windows 的调用。 | 待确认 | — |
@@ -1502,7 +1551,7 @@
 | [0x3f01c](0x3f01c.c) | `DirectFB::CoreLayerRegionDispatch__Dispatch` | 功能未能确认；可见对 Core\_PushIdentity、ILayerRegion\_Real::FlipUpdate 的调用。 | 待确认 | — |
 | [0x3f148](0x3f148.c) | `FUN_0003f148` | 功能未能确认；可见对 DirectFB::CoreLayerRegionDispatch\_\_Dispatch 的调用。 | 待确认 | — |
 | [0x3f170](0x3f170.c) | `DirectFB::ILayerRegion_Real::GetSurface` | 将调用转交给 dfb\_layer\_region\_get\_surface。 | 已注释 | — |
-| [0x3f178](0x3f178.c) | `DirectFB::ILayerRegion_Real::FlipUpdate` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x3f178](0x3f178.c) | `DirectFB::ILayerRegion_Real::FlipUpdate` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31c08 尾跳到 dfb\_layer\_region\_flip\_update，本件目标 0x53a78。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x3f180](0x3f180.c) | `DirectFB::ILayerRegion_Real::FlipUpdateStereo` | 将调用转交给 dfb\_layer\_region\_flip\_update\_stereo。 | 已注释 | — |
 | [0x3f188](0x3f188.c) | `DirectFB::IPalette_Requestor::SetEntries` | 功能未能确认；可见对 direct\_malloc、direct\_messages\_warn 的调用。 | 待确认 | — |
 | [0x3f288](0x3f288.c) | `DirectFB::IPalette_Requestor::SetEntriesYUV` | 功能未能确认；可见对 direct\_malloc、direct\_messages\_warn 的调用。 | 待确认 | — |
@@ -1540,15 +1589,15 @@
 | [0x401b8](0x401b8.c) | `CoreScreen_Deinit_Dispatch` | 将调用转交给 fusion\_call\_destroy，不传入参数。 | 已注释 | — |
 | [0x401bc](0x401bc.c) | `DirectFB::CoreScreenDispatch__Dispatch` | 功能未能确认；可见对 Core\_PushIdentity、IScreen\_Real::SetPowerMode 的调用。 | 待确认 | — |
 | [0x4038c](0x4038c.c) | `FUN_0004038c` | 功能未能确认；可见对 DirectFB::CoreScreenDispatch\_\_Dispatch 的调用。 | 待确认 | — |
-| [0x403b4](0x403b4.c) | `DirectFB::IScreen_Real::SetPowerMode` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x403bc](0x403bc.c) | `DirectFB::IScreen_Real::WaitVSync` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x403b4](0x403b4.c) | `DirectFB::IScreen_Real::SetPowerMode` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x32394 尾跳到 dfb\_screen\_set\_powermode，本件目标 0x55344。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x403bc](0x403bc.c) | `DirectFB::IScreen_Real::WaitVSync` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x30ff0 尾跳到 dfb\_screen\_wait\_vsync，本件目标 0x55364。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x403c4](0x403c4.c) | `DirectFB::IScreen_Real::GetVSyncCount` | 功能未能确认；可见对 dfb\_screen\_get\_vsync\_count 的调用。 | 待确认 | — |
-| [0x403e0](0x403e0.c) | `DirectFB::IScreen_Real::TestMixerConfig` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x403e8](0x403e8.c) | `DirectFB::IScreen_Real::SetMixerConfig` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x403f0](0x403f0.c) | `DirectFB::IScreen_Real::TestEncoderConfig` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x403f8](0x403f8.c) | `DirectFB::IScreen_Real::SetEncoderConfig` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x40400](0x40400.c) | `DirectFB::IScreen_Real::TestOutputConfig` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x40408](0x40408.c) | `DirectFB::IScreen_Real::SetOutputConfig` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x403e0](0x403e0.c) | `DirectFB::IScreen_Real::TestMixerConfig` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31ad4 尾跳到 dfb\_screen\_test\_mixer\_config，本件目标 0x553ec。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x403e8](0x403e8.c) | `DirectFB::IScreen_Real::SetMixerConfig` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x30498 尾跳到 dfb\_screen\_set\_mixer\_config，本件目标 0x55414。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x403f0](0x403f0.c) | `DirectFB::IScreen_Real::TestEncoderConfig` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x33964 尾跳到 dfb\_screen\_test\_encoder\_config，本件目标 0x554c0。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x403f8](0x403f8.c) | `DirectFB::IScreen_Real::SetEncoderConfig` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31dcc 尾跳到 dfb\_screen\_set\_encoder\_config，本件目标 0x554e8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x40400](0x40400.c) | `DirectFB::IScreen_Real::TestOutputConfig` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x33364 尾跳到 dfb\_screen\_test\_output\_config，本件目标 0x55590。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x40408](0x40408.c) | `DirectFB::IScreen_Real::SetOutputConfig` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x327c4 尾跳到 dfb\_screen\_set\_output\_config，本件目标 0x555b8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x40410](0x40410.c) | `DirectFB::IScreen_Real::GetScreenSize` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x40418](0x40418.c) | `DirectFB::IScreen_Real::GetLayerDimension` | 将调用转交给 dfb\_screen\_get\_layer\_dimension。 | 已注释 | — |
 | [0x40420](0x40420.c) | `DirectFB::ISurface_Requestor::SetConfig` | 功能未能确认；可见对 memcpy、fusion\_call\_execute3 的调用。 | 待确认 | — |
@@ -1586,7 +1635,7 @@
 | [0x4168c](0x4168c.c) | `DirectFB::ISurface_Real::GetPalette` | 功能未能确认；可见对 fusion\_ref\_up 的调用。 | 待确认 | — |
 | [0x416b8](0x416b8.c) | `DirectFB::ISurface_Real::SetPalette` | 将调用转交给 dfb\_surface\_set\_palette。 | 已注释 | — |
 | [0x416c0](0x416c0.c) | `DirectFB::ISurface_Real::SetAlphaRamp` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x416d4](0x416d4.c) | `DirectFB::ISurface_Real::SetField` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x416d4](0x416d4.c) | `DirectFB::ISurface_Real::SetField` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2ff9c 尾跳到 dfb\_surface\_set\_field，本件目标 0x58e50。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x416dc](0x416dc.c) | `FUN_000416dc` | 功能未能确认；可见对 fusion\_ref\_stat、dfb\_gfxcard\_flush\_texture\_cache 的调用。 | 待确认 | — |
 | [0x4177c](0x4177c.c) | `DirectFB::ISurface_Real::PreLockBuffer` | 功能未能确认；可见对 fusion\_skirmish\_prevail、fusion\_skirmish\_dismiss 的调用。 | 待确认 | — |
 | [0x418a0](0x418a0.c) | `DirectFB::ISurface_Real::PreLockBuffer2` | 功能未能确认；可见对 fusion\_skirmish\_prevail、fusion\_skirmish\_dismiss 的调用。 | 待确认 | — |
@@ -1665,31 +1714,31 @@
 | [0x43ad8](0x43ad8.c) | `DirectFB::CoreWindowDispatch__Dispatch` | 功能未能确认；可见对 Core\_PushIdentity、IWindow\_Real::Repaint 的调用。 | 待确认 | — |
 | [0x43f98](0x43f98.c) | `FUN_00043f98` | 功能未能确认；可见对 DirectFB::CoreWindowDispatch\_\_Dispatch 的调用。 | 待确认 | — |
 | [0x43fc0](0x43fc0.c) | `DirectFB::IWindow_Real::AllowFocus` | 功能未能确认。 | 待确认 | — |
-| [0x43fe0](0x43fe0.c) | `DirectFB::IWindow_Real::Repaint` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x43fe0](0x43fe0.c) | `DirectFB::IWindow_Real::Repaint` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x308c8 尾跳到 dfb\_window\_repaint，本件目标 0x5e110。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x43fe8](0x43fe8.c) | `DirectFB::IWindow_Real::Restack` | 功能未能确认；可见对 dfb\_windowstack\_lock、dfb\_windowstack\_unlock 的调用。 | 待确认 | — |
 | [0x4403c](0x4403c.c) | `DirectFB::IWindow_Real::SetConfig` | 功能未能确认；可见对 dfb\_core\_get\_window、Core\_GetIdentity 的调用。 | 待确认 | — |
-| [0x440c0](0x440c0.c) | `DirectFB::IWindow_Real::Bind` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x440c0](0x440c0.c) | `DirectFB::IWindow_Real::Bind` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x314d0 尾跳到 dfb\_window\_bind，本件目标 0x5dbc8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x440c8](0x440c8.c) | `DirectFB::IWindow_Real::Unbind` | 将调用转交给 dfb\_window\_unbind。 | 已注释 | — |
-| [0x440d0](0x440d0.c) | `DirectFB::IWindow_Real::RequestFocus` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x440d8](0x440d8.c) | `DirectFB::IWindow_Real::ChangeGrab` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x440e0](0x440e0.c) | `DirectFB::IWindow_Real::GrabKey` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x440e8](0x440e8.c) | `DirectFB::IWindow_Real::UngrabKey` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x440d0](0x440d0.c) | `DirectFB::IWindow_Real::RequestFocus` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x332f4 尾跳到 dfb\_window\_request\_focus，本件目标 0x5e520。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x440d8](0x440d8.c) | `DirectFB::IWindow_Real::ChangeGrab` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x3248c 尾跳到 dfb\_window\_change\_grab，本件目标 0x5dff0。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x440e0](0x440e0.c) | `DirectFB::IWindow_Real::GrabKey` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x30b6c 尾跳到 dfb\_window\_grab\_key，本件目标 0x5e050。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x440e8](0x440e8.c) | `DirectFB::IWindow_Real::UngrabKey` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31ce8 尾跳到 dfb\_window\_ungrab\_key，本件目标 0x5e0b0。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x440f0](0x440f0.c) | `DirectFB::IWindow_Real::Move` | 将调用转交给 dfb\_window\_move。 | 已注释 | — |
 | [0x440f8](0x440f8.c) | `DirectFB::IWindow_Real::MoveTo` | 功能未能确认；可见对 dfb\_windowstack\_lock、dfb\_wm\_get\_insets 的调用。 | 待确认 | — |
 | [0x4413c](0x4413c.c) | `DirectFB::IWindow_Real::Resize` | 功能未能确认；可见对 dfb\_windowstack\_lock、dfb\_wm\_get\_insets 的调用。 | 待确认 | — |
 | [0x44184](0x44184.c) | `DirectFB::IWindow_Real::Destroy` | 功能未能确认；可见对 dfb\_window\_destroy 的调用。 | 待确认 | — |
 | [0x44190](0x44190.c) | `DirectFB::IWindow_Real::BeginUpdates` | 功能未能确认；可见对 dfb\_windowstack\_lock、dfb\_wm\_begin\_updates 的调用。 | 待确认 | — |
 | [0x441b8](0x441b8.c) | `DirectFB::IWindow_Real::SetCursorPosition` | 功能未能确认；可见对 dfb\_windowstack\_lock、dfb\_wm\_set\_cursor\_position 的调用。 | 待确认 | — |
-| [0x441e4](0x441e4.c) | `DirectFB::IWindow_Real::ChangeEvents` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x441ec](0x441ec.c) | `DirectFB::IWindow_Real::ChangeOptions` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x441e4](0x441e4.c) | `DirectFB::IWindow_Real::ChangeEvents` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x3149c 尾跳到 dfb\_window\_change\_events，本件目标 0x5df10。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x441ec](0x441ec.c) | `DirectFB::IWindow_Real::ChangeOptions` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x328ac 尾跳到 dfb\_window\_change\_options，本件目标 0x5ddf8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x441f4](0x441f4.c) | `DirectFB::IWindow_Real::SetColor` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x441fc](0x441fc.c) | `DirectFB::IWindow_Real::SetColorKey` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x44204](0x44204.c) | `DirectFB::IWindow_Real::SetOpaque` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x441fc](0x441fc.c) | `DirectFB::IWindow_Real::SetColorKey` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2fcb0 尾跳到 dfb\_window\_set\_colorkey，本件目标 0x5dd38。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x44204](0x44204.c) | `DirectFB::IWindow_Real::SetOpaque` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x32264 尾跳到 dfb\_window\_set\_opaque，本件目标 0x5de6c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x4420c](0x4420c.c) | `DirectFB::IWindow_Real::SetOpacity` | 将调用转交给 dfb\_window\_set\_opacity。 | 已注释 | — |
-| [0x44214](0x44214.c) | `DirectFB::IWindow_Real::SetStacking` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x44214](0x44214.c) | `DirectFB::IWindow_Real::SetStacking` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31214 尾跳到 dfb\_window\_change\_stacking，本件目标 0x5d598。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x4421c](0x4421c.c) | `DirectFB::IWindow_Real::SetBounds` | 功能未能确认；可见对 dfb\_window\_set\_bounds 的调用。 | 待确认 | — |
-| [0x44234](0x44234.c) | `DirectFB::IWindow_Real::SetKeySelection` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x4423c](0x4423c.c) | `DirectFB::IWindow_Real::SetRotation` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x44234](0x44234.c) | `DirectFB::IWindow_Real::SetKeySelection` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x324b8 尾跳到 dfb\_window\_set\_key\_selection，本件目标 0x5df84。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x4423c](0x4423c.c) | `DirectFB::IWindow_Real::SetRotation` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x31980 尾跳到 dfb\_window\_set\_rotation，本件目标 0x5e578。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x44244](0x44244.c) | `DirectFB::IWindow_Real::GetSurface` | 功能未能确认；可见对 fusion\_ref\_up 的调用。 | 待确认 | — |
 | [0x44270](0x44270.c) | `DirectFB::IWindow_Real::SetCursorShape` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x4427c](0x4427c.c) | `DirectFB::IWindow_Real::GetInsets` | 功能未能确认；可见对 dfb\_layer\_context\_lock、dfb\_wm\_get\_insets 的调用。 | 待确认 | — |
@@ -1722,14 +1771,14 @@
 | [0x44e50](0x44e50.c) | `DirectFB::IWindowStack_Real::RepaintAll` | 将调用转交给 dfb\_windowstack\_repaint\_all。 | 已注释 | — |
 | [0x44e58](0x44e58.c) | `DirectFB::IWindowStack_Real::CursorEnable` | 将调用转交给 dfb\_windowstack\_cursor\_enable。 | 已注释 | — |
 | [0x44e64](0x44e64.c) | `DirectFB::IWindowStack_Real::CursorSetShape` | 功能未能确认；可见对 dfb\_windowstack\_cursor\_set\_shape 的调用。 | 待确认 | — |
-| [0x44e70](0x44e70.c) | `DirectFB::IWindowStack_Real::CursorSetOpacity` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x44e78](0x44e78.c) | `DirectFB::IWindowStack_Real::CursorSetAcceleration` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x44e70](0x44e70.c) | `DirectFB::IWindowStack_Real::CursorSetOpacity` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x3160c 尾跳到 dfb\_windowstack\_cursor\_set\_opacity，本件目标 0x5f18c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x44e78](0x44e78.c) | `DirectFB::IWindowStack_Real::CursorSetAcceleration` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2fed8 尾跳到 dfb\_windowstack\_cursor\_set\_acceleration，本件目标 0x5f34c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x44e80](0x44e80.c) | `DirectFB::IWindowStack_Real::CursorWarp` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
 | [0x44e8c](0x44e8c.c) | `DirectFB::IWindowStack_Real::CursorGetPosition` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x44e94](0x44e94.c) | `DirectFB::IWindowStack_Real::BackgroundSetMode` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x44e9c](0x44e9c.c) | `DirectFB::IWindowStack_Real::BackgroundSetImage` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x44ea4](0x44ea4.c) | `DirectFB::IWindowStack_Real::BackgroundSetColor` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x44eac](0x44eac.c) | `DirectFB::IWindowStack_Real::BackgroundSetColorIndex` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x44e94](0x44e94.c) | `DirectFB::IWindowStack_Real::BackgroundSetMode` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2fe80 尾跳到 dfb\_windowstack\_set\_background\_mode，本件目标 0x5ee24。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x44e9c](0x44e9c.c) | `DirectFB::IWindowStack_Real::BackgroundSetImage` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x32c20 尾跳到 dfb\_windowstack\_set\_background\_image，本件目标 0x5ee78。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x44ea4](0x44ea4.c) | `DirectFB::IWindowStack_Real::BackgroundSetColor` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x33168 尾跳到 dfb\_windowstack\_set\_background\_color，本件目标 0x5ef08。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x44eac](0x44eac.c) | `DirectFB::IWindowStack_Real::BackgroundSetColorIndex` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x33890 尾跳到 dfb\_windowstack\_set\_background\_color\_index，本件目标 0x5ef6c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x44ec4](0x44ec4.c) | `FUN_00044ec4` | 功能未能确认；可见对 fusion\_skirmish\_destroy、fusion\_shfree 的调用。 | 待确认 | — |
 | [0x44ee8](0x44ee8.c) | `FUN_00044ee8` | 功能未能确认；可见对 dfb\_core\_shmpool、dfb\_core\_world 的调用。 | 待确认 | — |
 | [0x44f2c](0x44f2c.c) | `dfb_clipboard_set` | 功能未能确认；可见对 fusion\_shstrdup、direct\_messages\_warn 的调用。 | 待确认 | — |
@@ -1972,6 +2021,11 @@
 | [0x51be0](0x51be0.c) | `dfb_layer_context_set_clip_regions` | 功能未能确认；可见对 fusion\_shmalloc、direct\_messages\_warn 的调用。 | 待确认 | — |
 | [0x51cc0](0x51cc0.c) | `dfb_layer_context_create_window` | 功能未能确认；可见对 dfb\_layer\_at、dfb\_layer\_context\_lock 的调用。 | 待确认 | — |
 | [0x51d54](0x51d54.c) | `dfb_layer_context_find_window` | 功能未能确认；可见对 dfb\_layer\_at、dfb\_layer\_context\_lock 的调用。 | 待确认 | — |
+
+<a id="range-2000"></a>
+
+| 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
+| --- | --- | --- | --- | --- |
 | [0x51dac](0x51dac.c) | `dfb_layer_context_allocate_surface` | 功能未能确认；可见对 direct\_messages\_error、direct\_messages\_bug 的调用。 | 待确认 | — |
 | [0x51f60](0x51f60.c) | `dfb_layer_context_reallocate_surface` | 功能未能确认；可见对 direct\_messages\_bug、fusion\_skirmish\_prevail 的调用。 | 待确认 | — |
 | [0x52188](0x52188.c) | `dfb_layer_context_activate` | 功能未能确认；可见对 dfb\_layer\_at、dfb\_layer\_context\_lock 的调用。 | 待确认 | — |
@@ -1988,7 +2042,7 @@
 | [0x52c80](0x52c80.c) | `dfb_layer_get_current_output_field` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00052c92） |
 | [0x52ca0](0x52ca0.c) | `dfb_layer_get_level` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00052cb2） |
 | [0x52cc0](0x52cc0.c) | `dfb_layer_set_level` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00052cd2） |
-| [0x52ce0](0x52ce0.c) | `dfb_layer_wait_vsync` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x52ce0](0x52ce0.c) | `dfb_layer_wait_vsync` | 从首参数 +0xc 取出转发对象，保留 r1 至 r3，经 0x30ff0 尾跳到 dfb\_screen\_wait\_vsync，本件目标 0x55364。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x52ce8](0x52ce8.c) | `dfb_layer_get_source_info` | 功能未能确认。 | 待确认 | — |
 | [0x52d0c](0x52d0c.c) | `FUN_00052d0c` | 功能未能确认；可见对 dfb\_layer\_at、fusion\_vector\_remove 的调用。 | 待确认 | — |
 | [0x52dd0](0x52dd0.c) | `FUN_00052dd0` | 功能未能确认；可见对 fusion\_skirmish\_prevail、\_\_aeabi\_uidivmod 的调用。 | 待确认 | — |
@@ -2021,11 +2075,6 @@
 | [0x5478c](0x5478c.c) | `dfb_layer_at` | 返回表达式 (&amp;DAT\_000c0c60)\[param\_1\] 的值。 | 已注释 | — |
 | [0x5479c](0x5479c.c) | `dfb_layer_at_translated` | 功能未能确认；可见对 dfb\_layer\_at 的调用。 | 待确认 | — |
 | [0x547dc](0x547dc.c) | `dfb_layer_get_description` | 功能未能确认。 | 待确认 | — |
-
-<a id="range-2000"></a>
-
-| 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
-| --- | --- | --- | --- | --- |
 | [0x547fc](0x547fc.c) | `dfb_layer_screen` | 读取并返回 param\_1 偏移 0xc 处的字段。 | 已注释 | — |
 | [0x54800](0x54800.c) | `dfb_layer_state` | 返回表达式 param\_1 + 0x20 的值。 | 已注释 | — |
 | [0x54804](0x54804.c) | `dfb_layer_id` | 返回表达式 \*(undefined4 \*)\*param\_1 的值。 | 已注释 | — |

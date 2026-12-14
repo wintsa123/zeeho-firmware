@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 750 · 未确认 85 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 28 · 已解释 0 · 剩余疑点 28
+正文 751 · 未确认 84 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 29 · 已解释 0 · 剩余疑点 29
 
 建议从 0x2eec4 → 0x25aa4 → 0x24b26 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -87,6 +87,7 @@
 | [0x23c40](0x23c40.c) | `<EXTERNAL>::__cxa_begin_catch` | 通过过程链接表转发对 \_\_cxa\_begin\_catch 的调用。 | 已注释 | — |
 | [0x23c4c](0x23c4c.c) | `EasyConnectModuleImpl::SendQRCodeUrl` | 通过过程链接表转发对 EasyConnectModuleImpl::SendQRCodeUrl 的调用。 | 已注释 | — |
 | [0x23c58](0x23c58.c) | `<EXTERNAL>::spnetwork::SPWifiManager::create` | 通过过程链接表转发对 spnetwork::SPWifiManager::create 的调用。 | 已注释 | — |
+| [0x23c74](0x23c74.c) | `plt__ZN21EasyConnectModuleImpl24OnECStatusMessageHandlerEN14ECSDKFrameWork15ECStatusMessageE` | 0x2eebc 的过程链接表入口，通过槽 0x4912c 转发到 EasyConnectModuleImpl::OnECStatusMessageHandler(ECSDKFrameWork::ECStatusMessage)，本件定义在 0x2ed28。 | 已注释、重点复核 | conditional 0x23c80 通过 PLT 间接跳转 重定位指向本件 0x2ed28，实际绑定由动态链接器决定 |
 | [0x23c84](0x23c84.c) | `std::vector<ECSDKFrameWork::ECVideoView,std::allocator<ECSDKFrameWork::ECVideoView>>::_M_realloc_insert<ECSDKFrameWork::ECVideoView_const&>` | 通过过程链接表转发对 std::vector::\_M\_realloc\_insert 的调用。 | 已注释 | — |
 | [0x23c90](0x23c90.c) | `<EXTERNAL>::std::__cxx11::string::string` | 通过过程链接表转发对 std::\_\_cxx11::string::string 的调用。 | 已注释 | — |
 | [0x23c9c](0x23c9c.c) | `<EXTERNAL>::ECSDKFrameWork::IECAudioRecorder::~IECAudioRecorder` | 通过过程链接表转发对 ECSDKFrameWork::IECAudioRecorder::\~IECAudioRecorder 的调用。 | 已注释 | — |
@@ -726,7 +727,7 @@
 | [0x2ea6c](0x2ea6c.c) | `EasyConnectModuleImpl::Activate_EasyConnctctrl` | 启用时创建 ECCallBack（虚表地址点 0x48cb4），把模块指针保存在回调对象 +4，交给 ECIntegration。关闭时停止镜像、切换活动并调用 realse。 | 已注释、重点复核 | — |
 | [0x2eb68](0x2eb68.c) | `EasyConnectModuleImpl::Entereasyconnect` | 投屏服务 Entereasyconnect 中可见读取资源占用状态、通知活动切换、更新投屏状态，间接调用目标待核。 | 已注释 | — |
 | [0x2ed28](0x2ed28.c) | `EasyConnectModuleImpl::OnECStatusMessageHandler` | 投屏服务 OnECStatusMessageHandler 中可见停止镜像、通知活动切换、更新资源占用状态。 | 已注释 | — |
-| [0x2eebc](0x2eebc.c) | `ECCallBack::OnECStatusMessage` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x2eebc](0x2eebc.c) | `ECCallBack::OnECStatusMessage` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x23c74 尾跳到 EasyConnectModuleImpl::OnECStatusMessageHandler(ECSDKFrameWork::ECStatusMessage)，本件目标 0x2ed28。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x2eec4](0x2eec4.c) | `EasyConnectModuleImpl::OnSdkConnectStatusHandler` | 按 SDK 连接状态切换投屏活动状态，在部分分支停止镜像并更新主屏资源，实例为空时记录日志后返回。 | 已注释、重点复核 | — |
 | [0x2f090](0x2f090.c) | `ECCallBack::OnSdkConnectStatus` | 把 SDK 的连接状态和连接类型交给回调对象 +4 所指模块的 OnSdkConnectStatusHandler。 | 已注释、重点复核 | — |
 | [0x2f0e0](0x2f0e0.c) | `EasyConnectModuleImpl::OnLicenseAuthFailHandler` | 投屏服务 OnLicenseAuthFailHandler 中可见更新投屏状态、通知活动切换。 | 已注释 | — |

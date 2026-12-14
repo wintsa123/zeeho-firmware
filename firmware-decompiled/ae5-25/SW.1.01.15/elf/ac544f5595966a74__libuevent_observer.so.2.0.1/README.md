@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 124 · 未确认 22 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 126 · 未确认 20 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
 原件路径 `filesystems/spsdk/lib/libuevent_observer.so.2.0.1`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、\~SortedVector。以下功能依据静态注释推断。
+应用、系统库和驱动 · start、stop、\_FINI\_0。以下功能依据静态注释推断。
 
+- [0x1326e](functions/0x1326e.c) 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x13118 尾跳到 service\_utils::EventLooper::start()，本件目标 0x13924。伪代码可能省略透传参数。
+- [0x13274](functions/0x13274.c) 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x13068 尾跳到 service\_utils::EventLooper::stop()，本件目标 0x13944。伪代码可能省略透传参数。
 - [0x131b8](functions/0x131b8.c) ELF 退出清理，0x25130 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x13128 调用 \_\_cxa\_finalize，再调用 0x13158 并将该字节置 1。
-- [0x13134](functions/0x13134.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x1320c](functions/0x1320c.c) 析构 SortedVector 对象。
 
 ## 调用线索
 

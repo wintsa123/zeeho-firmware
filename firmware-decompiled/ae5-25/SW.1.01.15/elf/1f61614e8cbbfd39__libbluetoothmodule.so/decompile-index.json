@@ -5,11 +5,11 @@
   "language": "ARM:LE:32:v8",
   "image_base": "00010000",
   "function_counts": {
-    "written": 1292,
+    "written": 1363,
     "external": 150,
-    "entries": 1442,
-    "functions": 1292,
-    "unconfirmed": 305,
+    "entries": 1513,
+    "functions": 1363,
+    "unconfirmed": 234,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -135,6 +135,26 @@
       "status": "written"
     },
     {
+      "address": "0x29104",
+      "name": "plt__ZN19BlueToothModuleImpl23BTIMPL_SetServiceEnableEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29104.c",
+      "sha256": "7abd3b0a5c8cf1c7b02cac61e4086b93553fe58dc5836d06eabfcf116ed0b850",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b772 的 B.W 指向 0x29104，BX PC 在 0x29108 切到 ARM，0x29110 经 0x69038 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_SetServiceEnable()，本件定义 0x3c8d0",
+      "control_flow_warning": true,
+      "flow_review": "0x29110 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3c8d0，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce228ffbce5",
+      "arm_continuation": "0x29108",
+      "target_address": "0x3c8d0"
+    },
+    {
       "address": "0x29114",
       "name": "BleGattAddressInfoOtherModule",
       "block": ".plt",
@@ -145,6 +165,26 @@
       "status": "written"
     },
     {
+      "address": "0x29120",
+      "name": "plt__ZN19BlueToothModuleImpl22BTPhoneIMPL_hangupCallEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29120.c",
+      "sha256": "7edcfac05b140bb8b74f543cd8a718418851feee8be6edd427c5623f63bf3737",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b82a 的 B.W 指向 0x29120，BX PC 在 0x29124 切到 ARM，0x2912c 经 0x69040 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_hangupCall(void*)，本件定义 0x3e04c",
+      "control_flow_warning": true,
+      "flow_review": "0x2912c 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3e04c，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce214ffbce5",
+      "arm_continuation": "0x29124",
+      "target_address": "0x3e04c"
+    },
+    {
       "address": "0x29130",
       "name": "AAisActivated",
       "block": ".plt",
@@ -153,6 +193,46 @@
       "relative_path": "functions/0x29130.c",
       "sha256": "0c7853cbe9aa947e0eec796349f6b8930327fd1f9c078c821de23c77111cd4d2",
       "status": "written"
+    },
+    {
+      "address": "0x2913c",
+      "name": "plt__ZN19BlueToothModuleImpl21BTIMPL_GetDeviceStateEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2913c.c",
+      "sha256": "5efc1d3a2191c75c703e08e3572b0f4c1c5105905d953bb90f089d1eb5be613e",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b6fe 的 B.W 指向 0x2913c，BX PC 在 0x29140 切到 ARM，0x29148 经 0x69048 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_GetDeviceState(void*)，本件定义 0x3b148",
+      "control_flow_warning": true,
+      "flow_review": "0x29148 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3b148，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce200ffbce5",
+      "arm_continuation": "0x29140",
+      "target_address": "0x3b148"
+    },
+    {
+      "address": "0x2914c",
+      "name": "plt__ZN19BlueToothModuleImpl29BTAudioIMPL_SetAbsoluteVolumeEP7_BTAddrh",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2914c.c",
+      "sha256": "82c4b1de05b7ade291ea76c877f8e64841848a0ec45a76c6085e8893af43e18f",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b9aa 的 B.W 指向 0x2914c，BX PC 在 0x29150 切到 ARM，0x29158 经 0x6904c 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_SetAbsoluteVolume(_BTAddr*, unsigned char)，本件定义 0x3fe98",
+      "control_flow_warning": true,
+      "flow_review": "0x29158 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3fe98，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce2f4febce5",
+      "arm_continuation": "0x29150",
+      "target_address": "0x3fe98"
     },
     {
       "address": "0x2915c",
@@ -375,6 +455,26 @@
       "status": "written"
     },
     {
+      "address": "0x29288",
+      "name": "plt__ZN19BlueToothModuleImpl30BTAudioIMPL_getAvrcpPlayStatusEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29288.c",
+      "sha256": "886fca94dd81493d6beb22a9de51be92e269c74e0f19289da8ff374fe31c5aa5",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b902 的 B.W 指向 0x29288，BX PC 在 0x2928c 切到 ARM，0x29294 经 0x690b0 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_getAvrcpPlayStatus(void*)，本件定义 0x3f430",
+      "control_flow_warning": true,
+      "flow_review": "0x29294 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3f430，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce21cfebce5",
+      "arm_continuation": "0x2928c",
+      "target_address": "0x3f430"
+    },
+    {
       "address": "0x29298",
       "name": "btPhoneActivateVoiceRecognition",
       "block": ".plt",
@@ -393,6 +493,46 @@
       "relative_path": "functions/0x292a4.c",
       "sha256": "d052af5d755f6efda3b5c897e3e459df541f6641c659970d0f18a69fa4b3ed59",
       "status": "written"
+    },
+    {
+      "address": "0x292b0",
+      "name": "plt__ZN19BlueToothModuleImpl29BTIMPL_Disconnect_Profile_AllEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x292b0.c",
+      "sha256": "b7bceb5e8ac46c710c5e6adbaa6fbc77c54695660d17e1934216599bee282e89",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b69e 的 B.W 指向 0x292b0，BX PC 在 0x292b4 切到 ARM，0x292bc 经 0x690bc 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_Disconnect_Profile_All(void*)，本件定义 0x39ed8",
+      "control_flow_warning": true,
+      "flow_review": "0x292bc 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x39ed8，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce200febce5",
+      "arm_continuation": "0x292b4",
+      "target_address": "0x39ed8"
+    },
+    {
+      "address": "0x292c0",
+      "name": "plt__ZN19BlueToothModuleImpl26BTIMPL_StartAutoConnectionEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x292c0.c",
+      "sha256": "5d5a42a3244b49f5c6a5a0b280736518a02a6475307cdc3800455010635fa59b",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b6bc 的 B.W 指向 0x292c0，BX PC 在 0x292c4 切到 ARM，0x292cc 经 0x690c0 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_StartAutoConnection()，本件定义 0x3a3d8",
+      "control_flow_warning": true,
+      "flow_review": "0x292cc 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3a3d8，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce2f4fdbce5",
+      "arm_continuation": "0x292c4",
+      "target_address": "0x3a3d8"
     },
     {
       "address": "0x292d0",
@@ -595,6 +735,26 @@
       "status": "written"
     },
     {
+      "address": "0x293e4",
+      "name": "plt__ZN19BlueToothModuleImpl33BTAudioIMPL_isDeviceAudioOccupiedEP7_BTAddrPb",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x293e4.c",
+      "sha256": "00be129d57dd0841c00586b0411690bf0a35c98bd924d225dfe8e853f73cc851",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b9b0 的 B.W 指向 0x293e4，BX PC 在 0x293e8 切到 ARM，0x293f0 经 0x6911c 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_isDeviceAudioOccupied(_BTAddr*, bool*)，本件定义 0x3ff50",
+      "control_flow_warning": true,
+      "flow_review": "0x293f0 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3ff50，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce22cfdbce5",
+      "arm_continuation": "0x293e8",
+      "target_address": "0x3ff50"
+    },
+    {
       "address": "0x293f4",
       "name": "scoOnCheckCPCallState",
       "block": ".plt",
@@ -613,6 +773,26 @@
       "relative_path": "functions/0x29400.c",
       "sha256": "c272973435a07d6ff9d2fd81a4afd318cd3da66a2ead8e2dd13398878038c1f2",
       "status": "written"
+    },
+    {
+      "address": "0x2940c",
+      "name": "plt__ZN19BlueToothModuleImpl32BTPhoneIMPL_getProgressCallPhoneEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2940c.c",
+      "sha256": "5e636152036de27487a3ed84547979fcb073d364fe94da2d11d3009fa53edda9",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b7f4 的 B.W 指向 0x2940c，BX PC 在 0x29410 切到 ARM，0x29418 经 0x69128 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_getProgressCallPhone()，本件定义 0x3d3e4",
+      "control_flow_warning": true,
+      "flow_review": "0x29418 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3d3e4，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce210fdbce5",
+      "arm_continuation": "0x29410",
+      "target_address": "0x3d3e4"
     },
     {
       "address": "0x29420",
@@ -994,6 +1174,26 @@
       "status": "written"
     },
     {
+      "address": "0x295fc",
+      "name": "plt__ZN19BlueToothModuleImpl23BTIMPL_IsBtServiceEableEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x295fc.c",
+      "sha256": "0c6ea5f1614663e1272499bcdd180c147642ec73f8edd3bf7cb979fae0f37c8d",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b6f2 的 B.W 指向 0x295fc，BX PC 在 0x29600 切到 ARM，0x29608 经 0x691c4 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_IsBtServiceEable()，本件定义 0x3af74",
+      "control_flow_warning": true,
+      "flow_review": "0x29608 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3af74，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce2bcfbbce5",
+      "arm_continuation": "0x29600",
+      "target_address": "0x3af74"
+    },
+    {
       "address": "0x2960c",
       "name": "btGetStateOn",
       "block": ".plt",
@@ -1084,6 +1284,26 @@
       "status": "written"
     },
     {
+      "address": "0x29678",
+      "name": "plt__ZN19BlueToothModuleImpl22BTIMPL_CancelDiscoveryEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29678.c",
+      "sha256": "11747c5a9a2fa91e10b74cb4a4dafba1194cd769646da3af7172f3b294bb0eff",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b6e6 的 B.W 指向 0x29678，BX PC 在 0x2967c 切到 ARM，0x29684 经 0x691ec 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_CancelDiscovery()，本件定义 0x3ad44",
+      "control_flow_warning": true,
+      "flow_review": "0x29684 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3ad44，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce268fbbce5",
+      "arm_continuation": "0x2967c",
+      "target_address": "0x3ad44"
+    },
+    {
       "address": "0x29688",
       "name": "btConnectStatesChange",
       "block": ".plt",
@@ -1144,6 +1364,26 @@
       "status": "written"
     },
     {
+      "address": "0x296d0",
+      "name": "plt__ZN19BlueToothModuleImpl15setUserRingtoneEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x296d0.c",
+      "sha256": "f11f3a4767365295adcca8dd8d48815b91fbffdb16a306c0346cf510af7a38c6",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b854 的 B.W 指向 0x296d0，BX PC 在 0x296d4 切到 ARM，0x296dc 经 0x69208 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::setUserRingtone()，本件定义 0x3e868",
+      "control_flow_warning": true,
+      "flow_review": "0x296dc 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3e868，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce22cfbbce5",
+      "arm_continuation": "0x296d4",
+      "target_address": "0x3e868"
+    },
+    {
       "address": "0x296e0",
       "name": "BTCBK_Gatt",
       "block": ".plt",
@@ -1152,6 +1392,26 @@
       "relative_path": "functions/0x296e0.c",
       "sha256": "23cf924aaa2de56658c2bacd4d49ee1b5920e7eb11751c93f7d987011e60d8c5",
       "status": "written"
+    },
+    {
+      "address": "0x296ec",
+      "name": "plt__ZN19BlueToothModuleImpl29BTAudioIMPL_getNowPlayingInfoEPvjj",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x296ec.c",
+      "sha256": "33333767494012de91f90db722a99309d428818936537ca11beb9496b6a99fbc",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b9a4 的 B.W 指向 0x296ec，BX PC 在 0x296f0 切到 ARM，0x296f8 经 0x69210 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_getNowPlayingInfo(void*, unsigned int, unsigned int)，本件定义 0x3fdd4",
+      "control_flow_warning": true,
+      "flow_review": "0x296f8 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3fdd4，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce218fbbce5",
+      "arm_continuation": "0x296f0",
+      "target_address": "0x3fdd4"
     },
     {
       "address": "0x296fc",
@@ -1192,6 +1452,26 @@
       "relative_path": "functions/0x29724.c",
       "sha256": "c66a74a7e6ea6e4fc410bb568fc7455f5ed59aa072ce159a5f5ab833541171b7",
       "status": "written"
+    },
+    {
+      "address": "0x29730",
+      "name": "plt__ZN19BlueToothModuleImpl22BTAudioIMPL_doFolderUpEPvt",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29730.c",
+      "sha256": "07539a941a2265e73c1b5aea00f2c4323875c2793bb60f99b0d67a0131f75341",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b932 的 B.W 指向 0x29730，BX PC 在 0x29734 切到 ARM，0x2973c 经 0x69224 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_doFolderUp(void*, unsigned short)，本件定义 0x3f930",
+      "control_flow_warning": true,
+      "flow_review": "0x2973c 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3f930，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce2e8fabce5",
+      "arm_continuation": "0x29734",
+      "target_address": "0x3f930"
     },
     {
       "address": "0x29740",
@@ -1334,6 +1614,26 @@
       "status": "written"
     },
     {
+      "address": "0x297fc",
+      "name": "plt__ZN19BlueToothModuleImpl32BTPhoneIMPL_getIncomingCallPhoneEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x297fc.c",
+      "sha256": "803b29213c3d8b042236af6984ec77442e11e3b3baf5c0ddb31537822950b0a3",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b7e8 的 B.W 指向 0x297fc，BX PC 在 0x29800 切到 ARM，0x29808 经 0x69264 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_getIncomingCallPhone()，本件定义 0x3d25c",
+      "control_flow_warning": true,
+      "flow_review": "0x29808 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3d25c，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce25cfabce5",
+      "arm_continuation": "0x29800",
+      "target_address": "0x3d25c"
+    },
+    {
       "address": "0x29810",
       "name": "disconnect",
       "block": ".plt",
@@ -1391,6 +1691,26 @@
       "relative_path": "functions/0x2984c.c",
       "sha256": "b85dc754ecde27bb0689aca493c3586892822947577e03b05a5e55e34d789686",
       "status": "written"
+    },
+    {
+      "address": "0x29858",
+      "name": "plt__ZN19BlueToothModuleImpl20BTIMPL_IsDiscoveringEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29858.c",
+      "sha256": "ac3212db5cda97671fedfbfdc8c4f77a7e80de3618286d2840fd63bea33c0728",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b6e0 的 B.W 指向 0x29858，BX PC 在 0x2985c 切到 ARM，0x29864 经 0x69280 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_IsDiscovering()，本件定义 0x3ac94",
+      "control_flow_warning": true,
+      "flow_review": "0x29864 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3ac94，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce21cfabce5",
+      "arm_continuation": "0x2985c",
+      "target_address": "0x3ac94"
     },
     {
       "address": "0x29868",
@@ -1473,6 +1793,26 @@
       "status": "written"
     },
     {
+      "address": "0x298c8",
+      "name": "plt__ZN19BlueToothModuleImpl25BTIMPL_UnregHidDescriptorEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x298c8.c",
+      "sha256": "16efa3f8b81be5e879f9903e4e34a54cc59972394450678df1e7514438f5d64e",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b7c8 的 B.W 指向 0x298c8，BX PC 在 0x298cc 切到 ARM，0x298d4 经 0x692a4 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_UnregHidDescriptor()，本件定义 0x3cd5c",
+      "control_flow_warning": true,
+      "flow_review": "0x298d4 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3cd5c，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce2d0f9bce5",
+      "arm_continuation": "0x298cc",
+      "target_address": "0x3cd5c"
+    },
+    {
       "address": "0x298d8",
       "name": "operator<<",
       "block": ".plt",
@@ -1543,6 +1883,46 @@
       "status": "written"
     },
     {
+      "address": "0x2992c",
+      "name": "plt__ZN19BlueToothModuleImpl30BTPhoneIMPL_getIncomingCallNumEPvPc",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2992c.c",
+      "sha256": "2c3d3f4f6117bac7b0668e38db965487d59f618f37955c305995dab29e3c724b",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b7fa 的 B.W 指向 0x2992c，BX PC 在 0x29930 切到 ARM，0x29938 经 0x692c4 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_getIncomingCallNum(void*, char*)，本件定义 0x3d4a8",
+      "control_flow_warning": true,
+      "flow_review": "0x29938 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3d4a8，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce28cf9bce5",
+      "arm_continuation": "0x29930",
+      "target_address": "0x3d4a8"
+    },
+    {
+      "address": "0x2993c",
+      "name": "plt__ZN19BlueToothModuleImpl20BTIMPL_GetDeviceUuidEPvP10_BtSrvUuid",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2993c.c",
+      "sha256": "e6b42df5ec3e7787bf29f90aed2c4881681f4325649fd2e63d101453bdf24820",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b7a2 的 B.W 指向 0x2993c，BX PC 在 0x29940 切到 ARM，0x29948 经 0x692c8 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_GetDeviceUuid(void*, _BtSrvUuid*)，本件定义 0x3cb00",
+      "control_flow_warning": true,
+      "flow_review": "0x29948 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3cb00，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce280f9bce5",
+      "arm_continuation": "0x29940",
+      "target_address": "0x3cb00"
+    },
+    {
       "address": "0x2994c",
       "name": "~QVariant",
       "block": ".plt",
@@ -1602,6 +1982,26 @@
       "status": "written"
     },
     {
+      "address": "0x299a4",
+      "name": "plt__ZN19BlueToothModuleImpl41BTAudioIMPL_getAvrcpPlayerAppSettingValueEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x299a4.c",
+      "sha256": "72567aed1a72567b70eb56b96e3df2c461af43b524750411d1ee8814964bf143",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b908 的 B.W 指向 0x299a4，BX PC 在 0x299a8 切到 ARM，0x299b0 经 0x692e8 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_getAvrcpPlayerAppSettingValue(void*)，本件定义 0x3f4e4",
+      "control_flow_warning": true,
+      "flow_review": "0x299b0 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3f4e4，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce238f9bce5",
+      "arm_continuation": "0x299a8",
+      "target_address": "0x3f4e4"
+    },
+    {
       "address": "0x299b4",
       "name": "append",
       "block": ".plt",
@@ -1622,6 +2022,26 @@
       "status": "written"
     },
     {
+      "address": "0x299cc",
+      "name": "plt__ZN19BlueToothModuleImpl29BTIMPL_GetPbapConnectionStateEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x299cc.c",
+      "sha256": "58eb2ae15e7c73d925bd60b8acefd871c75855fe62eeaecbc0072bcc626e9f2c",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b716 的 B.W 指向 0x299cc，BX PC 在 0x299d0 切到 ARM，0x299d8 经 0x692f4 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_GetPbapConnectionState(void*)，本件定义 0x3b5b0",
+      "control_flow_warning": true,
+      "flow_review": "0x299d8 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3b5b0，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce21cf9bce5",
+      "arm_continuation": "0x299d0",
+      "target_address": "0x3b5b0"
+    },
+    {
       "address": "0x299dc",
       "name": "btGetScanMode",
       "block": ".plt",
@@ -1630,6 +2050,26 @@
       "relative_path": "functions/0x299dc.c",
       "sha256": "79f8ef28ab2384922564fce32288c44a1253d5b5b883a4479ccd914f2c886e78",
       "status": "written"
+    },
+    {
+      "address": "0x299e8",
+      "name": "plt__ZN19BlueToothModuleImpl17BTIMPL_GetVersionEPhi",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x299e8.c",
+      "sha256": "9dc0dcfb9c7c2fdc1c4ca88bc8a1732ff31d0aa00ab16d574b5ec44f5382e1d6",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b746 的 B.W 指向 0x299e8，BX PC 在 0x299ec 切到 ARM，0x299f4 经 0x692fc 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_GetVersion(unsigned char*, int)，本件定义 0x36c00",
+      "control_flow_warning": true,
+      "flow_review": "0x299f4 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x36c00，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce208f9bce5",
+      "arm_continuation": "0x299ec",
+      "target_address": "0x36c00"
     },
     {
       "address": "0x299f8",
@@ -1649,6 +2089,26 @@
       "relative_path": "functions/0x29a04.c",
       "sha256": "3fe9946ca45c72523dc9290accc896a57473fc1aa9dad427b01cfd82140b49f0",
       "status": "written"
+    },
+    {
+      "address": "0x29a10",
+      "name": "plt__ZN19BlueToothModuleImpl30BTIMPL_StartAutoConnectionAddrEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29a10.c",
+      "sha256": "2b803bcad9977e482d6905da52c71e96d7534edb82fa5f34143e90dc27f570e6",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b6a4 的 B.W 指向 0x29a10，BX PC 在 0x29a14 切到 ARM，0x29a1c 经 0x69308 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_StartAutoConnectionAddr(void*)，本件定义 0x3a648",
+      "control_flow_warning": true,
+      "flow_review": "0x29a1c 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3a648，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce2ecf8bce5",
+      "arm_continuation": "0x29a14",
+      "target_address": "0x3a648"
     },
     {
       "address": "0x29a20",
@@ -1841,6 +2301,46 @@
       "status": "written"
     },
     {
+      "address": "0x29b14",
+      "name": "plt__ZN19BlueToothModuleImpl27BTAudioIMPL_getAvrcpVersionEPvPt",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29b14.c",
+      "sha256": "c62ccffd10ad43c9799d436e9719f774ea2914ff7caa78cb0343fa65ca54882f",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b8f6 的 B.W 指向 0x29b14，BX PC 在 0x29b18 切到 ARM，0x29b20 经 0x69358 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_getAvrcpVersion(void*, unsigned short*)，本件定义 0x36bb4",
+      "control_flow_warning": true,
+      "flow_review": "0x29b20 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x36bb4，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce238f8bce5",
+      "arm_continuation": "0x29b18",
+      "target_address": "0x36bb4"
+    },
+    {
+      "address": "0x29b24",
+      "name": "plt__ZN19BlueToothModuleImpl21BTPhoneIMPL_isMicMuteEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29b24.c",
+      "sha256": "fe3c87a50007dbd24b82da1a2c8091f6e058adb2d20f52f720d0ffc1ecd6f745",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b84e 的 B.W 指向 0x29b24，BX PC 在 0x29b28 切到 ARM，0x29b30 经 0x6935c 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_isMicMute()，本件定义 0x3e7b4",
+      "control_flow_warning": true,
+      "flow_review": "0x29b30 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3e7b4，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce22cf8bce5",
+      "arm_continuation": "0x29b28",
+      "target_address": "0x3e7b4"
+    },
+    {
       "address": "0x29b34",
       "name": "~QSharedPointer",
       "block": ".plt",
@@ -1901,6 +2401,26 @@
       "status": "written"
     },
     {
+      "address": "0x29b80",
+      "name": "plt__ZN19BlueToothModuleImpl33BTPhoneIMPL_getProgressingCallNumEPvPc",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29b80.c",
+      "sha256": "cba7cff56861dd568646a415896eca8663b117093e10cc46931bf8e58c57be71",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b806 的 B.W 指向 0x29b80，BX PC 在 0x29b84 切到 ARM，0x29b8c 经 0x69378 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_getProgressingCallNum(void*, char*)，本件定义 0x3d86c",
+      "control_flow_warning": true,
+      "flow_review": "0x29b8c 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3d86c，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce2ecf7bce5",
+      "arm_continuation": "0x29b84",
+      "target_address": "0x3d86c"
+    },
+    {
       "address": "0x29b90",
       "name": "btClearDenyConnection",
       "block": ".plt",
@@ -1909,6 +2429,46 @@
       "relative_path": "functions/0x29b90.c",
       "sha256": "5188009f23884e0eb1de31a39db814bf7b931ac13e6629ea7b819a92af127985",
       "status": "written"
+    },
+    {
+      "address": "0x29b9c",
+      "name": "plt__ZN19BlueToothModuleImpl17BTIMPL_CreateBondEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29b9c.c",
+      "sha256": "5fa86fa808017411bfa20872c004c6e35cf394c46a6e5ba523382cfdcef62b78",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b6f8 的 B.W 指向 0x29b9c，BX PC 在 0x29ba0 切到 ARM，0x29ba8 经 0x69380 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_CreateBond(void*)，本件定义 0x3b02c",
+      "control_flow_warning": true,
+      "flow_review": "0x29ba8 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3b02c，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce2d8f7bce5",
+      "arm_continuation": "0x29ba0",
+      "target_address": "0x3b02c"
+    },
+    {
+      "address": "0x29bac",
+      "name": "plt__ZN19BlueToothModuleImpl17clearUserRingtoneEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29bac.c",
+      "sha256": "8f97a4025bacc2ec4a0de5d860e70be9eaa094c4d00129d3c2256ae4da296ab1",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b85a 的 B.W 指向 0x29bac，BX PC 在 0x29bb0 切到 ARM，0x29bb8 经 0x69384 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::clearUserRingtone()，本件定义 0x36b84",
+      "control_flow_warning": true,
+      "flow_review": "0x29bb8 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x36b84，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce2ccf7bce5",
+      "arm_continuation": "0x29bb0",
+      "target_address": "0x36b84"
     },
     {
       "address": "0x29bbc",
@@ -1931,6 +2491,26 @@
       "status": "written"
     },
     {
+      "address": "0x29bd4",
+      "name": "plt__ZN19BlueToothModuleImpl34BTPhoneIMPL_isPhonebookDownloadingEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29bd4.c",
+      "sha256": "44c858116b28a45f0efca72db4d4aa023f9fad3bec60d36204254210e422e308",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b7dc 的 B.W 指向 0x29bd4，BX PC 在 0x29bd8 切到 ARM，0x29be0 经 0x69390 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_isPhonebookDownloading()，本件定义 0x3d0f4",
+      "control_flow_warning": true,
+      "flow_review": "0x29be0 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3d0f4，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce2b0f7bce5",
+      "arm_continuation": "0x29bd8",
+      "target_address": "0x3d0f4"
+    },
+    {
       "address": "0x29be4",
       "name": "btstartAutoConnectionAddr",
       "block": ".plt",
@@ -1951,6 +2531,26 @@
       "status": "written"
     },
     {
+      "address": "0x29bf4",
+      "name": "plt__ZN19BlueToothModuleImpl18BTIMPL_GetScanModeEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29bf4.c",
+      "sha256": "fb7bece4b57bd974462901b913194f4ca02199b92012032b45e9b60b8f9b0fed",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b6da 的 B.W 指向 0x29bf4，BX PC 在 0x29bf8 切到 ARM，0x29c00 经 0x69398 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_GetScanMode()，本件定义 0x3ab2c",
+      "control_flow_warning": true,
+      "flow_review": "0x29c00 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3ab2c，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce298f7bce5",
+      "arm_continuation": "0x29bf8",
+      "target_address": "0x3ab2c"
+    },
+    {
       "address": "0x29c04",
       "name": "btEcSendAddress",
       "block": ".plt",
@@ -1959,6 +2559,26 @@
       "relative_path": "functions/0x29c04.c",
       "sha256": "7830995a3455c88b6d6a70b61c3f43e77caec07afed4281e6c616f4be3b7a1e9",
       "status": "written"
+    },
+    {
+      "address": "0x29c10",
+      "name": "plt__ZN19BlueToothModuleImpl29BTIMPL_Disconnect_Profile_HidEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29c10.c",
+      "sha256": "ead8936830f462bd4e7d3107bd966ea820fa3edba14f2c9cce7405de79aa1f3b",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b6b6 的 B.W 指向 0x29c10，BX PC 在 0x29c14 切到 ARM，0x29c1c 经 0x693a0 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_Disconnect_Profile_Hid(void*)，本件定义 0x3a298",
+      "control_flow_warning": true,
+      "flow_review": "0x29c1c 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3a298，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce284f7bce5",
+      "arm_continuation": "0x29c14",
+      "target_address": "0x3a298"
     },
     {
       "address": "0x29c20",
@@ -2221,6 +2841,26 @@
       "status": "written"
     },
     {
+      "address": "0x29d6c",
+      "name": "plt__ZN19BlueToothModuleImpl32BTPhoneIMPL_getOutgoingCallPhoneEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29d6c.c",
+      "sha256": "3a37a36ef5071c28dec2a6ba5c627f0140adb767ff30c87bdfd83d99a33e4ce0",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b7ee 的 B.W 指向 0x29d6c，BX PC 在 0x29d70 切到 ARM，0x29d78 经 0x69410 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_getOutgoingCallPhone()，本件定义 0x3d320",
+      "control_flow_warning": true,
+      "flow_review": "0x29d78 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3d320，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce298f6bce5",
+      "arm_continuation": "0x29d70",
+      "target_address": "0x3d320"
+    },
+    {
       "address": "0x29d7c",
       "name": "setStopBrowserListDoDown",
       "block": ".plt",
@@ -2279,6 +2919,26 @@
       "relative_path": "functions/0x29db8.c",
       "sha256": "c05a405a2ce87226eccaa67d10c6ca7e7b2daa3b032ecb5bd2135f0c46fc6dac",
       "status": "written"
+    },
+    {
+      "address": "0x29dc4",
+      "name": "plt__ZN19BlueToothModuleImpl22BTPhoneIMPL_acceptCallEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29dc4.c",
+      "sha256": "fc7d96f3a8a66107787faf59f3167c1dc7f5e0ea90167300ef89a730b4a58c59",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b81e 的 B.W 指向 0x29dc4，BX PC 在 0x29dc8 切到 ARM，0x29dd0 经 0x6942c 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_acceptCall(void*)，本件定义 0x3ddf4",
+      "control_flow_warning": true,
+      "flow_review": "0x29dd0 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3ddf4，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce25cf6bce5",
+      "arm_continuation": "0x29dc8",
+      "target_address": "0x3ddf4"
     },
     {
       "address": "0x29dd4",
@@ -2630,6 +3290,66 @@
       "status": "written"
     },
     {
+      "address": "0x29f8c",
+      "name": "plt__ZN19BlueToothModuleImpl22BTIMPL_SetScanModeNoneEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29f8c.c",
+      "sha256": "fe26ae1d32db00ed38c1fa770e9b7b22d318465230d83f212133181c4430db6b",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b6c8 的 B.W 指向 0x29f8c，BX PC 在 0x29f90 切到 ARM，0x29f98 经 0x694c0 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_SetScanModeNone()，本件定义 0x3a784",
+      "control_flow_warning": true,
+      "flow_review": "0x29f98 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3a784，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce228f5bce5",
+      "arm_continuation": "0x29f90",
+      "target_address": "0x3a784"
+    },
+    {
+      "address": "0x29f9c",
+      "name": "plt__ZN19BlueToothModuleImpl27BTAudioIMPL_doPreviousGroupEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29f9c.c",
+      "sha256": "11bd78b13852cd174958ecdb30ac65f4d4e9392a9ee741f4b1a1a8054848c2e3",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b91a 的 B.W 指向 0x29f9c，BX PC 在 0x29fa0 切到 ARM，0x29fa8 经 0x694c4 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_doPreviousGroup(void*)，本件定义 0x3f700",
+      "control_flow_warning": true,
+      "flow_review": "0x29fa8 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3f700，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce21cf5bce5",
+      "arm_continuation": "0x29fa0",
+      "target_address": "0x3f700"
+    },
+    {
+      "address": "0x29fac",
+      "name": "plt__ZN19BlueToothModuleImpl28BTSrv_setPairingConfirmationEP7_BTAddrb",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29fac.c",
+      "sha256": "7c531c55fcb90f28e95dbf0805f2f7c52cfd44e6eca791a7d7fa6161f36e86b9",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b734 的 B.W 指向 0x29fac，BX PC 在 0x29fb0 切到 ARM，0x29fb8 经 0x694c8 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTSrv_setPairingConfirmation(_BTAddr*, bool)，本件定义 0x40008",
+      "control_flow_warning": true,
+      "flow_review": "0x29fb8 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x40008，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce210f5bce5",
+      "arm_continuation": "0x29fb0",
+      "target_address": "0x40008"
+    },
+    {
       "address": "0x29fbc",
       "name": "ResetRideEggOdoInfo",
       "block": ".plt",
@@ -2648,6 +3368,26 @@
       "relative_path": "functions/0x29fc8.c",
       "sha256": "133625574830ff00e6619e2f674e0f47b1254d313e0177e8b60e51f4c51d52a1",
       "status": "written"
+    },
+    {
+      "address": "0x29fd4",
+      "name": "plt__ZN19BlueToothModuleImpl29BTIMPL_Disconnect_Profile_HfpEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x29fd4.c",
+      "sha256": "597c54544b66cd7635ff63727b51f85c3a222919dfa88c367e08f31c05d4a5ee",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b692 的 B.W 指向 0x29fd4，BX PC 在 0x29fd8 切到 ARM，0x29fe0 经 0x694d4 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_Disconnect_Profile_Hfp(void*)，本件定义 0x39c58",
+      "control_flow_warning": true,
+      "flow_review": "0x29fe0 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x39c58，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce2f4f4bce5",
+      "arm_continuation": "0x29fd8",
+      "target_address": "0x39c58"
     },
     {
       "address": "0x29fe4",
@@ -2760,6 +3500,26 @@
       "status": "written"
     },
     {
+      "address": "0x2a068",
+      "name": "plt__ZN19BlueToothModuleImpl30BTPhoneIMPL_getOutgoingCallNumEPvPc",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a068.c",
+      "sha256": "c65251ff16ff091e25e5bce785ba1cbc6fa832fbc0edd326a2cafec75892e743",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b800 的 B.W 指向 0x2a068，BX PC 在 0x2a06c 切到 ARM，0x2a074 经 0x69504 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_getOutgoingCallNum(void*, char*)，本件定义 0x3d6a8",
+      "control_flow_warning": true,
+      "flow_review": "0x2a074 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3d6a8，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce290f4bce5",
+      "arm_continuation": "0x2a06c",
+      "target_address": "0x3d6a8"
+    },
+    {
       "address": "0x2a078",
       "name": "savePairInfo",
       "block": ".plt",
@@ -2768,6 +3528,26 @@
       "relative_path": "functions/0x2a078.c",
       "sha256": "e8ab1f1b59339c0da2dacd844d284f934d80bc7b6091c7cd1608ac5ba624a855",
       "status": "written"
+    },
+    {
+      "address": "0x2a084",
+      "name": "plt__ZN19BlueToothModuleImpl24BTIMPL_SetServiceDisableEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a084.c",
+      "sha256": "eb076b0281a464a69563b097b93be2e74fd2188f1c42b6e0f2220c84e2d2695d",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b778 的 B.W 指向 0x2a084，BX PC 在 0x2a088 切到 ARM，0x2a090 经 0x6950c 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_SetServiceDisable()，本件定义 0x3c9e8",
+      "control_flow_warning": true,
+      "flow_review": "0x2a090 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3c9e8，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce27cf4bce5",
+      "arm_continuation": "0x2a088",
+      "target_address": "0x3c9e8"
     },
     {
       "address": "0x2a094",
@@ -2808,6 +3588,26 @@
       "relative_path": "functions/0x2a0b8.c",
       "sha256": "b773936c44fe40f1e01cb080eb18498e93fd5933f5ede4ce3d7f03bf33a2fa26",
       "status": "written"
+    },
+    {
+      "address": "0x2a0c4",
+      "name": "plt__ZN19BlueToothModuleImpl23BTAudioIMPL_doNextGroupEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a0c4.c",
+      "sha256": "ead6941ed0ad23d78b695e5fa5bd5197cd0b74cab565a06c94d7fb95cf96e387",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b914 的 B.W 指向 0x2a0c4，BX PC 在 0x2a0c8 切到 ARM，0x2a0d0 经 0x69520 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_doNextGroup(void*)，本件定义 0x3f64c",
+      "control_flow_warning": true,
+      "flow_review": "0x2a0d0 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3f64c，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce250f4bce5",
+      "arm_continuation": "0x2a0c8",
+      "target_address": "0x3f64c"
     },
     {
       "address": "0x2a0d4",
@@ -2930,6 +3730,26 @@
       "status": "written"
     },
     {
+      "address": "0x2a174",
+      "name": "plt__ZN19BlueToothModuleImpl36BTPhoneIMPL_activateVoiceRecognitionEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a174.c",
+      "sha256": "f971627d0e74beb6884f3902db331540483a9775fe7e8c2646c07984346406a5",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b836 的 B.W 指向 0x2a174，BX PC 在 0x2a178 切到 ARM，0x2a180 经 0x69558 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_activateVoiceRecognition(void*)，本件定义 0x3e2c4",
+      "control_flow_warning": true,
+      "flow_review": "0x2a180 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3e2c4，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce2d8f3bce5",
+      "arm_continuation": "0x2a178",
+      "target_address": "0x3e2c4"
+    },
+    {
       "address": "0x2a184",
       "name": "_M_copy<std::_Rb_tree<unsigned_long_long,std::pair<unsigned_long_long_const,DeviceListview_BluetoothInfo_t>,std::_Select1st<std::pair<unsigned_long_long_const,DeviceListview_BluetoothInfo_t>>,std::less<unsigned_long_long>,std::allocator<std::pair<unsigned_long_long_const,DeviceListview_BluetoothInfo_t>>>::_Alloc_node>",
       "block": ".plt",
@@ -2958,6 +3778,26 @@
       "relative_path": "functions/0x2a19c.c",
       "sha256": "51ad424e01f94f5f698b5f6fb583ba42bf66c44c21d21cbb3173050ea64564fe",
       "status": "written"
+    },
+    {
+      "address": "0x2a1a8",
+      "name": "plt__ZN19BlueToothModuleImpl29BTPhonebookIMPL_cancelloadingEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a1a8.c",
+      "sha256": "03f9de65bcdc870a0714929b18a6ec5e20e46762c9af4a7b1b2b1b13b895d766",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b866 的 B.W 指向 0x2a1a8，BX PC 在 0x2a1ac 切到 ARM，0x2a1b4 经 0x69568 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhonebookIMPL_cancelloading(void*)，本件定义 0x3ec90",
+      "control_flow_warning": true,
+      "flow_review": "0x2a1b4 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3ec90，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce2b4f3bce5",
+      "arm_continuation": "0x2a1ac",
+      "target_address": "0x3ec90"
     },
     {
       "address": "0x2a1b8",
@@ -3110,6 +3950,26 @@
       "status": "written"
     },
     {
+      "address": "0x2a270",
+      "name": "plt__ZN19BlueToothModuleImpl29BTIMPL_Disconnect_Profile_SppEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a270.c",
+      "sha256": "74a372b49f3e1385bd298c6e60140cdd808271b867ed40c6b62a110934bf5e7b",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b6b0 的 B.W 指向 0x2a270，BX PC 在 0x2a274 切到 ARM，0x2a27c 经 0x695a8 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_Disconnect_Profile_Spp(void*)，本件定义 0x3a158",
+      "control_flow_warning": true,
+      "flow_review": "0x2a27c 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3a158，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce22cf3bce5",
+      "arm_continuation": "0x2a274",
+      "target_address": "0x3a158"
+    },
+    {
       "address": "0x2a280",
       "name": "~btServiceRfcommCbk",
       "block": ".plt",
@@ -3228,6 +4088,26 @@
       "relative_path": "functions/0x2a314.c",
       "sha256": "77892779750a6816dae0842a070786edd71b58948517b629ed1fccabb8be72f9",
       "status": "written"
+    },
+    {
+      "address": "0x2a320",
+      "name": "plt__ZN19BlueToothModuleImpl29BTIMPL_GetA2dpConnectionStateEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a320.c",
+      "sha256": "f706a3f17faf6ae08f24318058ae52726c79a15afccc761286ceefafefffcad3",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b710 的 B.W 指向 0x2a320，BX PC 在 0x2a324 切到 ARM，0x2a32c 经 0x695e0 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_GetA2dpConnectionState(void*)，本件定义 0x3b4e8",
+      "control_flow_warning": true,
+      "flow_review": "0x2a32c 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3b4e8，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce2b4f2bce5",
+      "arm_continuation": "0x2a324",
+      "target_address": "0x3b4e8"
     },
     {
       "address": "0x2a330",
@@ -3448,6 +4328,26 @@
       "status": "written"
     },
     {
+      "address": "0x2a448",
+      "name": "plt__ZN19BlueToothModuleImpl21BTIMPL_StartDiscoveryEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a448.c",
+      "sha256": "2a8a2c3f8b9633cf80b4903bbfc5a9151eeafa638d092d0d79308155101fd18a",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b6ec 的 B.W 指向 0x2a448，BX PC 在 0x2a44c 切到 ARM，0x2a454 经 0x69640 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_StartDiscovery()，本件定义 0x3ae5c",
+      "control_flow_warning": true,
+      "flow_review": "0x2a454 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3ae5c，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce2ecf1bce5",
+      "arm_continuation": "0x2a44c",
+      "target_address": "0x3ae5c"
+    },
+    {
       "address": "0x2a458",
       "name": "btSendDevicePaird",
       "block": ".plt",
@@ -3508,6 +4408,46 @@
       "status": "written"
     },
     {
+      "address": "0x2a4a0",
+      "name": "plt__ZN19BlueToothModuleImpl28BTIMPL_GetSppConnectionStateEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a4a0.c",
+      "sha256": "1353a0a713b3f8687fb558c9bcb0f249adbbbfa12ec435e45472e284a7956e74",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b71c 的 B.W 指向 0x2a4a0，BX PC 在 0x2a4a4 切到 ARM，0x2a4ac 经 0x6965c 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_GetSppConnectionState(void*)，本件定义 0x3b678",
+      "control_flow_warning": true,
+      "flow_review": "0x2a4ac 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3b678，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce2b0f1bce5",
+      "arm_continuation": "0x2a4a4",
+      "target_address": "0x3b678"
+    },
+    {
+      "address": "0x2a4b0",
+      "name": "plt__ZN19BlueToothModuleImpl17BTIMPL_RemoveBondEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a4b0.c",
+      "sha256": "5b723083da02cd5f491aa17edd79e659d7e8e5cb4b22441bde68d12d5d6350ee",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b704 的 B.W 指向 0x2a4b0，BX PC 在 0x2a4b4 切到 ARM，0x2a4bc 经 0x69660 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_RemoveBond(void*)，本件定义 0x3b264",
+      "control_flow_warning": true,
+      "flow_review": "0x2a4bc 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3b264，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce2a4f1bce5",
+      "arm_continuation": "0x2a4b4",
+      "target_address": "0x3b264"
+    },
+    {
       "address": "0x2a4c0",
       "name": "UpdateCustomizeSoundEffects",
       "block": ".plt",
@@ -3526,6 +4466,26 @@
       "relative_path": "functions/0x2a4cc.c",
       "sha256": "f270b70d2f2b77f3d506699e5eb061a190932d713fd9909277107ce6678d3d29",
       "status": "written"
+    },
+    {
+      "address": "0x2a4d8",
+      "name": "plt__ZN19BlueToothModuleImpl31BTPhoneIMPL_setPlayRingtoneModeE26BTCallPlayRingtoneModeType",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a4d8.c",
+      "sha256": "a88ea5386a81b8fecdef0474f0538757c0d7b7f84b7ac2e2e7eac70e9b426ac5",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b860 的 B.W 指向 0x2a4d8，BX PC 在 0x2a4dc 切到 ARM，0x2a4e4 经 0x6966c 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_setPlayRingtoneMode(BTCallPlayRingtoneModeType)，本件定义 0x3eab0",
+      "control_flow_warning": true,
+      "flow_review": "0x2a4e4 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3eab0，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce288f1bce5",
+      "arm_continuation": "0x2a4dc",
+      "target_address": "0x3eab0"
     },
     {
       "address": "0x2a4e8",
@@ -3608,6 +4568,26 @@
       "status": "written"
     },
     {
+      "address": "0x2a548",
+      "name": "plt__ZN19BlueToothModuleImpl20BTPhoneIMPL_holdCallEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a548.c",
+      "sha256": "738bea44cd693e7693597bd5b6a3321e2dd8299951cd5d706ebe81eabe8b332c",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b830 的 B.W 指向 0x2a548，BX PC 在 0x2a54c 切到 ARM，0x2a554 经 0x69690 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_holdCall(void*)，本件定义 0x3e188",
+      "control_flow_warning": true,
+      "flow_review": "0x2a554 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3e188，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce23cf1bce5",
+      "arm_continuation": "0x2a54c",
+      "target_address": "0x3e188"
+    },
+    {
       "address": "0x2a558",
       "name": "endsWith",
       "block": ".plt",
@@ -3616,6 +4596,26 @@
       "relative_path": "functions/0x2a558.c",
       "sha256": "63edee2fb1b62a7b287929753cacf6440d5a2809bd739f44825a7a2245a15fbc",
       "status": "written"
+    },
+    {
+      "address": "0x2a564",
+      "name": "plt__ZN19BlueToothModuleImpl30BTPhoneIMPL_getHoldCallCallNumEPvPc",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a564.c",
+      "sha256": "215dff55aec6bb7f32392614e9733718780b345d6aaa65c9b62a2383a8afbf4b",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b80c 的 B.W 指向 0x2a564，BX PC 在 0x2a568 切到 ARM，0x2a570 经 0x69698 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_getHoldCallCallNum(void*, char*)，本件定义 0x3da08",
+      "control_flow_warning": true,
+      "flow_review": "0x2a570 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3da08，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce228f1bce5",
+      "arm_continuation": "0x2a568",
+      "target_address": "0x3da08"
     },
     {
       "address": "0x2a574",
@@ -3656,6 +4656,26 @@
       "relative_path": "functions/0x2a598.c",
       "sha256": "a4c59441e42c5727137659419bf8b6784a0b124663bdb04a851035b5b541188d",
       "status": "written"
+    },
+    {
+      "address": "0x2a5a4",
+      "name": "plt__ZN19BlueToothModuleImpl27BTPhoneIMPL_toggleHandsfreeEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a5a4.c",
+      "sha256": "3e38b96bbe95397dff094f3819ae7ae21514fab2dbc2a24131211f537f18c975",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b848 的 B.W 指向 0x2a5a4，BX PC 在 0x2a5a8 切到 ARM，0x2a5b0 经 0x696ac 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_toggleHandsfree(void*)，本件定义 0x3e53c",
+      "control_flow_warning": true,
+      "flow_review": "0x2a5b0 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3e53c，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23fca8ce2fcf0bce5",
+      "arm_continuation": "0x2a5a8",
+      "target_address": "0x3e53c"
     },
     {
       "address": "0x2a5b8",
@@ -3947,6 +4967,26 @@
       "status": "written"
     },
     {
+      "address": "0x2a724",
+      "name": "plt__ZN19BlueToothModuleImpl38BTPhoneIMPL_deactivateVoiceRecognitionEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a724.c",
+      "sha256": "3df1cd5bd1d60ec87c74cf006beda943df0051e494b4cfb0aa52cbeec451c300",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b83c 的 B.W 指向 0x2a724，BX PC 在 0x2a728 切到 ARM，0x2a730 经 0x69724 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_deactivateVoiceRecognition(void*)，本件定义 0x3e400",
+      "control_flow_warning": true,
+      "flow_review": "0x2a730 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3e400，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23eca8ce2f4ffbce5",
+      "arm_continuation": "0x2a728",
+      "target_address": "0x3e400"
+    },
+    {
       "address": "0x2a734",
       "name": "~QByteArray",
       "block": ".plt",
@@ -4046,6 +5086,46 @@
       "status": "written"
     },
     {
+      "address": "0x2a7ac",
+      "name": "plt__ZN19BlueToothModuleImpl22BTPhoneIMPL_rejectCallEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a7ac.c",
+      "sha256": "4d38e27787f3321bbf10b88c72be50313242a166cc0625fbe3507ad93783ae73",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b824 的 B.W 指向 0x2a7ac，BX PC 在 0x2a7b0 切到 ARM，0x2a7b8 经 0x69750 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_rejectCall(void*)，本件定义 0x3df10",
+      "control_flow_warning": true,
+      "flow_review": "0x2a7b8 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3df10，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23eca8ce298ffbce5",
+      "arm_continuation": "0x2a7b0",
+      "target_address": "0x3df10"
+    },
+    {
+      "address": "0x2a7bc",
+      "name": "plt__ZN19BlueToothModuleImpl29BTAudioIMPL_getAvrcpMusicInfoEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a7bc.c",
+      "sha256": "1d28b146047fa33c11ba35e4373a70a75a069aba932e2c00d6bc40087a9e8ff3",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b90e 的 B.W 指向 0x2a7bc，BX PC 在 0x2a7c0 切到 ARM，0x2a7c8 经 0x69754 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_getAvrcpMusicInfo(void*)，本件定义 0x3f598",
+      "control_flow_warning": true,
+      "flow_review": "0x2a7c8 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3f598，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23eca8ce28cffbce5",
+      "arm_continuation": "0x2a7c0",
+      "target_address": "0x3f598"
+    },
+    {
       "address": "0x2a7cc",
       "name": "fwrite",
       "block": ".plt",
@@ -4074,6 +5154,26 @@
       "relative_path": "functions/0x2a7e4.c",
       "sha256": "7ce1efe980af38c7b446b180f9337a67720b74f217d2f94ad98e9c79d0f63fdf",
       "status": "written"
+    },
+    {
+      "address": "0x2a7f0",
+      "name": "plt__ZN19BlueToothModuleImpl23BTAudioIMPL_PlayControlEPv27BtModuleAduioControlCommand",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a7f0.c",
+      "sha256": "5ad9307aad3d0af9faa0ae781d85f37fb2e633b9af195049ec8a95068308c9cb",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b8e4 的 B.W 指向 0x2a7f0，BX PC 在 0x2a7f4 切到 ARM，0x2a7fc 经 0x69764 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_PlayControl(void*, BtModuleAduioControlCommand)，本件定义 0x3f174",
+      "control_flow_warning": true,
+      "flow_review": "0x2a7fc 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3f174，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23eca8ce268ffbce5",
+      "arm_continuation": "0x2a7f4",
+      "target_address": "0x3f174"
     },
     {
       "address": "0x2a810",
@@ -4124,6 +5224,26 @@
       "relative_path": "functions/0x2a840.c",
       "sha256": "fd28af49d1db0d627c1bf571d086d579f0b7bc5dbcd0a3421ae3f505cc66d2f0",
       "status": "written"
+    },
+    {
+      "address": "0x2a84c",
+      "name": "plt__ZN19BlueToothModuleImpl18BTIMPL_AllowHfpDspEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a84c.c",
+      "sha256": "1ac75beda08758a9b7ce28f373ed1a1d6b2f0397d3cde82feb9f241d14497e5d",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b796 的 B.W 指向 0x2a84c，BX PC 在 0x2a850 切到 ARM，0x2a858 经 0x69780 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_AllowHfpDsp()，本件定义 0x36b7c",
+      "control_flow_warning": true,
+      "flow_review": "0x2a858 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x36b7c，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23eca8ce228ffbce5",
+      "arm_continuation": "0x2a850",
+      "target_address": "0x36b7c"
     },
     {
       "address": "0x2a85c",
@@ -4204,6 +5324,26 @@
       "relative_path": "functions/0x2a8c0.c",
       "sha256": "cf22a641f2cf26149275cff7b5c99d0f8e33f0d12c8664b36cc6ed2656d32ed4",
       "status": "written"
+    },
+    {
+      "address": "0x2a8dc",
+      "name": "plt__ZN19BlueToothModuleImpl21BTIMPL_DisallowHfpDspEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a8dc.c",
+      "sha256": "4549a03cb26bf91451a3b4f804c8a424c721b25e5227ae681cd3c53fc793ec67",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b79c 的 B.W 指向 0x2a8dc，BX PC 在 0x2a8e0 切到 ARM，0x2a8e8 经 0x697ac 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_DisallowHfpDsp()，本件定义 0x36b80",
+      "control_flow_warning": true,
+      "flow_review": "0x2a8e8 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x36b80，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23eca8ce2c4febce5",
+      "arm_continuation": "0x2a8e0",
+      "target_address": "0x36b80"
     },
     {
       "address": "0x2a8ec",
@@ -4336,6 +5476,26 @@
       "status": "written"
     },
     {
+      "address": "0x2a988",
+      "name": "plt__ZN19BlueToothModuleImpl32BTPhoneIMPL_isHistoryDownloadingEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2a988.c",
+      "sha256": "dc6c0a8594c01320f4ec1fa952b95b827feaf4efb171c597aa19cd1917d0116e",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b7e2 的 B.W 指向 0x2a988，BX PC 在 0x2a98c 切到 ARM，0x2a994 经 0x697e4 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_isHistoryDownloading()，本件定义 0x3d1a8",
+      "control_flow_warning": true,
+      "flow_review": "0x2a994 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3d1a8，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23eca8ce250febce5",
+      "arm_continuation": "0x2a98c",
+      "target_address": "0x3d1a8"
+    },
+    {
       "address": "0x2a998",
       "name": "deleteBtDevice",
       "block": ".plt",
@@ -4434,6 +5594,26 @@
       "relative_path": "functions/0x2a9fc.c",
       "sha256": "cc7a8e191e0cf08ba65157aa878ab18948031986b8b68a083032d2c75693623e",
       "status": "written"
+    },
+    {
+      "address": "0x2aa08",
+      "name": "plt__ZN19BlueToothModuleImpl16BTPhoneIMPL_dialEPvPc",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2aa08.c",
+      "sha256": "903a23ea352b44b2311e7ad2d3f6f25a4bc71d11e08b3e028d80ec3ad1e999c4",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b812 的 B.W 指向 0x2aa08，BX PC 在 0x2aa0c 切到 ARM，0x2aa14 经 0x6980c 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_dial(void*, char*)，本件定义 0x3dba4",
+      "control_flow_warning": true,
+      "flow_review": "0x2aa14 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3dba4，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23eca8ce2f8fdbce5",
+      "arm_continuation": "0x2aa0c",
+      "target_address": "0x3dba4"
     },
     {
       "address": "0x2aa18",
@@ -4544,6 +5724,26 @@
       "relative_path": "functions/0x2aaa4.c",
       "sha256": "7d2fbb64f112443d4efd023455301f6966362c0c44262b1960c3db2843c79810",
       "status": "written"
+    },
+    {
+      "address": "0x2aab0",
+      "name": "plt__ZN19BlueToothModuleImpl44BTAudioIMPL_isAvrcp14BrowsingChanelSupportedEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2aab0.c",
+      "sha256": "e3b06747bacdb78f4cd7a423f314c3b3f824026701b3674665debab95ea12243",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b8f0 的 B.W 指向 0x2aab0，BX PC 在 0x2aab4 切到 ARM，0x2aabc 经 0x69840 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_isAvrcp14BrowsingChanelSupported(void*)，本件定义 0x36b88",
+      "control_flow_warning": true,
+      "flow_review": "0x2aabc 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x36b88，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23eca8ce284fdbce5",
+      "arm_continuation": "0x2aab4",
+      "target_address": "0x36b88"
     },
     {
       "address": "0x2aac0",
@@ -4776,6 +5976,26 @@
       "status": "written"
     },
     {
+      "address": "0x2abf4",
+      "name": "plt__ZN19BlueToothModuleImpl29BTPhoneIMPL_isCallProgressingEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2abf4.c",
+      "sha256": "89d56d98aab7b70985ae13f0df348e60cf80c12f45806556ee9db11d1f35892b",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b7d6 的 B.W 指向 0x2abf4，BX PC 在 0x2abf8 切到 ARM，0x2ac00 经 0x698a8 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_isCallProgressing()，本件定义 0x3d040",
+      "control_flow_warning": true,
+      "flow_review": "0x2ac00 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3d040，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23eca8ce2a8fcbce5",
+      "arm_continuation": "0x2abf8",
+      "target_address": "0x3d040"
+    },
+    {
       "address": "0x2ac08",
       "name": "btPhoneVRStatesChange",
       "block": ".plt",
@@ -4806,6 +6026,26 @@
       "status": "written"
     },
     {
+      "address": "0x2ac2c",
+      "name": "plt__ZN19BlueToothModuleImpl24BTAudioIMPL_doSearchSongEPvPct",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2ac2c.c",
+      "sha256": "00d63bfbee85bb7214fed5457a95be0688a86b2659e4cee758c8e345400aed83",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b99e 的 B.W 指向 0x2ac2c，BX PC 在 0x2ac30 切到 ARM，0x2ac38 经 0x698b8 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_doSearchSong(void*, char*, unsigned short)，本件定义 0x3fd10",
+      "control_flow_warning": true,
+      "flow_review": "0x2ac38 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3fd10，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23eca8ce280fcbce5",
+      "arm_continuation": "0x2ac30",
+      "target_address": "0x3fd10"
+    },
+    {
       "address": "0x2ac3c",
       "name": "btPhoneGetIncomingCallPhone",
       "block": ".plt",
@@ -4824,6 +6064,26 @@
       "relative_path": "functions/0x2ac48.c",
       "sha256": "d725b75b290700eacfeb1423d31fd5a76048cf8454c02e11c9b022a22121b5ab",
       "status": "written"
+    },
+    {
+      "address": "0x2ac54",
+      "name": "plt__ZN19BlueToothModuleImpl19ResponseToAppResultEh",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2ac54.c",
+      "sha256": "5375367423410fb18ae68bc6f5d4f859e9450b0f0d5dc6b5e816582708cfe06b",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b9fe 的 B.W 指向 0x2ac54，BX PC 在 0x2ac58 切到 ARM，0x2ac60 经 0x698c4 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::ResponseToAppResult(unsigned char)，本件定义 0x38e88",
+      "control_flow_warning": true,
+      "flow_review": "0x2ac60 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x38e88，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23eca8ce264fcbce5",
+      "arm_continuation": "0x2ac58",
+      "target_address": "0x38e88"
     },
     {
       "address": "0x2ac64",
@@ -4854,6 +6114,26 @@
       "relative_path": "functions/0x2ac7c.c",
       "sha256": "80bb9d6b04fde2c58d8a5301294e98bae54634c865917ccfb0dfe61e1c6e16ef",
       "status": "written"
+    },
+    {
+      "address": "0x2ac88",
+      "name": "plt__ZN19BlueToothModuleImpl21BTPhoneIMPL_PressDtmfEPvc",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2ac88.c",
+      "sha256": "bc1bb361bd72e4e345f2ccd9e22b87d8ca6f34aa48d7baaedb3fbd2057eb795f",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b818 的 B.W 指向 0x2ac88，BX PC 在 0x2ac8c 切到 ARM，0x2ac94 经 0x698d4 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_PressDtmf(void*, char)，本件定义 0x3dccc",
+      "control_flow_warning": true,
+      "flow_review": "0x2ac94 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3dccc，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23eca8ce240fcbce5",
+      "arm_continuation": "0x2ac8c",
+      "target_address": "0x3dccc"
     },
     {
       "address": "0x2ac98",
@@ -4914,6 +6194,26 @@
       "relative_path": "functions/0x2acd4.c",
       "sha256": "ad9f95e151801e810c8506419af86eb667db30e3c135991042913925206baff3",
       "status": "written"
+    },
+    {
+      "address": "0x2ace0",
+      "name": "plt__ZN19BlueToothModuleImpl23BTIMPL_DisallowAudioDspEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2ace0.c",
+      "sha256": "9de3d7265c41c1f8244a6ecab4c39393d5741c71d0a85a5991c3549504c71331",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b790 的 B.W 指向 0x2ace0，BX PC 在 0x2ace4 切到 ARM，0x2acec 经 0x698f0 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_DisallowAudioDsp()，本件定义 0x36b78",
+      "control_flow_warning": true,
+      "flow_review": "0x2acec 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x36b78，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23eca8ce204fcbce5",
+      "arm_continuation": "0x2ace4",
+      "target_address": "0x36b78"
     },
     {
       "address": "0x2acf0",
@@ -4996,6 +6296,26 @@
       "status": "written"
     },
     {
+      "address": "0x2ad60",
+      "name": "plt__ZN19BlueToothModuleImpl30BTPhoneIMPL_getScoSamplingRateEPvPN4spbt15BTScoSampleRateE",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2ad60.c",
+      "sha256": "995c0f3f967a2bab7ff7caa6bd3b694be50e5448c77456e0ad7115719188a66d",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b842 的 B.W 指向 0x2ad60，BX PC 在 0x2ad64 切到 ARM，0x2ad6c 经 0x69918 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_getScoSamplingRate(void*, spbt::BTScoSampleRate*)，本件定义 0x3eed8",
+      "control_flow_warning": true,
+      "flow_review": "0x2ad6c 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3eed8，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23eca8ce2acfbbce5",
+      "arm_continuation": "0x2ad64",
+      "target_address": "0x3eed8"
+    },
+    {
       "address": "0x2ad70",
       "name": "devcelistview_connect",
       "block": ".plt",
@@ -5076,6 +6396,26 @@
       "status": "written"
     },
     {
+      "address": "0x2add4",
+      "name": "plt__ZN19BlueToothModuleImpl28BTIMPL_GetHfpConnectionStateEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2add4.c",
+      "sha256": "5286cbb534e2180d494f426bff6f192c1a5509d930570e324d34b691de8b8ec8",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b70a 的 B.W 指向 0x2add4，BX PC 在 0x2add8 切到 ARM，0x2ade0 经 0x6993c 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_GetHfpConnectionState(void*)，本件定义 0x3b420",
+      "control_flow_warning": true,
+      "flow_review": "0x2ade0 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3b420，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23eca8ce25cfbbce5",
+      "arm_continuation": "0x2add8",
+      "target_address": "0x3b420"
+    },
+    {
       "address": "0x2ade4",
       "name": "SetAutoConfirmState",
       "block": ".plt",
@@ -5094,6 +6434,26 @@
       "relative_path": "functions/0x2adf4.c",
       "sha256": "88a400c2a76a250b7712c120654dbceb97c0157d3f878f13827cd7065b5060a1",
       "status": "written"
+    },
+    {
+      "address": "0x2ae00",
+      "name": "plt__ZN19BlueToothModuleImpl26BTAudioIMPL_getAudioStatusEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2ae00.c",
+      "sha256": "88ff2dd207929fd7779f34a25d6e097814d5c800f102a0cc2c0b6a5f2cbff175",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b8ea 的 B.W 指向 0x2ae00，BX PC 在 0x2ae04 切到 ARM，0x2ae0c 经 0x69948 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_getAudioStatus(void*)，本件定义 0x3f374",
+      "control_flow_warning": true,
+      "flow_review": "0x2ae0c 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3f374，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23eca8ce23cfbbce5",
+      "arm_continuation": "0x2ae04",
+      "target_address": "0x3f374"
     },
     {
       "address": "0x2ae10",
@@ -5164,6 +6524,46 @@
       "relative_path": "functions/0x2ae64.c",
       "sha256": "6bd7ea0a467461fdfa1e3472967efb6cacfbd24c48a31235eb45a9c5946a12f0",
       "status": "written"
+    },
+    {
+      "address": "0x2ae70",
+      "name": "plt__ZN19BlueToothModuleImpl46BTAudioIMPL_listPlayerSettingRepeatValidValuesEPvPj",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2ae70.c",
+      "sha256": "7f6ab91a1e570e8fec0a9d0e72b8198ba93aa8354407d83ad0778e309f3432ae",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b8fc 的 B.W 指向 0x2ae70，BX PC 在 0x2ae74 切到 ARM，0x2ae7c 经 0x6996c 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_listPlayerSettingRepeatValidValues(void*, unsigned int*)，本件定义 0x36bd8",
+      "control_flow_warning": true,
+      "flow_review": "0x2ae7c 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x36bd8，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23eca8ce2f0fabce5",
+      "arm_continuation": "0x2ae74",
+      "target_address": "0x36bd8"
+    },
+    {
+      "address": "0x2ae80",
+      "name": "plt__ZN19BlueToothModuleImpl31BTIMPL_Disconnect_Profile_PbapcEPv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2ae80.c",
+      "sha256": "9dce7ddbd313d9368f360d636f71baaf3e19f1a972801f60ae7d681126285824",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b698 的 B.W 指向 0x2ae80，BX PC 在 0x2ae84 切到 ARM，0x2ae8c 经 0x69970 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_Disconnect_Profile_Pbapc(void*)，本件定义 0x39d98",
+      "control_flow_warning": true,
+      "flow_review": "0x2ae8c 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x39d98，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23eca8ce2e4fabce5",
+      "arm_continuation": "0x2ae84",
+      "target_address": "0x39d98"
     },
     {
       "address": "0x2ae90",
@@ -5334,6 +6734,26 @@
       "relative_path": "functions/0x2af50.c",
       "sha256": "217641139a7cbb872f05b521ed470cda3f73c10f6c2a34bfb9248c10a419e7d6",
       "status": "written"
+    },
+    {
+      "address": "0x2af5c",
+      "name": "plt__ZN19BlueToothModuleImpl28BTAudioIMPL_setCurrentPlayerEPvt",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2af5c.c",
+      "sha256": "fa35c5a1995b575f40c0e2cde80be9f47d73aac860cc6b3e6f39b20349359c04",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x2b92c 的 B.W 指向 0x2af5c，BX PC 在 0x2af60 切到 ARM，0x2af68 经 0x699b8 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_setCurrentPlayer(void*, unsigned short)，本件定义 0x3f878",
+      "control_flow_warning": true,
+      "flow_review": "0x2af68 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3f878，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe23eca8ce250fabce5",
+      "arm_continuation": "0x2af60",
+      "target_address": "0x3f878"
     },
     {
       "address": "0x2af6c",
@@ -6202,9 +7622,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btDisConnectProfileHfp",
       "relative_path": "functions/0x2b690.c",
-      "sha256": "ef501679e1c0ba3dfdc3c2572a20a502b28378abd3a3016d64784789b1ae59a6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cdc08a20e1aa99547c498ad14f13b09687b9f54a3999a043ae6f080690253856",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b692 的 B.W 指向 0x29fd4，BX PC 在 0x29fd8 切到 ARM，0x29fe0 经 0x694d4 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_Disconnect_Profile_Hfp(void*)，本件定义 0x39c58"
     },
     {
       "address": "0x2b696",
@@ -6213,9 +7634,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btDisConnectProfilePbap",
       "relative_path": "functions/0x2b696.c",
-      "sha256": "d904c579b160ec2f8ee964b60ae9021c71aab5853f5f16801c59228e2a907ad8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "00e015594ee85dbe9d3d1177592b738dc938b297e7b7438e1359988e6f288a0b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b698 的 B.W 指向 0x2ae80，BX PC 在 0x2ae84 切到 ARM，0x2ae8c 经 0x69970 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_Disconnect_Profile_Pbapc(void*)，本件定义 0x39d98"
     },
     {
       "address": "0x2b69c",
@@ -6224,9 +7646,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btDisConnectAllByAddr",
       "relative_path": "functions/0x2b69c.c",
-      "sha256": "8004445e3546140ae64c909937d4211c883519ae4477e52139bc3ad57c73087d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "536972261b8040c400798f9fab902a317e64975c7d72f50218b61fdbc8a96505",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b69e 的 B.W 指向 0x292b0，BX PC 在 0x292b4 切到 ARM，0x292bc 经 0x690bc 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_Disconnect_Profile_All(void*)，本件定义 0x39ed8"
     },
     {
       "address": "0x2b6a2",
@@ -6235,9 +7658,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btstartAutoConnectionAddr",
       "relative_path": "functions/0x2b6a2.c",
-      "sha256": "7abe8b41a888d792288778aa63d14af079f8f7d0a172b299b469cfc287dc8548",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9a8d633c5ba462fbc007898e4c10e2e8413e7696a0a0f3e50db780ac83b5a678",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b6a4 的 B.W 指向 0x29a10，BX PC 在 0x29a14 切到 ARM，0x29a1c 经 0x69308 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_StartAutoConnectionAddr(void*)，本件定义 0x3a648"
     },
     {
       "address": "0x2b6a8",
@@ -6256,9 +7680,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btDisConnectProfileSpp",
       "relative_path": "functions/0x2b6ae.c",
-      "sha256": "053561a76f1584e57db5ab865881a3ffe45b17995909fa8a05b1f7ca2b16b4da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "02af2a0f3d5135ae6b23946147ba27fe1c84a36f2bac7a23aa12e4686d5ce4dc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b6b0 的 B.W 指向 0x2a270，BX PC 在 0x2a274 切到 ARM，0x2a27c 经 0x695a8 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_Disconnect_Profile_Spp(void*)，本件定义 0x3a158"
     },
     {
       "address": "0x2b6b4",
@@ -6267,9 +7692,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btDisConnectProfileHid",
       "relative_path": "functions/0x2b6b4.c",
-      "sha256": "6fb68455865e388299edcc00eee11220762c283a289edf23959d4d3b42060b76",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "64e6b82a3bbcdb8222cfd1a149394d815bf0c98a8b94117a4eee80a93fe0daad",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b6b6 的 B.W 指向 0x29c10，BX PC 在 0x29c14 切到 ARM，0x29c1c 经 0x693a0 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_Disconnect_Profile_Hid(void*)，本件定义 0x3a298"
     },
     {
       "address": "0x2b6ba",
@@ -6278,9 +7704,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btStartAutoConnection",
       "relative_path": "functions/0x2b6ba.c",
-      "sha256": "a86d69237698b520ecb4c3ab0b4272f6641b72417debf8950a13b9cdeb8b6ce9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b593545231a88075e38019df0b41afa7f8f5efa004967c8a62ddf85fbc4eb7ea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b6bc 的 B.W 指向 0x292c0，BX PC 在 0x292c4 切到 ARM，0x292cc 经 0x690c0 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_StartAutoConnection()，本件定义 0x3a3d8"
     },
     {
       "address": "0x2b6c0",
@@ -6299,9 +7726,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btSetScanModeNone",
       "relative_path": "functions/0x2b6c6.c",
-      "sha256": "04b13093d4be4dc47993865bda6c9849a22d5a04d45f7a266792dff6336fa862",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "07ca5a00e09b6096d325eb457262cf12948d6b385149439431aa4303cab16625",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b6c8 的 B.W 指向 0x29f8c，BX PC 在 0x29f90 切到 ARM，0x29f98 经 0x694c0 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_SetScanModeNone()，本件定义 0x3a784"
     },
     {
       "address": "0x2b6cc",
@@ -6330,9 +7758,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetScanMode",
       "relative_path": "functions/0x2b6d8.c",
-      "sha256": "efc0ddc8d21960afa2ff7a63cfe16a76c522b3c00914d664f41d5d10ecc7cf54",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4bca3df1dbf19f39818fbfa9d105a5fc167140e774392e2783c2077454db5f2d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b6da 的 B.W 指向 0x29bf4，BX PC 在 0x29bf8 切到 ARM，0x29c00 经 0x69398 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_GetScanMode()，本件定义 0x3ab2c"
     },
     {
       "address": "0x2b6de",
@@ -6341,9 +7770,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btIsDiscovering",
       "relative_path": "functions/0x2b6de.c",
-      "sha256": "beb2ac95277bbe970eb41ad1d55baf45a60d3385f9ff3a298300af7b5f837285",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cc4cbade5658c62c93dcca10d3d5a70aefe1af18ddd61f33c8f2251341d3a63d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b6e0 的 B.W 指向 0x29858，BX PC 在 0x2985c 切到 ARM，0x29864 经 0x69280 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_IsDiscovering()，本件定义 0x3ac94"
     },
     {
       "address": "0x2b6e4",
@@ -6352,9 +7782,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btCancelDiscovery",
       "relative_path": "functions/0x2b6e4.c",
-      "sha256": "1965e73cf4704b22ba73c2bb1e7e365d65cdb54b09aa99253da7faf0087f69d8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "de50e46663c6e0b5cdc940e84ad11e3ac135e417382714cad56cf46dd2f3b784",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b6e6 的 B.W 指向 0x29678，BX PC 在 0x2967c 切到 ARM，0x29684 经 0x691ec 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_CancelDiscovery()，本件定义 0x3ad44"
     },
     {
       "address": "0x2b6ea",
@@ -6363,9 +7794,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btStartDiscovery",
       "relative_path": "functions/0x2b6ea.c",
-      "sha256": "3cd1fbaedf5fbf61cd50c259713efd393b363ff60194d03c701ae8209992539c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "756728f5a0853d7d444c535b7128e86e6d12e4c19f7d95cbc9b9b113ca03379c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b6ec 的 B.W 指向 0x2a448，BX PC 在 0x2a44c 切到 ARM，0x2a454 经 0x69640 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_StartDiscovery()，本件定义 0x3ae5c"
     },
     {
       "address": "0x2b6f0",
@@ -6374,9 +7806,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::IsBtServiceEable",
       "relative_path": "functions/0x2b6f0.c",
-      "sha256": "3309a3fd15054444947fe1a363e6f6beaf9dec8393bf690ef5eb7a88a1522d35",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1dabe056afa95f8084be92dc86b8ab3296bff8da691913bed3c58b0421ff3eca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b6f2 的 B.W 指向 0x295fc，BX PC 在 0x29600 切到 ARM，0x29608 经 0x691c4 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_IsBtServiceEable()，本件定义 0x3af74"
     },
     {
       "address": "0x2b6f6",
@@ -6385,9 +7818,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btCreateBond",
       "relative_path": "functions/0x2b6f6.c",
-      "sha256": "7aabcd512f2573052ed5065bee062dfd34cca07b5904841225d83f2e26676e97",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fed231e63bc717ed86481eab080491c3b604e5454942599ecee7569cd5f591ff",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b6f8 的 B.W 指向 0x29b9c，BX PC 在 0x29ba0 切到 ARM，0x29ba8 经 0x69380 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_CreateBond(void*)，本件定义 0x3b02c"
     },
     {
       "address": "0x2b6fc",
@@ -6396,9 +7830,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetRemoteDeviceState",
       "relative_path": "functions/0x2b6fc.c",
-      "sha256": "6ef06abaf7c784823bde1654cc8211f1325d1ae307cd23523a6c7ebb653e51f1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "05b28310d7a9e392129b5304a4a793b40c621bfba4e50399df02e9e5ffc4f565",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b6fe 的 B.W 指向 0x2913c，BX PC 在 0x29140 切到 ARM，0x29148 经 0x69048 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_GetDeviceState(void*)，本件定义 0x3b148"
     },
     {
       "address": "0x2b702",
@@ -6407,9 +7842,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btRemoveBond",
       "relative_path": "functions/0x2b702.c",
-      "sha256": "8cf1437444fe1c81480444a026b80bbe71303df30155390d7dc63bad7d4803fb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "71a1c22f79866dff20c01817b63df9b858846b27e7b5914839ed24c23bb3eeb4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b704 的 B.W 指向 0x2a4b0，BX PC 在 0x2a4b4 切到 ARM，0x2a4bc 经 0x69660 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_RemoveBond(void*)，本件定义 0x3b264"
     },
     {
       "address": "0x2b708",
@@ -6418,9 +7854,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetHfpConnectionState",
       "relative_path": "functions/0x2b708.c",
-      "sha256": "076688f12f06f779ba194970cc7f2aa9311e3597596e0691e2f98dad72e4decb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dd4f202754e0b7821b41edeae192c8bc8d37317e2563f18878fe98014e1b4c37",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b70a 的 B.W 指向 0x2add4，BX PC 在 0x2add8 切到 ARM，0x2ade0 经 0x6993c 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_GetHfpConnectionState(void*)，本件定义 0x3b420"
     },
     {
       "address": "0x2b70e",
@@ -6429,9 +7866,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetA2dpConnectionState",
       "relative_path": "functions/0x2b70e.c",
-      "sha256": "087648c84b828731e922097257049c368b65794aead8e86677cfa9a816605a9e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "89021cf594006e62d41a0dd3dfc4c499267d1bcf6e861ae55cf35b02d4614d87",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b710 的 B.W 指向 0x2a320，BX PC 在 0x2a324 切到 ARM，0x2a32c 经 0x695e0 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_GetA2dpConnectionState(void*)，本件定义 0x3b4e8"
     },
     {
       "address": "0x2b714",
@@ -6440,9 +7878,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetPbapConnectionState",
       "relative_path": "functions/0x2b714.c",
-      "sha256": "48f74d17fafc3d768d31f5fde2ecb5a13236361fb114340b61949a1838161b87",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f76475c5e4141b268e0beebddc133c67a76078cac968a1336a261dd09b1a06e5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b716 的 B.W 指向 0x299cc，BX PC 在 0x299d0 切到 ARM，0x299d8 经 0x692f4 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_GetPbapConnectionState(void*)，本件定义 0x3b5b0"
     },
     {
       "address": "0x2b71a",
@@ -6451,9 +7890,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetSppConnectionState",
       "relative_path": "functions/0x2b71a.c",
-      "sha256": "bdea33be294c195a67ef78e8653a97eeb589a74b4cf46bf222f370351838047d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "867c65a0f926f07ef09e139b859782c35c8462bf04a0d0872d0eacb16047c271",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b71c 的 B.W 指向 0x2a4a0，BX PC 在 0x2a4a4 切到 ARM，0x2a4ac 经 0x6965c 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_GetSppConnectionState(void*)，本件定义 0x3b678"
     },
     {
       "address": "0x2b720",
@@ -6492,9 +7932,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::BTSrv_setPairingConfirmation",
       "relative_path": "functions/0x2b732.c",
-      "sha256": "cf77de84f3db9d1ca726fd6973e53978d8a77885713d58f48402c67ff8a3d745",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "21e7de3a6f109aabf37a64b44fdeedc2e91a7f4a99c5775db0548d2bdf853b99",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b734 的 B.W 指向 0x29fac，BX PC 在 0x29fb0 切到 ARM，0x29fb8 经 0x694c8 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTSrv_setPairingConfirmation(_BTAddr*, bool)，本件定义 0x40008"
     },
     {
       "address": "0x2b738",
@@ -6523,9 +7964,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetVersion",
       "relative_path": "functions/0x2b744.c",
-      "sha256": "eb4122d30e7341d65ed63e5f916db047671211d38ba6f61abfc694d8a985a761",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "93a951908e73226a239f7c8a15dcf491d432a88e477e7afb5d62f06a556b4554",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b746 的 B.W 指向 0x299e8，BX PC 在 0x299ec 切到 ARM，0x299f4 经 0x692fc 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_GetVersion(unsigned char*, int)，本件定义 0x36c00"
     },
     {
       "address": "0x2b74a",
@@ -6565,9 +8007,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btSetServiceEnable",
       "relative_path": "functions/0x2b770.c",
-      "sha256": "1267a9ec6d044d90036807af4e35cad3619d33391d7f8cc0956b9a2a38ac6c15",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab17b25aabb6c046725a0d8416e80b822c2609d85887f7b8d472689faf426b1e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b772 的 B.W 指向 0x29104，BX PC 在 0x29108 切到 ARM，0x29110 经 0x69038 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_SetServiceEnable()，本件定义 0x3c8d0"
     },
     {
       "address": "0x2b776",
@@ -6576,9 +8019,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btSetServiceDisable",
       "relative_path": "functions/0x2b776.c",
-      "sha256": "a773dd06621183fa2fdbf05a080036483671d44950e72d43e69602c2381e6c03",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9760e1737047209f481d13a57c4d06b8b12c288a55b1c1623a2bc997c653894d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b778 的 B.W 指向 0x2a084，BX PC 在 0x2a088 切到 ARM，0x2a090 经 0x6950c 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_SetServiceDisable()，本件定义 0x3c9e8"
     },
     {
       "address": "0x2b77c",
@@ -6617,9 +8061,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btDisallowAudioDsp",
       "relative_path": "functions/0x2b78e.c",
-      "sha256": "08a4b3b7f610936032d23ec8af3d8d233c62d2578400586c3f00c7abb9e9a3e5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0c07ce5c1d33df01f76b38ee460bac0cfaa4044de4e557a5198c84be004d83ee",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b790 的 B.W 指向 0x2ace0，BX PC 在 0x2ace4 切到 ARM，0x2acec 经 0x698f0 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_DisallowAudioDsp()，本件定义 0x36b78"
     },
     {
       "address": "0x2b794",
@@ -6628,9 +8073,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAllowHfpDsp",
       "relative_path": "functions/0x2b794.c",
-      "sha256": "fd383c0ef020233f111bf2751e9e53965375c0439eb81457c2d0b6327f75fd9c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "13071b9604edc3e13aefc0a6ce991e54405663360a308c7fb4f8e01cd2f7a433",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b796 的 B.W 指向 0x2a84c，BX PC 在 0x2a850 切到 ARM，0x2a858 经 0x69780 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_AllowHfpDsp()，本件定义 0x36b7c"
     },
     {
       "address": "0x2b79a",
@@ -6639,9 +8085,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btDisallowHfpDsp",
       "relative_path": "functions/0x2b79a.c",
-      "sha256": "aec510a24d58de048798a7f4223efe36d3c8576bc033da6aa2df5f0a27e06256",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bdda1882b87bb34784540ede0847df7f28be05fbf03e2d7def7dc51d655041ec",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b79c 的 B.W 指向 0x2a8dc，BX PC 在 0x2a8e0 切到 ARM，0x2a8e8 经 0x697ac 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_DisallowHfpDsp()，本件定义 0x36b80"
     },
     {
       "address": "0x2b7a0",
@@ -6650,9 +8097,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetDeviceUuid",
       "relative_path": "functions/0x2b7a0.c",
-      "sha256": "454fdd08602d45401d324ccaa9c9d737b7fa4025814d215463df1faabf575857",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f16233ccc5836af7a9f14de162ef817597839e60fa7b7b81af6ea07c6001edfc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b7a2 的 B.W 指向 0x2993c，BX PC 在 0x29940 切到 ARM，0x29948 经 0x692c8 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_GetDeviceUuid(void*, _BtSrvUuid*)，本件定义 0x3cb00"
     },
     {
       "address": "0x2b7a6",
@@ -6672,9 +8120,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btUnregHidDescriptor",
       "relative_path": "functions/0x2b7c6.c",
-      "sha256": "53a023f079fbb82b1779cc36e1123b94798c7139348aa32cf9729c85e53b2f1d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "36ba8b3b8011c00dc3ca4a17ac7cb99c494f984351a9785edbf35b312cdbab86",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b7c8 的 B.W 指向 0x298c8，BX PC 在 0x298cc 切到 ARM，0x298d4 经 0x692a4 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTIMPL_UnregHidDescriptor()，本件定义 0x3cd5c"
     },
     {
       "address": "0x2b7cc",
@@ -6694,9 +8143,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneIsCallProgressing",
       "relative_path": "functions/0x2b7d4.c",
-      "sha256": "5aa2c22237886c0ee3a4c135e9d7a6c37a29374c5a6200a2aec3bced38abce1b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8e8df3bd999a9a6bdda39a9f6edf86511cd3f0688c4e31e8ab917cdafda0dc00",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b7d6 的 B.W 指向 0x2abf4，BX PC 在 0x2abf8 切到 ARM，0x2ac00 经 0x698a8 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_isCallProgressing()，本件定义 0x3d040"
     },
     {
       "address": "0x2b7da",
@@ -6705,9 +8155,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneIsPhonebookDownloading",
       "relative_path": "functions/0x2b7da.c",
-      "sha256": "7f889dc1f3068a4ee854c9a2c3d78323624fc3879edc53dca056d8b0515422da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0cf919ea28f5aea3f89bf470bacbf6bced99de9d7a6faf8ca392e4d5076c8a26",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b7dc 的 B.W 指向 0x29bd4，BX PC 在 0x29bd8 切到 ARM，0x29be0 经 0x69390 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_isPhonebookDownloading()，本件定义 0x3d0f4"
     },
     {
       "address": "0x2b7e0",
@@ -6716,9 +8167,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneIsHistoryDownloading",
       "relative_path": "functions/0x2b7e0.c",
-      "sha256": "6985d10c72d366f1b3088f213d0b64dddaf16d5bbd217fa939f6bbca346bab99",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ff287f665b6b99bd3568894cac2d88e5b7e796e8e7f82557833be4e4b9be463a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b7e2 的 B.W 指向 0x2a988，BX PC 在 0x2a98c 切到 ARM，0x2a994 经 0x697e4 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_isHistoryDownloading()，本件定义 0x3d1a8"
     },
     {
       "address": "0x2b7e6",
@@ -6727,9 +8179,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneGetIncomingCallPhone",
       "relative_path": "functions/0x2b7e6.c",
-      "sha256": "2c1d8a5bc243b305e4045e45be43f7cdc83a16f1c8e8df5f1e27de83c0f4314d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cd752fee81cb534dcc58a3d418bfbbebb805d37b185a4e5662da97d82bf82821",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b7e8 的 B.W 指向 0x297fc，BX PC 在 0x29800 切到 ARM，0x29808 经 0x69264 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_getIncomingCallPhone()，本件定义 0x3d25c"
     },
     {
       "address": "0x2b7ec",
@@ -6738,9 +8191,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneGetOutgoingCallPhone",
       "relative_path": "functions/0x2b7ec.c",
-      "sha256": "28be8038157606ebf8d5190b60ce5f5a828734575f79c2be3479161d0631861f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d3dd6772bfe50769295ec25e19d29605c6a2660d225dbf358b304fca2cfc00ea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b7ee 的 B.W 指向 0x29d6c，BX PC 在 0x29d70 切到 ARM，0x29d78 经 0x69410 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_getOutgoingCallPhone()，本件定义 0x3d320"
     },
     {
       "address": "0x2b7f2",
@@ -6749,9 +8203,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneGetProgressCallPhone",
       "relative_path": "functions/0x2b7f2.c",
-      "sha256": "ef8797842dccd22080c4b6f6150e50f60e9ec3445a4d8d8e6598f5f9fd6548e0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c5c324ff13f3083b08c2ef59fbcb61153ba39c8136e28ad9e88cdeee41037a83",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b7f4 的 B.W 指向 0x2940c，BX PC 在 0x29410 切到 ARM，0x29418 经 0x69128 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_getProgressCallPhone()，本件定义 0x3d3e4"
     },
     {
       "address": "0x2b7f8",
@@ -6760,9 +8215,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneGetIncomingCallNum",
       "relative_path": "functions/0x2b7f8.c",
-      "sha256": "e41440925cf47dcc63f9e8d1c51537c2cc53c48ddd4232f71e25fc8de455cf75",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7fe5475cf05279048af435b4bc75ffa9d92169d34c7aadc73979a599e2948025",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b7fa 的 B.W 指向 0x2992c，BX PC 在 0x29930 切到 ARM，0x29938 经 0x692c4 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_getIncomingCallNum(void*, char*)，本件定义 0x3d4a8"
     },
     {
       "address": "0x2b7fe",
@@ -6771,9 +8227,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneGetOutgoingCallNum",
       "relative_path": "functions/0x2b7fe.c",
-      "sha256": "c59e79c9007f6dc090f38e71cf1d0074699eaf1181f34961ece3ed31d8a935a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d6ea942b6dc6bc1bc09b1b40213d97634a8e5abaa7289a3119dee9d3adeb3847",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b800 的 B.W 指向 0x2a068，BX PC 在 0x2a06c 切到 ARM，0x2a074 经 0x69504 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_getOutgoingCallNum(void*, char*)，本件定义 0x3d6a8"
     },
     {
       "address": "0x2b804",
@@ -6782,9 +8239,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneGetProgressingCallNum",
       "relative_path": "functions/0x2b804.c",
-      "sha256": "1365e2753c81243655fc2d3b1615067ee2ad88628321d119bba2f93d12819fbd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "61d7e39a5b2623523258732b90c70a19e63602ba518a2acb280701d4acbef537",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b806 的 B.W 指向 0x29b80，BX PC 在 0x29b84 切到 ARM，0x29b8c 经 0x69378 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_getProgressingCallNum(void*, char*)，本件定义 0x3d86c"
     },
     {
       "address": "0x2b80a",
@@ -6793,9 +8251,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneGetHoldCallNum",
       "relative_path": "functions/0x2b80a.c",
-      "sha256": "c88fb912071cf19d0467e0c5f8e957d83331f00d0c79f61acb1fb11734b22b19",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "81d5ecd78d3db452dc60966376d3c7188e1a6dd9732c7a552bbb32562b84c282",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b80c 的 B.W 指向 0x2a564，BX PC 在 0x2a568 切到 ARM，0x2a570 经 0x69698 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_getHoldCallCallNum(void*, char*)，本件定义 0x3da08"
     },
     {
       "address": "0x2b810",
@@ -6804,9 +8263,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneDial",
       "relative_path": "functions/0x2b810.c",
-      "sha256": "26b5be3503e5e2f3c5c67443d44d003d88fbd3fa5627fffa194816872295bb4e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2ef5d44274c4312bcf8fb0ce6ae4a5f2feb2c72af4b28df9faa6fae3e70ffd83",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b812 的 B.W 指向 0x2aa08，BX PC 在 0x2aa0c 切到 ARM，0x2aa14 经 0x6980c 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_dial(void*, char*)，本件定义 0x3dba4"
     },
     {
       "address": "0x2b816",
@@ -6815,9 +8275,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhonePressDtmf",
       "relative_path": "functions/0x2b816.c",
-      "sha256": "03cdc03423c6b744b89b7dd825b36b7a96c2e3e7a94b00a05754a0b1564befba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8c793ccfc63827f9ff5ec473be116bb4136ca92d9fb23da64013f95c3f7a00bb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b818 的 B.W 指向 0x2ac88，BX PC 在 0x2ac8c 切到 ARM，0x2ac94 经 0x698d4 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_PressDtmf(void*, char)，本件定义 0x3dccc"
     },
     {
       "address": "0x2b81c",
@@ -6826,9 +8287,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneAcceptCall",
       "relative_path": "functions/0x2b81c.c",
-      "sha256": "0e09bf0b11ce0217de4521c513390a1d6f2539ec80e2174c069f931deaf4de60",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0596426264ccdd6c4fb4bfe0b5219ff842a3773dde6e510ef92016bfecdd174c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b81e 的 B.W 指向 0x29dc4，BX PC 在 0x29dc8 切到 ARM，0x29dd0 经 0x6942c 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_acceptCall(void*)，本件定义 0x3ddf4"
     },
     {
       "address": "0x2b822",
@@ -6837,9 +8299,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneRejectCall",
       "relative_path": "functions/0x2b822.c",
-      "sha256": "e3c4f38682d7d8a36e8e3446474be264df48e86d1f932e8f132db532f1f9f130",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d394ae8fe4e194a9ef1b05a142789b95c369b69cc5128894e617ac4f9e647d70",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b824 的 B.W 指向 0x2a7ac，BX PC 在 0x2a7b0 切到 ARM，0x2a7b8 经 0x69750 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_rejectCall(void*)，本件定义 0x3df10"
     },
     {
       "address": "0x2b828",
@@ -6848,9 +8311,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneHangupCall",
       "relative_path": "functions/0x2b828.c",
-      "sha256": "ca7af6fc9a2ff34d4d2ae01d5bb59008849559f12caec65229a3b8ad3c7c5ecb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e1772689eef0b2864331a568ce6757f45572b6cee1ea4ab1f064ab3a63809240",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b82a 的 B.W 指向 0x29120，BX PC 在 0x29124 切到 ARM，0x2912c 经 0x69040 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_hangupCall(void*)，本件定义 0x3e04c"
     },
     {
       "address": "0x2b82e",
@@ -6859,9 +8323,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneHoldCall",
       "relative_path": "functions/0x2b82e.c",
-      "sha256": "f5b5d890b2de11264c6e7b4dad61543a8c530d9f28f2118fcf7e1000bcb3bbaf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1a4dc046e1d06d2349d4d9ac8d8c02ed03b38239d86a65aaa2141dc379d23c40",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b830 的 B.W 指向 0x2a548，BX PC 在 0x2a54c 切到 ARM，0x2a554 经 0x69690 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_holdCall(void*)，本件定义 0x3e188"
     },
     {
       "address": "0x2b834",
@@ -6870,9 +8335,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneActivateVoiceRecognition",
       "relative_path": "functions/0x2b834.c",
-      "sha256": "a15ef5e7f758cf49c077e8163034a77188eda4ce3bcb019279e3aec1e14b2ca8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "666b3f033db8d7324a910f566e90d20d9fac377981bb0dbfa4ab7df6796432f9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b836 的 B.W 指向 0x2a174，BX PC 在 0x2a178 切到 ARM，0x2a180 经 0x69558 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_activateVoiceRecognition(void*)，本件定义 0x3e2c4"
     },
     {
       "address": "0x2b83a",
@@ -6881,9 +8347,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneDeactivateVoiceRecognition",
       "relative_path": "functions/0x2b83a.c",
-      "sha256": "d3745e3aee5939d19647906048ae06fcabe367b90f53d39d9444ed91fd44b9ec",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f5e2b0a536ba7ad73110fc7da3ff8dd648807a1b619f42e4a544ddb24d9d6615",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b83c 的 B.W 指向 0x2a724，BX PC 在 0x2a728 切到 ARM，0x2a730 经 0x69724 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_deactivateVoiceRecognition(void*)，本件定义 0x3e400"
     },
     {
       "address": "0x2b840",
@@ -6892,9 +8359,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhonegetScoSamplingRate",
       "relative_path": "functions/0x2b840.c",
-      "sha256": "54c267f6380c74cbaa49307e789f0474bb93eb0a1a87b1075a9a4c0c515c570b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d989887382a1aea0ab0e65296af2dcfa6f5b8066e57c606e51456ed5185543da",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b842 的 B.W 指向 0x2ad60，BX PC 在 0x2ad64 切到 ARM，0x2ad6c 经 0x69918 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_getScoSamplingRate(void*, spbt::BTScoSampleRate*)，本件定义 0x3eed8"
     },
     {
       "address": "0x2b846",
@@ -6903,9 +8371,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneToggleHandsfree",
       "relative_path": "functions/0x2b846.c",
-      "sha256": "70b8e9050f80be85fcc68bfaa59ee576f93386d522b879f95f1fec2faaf8165b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "87735388ab536d7a1b8e78fcbfbe81942b23b345fba9d06b16eb3e5dbd927066",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b848 的 B.W 指向 0x2a5a4，BX PC 在 0x2a5a8 切到 ARM，0x2a5b0 经 0x696ac 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_toggleHandsfree(void*)，本件定义 0x3e53c"
     },
     {
       "address": "0x2b84c",
@@ -6914,9 +8383,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneIsMicMute",
       "relative_path": "functions/0x2b84c.c",
-      "sha256": "c10cac2b67ae591e9cf29a3a5b28429580d8c00ac5a3fbb5ba12e85c4ff0bb1b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3ca65cfa13add2286497c45abf52168c4cfbb4cf80bd3b73739f9d0a8ecc193d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b84e 的 B.W 指向 0x29b24，BX PC 在 0x29b28 切到 ARM，0x29b30 经 0x6935c 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_isMicMute()，本件定义 0x3e7b4"
     },
     {
       "address": "0x2b852",
@@ -6925,9 +8395,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneSetRingtone",
       "relative_path": "functions/0x2b852.c",
-      "sha256": "17ee788866174822b12beff21c36d352687d385f59b15689dc1daef915646d62",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "60128f4b00c9995421d915c55d4e60809b8da6dfc24f220b25fba14f8a619dbf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b854 的 B.W 指向 0x296d0，BX PC 在 0x296d4 切到 ARM，0x296dc 经 0x69208 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::setUserRingtone()，本件定义 0x3e868"
     },
     {
       "address": "0x2b858",
@@ -6936,9 +8407,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneClearRingtone",
       "relative_path": "functions/0x2b858.c",
-      "sha256": "0ff229260dad5e9122c16fe1140d361b5884a7e737e7a57ed4ef55d0abddfec4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8d33e79e3ea9eefb04614dff8da248e6e97f262b42a5737fe4df18173f096fc5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b85a 的 B.W 指向 0x29bac，BX PC 在 0x29bb0 切到 ARM，0x29bb8 经 0x69384 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::clearUserRingtone()，本件定义 0x36b84"
     },
     {
       "address": "0x2b85e",
@@ -6947,9 +8419,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhonesetPlayRingtoneMode",
       "relative_path": "functions/0x2b85e.c",
-      "sha256": "a5716c9fe2c8a835d0e96b9430c8c97f8c0e95a3f6be937be7edd750490d32cb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "54c7ee2f04d3e38386fcfc26edc4c7a00540810156f8ba3a5ef864b54c1e474d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b860 的 B.W 指向 0x2a4d8，BX PC 在 0x2a4dc 切到 ARM，0x2a4e4 经 0x6966c 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhoneIMPL_setPlayRingtoneMode(BTCallPlayRingtoneModeType)，本件定义 0x3eab0"
     },
     {
       "address": "0x2b864",
@@ -6958,9 +8431,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhonebookCancelLoading",
       "relative_path": "functions/0x2b864.c",
-      "sha256": "1ee44b5d89db195a1999af966d9fbb04cf5c4dacc86a4beda1a72b460f962856",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "73b10e7db43fdafa476ba7436d01fa52a27ed35db42986b45e28a5b82e73e253",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b866 的 B.W 指向 0x2a1a8，BX PC 在 0x2a1ac 切到 ARM，0x2a1b4 经 0x69568 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTPhonebookIMPL_cancelloading(void*)，本件定义 0x3ec90"
     },
     {
       "address": "0x2b86a",
@@ -7020,9 +8494,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioPlayControl",
       "relative_path": "functions/0x2b8e2.c",
-      "sha256": "e4eebd1af082bbd74fb41129a18a0562160485959c7db787bde852a631e0839b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ba4c0be0d33ba34867ed59ca8d3d53ca860ded71b872e5b1fa7776550851a8a7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b8e4 的 B.W 指向 0x2a7f0，BX PC 在 0x2a7f4 切到 ARM，0x2a7fc 经 0x69764 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_PlayControl(void*, BtModuleAduioControlCommand)，本件定义 0x3f174"
     },
     {
       "address": "0x2b8e8",
@@ -7031,9 +8506,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioGetAudioStatus",
       "relative_path": "functions/0x2b8e8.c",
-      "sha256": "1a89ffc4983d8de3082a773c481d143753ec0ac752c51d8f4163bc3b8833aef5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "422c066acaa3397556f72d42ad20bf3f12df8f5149ba58724cc6467fe0bb272a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b8ea 的 B.W 指向 0x2ae00，BX PC 在 0x2ae04 切到 ARM，0x2ae0c 经 0x69948 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_getAudioStatus(void*)，本件定义 0x3f374"
     },
     {
       "address": "0x2b8ee",
@@ -7042,9 +8518,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioIsAvrcp14BrowsingChanelSupported",
       "relative_path": "functions/0x2b8ee.c",
-      "sha256": "257afc96ebae8b7c4ee5000f5551c9719558b5c280b3f82b754eafae983b86a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "241f98e09708056476358fd099bf5c581aedef6faf651c345403b3fb8feb98bd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b8f0 的 B.W 指向 0x2aab0，BX PC 在 0x2aab4 切到 ARM，0x2aabc 经 0x69840 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_isAvrcp14BrowsingChanelSupported(void*)，本件定义 0x36b88"
     },
     {
       "address": "0x2b8f4",
@@ -7053,9 +8530,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioGetAvrcpVersion",
       "relative_path": "functions/0x2b8f4.c",
-      "sha256": "e000732ed4568f2c7ea0ef47b22ce52d56489335a0a87dd6d4e8bfc969042cb0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "596adde65dc03b3cf19ac4c43c38c61098495995108765c0147c02c0bbf1c66c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b8f6 的 B.W 指向 0x29b14，BX PC 在 0x29b18 切到 ARM，0x29b20 经 0x69358 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_getAvrcpVersion(void*, unsigned short*)，本件定义 0x36bb4"
     },
     {
       "address": "0x2b8fa",
@@ -7064,9 +8542,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioListPlayerSettingRepeatValidValues",
       "relative_path": "functions/0x2b8fa.c",
-      "sha256": "29ea6c44613d53683d015cc8cf6ea49a1ec765aa2941b559999f821c1bdfcfc1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d44ecc4f24d8e3bfffd08bb7e0f7cd775e91ccc5439c83b3c21bee709fc40e32",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b8fc 的 B.W 指向 0x2ae70，BX PC 在 0x2ae74 切到 ARM，0x2ae7c 经 0x6996c 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_listPlayerSettingRepeatValidValues(void*, unsigned int*)，本件定义 0x36bd8"
     },
     {
       "address": "0x2b900",
@@ -7075,9 +8554,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioGetAvrcpPlayStatus",
       "relative_path": "functions/0x2b900.c",
-      "sha256": "6811a451a2af12dacc0a6fa15450648bc6ed4bae16ddd636bb792c9fd65de239",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c179c591522215f9f8b2f49186040853a7e21229a84822c26bbcc71b74e2eb12",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b902 的 B.W 指向 0x29288，BX PC 在 0x2928c 切到 ARM，0x29294 经 0x690b0 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_getAvrcpPlayStatus(void*)，本件定义 0x3f430"
     },
     {
       "address": "0x2b906",
@@ -7086,9 +8566,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioGetAvrcpPlayerAppSettingValue",
       "relative_path": "functions/0x2b906.c",
-      "sha256": "49a50c9ba34b06dbb32d783e1feee59d59ac957d73fddb76636d2e7312f5e9c3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9cd2ed1da07142b17e46979e2f530aa9c99e7b3eb972fa2eb3bb3baa87ffd4c7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b908 的 B.W 指向 0x299a4，BX PC 在 0x299a8 切到 ARM，0x299b0 经 0x692e8 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_getAvrcpPlayerAppSettingValue(void*)，本件定义 0x3f4e4"
     },
     {
       "address": "0x2b90c",
@@ -7097,9 +8578,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioGetAvrcpMusicInfo",
       "relative_path": "functions/0x2b90c.c",
-      "sha256": "eb56d43e85315acdcbe1b8cea088dd6f0490ef4206420d76c31c46c2958090e8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9730864c75262058645ce6979ab6c85daecd8a65db7f70203350648ac978517a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b90e 的 B.W 指向 0x2a7bc，BX PC 在 0x2a7c0 切到 ARM，0x2a7c8 经 0x69754 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_getAvrcpMusicInfo(void*)，本件定义 0x3f598"
     },
     {
       "address": "0x2b912",
@@ -7108,9 +8590,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioDoNextGroup",
       "relative_path": "functions/0x2b912.c",
-      "sha256": "30db5bfbb954f4631e3249fc1d0fa262e78c5fa668a163372b46b25d02d7b5ad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f635b8b9b6220d2d217d638dd15a12a8dd80446b2198177f47eae63fa6e5acac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b914 的 B.W 指向 0x2a0c4，BX PC 在 0x2a0c8 切到 ARM，0x2a0d0 经 0x69520 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_doNextGroup(void*)，本件定义 0x3f64c"
     },
     {
       "address": "0x2b918",
@@ -7119,9 +8602,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioDoPreviousGroup",
       "relative_path": "functions/0x2b918.c",
-      "sha256": "6b04a8f3852698eea13ec9d05f9c7360bbc2a3a8e2f5ef6963ad7e560fea49ac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bed914a209f45384b743209e80c3e0e5b2244530c0c0d9edd057e42a824777ec",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b91a 的 B.W 指向 0x29f9c，BX PC 在 0x29fa0 切到 ARM，0x29fa8 经 0x694c4 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_doPreviousGroup(void*)，本件定义 0x3f700"
     },
     {
       "address": "0x2b91e",
@@ -7141,9 +8625,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioSetCurrentPlayer",
       "relative_path": "functions/0x2b92a.c",
-      "sha256": "9033d776a263e97df790be965c6e254d6e2a5ab6d44cc442b000f53f4a6230c1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7532b6a4c022adbd0de6fb7ad8ac93117c5b4946b6fd804af5aad6888aaa21cd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b92c 的 B.W 指向 0x2af5c，BX PC 在 0x2af60 切到 ARM，0x2af68 经 0x699b8 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_setCurrentPlayer(void*, unsigned short)，本件定义 0x3f878"
     },
     {
       "address": "0x2b930",
@@ -7152,9 +8637,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioDoFolderUp",
       "relative_path": "functions/0x2b930.c",
-      "sha256": "480424e3c5f25944b7605c196e42c5e1636b03bac67e2c91b029af03ccb2115f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6646f29186bc42414635be35ffe11afce035706ca3c698f9fac15b49514bc11d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b932 的 B.W 指向 0x29730，BX PC 在 0x29734 切到 ARM，0x2973c 经 0x69224 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_doFolderUp(void*, unsigned short)，本件定义 0x3f930"
     },
     {
       "address": "0x2b936",
@@ -7206,9 +8692,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioDoSearchSong",
       "relative_path": "functions/0x2b99c.c",
-      "sha256": "a5a05e29c5b6cfa533bc5dceaa574db97905ec76c5e15dbbb1162604022c03df",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aff6b478462f179b5229c030257610f806f163237c94dcae3d0781ef4b3428ab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b99e 的 B.W 指向 0x2ac2c，BX PC 在 0x2ac30 切到 ARM，0x2ac38 经 0x698b8 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_doSearchSong(void*, char*, unsigned short)，本件定义 0x3fd10"
     },
     {
       "address": "0x2b9a2",
@@ -7217,9 +8704,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioGetNowPlayingInfo",
       "relative_path": "functions/0x2b9a2.c",
-      "sha256": "15b7a0be1f0435a107f0c00b101f52adf4c77797ac611e553d0271997c11d7da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b98cf914d5f8f07f4a77face21b8157b58c9f82adf6ac3c95eb662bf8b646204",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b9a4 的 B.W 指向 0x296ec，BX PC 在 0x296f0 切到 ARM，0x296f8 经 0x69210 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_getNowPlayingInfo(void*, unsigned int, unsigned int)，本件定义 0x3fdd4"
     },
     {
       "address": "0x2b9a8",
@@ -7228,9 +8716,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioSetAbsoluteVolume",
       "relative_path": "functions/0x2b9a8.c",
-      "sha256": "a1fa74b9acb55e8cbfee848b4fede9873a6ff37e293ab4fecd0471c03c1dde56",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1231f9997deeb7ad8353ce7316beecf29c289dda81b90a3d35035415eba5d86f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b9aa 的 B.W 指向 0x2914c，BX PC 在 0x29150 切到 ARM，0x29158 经 0x6904c 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_SetAbsoluteVolume(_BTAddr*, unsigned char)，本件定义 0x3fe98"
     },
     {
       "address": "0x2b9ae",
@@ -7239,9 +8728,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioIsDeviceAudioOccupied",
       "relative_path": "functions/0x2b9ae.c",
-      "sha256": "4ed36be632a287e551ca0a3d0377d5e35db4f3e6da39a15fe38ed4536e25c9f6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1413770e3071d7b009f26aa7c3be9e8e63e325d1f597ff290ec8d2bb7df42766",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b9b0 的 B.W 指向 0x293e4，BX PC 在 0x293e8 切到 ARM，0x293f0 经 0x6911c 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::BTAudioIMPL_isDeviceAudioOccupied(_BTAddr*, bool*)，本件定义 0x3ff50"
     },
     {
       "address": "0x2b9b4",
@@ -7271,9 +8761,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::bleGattResponseToAppResult",
       "relative_path": "functions/0x2b9fc.c",
-      "sha256": "99dda403f0e8d621bd83536e63288ca01a5ccbd9c2a21c7b1be3256b3ceca05f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f37477616573689b7649191efc14ef27cac0bb78a6e2cc69b9fb6ed265c4b0aa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2b9fe 的 B.W 指向 0x2ac54，BX PC 在 0x2ac58 切到 ARM，0x2ac60 经 0x698c4 的 R_ARM_JUMP_SLOT 转给 BlueToothModuleImpl::ResponseToAppResult(unsigned char)，本件定义 0x38e88"
     },
     {
       "address": "0x2ba02",

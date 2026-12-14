@@ -5,11 +5,11 @@
   "language": "ARM:LE:32:v8",
   "image_base": "00010000",
   "function_counts": {
-    "written": 287,
+    "written": 288,
     "external": 47,
-    "entries": 334,
-    "functions": 287,
-    "unconfirmed": 127,
+    "entries": 335,
+    "functions": 288,
+    "unconfirmed": 126,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -509,6 +509,26 @@
       "relative_path": "functions/0x148f0.c",
       "sha256": "9188476332924a31e58bbe1f900de814f3a19308c44a0de788def01dc3f8132d",
       "status": "written"
+    },
+    {
+      "address": "0x148fc",
+      "name": "plt__ZN21ISettingSourceAdaptee25impl_enablePcmHwInterfaceEb",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x148fc.c",
+      "sha256": "16f7319c2a021831c2afc9a2f1d4ec3b48cd03933d8ee0f3eb711bb4b47893d2",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x15092 的 B.W 指向 0x148fc，BX PC 在 0x14900 切到 ARM，0x14908 经 0x2c0f0 的 R_ARM_JUMP_SLOT 转给 ISettingSourceAdaptee::impl_enablePcmHwInterface(bool)，本件定义 0x19510",
+      "control_flow_warning": true,
+      "flow_review": "0x14908 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x19510，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe217ca8ce2e8f7bce5",
+      "arm_continuation": "0x14900",
+      "target_address": "0x19510"
     },
     {
       "address": "0x14910",
@@ -1297,9 +1317,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingSourceAdaptor::impl_enablePcmHwInterface",
       "relative_path": "functions/0x15090.c",
-      "sha256": "26c5796fb34945d999687745df7dc797542961770effa379eafcd58f000e151a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9125288d18b9a1dc36cf8ba7e209e60e97bd9a9e0eef0bfafba38f3bfbad525c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x15092 的 B.W 指向 0x148fc，BX PC 在 0x14900 切到 ARM，0x14908 经 0x2c0f0 的 R_ARM_JUMP_SLOT 转给 ISettingSourceAdaptee::impl_enablePcmHwInterface(bool)，本件定义 0x19510"
     },
     {
       "address": "0x15098",

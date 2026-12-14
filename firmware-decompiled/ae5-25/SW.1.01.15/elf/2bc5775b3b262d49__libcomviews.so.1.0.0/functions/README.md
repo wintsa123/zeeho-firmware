@@ -4,13 +4,13 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,579 · 未确认 316 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 1,582 · 未确认 313 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
-建议从 0x41e94708 → 0x41e947dc → 0x41e94820 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x41e94708 → 0x41e9492e → 0x41e94934 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
-[0x41e91f38–0x41e9cf62](#range-0) · [0x41e9cf84–0x41eadb18](#range-1000)
+[0x41e91f38–0x41e9cf06](#range-0) · [0x41e9cf24–0x41eadb18](#range-1000)
 
 <a id="range-0"></a>
 
@@ -81,6 +81,7 @@
 | [0x41e92254](0x41e92254.c) | `AutoPrint::~AutoPrint` | 通过过程链接表转发对 AutoPrint::\~AutoPrint 的调用。 | 已注释 | — |
 | [0x41e92260](0x41e92260.c) | `BitStream_free` | 通过过程链接表转发对 BitStream\_free 的调用。 | 已注释 | — |
 | [0x41e9226c](0x41e9226c.c) | `<EXTERNAL>::QFont::QFont` | 通过过程链接表转发对 QFont::QFont 的调用。 | 已注释 | — |
+| [0x41e92278](0x41e92278.c) | `plt__ZN11BaseControl15keyReleaseEventEP9QKeyEvent` | 0x41e9492e 的过程链接表入口，通过槽 0x41f05f88 转发到 BaseControl::keyReleaseEvent(QKeyEvent\*)，本件定义在 0x41e97b30。 | 已注释、重点复核 | conditional 0x41e92284 通过 PLT 间接跳转 重定位指向本件 0x41e97b30，实际绑定由动态链接器决定 |
 | [0x41e92298](0x41e92298.c) | `<EXTERNAL>::QDateTime::~QDateTime` | 通过过程链接表转发对 QDateTime::\~QDateTime 的调用。 | 已注释 | — |
 | [0x41e922a4](0x41e922a4.c) | `QString::toLocal8Bit` | 通过过程链接表转发对 QString::toLocal8Bit 的调用。 | 已注释 | — |
 | [0x41e922b0](0x41e922b0.c) | `<EXTERNAL>::QString::number` | 通过过程链接表转发对 QString::number 的调用。 | 已注释 | — |
@@ -130,6 +131,7 @@
 | [0x41e92500](0x41e92500.c) | `ComLoading::~ComLoading` | 通过过程链接表转发对 ComLoading::\~ComLoading 的调用。 | 已注释 | — |
 | [0x41e92510](0x41e92510.c) | `QDebug::maybeSpace` | 通过过程链接表转发对 QDebug::maybeSpace 的调用。 | 已注释 | — |
 | [0x41e92520](0x41e92520.c) | `IconGrid::changeToPage` | 通过过程链接表转发对 IconGrid::changeToPage 的调用。 | 已注释 | — |
+| [0x41e9252c](0x41e9252c.c) | `plt__ZN18BaseControlPrivate13volumeChangedERK7QStringib` | 0x41e97930 的过程链接表入口，通过槽 0x41f06060 转发到 BaseControlPrivate::volumeChanged(QString const&amp;, int, bool)，本件定义在 0x41e97818。 | 已注释、重点复核 | conditional 0x41e92538 通过 PLT 间接跳转 重定位指向本件 0x41e97818，实际绑定由动态链接器决定 |
 | [0x41e9253c](0x41e9253c.c) | `<EXTERNAL>::__cxa_rethrow` | 通过过程链接表转发对 \_\_cxa\_rethrow 的调用。 | 已注释 | — |
 | [0x41e92548](0x41e92548.c) | `QrInfo::getWifiName` | 通过过程链接表转发对 QrInfo::getWifiName 的调用。 | 已注释 | — |
 | [0x41e92554](0x41e92554.c) | `QDebug::~QDebug` | 通过过程链接表转发对 QDebug::\~QDebug 的调用。 | 已注释 | — |
@@ -329,6 +331,7 @@
 | [0x41e92f38](0x41e92f38.c) | `<EXTERNAL>::QMapDataBase::recalcMostLeftNode` | 通过过程链接表转发对 QMapDataBase::recalcMostLeftNode 的调用。 | 已注释 | — |
 | [0x41e92f44](0x41e92f44.c) | `QrInfo::updateWifiName` | 通过过程链接表转发对 QrInfo::updateWifiName 的调用。 | 已注释 | — |
 | [0x41e92f50](0x41e92f50.c) | `<EXTERNAL>::InfoModule::getSysState` | 通过过程链接表转发对 InfoModule::getSysState 的调用。 | 已注释 | — |
+| [0x41e92f5c](0x41e92f5c.c) | `plt__ZN11BaseControl11nativeEventERK10QByteArrayPvPl` | 0x41e94934 的过程链接表入口，通过槽 0x41f063a8 转发到 BaseControl::nativeEvent(QByteArray const&amp;, void\*, long\*)，本件定义在 0x41e987f0。 | 已注释、重点复核 | conditional 0x41e92f68 通过 PLT 间接跳转 重定位指向本件 0x41e987f0，实际绑定由动态链接器决定 |
 | [0x41e92f6c](0x41e92f6c.c) | `<EXTERNAL>::QLabel::setWordWrap` | 通过过程链接表转发对 QLabel::setWordWrap 的调用。 | 已注释 | — |
 | [0x41e92f78](0x41e92f78.c) | `BaseBar::homeLongRelease` | 通过过程链接表转发对 BaseBar::homeLongRelease 的调用。 | 已注释 | — |
 | [0x41e92f84](0x41e92f84.c) | `<EXTERNAL>::memmove` | 通过过程链接表转发对 memmove 的调用。 | 已注释 | — |
@@ -806,8 +809,8 @@
 | [0x41e94868](0x41e94868.c) | `QDebug::operator<<` | 功能未能确认；可见对 strlen、QString::fromUtf8\_helper 的调用。 | 待确认 | — |
 | [0x41e948b0](0x41e948b0.c) | `BaseView::BaseView` | 构造 BaseView 对象。 | 已注释 | — |
 | [0x41e94928](0x41e94928.c) | `BaseView::keyPressEvent` | BaseView：处理按键按下事件。 | 已注释 | — |
-| [0x41e9492e](0x41e9492e.c) | `BaseView::keyReleaseEvent` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x41e94934](0x41e94934.c) | `BaseView::nativeEvent` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x41e9492e](0x41e9492e.c) | `BaseView::keyReleaseEvent` | 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x41e92278 尾跳到 BaseControl::keyReleaseEvent(QKeyEvent\*)，本件目标 0x41e97b30。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x41e94934](0x41e94934.c) | `BaseView::nativeEvent` | 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x41e92f5c 尾跳到 BaseControl::nativeEvent(QByteArray const&amp;, void\*, long\*)，本件目标 0x41e987f0。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x41e9493a](0x41e9493a.c) | `QDebug::~QDebug` | 析构 QDebug 对象。 | 已注释 | — |
 | [0x41e949a8](0x41e949a8.c) | `BaseView::customEvent` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::maybeSpace 的调用。 | 待确认 | — |
 | [0x41e94a58](0x41e94a58.c) | `QString::fromUtf8` | 功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。 | 待确认 | — |
@@ -900,7 +903,7 @@
 | [0x41e9778a](0x41e9778a.c) | `QWeakPointer<QObject>::assign<QObject>` | 功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、internalSet 的调用。 | 待确认 | — |
 | [0x41e977b2](0x41e977b2.c) | `BaseControlPrivate::showReverseView` | BaseControlPrivate：显示 ReverseView。 | 已注释 | — |
 | [0x41e97818](0x41e97818.c) | `BaseControlPrivate::volumeChanged` | 调用 ComVolumeWidget::volumeChanged 处理状态变化。 | 已注释 | — |
-| [0x41e97930](0x41e97930.c) | `BaseControl::volumeChanged` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x41e97930](0x41e97930.c) | `BaseControl::volumeChanged` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x41e9252c 尾跳到 BaseControlPrivate::volumeChanged(QString const&amp;, int, bool)，本件目标 0x41e97818。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x41e97938](0x41e97938.c) | `BaseControl::keyASRProcess` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
 | [0x41e979c4](0x41e979c4.c) | `BaseControl::KeyPowerProcess` | 功能未能确认；可见对 spappframework::ModuleManager::self、QMessageLogger::debug 的调用。 | 待确认 | — |
 | [0x41e97b18](0x41e97b18.c) | `BaseControl::keyPressEvent` | BaseControl：处理按键按下事件。 | 已注释 | — |
@@ -1013,14 +1016,14 @@
 | [0x41e9cec4](0x41e9cec4.c) | `EntranceInfo_t::EntranceInfo_t` | 构造 EntranceInfo\_t 对象。 | 已注释 | — |
 | [0x41e9ceea](0x41e9ceea.c) | `FUN_41e9ceea` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
 | [0x41e9cf06](0x41e9cf06.c) | `QSharedPointer<QList<EntranceInfo_t>>::QSharedPointer` | 构造 QSharedPointer 对象。 | 已注释 | — |
-| [0x41e9cf24](0x41e9cf24.c) | `EntranceInfo_t::~EntranceInfo_t` | 析构 EntranceInfo\_t 对象。 | 已注释 | — |
-| [0x41e9cf3e](0x41e9cf3e.c) | `FUN_41e9cf3e` | 功能未能确认；可见对 EntranceInfo\_t 的调用。 | 待确认 | — |
-| [0x41e9cf62](0x41e9cf62.c) | `FUN_41e9cf62` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
 
 <a id="range-1000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
+| [0x41e9cf24](0x41e9cf24.c) | `EntranceInfo_t::~EntranceInfo_t` | 析构 EntranceInfo\_t 对象。 | 已注释 | — |
+| [0x41e9cf3e](0x41e9cf3e.c) | `FUN_41e9cf3e` | 功能未能确认；可见对 EntranceInfo\_t 的调用。 | 待确认 | — |
+| [0x41e9cf62](0x41e9cf62.c) | `FUN_41e9cf62` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
 | [0x41e9cf84](0x41e9cf84.c) | `IconGrid::itemClickSlot` | 功能未能确认；可见对 QtPrivate::RefCount::ref、itemSelect 的调用。 | 待确认 | — |
 | [0x41e9cfb2](0x41e9cfb2.c) | `FUN_41e9cfb2` | 功能未能确认；可见对 QString、QListData::dispose 的调用。 | 待确认 | — |
 | [0x41e9cfde](0x41e9cfde.c) | `QList<QString>::removeOne` | QList：移除 One。 | 已注释 | — |

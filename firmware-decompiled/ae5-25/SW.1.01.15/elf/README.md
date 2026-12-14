@@ -4,7 +4,7 @@
 
 [上级目录](../README.md)
 
-正文 324,830 · 未确认 134,767 · 截断正文 229 · 无正文 117 · 候选 3,398 · 原始警告 3,917 · 已解释 1 · 剩余疑点 3,916
+正文 324,980 · 未确认 134,616 · 截断正文 229 · 无正文 117 · 候选 3,398 · 原始警告 4,067 · 已解释 1 · 剩余疑点 4,066
 
 AE5i · SW.1.01.15 · ARM:LE:32:v8
 
@@ -24,9 +24,9 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [gsettings · 057616f69c26](057616f69c26628c__gsettings/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、\_init | 105 | 31 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libservo\_atapi.so · 0665533e3921](0665533e39217d1a__libservo_atapi.so/README.md) | 应用、系统库和驱动 · \_FINI\_0、entry、getODDdrv\_fd | 59 | 31 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libimobiledevice-1.0.so.6.0.1 · 076c621c349f](076c621c349f3026__libimobiledevice-1.0.so.6.0.1/README.md) | 应用、系统库和驱动 · \_FINI\_0、idevice\_set\_debug\_level、idevice\_connection\_disable\_ssl | 643 | 346 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libappframework.so.1.0.0 · 08030bd3bb2c](08030bd3bb2cf787__libappframework.so.1.0.0/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、Mutex | 1130 | 217 | 0 | 0 | 0 | 20 | 0 | 20 |
+| [libappframework.so.1.0.0 · 08030bd3bb2c](08030bd3bb2cf787__libappframework.so.1.0.0/README.md) | 应用、系统库和驱动 · entry、stop、\_FINI\_0 | 1131 | 216 | 0 | 0 | 0 | 21 | 0 | 21 |
 | [libpthread-2.30.so · 0888314e70ff](0888314e70ff6a4e__libpthread-2.30.so/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、pthread\_create | 367 | 237 | 0 | 0 | 0 | 7 | 0 | 7 |
-| [libdirectfb-1.6.so.0.3.0 · 089ff2486cc6](089ff2486cc687a4__libdirectfb-1.6.so.0.3.0/README.md) | 应用、系统库和驱动 · \_FINI\_0、containers\_detach\_device、DirectFBUsageString | 2631 | 1348 | 0 | 0 | 0 | 64 | 0 | 64 |
+| [libdirectfb-1.6.so.0.3.0 · 089ff2486cc6](089ff2486cc687a4__libdirectfb-1.6.so.0.3.0/README.md) | 应用、系统库和驱动 · CreateState、CoreGraphicsStateClient\_Flush、CoreGraphicsStateClient\_ReleaseSource | 2680 | 1298 | 0 | 0 | 0 | 113 | 0 | 113 |
 | [speexenc · 0929d3e9b362](0929d3e9b362a64f__speexenc/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、\_init | 88 | 20 | 0 | 0 | 0 | 2 | 0 | 2 |
 | [trietool-0.2 · 094e1aca1cc8](094e1aca1cc887fc__trietool-0.2/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT | 55 | 11 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libbt\_stack\_config.so · 0a9847d53687](0a9847d53687ac15__libbt_stack_config.so/README.md) | 蓝牙服务 | 18 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -67,7 +67,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [logset · 1e40ef06cce9](1e40ef06cce932ca__logset/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、\~sp | 26 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libsureware.so · 1e87f94c9cf6](1e87f94c9cf6c863__libsureware.so/README.md) | 应用、系统库和驱动 · \_FINI\_0、entry、\_init | 86 | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [nandtest · 1f2b0eda0809](1f2b0eda0809b234__nandtest/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT | 37 | 7 | 0 | 0 | 0 | 1 | 0 | 1 |
-| [libbluetoothmodule.so · 1f61614e8cbb](1f61614e8cbbfd39__libbluetoothmodule.so/README.md) | 蓝牙设备与通话事件 | 1292 | 305 | 0 | 0 | 0 | 18 | 0 | 18 |
+| [libbluetoothmodule.so · 1f61614e8cbb](1f61614e8cbbfd39__libbluetoothmodule.so/README.md) | 蓝牙设备与通话事件 | 1363 | 234 | 0 | 0 | 0 | 89 | 0 | 89 |
 | [nandwrite · 1f940adad25a](1f940adad25a6a45__nandwrite/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT | 92 | 40 | 0 | 0 | 0 | 3 | 0 | 3 |
 | [libasclient.so.2.14.4 · 1fcfc4961812](1fcfc4961812f539__libasclient.so.2.14.4/README.md) | 应用、系统库和驱动 · \_FINI\_0、setEqualizerType、\~ClientAppSetting | 666 | 88 | 0 | 0 | 0 | 16 | 0 | 16 |
 | [htb.so · 1fecc92eb823](1fecc92eb823c8b5__htb.so/README.md) | 应用、系统库和驱动 · \_FINI\_0、\_DT\_INIT | 26 | 3 | 0 | 0 | 0 | 1 | 0 | 1 |
@@ -85,12 +85,12 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libidirectfbimageprovider\_mpeg2.so · 2615e619dbfe](2615e619dbfe095f__libidirectfbimageprovider_mpeg2.so/README.md) | DirectFB 图像与媒体 | 117 | 48 | 0 | 0 | 0 | 2 | 0 | 2 |
 | [libplist.so · 261af8639643](261af8639643712c__libplist.so/README.md) | 应用、系统库和驱动 · \_FINI\_0、plist\_bin\_init、plist\_bin\_deinit | 250 | 129 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libplist++-2.0.so.3.3.0 · 26efb4a3cdbd](26efb4a3cdbdbe25__libplist++-2.0.so.3.3.0/README.md) | 应用、系统库和驱动 · \_FINI\_0、entry、Node | 282 | 39 | 0 | 0 | 0 | 1 | 0 | 1 |
-| [libfunnyutil.so.1.0.0 · 2741114bd02c](2741114bd02c548a__libfunnyutil.so.1.0.0/README.md) | 应用、系统库和驱动 · \_FINI\_0、Destruct、Destruct | 450 | 107 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [libfunnyutil.so.1.0.0 · 2741114bd02c](2741114bd02c548a__libfunnyutil.so.1.0.0/README.md) | 应用、系统库和驱动 · duration、position、\_FINI\_0 | 452 | 105 | 0 | 0 | 0 | 2 | 0 | 2 |
 | [libaws-cpp-sdk-s3.so · 27a01a9b3b87](27a01a9b3b87e21c__libaws-cpp-sdk-s3.so/README.md) | AWS SDK | 21090 | 4080 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [as\_record · 27c3fc678758](27c3fc6787582d22__as_record/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT | 51 | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libspchardet.so · 288ab0bb45c1](288ab0bb45c120eb__libspchardet.so/README.md) | 应用、系统库和驱动 · \_FINI\_0、entry、findPossibleEncodings | 63 | 34 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libspwifi\_manager.so.1.12.4 · 2bbe4b92b2fe](2bbe4b92b2fe39d4__libspwifi_manager.so.1.12.4/README.md) | 应用、系统库和驱动 · \_FINI\_0、do\_construct、do\_destroy | 193 | 40 | 0 | 0 | 0 | 1 | 0 | 1 |
-| [libcomviews.so.1.0.0 · 2bc5775b3b26](2bc5775b3b262d49__libcomviews.so.1.0.0/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、\~QString | 1579 | 316 | 0 | 0 | 0 | 1 | 0 | 1 |
+| [libcomviews.so.1.0.0 · 2bc5775b3b26](2bc5775b3b262d49__libcomviews.so.1.0.0/README.md) | 应用、系统库和驱动 · entry、keyReleaseEvent、nativeEvent | 1582 | 313 | 0 | 0 | 0 | 4 | 0 | 4 |
 | [hfsc.so · 2bdc6060fa21](2bdc6060fa21732a__hfsc.so/README.md) | 应用、系统库和驱动 · \_FINI\_0、\_DT\_INIT | 27 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libGbtsDriver.so · 2c433aec941a](2c433aec941ae058__libGbtsDriver.so/README.md) | 应用、系统库和驱动 · \_FINI\_0、entry、get\_check\_suc | 2226 | 1774 | 54 | 9 | 1439 | 15 | 0 | 15 |
 | [libprotoc.so.8.0.0 · 2c74800f19b2](2c74800f19b286b4__libprotoc.so.8.0.0/README.md) | 应用、系统库和驱动 · \_FINI\_0、\~CodeGenerator、\~CodeGenerator | 1367 | 468 | 0 | 0 | 0 | 8 | 0 | 8 |
@@ -101,7 +101,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libservice\_framework\_2\_0.so.1.0.4 · 2e19de13cd74](2e19de13cd7488ce__libservice_framework_2_0.so.1.0.4/README.md) | 应用、系统库和驱动 · \_FINI\_0、Discoverer、serialization | 325 | 181 | 0 | 0 | 0 | 11 | 0 | 11 |
 | [tjbench · 2e6e2eeb6071](2e6e2eeb6071e8e4__tjbench/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT | 111 | 38 | 0 | 0 | 0 | 4 | 0 | 4 |
 | [dfbinput · 2eb087888691](2eb087888691eaeb__dfbinput/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT | 31 | 7 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libexesvc.so.1.0.0 · 2ece33d830b4](2ece33d830b46763__libexesvc.so.1.0.0/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、Destruct | 245 | 37 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [libexesvc.so.1.0.0 · 2ece33d830b4](2ece33d830b46763__libexesvc.so.1.0.0/README.md) | 应用、系统库和驱动 · entry、isResumeMode、\_FINI\_0 | 246 | 36 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libqevdevtouchplugin.so · 2ed7502c83d7](2ed7502c83d76a00__libqevdevtouchplugin.so/README.md) | 应用、系统库和驱动 · \_FINI\_0、entry、qt\_plugin\_query\_metadata | 167 | 66 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libQt5Core.so.5.3.2 · 2f1666e5647a](2f1666e5647a9636__libQt5Core.so.5.3.2/README.md) | Qt 框架 | 10314 | 5458 | 0 | 0 | 0 | 92 | 0 | 92 |
 | [discplayer\_server · 2f528370819c](2f528370819cde61__discplayer_server/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、onAsBinder | 97 | 9 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -179,7 +179,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [xmlwf · 5990f9dc1088](5990f9dc10880c0c__xmlwf/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT | 96 | 23 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [eggplayer · 5a56c348753a](5a56c348753a46f6__eggplayer/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT | 53 | 8 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libatalla.so · 5a8535d34f65](5a8535d34f652161__libatalla.so/README.md) | 应用、系统库和驱动 · \_FINI\_0、entry、\_init | 58 | 9 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libbt\_extra.so · 5b470b1e6486](5b470b1e6486fd60__libbt_extra.so/README.md) | 蓝牙服务 | 287 | 127 | 0 | 0 | 0 | 33 | 0 | 33 |
+| [libbt\_extra.so · 5b470b1e6486](5b470b1e6486fd60__libbt_extra.so/README.md) | 蓝牙服务 | 288 | 126 | 0 | 0 | 0 | 34 | 0 | 34 |
 | [libinfomodule.so · 5c48e5b437ef](5c48e5b437ef8006__libinfomodule.so/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、getModuleObj | 394 | 47 | 0 | 0 | 0 | 2 | 0 | 2 |
 | [libqtaccessiblewidgets.so · 5c5b8521cf71](5c5b8521cf710635__libqtaccessiblewidgets.so/README.md) | 应用、系统库和驱动 · \_FINI\_0、entry、qt\_plugin\_query\_metadata | 565 | 245 | 0 | 0 | 0 | 13 | 0 | 13 |
 | [libplist-2.0.so.3.3.0 · 5c6827eb38ec](5c6827eb38ec0def__libplist-2.0.so.3.3.0/README.md) | 应用、系统库和驱动 · \_FINI\_0、plist\_to\_xml\_free、plist\_to\_bin\_free | 206 | 132 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -212,7 +212,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libvolume\_client.so.2.4.1 · 6cb999274760](6cb9992747609823__libvolume_client.so.2.4.1/README.md) | 应用、系统库和驱动 · \_FINI\_0、startup、startup | 97 | 3 | 0 | 0 | 0 | 4 | 0 | 4 |
 | [audioplayer · 6de155187962](6de15518796253f4__audioplayer/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT | 50 | 9 | 0 | 0 | 0 | 2 | 0 | 2 |
 | [libz.so.1.2.8 · 6dfac197282a](6dfac197282a4c4e__libz.so.1.2.8/README.md) | 应用、系统库和驱动 · \_FINI\_0、entry、adler32\_combine | 170 | 108 | 0 | 0 | 0 | 1 | 0 | 1 |
-| [libHStateMachine.so.2.0.2 · 6f9b8830c860](6f9b8830c860d85c__libHStateMachine.so.2.0.2/README.md) | 应用、系统库和驱动 · \_FINI\_0、entry、\~base | 391 | 85 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [libHStateMachine.so.2.0.2 · 6f9b8830c860](6f9b8830c860d85c__libHStateMachine.so.2.0.2/README.md) | 应用、系统库和驱动 · shutdown、\_FINI\_0、plt\_\_ZN24HierarchicalStateMachine13WorkQueueImpl8shutdownEv | 392 | 84 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libQt5Xml.so.5.3.2 · 6ff639559cc9](6ff639559cc98809__libQt5Xml.so.5.3.2/README.md) | Qt 框架 | 945 | 446 | 0 | 0 | 0 | 16 | 0 | 16 |
 | [liblzo2.so · 71c031e8d29f](71c031e8d29f5087__liblzo2.so/README.md) | 应用、系统库和驱动 · \_FINI\_0、entry、lzo1b\_1\_compress | 176 | 104 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [as\_rt · 720e8ec16f4c](720e8ec16f4cc335__as_rt/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT | 23 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -300,7 +300,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [ehci-hcd.ko · a3983565e131](a3983565e13126e5__ehci-hcd.ko/README.md) | 应用、系统库和驱动 · ehci\_port\_handed\_over、show\_usb\_role、ehci\_relinquish\_port | 111 | 98 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libbinder.so · a4e36ed1d5a8](a4e36ed1d5a8fb76__libbinder.so/README.md) | 应用、系统库和驱动 · \_FINI\_0、IInterface、IInterface | 1064 | 175 | 0 | 0 | 0 | 2 | 0 | 2 |
 | [libvehiclesignalmodule.so · a61f742ae43a](a61f742ae43a2b13__libvehiclesignalmodule.so/README.md) | 车辆属性映射与持久化 | 1159 | 228 | 0 | 0 | 0 | 17 | 0 | 17 |
-| [libapis.so.1.0.0 · a6b11597dfca](a6b11597dfca3778__libapis.so.1.0.0/README.md) | 应用、系统库和驱动 · \_FINI\_0、\~QString、operator&lt;&lt; | 1712 | 235 | 0 | 0 | 0 | 12 | 0 | 12 |
+| [libapis.so.1.0.0 · a6b11597dfca](a6b11597dfca3778__libapis.so.1.0.0/README.md) | 应用、系统库和驱动 · aspectRatioMode、softWareReset、getDimmerLevel | 1725 | 222 | 0 | 0 | 0 | 25 | 0 | 25 |
 | [libbt\_controller\_module.so · a7c2b972152c](a7c2b972152c09cf__libbt_controller_module.so/README.md) | 蓝牙服务 | 15 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libbt936module.so · a7d8397efe98](a7d8397efe98f739__libbt936module.so/README.md) | 蓝牙服务 | 334 | 62 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libutil-2.30.so · a8bdf95076e9](a8bdf95076e9d407__libutil-2.30.so/README.md) | 应用、系统库和驱动 · \_FINI\_0、entry、\_DT\_INIT | 47 | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -310,7 +310,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [nw\_demo · a9f8ef254aa8](a9f8ef254aa8b34d__nw_demo/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、\~vector | 94 | 26 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [ingress.so · aa8419597a8b](aa8419597a8bdc2b__ingress.so/README.md) | 应用、系统库和驱动 · \_FINI\_0、\_DT\_INIT | 13 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libdevice\_detector\_1\_0.so.0.0.0 · ab7c50bd032e](ab7c50bd032e058d__libdevice_detector_1_0.so.0.0.0/README.md) | 应用、系统库和驱动 · \_FINI\_0、entry、\~SortedVector | 183 | 66 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libuevent\_observer.so.2.0.1 · ac544f559596](ac544f5595966a74__libuevent_observer.so.2.0.1/README.md) | 应用、系统库和驱动 · \_FINI\_0、entry、\~SortedVector | 124 | 22 | 0 | 0 | 0 | 1 | 0 | 1 |
+| [libuevent\_observer.so.2.0.1 · ac544f559596](ac544f5595966a74__libuevent_observer.so.2.0.1/README.md) | 应用、系统库和驱动 · start、stop、\_FINI\_0 | 126 | 20 | 0 | 0 | 0 | 3 | 0 | 3 |
 | [8821cs.ko · ada32b7a26d1](ada32b7a26d1b5f5__8821cs.ko/README.md) | 应用、系统库和驱动 · rtw\_mesh\_set\_plink\_state\_cmd\_hdl、rtw\_init\_cmd\_priv、rtw\_init\_evt\_priv | 4571 | 3568 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [nf-queue · ada90b282678](ada90b282678bd22__nf-queue/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT | 41 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [bs\_loglevelsetting · afbb82c11a3a](afbb82c11a3ae326__bs_loglevelsetting/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT | 19 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -373,7 +373,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libQt5DBus.so.5.3.2 · d024c878345d](d024c878345d837a__libQt5DBus.so.5.3.2/README.md) | Qt 框架 | 1714 | 860 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [gst-discoverer-1.0 · d0974f5acc88](d0974f5acc886410__gst-discoverer-1.0/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、\_init | 139 | 23 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libavcodec.so.56.13.100 · d0a0d17a1e22](d0a0d17a1e227eaa__libavcodec.so.56.13.100/README.md) | 音视频处理 | 3366 | 2966 | 0 | 0 | 0 | 58 | 0 | 58 |
-| [libvideofunction.so · d0b492935e3f](d0b492935e3f12ad__libvideofunction.so/README.md) | 应用、系统库和驱动 · \_FINI\_0、entry、getBrightness | 180 | 53 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [libvideofunction.so · d0b492935e3f](d0b492935e3f12ad__libvideofunction.so/README.md) | 应用、系统库和驱动 · putFrame、getFrame、getDispFbNum | 184 | 49 | 0 | 0 | 0 | 4 | 0 | 4 |
 | [libwapm.so · d0f8399a7646](d0f8399a764649b8__libwapm.so/README.md) | 应用、系统库和驱动 · \_FINI\_0、entry、Resampler | 1413 | 605 | 0 | 0 | 0 | 19 | 0 | 19 |
 | [libbt-ipc.so · d1a97fce8689](d1a97fce8689d359__libbt-ipc.so/README.md) | 蓝牙服务 | 459 | 237 | 0 | 0 | 0 | 2 | 0 | 2 |
 | [basic.so · d1fdfb867afa](d1fdfb867afaea03__basic.so/README.md) | 应用、系统库和驱动 · \_FINI\_0、\_DT\_INIT | 20 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -412,11 +412,11 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libresourcemanager\_client.so · e91125b7fb7f](e91125b7fb7f477c__libresourcemanager_client.so/README.md) | 应用、系统库和驱动 · \_FINI\_0、entry、setHolderName | 511 | 66 | 0 | 0 | 0 | 10 | 0 | 10 |
 | [libspbluetooth.so · e924c936f5af](e924c936f5afb939__libspbluetooth.so/README.md) | 应用、系统库和驱动 · \_FINI\_0、readyToRun、onAsBinder | 914 | 609 | 0 | 0 | 0 | 19 | 0 | 19 |
 | [dfblayer · e9c4c1f99f88](e9c4c1f99f88c51e__dfblayer/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT | 33 | 8 | 0 | 0 | 0 | 1 | 0 | 1 |
-| [libHStateMachine.so.2.0.3 · e9c896da69be](e9c896da69be1314__libHStateMachine.so.2.0.3/README.md) | 应用、系统库和驱动 · \_FINI\_0、entry、\~base | 391 | 85 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [libHStateMachine.so.2.0.3 · e9c896da69be](e9c896da69be1314__libHStateMachine.so.2.0.3/README.md) | 应用、系统库和驱动 · shutdown、\_FINI\_0、plt\_\_ZN24HierarchicalStateMachine13WorkQueueImpl8shutdownEv | 392 | 84 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [mdnsd · ea2963047f03](ea2963047f03c1b8__mdnsd/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、recv | 632 | 497 | 0 | 0 | 0 | 10 | 0 | 10 |
 | [libqgenericbearer.so · ea2c52f86fab](ea2c52f86fab7715__libqgenericbearer.so/README.md) | 应用、系统库和驱动 · \_FINI\_0、entry、\_DT\_INIT | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libmcucommodule.so · ea7e5f266773](ea7e5f26677355a8__libmcucommodule.so/README.md) | MCU 通信及报文分派 | 1985 | 253 | 0 | 0 | 0 | 7 | 0 | 7 |
-| [libeasyconnectmodule.so · ea9a04b782ea](ea9a04b782eae5c3__libeasyconnectmodule.so/README.md) | 投屏连接与显示 | 750 | 85 | 0 | 0 | 0 | 28 | 0 | 28 |
+| [libeasyconnectmodule.so · ea9a04b782ea](ea9a04b782eae5c3__libeasyconnectmodule.so/README.md) | 投屏连接与显示 | 751 | 84 | 0 | 0 | 0 | 29 | 0 | 29 |
 | [libturbojpeg.so.0.1.0 · ead73ac29f35](ead73ac29f3515b8__libturbojpeg.so.0.1.0/README.md) | 应用、系统库和驱动 · \_FINI\_0、entry、tjAlloc | 352 | 283 | 0 | 0 | 0 | 17 | 0 | 17 |
 | [libspfileplayer.so · ebd278781ca7](ebd278781ca7e1b1__libspfileplayer.so/README.md) | 应用、系统库和驱动 · \_FINI\_0、readyToRun、PE\_Open | 286 | 21 | 0 | 0 | 0 | 125 | 0 | 125 |
 | [libcutils.so · ec69f8d3d35f](ec69f8d3d35fcc12__libcutils.so/README.md) | 应用、系统库和驱动 · entry、\_FINI\_0、android\_compiler\_barrier | 275 | 121 | 0 | 0 | 0 | 1 | 0 | 1 |

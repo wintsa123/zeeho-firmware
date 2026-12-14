@@ -5,11 +5,11 @@
   "language": "ARM:LE:32:v8",
   "image_base": "00010000",
   "function_counts": {
-    "written": 2631,
+    "written": 2680,
     "external": 252,
-    "entries": 2883,
-    "functions": 2631,
-    "unconfirmed": 1348,
+    "entries": 2932,
+    "functions": 2680,
+    "unconfirmed": 1298,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -23,6 +23,26 @@
       "relative_path": "functions/0x2fc90.c",
       "sha256": "a9c030eee6bbae0f5879d00478695bb457a57dfcd1f37578390e9b41a619603e",
       "status": "written"
+    },
+    {
+      "address": "0x2fcb0",
+      "name": "plt_dfb_window_set_colorkey",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2fcb0.c",
+      "sha256": "c262d99584b387cf6b16d8796b466ce80e39fa589431647aac50152e310f39cc",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x441fe 的 B.W 指向 0x2fcb0，BX PC 在 0x2fcb4 切到 ARM，0x2fcbc 经 0xbe00c 的 R_ARM_JUMP_SLOT 转给 dfb_window_set_colorkey，本件定义 0x5dd38",
+      "control_flow_warning": true,
+      "flow_review": "0x2fcbc 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5dd38，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28eca8ce250f3bce5",
+      "arm_continuation": "0x2fcb4",
+      "target_address": "0x5dd38"
     },
     {
       "address": "0x2fcc0",
@@ -349,6 +369,26 @@
       "status": "written"
     },
     {
+      "address": "0x2fe80",
+      "name": "plt_dfb_windowstack_set_background_mode",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2fe80.c",
+      "sha256": "0e204f5e8a179331be78098b7008d98aab976e142281a6d438e0f0ac1bf27003",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x44e96 的 B.W 指向 0x2fe80，BX PC 在 0x2fe84 切到 ARM，0x2fe8c 经 0xbe0a0 的 R_ARM_JUMP_SLOT 转给 dfb_windowstack_set_background_mode，本件定义 0x5ee24",
+      "control_flow_warning": true,
+      "flow_review": "0x2fe8c 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5ee24，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28eca8ce214f2bce5",
+      "arm_continuation": "0x2fe84",
+      "target_address": "0x5ee24"
+    },
+    {
       "address": "0x2fe90",
       "name": "fusion_object_has_access",
       "block": ".plt",
@@ -405,6 +445,26 @@
       "relative_path": "functions/0x2fecc.c",
       "sha256": "424950700cb72089fd4980d6cce83c54ab53f6388b718b6f3c3fad6fe037ed83",
       "status": "written"
+    },
+    {
+      "address": "0x2fed8",
+      "name": "plt_dfb_windowstack_cursor_set_acceleration",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2fed8.c",
+      "sha256": "e647125593e4e110444564d311f53d67923965cc175b1c5194d247800904b516",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x44e7a 的 B.W 指向 0x2fed8，BX PC 在 0x2fedc 切到 ARM，0x2fee4 经 0xbe0bc 的 R_ARM_JUMP_SLOT 转给 dfb_windowstack_cursor_set_acceleration，本件定义 0x5f34c",
+      "control_flow_warning": true,
+      "flow_review": "0x2fee4 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5f34c，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28eca8ce2d8f1bce5",
+      "arm_continuation": "0x2fedc",
+      "target_address": "0x5f34c"
     },
     {
       "address": "0x2fee8",
@@ -549,6 +609,26 @@
       "status": "written"
     },
     {
+      "address": "0x2ff9c",
+      "name": "plt_dfb_surface_set_field",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2ff9c.c",
+      "sha256": "3fa61b295cc09745b7f25da42af06d4ec41f7a3f8201127a809c7ff116661819",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x416d6 的 B.W 指向 0x2ff9c，BX PC 在 0x2ffa0 切到 ARM，0x2ffa8 经 0xbe0fc 的 R_ARM_JUMP_SLOT 转给 dfb_surface_set_field，本件定义 0x58e50",
+      "control_flow_warning": true,
+      "flow_review": "0x2ffa8 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x58e50，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28eca8ce254f1bce5",
+      "arm_continuation": "0x2ffa0",
+      "target_address": "0x58e50"
+    },
+    {
       "address": "0x2ffac",
       "name": "mmap",
       "block": ".plt",
@@ -557,6 +637,26 @@
       "relative_path": "functions/0x2ffac.c",
       "sha256": "62350cc43cd3d535efb2685ee85a9b80383f016c0679e3052266586fdc6972c0",
       "status": "written"
+    },
+    {
+      "address": "0x2ffb8",
+      "name": "plt_dfb_layer_context_set_opacity",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2ffb8.c",
+      "sha256": "5dd650f6abf8ab448bfa6ee3cba317c92492e461fc9d4da9ab8aa6b25c858e1c",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3eb8e 的 B.W 指向 0x2ffb8，BX PC 在 0x2ffbc 切到 ARM，0x2ffc4 经 0xbe104 的 R_ARM_JUMP_SLOT 转给 dfb_layer_context_set_opacity，本件定义 0x51ae4",
+      "control_flow_warning": true,
+      "flow_review": "0x2ffc4 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x51ae4，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28eca8ce240f1bce5",
+      "arm_continuation": "0x2ffbc",
+      "target_address": "0x51ae4"
     },
     {
       "address": "0x2ffc8",
@@ -729,6 +829,26 @@
       "relative_path": "functions/0x300b8.c",
       "sha256": "3d8ef073925bbe9487b1f13b1a136e1ef85a9014c23244bf418023eb51b92d03",
       "status": "written"
+    },
+    {
+      "address": "0x300c4",
+      "name": "plt_CoreGraphicsState_ReleaseSource",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x300c4.c",
+      "sha256": "26401254ae3e879443849b8751bc5f77aae688197cf9b1c4ea9b4fce152eb4e9",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3c40a 的 B.W 指向 0x300c4，BX PC 在 0x300c8 切到 ARM，0x300d0 经 0xbe158 的 R_ARM_JUMP_SLOT 转给 CoreGraphicsState_ReleaseSource，本件定义 0x3aad8",
+      "control_flow_warning": true,
+      "flow_review": "0x300d0 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3aad8，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28eca8ce288f0bce5",
+      "arm_continuation": "0x300c8",
+      "target_address": "0x3aad8"
     },
     {
       "address": "0x300d4",
@@ -1407,6 +1527,46 @@
       "relative_path": "functions/0x3047c.c",
       "sha256": "c1663c5b841555b74e8d2316ede839acee18a4a1edd7786e05b862b1b6501127",
       "status": "written"
+    },
+    {
+      "address": "0x30488",
+      "name": "plt_dfb_layer_context_set_clip_regions",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x30488.c",
+      "sha256": "f412ae0bca1f2377f86e0c177e664fa92a7acbac0c76ea7723fc535f13d7db1a",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3ebb6 的 B.W 指向 0x30488，BX PC 在 0x3048c 切到 ARM，0x30494 经 0xbe28c 的 R_ARM_JUMP_SLOT 转给 dfb_layer_context_set_clip_regions，本件定义 0x51be0",
+      "control_flow_warning": true,
+      "flow_review": "0x30494 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x51be0，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28dca8ce2f8fdbce5",
+      "arm_continuation": "0x3048c",
+      "target_address": "0x51be0"
+    },
+    {
+      "address": "0x30498",
+      "name": "plt_dfb_screen_set_mixer_config",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x30498.c",
+      "sha256": "5cc23616aba15c9139345dc5e709c214a2d51ce6bffeafc2991829fa0e9c22b7",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x403ea 的 B.W 指向 0x30498，BX PC 在 0x3049c 切到 ARM，0x304a4 经 0xbe290 的 R_ARM_JUMP_SLOT 转给 dfb_screen_set_mixer_config，本件定义 0x55414",
+      "control_flow_warning": true,
+      "flow_review": "0x304a4 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x55414，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28dca8ce2ecfdbce5",
+      "arm_continuation": "0x3049c",
+      "target_address": "0x55414"
     },
     {
       "address": "0x304a8",
@@ -2159,6 +2319,26 @@
       "status": "written"
     },
     {
+      "address": "0x308c8",
+      "name": "plt_dfb_window_repaint",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x308c8.c",
+      "sha256": "332491f07cec54eae68a1b0a762f844adf5c0469e133b18a37f113dd061e1516",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x43fe2 的 B.W 指向 0x308c8，BX PC 在 0x308cc 切到 ARM，0x308d4 经 0xbe3e8 的 R_ARM_JUMP_SLOT 转给 dfb_window_repaint，本件定义 0x5e110",
+      "control_flow_warning": true,
+      "flow_review": "0x308d4 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5e110，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28dca8ce214fbbce5",
+      "arm_continuation": "0x308cc",
+      "target_address": "0x5e110"
+    },
+    {
       "address": "0x308e8",
       "name": "fusion_ref_stat",
       "block": ".plt",
@@ -2443,6 +2623,26 @@
       "status": "written"
     },
     {
+      "address": "0x30a90",
+      "name": "plt_dfb_layer_context_set_coloradjustment",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x30a90.c",
+      "sha256": "bf2f151781a33546af86ca68769b8e83afcf9e68eb41250ea0cd61eeae08a78b",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3eb9e 的 B.W 指向 0x30a90，BX PC 在 0x30a94 切到 ARM，0x30a9c 经 0xbe478 的 R_ARM_JUMP_SLOT 转给 dfb_layer_context_set_coloradjustment，本件定义 0x51240",
+      "control_flow_warning": true,
+      "flow_review": "0x30a9c 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x51240，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28dca8ce2dcf9bce5",
+      "arm_continuation": "0x30a94",
+      "target_address": "0x51240"
+    },
+    {
       "address": "0x30aa4",
       "name": "dfb_layer_context_get_configuration",
       "block": ".plt",
@@ -2450,6 +2650,26 @@
       "relative_path": "functions/0x30aa4.c",
       "sha256": "8b83ca351891e2079943c799f75e72df17760340dd6ee382bd4121293c04e231",
       "status": "written"
+    },
+    {
+      "address": "0x30ab0",
+      "name": "plt_dfb_input_device_set_configuration",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x30ab0.c",
+      "sha256": "d7ae2226bd5d0eb4492be7da82bb81c0faf9f54c6af17386770e504b25cc66b4",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3cf6e 的 B.W 指向 0x30ab0，BX PC 在 0x30ab4 切到 ARM，0x30abc 经 0xbe480 的 R_ARM_JUMP_SLOT 转给 dfb_input_device_set_configuration，本件定义 0x50588",
+      "control_flow_warning": true,
+      "flow_review": "0x30abc 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x50588，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28dca8ce2c4f9bce5",
+      "arm_continuation": "0x30ab4",
+      "target_address": "0x50588"
     },
     {
       "address": "0x30ac0",
@@ -2460,6 +2680,26 @@
       "relative_path": "functions/0x30ac0.c",
       "sha256": "02a13dc157c6182b76ae510902f69f950f0ea2ac1388f7dd623a9cfc69aac419",
       "status": "written"
+    },
+    {
+      "address": "0x30adc",
+      "name": "plt_dfb_layer_context_test_configuration",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x30adc.c",
+      "sha256": "0827c23f52c347d915f4e9bd911eaeb1b770fa0d77d183096fd37e8f4693207c",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3eb2a 的 B.W 指向 0x30adc，BX PC 在 0x30ae0 切到 ARM，0x30ae8 经 0xbe48c 的 R_ARM_JUMP_SLOT 转给 dfb_layer_context_test_configuration，本件定义 0x5171c",
+      "control_flow_warning": true,
+      "flow_review": "0x30ae8 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5171c，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28dca8ce2a4f9bce5",
+      "arm_continuation": "0x30ae0",
+      "target_address": "0x5171c"
     },
     {
       "address": "0x30aec",
@@ -2546,6 +2786,26 @@
       "relative_path": "functions/0x30b60.c",
       "sha256": "e3ff07515b6cf49a6d5b44b4a321f76c7be5c2ddc6c503b04322b4822180ce95",
       "status": "written"
+    },
+    {
+      "address": "0x30b6c",
+      "name": "plt_dfb_window_grab_key",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x30b6c.c",
+      "sha256": "665a4b606e53bb63d96a476815fc0131906a06f6eca3549f88480547311fa279",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x440e2 的 B.W 指向 0x30b6c，BX PC 在 0x30b70 切到 ARM，0x30b78 经 0xbe4b8 的 R_ARM_JUMP_SLOT 转给 dfb_window_grab_key，本件定义 0x5e050",
+      "control_flow_warning": true,
+      "flow_review": "0x30b78 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5e050，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28dca8ce240f9bce5",
+      "arm_continuation": "0x30b70",
+      "target_address": "0x5e050"
     },
     {
       "address": "0x30b8c",
@@ -3308,6 +3568,26 @@
       "status": "written"
     },
     {
+      "address": "0x30ff0",
+      "name": "plt_dfb_screen_wait_vsync",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x30ff0.c",
+      "sha256": "1e3375215e68e24afa76422e0eca5608809c6c2ac6d74fd9a47ddbd0794ba7b8",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x403be 的 B.W 指向 0x30ff0，BX PC 在 0x30ff4 切到 ARM，0x30ffc 经 0xbe624 的 R_ARM_JUMP_SLOT 转给 dfb_screen_wait_vsync，本件定义 0x55364。另见 0x52ce0",
+      "control_flow_warning": true,
+      "flow_review": "0x30ffc 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x55364，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28dca8ce228f6bce5",
+      "arm_continuation": "0x30ff4",
+      "target_address": "0x55364"
+    },
+    {
       "address": "0x31000",
       "name": "SetLevel",
       "block": ".plt",
@@ -3431,6 +3711,26 @@
       "status": "written"
     },
     {
+      "address": "0x310c0",
+      "name": "plt_dfb_layer_set_level",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x310c0.c",
+      "sha256": "48bab1d55381b7d53278821aa1557cb3e6b2fd64d69d7dee90c3c3ce00e966de",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3d726 的 B.W 指向 0x310c0，BX PC 在 0x310c4 切到 ARM，0x310cc 经 0xbe660 的 R_ARM_JUMP_SLOT 转给 dfb_layer_set_level，本件定义 0x52cc0",
+      "control_flow_warning": true,
+      "flow_review": "0x310cc 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x52cc0，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28dca8ce294f5bce5",
+      "arm_continuation": "0x310c4",
+      "target_address": "0x52cc0"
+    },
+    {
       "address": "0x310d0",
       "name": "CoreLayerContext_GetPrimaryRegion",
       "block": ".plt",
@@ -3448,6 +3748,26 @@
       "relative_path": "functions/0x310ec.c",
       "sha256": "f46172e93f7578fad1c170cc871fc8974bb05991bef4eb93b7c28b99b426a2b8",
       "status": "written"
+    },
+    {
+      "address": "0x310f8",
+      "name": "plt_dfb_layer_context_set_sourcerectangle",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x310f8.c",
+      "sha256": "037fedf72788e31f1f629853b5aa051d519f989eb2bc322f0a2faa3290810069",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3eb6a 的 B.W 指向 0x310f8，BX PC 在 0x310fc 切到 ARM，0x31104 经 0xbe670 的 R_ARM_JUMP_SLOT 转给 dfb_layer_context_set_sourcerectangle，本件定义 0x518b8",
+      "control_flow_warning": true,
+      "flow_review": "0x31104 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x518b8，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28dca8ce26cf5bce5",
+      "arm_continuation": "0x310fc",
+      "target_address": "0x518b8"
     },
     {
       "address": "0x31108",
@@ -3629,6 +3949,26 @@
       "relative_path": "functions/0x31208.c",
       "sha256": "4998a76fee4d298a1d5a71e65395ee0c7dff0403668859500ca3af74dcd557e9",
       "status": "written"
+    },
+    {
+      "address": "0x31214",
+      "name": "plt_dfb_window_change_stacking",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x31214.c",
+      "sha256": "71a8844f8048f2bbcd199753d44908ee4134db56b69752b994e4ee9fa3848b15",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x44216 的 B.W 指向 0x31214，BX PC 在 0x31218 切到 ARM，0x31220 经 0xbe6c8 的 R_ARM_JUMP_SLOT 转给 dfb_window_change_stacking，本件定义 0x5d598",
+      "control_flow_warning": true,
+      "flow_review": "0x31220 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5d598，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28dca8ce2a8f4bce5",
+      "arm_continuation": "0x31218",
+      "target_address": "0x5d598"
     },
     {
       "address": "0x31224",
@@ -4059,6 +4399,26 @@
       "status": "written"
     },
     {
+      "address": "0x31470",
+      "name": "plt_dfb_layer_context_set_rotation",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x31470.c",
+      "sha256": "047d5c92cfa6732e165902c47760db074bef472f1527685a5e8f4542a2c6a6e7",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3eb96 的 B.W 指向 0x31470，BX PC 在 0x31474 切到 ARM，0x3147c 经 0xbe788 的 R_ARM_JUMP_SLOT 转给 dfb_layer_context_set_rotation，本件定义 0x51b4c",
+      "control_flow_warning": true,
+      "flow_review": "0x3147c 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x51b4c，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28dca8ce20cf3bce5",
+      "arm_continuation": "0x31474",
+      "target_address": "0x51b4c"
+    },
+    {
       "address": "0x31484",
       "name": "dfb_gfxcard_batchstretchblit",
       "block": ".plt",
@@ -4075,6 +4435,26 @@
       "relative_path": "functions/0x31490.c",
       "sha256": "d2972c1eb855ba8e8ff2d53bce481e61fb5efdc493d2d391eb89a148c5f20abe",
       "status": "written"
+    },
+    {
+      "address": "0x3149c",
+      "name": "plt_dfb_window_change_events",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x3149c.c",
+      "sha256": "469e73e82ef82c4f74a02d15a947133c6de621dbfae61a232089ae99d3bd4c8d",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x441e6 的 B.W 指向 0x3149c，BX PC 在 0x314a0 切到 ARM，0x314a8 经 0xbe794 的 R_ARM_JUMP_SLOT 转给 dfb_window_change_events，本件定义 0x5df10",
+      "control_flow_warning": true,
+      "flow_review": "0x314a8 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5df10，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28dca8ce2ecf2bce5",
+      "arm_continuation": "0x314a0",
+      "target_address": "0x5df10"
     },
     {
       "address": "0x314ac",
@@ -4103,6 +4483,26 @@
       "relative_path": "functions/0x314c4.c",
       "sha256": "c30dcf35a6ad54db0b6e0146aeaea84129e0990446d4879e74cc7113f05a6a09",
       "status": "written"
+    },
+    {
+      "address": "0x314d0",
+      "name": "plt_dfb_window_bind",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x314d0.c",
+      "sha256": "ccdf81c95bf960cc26d5b85f0c053085497e918398c88812a472a18a5dcbd587",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x440c2 的 B.W 指向 0x314d0，BX PC 在 0x314d4 切到 ARM，0x314dc 经 0xbe7a4 的 R_ARM_JUMP_SLOT 转给 dfb_window_bind，本件定义 0x5dbc8",
+      "control_flow_warning": true,
+      "flow_review": "0x314dc 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5dbc8，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28dca8ce2c8f2bce5",
+      "arm_continuation": "0x314d4",
+      "target_address": "0x5dbc8"
     },
     {
       "address": "0x314e0",
@@ -4302,6 +4702,26 @@
       "relative_path": "functions/0x31600.c",
       "sha256": "3f269098e1e63dcd5c014ab6e6135cda9df4cc5bf792844503bf23cd1359307b",
       "status": "written"
+    },
+    {
+      "address": "0x3160c",
+      "name": "plt_dfb_windowstack_cursor_set_opacity",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x3160c.c",
+      "sha256": "80d9acd171d6a3cff6c7e1649713842f28f6267e812971557e4ad84447b4983a",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x44e72 的 B.W 指向 0x3160c，BX PC 在 0x31610 切到 ARM，0x31618 经 0xbe808 的 R_ARM_JUMP_SLOT 转给 dfb_windowstack_cursor_set_opacity，本件定义 0x5f18c",
+      "control_flow_warning": true,
+      "flow_review": "0x31618 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5f18c，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28dca8ce2f0f1bce5",
+      "arm_continuation": "0x31610",
+      "target_address": "0x5f18c"
     },
     {
       "address": "0x3161c",
@@ -4934,6 +5354,26 @@
       "status": "written"
     },
     {
+      "address": "0x31980",
+      "name": "plt_dfb_window_set_rotation",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x31980.c",
+      "sha256": "041760bc51a4bb1586d120fea1e9cbc1d3355b832bbc29ff2920d254ab89d046",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x4423e 的 B.W 指向 0x31980，BX PC 在 0x31984 切到 ARM，0x3198c 经 0xbe920 的 R_ARM_JUMP_SLOT 转给 dfb_window_set_rotation，本件定义 0x5e578",
+      "control_flow_warning": true,
+      "flow_review": "0x3198c 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5e578，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28cca8ce294ffbce5",
+      "arm_continuation": "0x31984",
+      "target_address": "0x5e578"
+    },
+    {
       "address": "0x31990",
       "name": "CoreScreen_SetOutputConfig",
       "block": ".plt",
@@ -5075,6 +5515,26 @@
       "status": "written"
     },
     {
+      "address": "0x31a58",
+      "name": "plt_dfb_input_device_set_keymap_entry",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x31a58.c",
+      "sha256": "3353f3d427f3b9a574af1a1ae94de6d487b0e4be323aa150366cdfe9b9cd85c5",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3cf5e 的 B.W 指向 0x31a58，BX PC 在 0x31a5c 切到 ARM，0x31a64 经 0xbe964 的 R_ARM_JUMP_SLOT 转给 dfb_input_device_set_keymap_entry，本件定义 0x5047c",
+      "control_flow_warning": true,
+      "flow_review": "0x31a64 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5047c，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28cca8ce200ffbce5",
+      "arm_continuation": "0x31a5c",
+      "target_address": "0x5047c"
+    },
+    {
       "address": "0x31a78",
       "name": "dfb_surface_pool_bridge_destroy",
       "block": ".plt",
@@ -5127,6 +5587,26 @@
       "relative_path": "functions/0x31ab8.c",
       "sha256": "89c8ab4fbc638d9a285c8fbc60701e1322eb6fcaac6cf3a8c4975dda28a62bba",
       "status": "written"
+    },
+    {
+      "address": "0x31ad4",
+      "name": "plt_dfb_screen_test_mixer_config",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x31ad4.c",
+      "sha256": "b68bd2b5afe4eea1f514451f663bb6c81c292a3593bd0fbf01717ff6d589b28d",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x403e2 的 B.W 指向 0x31ad4，BX PC 在 0x31ad8 切到 ARM，0x31ae0 经 0xbe988 的 R_ARM_JUMP_SLOT 转给 dfb_screen_test_mixer_config，本件定义 0x553ec",
+      "control_flow_warning": true,
+      "flow_review": "0x31ae0 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x553ec，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28cca8ce2a8febce5",
+      "arm_continuation": "0x31ad8",
+      "target_address": "0x553ec"
     },
     {
       "address": "0x31ae4",
@@ -5356,6 +5836,26 @@
       "status": "written"
     },
     {
+      "address": "0x31c08",
+      "name": "plt_dfb_layer_region_flip_update",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x31c08.c",
+      "sha256": "11cfb95195d0ad6de8b36a950cf0b3b78b0d987ffe0c6f9f1b7f53de0e332c38",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3f17a 的 B.W 指向 0x31c08，BX PC 在 0x31c0c 切到 ARM，0x31c14 经 0xbe9ec 的 R_ARM_JUMP_SLOT 转给 dfb_layer_region_flip_update，本件定义 0x53a78",
+      "control_flow_warning": true,
+      "flow_review": "0x31c14 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x53a78，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28cca8ce2d8fdbce5",
+      "arm_continuation": "0x31c0c",
+      "target_address": "0x53a78"
+    },
+    {
       "address": "0x31c1c",
       "name": "IDirectFBVideoProvider_CreateFromBuffer",
       "block": ".plt",
@@ -5487,6 +5987,26 @@
       "relative_path": "functions/0x31cdc.c",
       "sha256": "06d6d2b9b5f394ac43e894682a78c3d760b0bf9c3b40e74ffc20b47ffd5168cf",
       "status": "written"
+    },
+    {
+      "address": "0x31ce8",
+      "name": "plt_dfb_window_ungrab_key",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x31ce8.c",
+      "sha256": "304b09197a07836df58295cb16df7b2f9e53a49e0c422dd9d532fa2b83fe1311",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x440ea 的 B.W 指向 0x31ce8，BX PC 在 0x31cec 切到 ARM，0x31cf4 经 0xbea30 的 R_ARM_JUMP_SLOT 转给 dfb_window_ungrab_key，本件定义 0x5e0b0",
+      "control_flow_warning": true,
+      "flow_review": "0x31cf4 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5e0b0，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28cca8ce23cfdbce5",
+      "arm_continuation": "0x31cec",
+      "target_address": "0x5e0b0"
     },
     {
       "address": "0x31cf8",
@@ -5638,6 +6158,26 @@
       "relative_path": "functions/0x31dc0.c",
       "sha256": "3e8ddc818cf557626aa7335ea318d68d822763468145de2059fdf62a144871cf",
       "status": "written"
+    },
+    {
+      "address": "0x31dcc",
+      "name": "plt_dfb_screen_set_encoder_config",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x31dcc.c",
+      "sha256": "9fa45f6ef48ee0bfc765d13dd5e5d8af3218c274b093f2a43239a0848cce34c6",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x403fa 的 B.W 指向 0x31dcc，BX PC 在 0x31dd0 切到 ARM，0x31dd8 经 0xbea78 的 R_ARM_JUMP_SLOT 转给 dfb_screen_set_encoder_config，本件定义 0x554e8",
+      "control_flow_warning": true,
+      "flow_review": "0x31dd8 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x554e8，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28cca8ce2a0fcbce5",
+      "arm_continuation": "0x31dd0",
+      "target_address": "0x554e8"
     },
     {
       "address": "0x31ddc",
@@ -6390,6 +6930,26 @@
       "status": "written"
     },
     {
+      "address": "0x3220c",
+      "name": "plt_CoreGraphicsState_SetColorAndIndex",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x3220c.c",
+      "sha256": "50f98a2addc5b257a97810f784683d28b13eb9ae68c7bd8896c3ae65620fb821",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3c412 的 B.W 指向 0x3220c，BX PC 在 0x32210 切到 ARM，0x32218 经 0xbebd0 的 R_ARM_JUMP_SLOT 转给 CoreGraphicsState_SetColorAndIndex，本件定义 0x3a0b8",
+      "control_flow_warning": true,
+      "flow_review": "0x32218 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3a0b8，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28cca8ce2b8f9bce5",
+      "arm_continuation": "0x32210",
+      "target_address": "0x3a0b8"
+    },
+    {
       "address": "0x3221c",
       "name": "CoreLayerContext_SetScreenRectangle",
       "block": ".plt",
@@ -6444,6 +7004,26 @@
       "relative_path": "functions/0x32258.c",
       "sha256": "e46fc120379582da6c0138682540f69ebe3fd61ec9465319653efe525d518be3",
       "status": "written"
+    },
+    {
+      "address": "0x32264",
+      "name": "plt_dfb_window_set_opaque",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x32264.c",
+      "sha256": "46ae1977217dff09abba4bb7d03a81bb105f678983005780fb3fa1ccae92897f",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x44206 的 B.W 指向 0x32264，BX PC 在 0x32268 切到 ARM，0x32270 经 0xbebec 的 R_ARM_JUMP_SLOT 转给 dfb_window_set_opaque，本件定义 0x5de6c",
+      "control_flow_warning": true,
+      "flow_review": "0x32270 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5de6c，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28cca8ce27cf9bce5",
+      "arm_continuation": "0x32268",
+      "target_address": "0x5de6c"
     },
     {
       "address": "0x32274",
@@ -6650,6 +7230,26 @@
       "status": "written"
     },
     {
+      "address": "0x32394",
+      "name": "plt_dfb_screen_set_powermode",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x32394.c",
+      "sha256": "f35800e695233e4ac6fc95c9a48755c8ad64c26d9bdda624a341b533ea1d9493",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x403b6 的 B.W 指向 0x32394，BX PC 在 0x32398 切到 ARM，0x323a0 经 0xbec4c 的 R_ARM_JUMP_SLOT 转给 dfb_screen_set_powermode，本件定义 0x55344",
+      "control_flow_warning": true,
+      "flow_review": "0x323a0 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x55344，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28cca8ce2acf8bce5",
+      "arm_continuation": "0x32398",
+      "target_address": "0x55344"
+    },
+    {
       "address": "0x323a4",
       "name": "dfb_font_manager_lock",
       "block": ".plt",
@@ -6744,6 +7344,26 @@
       "status": "written"
     },
     {
+      "address": "0x3241c",
+      "name": "plt_dfb_layer_context_set_field_parity",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x3241c.c",
+      "sha256": "12e370f2bfab1b42dcb8cca928af319d756062f330017317bb783eece0459354",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3ebae 的 B.W 指向 0x3241c，BX PC 在 0x32420 切到 ARM，0x32428 经 0xbec78 的 R_ARM_JUMP_SLOT 转给 dfb_layer_context_set_field_parity，本件定义 0x51b90",
+      "control_flow_warning": true,
+      "flow_review": "0x32428 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x51b90，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28cca8ce250f8bce5",
+      "arm_continuation": "0x32420",
+      "target_address": "0x51b90"
+    },
+    {
       "address": "0x3242c",
       "name": "direct_hash_lookup",
       "block": ".plt",
@@ -6823,6 +7443,26 @@
       "status": "written"
     },
     {
+      "address": "0x3248c",
+      "name": "plt_dfb_window_change_grab",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x3248c.c",
+      "sha256": "8749a424a5e2c31e3af07c690fd1f7875e9e87e2011a8a5f0d08d90cce926d41",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x440da 的 B.W 指向 0x3248c，BX PC 在 0x32490 切到 ARM，0x32498 经 0xbec9c 的 R_ARM_JUMP_SLOT 转给 dfb_window_change_grab，本件定义 0x5dff0",
+      "control_flow_warning": true,
+      "flow_review": "0x32498 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5dff0，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28cca8ce204f8bce5",
+      "arm_continuation": "0x32490",
+      "target_address": "0x5dff0"
+    },
+    {
       "address": "0x3249c",
       "name": "GetInsets",
       "block": ".plt",
@@ -6831,6 +7471,26 @@
       "relative_path": "functions/0x3249c.c",
       "sha256": "4c6db61f2e08205f630bd0eca75d863be18e5306db0e6eb6dc007e9d01954703",
       "status": "written"
+    },
+    {
+      "address": "0x324b8",
+      "name": "plt_dfb_window_set_key_selection",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x324b8.c",
+      "sha256": "563566376262711427123320e1d3a024d5790d536aeaccec86871d8573e75ddb",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x44236 的 B.W 指向 0x324b8，BX PC 在 0x324bc 切到 ARM，0x324c4 经 0xbeca8 的 R_ARM_JUMP_SLOT 转给 dfb_window_set_key_selection，本件定义 0x5df84",
+      "control_flow_warning": true,
+      "flow_review": "0x324c4 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5df84，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28cca8ce2e4f7bce5",
+      "arm_continuation": "0x324bc",
+      "target_address": "0x5df84"
     },
     {
       "address": "0x324cc",
@@ -7105,6 +7765,26 @@
       "status": "written"
     },
     {
+      "address": "0x32680",
+      "name": "plt_dfb_layer_get_primary_context",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x32680.c",
+      "sha256": "e606b2f0363952fceef7e122277d37dc49f2ebaa0202e08590d05fb5ecb91d13",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3d70e 的 B.W 指向 0x32680，BX PC 在 0x32684 切到 ARM，0x3268c 经 0xbed34 的 R_ARM_JUMP_SLOT 转给 dfb_layer_get_primary_context，本件定义 0x52a90",
+      "control_flow_warning": true,
+      "flow_review": "0x3268c 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x52a90，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28cca8ce2a8f6bce5",
+      "arm_continuation": "0x32684",
+      "target_address": "0x52a90"
+    },
+    {
       "address": "0x32694",
       "name": "fusion_reactor_dispatch",
       "block": ".plt",
@@ -7324,6 +8004,26 @@
       "status": "written"
     },
     {
+      "address": "0x327c4",
+      "name": "plt_dfb_screen_set_output_config",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x327c4.c",
+      "sha256": "40c5c674eeb8539e599ed031c78998b32f836fff8bd103aa2bd9da502b2dca42",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x4040a 的 B.W 指向 0x327c4，BX PC 在 0x327c8 切到 ARM，0x327d0 经 0xbed98 的 R_ARM_JUMP_SLOT 转给 dfb_screen_set_output_config，本件定义 0x555b8",
+      "control_flow_warning": true,
+      "flow_review": "0x327d0 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x555b8，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28cca8ce2c8f5bce5",
+      "arm_continuation": "0x327c8",
+      "target_address": "0x555b8"
+    },
+    {
       "address": "0x327d4",
       "name": "chdir",
       "block": ".plt",
@@ -7498,6 +8198,26 @@
       "status": "written"
     },
     {
+      "address": "0x328ac",
+      "name": "plt_dfb_window_change_options",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x328ac.c",
+      "sha256": "7c4125949ef5c39ebd0ec28a7f097a557b615dec2508b365fa416d9c6eb1ae05",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x441ee 的 B.W 指向 0x328ac，BX PC 在 0x328b0 切到 ARM，0x328b8 经 0xbede4 的 R_ARM_JUMP_SLOT 转给 dfb_window_change_options，本件定义 0x5ddf8",
+      "control_flow_warning": true,
+      "flow_review": "0x328b8 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5ddf8，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28cca8ce22cf5bce5",
+      "arm_continuation": "0x328b0",
+      "target_address": "0x5ddf8"
+    },
+    {
       "address": "0x328bc",
       "name": "CoreLayerRegion_FlipUpdateStereo",
       "block": ".plt",
@@ -7544,6 +8264,26 @@
       "relative_path": "functions/0x328ec.c",
       "sha256": "ab1102c2dbeb45717eb3880d72bc451f0b36a8962561b44ef4727f1918cf7138",
       "status": "written"
+    },
+    {
+      "address": "0x328f8",
+      "name": "plt_dfb_layer_context_set_screenrectangle",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x328f8.c",
+      "sha256": "05f8428aebb6845cc5fe3c5d608c557a642b9b492d4e783e5e8bf8b1ffc377d7",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3eb7a 的 B.W 指向 0x328f8，BX PC 在 0x328fc 切到 ARM，0x32904 经 0xbedfc 的 R_ARM_JUMP_SLOT 转给 dfb_layer_context_set_screenrectangle，本件定义 0x51a00",
+      "control_flow_warning": true,
+      "flow_review": "0x32904 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x51a00，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28cca8ce2f8f4bce5",
+      "arm_continuation": "0x328fc",
+      "target_address": "0x51a00"
     },
     {
       "address": "0x32908",
@@ -8112,6 +8852,26 @@
       "relative_path": "functions/0x32c14.c",
       "sha256": "0538dfbab539c1a1615f5fb762ffe1ca2f3afcd5b5bb14cf6e0987db8fc4fe0f",
       "status": "written"
+    },
+    {
+      "address": "0x32c20",
+      "name": "plt_dfb_windowstack_set_background_image",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x32c20.c",
+      "sha256": "a1bcf76ce01e8f02611e058735c4cddcbb3d69e3f4fa524384ad3bd47c51e5a4",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x44e9e 的 B.W 指向 0x32c20，BX PC 在 0x32c24 切到 ARM，0x32c2c 经 0xbeefc 的 R_ARM_JUMP_SLOT 转给 dfb_windowstack_set_background_image，本件定义 0x5ee78",
+      "control_flow_warning": true,
+      "flow_review": "0x32c2c 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5ee78，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28cca8ce2d0f2bce5",
+      "arm_continuation": "0x32c24",
+      "target_address": "0x5ee78"
     },
     {
       "address": "0x32c30",
@@ -8815,6 +9575,26 @@
       "status": "written"
     },
     {
+      "address": "0x33008",
+      "name": "plt_dfb_layer_context_set_screenlocation",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x33008.c",
+      "sha256": "98fcd7413611cd6794224b9c2a0eb1aabe715d6f522a80a484cf8dab8b50cdfd",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3eb72 的 B.W 指向 0x33008，BX PC 在 0x3300c 切到 ARM，0x33014 经 0xbf03c 的 R_ARM_JUMP_SLOT 转给 dfb_layer_context_set_screenlocation，本件定义 0x5198c",
+      "control_flow_warning": true,
+      "flow_review": "0x33014 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5198c，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28cca8ce228f0bce5",
+      "arm_continuation": "0x3300c",
+      "target_address": "0x5198c"
+    },
+    {
       "address": "0x33018",
       "name": "Unbind",
       "block": ".plt",
@@ -9031,6 +9811,26 @@
       "relative_path": "functions/0x3315c.c",
       "sha256": "2bae090aaa882e8b3d43998ad852e5eb308ee0fa786f2510e655daa493a6bc60",
       "status": "written"
+    },
+    {
+      "address": "0x33168",
+      "name": "plt_dfb_windowstack_set_background_color",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x33168.c",
+      "sha256": "133d5def5b9dcd566f6d2d01afe1dd526ed9e6673dfddbf262f9c253232ffbca",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x44ea6 的 B.W 指向 0x33168，BX PC 在 0x3316c 切到 ARM，0x33174 经 0xbf0a8 的 R_ARM_JUMP_SLOT 转给 dfb_windowstack_set_background_color，本件定义 0x5ef08",
+      "control_flow_warning": true,
+      "flow_review": "0x33174 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5ef08，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28bca8ce234ffbce5",
+      "arm_continuation": "0x3316c",
+      "target_address": "0x5ef08"
     },
     {
       "address": "0x33178",
@@ -9260,6 +10060,26 @@
       "status": "written"
     },
     {
+      "address": "0x332b0",
+      "name": "plt_dfb_input_device_reload_keymap",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x332b0.c",
+      "sha256": "6d709213b4ef1a1d339026b77eeb4bda06d6ef937d4251d2e3c710eaf2974e7f",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3cf66 的 B.W 指向 0x332b0，BX PC 在 0x332b4 切到 ARM，0x332bc 经 0xbf110 的 R_ARM_JUMP_SLOT 转给 dfb_input_device_reload_keymap，本件定义 0x504c0",
+      "control_flow_warning": true,
+      "flow_review": "0x332bc 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x504c0，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28bca8ce254febce5",
+      "arm_continuation": "0x332b4",
+      "target_address": "0x504c0"
+    },
+    {
       "address": "0x332c0",
       "name": "fusion_object_pool_destroy",
       "block": ".plt",
@@ -9286,6 +10106,26 @@
       "relative_path": "functions/0x332d8.c",
       "sha256": "e0a847680955c0af12a5068d77964891d81d9077b38ca3576e935e059cbde30e",
       "status": "written"
+    },
+    {
+      "address": "0x332f4",
+      "name": "plt_dfb_window_request_focus",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x332f4.c",
+      "sha256": "d1ebeb65db93c64717325b1b33ffa0a03143617630cee369ad6dd1ee7c3e9ccd",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x440d2 的 B.W 指向 0x332f4，BX PC 在 0x332f8 切到 ARM，0x33300 经 0xbf124 的 R_ARM_JUMP_SLOT 转给 dfb_window_request_focus，本件定义 0x5e520",
+      "control_flow_warning": true,
+      "flow_review": "0x33300 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5e520，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28bca8ce224febce5",
+      "arm_continuation": "0x332f8",
+      "target_address": "0x5e520"
     },
     {
       "address": "0x33304",
@@ -9361,6 +10201,26 @@
       "relative_path": "functions/0x33358.c",
       "sha256": "2fd836126882f5cfab51b8f734b4fba2a4d72f1d8879402301af6deb4162f715",
       "status": "written"
+    },
+    {
+      "address": "0x33364",
+      "name": "plt_dfb_screen_test_output_config",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x33364.c",
+      "sha256": "0d7d1c9ecb1c8f27e365021eebfabc371eec36e231d87a224e7324b767756bfe",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x40402 的 B.W 指向 0x33364，BX PC 在 0x33368 切到 ARM，0x33370 经 0xbf148 的 R_ARM_JUMP_SLOT 转给 dfb_screen_test_output_config，本件定义 0x55590",
+      "control_flow_warning": true,
+      "flow_review": "0x33370 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x55590，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28bca8ce2d8fdbce5",
+      "arm_continuation": "0x33368",
+      "target_address": "0x55590"
     },
     {
       "address": "0x33374",
@@ -9635,6 +10495,26 @@
       "status": "written"
     },
     {
+      "address": "0x334e8",
+      "name": "plt_dfb_layer_get_current_output_field",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x334e8.c",
+      "sha256": "5df10eb97bb3493c3833901724ed5ef8d79b9d1465eda80c96bf4cd0f577bc4c",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3d71e 的 B.W 指向 0x334e8，BX PC 在 0x334ec 切到 ARM，0x334f4 经 0xbf1c4 的 R_ARM_JUMP_SLOT 转给 dfb_layer_get_current_output_field，本件定义 0x52c80",
+      "control_flow_warning": true,
+      "flow_review": "0x334f4 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x52c80，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28bca8ce2d0fcbce5",
+      "arm_continuation": "0x334ec",
+      "target_address": "0x52c80"
+    },
+    {
       "address": "0x334f8",
       "name": "direct_snprintf",
       "block": ".plt",
@@ -9777,6 +10657,26 @@
       "status": "written"
     },
     {
+      "address": "0x335c0",
+      "name": "plt_dfb_layer_context_set_stereo_depth",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x335c0.c",
+      "sha256": "0d8d3149b0c6bc74f10269ff185969beb14e17116db0fbe971bbd3ae4f5acde4",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3eba6 的 B.W 指向 0x335c0，BX PC 在 0x335c4 切到 ARM，0x335cc 经 0xbf208 的 R_ARM_JUMP_SLOT 转给 dfb_layer_context_set_stereo_depth，本件定义 0x512e8",
+      "control_flow_warning": true,
+      "flow_review": "0x335cc 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x512e8，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28bca8ce23cfcbce5",
+      "arm_continuation": "0x335c4",
+      "target_address": "0x512e8"
+    },
+    {
       "address": "0x335d0",
       "name": "CoreGraphicsState_SetIndexTranslation",
       "block": ".plt",
@@ -9897,6 +10797,26 @@
       "relative_path": "functions/0x33668.c",
       "sha256": "2cc777c2948d7f2e8115f438ad0ceed5adc341f439c8a347002674535511b222",
       "status": "written"
+    },
+    {
+      "address": "0x33674",
+      "name": "plt_dfb_graphics_state_create",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x33674.c",
+      "sha256": "4c746c5a94c058119bda52e43dd5980feeb48d3ab5370578cbb879029a6e6dd1",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3825e 的 B.W 指向 0x33674，BX PC 在 0x33678 切到 ARM，0x33680 经 0xbf240 的 R_ARM_JUMP_SLOT 转给 dfb_graphics_state_create，本件定义 0x4e840",
+      "control_flow_warning": true,
+      "flow_review": "0x33680 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x4e840，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28bca8ce2c0fbbce5",
+      "arm_continuation": "0x33678",
+      "target_address": "0x4e840"
     },
     {
       "address": "0x33684",
@@ -10290,6 +11210,26 @@
       "status": "written"
     },
     {
+      "address": "0x33890",
+      "name": "plt_dfb_windowstack_set_background_color_index",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x33890.c",
+      "sha256": "32b22e8d56923931aae2feeed6a1e123a92eef9c987a9441345b5768f90611bb",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x44eae 的 B.W 指向 0x33890，BX PC 在 0x33894 切到 ARM，0x3389c 经 0xbf2ec 的 R_ARM_JUMP_SLOT 转给 dfb_windowstack_set_background_color_index，本件定义 0x5ef6c",
+      "control_flow_warning": true,
+      "flow_review": "0x3389c 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x5ef6c，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28bca8ce250fabce5",
+      "arm_continuation": "0x33894",
+      "target_address": "0x5ef6c"
+    },
+    {
       "address": "0x338a4",
       "name": "fusion_object_destroy",
       "block": ".plt",
@@ -10337,6 +11277,26 @@
       "relative_path": "functions/0x338d4.c",
       "sha256": "67eaccdd6e33701fab87075ed31d5f9e168b32a6da72c4585fc709c0e6f70242",
       "status": "written"
+    },
+    {
+      "address": "0x338e0",
+      "name": "plt_CoreGraphicsState_Flush",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x338e0.c",
+      "sha256": "fb1ca47938cbf18ee91b99dfe59774b47b4af02e11d3cedd0db0447aaa822d65",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3c37e 的 B.W 指向 0x338e0，BX PC 在 0x338e4 切到 ARM，0x338ec 经 0xbf304 的 R_ARM_JUMP_SLOT 转给 CoreGraphicsState_Flush，本件定义 0x3aa7c",
+      "control_flow_warning": true,
+      "flow_review": "0x338ec 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3aa7c，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28bca8ce218fabce5",
+      "arm_continuation": "0x338e4",
+      "target_address": "0x3aa7c"
     },
     {
       "address": "0x33900",
@@ -10406,6 +11366,26 @@
       "relative_path": "functions/0x33958.c",
       "sha256": "ffe192db67f3fe4718e14ff0bb52bf563d1f1da72c5b11077b2083105b4a9f43",
       "status": "written"
+    },
+    {
+      "address": "0x33964",
+      "name": "plt_dfb_screen_test_encoder_config",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x33964.c",
+      "sha256": "5b087c79d595307dfe211cc74960869d858dbaede38c035c27a2b0ab21dae409",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x403f2 的 B.W 指向 0x33964，BX PC 在 0x33968 切到 ARM，0x33970 经 0xbf32c 的 R_ARM_JUMP_SLOT 转给 dfb_screen_test_encoder_config，本件定义 0x554c0",
+      "control_flow_warning": true,
+      "flow_review": "0x33970 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x554c0，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe28bca8ce2bcf9bce5",
+      "arm_continuation": "0x33968",
+      "target_address": "0x554c0"
     },
     {
       "address": "0x33974",
@@ -11699,9 +12679,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::ICore_Real::CreateState",
       "relative_path": "functions/0x3825c.c",
-      "sha256": "a1a05657748bba5d1e22597aadc5bcfcc3ff0cdd2af662867d5469ec2f442540",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "de8f4f9a6c6263388ccfd1a4d72f82b651236ac77049f90aa2e419ea9d9842af",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3825e 的 B.W 指向 0x33674，BX PC 在 0x33678 切到 ARM，0x33680 经 0xbf240 的 R_ARM_JUMP_SLOT 转给 dfb_graphics_state_create，本件定义 0x4e840"
     },
     {
       "address": "0x38264",
@@ -13119,9 +14100,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3c37c.c",
-      "sha256": "61901fea8b1403c17bbd6979b859a3877e38c486ac5728a505f480aa018692ce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9d7cfdbfe5254328a0db68984eef499d1117628dfe273529aa0598e5c7bead08",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3c37e 的 B.W 指向 0x338e0，BX PC 在 0x338e4 切到 ARM，0x338ec 经 0xbf304 的 R_ARM_JUMP_SLOT 转给 CoreGraphicsState_Flush，本件定义 0x3aa7c"
     },
     {
       "address": "0x3c384",
@@ -13149,9 +14131,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3c408.c",
-      "sha256": "886a701872a7eab99747155a9e8b09c1d60ee20ee9432e8200e4d83057fcce16",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9c8e0c15dab9250f5a75af927d9ab3a12522b443294c6b1872bee5b5fa739cb6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3c40a 的 B.W 指向 0x300c4，BX PC 在 0x300c8 切到 ARM，0x300d0 经 0xbe158 的 R_ARM_JUMP_SLOT 转给 CoreGraphicsState_ReleaseSource，本件定义 0x3aad8"
     },
     {
       "address": "0x3c410",
@@ -13159,9 +14142,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3c410.c",
-      "sha256": "180a1373ce5d5748f71ba904013c1e41692e20717dae9e1f2523c201bc4fbdba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33d99401a24fa85f9e32f9807fad2c2f6448534613e975adfd35ae72da7fa4c7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3c412 的 B.W 指向 0x3220c，BX PC 在 0x32210 切到 ARM，0x32218 经 0xbebd0 的 R_ARM_JUMP_SLOT 转给 CoreGraphicsState_SetColorAndIndex，本件定义 0x3a0b8"
     },
     {
       "address": "0x3c418",
@@ -13413,9 +14397,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IInputDevice_Real::SetKeymapEntry",
       "relative_path": "functions/0x3cf5c.c",
-      "sha256": "8fe1ed7e1fb0e5c6a47024adb1cdcff01aaa556c4257ef6bfa69305e9a4d98cb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a346d382d8f686e6b4be8829f53d6689a215aa3e5ab22d4ce0fdffe89ccd35d3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3cf5e 的 B.W 指向 0x31a58，BX PC 在 0x31a5c 切到 ARM，0x31a64 经 0xbe964 的 R_ARM_JUMP_SLOT 转给 dfb_input_device_set_keymap_entry，本件定义 0x5047c"
     },
     {
       "address": "0x3cf64",
@@ -13424,9 +14409,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IInputDevice_Real::ReloadKeymap",
       "relative_path": "functions/0x3cf64.c",
-      "sha256": "529bb9e54dabe7ccc34feffc6884ff9dfcb986da1438017ff7a89e51335885df",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "442db21052ae7343ee2865e26dee30607cbaf0a78c4cdc2e3216e9090b4c73c6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3cf66 的 B.W 指向 0x332b0，BX PC 在 0x332b4 切到 ARM，0x332bc 经 0xbf110 的 R_ARM_JUMP_SLOT 转给 dfb_input_device_reload_keymap，本件定义 0x504c0"
     },
     {
       "address": "0x3cf6c",
@@ -13435,9 +14421,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IInputDevice_Real::SetConfiguration",
       "relative_path": "functions/0x3cf6c.c",
-      "sha256": "e29d4f3ef75c89b3762e697cd12251cb4db7332c693d0b0d684fa94b8dbfc935",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c7ad48017d1a6825799e7a03477fbef3ab1bd56a7ea305638be32096d3aaf33a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3cf6e 的 B.W 指向 0x30ab0，BX PC 在 0x30ab4 切到 ARM，0x30abc 经 0xbe480 的 R_ARM_JUMP_SLOT 转给 dfb_input_device_set_configuration，本件定义 0x50588"
     },
     {
       "address": "0x3cf74",
@@ -13622,9 +14609,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::ILayer_Real::GetPrimaryContext",
       "relative_path": "functions/0x3d70c.c",
-      "sha256": "eee5e481f50ef1adea500943fe5852cce96b0834c7cf347d155c1e0833a9b661",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "18695d04950d46a8aa88b113d96fa70382aadade12add8e4bfb16849d2934b91",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3d70e 的 B.W 指向 0x32680，BX PC 在 0x32684 切到 ARM，0x3268c 经 0xbed34 的 R_ARM_JUMP_SLOT 转给 dfb_layer_get_primary_context，本件定义 0x52a90"
     },
     {
       "address": "0x3d714",
@@ -13643,9 +14631,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::ILayer_Real::GetCurrentOutputField",
       "relative_path": "functions/0x3d71c.c",
-      "sha256": "d8e4612ce60a2fe5e71a585c0530052cd59412b449a8dd4732752ed303282260",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8673aa0553d4c52e8089e76a2f5f3b1a2f1f98da266334da221bb81346fa45ef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3d71e 的 B.W 指向 0x334e8，BX PC 在 0x334ec 切到 ARM，0x334f4 经 0xbf1c4 的 R_ARM_JUMP_SLOT 转给 dfb_layer_get_current_output_field，本件定义 0x52c80"
     },
     {
       "address": "0x3d724",
@@ -13654,9 +14643,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::ILayer_Real::SetLevel",
       "relative_path": "functions/0x3d724.c",
-      "sha256": "1d24300fe102b869d2b2018fee81bdd119a906892e03a3326f37e46999256aec",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b1553191a5e78a6a4c63abbc02d7f0e4fba294938ad112ad839dc8df6fcecc2c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3d726 的 B.W 指向 0x310c0，BX PC 在 0x310c4 切到 ARM，0x310cc 经 0xbe660 的 R_ARM_JUMP_SLOT 转给 dfb_layer_set_level，本件定义 0x52cc0"
     },
     {
       "address": "0x3d72c",
@@ -14103,9 +15093,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::ILayerContext_Real::TestConfiguration",
       "relative_path": "functions/0x3eb28.c",
-      "sha256": "76d792a7d77793ab90a8809471eef6fca325f20771fe10851f8adddd3f3d0755",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9e8406788ebdb76f27439fbf0291ef0c23c86824829997ad58a61ca4bc86ab5e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3eb2a 的 B.W 指向 0x30adc，BX PC 在 0x30ae0 切到 ARM，0x30ae8 经 0xbe48c 的 R_ARM_JUMP_SLOT 转给 dfb_layer_context_test_configuration，本件定义 0x5171c"
     },
     {
       "address": "0x3eb30",
@@ -14146,9 +15137,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::ILayerContext_Real::SetSourceRectangle",
       "relative_path": "functions/0x3eb68.c",
-      "sha256": "644e8ff6315f3e2680d9875d8abbeb086c7e665d02e543f65e54ed6b00ecb01e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "04ab8488cce99c93beae5be1dbd7f75d2efe1217f00b67eefe22ab858b8b8c79",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3eb6a 的 B.W 指向 0x310f8，BX PC 在 0x310fc 切到 ARM，0x31104 经 0xbe670 的 R_ARM_JUMP_SLOT 转给 dfb_layer_context_set_sourcerectangle，本件定义 0x518b8"
     },
     {
       "address": "0x3eb70",
@@ -14157,9 +15149,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::ILayerContext_Real::SetScreenLocation",
       "relative_path": "functions/0x3eb70.c",
-      "sha256": "b7de612106a4e5455b435ad0b9656313b71cf89e095b0f62f63568c83a625927",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6357ecb831924147303baee5ca94aafb5a6b8e67c962946ae378b6cd3ba7059d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3eb72 的 B.W 指向 0x33008，BX PC 在 0x3300c 切到 ARM，0x33014 经 0xbf03c 的 R_ARM_JUMP_SLOT 转给 dfb_layer_context_set_screenlocation，本件定义 0x5198c"
     },
     {
       "address": "0x3eb78",
@@ -14168,9 +15161,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::ILayerContext_Real::SetScreenRectangle",
       "relative_path": "functions/0x3eb78.c",
-      "sha256": "fdc0f1f2ae47c781ccf95c4cc923ba5b1105c34412b494ba0c1bbb306557d4c6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8d213953d013bc4ecfd7f2550f481fadd305bfaca12877dd1db07f3a019654c4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3eb7a 的 B.W 指向 0x328f8，BX PC 在 0x328fc 切到 ARM，0x32904 经 0xbedfc 的 R_ARM_JUMP_SLOT 转给 dfb_layer_context_set_screenrectangle，本件定义 0x51a00"
     },
     {
       "address": "0x3eb80",
@@ -14190,9 +15184,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::ILayerContext_Real::SetOpacity",
       "relative_path": "functions/0x3eb8c.c",
-      "sha256": "113898a8a4164a59c942d2f03485406458652a040c89dbaf32aeb3ca13b0d7ce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f292185951b79f5a06dd06643e58db5dd3d0a4de7940519b7006ad2e65a0652a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3eb8e 的 B.W 指向 0x2ffb8，BX PC 在 0x2ffbc 切到 ARM，0x2ffc4 经 0xbe104 的 R_ARM_JUMP_SLOT 转给 dfb_layer_context_set_opacity，本件定义 0x51ae4"
     },
     {
       "address": "0x3eb94",
@@ -14201,9 +15196,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::ILayerContext_Real::SetRotation",
       "relative_path": "functions/0x3eb94.c",
-      "sha256": "f37aaca4681cf406e528d640cce894f1cff5064ab9ead32b0b1fa1b7ad6c5076",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fa29cc0627d0305b0ab538cc6604baf62207893f58a20a213553a20f5cd95691",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3eb96 的 B.W 指向 0x31470，BX PC 在 0x31474 切到 ARM，0x3147c 经 0xbe788 的 R_ARM_JUMP_SLOT 转给 dfb_layer_context_set_rotation，本件定义 0x51b4c"
     },
     {
       "address": "0x3eb9c",
@@ -14212,9 +15208,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::ILayerContext_Real::SetColorAdjustment",
       "relative_path": "functions/0x3eb9c.c",
-      "sha256": "5811912791b73da729e06a5c993a9163486642910c6c4650e40e00dd5cd5dc7c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "be1195e35fff3c84c9a5bccc5aa64b04b385435c63d6c577e3a1923b9a0b3d21",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3eb9e 的 B.W 指向 0x30a90，BX PC 在 0x30a94 切到 ARM，0x30a9c 经 0xbe478 的 R_ARM_JUMP_SLOT 转给 dfb_layer_context_set_coloradjustment，本件定义 0x51240"
     },
     {
       "address": "0x3eba4",
@@ -14223,9 +15220,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::ILayerContext_Real::SetStereoDepth",
       "relative_path": "functions/0x3eba4.c",
-      "sha256": "529af2393d27c83e4088cd254efea19647fa732cbb1c0aa05c440a3e1f5a47a5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "acff20d33986261db854ec274e0f908570d94726695cf20eb4f47669eac1e068",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3eba6 的 B.W 指向 0x335c0，BX PC 在 0x335c4 切到 ARM，0x335cc 经 0xbf208 的 R_ARM_JUMP_SLOT 转给 dfb_layer_context_set_stereo_depth，本件定义 0x512e8"
     },
     {
       "address": "0x3ebac",
@@ -14234,9 +15232,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::ILayerContext_Real::SetFieldParity",
       "relative_path": "functions/0x3ebac.c",
-      "sha256": "cd65dcac1fc436a328640902154799f47f2d632b8f4c30df12b477c06548bb6c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "309ecb5b7d89e2c8e485f8af3061506be3998ade2f02d8ba0bfa834cea5920c9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3ebae 的 B.W 指向 0x3241c，BX PC 在 0x32420 切到 ARM，0x32428 经 0xbec78 的 R_ARM_JUMP_SLOT 转给 dfb_layer_context_set_field_parity，本件定义 0x51b90"
     },
     {
       "address": "0x3ebb4",
@@ -14245,9 +15244,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::ILayerContext_Real::SetClipRegions",
       "relative_path": "functions/0x3ebb4.c",
-      "sha256": "f3f8ed92113484e97ab6b7c5bbe3ea021989e783a5ddbf642ce1d3b87a5f88be",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2849be9982582a190f8fd6eba48dab383f0220b190267ddb1f62ec6259682a32",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3ebb6 的 B.W 指向 0x30488，BX PC 在 0x3048c 切到 ARM，0x30494 经 0xbe28c 的 R_ARM_JUMP_SLOT 转给 dfb_layer_context_set_clip_regions，本件定义 0x51be0"
     },
     {
       "address": "0x3ebbc",
@@ -14402,9 +15402,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::ILayerRegion_Real::FlipUpdate",
       "relative_path": "functions/0x3f178.c",
-      "sha256": "d69b17119fa43d4d562fd226e55db72a552a1c5d99a1341ffd60e2653280e637",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3ee04c40e4a4f0d3ddce10659d4ce84c41b50fdd6e0cc65ee8a3ad02fdef5561",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3f17a 的 B.W 指向 0x31c08，BX PC 在 0x31c0c 切到 ARM，0x31c14 经 0xbe9ec 的 R_ARM_JUMP_SLOT 转给 dfb_layer_region_flip_update，本件定义 0x53a78"
     },
     {
       "address": "0x3f180",
@@ -14798,9 +15799,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IScreen_Real::SetPowerMode",
       "relative_path": "functions/0x403b4.c",
-      "sha256": "af322e1331aa301570dfe1636a7a3949745d43fd2728afabc86d57586c357860",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ec33c433a335ff3205796bec6772943fad130282b8a0c47c315819c4ab95120e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x403b6 的 B.W 指向 0x32394，BX PC 在 0x32398 切到 ARM，0x323a0 经 0xbec4c 的 R_ARM_JUMP_SLOT 转给 dfb_screen_set_powermode，本件定义 0x55344"
     },
     {
       "address": "0x403bc",
@@ -14809,9 +15811,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IScreen_Real::WaitVSync",
       "relative_path": "functions/0x403bc.c",
-      "sha256": "ad8990acc01f33c605cdf1adbfdfef299186c53cdd261123b355a2c75540edc7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "52837e14ece7e1f8d9c9df93adfd0e4785996644751eab27b124d5572ac5dfa5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x403be 的 B.W 指向 0x30ff0，BX PC 在 0x30ff4 切到 ARM，0x30ffc 经 0xbe624 的 R_ARM_JUMP_SLOT 转给 dfb_screen_wait_vsync，本件定义 0x55364"
     },
     {
       "address": "0x403c4",
@@ -14831,9 +15834,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IScreen_Real::TestMixerConfig",
       "relative_path": "functions/0x403e0.c",
-      "sha256": "660ab270725a3a680b2f1c9aab73fdae18f6cc2c0162915bf942ca35705b10f7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c84d10b3877a0d369621ed6bbe6dd316ee74ef100c563674f22c3b048223076f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x403e2 的 B.W 指向 0x31ad4，BX PC 在 0x31ad8 切到 ARM，0x31ae0 经 0xbe988 的 R_ARM_JUMP_SLOT 转给 dfb_screen_test_mixer_config，本件定义 0x553ec"
     },
     {
       "address": "0x403e8",
@@ -14842,9 +15846,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IScreen_Real::SetMixerConfig",
       "relative_path": "functions/0x403e8.c",
-      "sha256": "6422e40606a768cd4630e95ee68d9db85df1842e5bf88fee7f3c28b571b105c4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b33499a5ad08a283fbb853944f53bd609319f8810597cb0b04af6b16096d4560",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x403ea 的 B.W 指向 0x30498，BX PC 在 0x3049c 切到 ARM，0x304a4 经 0xbe290 的 R_ARM_JUMP_SLOT 转给 dfb_screen_set_mixer_config，本件定义 0x55414"
     },
     {
       "address": "0x403f0",
@@ -14853,9 +15858,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IScreen_Real::TestEncoderConfig",
       "relative_path": "functions/0x403f0.c",
-      "sha256": "a163cb4d8997bb314fe68ba3d48f4b271d0f6f4bcab5a2ed4e7afcc72b79ad5d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "27414d639748c3ed93d47e6d47034ee6fd56ad705035a18490aa5a111184f620",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x403f2 的 B.W 指向 0x33964，BX PC 在 0x33968 切到 ARM，0x33970 经 0xbf32c 的 R_ARM_JUMP_SLOT 转给 dfb_screen_test_encoder_config，本件定义 0x554c0"
     },
     {
       "address": "0x403f8",
@@ -14864,9 +15870,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IScreen_Real::SetEncoderConfig",
       "relative_path": "functions/0x403f8.c",
-      "sha256": "c1924bf217e811b57f35192ee0613c8ae31d72c47762cf9ab3cc82265a4f11f0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9ba7d42e0f56627381118c2acee46be20c5449e32ae5504788ac6cf53d0778ef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x403fa 的 B.W 指向 0x31dcc，BX PC 在 0x31dd0 切到 ARM，0x31dd8 经 0xbea78 的 R_ARM_JUMP_SLOT 转给 dfb_screen_set_encoder_config，本件定义 0x554e8"
     },
     {
       "address": "0x40400",
@@ -14875,9 +15882,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IScreen_Real::TestOutputConfig",
       "relative_path": "functions/0x40400.c",
-      "sha256": "62a8e2a4247c3cf2646bd88cdcf7de83e186e9302de9f259d21763e13d33d28c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f130697d077c6b83016a55bda073b66cc3a0d464cf3789e0e09e98baff402987",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x40402 的 B.W 指向 0x33364，BX PC 在 0x33368 切到 ARM，0x33370 经 0xbf148 的 R_ARM_JUMP_SLOT 转给 dfb_screen_test_output_config，本件定义 0x55590"
     },
     {
       "address": "0x40408",
@@ -14886,9 +15894,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IScreen_Real::SetOutputConfig",
       "relative_path": "functions/0x40408.c",
-      "sha256": "d26f30bf66af4b92559124c9d76cc840f81b996e85a343ba5e5d9b629bd9e2fd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "835885c54583ab00be8dfb7f80683bafeb8724a14ba8ed6a9f2cc9f22d763733",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4040a 的 B.W 指向 0x327c4，BX PC 在 0x327c8 切到 ARM，0x327d0 经 0xbed98 的 R_ARM_JUMP_SLOT 转给 dfb_screen_set_output_config，本件定义 0x555b8"
     },
     {
       "address": "0x40410",
@@ -15284,9 +16293,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::ISurface_Real::SetField",
       "relative_path": "functions/0x416d4.c",
-      "sha256": "787a5321552bd6cb3ed7ef6da4cbb54f6e9b778a3fd04a57e58d27468aa96d3d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0bfad4a86bba67d2a7beb84bdc7e11850e2e465d6373309e8f7db10ecf358b6b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x416d6 的 B.W 指向 0x2ff9c，BX PC 在 0x2ffa0 切到 ARM，0x2ffa8 经 0xbe0fc 的 R_ARM_JUMP_SLOT 转给 dfb_surface_set_field，本件定义 0x58e50"
     },
     {
       "address": "0x416dc",
@@ -16114,9 +17124,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IWindow_Real::Repaint",
       "relative_path": "functions/0x43fe0.c",
-      "sha256": "6ed0a7e3fb9134cba71071580db7d14799b37103ff4ac8b1d934dc6e55d868cd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0abc89c2cc87bd0c4e47de82f9a7f7e99a3d883e72055d0c318cb8d5ba24d2a9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x43fe2 的 B.W 指向 0x308c8，BX PC 在 0x308cc 切到 ARM，0x308d4 经 0xbe3e8 的 R_ARM_JUMP_SLOT 转给 dfb_window_repaint，本件定义 0x5e110"
     },
     {
       "address": "0x43fe8",
@@ -16147,9 +17158,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IWindow_Real::Bind",
       "relative_path": "functions/0x440c0.c",
-      "sha256": "a495748ba41bec6127200cdf92fcf10a037b11db8980664d230cf684d2936551",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "10493621e10f2a8b863cc97d95405cd9ac695214d327617c57de6b86192fd3bd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x440c2 的 B.W 指向 0x314d0，BX PC 在 0x314d4 切到 ARM，0x314dc 经 0xbe7a4 的 R_ARM_JUMP_SLOT 转给 dfb_window_bind，本件定义 0x5dbc8"
     },
     {
       "address": "0x440c8",
@@ -16168,9 +17180,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IWindow_Real::RequestFocus",
       "relative_path": "functions/0x440d0.c",
-      "sha256": "05988515b055a963ab6f79eb002d7782ab38aeb3364b220ab79bc542f3e5ad8a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "54073e4e6b6aef5d50ac899597e6e1039cb9198fcc18ad5262a8ce9113a365b4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x440d2 的 B.W 指向 0x332f4，BX PC 在 0x332f8 切到 ARM，0x33300 经 0xbf124 的 R_ARM_JUMP_SLOT 转给 dfb_window_request_focus，本件定义 0x5e520"
     },
     {
       "address": "0x440d8",
@@ -16179,9 +17192,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IWindow_Real::ChangeGrab",
       "relative_path": "functions/0x440d8.c",
-      "sha256": "06edd05706f573c8521bb9fb967157f24f7de80c39bc96086428cabf01f155f0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "322e0e761e9094db58e9390465e6c26f71820b2785d1917156cbd34a12aacb5e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x440da 的 B.W 指向 0x3248c，BX PC 在 0x32490 切到 ARM，0x32498 经 0xbec9c 的 R_ARM_JUMP_SLOT 转给 dfb_window_change_grab，本件定义 0x5dff0"
     },
     {
       "address": "0x440e0",
@@ -16190,9 +17204,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IWindow_Real::GrabKey",
       "relative_path": "functions/0x440e0.c",
-      "sha256": "997ced47538c2c0dd356786463ef00d7c9c1c568df4dd4c4354ccb651cf50b47",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "03e0d2e9a197505e942eea5d658fbd498cfe6a4f55603248bd53d89adce25214",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x440e2 的 B.W 指向 0x30b6c，BX PC 在 0x30b70 切到 ARM，0x30b78 经 0xbe4b8 的 R_ARM_JUMP_SLOT 转给 dfb_window_grab_key，本件定义 0x5e050"
     },
     {
       "address": "0x440e8",
@@ -16201,9 +17216,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IWindow_Real::UngrabKey",
       "relative_path": "functions/0x440e8.c",
-      "sha256": "d5c1ab2c406ac2aab078b03c3e57a1630c8a4a30f0975779cab9f955f71605e5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4381c703971d6c12aef120c2867546bfe05f643735c4230dcaaf879a242ecb58",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x440ea 的 B.W 指向 0x31ce8，BX PC 在 0x31cec 切到 ARM，0x31cf4 经 0xbea30 的 R_ARM_JUMP_SLOT 转给 dfb_window_ungrab_key，本件定义 0x5e0b0"
     },
     {
       "address": "0x440f0",
@@ -16277,9 +17293,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IWindow_Real::ChangeEvents",
       "relative_path": "functions/0x441e4.c",
-      "sha256": "37bc195946130f696cf206257cb1bef2122f578e174fc23839f40685439ba866",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bb20ce965ac28b19ee36d4433a5ddb79058c820814b1187ac954239170712573",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x441e6 的 B.W 指向 0x3149c，BX PC 在 0x314a0 切到 ARM，0x314a8 经 0xbe794 的 R_ARM_JUMP_SLOT 转给 dfb_window_change_events，本件定义 0x5df10"
     },
     {
       "address": "0x441ec",
@@ -16288,9 +17305,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IWindow_Real::ChangeOptions",
       "relative_path": "functions/0x441ec.c",
-      "sha256": "846fbde0a20e178b0d181440791ca9e0f32768e43705280adcc7f4ec592c40eb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8400f68a2a1b163da5b6eb7ea7eb347085fac058e20e6ce20db21a9cfd9a7279",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x441ee 的 B.W 指向 0x328ac，BX PC 在 0x328b0 切到 ARM，0x328b8 经 0xbede4 的 R_ARM_JUMP_SLOT 转给 dfb_window_change_options，本件定义 0x5ddf8"
     },
     {
       "address": "0x441f4",
@@ -16310,9 +17328,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IWindow_Real::SetColorKey",
       "relative_path": "functions/0x441fc.c",
-      "sha256": "0aff9ad19c83ed3ca5fd2f1a0a0a4283a777317d961260fd1b833f3a06b963d4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3057b1eabca87919e4ff4f17a902e1e521d1a6fe67cddb83ac9e043f812468b6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x441fe 的 B.W 指向 0x2fcb0，BX PC 在 0x2fcb4 切到 ARM，0x2fcbc 经 0xbe00c 的 R_ARM_JUMP_SLOT 转给 dfb_window_set_colorkey，本件定义 0x5dd38"
     },
     {
       "address": "0x44204",
@@ -16321,9 +17340,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IWindow_Real::SetOpaque",
       "relative_path": "functions/0x44204.c",
-      "sha256": "f0ae608f84d11ba08f0c88ff538fc3f11a570f5c8bfd932b0e3c632d1a5f445e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "46c778e1cdcd73ae10315c88ff54941f4ad4acff4fd918dc4c3b3bfcf69e90e9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x44206 的 B.W 指向 0x32264，BX PC 在 0x32268 切到 ARM，0x32270 经 0xbebec 的 R_ARM_JUMP_SLOT 转给 dfb_window_set_opaque，本件定义 0x5de6c"
     },
     {
       "address": "0x4420c",
@@ -16342,9 +17362,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IWindow_Real::SetStacking",
       "relative_path": "functions/0x44214.c",
-      "sha256": "bd5578a45fb8dcb1a97a1d8be937010e770972390a2ff90d82d9593559f9d2a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a60dfc5c35578d4b77991f67736bb1343610365726b968f1a23384e7aafb7b3c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x44216 的 B.W 指向 0x31214，BX PC 在 0x31218 切到 ARM，0x31220 经 0xbe6c8 的 R_ARM_JUMP_SLOT 转给 dfb_window_change_stacking，本件定义 0x5d598"
     },
     {
       "address": "0x4421c",
@@ -16364,9 +17385,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IWindow_Real::SetKeySelection",
       "relative_path": "functions/0x44234.c",
-      "sha256": "d34d929b33687ea269951915f521a6299659b6ab1d5de8bc999ed36152b27d0b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "abe1a8d78c6752a57aee81b847939886017e53319e8ba7d3afa77041465fa617",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x44236 的 B.W 指向 0x324b8，BX PC 在 0x324bc 切到 ARM，0x324c4 经 0xbeca8 的 R_ARM_JUMP_SLOT 转给 dfb_window_set_key_selection，本件定义 0x5df84"
     },
     {
       "address": "0x4423c",
@@ -16375,9 +17397,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IWindow_Real::SetRotation",
       "relative_path": "functions/0x4423c.c",
-      "sha256": "64c7a1dcc306cd89a9b2284cb5992306e1198878ad4759c6faeaa10dd93716a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f8ff305b5ac8d26802b3b600e573d90e52f9fcddee90ab2a23f94bbff82db957",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4423e 的 B.W 指向 0x31980，BX PC 在 0x31984 切到 ARM，0x3198c 经 0xbe920 的 R_ARM_JUMP_SLOT 转给 dfb_window_set_rotation，本件定义 0x5e578"
     },
     {
       "address": "0x44244",
@@ -16721,9 +17744,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IWindowStack_Real::CursorSetOpacity",
       "relative_path": "functions/0x44e70.c",
-      "sha256": "f4fa6c42f9849c557fc150adf31609b03c951bf798a2ebebf15d8ad1a5380215",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6745b2ee16695e9163932e6536a1dbbe181c7018f685d8546fa9e16f0b706960",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x44e72 的 B.W 指向 0x3160c，BX PC 在 0x31610 切到 ARM，0x31618 经 0xbe808 的 R_ARM_JUMP_SLOT 转给 dfb_windowstack_cursor_set_opacity，本件定义 0x5f18c"
     },
     {
       "address": "0x44e78",
@@ -16732,9 +17756,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IWindowStack_Real::CursorSetAcceleration",
       "relative_path": "functions/0x44e78.c",
-      "sha256": "6bbc9f2f2b18deab0c5e7622a51f768ada385b6fc0577f2e14a9d1302ce871dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8aece02bee1ece9452843a051735332d0b8094a305e659c5976076b762692dcf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x44e7a 的 B.W 指向 0x2fed8，BX PC 在 0x2fedc 切到 ARM，0x2fee4 经 0xbe0bc 的 R_ARM_JUMP_SLOT 转给 dfb_windowstack_cursor_set_acceleration，本件定义 0x5f34c"
     },
     {
       "address": "0x44e80",
@@ -16765,9 +17790,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IWindowStack_Real::BackgroundSetMode",
       "relative_path": "functions/0x44e94.c",
-      "sha256": "4c421ac90488386ba3c69aaa0542c7416749cb09498cc4c0da7aa66f38d40580",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f176573d35018fdcc12f79a60147a2a8deda7dcdce0e9af58fb5135ef18a9f25",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x44e96 的 B.W 指向 0x2fe80，BX PC 在 0x2fe84 切到 ARM，0x2fe8c 经 0xbe0a0 的 R_ARM_JUMP_SLOT 转给 dfb_windowstack_set_background_mode，本件定义 0x5ee24"
     },
     {
       "address": "0x44e9c",
@@ -16776,9 +17802,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IWindowStack_Real::BackgroundSetImage",
       "relative_path": "functions/0x44e9c.c",
-      "sha256": "06d83ebf1ae4c6f052d0b4376a2db8927f7424bf1acb6cd9bc5ab2f65eeadc5f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6c2d8db34d2ea72e51581b17e24230ed312b1a22ca6c854afaf340b354221d34",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x44e9e 的 B.W 指向 0x32c20，BX PC 在 0x32c24 切到 ARM，0x32c2c 经 0xbeefc 的 R_ARM_JUMP_SLOT 转给 dfb_windowstack_set_background_image，本件定义 0x5ee78"
     },
     {
       "address": "0x44ea4",
@@ -16787,9 +17814,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IWindowStack_Real::BackgroundSetColor",
       "relative_path": "functions/0x44ea4.c",
-      "sha256": "465800f3195afcc1cb5b3c1ba8cf7dc242345c291ee525fb769bbaf95878f64c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c2da5c638ce47e8e32a3b51ba4214c756af753e3c567cf9d53876d104d6fd0fd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x44ea6 的 B.W 指向 0x33168，BX PC 在 0x3316c 切到 ARM，0x33174 经 0xbf0a8 的 R_ARM_JUMP_SLOT 转给 dfb_windowstack_set_background_color，本件定义 0x5ef08"
     },
     {
       "address": "0x44eac",
@@ -16798,9 +17826,10 @@
       "mode": "Thumb",
       "qualified_name": "DirectFB::IWindowStack_Real::BackgroundSetColorIndex",
       "relative_path": "functions/0x44eac.c",
-      "sha256": "f516b75086bab542595871553cf6cec57435f7b5e278fb3a6246b17e75803e3b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b5295a0980672bd632cd7537491fdfe46d7eb8626bd5417720a45d32cb562a7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x44eae 的 B.W 指向 0x33890，BX PC 在 0x33894 切到 ARM，0x3389c 经 0xbf2ec 的 R_ARM_JUMP_SLOT 转给 dfb_windowstack_set_background_color_index，本件定义 0x5ef6c"
     },
     {
       "address": "0x44ec4",
@@ -19396,9 +20425,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x52ce0.c",
-      "sha256": "45c88f6bc123add7ec2d93fbe117e69733582e5b16036787b0095dd25061b741",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b1ea79e86a9051d1ab8592a7381c5aad98c9d50566b096823860583253691766",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x52ce2 的 B.W 指向 0x30ff0，BX PC 在 0x30ff4 切到 ARM，0x30ffc 经 0xbe624 的 R_ARM_JUMP_SLOT 转给 dfb_screen_wait_vsync，本件定义 0x55364"
     },
     {
       "address": "0x52ce8",

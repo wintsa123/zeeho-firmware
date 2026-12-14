@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙模块接口 btAudioIsDeviceAudioOccupied 通过 LAB_000293e8 间接转交，实际处理方法待核。
+// 功能：从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x293e4 尾跳到 BlueToothModuleImpl::BTAudioIMPL_isDeviceAudioOccupied(_BTAddr*, bool*)，本件目标 0x3ff50。伪代码可能省略透传参数。
 // 名称：btAudioIsDeviceAudioOccupied
 // 地址：0x2b9ae
 // 组件：libbluetoothmodule.so

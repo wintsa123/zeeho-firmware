@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 245 · 未确认 37 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 246 · 未确认 36 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x421e4e78 → 0x421e4efc → 0x421e4f40 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x421e4e78 → 0x421e5226 → 0x421e4efc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -108,6 +108,7 @@
 | [0x421e4b80](0x421e4b80.c) | `<EXTERNAL>::QListData::dispose` | 通过过程链接表转发对 QListData::dispose 的调用。 | 已注释 | — |
 | [0x421e4b8c](0x421e4b8c.c) | `<EXTERNAL>::DataSaveControl::saveResumeData` | 通过过程链接表转发对 DataSaveControl::saveResumeData 的调用。 | 已注释 | — |
 | [0x421e4b98](0x421e4b98.c) | `<EXTERNAL>::property_set` | 通过过程链接表转发对 property\_set 的调用。 | 已注释 | — |
+| [0x421e4ba4](0x421e4ba4.c) | `plt__ZN13ExeSvcControl12isResumeModeEv` | 0x421e5226 的过程链接表入口，通过槽 0x421fb2cc 转发到 ExeSvcControl::isResumeMode()，本件定义在 0x421e521e。 | 已注释、重点复核 | conditional 0x421e4bb0 通过 PLT 间接跳转 重定位指向本件 0x421e521e，实际绑定由动态链接器决定 |
 | [0x421e4bb8](0x421e4bb8.c) | `ExeSvcControl::pfc_server_start` | 通过过程链接表转发对 ExeSvcControl::pfc\_server\_start 的调用。 | 已注释 | — |
 | [0x421e4bc4](0x421e4bc4.c) | `<EXTERNAL>::QtPrivate::QStringList_contains` | 通过过程链接表转发对 QtPrivate::QStringList\_contains 的调用。 | 已注释 | — |
 | [0x421e4bd0](0x421e4bd0.c) | `<EXTERNAL>::QProcessEnvironment::value` | 通过过程链接表转发对 QProcessEnvironment::value 的调用。 | 已注释 | — |
@@ -187,7 +188,7 @@
 | [0x421e51f0](0x421e51f0.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
 | [0x421e5214](0x421e5214.c) | `ExeSvcControl::stop` | 功能未能确认。 | 待确认 | — |
 | [0x421e521e](0x421e521e.c) | `ExeSvcControl::isResumeMode` | ExeSvcControl：判断是否为 ResumeMode。 | 已注释 | — |
-| [0x421e5226](0x421e5226.c) | `SvcControl::isResumeMode` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x421e5226](0x421e5226.c) | `SvcControl::isResumeMode` | 从首参数 +0xc 取出转发对象，保留 r1 至 r3，经 0x421e4ba4 尾跳到 ExeSvcControl::isResumeMode()，本件目标 0x421e521e。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x421e522c](0x421e522c.c) | `SvcControl::stop` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
 | [0x421e5262](0x421e5262.c) | `QList<QString>::size` | 读取 QList 的尺寸。 | 已注释 | — |
 | [0x421e526c](0x421e526c.c) | `QList<QString>::at` | QList：按位置访问元素。 | 已注释 | — |

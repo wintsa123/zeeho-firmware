@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x41e9252c 尾跳到 BaseControlPrivate::volumeChanged(QString const&, int, bool)，本件目标 0x41e97818。伪代码可能省略透传参数。
 // 名称：volumeChanged
 // 地址：0x41e97930
 // 组件：libcomviews.so.1.0.0

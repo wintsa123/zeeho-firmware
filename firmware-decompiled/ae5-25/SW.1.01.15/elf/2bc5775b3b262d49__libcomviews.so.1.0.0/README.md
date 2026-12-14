@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,579 · 未确认 316 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 1,582 · 未确认 313 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
 原件路径 `filesystems/spapp/lib/libcomviews.so.1.0.0`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\_FINI\_0、\~QString。以下功能依据静态注释推断。
+应用、系统库和驱动 · entry、keyReleaseEvent、nativeEvent。以下功能依据静态注释推断。
 
 - [0x41e94708](functions/0x41e94708.c) 功能未能确认；可见对 qInitResources\_dialogimages、\_\_aeabi\_atexit 的调用。
-- [0x41e947dc](functions/0x41e947dc.c) ELF 退出清理，0x41f06f6c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x41e9457c 调用 \_\_cxa\_finalize，再调用 0x41e9477c 并将该字节置 1。
-- [0x41e94820](functions/0x41e94820.c) 析构 QString 对象。
+- [0x41e9492e](functions/0x41e9492e.c) 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x41e92278 尾跳到 BaseControl::keyReleaseEvent(QKeyEvent\*)，本件目标 0x41e97b30。伪代码可能省略透传参数。
+- [0x41e94934](functions/0x41e94934.c) 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x41e92f5c 尾跳到 BaseControl::nativeEvent(QByteArray const&amp;, void\*, long\*)，本件目标 0x41e987f0。伪代码可能省略透传参数。
 
 ## 调用线索
 
-[0x41e947dc](functions/0x41e947dc.c) → [0x41e9477c](functions/0x41e9477c.c) · [0x41e91f38](functions/0x41e91f38.c) → [0x41e94758](functions/0x41e94758.c) · [0x41e9239c](functions/0x41e9239c.c) → [0x41ea38f8](functions/0x41ea38f8.c) · [0x41e92500](functions/0x41e92500.c) → [0x41ea1768](functions/0x41ea1768.c) · [0x41e928c0](functions/0x41e928c0.c) → [0x41ea5ee8](functions/0x41ea5ee8.c)
+[0x41e91f38](functions/0x41e91f38.c) → [0x41e94758](functions/0x41e94758.c) · [0x41e9239c](functions/0x41e9239c.c) → [0x41ea38f8](functions/0x41ea38f8.c) · [0x41e92500](functions/0x41e92500.c) → [0x41ea1768](functions/0x41ea1768.c) · [0x41e928c0](functions/0x41e928c0.c) → [0x41ea5ee8](functions/0x41ea5ee8.c) · [0x41e928d8](functions/0x41e928d8.c) → [0x41e966f8](functions/0x41e966f8.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

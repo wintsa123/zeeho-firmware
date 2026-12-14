@@ -7,35 +7,35 @@
   "legacy_entries": 400270,
   "component_count": 464,
   "counts": {
-    "written": 358631,
+    "written": 358781,
     "external": 38034,
-    "entries": 396943,
-    "functions": 358631,
-    "unconfirmed": 161085,
+    "entries": 397093,
+    "functions": 358781,
+    "unconfirmed": 160934,
     "truncated": 561,
     "candidates": 3398,
     "truncated_bodies": 397,
     "truncated_candidates": 203,
-    "flow_warnings": 6236,
+    "flow_warnings": 6386,
     "failed": 165,
     "misidentified": 113,
     "stops_only": 164,
-    "valid_non_candidate": 355233,
-    "annotated": 358631,
+    "valid_non_candidate": 355383,
+    "annotated": 358781,
     "annotation_coverage_percent": 100
   },
   "by_group": {
     "elf": {
-      "written": 324830,
+      "written": 324980,
       "external": 38034,
-      "entries": 362987,
-      "functions": 324830,
-      "unconfirmed": 134767,
+      "entries": 363137,
+      "functions": 324980,
+      "unconfirmed": 134616,
       "truncated": 346,
       "candidates": 3398,
       "truncated_bodies": 229,
       "truncated_candidates": 203,
-      "flow_warnings": 3917,
+      "flow_warnings": 4067,
       "failed": 117,
       "misidentified": 6,
       "stops_only": 117
@@ -98,7 +98,7 @@
     "failed": 165,
     "misidentified": 109,
     "legacy": 35,
-    "added": 1254
+    "added": 1404
   },
   "body_sources": {
     "fresh": 357237,
@@ -106,14 +106,14 @@
     "thumb": 22,
     "legacy": 35,
     "section": 31,
-    "independent": 1225,
+    "independent": 1375,
     "angr": 2,
     "raw": 7
   },
   "diagnostics": {
     "output": "function-diagnostics.tsv",
-    "sha256": "3f71dfaec87a0335a53c99c60709c6da369b7f57d12e106f31f205f8a7f1177e",
-    "rows": 41059,
+    "sha256": "5d7da278e1e2353752000922811a927b6cbd2066495ec5714cfa64ea708c6ee2",
+    "rows": 41209,
     "legacy_results": {
       "truncated": {
         "external": 38947,
@@ -1197,7 +1197,7 @@
         "elf_entry": "0x41f978e0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/08030bd3bb2cf787__libappframework.so.1.0.0/decompile-index.json",
-      "index_sha256": "992d07deb41774472b81de524e4691d57ded7ba51271158c479228763dadc9de",
+      "index_sha256": "ac2cb3fb3be53f7fd26f8657b876ee49918cb922068a21974302c47466d8035f",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/libappframework.so.1.0.0.c"
       ],
@@ -1206,24 +1206,26 @@
       "fresh_entries": 1310,
       "comparison": {
         "identical": 1130,
-        "external": 180
+        "external": 180,
+        "added": 1
       },
       "function_counts": {
-        "written": 1130,
+        "written": 1131,
         "external": 180,
-        "entries": 1310,
-        "functions": 1130,
-        "unconfirmed": 217,
+        "entries": 1311,
+        "functions": 1131,
+        "unconfirmed": 216,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 1130
+        "fresh": 1130,
+        "independent": 1
       },
       "body_details": {
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 20
+        "flow_warnings": 21
       }
     },
     {
@@ -1279,7 +1281,7 @@
         "elf_entry": "0x23c00"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/089ff2486cc687a4__libdirectfb-1.6.so.0.3.0/decompile-index.json",
-      "index_sha256": "2984f15aa6fa1d8822db9d90580d77ae61c37cf7d104a6af5c819f0c069dbf8c",
+      "index_sha256": "04f0b1765ec5a2251589c9e75b1c43ded50947a5e6b1bdcd5b4f9a46653b7ea3",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libdirectfb-1.6.so.0.3.0.c"
       ],
@@ -1288,24 +1290,26 @@
       "fresh_entries": 2883,
       "comparison": {
         "identical": 2631,
-        "external": 252
+        "external": 252,
+        "added": 49
       },
       "function_counts": {
-        "written": 2631,
+        "written": 2680,
         "external": 252,
-        "entries": 2883,
-        "functions": 2631,
-        "unconfirmed": 1348,
+        "entries": 2932,
+        "functions": 2680,
+        "unconfirmed": 1298,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 2631
+        "fresh": 2631,
+        "independent": 49
       },
       "body_details": {
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 64
+        "flow_warnings": 113
       }
     },
     {
@@ -2970,7 +2974,7 @@
         "elf_entry": "0x1af78"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1f61614e8cbbfd39__libbluetoothmodule.so/decompile-index.json",
-      "index_sha256": "a3ee1061b28fe4ff59cf574e35b1eaf03c3557df9b7cc5b8b58597fb83a8fad7",
+      "index_sha256": "70c94c2f6210bd6bddc5c00473de8beaae4c104a01abff500f67d2013c6f4e30",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/libbluetoothmodule.so.c"
       ],
@@ -2979,24 +2983,26 @@
       "fresh_entries": 1442,
       "comparison": {
         "identical": 1292,
-        "external": 150
+        "external": 150,
+        "added": 71
       },
       "function_counts": {
-        "written": 1292,
+        "written": 1363,
         "external": 150,
-        "entries": 1442,
-        "functions": 1292,
-        "unconfirmed": 305,
+        "entries": 1513,
+        "functions": 1363,
+        "unconfirmed": 234,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 1292
+        "fresh": 1292,
+        "independent": 71
       },
       "body_details": {
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 18
+        "flow_warnings": 89
       }
     },
     {
@@ -3710,7 +3716,7 @@
         "elf_entry": "0x95e8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2741114bd02c548a__libfunnyutil.so.1.0.0/decompile-index.json",
-      "index_sha256": "24bc8b3593e186c953e8c7a491ddcc2c5aa9dd2cfded0fc17ac574aaa03f88d4",
+      "index_sha256": "1bb3fd71926c7f4a20160dc06560f7603d2ec8eab6a9e062bd045faa690733a6",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/qt/lib/libfunnyutil.so.1.0.0.c"
       ],
@@ -3719,24 +3725,26 @@
       "fresh_entries": 577,
       "comparison": {
         "identical": 450,
-        "external": 127
+        "external": 127,
+        "added": 2
       },
       "function_counts": {
-        "written": 450,
+        "written": 452,
         "external": 127,
-        "entries": 577,
-        "functions": 450,
-        "unconfirmed": 107,
+        "entries": 579,
+        "functions": 452,
+        "unconfirmed": 105,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 450
+        "fresh": 450,
+        "independent": 2
       },
       "body_details": {
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 2
       }
     },
     {
@@ -3916,7 +3924,7 @@
         "elf_entry": "0x41e94708"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2bc5775b3b262d49__libcomviews.so.1.0.0/decompile-index.json",
-      "index_sha256": "c26e9b06ac0b6de3d5219d09a0457e365a0b8cc75d8990c3ea58fbcd7e5329e3",
+      "index_sha256": "99929556a0a8a9816a87d65c349661102269def30c0b1ed836d70f97d14572cc",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/libcomviews.so.1.0.0.c"
       ],
@@ -3925,24 +3933,26 @@
       "fresh_entries": 2038,
       "comparison": {
         "identical": 1579,
-        "external": 459
+        "external": 459,
+        "added": 3
       },
       "function_counts": {
-        "written": 1579,
+        "written": 1582,
         "external": 459,
-        "entries": 2038,
-        "functions": 1579,
-        "unconfirmed": 316,
+        "entries": 2041,
+        "functions": 1582,
+        "unconfirmed": 313,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 1579
+        "fresh": 1579,
+        "independent": 3
       },
       "body_details": {
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 1
+        "flow_warnings": 4
       }
     },
     {
@@ -4377,7 +4387,7 @@
         "elf_entry": "0x421e4e78"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2ece33d830b46763__libexesvc.so.1.0.0/decompile-index.json",
-      "index_sha256": "ebc5ece7d347634bfe10574c675467678be7a0211f59ea4d7d6c1a6729efcad4",
+      "index_sha256": "b4dad0f3475925a1d0a3d1ff701989afe5b5387041d58b261abd07432e8d0358",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/libexesvc.so.1.0.0.c"
       ],
@@ -4386,24 +4396,26 @@
       "fresh_entries": 341,
       "comparison": {
         "identical": 245,
-        "external": 96
+        "external": 96,
+        "added": 1
       },
       "function_counts": {
-        "written": 245,
+        "written": 246,
         "external": 96,
-        "entries": 341,
-        "functions": 245,
-        "unconfirmed": 37,
+        "entries": 342,
+        "functions": 246,
+        "unconfirmed": 36,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 245
+        "fresh": 245,
+        "independent": 1
       },
       "body_details": {
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -7588,7 +7600,7 @@
         "elf_entry": "0x4c70"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/5b470b1e6486fd60__libbt_extra.so/decompile-index.json",
-      "index_sha256": "c9150373475662cb98a07b945d125a63726dad852c5276c70ea8e14a53ba7496",
+      "index_sha256": "8205d084e1b371c657b179d9b8f0336e25c6ca49032894684f3e6e5e07602d89",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libbt_extra.so.c"
       ],
@@ -7597,24 +7609,26 @@
       "fresh_entries": 334,
       "comparison": {
         "identical": 287,
-        "external": 47
+        "external": 47,
+        "added": 1
       },
       "function_counts": {
-        "written": 287,
+        "written": 288,
         "external": 47,
-        "entries": 334,
-        "functions": 287,
-        "unconfirmed": 127,
+        "entries": 335,
+        "functions": 288,
+        "unconfirmed": 126,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 287
+        "fresh": 287,
+        "independent": 1
       },
       "body_details": {
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 33
+        "flow_warnings": 34
       }
     },
     {
@@ -8943,7 +8957,7 @@
         "elf_entry": "0x89c0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/6f9b8830c860d85c__libHStateMachine.so.2.0.2/decompile-index.json",
-      "index_sha256": "6627385fdae9bec7032833ab37fc5d4c10b3c2677e88120f737c643c346b13de",
+      "index_sha256": "98036175f7d32e72d4320f8e1d9c6765beca28c2fd35834368aba4ed58bf5fd6",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libHStateMachine.so.2.0.2.c"
       ],
@@ -8953,24 +8967,26 @@
       "comparison": {
         "identical": 387,
         "changed": 4,
-        "external": 62
+        "external": 62,
+        "added": 1
       },
       "function_counts": {
-        "written": 391,
+        "written": 392,
         "external": 62,
-        "entries": 453,
-        "functions": 391,
-        "unconfirmed": 85,
+        "entries": 454,
+        "functions": 392,
+        "unconfirmed": 84,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 391
+        "fresh": 391,
+        "independent": 1
       },
       "body_details": {
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -12570,7 +12586,7 @@
         "elf_entry": "0x20638"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/decompile-index.json",
-      "index_sha256": "ee4e3465cddceea1b0e7a5d95001cfe94858f9c5be18e75e98a214fc2c52ba72",
+      "index_sha256": "eeb256bc45936e434431beb59cafa203a663866c9e8e79d46c1332726a8cede4",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/libapis.so.1.0.0.c"
       ],
@@ -12579,24 +12595,26 @@
       "fresh_entries": 2105,
       "comparison": {
         "identical": 1712,
-        "external": 393
+        "external": 393,
+        "added": 13
       },
       "function_counts": {
-        "written": 1712,
+        "written": 1725,
         "external": 393,
-        "entries": 2105,
-        "functions": 1712,
-        "unconfirmed": 235,
+        "entries": 2118,
+        "functions": 1725,
+        "unconfirmed": 222,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 1712
+        "fresh": 1712,
+        "independent": 13
       },
       "body_details": {
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 12
+        "flow_warnings": 25
       }
     },
     {
@@ -12980,7 +12998,7 @@
         "elf_entry": "0x3134"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ac544f5595966a74__libuevent_observer.so.2.0.1/decompile-index.json",
-      "index_sha256": "64decaf734448973754f0947014f4c49aa8772d2f9260173cb9a9a1bcc581e0f",
+      "index_sha256": "7c6326409af79859eea87d092a24d836231b3d37dadeb968c98b057275b2f4be",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libuevent_observer.so.2.0.1.c"
       ],
@@ -12989,24 +13007,26 @@
       "fresh_entries": 180,
       "comparison": {
         "identical": 124,
-        "external": 56
+        "external": 56,
+        "added": 2
       },
       "function_counts": {
-        "written": 124,
+        "written": 126,
         "external": 56,
-        "entries": 180,
-        "functions": 124,
-        "unconfirmed": 22,
+        "entries": 182,
+        "functions": 126,
+        "unconfirmed": 20,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 124
+        "fresh": 124,
+        "independent": 2
       },
       "body_details": {
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 1
+        "flow_warnings": 3
       }
     },
     {
@@ -15576,7 +15596,7 @@
         "elf_entry": "0x3168"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d0b492935e3f12ad__libvideofunction.so/decompile-index.json",
-      "index_sha256": "718d25a9717ff4ad3258ed19d8c32f37e4625b7e26271e6c5e4b8fe6a934905a",
+      "index_sha256": "9a5dcd6e44bc9f646cc6b1fd1865446eea995aa2d471d826c8cacf2d66cea681",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libvideofunction.so.c"
       ],
@@ -15585,24 +15605,26 @@
       "fresh_entries": 232,
       "comparison": {
         "identical": 180,
-        "external": 52
+        "external": 52,
+        "added": 4
       },
       "function_counts": {
-        "written": 180,
+        "written": 184,
         "external": 52,
-        "entries": 232,
-        "functions": 180,
-        "unconfirmed": 53,
+        "entries": 236,
+        "functions": 184,
+        "unconfirmed": 49,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 180
+        "fresh": 180,
+        "independent": 4
       },
       "body_details": {
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 4
       }
     },
     {
@@ -17177,7 +17199,7 @@
         "elf_entry": "0x89c8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/e9c896da69be1314__libHStateMachine.so.2.0.3/decompile-index.json",
-      "index_sha256": "74ada6687a1d14f83fd08b7a7363d297b0092d44c4977da654a345f5e46f2b0f",
+      "index_sha256": "925b94beb9f4f9feebd9183610376a7cb3483766d94bc89e5f0a522751388852",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libHStateMachine.so.2.0.3.c"
       ],
@@ -17186,24 +17208,26 @@
       "fresh_entries": 453,
       "comparison": {
         "identical": 391,
-        "external": 62
+        "external": 62,
+        "added": 1
       },
       "function_counts": {
-        "written": 391,
+        "written": 392,
         "external": 62,
-        "entries": 453,
-        "functions": 391,
-        "unconfirmed": 85,
+        "entries": 454,
+        "functions": 392,
+        "unconfirmed": 84,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 391
+        "fresh": 391,
+        "independent": 1
       },
       "body_details": {
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 0
+        "flow_warnings": 1
       }
     },
     {
@@ -17341,7 +17365,7 @@
         "elf_entry": "0x14830"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ea9a04b782eae5c3__libeasyconnectmodule.so/decompile-index.json",
-      "index_sha256": "745276f4090fce8ccf0570274b55921145bd04b40b6873655c8228c18da1916f",
+      "index_sha256": "7ab1fa4cb8597af812bd73d9286e593ac08ea2296afbdbf9c9b1236d4dfacc56",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/libeasyconnectmodule.so.c"
       ],
@@ -17350,24 +17374,26 @@
       "fresh_entries": 928,
       "comparison": {
         "identical": 750,
-        "external": 178
+        "external": 178,
+        "added": 1
       },
       "function_counts": {
-        "written": 750,
+        "written": 751,
         "external": 178,
-        "entries": 928,
-        "functions": 750,
-        "unconfirmed": 85,
+        "entries": 929,
+        "functions": 751,
+        "unconfirmed": 84,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 750
+        "fresh": 750,
+        "independent": 1
       },
       "body_details": {
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 28
+        "flow_warnings": 29
       }
     },
     {

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 391 · 未确认 85 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 392 · 未确认 84 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/lib/libHStateMachine.so.2.0.2`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、entry、\~base。以下功能依据静态注释推断。
+应用、系统库和驱动 · shutdown、\_FINI\_0、plt\_\_ZN24HierarchicalStateMachine13WorkQueueImpl8shutdownEv。以下功能依据静态注释推断。
 
+- [0x1c914](functions/0x1c914.c) 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x181a8 尾跳到 HierarchicalStateMachine::WorkQueueImpl::shutdown()，本件目标 0x1c830。伪代码可能省略透传参数。
 - [0x18a44](functions/0x18a44.c) ELF 退出清理，0x2f334 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x18954 调用 \_\_cxa\_finalize，再调用 0x189e4 并将该字节置 1。
-- [0x189c0](functions/0x189c0.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x18a88](functions/0x18a88.c) 析构 base 对象。
+- [0x181a8](functions/0x181a8.c) 0x1c914 的过程链接表入口，通过槽 0x2f040 转发到 HierarchicalStateMachine::WorkQueueImpl::shutdown()，本件定义在 0x1c830。
 
 ## 调用线索
 

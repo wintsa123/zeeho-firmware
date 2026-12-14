@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙模块接口 btPhoneHoldCall 通过 LAB_0002a54c 间接转交，实际处理方法待核。
+// 功能：从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a548 尾跳到 BlueToothModuleImpl::BTPhoneIMPL_holdCall(void*)，本件目标 0x3e188。伪代码可能省略透传参数。
 // 名称：btPhoneHoldCall
 // 地址：0x2b82e
 // 组件：libbluetoothmodule.so

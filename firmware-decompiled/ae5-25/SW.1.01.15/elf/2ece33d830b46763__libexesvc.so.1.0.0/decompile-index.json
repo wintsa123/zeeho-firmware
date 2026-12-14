@@ -5,11 +5,11 @@
   "language": "ARM:LE:32:v8",
   "image_base": "421e0000",
   "function_counts": {
-    "written": 245,
+    "written": 246,
     "external": 96,
-    "entries": 341,
-    "functions": 245,
-    "unconfirmed": 37,
+    "entries": 342,
+    "functions": 246,
+    "unconfirmed": 36,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -933,6 +933,26 @@
       "status": "written"
     },
     {
+      "address": "0x421e4ba4",
+      "name": "plt__ZN13ExeSvcControl12isResumeModeEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x421e4ba4.c",
+      "sha256": "a1b90a8c9441f00f0152e0da33eab13010555b3286b88b6cec17c3251760e033",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x421e5228 的 B.W 指向 0x421e4ba4，BX PC 在 0x421e4ba8 切到 ARM，0x421e4bb0 经 0x421fb2cc 的 R_ARM_JUMP_SLOT 转给 ExeSvcControl::isResumeMode()，本件定义 0x421e521e",
+      "control_flow_warning": true,
+      "flow_review": "0x421e4bb0 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x421e521e，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe216ca8ce21cf7bce5",
+      "arm_continuation": "0x421e4ba8",
+      "target_address": "0x421e521e"
+    },
+    {
       "address": "0x421e4bb8",
       "name": "pfc_server_start",
       "block": ".plt",
@@ -1737,9 +1757,10 @@
       "mode": "Thumb",
       "qualified_name": "SvcControl::isResumeMode",
       "relative_path": "functions/0x421e5226.c",
-      "sha256": "9bbbff62260e1c0aa829974f15b3aa018b7f4fabb565bd5ed55a951b28631fa2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b62e0f5e1e0dd5c62ba7b8941f5119927efe82afd77730987f65a78c6534189d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x421e5228 的 B.W 指向 0x421e4ba4，BX PC 在 0x421e4ba8 切到 ARM，0x421e4bb0 经 0x421fb2cc 的 R_ARM_JUMP_SLOT 转给 ExeSvcControl::isResumeMode()，本件定义 0x421e521e"
     },
     {
       "address": "0x421e522c",

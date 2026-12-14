@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙模块接口 btDisConnectAllByAddr 通过 LAB_000292b4 间接转交，实际处理方法待核。
+// 功能：从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x292b0 尾跳到 BlueToothModuleImpl::BTIMPL_Disconnect_Profile_All(void*)，本件目标 0x39ed8。伪代码可能省略透传参数。
 // 名称：btDisConnectAllByAddr
 // 地址：0x2b69c
 // 组件：libbluetoothmodule.so

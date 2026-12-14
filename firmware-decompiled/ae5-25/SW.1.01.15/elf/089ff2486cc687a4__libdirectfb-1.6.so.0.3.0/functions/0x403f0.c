@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x33964 尾跳到 dfb_screen_test_encoder_config，本件目标 0x554c0。伪代码可能省略透传参数。
 // 名称：TestEncoderConfig
 // 地址：0x403f0
 // 组件：libdirectfb-1.6.so.0.3.0

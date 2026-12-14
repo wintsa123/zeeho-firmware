@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙模块接口 btStartDiscovery 通过 LAB_0002a44c 间接转交，实际处理方法待核。
+// 功能：从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2a448 尾跳到 BlueToothModuleImpl::BTIMPL_StartDiscovery()，本件目标 0x3ae5c。伪代码可能省略透传参数。
 // 名称：btStartDiscovery
 // 地址：0x2b6ea
 // 组件：libbluetoothmodule.so

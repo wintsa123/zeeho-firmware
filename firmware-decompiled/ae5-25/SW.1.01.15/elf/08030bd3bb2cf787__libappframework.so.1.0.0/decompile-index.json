@@ -5,11 +5,11 @@
   "language": "ARM:LE:32:v8",
   "image_base": "41f80000",
   "function_counts": {
-    "written": 1130,
+    "written": 1131,
     "external": 180,
-    "entries": 1310,
-    "functions": 1130,
-    "unconfirmed": 217,
+    "entries": 1311,
+    "functions": 1131,
+    "unconfirmed": 216,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -523,6 +523,26 @@
       "relative_path": "functions/0x41f96120.c",
       "sha256": "37785b3add8e1484f5fa5c3e2a5562cc50b7ae230cfc6ce3a1fcb0bf85fedb9f",
       "status": "written"
+    },
+    {
+      "address": "0x41f9612c",
+      "name": "plt__ZN14spappframework16AnimationPrivate4stopEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x41f9612c.c",
+      "sha256": "06631bba2e618643a2beeb5e16b4ff0a4289839f848559cdf3fdf8def522251f",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x41fa5982 的 B.W 指向 0x41f9612c，BX PC 在 0x41f96130 切到 ARM，0x41f96138 经 0x41fbd8c8 的 R_ARM_JUMP_SLOT 转给 spappframework::AnimationPrivate::stop()，本件定义 0x41fa5974",
+      "control_flow_warning": true,
+      "flow_review": "0x41f96138 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x41fa5974，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe227ca8ce290f7bce5",
+      "arm_continuation": "0x41f96130",
+      "target_address": "0x41fa5974"
     },
     {
       "address": "0x41f9613c",
@@ -10707,9 +10727,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::Animation::stop",
       "relative_path": "functions/0x41fa5980.c",
-      "sha256": "84bb2d28c9e6e28ad7a58d6a36cce8ffe77bf4864977af1348538726e1698901",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5ae5c4a3c172621af789a8104eacd0ff994a1e7517851e263b50ce18a5cc01db",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x41fa5982 的 B.W 指向 0x41f9612c，BX PC 在 0x41f96130 切到 ARM，0x41f96138 经 0x41fbd8c8 的 R_ARM_JUMP_SLOT 转给 spappframework::AnimationPrivate::stop()，本件定义 0x41fa5974"
     },
     {
       "address": "0x41fa5986",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x1939c 尾跳到 QFunnyPlayerSessionPrivate::position() const，本件目标 0x1a630。伪代码可能省略透传参数。
 // 名称：position
 // 地址：0x1b4e6
 // 组件：libfunnyutil.so.1.0.0

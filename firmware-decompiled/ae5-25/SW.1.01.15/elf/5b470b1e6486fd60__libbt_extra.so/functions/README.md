@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 287 · 未确认 127 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 33 · 已解释 0 · 剩余疑点 33
+正文 288 · 未确认 126 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 34 · 已解释 0 · 剩余疑点 34
 
-建议从 0x14cf4 → 0x14c70 → 0x15080 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x15090 → 0x14cf4 → 0x148fc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -67,6 +67,7 @@
 | [0x148d8](0x148d8.c) | `audio_recorder_impl_destory` | 通过过程链接表转发对 audio\_recorder\_impl\_destory 的调用。 | 已注释 | — |
 | [0x148e4](0x148e4.c) | `BtAudioAdapterSemWaitAndPost::BtAudioAdapterSemWaitAndPost` | 通过过程链接表转发对 BtAudioAdapterSemWaitAndPost::BtAudioAdapterSemWaitAndPost 的调用。 | 已注释 | — |
 | [0x148f0](0x148f0.c) | `ImplAudioPlayerAdapter::destroy` | 通过过程链接表转发对 ImplAudioPlayerAdapter::destroy 的调用。 | 已注释 | — |
+| [0x148fc](0x148fc.c) | `plt__ZN21ISettingSourceAdaptee25impl_enablePcmHwInterfaceEb` | 0x15090 的过程链接表入口，通过槽 0x2c0f0 转发到 ISettingSourceAdaptee::impl\_enablePcmHwInterface(bool)，本件定义在 0x19510。 | 已注释、重点复核 | conditional 0x14908 通过 PLT 间接跳转 重定位指向本件 0x19510，实际绑定由动态链接器决定 |
 | [0x14910](0x14910.c) | `ISettingAppAdaptee::impl_createApp` | 通过过程链接表转发对 ISettingAppAdaptee::impl\_createApp 的调用。 | 已注释 | — |
 | [0x1491c](0x1491c.c) | `ImplAudioRecorderAdapter::getvolume` | 通过过程链接表转发对 ImplAudioRecorderAdapter::getvolume 的调用。 | 已注释 | — |
 | [0x14938](0x14938.c) | `ImplAudioPlayerAdapter::getloopsize` | 通过过程链接表转发对 ImplAudioPlayerAdapter::getloopsize 的调用。 | 已注释 | — |
@@ -146,7 +147,7 @@
 | [0x15078](0x15078.c) | `ISettingSourceAdaptor::impl_getInputDestination` | 功能未能确认；可见对 ISettingSourceAdaptee::impl\_getInputDestination 的调用。 | 待确认 | — |
 | [0x15080](0x15080.c) | `ISettingSourceAdaptor::impl_setInputDestination` | 将调用转交给 ISettingSourceAdaptee::impl\_setInputDestination。 | 已注释 | — |
 | [0x15088](0x15088.c) | `ISettingSourceAdaptor::impl_setOutPutSource` | 将调用转交给 ISettingSourceAdaptee::impl\_setOutPutSource。 | 已注释 | — |
-| [0x15090](0x15090.c) | `ISettingSourceAdaptor::impl_enablePcmHwInterface` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x15090](0x15090.c) | `ISettingSourceAdaptor::impl_enablePcmHwInterface` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x148fc 尾跳到 ISettingSourceAdaptee::impl\_enablePcmHwInterface(bool)，本件目标 0x19510。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x15098](0x15098.c) | `ISettingSourceAdaptor::impl_destroy` | 功能未能确认；可见对 ISettingSourceAdaptee::impl\_destroy 的调用。 | 待确认 | — |
 | [0x150a0](0x150a0.c) | `ISettingSourceAdaptor::impl_createSource` | 将调用转交给 ISettingSourceAdaptee::impl\_createSource，不传入参数。 | 已注释 | — |
 | [0x150a8](0x150a8.c) | `ISettingVolumeAdaptor::impl_setMasterVolume` | 功能未能确认；可见对 ISettingVolumeAdaptee::impl\_setMasterVolume 的调用。 | 待确认 | — |

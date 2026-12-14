@@ -5,11 +5,11 @@
   "language": "ARM:LE:32:v8",
   "image_base": "00010000",
   "function_counts": {
-    "written": 450,
+    "written": 452,
     "external": 127,
-    "entries": 577,
-    "functions": 450,
-    "unconfirmed": 107,
+    "entries": 579,
+    "functions": 452,
+    "unconfirmed": 105,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -682,6 +682,26 @@
       "relative_path": "functions/0x18dfc.c",
       "sha256": "b6e8c6e1063894a963a27fa35f66519c4d25be7110e3109a75befa51bed60fb5",
       "status": "written"
+    },
+    {
+      "address": "0x18e08",
+      "name": "plt__ZNK26QFunnyPlayerSessionPrivate8durationEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x18e08.c",
+      "sha256": "caf16b20593b5e39d169ed1ee44b65494a6117b2aa4f02bde793711cc196af91",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x1b4dc 的 B.W 指向 0x18e08，BX PC 在 0x18e0c 切到 ARM，0x18e14 经 0x35114 的 R_ARM_JUMP_SLOT 转给 QFunnyPlayerSessionPrivate::duration() const，本件定义 0x1a690",
+      "control_flow_warning": true,
+      "flow_review": "0x18e14 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x1a690，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe21cca8ce200f3bce5",
+      "arm_continuation": "0x18e0c",
+      "target_address": "0x1a690"
     },
     {
       "address": "0x18e18",
@@ -1838,6 +1858,26 @@
       "relative_path": "functions/0x19390.c",
       "sha256": "c1fb7279e9989e7aecac694d8fee09e787a6893c786d000cb3fd3d230bfb5dbd",
       "status": "written"
+    },
+    {
+      "address": "0x1939c",
+      "name": "plt__ZNK26QFunnyPlayerSessionPrivate8positionEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x1939c.c",
+      "sha256": "feefe10f0fc58176d2c6fe5125bef22d790ba00307dce195e5dc1c77363d18c1",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x1b4e8 的 B.W 指向 0x1939c，BX PC 在 0x193a0 切到 ARM，0x193a8 经 0x352e8 的 R_ARM_JUMP_SLOT 转给 QFunnyPlayerSessionPrivate::position() const，本件定义 0x1a630",
+      "control_flow_warning": true,
+      "flow_review": "0x193a8 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x1a630，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe21bca8ce240ffbce5",
+      "arm_continuation": "0x193a0",
+      "target_address": "0x1a630"
     },
     {
       "address": "0x193ac",
@@ -3230,9 +3270,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyPlayerSession::duration",
       "relative_path": "functions/0x1b4da.c",
-      "sha256": "464695a64aa41e001f343b7b50f06b3aa96c3b643024333f2efcc1ebc7f407f3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "51b8658b4649c8c08999d6cacf8370586f835d02770acc11c7c529b5b8f74c30",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x1b4dc 的 B.W 指向 0x18e08，BX PC 在 0x18e0c 切到 ARM，0x18e14 经 0x35114 的 R_ARM_JUMP_SLOT 转给 QFunnyPlayerSessionPrivate::duration() const，本件定义 0x1a690"
     },
     {
       "address": "0x1b4e0",
@@ -3251,9 +3292,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyPlayerSession::position",
       "relative_path": "functions/0x1b4e6.c",
-      "sha256": "fe8d78be540841269a68d704f5d5aae64e923e75911eeb4a1210f1ac2936ca68",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "32719387f7f9e4fb843c6241750ce3bb3c723ae89cce2bcf7f4372237a5ee678",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x1b4e8 的 B.W 指向 0x1939c，BX PC 在 0x193a0 切到 ARM，0x193a8 经 0x352e8 的 R_ARM_JUMP_SLOT 转给 QFunnyPlayerSessionPrivate::position() const，本件定义 0x1a630"
     },
     {
       "address": "0x1b4ec",

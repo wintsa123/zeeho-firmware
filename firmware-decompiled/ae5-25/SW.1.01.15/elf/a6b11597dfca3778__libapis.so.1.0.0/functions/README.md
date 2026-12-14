@@ -4,13 +4,13 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,712 · 未确认 235 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 12 · 已解释 0 · 剩余疑点 12
+正文 1,725 · 未确认 222 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 25 · 已解释 0 · 剩余疑点 25
 
-建议从 0x30990 → 0x30a28 → 0x30a5c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x3b19c → 0x3fbbc → 0x3fc70 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
-[0x2db78–0x3afb0](#range-0) · [0x3b0e0–0x5b310](#range-1000)
+[0x2db78–0x3a7c0](#range-0) · [0x3a7c6–0x5b310](#range-1000)
 
 <a id="range-0"></a>
 
@@ -51,6 +51,7 @@
 | [0x2dd14](0x2dd14.c) | `<EXTERNAL>::curl_easy_getinfo` | 通过过程链接表转发对 curl\_easy\_getinfo 的调用。 | 已注释 | — |
 | [0x2dd20](0x2dd20.c) | `<EXTERNAL>::round` | 通过过程链接表转发对 round 的调用。 | 已注释 | — |
 | [0x2dd2c](0x2dd2c.c) | `<EXTERNAL>::__aeabi_uldivmod` | 通过过程链接表转发对 \_\_aeabi\_uldivmod 的调用。 | 已注释 | — |
+| [0x2dd38](0x2dd38.c) | `plt__ZN4apis8socket_l15CmdSocketClient22wifiDisconnectedHandleEv` | 0x4b9b8 的过程链接表入口，通过槽 0x7e094 转发到 apis::socket\_l::CmdSocketClient::wifiDisconnectedHandle()，本件定义在 0x4b8f8。 | 已注释、重点复核 | conditional 0x2dd44 通过 PLT 间接跳转 重定位指向本件 0x4b8f8，实际绑定由动态链接器决定 |
 | [0x2dd58](0x2dd58.c) | `QMapData<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::findNode` | 通过过程链接表转发对 QMapData::findNode 的调用。 | 已注释 | — |
 | [0x2dd64](0x2dd64.c) | `std::vector<char,std::allocator<char>>::push_back` | 通过过程链接表转发对 std::vector::push\_back 的调用。 | 已注释 | — |
 | [0x2dd70](0x2dd70.c) | `<EXTERNAL>::rand` | 通过过程链接表转发对 rand 的调用。 | 已注释 | — |
@@ -76,6 +77,7 @@
 | [0x2de84](0x2de84.c) | `BT936Control::str2dec` | 通过过程链接表转发对 BT936Control::str2dec 的调用。 | 已注释 | — |
 | [0x2de90](0x2de90.c) | `<EXTERNAL>::QString::toUtf8_helper` | 通过过程链接表转发对 QString::toUtf8\_helper 的调用。 | 已注释 | — |
 | [0x2dea0](0x2dea0.c) | `<EXTERNAL>::QMetaObject::activate` | 通过过程链接表转发对 QMetaObject::activate 的调用。 | 已注释 | — |
+| [0x2deac](0x2deac.c) | `plt__ZN18WifiControlPrivate10staConnectERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_S7_N11WifiControl11WifiEncryptE` | 0x56684 的过程链接表入口，通过槽 0x7e108 转发到 WifiControlPrivate::staConnect(std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, WifiControl::WifiEncrypt)，本件定义在 0x54c68。 | 已注释、重点复核 | conditional 0x2deb8 通过 PLT 间接跳转 重定位指向本件 0x54c68，实际绑定由动态链接器决定 |
 | [0x2debc](0x2debc.c) | `<EXTERNAL>::aiot_bootstrap_setopt` | 通过过程链接表转发对 aiot\_bootstrap\_setopt 的调用。 | 已注释 | — |
 | [0x2dec8](0x2dec8.c) | `<EXTERNAL>::QByteArray::clear` | 通过过程链接表转发对 QByteArray::clear 的调用。 | 已注释 | — |
 | [0x2ded4](0x2ded4.c) | `<EXTERNAL>::QByteArray::toHex` | 通过过程链接表转发对 QByteArray::toHex 的调用。 | 已注释 | — |
@@ -206,9 +208,11 @@
 | [0x2e528](0x2e528.c) | `<EXTERNAL>::std::__cxx11::string::substr` | 通过过程链接表转发对 std::\_\_cxx11::string::substr 的调用。 | 已注释 | — |
 | [0x2e534](0x2e534.c) | `QString::toStdString[abi:cxx11]` | 通过过程链接表转发对 QString::toStdString\[abi:cxx11\] 的调用。 | 已注释 | — |
 | [0x2e540](0x2e540.c) | `WifiControl::wifiApAttrChanged` | 通过过程链接表转发对 WifiControl::wifiApAttrChanged 的调用。 | 已注释 | — |
+| [0x2e55c](0x2e55c.c) | `plt__ZN19AudioControlPrivate21getVolumeByStreamTypeEPKcRh` | 0x42924 的过程链接表入口，通过槽 0x7e330 转发到 AudioControlPrivate::getVolumeByStreamType(char const\*, unsigned char&amp;)，本件定义在 0x426e0。 | 已注释、重点复核 | conditional 0x2e568 通过 PLT 间接跳转 重定位指向本件 0x426e0，实际绑定由动态链接器决定 |
 | [0x2e56c](0x2e56c.c) | `<EXTERNAL>::QThread::qt_metacall` | 通过过程链接表转发对 QThread::qt\_metacall 的调用。 | 已注释 | — |
 | [0x2e578](0x2e578.c) | `WifiControl::set_save_wifi_info_to_sys` | 通过过程链接表转发对 WifiControl::set\_save\_wifi\_info\_to\_sys 的调用。 | 已注释 | — |
 | [0x2e584](0x2e584.c) | `OTAControl::checkDeviceRegister` | 通过过程链接表转发对 OTAControl::checkDeviceRegister 的调用。 | 已注释 | — |
+| [0x2e590](0x2e590.c) | `plt__ZN19AudioControlPrivate18getTrackStreamTypeEN12AudioControl8AudioTagEPKcRNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE` | 0x44634 的过程链接表入口，通过槽 0x7e340 转发到 AudioControlPrivate::getTrackStreamType(AudioControl::AudioTag, char const\*, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp;)，本件定义在 0x442f4。 | 已注释、重点复核 | conditional 0x2e59c 通过 PLT 间接跳转 重定位指向本件 0x442f4，实际绑定由动态链接器决定 |
 | [0x2e5a0](0x2e5a0.c) | `OTAControl::initalOta` | 通过过程链接表转发对 OTAControl::initalOta 的调用。 | 已注释 | — |
 | [0x2e5ac](0x2e5ac.c) | `QMap<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::detach` | 通过过程链接表转发对 QMap::detach 的调用。 | 已注释 | — |
 | [0x2e5b8](0x2e5b8.c) | `BT936Control::bt_serial_write` | 通过过程链接表转发对 BT936Control::bt\_serial\_write 的调用。 | 已注释 | — |
@@ -250,6 +254,7 @@
 | [0x2e7a0](0x2e7a0.c) | `PlatformControlPrivate::getSDKVer` | 通过过程链接表转发对 PlatformControlPrivate::getSDKVer 的调用。 | 已注释 | — |
 | [0x2e7ac](0x2e7ac.c) | `AudioControlPrivate::tagNameFromQtToSp` | 通过过程链接表转发对 AudioControlPrivate::tagNameFromQtToSp 的调用。 | 已注释 | — |
 | [0x2e7b8](0x2e7b8.c) | `<EXTERNAL>::aiot_mqtt_setopt` | 通过过程链接表转发对 aiot\_mqtt\_setopt 的调用。 | 已注释 | — |
+| [0x2e7c4](0x2e7c4.c) | `plt__ZN19AudioControlPrivate17changeAlterVolumeEbhRh` | 0x4482c 的过程链接表入口，通过槽 0x7e3f4 转发到 AudioControlPrivate::changeAlterVolume(bool, unsigned char, unsigned char&amp;)，本件定义在 0x4463c。 | 已注释、重点复核 | conditional 0x2e7d0 通过 PLT 间接跳转 重定位指向本件 0x4463c，实际绑定由动态链接器决定 |
 | [0x2e7d4](0x2e7d4.c) | `<EXTERNAL>::audio::SPAudioSetting::createApp` | 通过过程链接表转发对 audio::SPAudioSetting::createApp 的调用。 | 已注释 | — |
 | [0x2e7e0](0x2e7e0.c) | `<EXTERNAL>::std::__cxx11::string::at` | 通过过程链接表转发对 std::\_\_cxx11::string::at 的调用。 | 已注释 | — |
 | [0x2e7ec](0x2e7ec.c) | `<EXTERNAL>::QProcessEnvironment::~QProcessEnvironment` | 通过过程链接表转发对 QProcessEnvironment::\~QProcessEnvironment 的调用。 | 已注释 | — |
@@ -274,6 +279,7 @@
 | [0x2e8e4](0x2e8e4.c) | `<EXTERNAL>::audio::SPAudioSetting::createSource` | 通过过程链接表转发对 audio::SPAudioSetting::createSource 的调用。 | 已注释 | — |
 | [0x2e8f0](0x2e8f0.c) | `apis::socket_l::CmdSocketClient::slots_checkWallpaperSetRequirements` | 通过过程链接表转发对 apis::socket\_l::CmdSocketClient::slots\_checkWallpaperSetRequirements 的调用。 | 已注释 | — |
 | [0x2e90c](0x2e90c.c) | `QHash<QString,QStringList>::insert` | 通过过程链接表转发对 QHash::insert 的调用。 | 已注释 | — |
+| [0x2e918](0x2e918.c) | `plt__ZN22PlatformControlPrivate19Stop_Animation_LogoEv` | 0x402f4 的过程链接表入口，通过槽 0x7e460 转发到 PlatformControlPrivate::Stop\_Animation\_Logo()，本件定义在 0x40250。 | 已注释、重点复核 | conditional 0x2e924 通过 PLT 间接跳转 重定位指向本件 0x40250，实际绑定由动态链接器决定 |
 | [0x2e928](0x2e928.c) | `std::vector<network::SubElement,std::allocator<network::SubElement>>::~vector` | 通过过程链接表转发对 std::vector::\~vector 的调用。 | 已注释 | — |
 | [0x2e934](0x2e934.c) | `QMap<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::insert` | 通过过程链接表转发对 QMap::insert 的调用。 | 已注释 | — |
 | [0x2e940](0x2e940.c) | `std::_Rb_tree<int,std::pair<int_const,char>,std::_Select1st<std::pair<int_const,char>>,std::less<int>,std::allocator<std::pair<int_const,char>>>::_M_get_insert_unique_pos` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_get\_insert\_unique\_pos 的调用。 | 已注释 | — |
@@ -309,6 +315,7 @@
 | [0x2eaa8](0x2eaa8.c) | `<EXTERNAL>::std::istream::read` | 通过过程链接表转发对 std::istream::read 的调用。 | 已注释 | — |
 | [0x2eab4](0x2eab4.c) | `<EXTERNAL>::recv` | 通过过程链接表转发对 recv 的调用。 | 已注释 | — |
 | [0x2eac0](0x2eac0.c) | `WifiControlPrivate::updateApP2pInfo` | 通过过程链接表转发对 WifiControlPrivate::updateApP2pInfo 的调用。 | 已注释 | — |
+| [0x2eacc](0x2eacc.c) | `plt__ZN19AudioControlPrivate17getStreamTypeListERSt6vectorINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESaIS6_EE` | 0x426d4 的过程链接表入口，通过槽 0x7e4ec 转发到 AudioControlPrivate::getStreamTypeList(std::vector&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, std::allocator&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; &gt; &gt;&amp;)，本件定义在 0x42570。 | 已注释、重点复核 | conditional 0x2ead8 通过 PLT 间接跳转 重定位指向本件 0x42570，实际绑定由动态链接器决定 |
 | [0x2eadc](0x2eadc.c) | `<EXTERNAL>::aiot_state_set_logcb` | 通过过程链接表转发对 aiot\_state\_set\_logcb 的调用。 | 已注释 | — |
 | [0x2eaf8](0x2eaf8.c) | `CfcpControl::connect` | 通过过程链接表转发对 CfcpControl::connect 的调用。 | 已注释 | — |
 | [0x2eb04](0x2eb04.c) | `<EXTERNAL>::QString::startsWith` | 通过过程链接表转发对 QString::startsWith 的调用。 | 已注释 | — |
@@ -322,6 +329,7 @@
 | [0x2eb6c](0x2eb6c.c) | `<EXTERNAL>::statfs64` | 通过过程链接表转发对 statfs64 的调用。 | 已注释 | — |
 | [0x2eb78](0x2eb78.c) | `WifiControlPrivate::getWifiApAttribute` | 通过过程链接表转发对 WifiControlPrivate::getWifiApAttribute 的调用。 | 已注释 | — |
 | [0x2eb84](0x2eb84.c) | `<EXTERNAL>::cfsetispeed` | 通过过程链接表转发对 cfsetispeed 的调用。 | 已注释 | — |
+| [0x2eb90](0x2eb90.c) | `plt__ZN22PlatformControlPrivate14getDimmerLevelEv` | 0x3fc70 的过程链接表入口，通过槽 0x7e528 转发到 PlatformControlPrivate::getDimmerLevel()，本件定义在 0x3fbc4。 | 已注释、重点复核 | conditional 0x2eb9c 通过 PLT 间接跳转 重定位指向本件 0x3fbc4，实际绑定由动态链接器决定 |
 | [0x2eba0](0x2eba0.c) | `<EXTERNAL>::listen` | 通过过程链接表转发对 listen 的调用。 | 已注释 | — |
 | [0x2ebac](0x2ebac.c) | `<EXTERNAL>::std::__cxx11::string::string` | 通过过程链接表转发对 std::\_\_cxx11::string::string 的调用。 | 已注释 | — |
 | [0x2ebb8](0x2ebb8.c) | `<EXTERNAL>::snprintf` | 通过过程链接表转发对 snprintf 的调用。 | 已注释 | — |
@@ -465,6 +473,7 @@
 | [0x2f28c](0x2f28c.c) | `<EXTERNAL>::QString::split` | 通过过程链接表转发对 QString::split 的调用。 | 已注释 | — |
 | [0x2f298](0x2f298.c) | `<EXTERNAL>::std::endl<char,std::char_traits<char>>` | 通过过程链接表转发对 std::endl 的调用。 | 已注释 | — |
 | [0x2f2a4](0x2f2a4.c) | `QList<int>::count` | 通过过程链接表转发对 QList::count 的调用。 | 已注释 | — |
+| [0x2f2b0](0x2f2b0.c) | `plt__ZNK21DisplayControlPrivate15aspectRatioModeEv` | 0x3b19c 的过程链接表入口，通过槽 0x7e774 转发到 DisplayControlPrivate::aspectRatioMode() const，本件定义在 0x3b0e8。 | 已注释、重点复核 | conditional 0x2f2bc 通过 PLT 间接跳转 重定位指向本件 0x3b0e8，实际绑定由动态链接器决定 |
 | [0x2f2c0](0x2f2c0.c) | `std::_Vector_base<int,std::allocator<int>>::~_Vector_base` | 通过过程链接表转发对 std::\_Vector\_base::\~\_Vector\_base 的调用。 | 已注释 | — |
 | [0x2f2cc](0x2f2cc.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(apis::socket_l::CmdSocketClient*),apis::socket_l::CmdSocketClient*>>>::~_State_impl` | 通过过程链接表转发对 std::thread::\_State\_impl::\~\_State\_impl 的调用。 | 已注释 | — |
 | [0x2f2d8](0x2f2d8.c) | `QList<WifiControl::WifiStaInfo>::removeAt` | 通过过程链接表转发对 QList::removeAt 的调用。 | 已注释 | — |
@@ -504,6 +513,7 @@
 | [0x2f49c](0x2f49c.c) | `<EXTERNAL>::QJsonObject::~QJsonObject` | 通过过程链接表转发对 QJsonObject::\~QJsonObject 的调用。 | 已注释 | — |
 | [0x2f4a8](0x2f4a8.c) | `CfcpControl::rxMsg` | 通过过程链接表转发对 CfcpControl::rxMsg 的调用。 | 已注释 | — |
 | [0x2f4b4](0x2f4b4.c) | `PlatformControl::setDimmerLevel` | 通过过程链接表转发对 PlatformControl::setDimmerLevel 的调用。 | 已注释 | — |
+| [0x2f4c0](0x2f4c0.c) | `plt__ZN18WifiControlPrivate16staIgnoreNetworkERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_` | 0x56694 的过程链接表入口，通过槽 0x7e81c 转发到 WifiControlPrivate::staIgnoreNetwork(std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;)，本件定义在 0x54e84。 | 已注释、重点复核 | conditional 0x2f4cc 通过 PLT 间接跳转 重定位指向本件 0x54e84，实际绑定由动态链接器决定 |
 | [0x2f4d0](0x2f4d0.c) | `CfcpControl::setIntVehiclePropValue` | 通过过程链接表转发对 CfcpControl::setIntVehiclePropValue 的调用。 | 已注释 | — |
 | [0x2f4e0](0x2f4e0.c) | `DisplayControl::videoSaturationChanged` | 通过过程链接表转发对 DisplayControl::videoSaturationChanged 的调用。 | 已注释 | — |
 | [0x2f4ec](0x2f4ec.c) | `QList<int>::append` | 通过过程链接表转发对 QList::append 的调用。 | 已注释 | — |
@@ -533,6 +543,7 @@
 | [0x2f62c](0x2f62c.c) | `std::thread::~thread` | 通过过程链接表转发对 std::thread::\~thread 的调用。 | 已注释 | — |
 | [0x2f638](0x2f638.c) | `<EXTERNAL>::std::thread::_M_start_thread` | 通过过程链接表转发对 std::thread::\_M\_start\_thread 的调用。 | 已注释 | — |
 | [0x2f644](0x2f644.c) | `<EXTERNAL>::property_set` | 通过过程链接表转发对 property\_set 的调用。 | 已注释 | — |
+| [0x2f650](0x2f650.c) | `plt__ZN22PlatformControlPrivate13softWareResetEv` | 0x3fbbc 的过程链接表入口，通过槽 0x7e898 转发到 PlatformControlPrivate::softWareReset()，本件定义在 0x3fb24。 | 已注释、重点复核 | conditional 0x2f65c 通过 PLT 间接跳转 重定位指向本件 0x3fb24，实际绑定由动态链接器决定 |
 | [0x2f660](0x2f660.c) | `apis::socket_l::CmdSocketClient::signalStartWallpaper` | 通过过程链接表转发对 apis::socket\_l::CmdSocketClient::signalStartWallpaper 的调用。 | 已注释 | — |
 | [0x2f66c](0x2f66c.c) | `WifiControlPrivate::staReset` | 通过过程链接表转发对 WifiControlPrivate::staReset 的调用。 | 已注释 | — |
 | [0x2f678](0x2f678.c) | `QString::append` | 通过过程链接表转发对 QString::append 的调用。 | 已注释 | — |
@@ -595,6 +606,7 @@
 | [0x2f930](0x2f930.c) | `qSharedPointerDynamicCast<MCUCOMPlugin,spappframework::Module>` | 通过过程链接表转发对 qSharedPointerDynamicCast 的调用。 | 已注释 | — |
 | [0x2f93c](0x2f93c.c) | `<EXTERNAL>::QMapDataBase::freeTree` | 通过过程链接表转发对 QMapDataBase::freeTree 的调用。 | 已注释 | — |
 | [0x2f948](0x2f948.c) | `<EXTERNAL>::std::__cxx11::string::find_last_not_of` | 通过过程链接表转发对 std::\_\_cxx11::string::find\_last\_not\_of 的调用。 | 已注释 | — |
+| [0x2f954](0x2f954.c) | `plt__ZN19AudioControlPrivate19getActiveTracksNameEN12AudioControl8AudioTagERSt6vectorINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESaIS8_EE` | 0x442ec 的过程链接表入口，通过槽 0x7e994 转发到 AudioControlPrivate::getActiveTracksName(AudioControl::AudioTag, std::vector&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, std::allocator&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; &gt; &gt;&amp;)，本件定义在 0x4403c。 | 已注释、重点复核 | conditional 0x2f960 通过 PLT 间接跳转 重定位指向本件 0x4403c，实际绑定由动态链接器决定 |
 | [0x2f964](0x2f964.c) | `<EXTERNAL>::std::istream::tellg` | 通过过程链接表转发对 std::istream::tellg 的调用。 | 已注释 | — |
 | [0x2f970](0x2f970.c) | `BT936Control::responseAT` | 通过过程链接表转发对 BT936Control::responseAT 的调用。 | 已注释 | — |
 | [0x2f97c](0x2f97c.c) | `QDebug::operator<<` | 通过过程链接表转发对 QDebug::operator&lt;&lt; 的调用。 | 已注释 | — |
@@ -630,6 +642,7 @@
 | [0x2fb08](0x2fb08.c) | `BT936Control::ATResponseMusicStatus` | 通过过程链接表转发对 BT936Control::ATResponseMusicStatus 的调用。 | 已注释 | — |
 | [0x2fb14](0x2fb14.c) | `<EXTERNAL>::__cxa_end_catch` | 通过过程链接表转发对 \_\_cxa\_end\_catch 的调用。 | 已注释 | — |
 | [0x2fb20](0x2fb20.c) | `<EXTERNAL>::curl_global_init` | 通过过程链接表转发对 curl\_global\_init 的调用。 | 已注释 | — |
+| [0x2fb3c](0x2fb3c.c) | `plt__ZN18WifiControlPrivate13staDisconnectERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE` | 0x5668a 的过程链接表入口，通过槽 0x7ea30 转发到 WifiControlPrivate::staDisconnect(std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;)，本件定义在 0x54dac。 | 已注释、重点复核 | conditional 0x2fb48 通过 PLT 间接跳转 重定位指向本件 0x54dac，实际绑定由动态链接器决定 |
 | [0x2fb4c](0x2fb4c.c) | `apis::socket_l::CmdSocketClient::signalStartUnzip` | 通过过程链接表转发对 apis::socket\_l::CmdSocketClient::signalStartUnzip 的调用。 | 已注释 | — |
 | [0x2fb58](0x2fb58.c) | `QHash<QString,unsigned_char>::value` | 通过过程链接表转发对 QHash::value 的调用。 | 已注释 | — |
 | [0x2fb64](0x2fb64.c) | `<EXTERNAL>::neb::CJsonObject::Add` | 通过过程链接表转发对 neb::CJsonObject::Add 的调用。 | 已注释 | — |
@@ -1003,6 +1016,11 @@
 | [0x3a7aa](0x3a7aa.c) | `DisplayControl::panelHue` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 8) + 0x50) 的值。 | 已注释 | — |
 | [0x3a7b0](0x3a7b0.c) | `DisplayControl::panelSaturation` | 返回表达式 (int)(longlong)\*(double \*)(\*(int \*)(this + 8) + 0x58) 的值。 | 已注释 | — |
 | [0x3a7c0](0x3a7c0.c) | `DisplayControl::setColorRange` | DisplayControl：设置 ColorRange。 | 已注释 | — |
+
+<a id="range-1000"></a>
+
+| 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
+| --- | --- | --- | --- | --- |
 | [0x3a7c6](0x3a7c6.c) | `DisplayControl::cvbsBrightness` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 8) + 0x60) 的值。 | 已注释 | — |
 | [0x3a7cc](0x3a7cc.c) | `DisplayControl::cvbsContrast` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 8) + 100) 的值。 | 已注释 | — |
 | [0x3a7d2](0x3a7d2.c) | `DisplayControl::cvbsHue` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 8) + 0x68) 的值。 | 已注释 | — |
@@ -1016,14 +1034,9 @@
 | [0x3ae10](0x3ae10.c) | `DisplayControlPrivate::setMainDisplayVideoSource` | DisplayControlPrivate：设置 MainDisplayVideoSource。 | 已注释 | — |
 | [0x3afa8](0x3afa8.c) | `DisplayControl::startMainDisplay` | DisplayControl：启动 MainDisplay。 | 已注释 | — |
 | [0x3afb0](0x3afb0.c) | `DisplayControlPrivate::setSecondDisplayVideoSource` | DisplayControlPrivate：设置 SecondDisplayVideoSource。 | 已注释 | — |
-
-<a id="range-1000"></a>
-
-| 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
-| --- | --- | --- | --- | --- |
 | [0x3b0e0](0x3b0e0.c) | `DisplayControl::startSecondDisplay` | DisplayControl：启动 SecondDisplay。 | 已注释 | — |
 | [0x3b0e8](0x3b0e8.c) | `DisplayControlPrivate::aspectRatioMode` | 功能未能确认；可见对 aspectFromDisplayToQt、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x3b19c](0x3b19c.c) | `DisplayControl::aspectRatioMode` | 功能未能确认；显示控制接口 aspectRatioMode 通过 LAB\_0002f2b4 间接转交，实际处理方法待核。 | 待确认 | — |
+| [0x3b19c](0x3b19c.c) | `DisplayControl::aspectRatioMode` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2f2b0 尾跳到 DisplayControlPrivate::aspectRatioMode() const，本件目标 0x3b0e8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x3b1a4](0x3b1a4.c) | `DisplayControlPrivate::setAspectRatioMode` | DisplayControlPrivate：设置 AspectRatioMode。 | 已注释 | — |
 | [0x3b2bc](0x3b2bc.c) | `DisplayControl::setAspectRatioMode` | DisplayControl：设置 AspectRatioMode。 | 已注释 | — |
 | [0x3b2c4](0x3b2c4.c) | `DisplayControlPrivate::setMainDisplayVideoBlack` | DisplayControlPrivate：设置 MainDisplayVideoBlack。 | 已注释 | — |
@@ -1157,9 +1170,9 @@
 | [0x3f990](0x3f990.c) | `PlatformControl::startVerifyChecksum` | PlatformControl：启动 VerifyChecksum。 | 已注释 | — |
 | [0x3f998](0x3f998.c) | `ChecksumVerifyThread::run` | 功能未能确认；ChecksumVerifyThread run 中可见建立信号连接，间接调用目标待核。 | 待确认 | — |
 | [0x3fb24](0x3fb24.c) | `PlatformControlPrivate::softWareReset` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x3fbbc](0x3fbbc.c) | `PlatformControl::softWareReset` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x3fbbc](0x3fbbc.c) | `PlatformControl::softWareReset` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2f650 尾跳到 PlatformControlPrivate::softWareReset()，本件目标 0x3fb24。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x3fbc4](0x3fbc4.c) | `PlatformControlPrivate::getDimmerLevel` | PlatformControlPrivate：读取 DimmerLevel。 | 已注释 | — |
-| [0x3fc70](0x3fc70.c) | `PlatformControl::getDimmerLevel` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x3fc70](0x3fc70.c) | `PlatformControl::getDimmerLevel` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2eb90 尾跳到 PlatformControlPrivate::getDimmerLevel()，本件目标 0x3fbc4。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x3fc78](0x3fc78.c) | `AutoPrint::AutoPrint` | 构造 AutoPrint 对象。 | 已注释 | — |
 | [0x3fda8](0x3fda8.c) | `AutoPrint::~AutoPrint` | 析构 AutoPrint 对象。 | 已注释 | — |
 | [0x3fe84](0x3fe84.c) | `PlatformControlPrivate::getPlatformMacID` | 功能未能确认；可见对 AutoPrint::AutoPrint、sprintf 的调用。 | 待确认 | — |
@@ -1167,7 +1180,7 @@
 | [0x40060](0x40060.c) | `PlatformControlPrivate::getPlatformMacName` | 功能未能确认；可见对 AutoPrint::AutoPrint、QMetaObject::tr 的调用。 | 待确认 | — |
 | [0x40240](0x40240.c) | `PlatformControl::getPlatformMacName` | PlatformControl：读取 PlatformMacName。 | 已注释 | — |
 | [0x40250](0x40250.c) | `PlatformControlPrivate::Stop_Animation_Logo` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x402f4](0x402f4.c) | `PlatformControl::Stop_Animation_Logo` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x402f4](0x402f4.c) | `PlatformControl::Stop_Animation_Logo` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2e918 尾跳到 PlatformControlPrivate::Stop\_Animation\_Logo()，本件目标 0x40250。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x402fc](0x402fc.c) | `PlatformControl::getUserUpdateData` | PlatformControl：读取 UserUpdateData。 | 已注释 | — |
 | [0x40530](0x40530.c) | `VendorDataControl::saveVendorDataString` | VendorDataControl：保存 VendorDataString。 | 已注释 | — |
 | [0x405f4](0x405f4.c) | `VendorDataControl::saveLanguageData` | VendorDataControl：保存 LanguageData。 | 已注释 | — |
@@ -1247,9 +1260,9 @@
 | [0x4254c](0x4254c.c) | `AudioControl::setBackEarphone` | AudioControl：设置 BackEarphone。 | 已注释 | — |
 | [0x42560](0x42560.c) | `AudioControl::muteBackEarphone` | 功能未能确认；可见对 AudioControlPrivate::muteAudio 的调用。 | 待确认 | — |
 | [0x42570](0x42570.c) | `AudioControlPrivate::getStreamTypeList` | 功能未能确认；可见对 std::\_\_cxx11::string::\_M\_dispose、audio::SPAudioSetting::createVolume 的调用。 | 待确认 | — |
-| [0x426d4](0x426d4.c) | `AudioControl::getStreamTypeList` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x426d4](0x426d4.c) | `AudioControl::getStreamTypeList` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2eacc 尾跳到 AudioControlPrivate::getStreamTypeList(std::vector&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, std::allocator&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; &gt; &gt;&amp;)，本件目标 0x42570。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x426e0](0x426e0.c) | `AudioControlPrivate::getVolumeByStreamType` | 功能未能确认；可见对 audio::SPAudioSetting::createVolume、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x42924](0x42924.c) | `AudioControl::getVolumeByStreamType` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x42924](0x42924.c) | `AudioControl::getVolumeByStreamType` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2e55c 尾跳到 AudioControlPrivate::getVolumeByStreamType(char const\*, unsigned char&amp;)，本件目标 0x426e0。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x4292c](0x4292c.c) | `AudioControlPrivate::setVolumeByStreamType` | AudioControlPrivate：设置 VolumeByStreamType。 | 已注释 | — |
 | [0x42b64](0x42b64.c) | `AudioControl::setVolumeByStreamType` | AudioControl：设置 VolumeByStreamType。 | 已注释 | — |
 | [0x42b6c](0x42b6c.c) | `AudioControlPrivate::initTracksVolumes` | AudioControlPrivate：初始化 TracksVolumes。 | 已注释 | — |
@@ -1263,11 +1276,11 @@
 | [0x43bd8](0x43bd8.c) | `AudioControlPrivate::getRealAlterNumber` | AudioControlPrivate：读取 RealAlterNumber。 | 已注释 | — |
 | [0x43fe0](0x43fe0.c) | `AudioControl::getRealActivedAlterNumber` | AudioControl：读取 RealActivedAlterNumber。 | 已注释 | — |
 | [0x4403c](0x4403c.c) | `AudioControlPrivate::getActiveTracksName` | AudioControlPrivate：读取 ActiveTracksName。 | 已注释 | — |
-| [0x442ec](0x442ec.c) | `AudioControl::getActiveTracksName` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x442ec](0x442ec.c) | `AudioControl::getActiveTracksName` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2f954 尾跳到 AudioControlPrivate::getActiveTracksName(AudioControl::AudioTag, std::vector&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, std::allocator&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; &gt; &gt;&amp;)，本件目标 0x4403c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x442f4](0x442f4.c) | `AudioControlPrivate::getTrackStreamType` | AudioControlPrivate：读取 TrackStreamType。 | 已注释 | — |
-| [0x44634](0x44634.c) | `AudioControl::getTrackStreamType` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x44634](0x44634.c) | `AudioControl::getTrackStreamType` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2e590 尾跳到 AudioControlPrivate::getTrackStreamType(AudioControl::AudioTag, char const\*, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp;)，本件目标 0x442f4。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x4463c](0x4463c.c) | `AudioControlPrivate::changeAlterVolume` | 功能未能确认；可见对 audio::SPAudioSetting::createVolume、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x4482c](0x4482c.c) | `AudioControl::changeAlterStepVolume` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x4482c](0x4482c.c) | `AudioControl::changeAlterStepVolume` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2e7c4 尾跳到 AudioControlPrivate::changeAlterVolume(bool, unsigned char, unsigned char&amp;)，本件目标 0x4463c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x44834](0x44834.c) | `AudioControlPrivate::setEqValue` | AudioControlPrivate：设置 EqValue。 | 已注释 | — |
 | [0x44a2c](0x44a2c.c) | `AudioControlPrivate::setDACGainControl` | AudioControlPrivate：设置 DACGainControl。 | 已注释 | — |
 | [0x44cb8](0x44cb8.c) | `AudioControlPrivate::setEqValue16` | AudioControlPrivate：设置 EqValue16。 | 已注释 | — |
@@ -1378,7 +1391,7 @@
 | [0x4b69c](0x4b69c.c) | `apis::socket_l::CmdSocketClient::wirteOtaData` | 功能未能确认；可见对 CARRY4、\_\_aeabi\_uldivmod 的调用。 | 待确认 | — |
 | [0x4b840](0x4b840.c) | `apis::socket_l::CmdSocketClient::startOta` | CmdSocketClient：启动 Ota。 | 已注释 | — |
 | [0x4b8f8](0x4b8f8.c) | `apis::socket_l::CmdSocketClient::wifiDisconnectedHandle` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4b9b8](0x4b9b8.c) | `apis::socket_l::CmdObserver::disconectedHandle` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x4b9b8](0x4b9b8.c) | `apis::socket_l::CmdObserver::disconectedHandle` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x2dd38 尾跳到 apis::socket\_l::CmdSocketClient::wifiDisconnectedHandle()，本件目标 0x4b8f8。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x4b9c0](0x4b9c0.c) | `apis::socket_l::CmdSocketClient::md5_file` | 功能未能确认；可见对 std::ifstream::ifstream、MD5\_Init 的调用。 | 待确认 | — |
 | [0x4bb44](0x4bb44.c) | `apis::socket_l::CmdSocketClient::get_directory_size_fts` | CmdSocketClient：读取 directory\_size\_fts。 | 已注释 | — |
 | [0x4bc24](0x4bc24.c) | `apis::socket_l::CmdSocketClient::checkWallpaperStorage` | CmdSocketClient：检查 WallpaperStorage。 | 已注释 | — |
@@ -1558,10 +1571,10 @@
 | [0x565ee](0x565ee.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Create` | 为 Qt 元类型实例创建存储并初始化。 | 已注释 | — |
 | [0x56622](0x56622.c) | `QtPrivate::QSlotObject<void(WifiControl::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00056652） |
 | [0x5667e](0x5667e.c) | `WifiControl::staScan` | 无线连接接口 staScan 调用 WifiControlPrivate::staScan。 | 已注释 | — |
-| [0x56684](0x56684.c) | `WifiControl::staConnect` | 功能未能确认；无线连接接口 staConnect 通过 LAB\_0002deb0 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x5668a](0x5668a.c) | `WifiControl::staDisconnect` | 功能未能确认；无线连接接口 staDisconnect 通过 LAB\_0002fb40 间接转交，实际处理方法待核。 | 待确认 | — |
+| [0x56684](0x56684.c) | `WifiControl::staConnect` | 从首参数 +0x7c 取出转发对象，保留 r1 至 r3，经 0x2deac 尾跳到 WifiControlPrivate::staConnect(std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, WifiControl::WifiEncrypt)，本件目标 0x54c68。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x5668a](0x5668a.c) | `WifiControl::staDisconnect` | 从首参数 +0x7c 取出转发对象，保留 r1 至 r3，经 0x2fb3c 尾跳到 WifiControlPrivate::staDisconnect(std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;)，本件目标 0x54dac。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x56690](0x56690.c) | `WifiControl::setWifiStateChanged` | WifiControl：设置 WifiStateChanged。 | 已注释 | — |
-| [0x56694](0x56694.c) | `WifiControl::staIgnoreNetwork` | 功能未能确认；无线连接接口 staIgnoreNetwork 通过 LAB\_0002f4c4 间接转交，实际处理方法待核。 | 待确认 | — |
+| [0x56694](0x56694.c) | `WifiControl::staIgnoreNetwork` | 从首参数 +0x7c 取出转发对象，保留 r1 至 r3，经 0x2f4c0 尾跳到 WifiControlPrivate::staIgnoreNetwork(std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;)，本件目标 0x54e84。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x5669a](0x5669a.c) | `WifiControl::find_ssid_exit` | WifiControl：查找 ssid\_exit。 | 已注释 | — |
 | [0x566c2](0x566c2.c) | `WifiControl::change_wifi_info_connect_state` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x566e0](0x566e0.c) | `WifiControl::change_wifi_info_connect_state_byname` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |

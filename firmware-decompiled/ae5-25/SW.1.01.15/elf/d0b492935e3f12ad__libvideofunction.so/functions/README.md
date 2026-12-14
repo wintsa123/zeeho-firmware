@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 180 · 未确认 53 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 184 · 未确认 49 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
-建议从 0x131ec → 0x13168 → 0x13230 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x13540 → 0x13548 → 0x13550 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -21,6 +21,7 @@
 | [0x12d0c](0x12d0c.c) | `ZepRender::start` | 通过过程链接表转发对 ZepRender::start 的调用。 | 已注释 | — |
 | [0x12d18](0x12d18.c) | `PE_ES_Control` | 通过过程链接表转发对 PE\_ES\_Control 的调用。 | 已注释 | — |
 | [0x12d24](0x12d24.c) | `video::VideoUiRender::~VideoUiRender` | 通过过程链接表转发对 video::VideoUiRender::\~VideoUiRender 的调用。 | 已注释 | — |
+| [0x12d30](0x12d30.c) | `plt_PE_VPP_DispFbGetAnchor` | 0x13558 的过程链接表入口，通过槽 0x2701c 转发到 PE\_VPP\_DispFbGetAnchor，本件定义在 0x15148。 | 已注释、重点复核 | conditional 0x12d3c 通过 PLT 间接跳转 重定位指向本件 0x15148，实际绑定由动态链接器决定 |
 | [0x12d40](0x12d40.c) | `PE_ES_GetVersion` | 通过过程链接表转发对 PE\_ES\_GetVersion 的调用。 | 已注释 | — |
 | [0x12d44](0x12d44.c) | `PE_ES_GetVersion` | 通过过程链接表转发对 PE\_ES\_GetVersion 的调用。 | 已注释 | — |
 | [0x12d54](0x12d54.c) | `PE_ES_GetInitialInfo` | 通过过程链接表转发对 PE\_ES\_GetInitialInfo 的调用。 | 已注释 | — |
@@ -52,6 +53,7 @@
 | [0x12eec](0x12eec.c) | `<EXTERNAL>::memcpy` | 通过过程链接表转发对 memcpy 的调用。 | 已注释 | — |
 | [0x12ef8](0x12ef8.c) | `ZepRender::writeStreamHeader` | 通过过程链接表转发对 ZepRender::writeStreamHeader 的调用。 | 已注释 | — |
 | [0x12f08](0x12f08.c) | `<EXTERNAL>::IPC_FunctionCall` | 通过过程链接表转发对 IPC\_FunctionCall 的调用。 | 已注释 | — |
+| [0x12f14](0x12f14.c) | `plt_PE_VPP_GetFrame` | 0x13548 的过程链接表入口，通过槽 0x270b0 转发到 PE\_VPP\_GetFrame，本件定义在 0x1508c。 | 已注释、重点复核 | conditional 0x12f20 通过 PLT 间接跳转 重定位指向本件 0x1508c，实际绑定由动态链接器决定 |
 | [0x12f24](0x12f24.c) | `PE_ES_Feed` | 通过过程链接表转发对 PE\_ES\_Feed 的调用。 | 已注释 | — |
 | [0x12f30](0x12f30.c) | `<EXTERNAL>::sem_post` | 通过过程链接表转发对 sem\_post 的调用。 | 已注释 | — |
 | [0x12f3c](0x12f3c.c) | `<EXTERNAL>::__cxa_end_cleanup` | 通过过程链接表转发对 \_\_cxa\_end\_cleanup 的调用。 | 已注释 | — |
@@ -72,6 +74,7 @@
 | [0x13000](0x13000.c) | `<EXTERNAL>::hwmem_alloc` | 通过过程链接表转发对 hwmem\_alloc 的调用。 | 已注释 | — |
 | [0x1300c](0x1300c.c) | `<EXTERNAL>::malloc` | 通过过程链接表转发对 malloc 的调用。 | 已注释 | — |
 | [0x13018](0x13018.c) | `<EXTERNAL>::mmap64` | 通过过程链接表转发对 mmap64 的调用。 | 已注释 | — |
+| [0x13024](0x13024.c) | `plt_PE_VPP_DispFbGetNum` | 0x13550 的过程链接表入口，通过槽 0x27108 转发到 PE\_VPP\_DispFbGetNum，本件定义在 0x150e4。 | 已注释、重点复核 | conditional 0x13030 通过 PLT 间接跳转 重定位指向本件 0x150e4，实际绑定由动态链接器决定 |
 | [0x13034](0x13034.c) | `ZepRender::ZepRender` | 通过过程链接表转发对 ZepRender::ZepRender 的调用。 | 已注释 | — |
 | [0x13040](0x13040.c) | `PE_VPP_GetVersion` | 通过过程链接表转发对 PE\_VPP\_GetVersion 的调用。 | 已注释 | — |
 | [0x13044](0x13044.c) | `PE_VPP_GetVersion` | 通过过程链接表转发对 PE\_VPP\_GetVersion 的调用。 | 已注释 | — |
@@ -86,6 +89,7 @@
 | [0x130c4](0x130c4.c) | `video::VideoRender::~VideoRender` | 通过过程链接表转发对 video::VideoRender::\~VideoRender 的调用。 | 已注释 | — |
 | [0x130d0](0x130d0.c) | `<EXTERNAL>::LogPrint` | 通过过程链接表转发对 LogPrint 的调用。 | 已注释 | — |
 | [0x130dc](0x130dc.c) | `<EXTERNAL>::operator.delete` | 通过过程链接表转发对 operator.delete 的调用。 | 已注释 | — |
+| [0x130e8](0x130e8.c) | `plt_PE_VPP_PutFrame` | 0x13540 的过程链接表入口，通过槽 0x27144 转发到 PE\_VPP\_PutFrame，本件定义在 0x15034。 | 已注释、重点复核 | conditional 0x130f4 通过 PLT 间接跳转 重定位指向本件 0x15034，实际绑定由动态链接器决定 |
 | [0x130f8](0x130f8.c) | `<EXTERNAL>::operator.new` | 通过过程链接表转发对 operator.new 的调用。 | 已注释 | — |
 | [0x13104](0x13104.c) | `<EXTERNAL>::hwmem_init` | 通过过程链接表转发对 hwmem\_init 的调用。 | 已注释 | — |
 | [0x13110](0x13110.c) | `<EXTERNAL>::sem_wait` | 通过过程链接表转发对 sem\_wait 的调用。 | 已注释 | — |
@@ -113,10 +117,10 @@
 | [0x1352c](0x1352c.c) | `video::VideoRender::getVersion` | 将调用转交给 PE\_VPP\_GetVersion，不传入参数。 | 已注释 | — |
 | [0x13530](0x13530.c) | `video::VideoRender::setDispWin` | VideoRender：设置 DispWin。 | 已注释 | — |
 | [0x13538](0x13538.c) | `video::VideoRender::setSrcWin` | VideoRender：设置 SrcWin。 | 已注释 | — |
-| [0x13540](0x13540.c) | `video::VideoRender::putFrame` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x13548](0x13548.c) | `video::VideoRender::getFrame` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x13550](0x13550.c) | `video::VideoRender::getDispFbNum` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x13558](0x13558.c) | `video::VideoRender::getDispFbAnchor` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x13540](0x13540.c) | `video::VideoRender::putFrame` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x130e8 尾跳到 PE\_VPP\_PutFrame，本件目标 0x15034。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x13548](0x13548.c) | `video::VideoRender::getFrame` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x12f14 尾跳到 PE\_VPP\_GetFrame，本件目标 0x1508c。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x13550](0x13550.c) | `video::VideoRender::getDispFbNum` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x13024 尾跳到 PE\_VPP\_DispFbGetNum，本件目标 0x150e4。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x13558](0x13558.c) | `video::VideoRender::getDispFbAnchor` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x12d30 尾跳到 PE\_VPP\_DispFbGetAnchor，本件目标 0x15148。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x13560](0x13560.c) | `video::VideoRender::anchor2VirtAddr` | 功能未能确认；可见对 open64、LogPrint 的调用。 | 待确认 | — |
 | [0x136bc](0x136bc.c) | `video::VideoRender::VideoRender` | 构造 VideoRender 对象。 | 已注释 | — |
 | [0x137c8](0x137c8.c) | `video::VideoRender::init` | 功能未能确认；可见对 LogPrint、PE\_ES\_Init 的调用。 | 待确认 | — |

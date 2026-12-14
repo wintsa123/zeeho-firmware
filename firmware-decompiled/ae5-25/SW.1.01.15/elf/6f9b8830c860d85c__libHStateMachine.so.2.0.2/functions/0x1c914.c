@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x181a8 尾跳到 HierarchicalStateMachine::WorkQueueImpl::shutdown()，本件目标 0x1c830。伪代码可能省略透传参数。
 // 名称：shutdown
 // 地址：0x1c914
 // 组件：libHStateMachine.so.2.0.2

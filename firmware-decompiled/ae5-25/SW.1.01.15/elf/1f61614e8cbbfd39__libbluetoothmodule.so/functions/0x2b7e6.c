@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙模块接口 btPhoneGetIncomingCallPhone 通过 LAB_00029800 间接转交，实际处理方法待核。
+// 功能：从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x297fc 尾跳到 BlueToothModuleImpl::BTPhoneIMPL_getIncomingCallPhone()，本件目标 0x3d25c。伪代码可能省略透传参数。
 // 名称：btPhoneGetIncomingCallPhone
 // 地址：0x2b7e6
 // 组件：libbluetoothmodule.so

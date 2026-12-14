@@ -5,11 +5,11 @@
   "language": "ARM:LE:32:v8",
   "image_base": "00010000",
   "function_counts": {
-    "written": 1712,
+    "written": 1725,
     "external": 393,
-    "entries": 2105,
-    "functions": 1712,
-    "unconfirmed": 235,
+    "entries": 2118,
+    "functions": 1725,
+    "unconfirmed": 222,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -366,6 +366,26 @@
       "status": "written"
     },
     {
+      "address": "0x2dd38",
+      "name": "plt__ZN4apis8socket_l15CmdSocketClient22wifiDisconnectedHandleEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2dd38.c",
+      "sha256": "7de55f78f5880431d17e29f36e40ae099fd059960eb2cfe7be57af94fb980511",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x4b9ba 的 B.W 指向 0x2dd38，BX PC 在 0x2dd3c 切到 ARM，0x2dd44 经 0x7e094 的 R_ARM_JUMP_SLOT 转给 apis::socket_l::CmdSocketClient::wifiDisconnectedHandle()，本件定义 0x4b8f8",
+      "control_flow_warning": true,
+      "flow_review": "0x2dd44 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x4b8f8，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe250ca8ce250f3bce5",
+      "arm_continuation": "0x2dd3c",
+      "target_address": "0x4b8f8"
+    },
+    {
       "address": "0x2dd58",
       "name": "findNode",
       "block": ".plt",
@@ -614,6 +634,26 @@
       "relative_path": "functions/0x2dea0.c",
       "sha256": "b57aa07c1ef1e2c69067b6e8e4cc5cff5441cfdfbb9eb81dfca98afa383a6da7",
       "status": "written"
+    },
+    {
+      "address": "0x2deac",
+      "name": "plt__ZN18WifiControlPrivate10staConnectERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_S7_N11WifiControl11WifiEncryptE",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2deac.c",
+      "sha256": "203100e9739a76c9b9bcad51a4dbcf6f5b696955e26031bae97ee9fe6269f0aa",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x56686 的 B.W 指向 0x2deac，BX PC 在 0x2deb0 切到 ARM，0x2deb8 经 0x7e108 的 R_ARM_JUMP_SLOT 转给 WifiControlPrivate::staConnect(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, WifiControl::WifiEncrypt)，本件定义 0x54c68",
+      "control_flow_warning": true,
+      "flow_review": "0x2deb8 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x54c68，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe250ca8ce250f2bce5",
+      "arm_continuation": "0x2deb0",
+      "target_address": "0x54c68"
     },
     {
       "address": "0x2debc",
@@ -1915,6 +1955,26 @@
       "status": "written"
     },
     {
+      "address": "0x2e55c",
+      "name": "plt__ZN19AudioControlPrivate21getVolumeByStreamTypeEPKcRh",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2e55c.c",
+      "sha256": "a7a7e07d16fb60da0a424136e8505d66a41d8bfc892b87a08579d57789f29490",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x42926 的 B.W 指向 0x2e55c，BX PC 在 0x2e560 切到 ARM，0x2e568 经 0x7e330 的 R_ARM_JUMP_SLOT 转给 AudioControlPrivate::getVolumeByStreamType(char const*, unsigned char&)，本件定义 0x426e0",
+      "control_flow_warning": true,
+      "flow_review": "0x2e568 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x426e0，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe24fca8ce2c8fdbce5",
+      "arm_continuation": "0x2e560",
+      "target_address": "0x426e0"
+    },
+    {
       "address": "0x2e56c",
       "name": "qt_metacall",
       "block": ".plt",
@@ -1943,6 +2003,26 @@
       "relative_path": "functions/0x2e584.c",
       "sha256": "9169c7e76937007df3b0b6a3c7a95630f77a25a8ec0d475c42e6e70fa28c5a25",
       "status": "written"
+    },
+    {
+      "address": "0x2e590",
+      "name": "plt__ZN19AudioControlPrivate18getTrackStreamTypeEN12AudioControl8AudioTagEPKcRNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2e590.c",
+      "sha256": "20c7c25badc4949d57f2315dafd8e8f48b9b6d4e25d8cf938653296ad57680a7",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x44636 的 B.W 指向 0x2e590，BX PC 在 0x2e594 切到 ARM，0x2e59c 经 0x7e340 的 R_ARM_JUMP_SLOT 转给 AudioControlPrivate::getTrackStreamType(AudioControl::AudioTag, char const*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&)，本件定义 0x442f4",
+      "control_flow_warning": true,
+      "flow_review": "0x2e59c 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x442f4，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe24fca8ce2a4fdbce5",
+      "arm_continuation": "0x2e594",
+      "target_address": "0x442f4"
     },
     {
       "address": "0x2e5a0",
@@ -2355,6 +2435,26 @@
       "status": "written"
     },
     {
+      "address": "0x2e7c4",
+      "name": "plt__ZN19AudioControlPrivate17changeAlterVolumeEbhRh",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2e7c4.c",
+      "sha256": "042ad2221ef157354a51277bca602076c8b9b662873052aae6abf57063179d3e",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x4482e 的 B.W 指向 0x2e7c4，BX PC 在 0x2e7c8 切到 ARM，0x2e7d0 经 0x7e3f4 的 R_ARM_JUMP_SLOT 转给 AudioControlPrivate::changeAlterVolume(bool, unsigned char, unsigned char&)，本件定义 0x4463c",
+      "control_flow_warning": true,
+      "flow_review": "0x2e7d0 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x4463c，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe24fca8ce224fcbce5",
+      "arm_continuation": "0x2e7c8",
+      "target_address": "0x4463c"
+    },
+    {
       "address": "0x2e7d4",
       "name": "createApp",
       "block": ".plt",
@@ -2593,6 +2693,26 @@
       "relative_path": "functions/0x2e90c.c",
       "sha256": "cb570c6fd4f7e5dd249d6164bc596763f3786bc21cb2cafe8ce8deaaeb53b012",
       "status": "written"
+    },
+    {
+      "address": "0x2e918",
+      "name": "plt__ZN22PlatformControlPrivate19Stop_Animation_LogoEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2e918.c",
+      "sha256": "ec73903b086074ae0daeb5b402856aed341b7128cbce9c639767cbc116161153",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x402f6 的 B.W 指向 0x2e918，BX PC 在 0x2e91c 切到 ARM，0x2e924 经 0x7e460 的 R_ARM_JUMP_SLOT 转给 PlatformControlPrivate::Stop_Animation_Logo()，本件定义 0x40250",
+      "control_flow_warning": true,
+      "flow_review": "0x2e924 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x40250，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe24fca8ce23cfbbce5",
+      "arm_continuation": "0x2e91c",
+      "target_address": "0x40250"
     },
     {
       "address": "0x2e928",
@@ -2945,6 +3065,26 @@
       "status": "written"
     },
     {
+      "address": "0x2eacc",
+      "name": "plt__ZN19AudioControlPrivate17getStreamTypeListERSt6vectorINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESaIS6_EE",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2eacc.c",
+      "sha256": "536bd00b78485bcf438e8309df6774994eac65b3302bbc20a230de2d6b29f877",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x426d6 的 B.W 指向 0x2eacc，BX PC 在 0x2ead0 切到 ARM，0x2ead8 经 0x7e4ec 的 R_ARM_JUMP_SLOT 转给 AudioControlPrivate::getStreamTypeList(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >&)，本件定义 0x42570",
+      "control_flow_warning": true,
+      "flow_review": "0x2ead8 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x42570，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe24fca8ce214fabce5",
+      "arm_continuation": "0x2ead0",
+      "target_address": "0x42570"
+    },
+    {
       "address": "0x2eadc",
       "name": "aiot_state_set_logcb",
       "block": ".plt",
@@ -3073,6 +3213,26 @@
       "relative_path": "functions/0x2eb84.c",
       "sha256": "6a47f2633fc85301cabdb0db47835ee8b347b673159659470c5fff6621d01312",
       "status": "written"
+    },
+    {
+      "address": "0x2eb90",
+      "name": "plt__ZN22PlatformControlPrivate14getDimmerLevelEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2eb90.c",
+      "sha256": "7c492a6f43643e9e228c8ad744a46de76ca46a593c452fa3673eeffc16a21f0f",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3fc72 的 B.W 指向 0x2eb90，BX PC 在 0x2eb94 切到 ARM，0x2eb9c 经 0x7e528 的 R_ARM_JUMP_SLOT 转给 PlatformControlPrivate::getDimmerLevel()，本件定义 0x3fbc4",
+      "control_flow_warning": true,
+      "flow_review": "0x2eb9c 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3fbc4，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe24fca8ce28cf9bce5",
+      "arm_continuation": "0x2eb94",
+      "target_address": "0x3fbc4"
     },
     {
       "address": "0x2eba0",
@@ -4504,6 +4664,26 @@
       "status": "written"
     },
     {
+      "address": "0x2f2b0",
+      "name": "plt__ZNK21DisplayControlPrivate15aspectRatioModeEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2f2b0.c",
+      "sha256": "f5ff086b8e58407e649f75d8a279c07fb3420d109b5ba4276defe84632457505",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3b19e 的 B.W 指向 0x2f2b0，BX PC 在 0x2f2b4 切到 ARM，0x2f2bc 经 0x7e774 的 R_ARM_JUMP_SLOT 转给 DisplayControlPrivate::aspectRatioMode() const，本件定义 0x3b0e8",
+      "control_flow_warning": true,
+      "flow_review": "0x2f2bc 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3b0e8，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe24fca8ce2b8f4bce5",
+      "arm_continuation": "0x2f2b4",
+      "target_address": "0x3b0e8"
+    },
+    {
       "address": "0x2f2c0",
       "name": "~_Vector_base",
       "block": ".plt",
@@ -4894,6 +5074,26 @@
       "status": "written"
     },
     {
+      "address": "0x2f4c0",
+      "name": "plt__ZN18WifiControlPrivate16staIgnoreNetworkERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2f4c0.c",
+      "sha256": "190b6adcff1b4a833aff8eb63a594a108534095a412528aac14714d97c16cd56",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x56696 的 B.W 指向 0x2f4c0，BX PC 在 0x2f4c4 切到 ARM，0x2f4cc 经 0x7e81c 的 R_ARM_JUMP_SLOT 转给 WifiControlPrivate::staIgnoreNetwork(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)，本件定义 0x54e84",
+      "control_flow_warning": true,
+      "flow_review": "0x2f4cc 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x54e84，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe24fca8ce250f3bce5",
+      "arm_continuation": "0x2f4c4",
+      "target_address": "0x54e84"
+    },
+    {
       "address": "0x2f4d0",
       "name": "setIntVehiclePropValue",
       "block": ".plt",
@@ -5182,6 +5382,26 @@
       "relative_path": "functions/0x2f644.c",
       "sha256": "46ee934529cd94ff9f778969e7a58b8679de546bd5ee4d379eef28905deaec1f",
       "status": "written"
+    },
+    {
+      "address": "0x2f650",
+      "name": "plt__ZN22PlatformControlPrivate13softWareResetEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2f650.c",
+      "sha256": "6d94f4e23ca4f0b751b3b22e297dcdeb64c287b9abb24d1a7d5b9f99a3d446a1",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x3fbbe 的 B.W 指向 0x2f650，BX PC 在 0x2f654 切到 ARM，0x2f65c 经 0x7e898 的 R_ARM_JUMP_SLOT 转给 PlatformControlPrivate::softWareReset()，本件定义 0x3fb24",
+      "control_flow_warning": true,
+      "flow_review": "0x2f65c 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x3fb24，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe24fca8ce23cf2bce5",
+      "arm_continuation": "0x2f654",
+      "target_address": "0x3fb24"
     },
     {
       "address": "0x2f660",
@@ -5803,6 +6023,26 @@
       "status": "written"
     },
     {
+      "address": "0x2f954",
+      "name": "plt__ZN19AudioControlPrivate19getActiveTracksNameEN12AudioControl8AudioTagERSt6vectorINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESaIS8_EE",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2f954.c",
+      "sha256": "e8752152a81d3c0ef6a9f524baa1924d7fee924761f9d11974441aa2ffc75942",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x442ee 的 B.W 指向 0x2f954，BX PC 在 0x2f958 切到 ARM，0x2f960 经 0x7e994 的 R_ARM_JUMP_SLOT 转给 AudioControlPrivate::getActiveTracksName(AudioControl::AudioTag, std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >&)，本件定义 0x4403c",
+      "control_flow_warning": true,
+      "flow_review": "0x2f960 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x4403c，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe24fca8ce234f0bce5",
+      "arm_continuation": "0x2f958",
+      "target_address": "0x4403c"
+    },
+    {
       "address": "0x2f964",
       "name": "tellg",
       "block": ".plt",
@@ -6151,6 +6391,26 @@
       "relative_path": "functions/0x2fb20.c",
       "sha256": "7c3c16d7f85fc1c96b8224ad4457de6c77e1f23cb008a5b23bccabcba2c92337",
       "status": "written"
+    },
+    {
+      "address": "0x2fb3c",
+      "name": "plt__ZN18WifiControlPrivate13staDisconnectERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x2fb3c.c",
+      "sha256": "79e7c38eeec5526d0c27fe9ae03208fafb77b21a175de4f517d25ea36f74c62f",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x5668c 的 B.W 指向 0x2fb3c，BX PC 在 0x2fb40 切到 ARM，0x2fb48 经 0x7ea30 的 R_ARM_JUMP_SLOT 转给 WifiControlPrivate::staDisconnect(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)，本件定义 0x54dac",
+      "control_flow_warning": true,
+      "flow_review": "0x2fb48 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x54dac，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe24eca8ce2e8febce5",
+      "arm_continuation": "0x2fb40",
+      "target_address": "0x54dac"
     },
     {
       "address": "0x2fb4c",
@@ -10083,9 +10343,10 @@
       "mode": "Thumb",
       "qualified_name": "DisplayControl::aspectRatioMode",
       "relative_path": "functions/0x3b19c.c",
-      "sha256": "afd3b2ca317aa51e22f21d496243b3b895c1c4e0421b16ece07f70d0622aff3e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "48ac44016c4d920c66a193503caefa72b7bb82a809c74a018657c6a051004c37",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3b19e 的 B.W 指向 0x2f2b0，BX PC 在 0x2f2b4 切到 ARM，0x2f2bc 经 0x7e774 的 R_ARM_JUMP_SLOT 转给 DisplayControlPrivate::aspectRatioMode() const，本件定义 0x3b0e8"
     },
     {
       "address": "0x3b1a4",
@@ -11448,9 +11709,10 @@
       "mode": "Thumb",
       "qualified_name": "PlatformControl::softWareReset",
       "relative_path": "functions/0x3fbbc.c",
-      "sha256": "41d9aec8a7260bd07be8a09c71d51b0a27e3f28c5958c5eb1a25f10a1f774cd4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8983684854fa939d6a564657f8a602649ab2680bb00b1c35536f846ebee2eba6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3fbbe 的 B.W 指向 0x2f650，BX PC 在 0x2f654 切到 ARM，0x2f65c 经 0x7e898 的 R_ARM_JUMP_SLOT 转给 PlatformControlPrivate::softWareReset()，本件定义 0x3fb24"
     },
     {
       "address": "0x3fbc4",
@@ -11469,9 +11731,10 @@
       "mode": "Thumb",
       "qualified_name": "PlatformControl::getDimmerLevel",
       "relative_path": "functions/0x3fc70.c",
-      "sha256": "15213e41fe253ea7fbcd4da6c58747b75447ac0a035fbda250cadd59f5555fc7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eb15f1d60786aa5d221c00bab007475a01a01a6fef63c94d2548587a94ec4c10",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3fc72 的 B.W 指向 0x2eb90，BX PC 在 0x2eb94 切到 ARM，0x2eb9c 经 0x7e528 的 R_ARM_JUMP_SLOT 转给 PlatformControlPrivate::getDimmerLevel()，本件定义 0x3fbc4"
     },
     {
       "address": "0x3fc78",
@@ -11553,9 +11816,10 @@
       "mode": "Thumb",
       "qualified_name": "PlatformControl::Stop_Animation_Logo",
       "relative_path": "functions/0x402f4.c",
-      "sha256": "e678e71d1d051b8ff1b89639ea5656b888b14e2d183a148e51cf076363a93895",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7ac4707433e34fdd26ff48fa92f5946f121b852cd0ab7c22e9defe7bc30d214b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x402f6 的 B.W 指向 0x2e918，BX PC 在 0x2e91c 切到 ARM，0x2e924 经 0x7e460 的 R_ARM_JUMP_SLOT 转给 PlatformControlPrivate::Stop_Animation_Logo()，本件定义 0x40250"
     },
     {
       "address": "0x402fc",
@@ -12374,9 +12638,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioControl::getStreamTypeList",
       "relative_path": "functions/0x426d4.c",
-      "sha256": "394a64aa408e247074b01f8300a2ebde886663c94bc6265686d12a2a5d5c975c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "be50d845c890103d60f582b39f035b926601488b70a186725a719cee3cb97564",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x426d6 的 B.W 指向 0x2eacc，BX PC 在 0x2ead0 切到 ARM，0x2ead8 经 0x7e4ec 的 R_ARM_JUMP_SLOT 转给 AudioControlPrivate::getStreamTypeList(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >&)，本件定义 0x42570"
     },
     {
       "address": "0x426e0",
@@ -12396,9 +12661,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioControl::getVolumeByStreamType",
       "relative_path": "functions/0x42924.c",
-      "sha256": "d486935f12ea730dc98e9424028efbd62141f85370ea5533416fe476127f3d4d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1bc6c5c858d75184617d42c785df922bcad68c7538fc9e5c768a72044c7daad3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x42926 的 B.W 指向 0x2e55c，BX PC 在 0x2e560 切到 ARM，0x2e568 经 0x7e330 的 R_ARM_JUMP_SLOT 转给 AudioControlPrivate::getVolumeByStreamType(char const*, unsigned char&)，本件定义 0x426e0"
     },
     {
       "address": "0x4292c",
@@ -12540,9 +12806,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioControl::getActiveTracksName",
       "relative_path": "functions/0x442ec.c",
-      "sha256": "ab301e52e3a77977ef32c3a5c403de4a645775f26c970bba99cbaa7f5e228af7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "72416e079cdbe2fde9d3585d36504d1b87afc13e4d2257945c67212b88b9a6a5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x442ee 的 B.W 指向 0x2f954，BX PC 在 0x2f958 切到 ARM，0x2f960 经 0x7e994 的 R_ARM_JUMP_SLOT 转给 AudioControlPrivate::getActiveTracksName(AudioControl::AudioTag, std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >&)，本件定义 0x4403c"
     },
     {
       "address": "0x442f4",
@@ -12561,9 +12828,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioControl::getTrackStreamType",
       "relative_path": "functions/0x44634.c",
-      "sha256": "66dbabdda6006d35cedea5105d85187e5635a56dd90fa5958a2d4e27d6035afe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2397950e08e79e9fe82fafb04496f189753a57bdb2012eb380885f27280feffb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x44636 的 B.W 指向 0x2e590，BX PC 在 0x2e594 切到 ARM，0x2e59c 经 0x7e340 的 R_ARM_JUMP_SLOT 转给 AudioControlPrivate::getTrackStreamType(AudioControl::AudioTag, char const*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&)，本件定义 0x442f4"
     },
     {
       "address": "0x4463c",
@@ -12583,9 +12851,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioControl::changeAlterStepVolume",
       "relative_path": "functions/0x4482c.c",
-      "sha256": "cdd6c489080a4307c51ca1f9d3eec43ba1e215a45c6da8db178f1ef9ed46e550",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3fc2ea99d8f001336a24952562bed0612a310142ec2bb4d208f4c6c252d7f992",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4482e 的 B.W 指向 0x2e7c4，BX PC 在 0x2e7c8 切到 ARM，0x2e7d0 经 0x7e3f4 的 R_ARM_JUMP_SLOT 转给 AudioControlPrivate::changeAlterVolume(bool, unsigned char, unsigned char&)，本件定义 0x4463c"
     },
     {
       "address": "0x44834",
@@ -13730,9 +13999,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdObserver::disconectedHandle",
       "relative_path": "functions/0x4b9b8.c",
-      "sha256": "08a7ad3cd77b63f0c454ad68ebbee952589554293feeeffa4be08cb15fcae4bf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1c20b0fdb5057e031483e6262a31429c892a2fbd65289fa8c13ecb62806b0c87",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4b9ba 的 B.W 指向 0x2dd38，BX PC 在 0x2dd3c 切到 ARM，0x2dd44 经 0x7e094 的 R_ARM_JUMP_SLOT 转给 apis::socket_l::CmdSocketClient::wifiDisconnectedHandle()，本件定义 0x4b8f8"
     },
     {
       "address": "0x4b9c0",
@@ -15595,9 +15865,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControl::staConnect",
       "relative_path": "functions/0x56684.c",
-      "sha256": "73e23576ca6c01da76a4120bad3bfe4ed263cca32c9c40f27c680a55fafe6fcf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ef150bd41e7a303e3074d6c42c5a8aa9597639db7d7d227cd903c02b632faac5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x56686 的 B.W 指向 0x2deac，BX PC 在 0x2deb0 切到 ARM，0x2deb8 经 0x7e108 的 R_ARM_JUMP_SLOT 转给 WifiControlPrivate::staConnect(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, WifiControl::WifiEncrypt)，本件定义 0x54c68"
     },
     {
       "address": "0x5668a",
@@ -15606,9 +15877,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControl::staDisconnect",
       "relative_path": "functions/0x5668a.c",
-      "sha256": "a03d82515166f1fecc03261b8d3515544debd5c6509c3ba88ec165226270ae6a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ef639c8e6c7b20eb94a6dce48525485e4c07b0012dcc31f9650841f31a28ae7b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5668c 的 B.W 指向 0x2fb3c，BX PC 在 0x2fb40 切到 ARM，0x2fb48 经 0x7ea30 的 R_ARM_JUMP_SLOT 转给 WifiControlPrivate::staDisconnect(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)，本件定义 0x54dac"
     },
     {
       "address": "0x56690",
@@ -15627,9 +15899,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControl::staIgnoreNetwork",
       "relative_path": "functions/0x56694.c",
-      "sha256": "8bb626b56e167f84ec637940dad8380b6db59739e8735ceb79fa89b5b3c02352",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d719197663951e985f6fc25a6a43e3169711843cee258e8dd5e34abbd703bc43",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x56696 的 B.W 指向 0x2f4c0，BX PC 在 0x2f4c4 切到 ARM，0x2f4cc 经 0x7e81c 的 R_ARM_JUMP_SLOT 转给 WifiControlPrivate::staIgnoreNetwork(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)，本件定义 0x54e84"
     },
     {
       "address": "0x5669a",

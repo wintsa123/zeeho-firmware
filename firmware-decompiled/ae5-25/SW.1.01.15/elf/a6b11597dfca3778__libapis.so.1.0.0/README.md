@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,712 · 未确认 235 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 12 · 已解释 0 · 剩余疑点 12
+正文 1,725 · 未确认 222 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 25 · 已解释 0 · 剩余疑点 25
 
 原件路径 `filesystems/spapp/lib/libapis.so.1.0.0`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、\~QString、operator&lt;&lt;。以下功能依据静态注释推断。
+应用、系统库和驱动 · aspectRatioMode、softWareReset、getDimmerLevel。以下功能依据静态注释推断。
 
-- [0x30990](functions/0x30990.c) ELF 退出清理，0x7f0f4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x30490 调用 \_\_cxa\_finalize，再调用 0x30930 并将该字节置 1。
-- [0x30a28](functions/0x30a28.c) 析构 QString 对象。
-- [0x30a5c](functions/0x30a5c.c) 向调试文本流写入参数，并按自动空格标志决定是否追加分隔空格。
+- [0x3b19c](functions/0x3b19c.c) 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2f2b0 尾跳到 DisplayControlPrivate::aspectRatioMode() const，本件目标 0x3b0e8。伪代码可能省略透传参数。
+- [0x3fbbc](functions/0x3fbbc.c) 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2f650 尾跳到 PlatformControlPrivate::softWareReset()，本件目标 0x3fb24。伪代码可能省略透传参数。
+- [0x3fc70](functions/0x3fc70.c) 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2eb90 尾跳到 PlatformControlPrivate::getDimmerLevel()，本件目标 0x3fbc4。伪代码可能省略透传参数。
 
 ## 调用线索
 
-[0x30990](functions/0x30990.c) → [0x30930](functions/0x30930.c) · [0x2db78](functions/0x2db78.c) → [0x3090c](functions/0x3090c.c) · [0x30724](functions/0x30724.c) → [0x4a700](functions/0x4a700.c) · [0x31420](functions/0x31420.c) → [0x309d4](functions/0x309d4.c) · [0x33a4c](functions/0x33a4c.c) → [0x33a20](functions/0x33a20.c)
+[0x2db78](functions/0x2db78.c) → [0x3090c](functions/0x3090c.c) · [0x30724](functions/0x30724.c) → [0x4a700](functions/0x4a700.c) · [0x30990](functions/0x30990.c) → [0x30930](functions/0x30930.c) · [0x31420](functions/0x31420.c) → [0x309d4](functions/0x309d4.c) · [0x33a4c](functions/0x33a4c.c) → [0x33a20](functions/0x33a20.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

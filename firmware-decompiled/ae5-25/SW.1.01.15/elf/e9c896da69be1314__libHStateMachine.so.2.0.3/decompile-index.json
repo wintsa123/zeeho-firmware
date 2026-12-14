@@ -5,11 +5,11 @@
   "language": "ARM:LE:32:v8",
   "image_base": "00010000",
   "function_counts": {
-    "written": 391,
+    "written": 392,
     "external": 62,
-    "entries": 453,
-    "functions": 391,
-    "unconfirmed": 85,
+    "entries": 454,
+    "functions": 392,
+    "unconfirmed": 84,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -153,6 +153,26 @@
       "relative_path": "functions/0x181a4.c",
       "sha256": "e59031256b1e99ba583c664ffb2a688e9a065a7ccc79c07483980997f482fdde",
       "status": "written"
+    },
+    {
+      "address": "0x181b0",
+      "name": "plt__ZN24HierarchicalStateMachine13WorkQueueImpl8shutdownEv",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x181b0.c",
+      "sha256": "cad8ded9c007ae9d8a7adb6c2b24991615a29b8e0fe65a59b1cd5dcf0255b509",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x1c96e 的 B.W 指向 0x181b0，BX PC 在 0x181b4 切到 ARM，0x181bc 经 0x2f040 的 R_ARM_JUMP_SLOT 转给 HierarchicalStateMachine::WorkQueueImpl::shutdown()，本件定义 0x1c888",
+      "control_flow_warning": true,
+      "flow_review": "0x181bc 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x1c888，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe216ca8ce284febce5",
+      "arm_continuation": "0x181b4",
+      "target_address": "0x1c888"
     },
     {
       "address": "0x181c0",
@@ -3814,9 +3834,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::WorkQueue::shutdown",
       "relative_path": "functions/0x1c96c.c",
-      "sha256": "7040eef9193a33b3e0e1eb3ddf63dfb5e9fa6e60f106551ab7d27c8095580715",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "55273280f43d787ba420dfe188bb4022df679d250cde6b95584b7dba99e90d87",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x1c96e 的 B.W 指向 0x181b0，BX PC 在 0x181b4 切到 ARM，0x181bc 经 0x2f040 的 R_ARM_JUMP_SLOT 转给 HierarchicalStateMachine::WorkQueueImpl::shutdown()，本件定义 0x1c888"
     },
     {
       "address": "0x1c974",

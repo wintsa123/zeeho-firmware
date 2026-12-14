@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙模块接口 btPhonePressDtmf 通过 LAB_0002ac8c 间接转交，实际处理方法待核。
+// 功能：从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2ac88 尾跳到 BlueToothModuleImpl::BTPhoneIMPL_PressDtmf(void*, char)，本件目标 0x3dccc。伪代码可能省略透传参数。
 // 名称：btPhonePressDtmf
 // 地址：0x2b816
 // 组件：libbluetoothmodule.so

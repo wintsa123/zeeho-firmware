@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 450 · 未确认 107 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 452 · 未确认 105 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spsdk/qt/lib/libfunnyutil.so.1.0.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · \_FINI\_0、Destruct、Destruct。以下功能依据静态注释推断。
+应用、系统库和驱动 · duration、position、\_FINI\_0。以下功能依据静态注释推断。
 
+- [0x1b4da](functions/0x1b4da.c) 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x18e08 尾跳到 QFunnyPlayerSessionPrivate::duration() const，本件目标 0x1a690。伪代码可能省略透传参数。
+- [0x1b4e6](functions/0x1b4e6.c) 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x1939c 尾跳到 QFunnyPlayerSessionPrivate::position() const，本件目标 0x1a630。伪代码可能省略透传参数。
 - [0x196fc](functions/0x196fc.c) ELF 退出清理，0x35550 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x195a0 调用 \_\_cxa\_finalize，再调用 0x1969c 并将该字节置 1。
-- [0x19740](functions/0x19740.c) 原样返回传入的 param\_1。
-- [0x19754](functions/0x19754.c) 原样返回传入的 param\_1。
 
 ## 调用线索
 

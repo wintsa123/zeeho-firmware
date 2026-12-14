@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 450 · 未确认 107 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 452 · 未确认 105 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0x196fc → 0x19740 → 0x19754 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1b4da → 0x1b4e6 → 0x196fc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -83,6 +83,7 @@
 | [0x18de4](0x18de4.c) | `<EXTERNAL>::QVariant::QVariant` | 通过过程链接表转发对 QVariant::QVariant 的调用。 | 已注释 | — |
 | [0x18df0](0x18df0.c) | `QFunnyPlayerSession::volumeChanged` | 通过过程链接表转发对 QFunnyPlayerSession::volumeChanged 的调用。 | 已注释 | — |
 | [0x18dfc](0x18dfc.c) | `<EXTERNAL>::QListData::detach` | 通过过程链接表转发对 QListData::detach 的调用。 | 已注释 | — |
+| [0x18e08](0x18e08.c) | `plt__ZNK26QFunnyPlayerSessionPrivate8durationEv` | 0x1b4da 的过程链接表入口，通过槽 0x35114 转发到 QFunnyPlayerSessionPrivate::duration() const，本件定义在 0x1a690。 | 已注释、重点复核 | conditional 0x18e14 通过 PLT 间接跳转 重定位指向本件 0x1a690，实际绑定由动态链接器决定 |
 | [0x18e18](0x18e18.c) | `<EXTERNAL>::QTextStream::operator<<` | 通过过程链接表转发对 QTextStream::operator&lt;&lt; 的调用。 | 已注释 | — |
 | [0x18e24](0x18e24.c) | `QString::fromUtf8` | 通过过程链接表转发对 QString::fromUtf8 的调用。 | 已注释 | — |
 | [0x18e30](0x18e30.c) | `<EXTERNAL>::QString::QString` | 通过过程链接表转发对 QString::QString 的调用。 | 已注释 | — |
@@ -199,6 +200,7 @@
 | [0x19378](0x19378.c) | `QMap<QString,QVariant>::insert` | 通过过程链接表转发对 QMap::insert 的调用。 | 已注释 | — |
 | [0x19384](0x19384.c) | `<EXTERNAL>::QVariant::toUInt` | 通过过程链接表转发对 QVariant::toUInt 的调用。 | 已注释 | — |
 | [0x19390](0x19390.c) | `QFunnyMetaDataSession::updateSubtitleMetadata` | 通过过程链接表转发对 QFunnyMetaDataSession::updateSubtitleMetadata 的调用。 | 已注释 | — |
+| [0x1939c](0x1939c.c) | `plt__ZNK26QFunnyPlayerSessionPrivate8positionEv` | 0x1b4e6 的过程链接表入口，通过槽 0x352e8 转发到 QFunnyPlayerSessionPrivate::position() const，本件定义在 0x1a630。 | 已注释、重点复核 | conditional 0x193a8 通过 PLT 间接跳转 重定位指向本件 0x1a630，实际绑定由动态链接器决定 |
 | [0x193ac](0x193ac.c) | `<EXTERNAL>::QVariant::QVariant` | 通过过程链接表转发对 QVariant::QVariant 的调用。 | 已注释 | — |
 | [0x193b8](0x193b8.c) | `<EXTERNAL>::uchardet_handle_data` | 通过过程链接表转发对 uchardet\_handle\_data 的调用。 | 已注释 | — |
 | [0x193c4](0x193c4.c) | `<EXTERNAL>::QMetaObject::normalizedType` | 通过过程链接表转发对 QMetaObject::normalizedType 的调用。 | 已注释 | — |
@@ -333,9 +335,9 @@
 | [0x1b3d0](0x1b3d0.c) | `QFunnyPlayerSession::enableMessageWait` | QFunnyPlayerSession：启用 MessageWait。 | 已注释 | — |
 | [0x1b450](0x1b450.c) | `QFunnyPlayerSession::waitMessageDone` | 功能未能确认；可见对 QMessageLogger::debug、QMutex::lock 的调用。 | 待确认 | — |
 | [0x1b4d8](0x1b4d8.c) | `QFunnyPlayerSession::setVideoOutput` | 当前实现仅执行 Thumb BX LR，直接返回，未见业务操作。伪代码返回值的类型与含义待核。 | 已注释 | — |
-| [0x1b4da](0x1b4da.c) | `QFunnyPlayerSession::duration` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x1b4da](0x1b4da.c) | `QFunnyPlayerSession::duration` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x18e08 尾跳到 QFunnyPlayerSessionPrivate::duration() const，本件目标 0x1a690。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x1b4e0](0x1b4e0.c) | `QFunnyPlayerSession::state` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 8) + 0x2c) 的值。 | 已注释 | — |
-| [0x1b4e6](0x1b4e6.c) | `QFunnyPlayerSession::position` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x1b4e6](0x1b4e6.c) | `QFunnyPlayerSession::position` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x1939c 尾跳到 QFunnyPlayerSessionPrivate::position() const，本件目标 0x1a630。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x1b4ec](0x1b4ec.c) | `QFunnyPlayerSession::playbackRate` | 功能未能确认；可见对 QFunnyPlayerSessionPrivate::playbackRate 的调用。 | 待确认 | — |
 | [0x1b4f2](0x1b4f2.c) | `QFunnyPlayerSession::volume` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 8) + 0x70) 的值。 | 已注释 | — |
 | [0x1b4f8](0x1b4f8.c) | `QFunnyPlayerSession::isMuted` | QFunnyPlayerSession：判断是否为 Muted。 | 已注释 | — |

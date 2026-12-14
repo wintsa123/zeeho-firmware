@@ -5,11 +5,11 @@
   "language": "ARM:LE:32:v8",
   "image_base": "41e70000",
   "function_counts": {
-    "written": 1579,
+    "written": 1582,
     "external": 459,
-    "entries": 2038,
-    "functions": 1579,
-    "unconfirmed": 316,
+    "entries": 2041,
+    "functions": 1582,
+    "unconfirmed": 313,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -658,6 +658,26 @@
       "status": "written"
     },
     {
+      "address": "0x41e92278",
+      "name": "plt__ZN11BaseControl15keyReleaseEventEP9QKeyEvent",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x41e92278.c",
+      "sha256": "ed2278761733ed06f45a472f96a77f6a3f462debed80eed8fdc3a6e91f48ac84",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x41e94930 的 B.W 指向 0x41e92278，BX PC 在 0x41e9227c 切到 ARM，0x41e92284 经 0x41f05f88 的 R_ARM_JUMP_SLOT 转给 BaseControl::keyReleaseEvent(QKeyEvent*)，本件定义 0x41e97b30",
+      "control_flow_warning": true,
+      "flow_review": "0x41e92284 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x41e97b30，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe273ca8ce204fdbce5",
+      "arm_continuation": "0x41e9227c",
+      "target_address": "0x41e97b30"
+    },
+    {
       "address": "0x41e92298",
       "name": "~QDateTime",
       "block": ".plt",
@@ -1142,6 +1162,26 @@
       "relative_path": "functions/0x41e92520.c",
       "sha256": "8d46bf8cd16eb2efad67e6276fda8032215fe6708ccc378db98c8f07281c4378",
       "status": "written"
+    },
+    {
+      "address": "0x41e9252c",
+      "name": "plt__ZN18BaseControlPrivate13volumeChangedERK7QStringib",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x41e9252c.c",
+      "sha256": "e1ff1e855b9b53957a5d16b17d3cb48a8f9be17bd8d39fc98751ffb086b06bd0",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x41e97932 的 B.W 指向 0x41e9252c，BX PC 在 0x41e92530 切到 ARM，0x41e92538 经 0x41f06060 的 R_ARM_JUMP_SLOT 转给 BaseControlPrivate::volumeChanged(QString const&, int, bool)，本件定义 0x41e97818",
+      "control_flow_warning": true,
+      "flow_review": "0x41e92538 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x41e97818，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe273ca8ce228fbbce5",
+      "arm_continuation": "0x41e92530",
+      "target_address": "0x41e97818"
     },
     {
       "address": "0x41e9253c",
@@ -3112,6 +3152,26 @@
       "relative_path": "functions/0x41e92f50.c",
       "sha256": "1712f76af1ac28dd36948329332b256dc71012d21b99e14f9513322aec371e2d",
       "status": "written"
+    },
+    {
+      "address": "0x41e92f5c",
+      "name": "plt__ZN11BaseControl11nativeEventERK10QByteArrayPvPl",
+      "block": ".plt",
+      "mode": "Thumb",
+      "relative_path": "functions/0x41e92f5c.c",
+      "sha256": "36aa67b6dd423ed59dc9a97c61663713f73519950c97df299d33ea3970f5f806",
+      "status": "written",
+      "old_status": "new",
+      "source": "independent",
+      "reviewed": true,
+      "reason": "0x41e94936 的 B.W 指向 0x41e92f5c，BX PC 在 0x41e92f60 切到 ARM，0x41e92f68 经 0x41f063a8 的 R_ARM_JUMP_SLOT 转给 BaseControl::nativeEvent(QByteArray const&, void*, long*)，本件定义 0x41e987f0",
+      "control_flow_warning": true,
+      "flow_review": "0x41e92f68 通过 PLT 间接跳转",
+      "flow_status": "conditional",
+      "flow_evidence": "重定位指向本件 0x41e987f0，实际绑定由动态链接器决定",
+      "entry_bytes": "7847fde700c68fe273ca8ce240f4bce5",
+      "arm_continuation": "0x41e92f60",
+      "target_address": "0x41e987f0"
     },
     {
       "address": "0x41e92f6c",
@@ -7853,9 +7913,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseView::keyReleaseEvent",
       "relative_path": "functions/0x41e9492e.c",
-      "sha256": "d4b5cd1b69e551bb77c69d535e3193b5282e54d412d3d20ab9050e91c48eb78a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "64536e694db449efeef38946b4a34800831029894ae40d3f400f75555a7bccf4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x41e94930 的 B.W 指向 0x41e92278，BX PC 在 0x41e9227c 切到 ARM，0x41e92284 经 0x41f05f88 的 R_ARM_JUMP_SLOT 转给 BaseControl::keyReleaseEvent(QKeyEvent*)，本件定义 0x41e97b30"
     },
     {
       "address": "0x41e94934",
@@ -7864,9 +7925,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseView::nativeEvent",
       "relative_path": "functions/0x41e94934.c",
-      "sha256": "84fac7f5cb0c46b564a01fc51bfe1b1e67137bfa9deca613522c5b8e6f2980af",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "63b3005dc510562b1093747f57ca7fd7eb29b795e0605e044690ea62130f9e30",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x41e94936 的 B.W 指向 0x41e92f5c，BX PC 在 0x41e92f60 切到 ARM，0x41e92f68 经 0x41f063a8 的 R_ARM_JUMP_SLOT 转给 BaseControl::nativeEvent(QByteArray const&, void*, long*)，本件定义 0x41e987f0"
     },
     {
       "address": "0x41e9493a",
@@ -8828,9 +8890,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::volumeChanged",
       "relative_path": "functions/0x41e97930.c",
-      "sha256": "78827de508823326b56a98f126cf45e31025b936080e1917b777c816de143add",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cbc90d5a123d17c2bd54826ab2c3fc562e2f610df4cfc005537f6558dee2059d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x41e97932 的 B.W 指向 0x41e9252c，BX PC 在 0x41e92530 切到 ARM，0x41e92538 经 0x41f06060 的 R_ARM_JUMP_SLOT 转给 BaseControlPrivate::volumeChanged(QString const&, int, bool)，本件定义 0x41e97818"
     },
     {
       "address": "0x41e97938",

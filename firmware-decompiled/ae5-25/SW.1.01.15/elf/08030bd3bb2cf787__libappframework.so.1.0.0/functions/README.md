@@ -4,13 +4,13 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,130 · 未确认 217 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 20 · 已解释 0 · 剩余疑点 20
+正文 1,131 · 未确认 216 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 21 · 已解释 0 · 剩余疑点 21
 
-建议从 0x41f978e0 → 0x41f97b34 → 0x41f97b78 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x41f978e0 → 0x41fa5980 → 0x41f97b34 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
-[0x41f95ea4–0x41fa4e86](#range-0) · [0x41fa4e8a–0x41fa6bc0](#range-1000)
+[0x41f95ea4–0x41fa4e7a](#range-0) · [0x41fa4e86–0x41fa6bc0](#range-1000)
 
 <a id="range-0"></a>
 
@@ -67,6 +67,7 @@
 | [0x41f96108](0x41f96108.c) | `QSharedPointer<spappframework::ActivityManagerImpl>::~QSharedPointer` | 通过过程链接表转发对 QSharedPointer::\~QSharedPointer 的调用。 | 已注释 | — |
 | [0x41f96114](0x41f96114.c) | `spappframework::ActivityManagerImpl::setMainActivity` | 通过过程链接表转发对 spappframework::ActivityManagerImpl::setMainActivity 的调用。 | 已注释 | — |
 | [0x41f96120](0x41f96120.c) | `QString::toLocal8Bit` | 通过过程链接表转发对 QString::toLocal8Bit 的调用。 | 已注释 | — |
+| [0x41f9612c](0x41f9612c.c) | `plt__ZN14spappframework16AnimationPrivate4stopEv` | 0x41fa5980 的过程链接表入口，通过槽 0x41fbd8c8 转发到 spappframework::AnimationPrivate::stop()，本件定义在 0x41fa5974。 | 已注释、重点复核 | conditional 0x41f96138 通过 PLT 间接跳转 重定位指向本件 0x41fa5974，实际绑定由动态链接器决定 |
 | [0x41f9613c](0x41f9613c.c) | `spappframework::Thread::yield` | 通过过程链接表转发对 spappframework::Thread::yield 的调用。 | 已注释 | — |
 | [0x41f96158](0x41f96158.c) | `<EXTERNAL>::QHashData::allocateNode` | 通过过程链接表转发对 QHashData::allocateNode 的调用。 | 已注释 | — |
 | [0x41f96164](0x41f96164.c) | `spappframework::UIManagerIpml::initNotifyManager` | 通过过程链接表转发对 spappframework::UIManagerIpml::initNotifyManager 的调用。 | 已注释 | — |
@@ -1015,12 +1016,12 @@
 | [0x41fa4e14](0x41fa4e14.c) | `spappframework::UIManager::getMainAreaRect` | 功能未能确认；可见对 UIManagerIpml::self、UIManagerIpml::getMainAreaRect 的调用。 | 待确认 | — |
 | [0x41fa4e4e](0x41fa4e4e.c) | `spappframework::UIManager::getNotifyManagerObj` | UIManager：读取 NotifyManagerObj。 | 已注释 | — |
 | [0x41fa4e7a](0x41fa4e7a.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::Notify,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa4e82） |
-| [0x41fa4e86](0x41fa4e86.c) | `spappframework::NotifyEventInfo::getNotifyType` | NotifyEventInfo：读取 NotifyType。 | 已注释 | — |
 
 <a id="range-1000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
+| [0x41fa4e86](0x41fa4e86.c) | `spappframework::NotifyEventInfo::getNotifyType` | NotifyEventInfo：读取 NotifyType。 | 已注释 | — |
 | [0x41fa4e8a](0x41fa4e8a.c) | `spappframework::NotifyEventInfo::getTimeout` | NotifyEventInfo：读取 Timeout。 | 已注释 | — |
 | [0x41fa4e8e](0x41fa4e8e.c) | `spappframework::NotifyEventInfo::getDispPos` | NotifyEventInfo：读取 DispPos。 | 已注释 | — |
 | [0x41fa4e92](0x41fa4e92.c) | `spappframework::NotifyEventInfo::getParam` | NotifyEventInfo：读取 Param。 | 已注释 | — |
@@ -1070,7 +1071,7 @@
 | [0x41fa594c](0x41fa594c.c) | `spappframework::AnimationPrivate::start` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa596a） |
 | [0x41fa596e](0x41fa596e.c) | `spappframework::Animation::start` | 功能未能确认；可见对 AnimationPrivate::start 的调用。 | 待确认 | — |
 | [0x41fa5974](0x41fa5974.c) | `spappframework::AnimationPrivate::stop` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa597c） |
-| [0x41fa5980](0x41fa5980.c) | `spappframework::Animation::stop` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x41fa5980](0x41fa5980.c) | `spappframework::Animation::stop` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x41f9612c 尾跳到 spappframework::AnimationPrivate::stop()，本件目标 0x41fa5974。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x41fa5986](0x41fa5986.c) | `spappframework::AnimationPrivate::isRunning` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41fa598e） |
 | [0x41fa5992](0x41fa5992.c) | `spappframework::Animation::isRunning` | 将调用转交给 AnimationPrivate::isRunning。 | 已注释 | — |
 | [0x41fa5998](0x41fa5998.c) | `spappframework::AnimationPrivate::getAniAction` | AnimationPrivate：读取 AniAction。 | 已注释 | — |

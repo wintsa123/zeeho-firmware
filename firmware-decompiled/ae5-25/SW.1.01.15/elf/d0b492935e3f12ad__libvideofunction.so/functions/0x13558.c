@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x12d30 尾跳到 PE_VPP_DispFbGetAnchor，本件目标 0x15148。伪代码可能省略透传参数。
 // 名称：getDispFbAnchor
 // 地址：0x13558
 // 组件：libvideofunction.so

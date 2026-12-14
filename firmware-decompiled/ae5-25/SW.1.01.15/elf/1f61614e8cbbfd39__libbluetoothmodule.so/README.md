@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,292 · 未确认 305 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 18 · 已解释 0 · 剩余疑点 18
+正文 1,363 · 未确认 234 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 89 · 已解释 0 · 剩余疑点 89
 
 原件路径 `filesystems/spapp/lib/module/libbluetoothmodule.so`
 
@@ -17,8 +17,8 @@
 蓝牙设备与通话事件。以下功能依据静态注释推断。
 
 - [0x449c4](functions/0x449c4.c) 由 BlueToothModule::qt\_metacall（0x463a8）转入，按元方法编号分派调用，支持按信号指针反查编号，包含参数类型查询。
-- [0x34aac](functions/0x34aac.c) 检查蓝牙服务可用性，取已绑定设备列表并刷新在线设备状态。
-- [0x37698](functions/0x37698.c) 校验蓝牙设备后分派音频回调，在对应分支尝试加锁并更新播放状态。
+- [0x2b690](functions/0x2b690.c) 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x29fd4 尾跳到 BlueToothModuleImpl::BTIMPL\_Disconnect\_Profile\_Hfp(void\*)，本件目标 0x39c58。伪代码可能省略透传参数。
+- [0x2b696](functions/0x2b696.c) 从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2ae80 尾跳到 BlueToothModuleImpl::BTIMPL\_Disconnect\_Profile\_Pbapc(void\*)，本件目标 0x39d98。伪代码可能省略透传参数。
 
 ## 调用线索
 

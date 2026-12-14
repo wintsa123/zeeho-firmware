@@ -1,4 +1,4 @@
-// 功能：功能未能确认；无线连接接口 staDisconnect 通过 LAB_0002fb40 间接转交，实际处理方法待核。
+// 功能：从首参数 +0x7c 取出转发对象，保留 r1 至 r3，经 0x2fb3c 尾跳到 WifiControlPrivate::staDisconnect(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)，本件目标 0x54dac。伪代码可能省略透传参数。
 // 名称：staDisconnect
 // 地址：0x5668a
 // 组件：libapis.so.1.0.0

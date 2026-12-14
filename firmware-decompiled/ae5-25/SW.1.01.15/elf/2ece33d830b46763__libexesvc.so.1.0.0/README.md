@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 245 · 未确认 37 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 246 · 未确认 36 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spapp/lib/libexesvc.so.1.0.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\_FINI\_0、Destruct。以下功能依据静态注释推断。
+应用、系统库和驱动 · entry、isResumeMode、\_FINI\_0。以下功能依据静态注释推断。
 
 - [0x421e4e78](functions/0x421e4e78.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+- [0x421e5226](functions/0x421e5226.c) 从首参数 +0xc 取出转发对象，保留 r1 至 r3，经 0x421e4ba4 尾跳到 ExeSvcControl::isResumeMode()，本件目标 0x421e521e。伪代码可能省略透传参数。
 - [0x421e4efc](functions/0x421e4efc.c) ELF 退出清理，0x421fb434 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x421e4e20 调用 \_\_cxa\_finalize，再调用 0x421e4e9c 并将该字节置 1。
-- [0x421e4f40](functions/0x421e4f40.c) 原样返回传入的 param\_1。
 
 ## 调用线索
 

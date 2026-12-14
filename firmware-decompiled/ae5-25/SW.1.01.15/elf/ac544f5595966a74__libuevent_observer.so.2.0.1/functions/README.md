@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 124 · 未确认 22 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 126 · 未确认 20 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
-建议从 0x131b8 → 0x13134 → 0x1320c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1326e → 0x13274 → 0x131b8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -62,6 +62,7 @@
 | [0x13044](0x13044.c) | `<EXTERNAL>::uevent_kernel_multicast_recv` | 通过过程链接表转发对 uevent\_kernel\_multicast\_recv 的调用。 | 已注释 | — |
 | [0x13050](0x13050.c) | `<EXTERNAL>::android::VectorImpl::finish_vector` | 通过过程链接表转发对 android::VectorImpl::finish\_vector 的调用。 | 已注释 | — |
 | [0x1305c](0x1305c.c) | `android::sp<service_utils::EventLooper>::~sp` | 通过过程链接表转发对 android::sp::\~sp 的调用。 | 已注释 | — |
+| [0x13068](0x13068.c) | `plt__ZN13service_utils11EventLooper4stopEv` | 0x13274 的过程链接表入口，通过槽 0x250c4 转发到 service\_utils::EventLooper::stop()，本件定义在 0x13944。 | 已注释、重点复核 | conditional 0x13074 通过 PLT 间接跳转 重定位指向本件 0x13944，实际绑定由动态链接器决定 |
 | [0x13078](0x13078.c) | `<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl` | 通过过程链接表转发对 android::SortedVectorImpl::SortedVectorImpl 的调用。 | 已注释 | — |
 | [0x13084](0x13084.c) | `android::sp<service_utils::UeventObserverNotifier>::sp` | 通过过程链接表转发对 android::sp::sp 的调用。 | 已注释 | — |
 | [0x13090](0x13090.c) | `service_utils::UeventObserver::~UeventObserver` | 通过过程链接表转发对 service\_utils::UeventObserver::\~UeventObserver 的调用。 | 已注释 | — |
@@ -74,6 +75,7 @@
 | [0x130f4](0x130f4.c) | `service_utils::EventLooper::EventLooper` | 通过过程链接表转发对 service\_utils::EventLooper::EventLooper 的调用。 | 已注释 | — |
 | [0x13100](0x13100.c) | `<EXTERNAL>::strcmp` | 通过过程链接表转发对 strcmp 的调用。 | 已注释 | — |
 | [0x1310c](0x1310c.c) | `<EXTERNAL>::__errno_location` | 通过过程链接表转发对 \_\_errno\_location 的调用。 | 已注释 | — |
+| [0x13118](0x13118.c) | `plt__ZN13service_utils11EventLooper5startEv` | 0x1326e 的过程链接表入口，通过槽 0x250fc 转发到 service\_utils::EventLooper::start()，本件定义在 0x13924。 | 已注释、重点复核 | conditional 0x13124 通过 PLT 间接跳转 重定位指向本件 0x13924，实际绑定由动态链接器决定 |
 | [0x13128](0x13128.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
 | [0x13134](0x13134.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x13158](0x13158.c) | `FUN_00013158` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -85,8 +87,8 @@
 | [0x13234](0x13234.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x13248](0x13248.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_compare` | 功能未能确认。 | 待确认 | — |
 | [0x13260](0x13260.c) | `android::Mutex::Autolock::~Autolock` | 析构 Autolock 对象。 | 已注释 | — |
-| [0x1326e](0x1326e.c) | `service_utils::UeventObserver::start` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x13274](0x13274.c) | `service_utils::UeventObserver::stop` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x1326e](0x1326e.c) | `service_utils::UeventObserver::start` | 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x13118 尾跳到 service\_utils::EventLooper::start()，本件目标 0x13924。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
+| [0x13274](0x13274.c) | `service_utils::UeventObserver::stop` | 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x13068 尾跳到 service\_utils::EventLooper::stop()，本件目标 0x13944。伪代码可能省略透传参数。 | 已注释、指令复核、重点复核 | — |
 | [0x1327a](0x1327a.c) | `android::sp<service_utils::Uevent>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x13294](0x13294.c) | `android::sp<service_utils::EventLooper>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x132ae](0x132ae.c) | `android::sp<android::Looper>::~sp` | 析构 sp 对象。 | 已注释 | — |

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙模块接口 btGetHfpConnectionState 通过 LAB_0002add8 间接转交，实际处理方法待核。
+// 功能：从首参数 +0x5c 取出转发对象，保留 r1 至 r3，经 0x2add4 尾跳到 BlueToothModuleImpl::BTIMPL_GetHfpConnectionState(void*)，本件目标 0x3b420。伪代码可能省略透传参数。
 // 名称：btGetHfpConnectionState
 // 地址：0x2b708
 // 组件：libbluetoothmodule.so
