@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 194 · 未确认 35 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 194 · 未确认 34 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/gst-inspect-1.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\_init。以下功能依据静态注释推断。
+应用、系统库和驱动 · entry、\_FINI\_0、\_init。以下功能依据静态注释推断。
 
 - [0xae64](functions/0xae64.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0xaf3c](functions/0xaf3c.c) ELF 退出清理，0x19660 标记非零时直接返回，否则调用 0xaec4 并将该字节置 1。
 - [0xa718](functions/0xa718.c) 调用 FUN\_0000aea0 并返回其结果。
-- [0xaea0](functions/0xaea0.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 
 ## 调用线索
 

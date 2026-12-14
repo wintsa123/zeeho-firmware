@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 19,110 · 未确认 7,970 · 截断正文 149 · 无正文 108 · 候选 1,686 · 原始警告 216 · 已解释 0 · 剩余疑点 216
+正文 19,110 · 未确认 7,969 · 截断正文 149 · 无正文 108 · 候选 1,686 · 原始警告 216 · 已解释 0 · 剩余疑点 216
 
 原件路径 `filesystems/spsdk/lib/libGbtsTask.so`
 

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 29 · 未确认 7 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 29 · 未确认 6 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/bin/dfbdumpinput`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\_DT\_INIT、\_INIT\_1。以下功能依据静态注释推断。
+应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT。以下功能依据静态注释推断。
 
 - [0x10b94](functions/0x10b94.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x10c90](functions/0x10c90.c) ELF 退出清理，0x22080 标记非零时直接返回，否则调用 0x10c40 并将该字节置 1。
 - [0x107cc](functions/0x107cc.c) 将调用转交给 FUN\_00010c1c，不传入参数。
-- [0x10b84](functions/0x10b84.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 
-[0x107cc](functions/0x107cc.c) → [0x10c1c](functions/0x10c1c.c) · [0x108c0](functions/0x108c0.c) → [0x10cac](functions/0x10cac.c) · [0x108c0](functions/0x108c0.c) → [0x10d58](functions/0x10d58.c) · [0x10c90](functions/0x10c90.c) → [0x10c40](functions/0x10c40.c) · [0x11014](functions/0x11014.c) → [0x107cc](functions/0x107cc.c)
+[0x107cc](functions/0x107cc.c) → [0x10c1c](functions/0x10c1c.c) · [0x10c90](functions/0x10c90.c) → [0x10c40](functions/0x10c40.c) · [0x108c0](functions/0x108c0.c) → [0x10cac](functions/0x10cac.c) · [0x108c0](functions/0x108c0.c) → [0x10d58](functions/0x10d58.c) · [0x11014](functions/0x11014.c) → [0x107cc](functions/0x107cc.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

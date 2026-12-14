@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 492 · 未确认 228 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
+正文 492 · 未确认 227 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
 
 原件路径 `filesystems/spsdk/lib/libprotobuf-lite.so.8.0.0`
 
@@ -16,13 +16,13 @@
 
 Protobuf 消息编解码。以下功能依据静态注释推断。
 
+- [0x1b948](functions/0x1b948.c) ELF 退出清理，0x373c4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1b85c 调用 \_\_cxa\_finalize，再调用 0x1b8e8 并将该字节置 1。
 - [0x1b98c](functions/0x1b98c.c) 直接返回，伪代码中未见其他操作。
 - [0x1b990](functions/0x1b990.c) 读取并返回 this 偏移 0xc 处的字段。
-- [0x1b994](functions/0x1b994.c) 调用 fprintf 向文件流写入格式化内容；调用 fflush 刷新流缓冲区。
 
 ## 调用线索
 
-[0x1af04](functions/0x1af04.c) → [0x1b8c4](functions/0x1b8c4.c) · [0x1b094](functions/0x1b094.c) → [0x2389c](functions/0x2389c.c) · [0x1b11c](functions/0x1b11c.c) → [0x2380c](functions/0x2380c.c) · [0x1b548](functions/0x1b548.c) → [0x239d8](functions/0x239d8.c) · [0x1b594](functions/0x1b594.c) → [0x23864](functions/0x23864.c)
+[0x1b948](functions/0x1b948.c) → [0x1b8e8](functions/0x1b8e8.c) · [0x1af04](functions/0x1af04.c) → [0x1b8c4](functions/0x1b8c4.c) · [0x1b094](functions/0x1b094.c) → [0x2389c](functions/0x2389c.c) · [0x1b11c](functions/0x1b11c.c) → [0x2380c](functions/0x2380c.c) · [0x1b548](functions/0x1b548.c) → [0x239d8](functions/0x239d8.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

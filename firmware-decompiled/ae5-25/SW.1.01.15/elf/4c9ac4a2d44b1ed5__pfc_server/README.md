@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 38 · 未确认 3 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 38 · 未确认 2 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/pfc_server`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\~sp、\~sp。以下功能依据静态注释推断。
+应用、系统库和驱动 · entry、\_FINI\_0、\~sp。以下功能依据静态注释推断。
 
 - [0x1108c](functions/0x1108c.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x11130](functions/0x11130.c) ELF 退出清理，0x2207c 标记非零时直接返回，否则调用 0x110e0 并将该字节置 1。
 - [0x11156](functions/0x11156.c) 析构 sp 对象。
-- [0x11170](functions/0x11170.c) 析构 sp 对象。
 
 ## 调用线索
 
-[0x10c38](functions/0x10c38.c) → [0x110bc](functions/0x110bc.c) · [0x11130](functions/0x11130.c) → [0x110e0](functions/0x110e0.c) · [0x111a4](functions/0x111a4.c) → [0x10c38](functions/0x10c38.c)
+[0x11130](functions/0x11130.c) → [0x110e0](functions/0x110e0.c) · [0x10c38](functions/0x10c38.c) → [0x110bc](functions/0x110bc.c) · [0x111a4](functions/0x111a4.c) → [0x10c38](functions/0x10c38.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

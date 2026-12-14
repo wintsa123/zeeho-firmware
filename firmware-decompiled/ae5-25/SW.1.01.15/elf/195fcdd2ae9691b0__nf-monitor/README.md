@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 30 · 未确认 2 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 30 · 未确认 1 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/nf-monitor`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\_DT\_INIT。以下功能依据静态注释推断。
+应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT。以下功能依据静态注释推断。
 
 - [0x10aec](functions/0x10aec.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x10b90](functions/0x10b90.c) ELF 退出清理，0x2107c 标记非零时直接返回，否则调用 0x10b40 并将该字节置 1。
 - [0x1085c](functions/0x1085c.c) 将调用转交给 FUN\_00010b1c，不传入参数。
-- [0x10978](functions/0x10978.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
 
 ## 调用线索
 

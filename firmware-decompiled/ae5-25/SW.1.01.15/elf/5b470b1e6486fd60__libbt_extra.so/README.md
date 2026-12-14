@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 287 · 未确认 128 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 33 · 已解释 0 · 剩余疑点 33
+正文 287 · 未确认 127 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 33 · 已解释 0 · 剩余疑点 33
 
 原件路径 `filesystems/spsdk/lib/libbt_extra.so`
 
@@ -16,13 +16,13 @@
 
 蓝牙服务。以下功能依据静态注释推断。
 
+- [0x14cf4](functions/0x14cf4.c) ELF 退出清理，0x2c300 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x14c48 调用 \_\_cxa\_finalize，再调用 0x14c94 并将该字节置 1。
 - [0x14c70](functions/0x14c70.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x15080](functions/0x15080.c) 将调用转交给 ISettingSourceAdaptee::impl\_setInputDestination。
-- [0x15088](functions/0x15088.c) 将调用转交给 ISettingSourceAdaptee::impl\_setOutPutSource。
 
 ## 调用线索
 
-[0x14600](functions/0x14600.c) → [0x14c70](functions/0x14c70.c) · [0x14cf4](functions/0x14cf4.c) → [0x14c94](functions/0x14c94.c) · [0x18238](functions/0x18238.c) → [0x18124](functions/0x18124.c) · [0x18238](functions/0x18238.c) → [0x18164](functions/0x18164.c) · [0x182c0](functions/0x182c0.c) → [0x18124](functions/0x18124.c)
+[0x14cf4](functions/0x14cf4.c) → [0x14c94](functions/0x14c94.c) · [0x14600](functions/0x14600.c) → [0x14c70](functions/0x14c70.c) · [0x18238](functions/0x18238.c) → [0x18124](functions/0x18124.c) · [0x18238](functions/0x18238.c) → [0x18164](functions/0x18164.c) · [0x182c0](functions/0x182c0.c) → [0x18124](functions/0x18124.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

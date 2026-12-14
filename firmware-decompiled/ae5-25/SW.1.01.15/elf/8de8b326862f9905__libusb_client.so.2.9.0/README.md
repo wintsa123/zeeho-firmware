@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 163 · 未确认 6 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 31 · 已解释 0 · 剩余疑点 31
+正文 163 · 未确认 5 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 31 · 已解释 0 · 剩余疑点 31
 
 原件路径 `filesystems/spsdk/lib/libusb_client.so.2.9.0`
 
@@ -16,13 +16,13 @@
 
 USB 服务。以下功能依据静态注释推断。
 
+- [0x14030](functions/0x14030.c) ELF 退出清理，0x2610c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x13e80 调用 \_\_cxa\_finalize，再调用 0x13fd0 并将该字节置 1。
 - [0x14074](functions/0x14074.c) 通过表中偏移 0x10 处的函数指针转发调用。
 - [0x14084](functions/0x14084.c) 将调用转交给 startup，不传入参数。
-- [0x14098](functions/0x14098.c) 通过表中偏移 0x14 处的函数指针转发调用。
 
 ## 调用线索
 
-[0x13c34](functions/0x13c34.c) → [0x13fac](functions/0x13fac.c) · [0x14030](functions/0x14030.c) → [0x13fd0](functions/0x13fd0.c) · [0x14b0c](functions/0x14b0c.c) → [0x1484c](functions/0x1484c.c) · [0x14d58](functions/0x14d58.c) → [0x1484c](functions/0x1484c.c)
+[0x14030](functions/0x14030.c) → [0x13fd0](functions/0x13fd0.c) · [0x13c34](functions/0x13c34.c) → [0x13fac](functions/0x13fac.c) · [0x14b0c](functions/0x14b0c.c) → [0x1484c](functions/0x1484c.c) · [0x14d58](functions/0x14d58.c) → [0x1484c](functions/0x1484c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

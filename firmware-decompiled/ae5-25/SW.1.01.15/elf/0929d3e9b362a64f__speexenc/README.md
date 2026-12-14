@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 88 · 未确认 21 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 88 · 未确认 20 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spsdk/bin/speexenc`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\_init。以下功能依据静态注释推断。
+应用、系统库和驱动 · entry、\_FINI\_0、\_init。以下功能依据静态注释推断。
 
 - [0x927c](functions/0x927c.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x9354](functions/0x9354.c) ELF 退出清理，0x173ac 标记非零时直接返回，否则调用 0x92dc 并将该字节置 1。
 - [0x8fc8](functions/0x8fc8.c) 调用 FUN\_000092b8 并返回其结果。
-- [0x92b8](functions/0x92b8.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 
 ## 调用线索
 

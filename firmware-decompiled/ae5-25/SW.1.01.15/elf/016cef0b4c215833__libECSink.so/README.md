@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 2,519 · 未确认 155 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 2,519 · 未确认 154 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libECSink.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、ECIntegration、\~ECIntegration。以下功能依据静态注释推断。
+应用、系统库和驱动 · \_FINI\_0、entry、ECIntegration。以下功能依据静态注释推断。
 
+- [0x4e188](functions/0x4e188.c) ELF 退出清理，0x76380 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x4dfd8 调用 \_\_cxa\_finalize，再调用 0x4e128 并将该字节置 1。
 - [0x4e104](functions/0x4e104.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x4e1f8](functions/0x4e1f8.c) 构造 ECIntegration 对象。
-- [0x4e634](functions/0x4e634.c) 析构 ECIntegration 对象。
 
 ## 调用线索
 
-[0x4aad8](functions/0x4aad8.c) → [0x4e104](functions/0x4e104.c) · [0x4e188](functions/0x4e188.c) → [0x4e128](functions/0x4e128.c) · [0x4f5cc](functions/0x4f5cc.c) → [0x4e1cc](functions/0x4e1cc.c) · [0x4f5cc](functions/0x4f5cc.c) → [0x4f580](functions/0x4f580.c) · [0x4f5cc](functions/0x4f5cc.c) → [0x4f51a](functions/0x4f51a.c)
+[0x4e188](functions/0x4e188.c) → [0x4e128](functions/0x4e128.c) · [0x4aad8](functions/0x4aad8.c) → [0x4e104](functions/0x4e104.c) · [0x4f5cc](functions/0x4f5cc.c) → [0x4e1cc](functions/0x4e1cc.c) · [0x4f5cc](functions/0x4f5cc.c) → [0x4f580](functions/0x4f580.c) · [0x4f5cc](functions/0x4f5cc.c) → [0x4f51a](functions/0x4f51a.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

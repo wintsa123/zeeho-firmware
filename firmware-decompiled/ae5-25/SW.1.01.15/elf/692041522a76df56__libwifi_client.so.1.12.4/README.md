@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 213 · 未确认 15 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 213 · 未确认 14 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libwifi_client.so.1.12.4`
 
@@ -16,13 +16,13 @@
 
 无线网络。以下功能依据静态注释推断。
 
+- [0x1618c](functions/0x1618c.c) ELF 退出清理，0x2c188 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x160c0 调用 \_\_cxa\_finalize，再调用 0x1612c 并将该字节置 1。
 - [0x161dc](functions/0x161dc.c) 析构 sp 对象。
 - [0x162a4](functions/0x162a4.c) 析构 ServiceItem 对象。
-- [0x162ac](functions/0x162ac.c) 析构 ServiceItem 对象。
 
 ## 调用线索
 
-[0x15d78](functions/0x15d78.c) → [0x16108](functions/0x16108.c) · [0x1618c](functions/0x1618c.c) → [0x1612c](functions/0x1612c.c) · [0x16644](functions/0x16644.c) → [0x16212](functions/0x16212.c) · [0x1664e](functions/0x1664e.c) → [0x16212](functions/0x16212.c) · [0x168e4](functions/0x168e4.c) → [0x167a4](functions/0x167a4.c)
+[0x1618c](functions/0x1618c.c) → [0x1612c](functions/0x1612c.c) · [0x15d78](functions/0x15d78.c) → [0x16108](functions/0x16108.c) · [0x16644](functions/0x16644.c) → [0x16212](functions/0x16212.c) · [0x1664e](functions/0x1664e.c) → [0x16212](functions/0x16212.c) · [0x168e4](functions/0x168e4.c) → [0x167a4](functions/0x167a4.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

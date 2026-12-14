@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 520 · 未确认 267 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 520 · 未确认 266 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x239b4 → 0x239d0 → 0x239d4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x23970 → 0x239b4 → 0x239d0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -146,7 +146,7 @@
 | [0x238ec](0x238ec.c) | `FUN_000238ec` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x23910](0x23910.c) | `FUN_00023910` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2393c](0x2393c.c) | `FUN_0002393c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x23970](0x23970.c) | `_FINI_0` | 功能未能确认；函数体调用了 FUN\_00023910。 | 待确认 | — |
+| [0x23970](0x23970.c) | `_FINI_0` | ELF 退出清理，0x4548c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x237fc 调用 \_\_cxa\_finalize，再调用 0x23910 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
 | [0x239b0](0x239b0.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x239b4](0x239b4.c) | `spfileplayer::IFilePlayerCallback::getInterfaceDescriptor` | IFilePlayerCallback：读取 InterfaceDescriptor。 | 已注释 | — |
 | [0x239d0](0x239d0.c) | `android::BpInterface<spfileplayer::IFilePlayerCallback>::onAsBinder` | BpInterface：处理 AsBinder 事件。 | 已注释 | — |

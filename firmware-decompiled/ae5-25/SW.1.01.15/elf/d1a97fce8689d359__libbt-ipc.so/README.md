@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 459 · 未确认 238 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 459 · 未确认 237 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spsdk/lib/libbt-ipc.so`
 
@@ -16,13 +16,13 @@
 
 蓝牙服务。以下功能依据静态注释推断。
 
+- [0x1610c](functions/0x1610c.c) ELF 退出清理，0x3e468 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x15fe4 调用 \_\_cxa\_finalize，再调用 0x160a8 并将该字节置 1。
 - [0x16178](functions/0x16178.c) 直接返回，伪代码中未见其他操作。
 - [0x1640c](functions/0x1640c.c) 设置 snd\_acl\_disconnect\_by\_addr。
-- [0x16480](functions/0x16480.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 
-[0x15888](functions/0x15888.c) → [0x16084](functions/0x16084.c) · [0x1610c](functions/0x1610c.c) → [0x160a8](functions/0x160a8.c) · [0x20b88](functions/0x20b88.c) → [0x29478](functions/0x29478.c) · [0x27074](functions/0x27074.c) → [0x211c4](functions/0x211c4.c)
+[0x1610c](functions/0x1610c.c) → [0x160a8](functions/0x160a8.c) · [0x15888](functions/0x15888.c) → [0x16084](functions/0x16084.c) · [0x20b88](functions/0x20b88.c) → [0x29478](functions/0x29478.c) · [0x27074](functions/0x27074.c) → [0x211c4](functions/0x211c4.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

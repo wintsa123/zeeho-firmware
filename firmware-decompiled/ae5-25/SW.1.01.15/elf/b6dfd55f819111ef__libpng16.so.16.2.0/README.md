@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 604 · 未确认 446 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 14 · 已解释 0 · 剩余疑点 14
+正文 604 · 未确认 445 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 14 · 已解释 0 · 剩余疑点 14
 
 原件路径 `filesystems/spsdk/lib/libpng16.so.16.2.0`
 
@@ -16,13 +16,13 @@
 
 PNG 图像编解码。以下功能依据静态注释推断。
 
+- [0x1481c](functions/0x1481c.c) ELF 退出清理，0x3c2a0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1409c 调用 \_\_cxa\_finalize，再调用 0x147bc 并将该字节置 1。
 - [0x14798](functions/0x14798.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x1537c](functions/0x1537c.c) 将调用转交给 png\_get\_header\_ver，不传入参数。
-- [0x153ec](functions/0x153ec.c) 直接返回常量 0x296a。
 
 ## 调用线索
 
-[0x14034](functions/0x14034.c) → [0x14798](functions/0x14798.c) · [0x1481c](functions/0x1481c.c) → [0x147bc](functions/0x147bc.c) · [0x14930](functions/0x14930.c) → [0x27150](functions/0x27150.c) · [0x1496c](functions/0x1496c.c) → [0x14860](functions/0x14860.c) · [0x14ab2](functions/0x14ab2.c) → [0x17224](functions/0x17224.c)
+[0x1481c](functions/0x1481c.c) → [0x147bc](functions/0x147bc.c) · [0x14034](functions/0x14034.c) → [0x14798](functions/0x14798.c) · [0x14930](functions/0x14930.c) → [0x27150](functions/0x27150.c) · [0x1496c](functions/0x1496c.c) → [0x14860](functions/0x14860.c) · [0x14ab2](functions/0x14ab2.c) → [0x17224](functions/0x17224.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

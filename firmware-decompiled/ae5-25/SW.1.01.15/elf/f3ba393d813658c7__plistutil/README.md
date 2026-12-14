@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 41 · 未确认 3 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 41 · 未确认 2 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/plistutil`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\_DT\_INIT。以下功能依据静态注释推断。
+应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT。以下功能依据静态注释推断。
 
 - [0x10ff4](functions/0x10ff4.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x11098](functions/0x11098.c) ELF 退出清理，0x220a0 标记非零时直接返回，否则调用 0x11048 并将该字节置 1。
 - [0x10950](functions/0x10950.c) 将调用转交给 FUN\_00011024，不传入参数。
-- [0x11024](functions/0x11024.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 
 ## 调用线索
 

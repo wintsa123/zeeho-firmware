@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 113 · 未确认 79 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 113 · 未确认 78 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/rootfs/lib/libatomic.so.1.2.0`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、atomic\_thread\_fence、atomic\_signal\_fence。以下功能依据静态注释推断。
+应用、系统库和驱动 · \_FINI\_0、entry、atomic\_thread\_fence。以下功能依据静态注释推断。
 
+- [0x11708](functions/0x11708.c) ELF 退出清理，0x25080 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x11574 调用 \_\_cxa\_finalize，再调用 0x116a8 并将该字节置 1。
 - [0x11684](functions/0x11684.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x11fbc](functions/0x11fbc.c) 执行内存屏障（DataMemoryBarrier）。
-- [0x11fc4](functions/0x11fc4.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 
-[0x11538](functions/0x11538.c) → [0x11684](functions/0x11684.c) · [0x11708](functions/0x11708.c) → [0x116a8](functions/0x116a8.c) · [0x11c50](functions/0x11c50.c) → [0x11bac](functions/0x11bac.c)
+[0x11708](functions/0x11708.c) → [0x116a8](functions/0x116a8.c) · [0x11538](functions/0x11538.c) → [0x11684](functions/0x11684.c) · [0x11c50](functions/0x11c50.c) → [0x11bac](functions/0x11bac.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

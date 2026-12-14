@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 790 · 未确认 149 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 45 · 已解释 0 · 剩余疑点 45
+正文 790 · 未确认 148 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 45 · 已解释 0 · 剩余疑点 45
 
 原件路径 `filesystems/spsdk/lib/libusb_common.so.2.9.0`
 
@@ -16,13 +16,13 @@
 
 USB 服务。以下功能依据静态注释推断。
 
+- [0x288dc](functions/0x288dc.c) ELF 退出清理，0x48454 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x28728 调用 \_\_cxa\_finalize，再调用 0x2887c 并将该字节置 1。
 - [0x28920](functions/0x28920.c) IUsbManager：读取 InterfaceDescriptor。
 - [0x2898c](functions/0x2898c.c) BnUsbManager：检查 AoaModeSupport。
-- [0x28a2e](functions/0x28a2e.c) BnUsbManager：设置 AutoAppleRoleSwitch。
 
 ## 调用线索
 
-[0x27de4](functions/0x27de4.c) → [0x28858](functions/0x28858.c) · [0x288dc](functions/0x288dc.c) → [0x2887c](functions/0x2887c.c) · [0x2a5ac](functions/0x2a5ac.c) → [0x2a580](functions/0x2a580.c) · [0x2acf0](functions/0x2acf0.c) → [0x2a4a0](functions/0x2a4a0.c) · [0x2adb0](functions/0x2adb0.c) → [0x2acf0](functions/0x2acf0.c)
+[0x288dc](functions/0x288dc.c) → [0x2887c](functions/0x2887c.c) · [0x27de4](functions/0x27de4.c) → [0x28858](functions/0x28858.c) · [0x2a5ac](functions/0x2a5ac.c) → [0x2a580](functions/0x2a580.c) · [0x2acf0](functions/0x2acf0.c) → [0x2a4a0](functions/0x2a4a0.c) · [0x2adb0](functions/0x2adb0.c) → [0x2acf0](functions/0x2acf0.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

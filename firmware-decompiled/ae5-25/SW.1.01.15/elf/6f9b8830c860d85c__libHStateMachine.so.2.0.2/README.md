@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 391 · 未确认 86 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 391 · 未确认 85 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libHStateMachine.so.2.0.2`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\~base、enter。以下功能依据静态注释推断。
+应用、系统库和驱动 · \_FINI\_0、entry、\~base。以下功能依据静态注释推断。
 
+- [0x18a44](functions/0x18a44.c) ELF 退出清理，0x2f334 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x18954 调用 \_\_cxa\_finalize，再调用 0x189e4 并将该字节置 1。
 - [0x189c0](functions/0x189c0.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x18a88](functions/0x18a88.c) 析构 base 对象。
-- [0x18a8a](functions/0x18a8a.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 
-[0x180ec](functions/0x180ec.c) → [0x189c0](functions/0x189c0.c) · [0x18984](functions/0x18984.c) → [0x1aca8](functions/0x1aca8.c) · [0x18a44](functions/0x18a44.c) → [0x189e4](functions/0x189e4.c) · [0x18b70](functions/0x18b70.c) → [0x18b2a](functions/0x18b2a.c) · [0x18b84](functions/0x18b84.c) → [0x18b2a](functions/0x18b2a.c)
+[0x18a44](functions/0x18a44.c) → [0x189e4](functions/0x189e4.c) · [0x180ec](functions/0x180ec.c) → [0x189c0](functions/0x189c0.c) · [0x18984](functions/0x18984.c) → [0x1aca8](functions/0x1aca8.c) · [0x18b70](functions/0x18b70.c) → [0x18b2a](functions/0x18b2a.c) · [0x18b84](functions/0x18b84.c) → [0x18b2a](functions/0x18b2a.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

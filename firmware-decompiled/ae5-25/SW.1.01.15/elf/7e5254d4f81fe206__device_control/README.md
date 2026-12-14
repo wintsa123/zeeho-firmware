@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 66 · 未确认 17 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 66 · 未确认 16 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/device_control`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\~Vector、\~Vector。以下功能依据静态注释推断。
+应用、系统库和驱动 · entry、\_FINI\_0、\~Vector。以下功能依据静态注释推断。
 
 - [0x11ef8](functions/0x11ef8.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x11f9c](functions/0x11f9c.c) ELF 退出清理，0x240c4 标记非零时直接返回，否则调用 0x11f4c 并将该字节置 1。
 - [0x121d4](functions/0x121d4.c) 析构 Vector 对象。
-- [0x121fc](functions/0x121fc.c) 析构 Vector 对象。
 
 ## 调用线索
 
-[0x11894](functions/0x11894.c) → [0x11f28](functions/0x11f28.c) · [0x11a70](functions/0x11a70.c) → [0x1215c](functions/0x1215c.c) · [0x11a70](functions/0x11a70.c) → [0x1227c](functions/0x1227c.c) · [0x11a70](functions/0x11a70.c) → [0x12254](functions/0x12254.c) · [0x11a70](functions/0x11a70.c) → [0x122fc](functions/0x122fc.c)
+[0x11f9c](functions/0x11f9c.c) → [0x11f4c](functions/0x11f4c.c) · [0x11894](functions/0x11894.c) → [0x11f28](functions/0x11f28.c) · [0x11a70](functions/0x11a70.c) → [0x1215c](functions/0x1215c.c) · [0x11a70](functions/0x11a70.c) → [0x1227c](functions/0x1227c.c) · [0x11a70](functions/0x11a70.c) → [0x12254](functions/0x12254.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

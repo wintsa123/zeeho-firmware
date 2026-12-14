@@ -9,7 +9,7 @@
     "external": 155,
     "entries": 349,
     "functions": 194,
-    "unconfirmed": 35,
+    "unconfirmed": 34,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1577,9 +1577,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xaf3c.c",
-      "sha256": "d40daa71292cf2c53ccca3dbbebf1bf13530fd57fb77117e388ec39a68fc9783",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c21d8befb6572db971bdad6b3ccaac6ae8b3a98281d685276c0541d2d2ce2e5c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": ".fini_array 首项 0x19284 存放 0xaf3c，装载偏移 0x0，ARM。0xaf50 调用 0xaec4，0xaf58 写回标记，0xaf5c 恢复 PC"
     },
     {
       "address": "0xaf64",

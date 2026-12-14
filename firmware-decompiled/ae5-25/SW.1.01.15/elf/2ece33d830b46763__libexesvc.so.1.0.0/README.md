@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 245 · 未确认 38 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 245 · 未确认 37 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spapp/lib/libexesvc.so.1.0.0`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、Destruct、Destruct。以下功能依据静态注释推断。
+应用、系统库和驱动 · entry、\_FINI\_0、Destruct。以下功能依据静态注释推断。
 
 - [0x421e4e78](functions/0x421e4e78.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+- [0x421e4efc](functions/0x421e4efc.c) ELF 退出清理，0x421fb434 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x421e4e20 调用 \_\_cxa\_finalize，再调用 0x421e4e9c 并将该字节置 1。
 - [0x421e4f40](functions/0x421e4f40.c) 原样返回传入的 param\_1。
-- [0x421e4f4a](functions/0x421e4f4a.c) 原样返回传入的 param\_1。
 
 ## 调用线索
 
-[0x421e468c](functions/0x421e468c.c) → [0x421e4e78](functions/0x421e4e78.c) · [0x421e46ac](functions/0x421e46ac.c) → [0x421e58e4](functions/0x421e58e4.c) · [0x421e4efc](functions/0x421e4efc.c) → [0x421e4e9c](functions/0x421e4e9c.c) · [0x421e531e](functions/0x421e531e.c) → [0x421e5302](functions/0x421e5302.c) · [0x421e56ba](functions/0x421e56ba.c) → [0x421e5674](functions/0x421e5674.c)
+[0x421e4efc](functions/0x421e4efc.c) → [0x421e4e9c](functions/0x421e4e9c.c) · [0x421e468c](functions/0x421e468c.c) → [0x421e4e78](functions/0x421e4e78.c) · [0x421e46ac](functions/0x421e46ac.c) → [0x421e58e4](functions/0x421e58e4.c) · [0x421e531e](functions/0x421e531e.c) → [0x421e5302](functions/0x421e5302.c) · [0x421e56ba](functions/0x421e56ba.c) → [0x421e5674](functions/0x421e5674.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

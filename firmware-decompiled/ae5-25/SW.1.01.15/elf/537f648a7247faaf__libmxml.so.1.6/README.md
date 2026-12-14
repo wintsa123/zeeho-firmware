@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 165 · 未确认 98 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 165 · 未确认 97 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libmxml.so.1.6`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · mxmlLoadFd、mxmlLoadFile、mxmlSAXLoadFd。以下功能依据静态注释推断。
+应用、系统库和驱动 · \_FINI\_0、mxmlLoadFd、mxmlLoadFile。以下功能依据静态注释推断。
 
+- [0x12458](functions/0x12458.c) ELF 退出清理，0x2710c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x12134 调用 \_\_cxa\_finalize，再调用 0x123f8 并将该字节置 1。
 - [0x14228](functions/0x14228.c) 将调用转交给 FUN\_00012f48，不传入参数。
 - [0x14258](functions/0x14258.c) 将调用转交给 FUN\_00012f48，不传入参数。
-- [0x143e8](functions/0x143e8.c) 将调用转交给 FUN\_00012f48，不传入参数。
 
 ## 调用线索
 
-[0x14228](functions/0x14228.c) → [0x12f48](functions/0x12f48.c) · [0x14258](functions/0x14258.c) → [0x12f48](functions/0x12f48.c) · [0x143e8](functions/0x143e8.c) → [0x12f48](functions/0x12f48.c) · [0x120d0](functions/0x120d0.c) → [0x123d4](functions/0x123d4.c) · [0x12458](functions/0x12458.c) → [0x123f8](functions/0x123f8.c)
+[0x12458](functions/0x12458.c) → [0x123f8](functions/0x123f8.c) · [0x14228](functions/0x14228.c) → [0x12f48](functions/0x12f48.c) · [0x14258](functions/0x14258.c) → [0x12f48](functions/0x12f48.c) · [0x120d0](functions/0x120d0.c) → [0x123d4](functions/0x123d4.c) · [0x12612](functions/0x12612.c) → [0x1249c](functions/0x1249c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

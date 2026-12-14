@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 182 · 未确认 41 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 182 · 未确认 40 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x15c50 → 0x15c52 → 0x15c54 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x15c0c → 0x15c50 → 0x15c52 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -81,7 +81,7 @@
 | [0x15b88](0x15b88.c) | `FUN_00015b88` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x15bac](0x15bac.c) | `FUN_00015bac` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x15bd8](0x15bd8.c) | `FUN_00015bd8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x15c0c](0x15c0c.c) | `_FINI_0` | 功能未能确认；函数体调用了 FUN\_00015bac。 | 待确认 | — |
+| [0x15c0c](0x15c0c.c) | `_FINI_0` | ELF 退出清理，0x29144 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x15b4c 调用 \_\_cxa\_finalize，再调用 0x15bac 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
 | [0x15c4c](0x15c4c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x15c50](0x15c50.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_construct` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x15c52](0x15c52.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_destroy` | 原样返回传入的 param\_1。 | 已注释 | — |

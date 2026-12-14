@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 914 · 未确认 610 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 19 · 已解释 0 · 剩余疑点 19
+正文 914 · 未确认 609 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 19 · 已解释 0 · 剩余疑点 19
 
-建议从 0x2cc9c → 0x2cca0 → 0x2cca4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x2cc58 → 0x2cc9c → 0x2cca0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -155,7 +155,7 @@
 | [0x2cbd4](0x2cbd4.c) | `FUN_0002cbd4` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x2cbf8](0x2cbf8.c) | `FUN_0002cbf8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2cc24](0x2cc24.c) | `FUN_0002cc24` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x2cc58](0x2cc58.c) | `_FINI_0` | 功能未能确认；函数体调用了 FUN\_0002cbf8。 | 待确认 | — |
+| [0x2cc58](0x2cc58.c) | `_FINI_0` | ELF 退出清理，0x5f31c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x2cb3c 调用 \_\_cxa\_finalize，再调用 0x2cbf8 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
 | [0x2cc98](0x2cc98.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2cc9c](0x2cc9c.c) | `spbt::BTCallbackThread::readyToRun` | 直接返回常量 0。 | 已注释 | — |
 | [0x2cca0](0x2cca0.c) | `android::BpInterface<spbt::IBlueTooth>::onAsBinder` | BpInterface：处理 AsBinder 事件。 | 已注释 | — |

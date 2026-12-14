@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 250 · 未确认 130 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 250 · 未确认 129 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/lib/libplist.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · plist\_bin\_init、plist\_bin\_deinit、byte\_array\_new。以下功能依据静态注释推断。
+应用、系统库和驱动 · \_FINI\_0、plist\_bin\_init、plist\_bin\_deinit。以下功能依据静态注释推断。
 
+- [0x12744](functions/0x12744.c) ELF 退出清理，0x28218 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x125ec 调用 \_\_cxa\_finalize，再调用 0x126e4 并将该字节置 1。
 - [0x132dc](functions/0x132dc.c) 直接返回，伪代码中未见其他操作。
 - [0x132de](functions/0x132de.c) 直接返回，伪代码中未见其他操作。
-- [0x13ab0](functions/0x13ab0.c) 调用 malloc 分配堆内存。
 
 ## 调用线索
 
-[0x120c0](functions/0x120c0.c) → [0x126c0](functions/0x126c0.c) · [0x12744](functions/0x12744.c) → [0x126e4](functions/0x126e4.c) · [0x1289e](functions/0x1289e.c) → [0x12834](functions/0x12834.c) · [0x12948](functions/0x12948.c) → [0x12788](functions/0x12788.c) · [0x132e0](functions/0x132e0.c) → [0x12948](functions/0x12948.c)
+[0x12744](functions/0x12744.c) → [0x126e4](functions/0x126e4.c) · [0x120c0](functions/0x120c0.c) → [0x126c0](functions/0x126c0.c) · [0x1289e](functions/0x1289e.c) → [0x12834](functions/0x12834.c) · [0x12948](functions/0x12948.c) → [0x12788](functions/0x12788.c) · [0x132e0](functions/0x132e0.c) → [0x12948](functions/0x12948.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 127 · 未确认 42 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 127 · 未确认 41 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libusbmuxd.so`
 
@@ -16,13 +16,13 @@
 
 USB 服务。以下功能依据静态注释推断。
 
+- [0x118dc](functions/0x118dc.c) ELF 退出清理，0x26150 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x11834 调用 \_\_cxa\_finalize，再调用 0x1187c 并将该字节置 1。
 - [0x11858](functions/0x11858.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x131b0](functions/0x131b0.c) 调用 socket\_close 并返回其结果。
-- [0x1327e](functions/0x1327e.c) 将调用转交给 usbmuxd\_recv\_timeout，不传入参数。
 
 ## 调用线索
 
-[0x114d4](functions/0x114d4.c) → [0x11858](functions/0x11858.c) · [0x118dc](functions/0x118dc.c) → [0x1187c](functions/0x1187c.c) · [0x11b10](functions/0x11b10.c) → [0x11a30](functions/0x11a30.c) · [0x11c48](functions/0x11c48.c) → [0x11b48](functions/0x11b48.c) · [0x12024](functions/0x12024.c) → [0x11c48](functions/0x11c48.c)
+[0x118dc](functions/0x118dc.c) → [0x1187c](functions/0x1187c.c) · [0x114d4](functions/0x114d4.c) → [0x11858](functions/0x11858.c) · [0x11b10](functions/0x11b10.c) → [0x11a30](functions/0x11a30.c) · [0x11c48](functions/0x11c48.c) → [0x11b48](functions/0x11b48.c) · [0x12024](functions/0x12024.c) → [0x11c48](functions/0x11c48.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

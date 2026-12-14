@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 179 · 未确认 41 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 179 · 未确认 40 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/lib/libnetlink_detector.so.2.0.9`、`filesystems/spsdk/lib/libnetlink_detector.so.2.1.0`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、setNonBlocking、initSocketGeneric。以下功能依据静态注释推断。
+应用、系统库和驱动 · \_FINI\_0、entry、setNonBlocking。以下功能依据静态注释推断。
 
+- [0x153dc](functions/0x153dc.c) ELF 退出清理，0x2a1b0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x15334 调用 \_\_cxa\_finalize，再调用 0x1537c 并将该字节置 1。
 - [0x15358](functions/0x15358.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x155b4](functions/0x155b4.c) 设置 NonBlocking。
-- [0x155dc](functions/0x155dc.c) 初始化 SocketGeneric。
 
 ## 调用线索
 
-[0x14ec8](functions/0x14ec8.c) → [0x15358](functions/0x15358.c) · [0x153dc](functions/0x153dc.c) → [0x1537c](functions/0x1537c.c) · [0x1544c](functions/0x1544c.c) → [0x15420](functions/0x15420.c) · [0x15688](functions/0x15688.c) → [0x1544c](functions/0x1544c.c) · [0x15688](functions/0x15688.c) → [0x1554c](functions/0x1554c.c)
+[0x153dc](functions/0x153dc.c) → [0x1537c](functions/0x1537c.c) · [0x14ec8](functions/0x14ec8.c) → [0x15358](functions/0x15358.c) · [0x1544c](functions/0x1544c.c) → [0x15420](functions/0x15420.c) · [0x15688](functions/0x15688.c) → [0x1544c](functions/0x1544c.c) · [0x15688](functions/0x15688.c) → [0x1554c](functions/0x1554c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

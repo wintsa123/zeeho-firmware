@@ -9,7 +9,7 @@
     "external": 60,
     "entries": 143,
     "functions": 83,
-    "unconfirmed": 15,
+    "unconfirmed": 14,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -627,9 +627,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x9430.c",
-      "sha256": "8810a8672c8530cb67c542bc9af64ff09c2c3e1d266607b0f6197d4c89855a9d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1e64394ee494b85b70c1ff8b51accc038223c39a2c3bd54e6a75a72add1e06d1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": ".fini_array 首项 0x15890 存放 0x9430，装载偏移 0x0，ARM。0x9444 调用 0x93b8，0x944c 写回标记，0x9450 恢复 PC"
     },
     {
       "address": "0x9458",

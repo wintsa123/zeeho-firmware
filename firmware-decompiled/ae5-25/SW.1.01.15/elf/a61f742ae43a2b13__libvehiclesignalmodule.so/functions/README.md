@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,159 · 未确认 229 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 17 · 已解释 0 · 剩余疑点 17
+正文 1,159 · 未确认 228 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 17 · 已解释 0 · 剩余疑点 17
 
 建议从 0x3fe48 → 0x2db8c → 0x2d3f4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -568,7 +568,7 @@
 | [0x2c7e0](0x2c7e0.c) | `FUN_0002c7e0` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x2c804](0x2c804.c) | `FUN_0002c804` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2c830](0x2c830.c) | `FUN_0002c830` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x2c864](0x2c864.c) | `_FINI_0` | 功能未能确认；函数体调用了 FUN\_0002c804。 | 待确认 | — |
+| [0x2c864](0x2c864.c) | `_FINI_0` | ELF 退出清理，0x5cb84 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x2b624 调用 \_\_cxa\_finalize，再调用 0x2c804 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
 | [0x2c8a4](0x2c8a4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2c8a8](0x2c8a8.c) | `spappframework::Module::getModuleObj` | Module：读取 ModuleObj。 | 已注释 | — |
 | [0x2c8ac](0x2c8ac.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Destruct` | 原样返回传入的 param\_1。 | 已注释 | — |

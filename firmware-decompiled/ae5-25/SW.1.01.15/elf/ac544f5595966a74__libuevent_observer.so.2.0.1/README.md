@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 124 · 未确认 23 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 124 · 未确认 22 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/lib/libuevent_observer.so.2.0.1`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\~SortedVector、\~SortedVector。以下功能依据静态注释推断。
+应用、系统库和驱动 · \_FINI\_0、entry、\~SortedVector。以下功能依据静态注释推断。
 
+- [0x131b8](functions/0x131b8.c) ELF 退出清理，0x25130 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x13128 调用 \_\_cxa\_finalize，再调用 0x13158 并将该字节置 1。
 - [0x13134](functions/0x13134.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x1320c](functions/0x1320c.c) 析构 SortedVector 对象。
-- [0x13234](functions/0x13234.c) 析构 SortedVector 对象。
 
 ## 调用线索
 
-[0x12e20](functions/0x12e20.c) → [0x13134](functions/0x13134.c) · [0x131b8](functions/0x131b8.c) → [0x13158](functions/0x13158.c) · [0x13d7c](functions/0x13d7c.c) → [0x13aba](functions/0x13aba.c)
+[0x131b8](functions/0x131b8.c) → [0x13158](functions/0x13158.c) · [0x12e20](functions/0x12e20.c) → [0x13134](functions/0x13134.c) · [0x13d7c](functions/0x13d7c.c) → [0x13aba](functions/0x13aba.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

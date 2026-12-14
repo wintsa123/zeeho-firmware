@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 624 · 未确认 195 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
+正文 624 · 未确认 194 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
 
 原件路径 `filesystems/spsdk/lib/libutils.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · Printer、\~Printer、\~PrefixPrinter。以下功能依据静态注释推断。
+应用、系统库和驱动 · \_FINI\_0、Printer、\~Printer。以下功能依据静态注释推断。
 
+- [0x1b9cc](functions/0x1b9cc.c) ELF 退出清理，0x334a0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1b898 调用 \_\_cxa\_finalize，再调用 0x1b96c 并将该字节置 1。
 - [0x1bb3c](functions/0x1bb3c.c) 构造 Printer 对象。
 - [0x1bb54](functions/0x1bb54.c) 析构 Printer 对象。
-- [0x1bb58](functions/0x1bb58.c) 析构 PrefixPrinter 对象。
 
 ## 调用线索
 
-[0x1abfc](functions/0x1abfc.c) → [0x1b948](functions/0x1b948.c) · [0x1b9cc](functions/0x1b9cc.c) → [0x1b96c](functions/0x1b96c.c) · [0x1c17c](functions/0x1c17c.c) → [0x1c160](functions/0x1c160.c) · [0x1c1ac](functions/0x1c1ac.c) → [0x1c160](functions/0x1c160.c) · [0x1c1e0](functions/0x1c1e0.c) → [0x1c160](functions/0x1c160.c)
+[0x1b9cc](functions/0x1b9cc.c) → [0x1b96c](functions/0x1b96c.c) · [0x1abfc](functions/0x1abfc.c) → [0x1b948](functions/0x1b948.c) · [0x1c17c](functions/0x1c17c.c) → [0x1c160](functions/0x1c160.c) · [0x1c1ac](functions/0x1c1ac.c) → [0x1c160](functions/0x1c160.c) · [0x1c1e0](functions/0x1c1e0.c) → [0x1c160](functions/0x1c160.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

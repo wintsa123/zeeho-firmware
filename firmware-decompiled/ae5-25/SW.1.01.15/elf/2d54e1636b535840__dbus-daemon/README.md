@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,432 · 未确认 1,117 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 22 · 已解释 0 · 剩余疑点 22
+正文 1,432 · 未确认 1,116 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 22 · 已解释 0 · 剩余疑点 22
 
 原件路径 `filesystems/spsdk/bin/dbus-daemon`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、thunk\_FUN\_0002fb48、getpid。以下功能依据静态注释推断。
+应用、系统库和驱动 · entry、\_FINI\_0、thunk\_FUN\_0002fb48。以下功能依据静态注释推断。
 
 - [0x13188](functions/0x13188.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x1322c](functions/0x1322c.c) ELF 退出清理，0x593a4 标记非零时直接返回，否则调用 0x131dc 并将该字节置 1。
 - [0x1c5a4](functions/0x1c5a4.c) 读取并返回 param\_1 指向的值。
-- [0x31d64](functions/0x31d64.c) 将调用转发给外部函数 getpid。
 
 ## 调用线索
 
-[0x12348](functions/0x12348.c) → [0x131b8](functions/0x131b8.c) · [0x12b10](functions/0x12b10.c) → [0x3096c](functions/0x3096c.c) · [0x12b10](functions/0x12b10.c) → [0x1f628](functions/0x1f628.c) · [0x12b10](functions/0x12b10.c) → [0x30b60](functions/0x30b60.c) · [0x12b10](functions/0x12b10.c) → [0x30790](functions/0x30790.c)
+[0x1322c](functions/0x1322c.c) → [0x131dc](functions/0x131dc.c) · [0x12348](functions/0x12348.c) → [0x131b8](functions/0x131b8.c) · [0x12b10](functions/0x12b10.c) → [0x3096c](functions/0x3096c.c) · [0x12b10](functions/0x12b10.c) → [0x1f628](functions/0x1f628.c) · [0x12b10](functions/0x12b10.c) → [0x30b60](functions/0x30b60.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

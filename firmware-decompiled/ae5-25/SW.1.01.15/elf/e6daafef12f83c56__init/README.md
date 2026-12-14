@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 241 · 未确认 101 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 241 · 未确认 100 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/rootfs/bin/init`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、mkdir、\_DT\_INIT。以下功能依据静态注释推断。
+应用、系统库和驱动 · entry、\_FINI\_0、mkdir。以下功能依据静态注释推断。
 
 - [0x12778](functions/0x12778.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x1281c](functions/0x1281c.c) ELF 退出清理，0x2d510 标记非零时直接返回，否则调用 0x127cc 并将该字节置 1。
 - [0x1535c](functions/0x1535c.c) 将调用转发给外部函数 mkdir。
-- [0x11c34](functions/0x11c34.c) 将调用转交给 FUN\_000127a8，不传入参数。
 
 ## 调用线索
 
-[0x11c34](functions/0x11c34.c) → [0x127a8](functions/0x127a8.c) · [0x12288](functions/0x12288.c) → [0x12b04](functions/0x12b04.c) · [0x12288](functions/0x12288.c) → [0x14840](functions/0x14840.c) · [0x12288](functions/0x12288.c) → [0x14914](functions/0x14914.c) · [0x12288](functions/0x12288.c) → [0x131bc](functions/0x131bc.c)
+[0x1281c](functions/0x1281c.c) → [0x127cc](functions/0x127cc.c) · [0x11c34](functions/0x11c34.c) → [0x127a8](functions/0x127a8.c) · [0x12288](functions/0x12288.c) → [0x12b04](functions/0x12b04.c) · [0x12288](functions/0x12288.c) → [0x14840](functions/0x14840.c) · [0x12288](functions/0x12288.c) → [0x14914](functions/0x14914.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

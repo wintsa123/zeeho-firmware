@@ -9,7 +9,7 @@
     "external": 83,
     "entries": 898,
     "functions": 815,
-    "unconfirmed": 533,
+    "unconfirmed": 532,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -2289,9 +2289,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18b38.c",
-      "sha256": "031de5a12d9fa310e9a0175ed2c1a7e009272b381a80211c0cfd0e70920b3992",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "abd5cd810ddb4bb56e473f06d93f9606622f12bdd1670342096c913c609df07d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": ".fini_array 首项 0x4ae28 存放 0x8b39，装载偏移 0x10000，Thumb。0x18b56 调用 0x18ad8，0x18b60 写回标记，0x18b62 恢复 PC"
     },
     {
       "address": "0x18b78",

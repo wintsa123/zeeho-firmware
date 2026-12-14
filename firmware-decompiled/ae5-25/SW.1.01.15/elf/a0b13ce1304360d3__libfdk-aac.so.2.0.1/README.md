@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,278 · 未确认 1,130 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 1,278 · 未确认 1,129 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
 原件路径 `filesystems/spsdk/lib/libfdk-aac.so.2.0.1`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、aacDecoder\_AncDataInit、thunk\_FUN\_00094134。以下功能依据静态注释推断。
+应用、系统库和驱动 · \_FINI\_0、entry、aacDecoder\_AncDataInit。以下功能依据静态注释推断。
 
+- [0x125ac](functions/0x125ac.c) ELF 退出清理，0xe667c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x12380 调用 \_\_cxa\_finalize，再调用 0x1254c 并将该字节置 1。
 - [0x12528](functions/0x12528.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x1c4bc](functions/0x1c4bc.c) 将调用转交给 FUN\_00018760。
-- [0x94148](functions/0x94148.c) 将调用转交给 FUN\_000a8ab8。
 
 ## 调用线索
 
-[0x1c4bc](functions/0x1c4bc.c) → [0x18760](functions/0x18760.c) · [0x94148](functions/0x94148.c) → [0xa8ab8](functions/0xa8ab8.c) · [0x12324](functions/0x12324.c) → [0x12528](functions/0x12528.c) · [0x125ac](functions/0x125ac.c) → [0x1254c](functions/0x1254c.c) · [0x125f0](functions/0x125f0.c) → [0xa8ab8](functions/0xa8ab8.c)
+[0x125ac](functions/0x125ac.c) → [0x1254c](functions/0x1254c.c) · [0x1c4bc](functions/0x1c4bc.c) → [0x18760](functions/0x18760.c) · [0x12324](functions/0x12324.c) → [0x12528](functions/0x12528.c) · [0x125f0](functions/0x125f0.c) → [0xa8ab8](functions/0xa8ab8.c) · [0x126f8](functions/0x126f8.c) → [0xa8ab8](functions/0xa8ab8.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

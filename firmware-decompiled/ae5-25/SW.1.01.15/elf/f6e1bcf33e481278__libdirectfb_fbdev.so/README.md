@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 178 · 未确认 54 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 178 · 未确认 53 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
 原件路径 `filesystems/spsdk/lib/directfb-1.6-0-pure/systems/libdirectfb_fbdev.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · dfb\_vt\_leave、\_DT\_INIT。以下功能依据静态注释推断。
+应用、系统库和驱动 · \_FINI\_0、dfb\_vt\_leave、\_DT\_INIT。以下功能依据静态注释推断。
 
+- [0x1264c](functions/0x1264c.c) ELF 退出清理，0x2a328 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1255c 调用 \_\_cxa\_finalize，再调用 0x125ec 并将该字节置 1。
 - [0x175e8](functions/0x175e8.c) 直接返回常量 0。
 - [0x11fa0](functions/0x11fa0.c) 将调用转交给 FUN\_000125c8，不传入参数。
-- [0x125c8](functions/0x125c8.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 
 ## 调用线索
 

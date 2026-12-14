@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 27 · 未确认 6 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 27 · 未确认 5 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/getprop`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\_DT\_INIT。以下功能依据静态注释推断。
+应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT。以下功能依据静态注释推断。
 
 - [0x106bc](functions/0x106bc.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x10760](functions/0x10760.c) ELF 退出清理，0x21054 标记非零时直接返回，否则调用 0x10710 并将该字节置 1。
 - [0x10568](functions/0x10568.c) 将调用转交给 FUN\_000106ec，不传入参数。
-- [0x106ec](functions/0x106ec.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 
 ## 调用线索
 
-[0x10568](functions/0x10568.c) → [0x106ec](functions/0x106ec.c) · [0x10644](functions/0x10644.c) → [0x10864](functions/0x10864.c) · [0x10644](functions/0x10644.c) → [0x1083e](functions/0x1083e.c) · [0x10760](functions/0x10760.c) → [0x10710](functions/0x10710.c) · [0x10824](functions/0x10824.c) → [0x1078e](functions/0x1078e.c)
+[0x10568](functions/0x10568.c) → [0x106ec](functions/0x106ec.c) · [0x10760](functions/0x10760.c) → [0x10710](functions/0x10710.c) · [0x10644](functions/0x10644.c) → [0x10864](functions/0x10864.c) · [0x10644](functions/0x10644.c) → [0x1083e](functions/0x1083e.c) · [0x10824](functions/0x10824.c) → [0x1078e](functions/0x1078e.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 35 · 未确认 4 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 35 · 未确认 3 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/bin/as_track`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、setVolume、\_DT\_INIT。以下功能依据静态注释推断。
+应用、系统库和驱动 · entry、\_FINI\_0、setVolume。以下功能依据静态注释推断。
 
 - [0x116fc](functions/0x116fc.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x117a0](functions/0x117a0.c) ELF 退出清理，0x22078 标记非零时直接返回，否则调用 0x11750 并将该字节置 1。
 - [0x117bc](functions/0x117bc.c) AudioTrack：设置 音量。
-- [0x108b4](functions/0x108b4.c) 将调用转交给 FUN\_0001172c，不传入参数。
 
 ## 调用线索
 
-[0x108b4](functions/0x108b4.c) → [0x1172c](functions/0x1172c.c) · [0x117a0](functions/0x117a0.c) → [0x11750](functions/0x11750.c) · [0x117d8](functions/0x117d8.c) → [0x108b4](functions/0x108b4.c)
+[0x117a0](functions/0x117a0.c) → [0x11750](functions/0x11750.c) · [0x108b4](functions/0x108b4.c) → [0x1172c](functions/0x1172c.c) · [0x117d8](functions/0x117d8.c) → [0x108b4](functions/0x108b4.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

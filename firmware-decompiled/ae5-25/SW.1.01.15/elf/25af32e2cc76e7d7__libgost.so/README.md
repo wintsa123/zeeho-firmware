@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 317 · 未确认 106 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 317 · 未确认 105 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/engines/libgost.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、gost\_destroy、register\_ameth\_gost。以下功能依据静态注释推断。
+应用、系统库和驱动 · \_FINI\_0、entry、gost\_destroy。以下功能依据静态注释推断。
 
+- [0x14bac](functions/0x14bac.c) ELF 退出清理，0x2bf14 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x14a84 调用 \_\_cxa\_finalize，再调用 0x14afc 并将该字节置 1。
 - [0x14ad8](functions/0x14ad8.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x180a0](functions/0x180a0.c) 按字节填充内存（memset）。
-- [0x1afc8](functions/0x1afc8.c) 注册 ameth\_gost。
 
 ## 调用线索
 
-[0x14248](functions/0x14248.c) → [0x14ad8](functions/0x14ad8.c) · [0x14bac](functions/0x14bac.c) → [0x14afc](functions/0x14afc.c) · [0x14d8c](functions/0x14d8c.c) → [0x1f910](functions/0x1f910.c) · [0x14d8c](functions/0x14d8c.c) → [0x1ff78](functions/0x1ff78.c) · [0x14d8c](functions/0x14d8c.c) → [0x1dd98](functions/0x1dd98.c)
+[0x14bac](functions/0x14bac.c) → [0x14afc](functions/0x14afc.c) · [0x14248](functions/0x14248.c) → [0x14ad8](functions/0x14ad8.c) · [0x14d8c](functions/0x14d8c.c) → [0x1f910](functions/0x1f910.c) · [0x14d8c](functions/0x14d8c.c) → [0x1ff78](functions/0x1ff78.c) · [0x14d8c](functions/0x14d8c.c) → [0x1dd98](functions/0x1dd98.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 676 · 未确认 406 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 6 · 已解释 0 · 剩余疑点 6
+正文 676 · 未确认 405 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 6 · 已解释 0 · 剩余疑点 6
 
 原件路径 `filesystems/spsdk/lib/libavfilter.so.5.2.103`
 
@@ -16,13 +16,13 @@
 
 音视频处理。以下功能依据静态注释推断。
 
+- [0x27324](functions/0x27324.c) ELF 退出清理，0xb8914 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1f34c 调用 \_\_cxa\_finalize，再调用 0x272c4 并将该字节置 1。
 - [0x38760](functions/0x38760.c) 直接返回常量 0x50267。
 - [0x38a4c](functions/0x38a4c.c) 读取并返回 param\_1 偏移 0x94 处的字段。
-- [0x38a54](functions/0x38a54.c) 将 param\_2 写入 param\_1 偏移 0x90 处的字段。
 
 ## 调用线索
 
-[0x1e6a4](functions/0x1e6a4.c) → [0x272a0](functions/0x272a0.c) · [0x1f710](functions/0x1f710.c) → [0x3fe9c](functions/0x3fe9c.c) · [0x1f710](functions/0x1f710.c) → [0x3fef0](functions/0x3fef0.c) · [0x1f928](functions/0x1f928.c) → [0x387a8](functions/0x387a8.c) · [0x1f9d0](functions/0x1f9d0.c) → [0x387a8](functions/0x387a8.c)
+[0x27324](functions/0x27324.c) → [0x272c4](functions/0x272c4.c) · [0x1e6a4](functions/0x1e6a4.c) → [0x272a0](functions/0x272a0.c) · [0x1f710](functions/0x1f710.c) → [0x3fe9c](functions/0x3fe9c.c) · [0x1f710](functions/0x1f710.c) → [0x3fef0](functions/0x3fef0.c) · [0x1f928](functions/0x1f928.c) → [0x387a8](functions/0x387a8.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

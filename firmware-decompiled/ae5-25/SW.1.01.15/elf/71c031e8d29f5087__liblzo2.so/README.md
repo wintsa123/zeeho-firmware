@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 176 · 未确认 105 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 176 · 未确认 104 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/liblzo2.so`、`filesystems/spsdk/lib/liblzo2.so.2`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、lzo1b\_1\_compress、lzo1b\_2\_compress。以下功能依据静态注释推断。
+应用、系统库和驱动 · \_FINI\_0、entry、lzo1b\_1\_compress。以下功能依据静态注释推断。
 
+- [0x11e58](functions/0x11e58.c) ELF 退出清理，0x34080 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x11cbc 调用 \_\_cxa\_finalize，再调用 0x11df8 并将该字节置 1。
 - [0x11dd4](functions/0x11dd4.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x131bc](functions/0x131bc.c) 将调用转交给 \_lzo1b\_do\_compress，不传入参数。
-- [0x1349c](functions/0x1349c.c) 将调用转交给 \_lzo1b\_do\_compress，不传入参数。
 
 ## 调用线索
 
-[0x11c90](functions/0x11c90.c) → [0x11dd4](functions/0x11dd4.c) · [0x11e58](functions/0x11e58.c) → [0x11df8](functions/0x11df8.c) · [0x12048](functions/0x12048.c) → [0x11e9c](functions/0x11e9c.c) · [0x128c4](functions/0x128c4.c) → [0x12630](functions/0x12630.c) · [0x159e4](functions/0x159e4.c) → [0x155a0](functions/0x155a0.c)
+[0x11e58](functions/0x11e58.c) → [0x11df8](functions/0x11df8.c) · [0x11c90](functions/0x11c90.c) → [0x11dd4](functions/0x11dd4.c) · [0x12048](functions/0x12048.c) → [0x11e9c](functions/0x11e9c.c) · [0x128c4](functions/0x128c4.c) → [0x12630](functions/0x12630.c) · [0x159e4](functions/0x159e4.c) → [0x155a0](functions/0x155a0.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

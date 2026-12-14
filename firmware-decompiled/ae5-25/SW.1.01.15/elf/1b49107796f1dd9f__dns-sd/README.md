@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 100 · 未确认 38 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 100 · 未确认 37 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/dns-sd`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\_DT\_INIT。以下功能依据静态注释推断。
+应用、系统库和驱动 · entry、\_FINI\_0、\_DT\_INIT。以下功能依据静态注释推断。
 
 - [0x110c4](functions/0x110c4.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x11168](functions/0x11168.c) ELF 退出清理，0x2a128 标记非零时直接返回，否则调用 0x11118 并将该字节置 1。
 - [0x10e10](functions/0x10e10.c) 将调用转交给 FUN\_000110f4，不传入参数。
-- [0x110f4](functions/0x110f4.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 
 ## 调用线索
 

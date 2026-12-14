@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 2,226 · 未确认 1,775 · 截断正文 54 · 无正文 9 · 候选 1,439 · 原始警告 15 · 已解释 0 · 剩余疑点 15
+正文 2,226 · 未确认 1,774 · 截断正文 54 · 无正文 9 · 候选 1,439 · 原始警告 15 · 已解释 0 · 剩余疑点 15
 
 原件路径 `filesystems/spsdk/lib/libGbtsDriver.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、get\_check\_suc、set\_check\_type。以下功能依据静态注释推断。
+应用、系统库和驱动 · \_FINI\_0、entry、get\_check\_suc。以下功能依据静态注释推断。
 
+- [0x17020](functions/0x17020.c) ELF 退出清理，0x13144c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16f40 调用 \_\_cxa\_finalize，再调用 0x16fbc 并将该字节置 1。
 - [0x16f98](functions/0x16f98.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x1708c](functions/0x1708c.c) 读取 check\_suc。
-- [0x17098](functions/0x17098.c) 设置 check\_type。
 
 ## 调用线索
 
-[0x16110](functions/0x16110.c) → [0x16f98](functions/0x16f98.c) · [0x17020](functions/0x17020.c) → [0x16fbc](functions/0x16fbc.c) · [0x182dc](functions/0x182dc.c) → [0x18298](functions/0x18298.c) · [0x182dc](functions/0x182dc.c) → [0x18128](functions/0x18128.c) · [0x18504](functions/0x18504.c) → [0x18148](functions/0x18148.c)
+[0x17020](functions/0x17020.c) → [0x16fbc](functions/0x16fbc.c) · [0x16110](functions/0x16110.c) → [0x16f98](functions/0x16f98.c) · [0x182dc](functions/0x182dc.c) → [0x18298](functions/0x18298.c) · [0x182dc](functions/0x182dc.c) → [0x18128](functions/0x18128.c) · [0x18504](functions/0x18504.c) → [0x18148](functions/0x18148.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

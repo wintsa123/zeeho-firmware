@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,367 · 未确认 469 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 8 · 已解释 0 · 剩余疑点 8
+正文 1,367 · 未确认 468 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 8 · 已解释 0 · 剩余疑点 8
 
-建议从 0x3647c → 0x36480 → 0x36494 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x363b0 → 0x3647c → 0x36480 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -616,7 +616,7 @@
 | [0x3632c](0x3632c.c) | `FUN_0003632c` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x36350](0x36350.c) | `FUN_00036350` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x3637c](0x3637c.c) | `FUN_0003637c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x363b0](0x363b0.c) | `_FINI_0` | 功能未能确认；函数体调用了 FUN\_00036350。 | 待确认 | — |
+| [0x363b0](0x363b0.c) | `_FINI_0` | ELF 退出清理，0xa1afc 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x35e7c 调用 \_\_cxa\_finalize，再调用 0x36350 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
 | [0x363f0](0x363f0.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x363f4](0x363f4.c) | `google::protobuf::compiler::GeneratorContext::OpenForInsert` | 功能未能确认；可见对 google::protobuf::internal::LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
 | [0x36438](0x36438.c) | `google::protobuf::compiler::GeneratorContext::ListParsedFiles` | 功能未能确认；可见对 google::protobuf::internal::LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |

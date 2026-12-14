@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 10,314 · 未确认 5,459 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 92 · 已解释 0 · 剩余疑点 92
+正文 10,314 · 未确认 5,458 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 92 · 已解释 0 · 剩余疑点 92
 
 原件路径 `filesystems/spsdk/qt/lib/libQt5Core.so.5.3.2`
 

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 61 · 未确认 6 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 61 · 未确认 5 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/gst-typefind-1.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\_init。以下功能依据静态注释推断。
+应用、系统库和驱动 · entry、\_FINI\_0、\_init。以下功能依据静态注释推断。
 
 - [0x9148](functions/0x9148.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
+- [0x9220](functions/0x9220.c) ELF 退出清理，0x1221c 标记非零时直接返回，否则调用 0x91a8 并将该字节置 1。
 - [0x8ef4](functions/0x8ef4.c) 调用 FUN\_00009184 并返回其结果。
-- [0x9184](functions/0x9184.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 
 ## 调用线索
 

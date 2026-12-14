@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 400 · 未确认 52 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
+正文 400 · 未确认 51 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
 
 原件路径 `filesystems/spsdk/lib/libvolume_common.so.2.4.1`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · getInterfaceDescriptor、getVolume、setConfigFile。以下功能依据静态注释推断。
+应用、系统库和驱动 · \_FINI\_0、getInterfaceDescriptor、getVolume。以下功能依据静态注释推断。
 
+- [0x1c5b0](functions/0x1c5b0.c) ELF 退出清理，0x342b4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1c484 调用 \_\_cxa\_finalize，再调用 0x1c550 并将该字节置 1。
 - [0x1c5f4](functions/0x1c5f4.c) IVolumeManager：读取 InterfaceDescriptor。
 - [0x1c640](functions/0x1c640.c) BnVolumeManager：读取 音量。
-- [0x1c658](functions/0x1c658.c) BnVolumeManager：设置 ConfigFile。
 
 ## 调用线索
 
-[0x1be48](functions/0x1be48.c) → [0x1c52c](functions/0x1c52c.c) · [0x1c5b0](functions/0x1c5b0.c) → [0x1c550](functions/0x1c550.c) · [0x1cbcc](functions/0x1cbcc.c) → [0x1cba0](functions/0x1cba0.c) · [0x1d2c4](functions/0x1d2c4.c) → [0x1d1e4](functions/0x1d1e4.c) · [0x1d2d8](functions/0x1d2d8.c) → [0x1d1e4](functions/0x1d1e4.c)
+[0x1c5b0](functions/0x1c5b0.c) → [0x1c550](functions/0x1c550.c) · [0x1be48](functions/0x1be48.c) → [0x1c52c](functions/0x1c52c.c) · [0x1cbcc](functions/0x1cbcc.c) → [0x1cba0](functions/0x1cba0.c) · [0x1d2c4](functions/0x1d2c4.c) → [0x1d1e4](functions/0x1d1e4.c) · [0x1d2d8](functions/0x1d2d8.c) → [0x1d1e4](functions/0x1d1e4.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 19,110 · 未确认 7,970 · 截断正文 149 · 无正文 108 · 候选 1,686 · 原始警告 216 · 已解释 0 · 剩余疑点 216
+正文 19,110 · 未确认 7,969 · 截断正文 149 · 无正文 108 · 候选 1,686 · 原始警告 216 · 已解释 0 · 剩余疑点 216
 
 建议从 0x104b4c → 0x156394 → 0x17aab0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -3616,7 +3616,7 @@
 | [0xea1e4](0xea1e4.c) | `FUN_000ea1e4` | 功能未能确认；可见对 rfc\_validate\_server\_connect\_req、rfc\_send\_dm\_frame 的调用。 | 待确认 | — |
 | [0xea258](0xea258.c) | `FUN_000ea258` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0xea27c](0xea27c.c) | `FUN_000ea27c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xea2e0](0xea2e0.c) | `_FINI_0` | 功能未能确认；函数体调用了 FUN\_000ea27c。 | 待确认 | — |
+| [0xea2e0](0xea2e0.c) | `_FINI_0` | ELF 退出清理，0x478730 标记非零时直接返回，否则先检查终结函数指针，非空时经 0xe999c 调用 \_\_cxa\_finalize，再调用 0xea27c 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
 | [0xea320](0xea320.c) | `_INIT_0` | 功能未能确认；可见对 \_Jv\_RegisterClasses 的调用。 | 待确认 | — |
 | [0xea34c](0xea34c.c) | `CsrPanicCb` | 功能未能确认；可见对 \_\_android\_log\_print、spp\_update\_disconnectind\_except 的调用。 | 待确认 | — |
 | [0xea50c](0xea50c.c) | `get_run_time_s` | 将调用转交给 get\_time\_s，不传入参数。 | 已注释 | — |

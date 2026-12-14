@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 511 · 未确认 67 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
+正文 511 · 未确认 66 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
 
 原件路径 `filesystems/spsdk/lib/libresourcemanager_client.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、setHolderName、setHolderName。以下功能依据静态注释推断。
+应用、系统库和驱动 · \_FINI\_0、entry、setHolderName。以下功能依据静态注释推断。
 
+- [0x20d08](functions/0x20d08.c) ELF 退出清理，0x3a3a4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x20bc4 调用 \_\_cxa\_finalize，再调用 0x20ca8 并将该字节置 1。
 - [0x20bf4](functions/0x20bf4.c) 将调用转交给 \_\_aeabi\_atexit。
 - [0x20d56](functions/0x20d56.c) CResourceHolder：设置 HolderName。
-- [0x20d5c](functions/0x20d5c.c) CResourceHolder：设置 HolderName。
 
 ## 调用线索
 
-[0x20348](functions/0x20348.c) → [0x20c84](functions/0x20c84.c) · [0x20d08](functions/0x20d08.c) → [0x20ca8](functions/0x20ca8.c) · [0x22592](functions/0x22592.c) → [0x22570](functions/0x22570.c) · [0x22704](functions/0x22704.c) → [0x22570](functions/0x22570.c) · [0x22a88](functions/0x22a88.c) → [0x22570](functions/0x22570.c)
+[0x20d08](functions/0x20d08.c) → [0x20ca8](functions/0x20ca8.c) · [0x20348](functions/0x20348.c) → [0x20c84](functions/0x20c84.c) · [0x22592](functions/0x22592.c) → [0x22570](functions/0x22570.c) · [0x22704](functions/0x22704.c) → [0x22570](functions/0x22570.c) · [0x22a88](functions/0x22a88.c) → [0x22570](functions/0x22570.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

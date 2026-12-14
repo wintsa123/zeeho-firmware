@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 18 · 未确认 3 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 18 · 未确认 2 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/BW2231/libbt_log.so`
 
@@ -16,13 +16,13 @@
 
 蓝牙服务。以下功能依据静态注释推断。
 
+- [0x10610](functions/0x10610.c) ELF 退出清理，0x21048 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10580 调用 \_\_cxa\_finalize，再调用 0x105b0 并将该字节置 1。
 - [0x1058c](functions/0x1058c.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x10664](functions/0x10664.c) 返回全局数据 DAT\_00021044。
-- [0x10500](functions/0x10500.c) 将调用转交给 entry。
 
 ## 调用线索
 
-[0x10500](functions/0x10500.c) → [0x1058c](functions/0x1058c.c) · [0x10610](functions/0x10610.c) → [0x105b0](functions/0x105b0.c)
+[0x10610](functions/0x10610.c) → [0x105b0](functions/0x105b0.c) · [0x10500](functions/0x10500.c) → [0x1058c](functions/0x1058c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

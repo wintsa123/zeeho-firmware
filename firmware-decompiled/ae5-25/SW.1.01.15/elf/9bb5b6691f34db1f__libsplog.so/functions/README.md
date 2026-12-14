@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 310 · 未确认 46 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 310 · 未确认 45 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x16cc4 → 0x16ce0 → 0x16ce4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x16c80 → 0x16cc4 → 0x16ce0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -192,7 +192,7 @@
 | [0x16bfc](0x16bfc.c) | `FUN_00016bfc` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x16c20](0x16c20.c) | `FUN_00016c20` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x16c4c](0x16c4c.c) | `FUN_00016c4c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x16c80](0x16c80.c) | `_FINI_0` | 功能未能确认；函数体调用了 FUN\_00016c20。 | 待确认 | — |
+| [0x16c80](0x16c80.c) | `_FINI_0` | ELF 退出清理，0x2f328 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16b80 调用 \_\_cxa\_finalize，再调用 0x16c20 并将该字节置 1。 | 已注释、指令复核、重点复核 | — |
 | [0x16cc0](0x16cc0.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x16cc4](0x16cc4.c) | `splog::ILogService::getInterfaceDescriptor` | ILogService：读取 InterfaceDescriptor。 | 已注释 | — |
 | [0x16ce0](0x16ce0.c) | `android::BpInterface<splog::ILogService>::onAsBinder` | BpInterface：处理 AsBinder 事件。 | 已注释 | — |

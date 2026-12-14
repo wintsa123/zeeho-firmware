@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 15,129 · 未确认 5,858 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 281 · 已解释 0 · 剩余疑点 281
+正文 15,129 · 未确认 5,857 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 281 · 已解释 0 · 剩余疑点 281
 
 原件路径 `filesystems/spsdk/qt/lib/libQt5Widgets.so.5.3.2`
 
@@ -17,12 +17,12 @@
 Qt 框架。以下功能依据静态注释推断。
 
 - [0x4186cec0](functions/0x4186cec0.c) 功能未能确认；可见对 \_\_aeabi\_atexit 的调用。
+- [0x4186d0b8](functions/0x4186d0b8.c) ELF 退出清理，0x41a3a4c8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x4186c604 调用 \_\_cxa\_finalize，再调用 0x4186d058 并将该字节置 1。
 - [0x4186d0fc](functions/0x4186d0fc.c) QAction：返回 Qt 元对象信息。
-- [0x4186d124](functions/0x4186d124.c) 发出 QAction 的 changed 信号。
 
 ## 调用线索
 
-[0x4185d188](functions/0x4185d188.c) → [0x4186d034](functions/0x4186d034.c) · [0x4185e834](functions/0x4185e834.c) → [0x419033de](functions/0x419033de.c) · [0x4185f608](functions/0x4185f608.c) → [0x41976912](functions/0x41976912.c) · [0x4185fcfc](functions/0x4185fcfc.c) → [0x4198f380](functions/0x4198f380.c) · [0x41860680](functions/0x41860680.c) → [0x418ff43c](functions/0x418ff43c.c)
+[0x4186d0b8](functions/0x4186d0b8.c) → [0x4186d058](functions/0x4186d058.c) · [0x4185d188](functions/0x4185d188.c) → [0x4186d034](functions/0x4186d034.c) · [0x4185e834](functions/0x4185e834.c) → [0x419033de](functions/0x419033de.c) · [0x4185f608](functions/0x4185f608.c) → [0x41976912](functions/0x41976912.c) · [0x4185fcfc](functions/0x4185fcfc.c) → [0x4198f380](functions/0x4198f380.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

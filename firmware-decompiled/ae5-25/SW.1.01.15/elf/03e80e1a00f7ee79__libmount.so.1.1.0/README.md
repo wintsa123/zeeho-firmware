@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,057 · 未确认 597 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 1,057 · 未确认 596 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libmount.so.1.1.0`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、mnt\_fs\_match\_fstype、mnt\_free\_iter。以下功能依据静态注释推断。
+应用、系统库和驱动 · \_FINI\_0、entry、mnt\_fs\_match\_fstype。以下功能依据静态注释推断。
 
+- [0x19394](functions/0x19394.c) ELF 退出清理，0x58804 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x17f74 调用 \_\_cxa\_finalize，再调用 0x19334 并将该字节置 1。
 - [0x19310](functions/0x19310.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x1b11c](functions/0x1b11c.c) 将调用转交给 mnt\_match\_fstype。
-- [0x1b898](functions/0x1b898.c) 释放堆内存（free）。
 
 ## 调用线索
 
-[0x17e54](functions/0x17e54.c) → [0x19310](functions/0x19310.c) · [0x19394](functions/0x19394.c) → [0x19334](functions/0x19334.c) · [0x1957c](functions/0x1957c.c) → [0x194b0](functions/0x194b0.c) · [0x196b8](functions/0x196b8.c) → [0x1957c](functions/0x1957c.c) · [0x197a8](functions/0x197a8.c) → [0x194b0](functions/0x194b0.c)
+[0x19394](functions/0x19394.c) → [0x19334](functions/0x19334.c) · [0x17e54](functions/0x17e54.c) → [0x19310](functions/0x19310.c) · [0x1957c](functions/0x1957c.c) → [0x194b0](functions/0x194b0.c) · [0x196b8](functions/0x196b8.c) → [0x1957c](functions/0x1957c.c) · [0x197a8](functions/0x197a8.c) → [0x194b0](functions/0x194b0.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
