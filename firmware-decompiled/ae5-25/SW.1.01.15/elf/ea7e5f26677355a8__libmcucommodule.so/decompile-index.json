@@ -14483,8 +14483,9 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::checkUint8AndEmitSignalInt",
       "relative_path": "functions/0x470e8.c",
-      "sha256": "22bca8bacb2b91fcdd801b5749b1716f326196503dea2be987a4975f713a981e",
-      "status": "written"
+      "sha256": "6530dad616535682b972fc6fe94f1ec60eeaf6c82d8a9b734022ade6367d1a11",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x47200",
@@ -14545,9 +14546,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_rx_power_battery_handle",
       "relative_path": "functions/0x4796c.c",
-      "sha256": "334443cad38e0fd3fbc17bb45d6bd83812996d6a11a54524322e5ff61bf898cb",
+      "sha256": "93516e3b8c8bf65e6155b92b7e7cbbdbd753203c2deb071c0fab73188f86fe91",
       "reviewed": true,
-      "status": "written"
+      "status": "written",
+      "analysis_evidence": "0x47a28、0x47a44、0x47a60 三处 BLX 进入 0x2d84c，r1 分别为 0x99b18 至 0x99b1a"
     },
     {
       "address": "0x47ab8",

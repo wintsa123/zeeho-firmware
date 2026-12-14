@@ -1,4 +1,4 @@
-// 功能：VehicleSignalModuleImpl：更新 Info。
+// 功能：在对象内循环生成电量和车速样本，发出电量、速度、灯光和元对象通知。该函数的电量来自本地计数，不能用来证明 MCU 数据流。
 // 名称：updateInfo
 // 地址：0x303d2
 // 组件：libvehiclesignalmodule.so
@@ -16,6 +16,7 @@ void VehicleSignalModuleImpl::updateInfo(void)
   int iVar3;
   void *pvStack_10;
 
+  // 0x303dc 至 0x303ee 将正电量递减，非正时回到 100，速度在 1 和 120 间切换。
   if (*(int *)(in_r0 + 8) < 1) {
     iVar1 = 100;
   }

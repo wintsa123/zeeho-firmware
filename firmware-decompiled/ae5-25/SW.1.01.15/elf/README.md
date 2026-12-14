@@ -4,7 +4,7 @@
 
 [上级目录](../README.md)
 
-正文 324,830 · 未确认 135,201 · 截断正文 232 · 无正文 117 · 候选 3,398 · 原始警告 3,917 · 已解释 0 · 剩余疑点 3,917
+正文 324,830 · 未确认 135,198 · 截断正文 232 · 无正文 117 · 候选 3,398 · 原始警告 3,917 · 已解释 0 · 剩余疑点 3,917
 
 AE5i · SW.1.01.15 · ARM:LE:32:v8
 
@@ -348,7 +348,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libimobiledevice-1.0.so.6.0.0 · bce9b517a0c1](bce9b517a0c17e68__libimobiledevice-1.0.so.6.0.0/README.md) | 应用、系统库和驱动 · idevice\_set\_debug\_level、idevice\_connection\_disable\_ssl、service\_receive | 630 | 342 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [nanddump · bdb3758b52a6](bdb3758b52a62a02__nanddump/README.md) | 应用、系统库和驱动 · entry、\_DT\_INIT | 94 | 41 | 0 | 0 | 0 | 2 | 0 | 2 |
 | [libuuid.so.1.3.0 · be62ff91c7aa](be62ff91c7aad7e3__libuuid.so.1.3.0/README.md) | 应用、系统库和驱动 · entry、\_DT\_INIT | 87 | 40 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libotamodule.so · beb2dd53c05d](beb2dd53c05d497a__libotamodule.so/README.md) | 升级状态与进度通知 | 377 | 33 | 0 | 0 | 0 | 2 | 0 | 2 |
+| [libotamodule.so · beb2dd53c05d](beb2dd53c05d497a__libotamodule.so/README.md) | 升级状态与进度通知 | 377 | 31 | 0 | 0 | 0 | 2 | 0 | 2 |
 | [libwifi\_client.so.1.11.3 · bed678eacfa2](bed678eacfa293ed__libwifi_client.so.1.11.3/README.md) | 无线网络 | 183 | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libvideo.so · bf16e3500ba5](bf16e3500ba54074__libvideo.so/README.md) | 应用、系统库和驱动 · entry、\~ClientDecoder、\~ClientDecoder | 101 | 12 | 0 | 0 | 0 | 3 | 0 | 3 |
 | [neweggplayer · c0ad4cecb025](c0ad4cecb025755c__neweggplayer/README.md) | 应用、系统库和驱动 · entry、\_DT\_INIT | 40 | 6 | 0 | 0 | 0 | 1 | 0 | 1 |
@@ -416,7 +416,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [mdnsd · ea2963047f03](ea2963047f03c1b8__mdnsd/README.md) | 应用、系统库和驱动 · entry、recv、strlen | 632 | 498 | 0 | 0 | 0 | 10 | 0 | 10 |
 | [libqgenericbearer.so · ea2c52f86fab](ea2c52f86fab7715__libqgenericbearer.so/README.md) | 应用、系统库和驱动 · entry、\_DT\_INIT | 8 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libmcucommodule.so · ea7e5f266773](ea7e5f26677355a8__libmcucommodule.so/README.md) | MCU 通信及报文分派 | 1985 | 254 | 0 | 0 | 0 | 7 | 0 | 7 |
-| [libeasyconnectmodule.so · ea9a04b782ea](ea9a04b782eae5c3__libeasyconnectmodule.so/README.md) | 投屏连接与显示 | 750 | 87 | 0 | 0 | 0 | 28 | 0 | 28 |
+| [libeasyconnectmodule.so · ea9a04b782ea](ea9a04b782eae5c3__libeasyconnectmodule.so/README.md) | 投屏连接与显示 | 750 | 86 | 0 | 0 | 0 | 28 | 0 | 28 |
 | [libturbojpeg.so.0.1.0 · ead73ac29f35](ead73ac29f3515b8__libturbojpeg.so.0.1.0/README.md) | 应用、系统库和驱动 · entry、tjAlloc、TJBUFSIZEYUV | 352 | 284 | 0 | 0 | 0 | 17 | 0 | 17 |
 | [libspfileplayer.so · ebd278781ca7](ebd278781ca7e1b1__libspfileplayer.so/README.md) | 应用、系统库和驱动 · readyToRun、PE\_Open、PE\_Play | 286 | 22 | 0 | 0 | 0 | 125 | 0 | 125 |
 | [libcutils.so · ec69f8d3d35f](ec69f8d3d35fcc12__libcutils.so/README.md) | 应用、系统库和驱动 · entry、android\_compiler\_barrier、android\_memory\_barrier | 275 | 122 | 0 | 0 | 0 | 1 | 0 | 1 |

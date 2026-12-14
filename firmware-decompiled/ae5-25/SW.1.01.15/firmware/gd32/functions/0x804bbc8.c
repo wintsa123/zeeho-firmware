@@ -1,4 +1,4 @@
-// 功能：功能未能确认；按转换字符选择格式输出分支，组织数字和填充内容，通过回调输出格式化字段。调用方含 0x804b298、0x804b88c。
+// 功能：为 0x804b298 和 0x804b88c 格式化单个非浮点字段，按转换字符消耗可变参数，经第四参数回调输出。返回字段宽度与实际长度的较大值，失败返回 -1，伪代码的指针返回类型不可靠。
 // 名称：FUN_0804bbc8
 // 地址：0x804bbc8
 // 组件：GD32_APP
@@ -46,6 +46,7 @@ LAB_0804bdbc:
     }
     goto switchD_0804bc04_caseD_65;
   }
+  // 0x804bc04 通过 0x804bc08 起的 22 项指针表选择 c 至 x 分支。
   switch(bVar2) {
   case 99:
     uVar8 = *(undefined4 *)*param_5;
@@ -76,6 +77,7 @@ LAB_0804bdbc:
     goto LAB_0804bcca;
   default:
     goto switchD_0804bc04_caseD_65;
+  // %n 写回累计长度，本字段没有文本。
   case 0x6e:
     puVar12 = (undefined4 *)*param_5;
     uVar11 = *param_2;
@@ -130,6 +132,7 @@ LAB_0804bd3c:
     }
     uVar11 = 0x10;
     break;
+  // %s 在精度上限内找结束符，按实际长度输出。
   case 0x73:
     puVar12 = (undefined4 *)*param_5;
     *param_5 = (int)(puVar12 + 1);

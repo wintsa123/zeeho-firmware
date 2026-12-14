@@ -9,7 +9,7 @@
     "external": 116,
     "entries": 493,
     "functions": 377,
-    "unconfirmed": 33,
+    "unconfirmed": 31,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -2285,9 +2285,9 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::slots_verifyPackBinFileTimeout",
       "relative_path": "functions/0x16fb4.c",
-      "sha256": "8a97673c902b053e544d3f2aa9162eaae2d6f523d7907b8ceb1f7026847be1a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "531faeb32f059403a41064537dcd46cade61cce7bb49f1b2ec8644a10217929b",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x16fcc",
@@ -2423,9 +2423,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAModule::slots_errorUnZIP",
       "relative_path": "functions/0x17168.c",
-      "sha256": "9c4bd6579fe8b025437f9056d67b03c21eb50b8c264ada4581a34ea4d142c704",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5efebae884bf9634ae72ee6b21abf19e91ae77ddd1337723723ae9225cd66436",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x1717a 汇合，恢复寄存器后尾跳至 0x163b4"
     },
     {
       "address": "0x17184",

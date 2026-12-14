@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 377 · 未确认 33 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 377 · 未确认 31 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0x16f9c → 0x178d4 → 0x17ddc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x16f9c → 0x16fb4 → 0x17168 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -243,7 +243,7 @@
 | [0x16f52](0x16f52.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
 | [0x16f68](0x16f68.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Create` | 为 Qt 元类型实例创建存储并初始化。 | 已注释 | — |
 | [0x16f9c](0x16f9c.c) | `OTAModule::slots_verifyDownloadMd5FileTimeout` | 每次定时回调增加 15 点下载文件校验显示进度，超过 90 时封顶并停表，进度不代表校验结果。 | 已注释、重点复核 | — |
-| [0x16fb4](0x16fb4.c) | `OTAModule::slots_verifyPackBinFileTimeout` | 功能未能确认；升级服务 slots\_verifyPackBinFileTimeout 中可见停止定时器。 | 待确认 | — |
+| [0x16fb4](0x16fb4.c) | `OTAModule::slots_verifyPackBinFileTimeout` | 定时模拟升级包校验进度，每次加 15，不超过 90 时通知。超出时把对象 +0x38 设为 90，停止 +0x34 的定时器，不发送完成信号。 | 已注释、重点复核 | — |
 | [0x16fcc](0x16fcc.c) | `OTAModule::slots_zipPro` | 升级服务 slots\_zipPro 中可见上报解压进度、停止定时器。 | 已注释 | — |
 | [0x16fe4](0x16fe4.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<OTAModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016fec） |
 | [0x16ff0](0x16ff0.c) | `QtPrivate::QSlotObject<void(OTAModule::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00017020） |
@@ -256,7 +256,7 @@
 | [0x17124](0x17124.c) | `OTAModule::reportCheckingUpdate` | 将调用转交给 checkingUpdate。 | 已注释 | — |
 | [0x17128](0x17128.c) | `OTAModule::sendUpdateInfo` | OTAModule：发送 UpdateInfo。 | 已注释 | — |
 | [0x17154](0x17154.c) | `OTAModule::sendDownloadState` | OTAModule：发送 DownloadState。 | 已注释 | — |
-| [0x17168](0x17168.c) | `OTAModule::slots_errorUnZIP` | 功能未能确认；升级服务 slots\_errorUnZIP 中可见停止定时器。 | 待确认 | — |
+| [0x17168](0x17168.c) | `OTAModule::slots_errorUnZIP` | 解压出错时检查对象 +0x18 的定时器及其状态，活动时停表。所有路径都转发 errorUnZIP，未发出 0x17184 成功路径的 100% 通知。 | 已注释、指令复核、重点复核 | — |
 | [0x17184](0x17184.c) | `OTAModule::slots_finishedUnZIP` | 升级服务 slots\_finishedUnZIP 中可见停止定时器、上报解压进度。 | 已注释 | — |
 | [0x171a8](0x171a8.c) | `OTAModule::slots_startUpgrade` | 功能未能确认；可见对 MCUCOMModule::getInstance、MCUCOMModule::mcucom\_set\_Tbox\_update\_complate 的调用。 | 待确认 | — |
 | [0x171b8](0x171b8.c) | `OTAModulePlugin::getModuleObj` | OTAModulePlugin：读取 ModuleObj。 | 已注释 | — |

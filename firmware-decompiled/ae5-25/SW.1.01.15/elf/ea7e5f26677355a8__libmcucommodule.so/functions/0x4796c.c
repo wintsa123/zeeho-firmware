@@ -1,4 +1,4 @@
-// 功能：处理 MCU 动力电池报文，接收长度与预期的 16 字节不符时记录实际长度。
+// 功能：校验动力电池载荷长度为 16 字节，复制到对象 +0x64，取前三字节按电池一、电池二、总电量顺序经 0x470e8 比较再通知。长度不符仅记录日志。
 // 名称：mcucom_rx_power_battery_handle
 // 地址：0x4796c
 // 组件：libmcucommodule.so
@@ -27,6 +27,7 @@ void __thiscall MCUCOMModule::mcucom_rx_power_battery_handle(MCUCOMModule *this,
   puVar3 = (undefined4 *)*param_2;
   iVar6 = param_2[1];
   if (iVar6 - (int)puVar3 == 0x10) {
+    // 0x479fe 至 0x47a08 复制四个字，以下三个调用的 r1 是缓存地址，并非单字节常量。
     pMVar2 = this + 100;
     puVar4 = puVar3;
     do {
@@ -43,6 +44,7 @@ void __thiscall MCUCOMModule::mcucom_rx_power_battery_handle(MCUCOMModule *this,
     checkUint8AndEmitSignalInt
               ((uchar *)this,'\x19',(_func_void_int *)(uint)(byte)this[0x65],
                (char *)MCUCOM_SIGNAL_POWER_BATTERY_LELECTRICITY_LEVEL2);
+    // 0x47a4a 取缓存首址加 2，0x47a58 取对象 +0x66，变化时触发 0x61450。
     local_2c = MCUCOM_SIGNAL_POWER_BATTERY_LELECTRICITY_ALL;
     uStack_28 = 0;
     checkUint8AndEmitSignalInt

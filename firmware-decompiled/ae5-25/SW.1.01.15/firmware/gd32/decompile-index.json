@@ -8,7 +8,7 @@
     "written": 2677,
     "entries": 2677,
     "functions": 2677,
-    "unconfirmed": 98,
+    "unconfirmed": 94,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -15408,8 +15408,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x802b2c8.c",
-      "sha256": "4a557a75b75244881cedb12d81ccea92573de212531762ae9c401f4fa707c515",
-      "status": "written"
+      "sha256": "41660ea3dfd4e5d27ab0a1f8ad219bd255ddfd10216a6ba689d086de021ae198",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x802b358",
@@ -20016,9 +20017,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x80346c0.c",
-      "sha256": "9a8112e01e368573fc1c75d95965a4aec4d9165f386cbc8a262376d92ad7f5cf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "87e0e07ae1b6d938bd0047a7945d1ec450d72c00195067c886a1f1c6a5ed2f0c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x803c560 的 BL，0x80346d4 的 STRB 与 0x803470e 至 0x8034714 的递增路径"
     },
     {
       "address": "0x8034720",
@@ -25084,9 +25086,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x80412f8.c",
-      "sha256": "0e15212408c9f2ffd64b170c7fda6c5ca51b9cfbb056753050d1842815f202a9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d8cbae7b00db6b4901cb6a801a49514b07f06e2c5cb17bbdbe380755d992463e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x8041304、0x804130c、0x8041314 三处 BL，0x8019f10 的 BFI 宽 2 位"
     },
     {
       "address": "0x804131c",
@@ -25288,9 +25291,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8041988.c",
-      "sha256": "bae64bdff72f393181fa8dcd48fb0732ed8fad675736aed5e1eeb53c35384fe8",
+      "sha256": "eb647c878a46565fdbe1eb2fca043dde1765a7506ec576ec63aa767e853159fb",
       "status": "written",
-      "reviewed": true
+      "reviewed": true,
+      "analysis_evidence": "另两处 BL 在 0x8041b8a、0x8041bc2，同样传入三个相同字节"
     },
     {
       "address": "0x8041c10",
@@ -25401,8 +25405,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x8042604 内 0x80426ce 的 BL 指向该入口，独立导出范围 0x80420c4–0x80420df",
-      "unconfirmed": true,
-      "sha256": "33f944619e289db9091d33af129b842cdb79c22a5c187133f6519533e0aab177"
+      "sha256": "6a76aff44c2b7ac54f99c2dd007b5d14c9a87e7daaa7806f6a552fd0e515749a",
+      "reviewed": true,
+      "analysis_evidence": "0x80426ce 的 BL 和 0x80420ca 至 0x80420de 的 Thumb 条件返回"
     },
     {
       "address": "0x80420e0",
@@ -28156,9 +28161,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x804bbc8.c",
-      "sha256": "be2180eb080ebee656d3a179c1904bd29ebc87325365f2a52a75970830fe4132",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c1b7611c65e6a139beece5857da0e634bfa0ed64e2b014474dd876b5045ad5ff",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x804b47c、0x804bac4 两处调用，0x804bdce 与 0x804bdee 通过 r10 调用输出函数"
     },
     {
       "address": "0x804be14",

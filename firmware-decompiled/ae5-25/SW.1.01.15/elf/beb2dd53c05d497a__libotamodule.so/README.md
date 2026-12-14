@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 377 · 未确认 33 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 377 · 未确认 31 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spapp/lib/module/libotamodule.so`
 
@@ -17,12 +17,12 @@
 升级状态与进度通知。以下功能依据静态注释推断。
 
 - [0x16f9c](functions/0x16f9c.c) 每次定时回调增加 15 点下载文件校验显示进度，超过 90 时封顶并停表，进度不代表校验结果。
-- [0x178d4](functions/0x178d4.c) 通过模块管理器取得 EasyConnect 接口并连接手机镜像控制能力信号。
-- [0x17ddc](functions/0x17ddc.c) 获取 OTAControl 并连接升级过程的 Qt 事件，建立模块的进度与状态通知路径。
+- [0x16fb4](functions/0x16fb4.c) 定时模拟升级包校验进度，每次加 15，不超过 90 时通知。超出时把对象 +0x38 设为 90，停止 +0x34 的定时器，不发送完成信号。
+- [0x17168](functions/0x17168.c) 解压出错时检查对象 +0x18 的定时器及其状态，活动时停表。所有路径都转发 errorUnZIP，未发出 0x17184 成功路径的 100% 通知。
 
 ## 调用线索
 
-[0x17ddc](functions/0x17ddc.c) → [0x17844](functions/0x17844.c) · [0x1637c](functions/0x1637c.c) → [0x16e68](functions/0x16e68.c) · [0x16eec](functions/0x16eec.c) → [0x16e8c](functions/0x16e8c.c) · [0x17516](functions/0x17516.c) → [0x174f0](functions/0x174f0.c) · [0x17526](functions/0x17526.c) → [0x174f0](functions/0x174f0.c)
+[0x1637c](functions/0x1637c.c) → [0x16e68](functions/0x16e68.c) · [0x16eec](functions/0x16eec.c) → [0x16e8c](functions/0x16e8c.c) · [0x17516](functions/0x17516.c) → [0x174f0](functions/0x174f0.c) · [0x17526](functions/0x17526.c) → [0x174f0](functions/0x174f0.c) · [0x17536](functions/0x17536.c) → [0x174f0](functions/0x174f0.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

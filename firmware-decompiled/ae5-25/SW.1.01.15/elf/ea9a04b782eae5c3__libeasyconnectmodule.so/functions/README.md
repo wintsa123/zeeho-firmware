@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 750 · 未确认 87 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 28 · 已解释 0 · 剩余疑点 28
+正文 750 · 未确认 86 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 28 · 已解释 0 · 剩余疑点 28
 
-建议从 0x2eec4 → 0x25aa4 → 0x253ec 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x2eec4 → 0x25aa4 → 0x24b26 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -351,7 +351,7 @@
 | [0x24a72](0x24a72.c) | `QtPrivate::RefCount::ref` | 原子递增引用计数，对零值和静态引用标记 -1 单独处理。 | 已注释 | — |
 | [0x24a88](0x24a88.c) | `QList<QTouchEvent::TouchPoint>::QList` | 构造 QList 对象。 | 已注释 | — |
 | [0x24b10](0x24b10.c) | `FUN_00024b10` | 对传入控制块的前两个 32 位引用计数分别执行原子递增。 | 已注释 | — |
-| [0x24b26](0x24b26.c) | `EasyConnectPlugin::getEasyConnectModule` | 功能未能确认；函数体调用了 FUN\_00024b10。 | 待确认 | — |
+| [0x24b26](0x24b26.c) | `EasyConnectPlugin::getEasyConnectModule` | 将插件 +0x10 的模块和 +0x14 的控制块复制到返回缓冲。控制块非空时经 0x24b10 增加两项引用计数，r0 返回缓冲首址。 | 已注释、指令复核、重点复核 | — |
 | [0x24b3e](0x24b3e.c) | `EasyConnectPlugin::getProperty` | 复制模块属性的共享指针到输出区，控制块存在时增加引用。 | 已注释 | — |
 | [0x24b54](0x24b54.c) | `QBasicAtomicOps<4>::deref<int>` | 通过独占访问更新原子值，失败时按循环条件重试，操作为 deref&lt;int&gt;。 | 已注释 | — |
 | [0x24b6e](0x24b6e.c) | `QtPrivate::RefCount::deref` | 原子递减引用计数，对零值和静态引用标记 -1 单独处理。 | 已注释 | — |
@@ -399,13 +399,13 @@
 | [0x266ec](0x266ec.c) | `EasyConnectPlugin::~EasyConnectPlugin` | 析构 EasyConnectPlugin 对象。 | 已注释 | — |
 | [0x267dc](0x267dc.c) | `EasyConnectPlugin::~EasyConnectPlugin` | 析构 EasyConnectPlugin 对象。 | 已注释 | — |
 | [0x267f0](0x267f0.c) | `EasyConnectPlugin::initial` | 功能未能确认；可见对 spappframework::ServiceManager::self、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x26998](0x26998.c) | `SDKListener::onSdkConnectStatus` | 转发连接状态。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x8 指向 ECCallBack::OnSdkConnectStatus（0x2f090）。 | 已注释、重点复核 | unresolved 0x2699e 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x8 指向 ECCallBack::OnSdkConnectStatus（0x2f090） |
+| [0x26998](0x26998.c) | `SDKListener::onSdkConnectStatus` | 转发连接状态。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x8 指向 ECCallBack::OnSdkConnectStatus（0x2f090）。 | 已注释、重点复核 | conditional 0x2699e 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x8 指向 ECCallBack::OnSdkConnectStatus（0x2f090） 已核对原件跳转指令。限 0x2ea6c 的激活路径 |
 | [0x269a0](0x269a0.c) | `SDKListener::onLicenseAuthFail` | 转发授权失败。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0xc 指向 ECCallBack::OnLicenseAuthFail（0x2f1e0）。 | 已注释、重点复核 | — |
 | [0x269d2](0x269d2.c) | `SDKListener::onLicenseAuthSuccess` | 转发授权成功。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x10 指向 ECCallBack::OnLicenseAuthSuccess（0x2e788）。 | 已注释、重点复核 | — |
 | [0x26a04](0x26a04.c) | `SDKListener::~SDKListener` | 析构 SDKListener 对象。 | 已注释 | — |
 | [0x26a90](0x26a90.c) | `SDKListener::~SDKListener` | 析构 SDKListener 对象。 | 已注释 | — |
 | [0x26aa4](0x26aa4.c) | `SDKListener::SDKListener` | 构造 SDKListener 对象。 | 已注释 | — |
-| [0x26af4](0x26af4.c) | `MirrorListener::onMirrorStatus` | 转发镜像状态。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x14 指向 ECCallBack::OnMirrorStatus（0x2f534），再转交 0x2f24c 处理显示和停止状态。 | 已注释、重点复核 | unresolved 0x26afa 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x14 指向 ECCallBack::OnMirrorStatus（0x2f534） |
+| [0x26af4](0x26af4.c) | `MirrorListener::onMirrorStatus` | 转发镜像状态。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x14 指向 ECCallBack::OnMirrorStatus（0x2f534），再转交 0x2f24c 处理显示和停止状态。 | 已注释、重点复核 | conditional 0x26afa 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x14 指向 ECCallBack::OnMirrorStatus（0x2f534） 已核对原件跳转指令。限 0x2ea6c 的激活路径 |
 | [0x26afc](0x26afc.c) | `MirrorListener::onMirrorInfoChanged` | 转发镜像视频参数。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x18 指向 easyconnect\_service::SPECCallback::OnMirrorInfoChanged（0x2ab3c）。沿用基类实现，未见业务处理。 | 已注释、重点复核 | — |
 | [0x26b28](0x26b28.c) | `MirrorListener::MirrorListener` | 保存集成对象和共享回调，偏移 8 存放 SPECCallback 实例指针，偏移 0xc 存放引用计数控制块。 | 已注释、重点复核 | — |
 | [0x26b78](0x26b78.c) | `MirrorListener::~MirrorListener` | 析构 MirrorListener 对象。 | 已注释 | — |
@@ -437,9 +437,9 @@
 | [0x275a4](0x275a4.c) | `ECSDKFrameWork::IECAPPManagerListener::onParallelWorldCache` | 当前实现仅执行 Thumb BX LR，直接返回，未见业务操作。伪代码返回值的类型与含义待核。 | 已注释 | — |
 | [0x275a6](0x275a6.c) | `ECSDKFrameWork::IECAPPManagerListener::onParallelWorldAudioSource` | 当前实现仅执行 Thumb BX LR，直接返回，未见业务操作。伪代码返回值的类型与含义待核。 | 已注释 | — |
 | [0x275a8](0x275a8.c) | `ECSDKFrameWork::IECAPPManagerListener::onVirtualInstStateChanged` | 当前实现仅执行 Thumb BX LR，直接返回，未见业务操作。伪代码返回值的类型与含义待核。 | 已注释 | — |
-| [0x275aa](0x275aa.c) | `APPListener::onECStatusMessage` | 转发应用状态消息。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x1c 指向 ECCallBack::OnECStatusMessage（0x2eebc）。 | 已注释、重点复核 | unresolved 0x275b0 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x1c 指向 ECCallBack::OnECStatusMessage（0x2eebc） |
-| [0x275b2](0x275b2.c) | `APPListener::onInputCancel` | 转发取消输入。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x30 指向 easyconnect\_service::SPECCallback::OnInputCancel（0x2ab4e）。沿用基类实现，未见业务处理。 | 已注释、重点复核 | unresolved 0x275b8 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x30 指向 easyconnect\_service::SPECCallback::OnInputCancel（0x2ab4e） |
-| [0x275ba](0x275ba.c) | `APPListener::onInputSelection` | 转发选区变化。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x34 指向 easyconnect\_service::SPECCallback::OnInputSelection（0x2ab50）。沿用基类实现，未见业务处理。 | 已注释、重点复核 | unresolved 0x275c0 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x34 指向 easyconnect\_service::SPECCallback::OnInputSelection（0x2ab50） |
+| [0x275aa](0x275aa.c) | `APPListener::onECStatusMessage` | 转发应用状态消息。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x1c 指向 ECCallBack::OnECStatusMessage（0x2eebc）。 | 已注释、重点复核 | conditional 0x275b0 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x1c 指向 ECCallBack::OnECStatusMessage（0x2eebc） 已核对原件跳转指令。限 0x2ea6c 的激活路径 |
+| [0x275b2](0x275b2.c) | `APPListener::onInputCancel` | 转发取消输入。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x30 指向 easyconnect\_service::SPECCallback::OnInputCancel（0x2ab4e）。沿用基类实现，未见业务处理。 | 已注释、重点复核 | conditional 0x275b8 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x30 指向 easyconnect\_service::SPECCallback::OnInputCancel（0x2ab4e） 已核对原件跳转指令。限 0x2ea6c 的激活路径 |
+| [0x275ba](0x275ba.c) | `APPListener::onInputSelection` | 转发选区变化。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x34 指向 easyconnect\_service::SPECCallback::OnInputSelection（0x2ab50）。沿用基类实现，未见业务处理。 | 已注释、重点复核 | conditional 0x275c0 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x34 指向 easyconnect\_service::SPECCallback::OnInputSelection（0x2ab50） 已核对原件跳转指令。限 0x2ea6c 的激活路径 |
 | [0x275c2](0x275c2.c) | `APPListener::onPhoneAppInfo` | 转发手机应用信息。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x20 指向 ECCallBack::OnPhoneAppInfo（0x30014）。 | 已注释、重点复核 | — |
 | [0x275ee](0x275ee.c) | `APPListener::onCallAction` | 转发蓝牙通话请求。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x70 指向 ECCallBack::BluetoothCallRequest（0x2e5c0）。 | 已注释、重点复核 | — |
 | [0x27646](0x27646.c) | `APPListener::onInputStart` | 转发开始输入。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x2c 指向 easyconnect\_service::SPECCallback::OnInputStart（0x2ab4c）。沿用基类实现，未见业务处理。 | 已注释、重点复核 | — |
@@ -489,9 +489,9 @@
 | [0x280ce](0x280ce.c) | `ECSDKFrameWork::IECToolKitListener::onECSmallScreenWindowAction` | 当前实现仅执行 Thumb BX LR，直接返回，未见业务操作。伪代码返回值的类型与含义待核。 | 已注释 | — |
 | [0x280d0](0x280d0.c) | `ECSDKFrameWork::IECToolKitListener::onECQueryAiPetInfo` | 当前实现仅执行 Thumb BX LR，直接返回，未见业务操作。伪代码返回值的类型与含义待核。 | 已注释 | — |
 | [0x280d2](0x280d2.c) | `ECSDKFrameWork::IECToolKitListener::onECAiPetAction` | 当前实现仅执行 Thumb BX LR，直接返回，未见业务操作。伪代码返回值的类型与含义待核。 | 已注释 | — |
-| [0x280d4](0x280d4.c) | `ToolKitListener::onQueryTime` | 转发时间查询。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x64 指向 easyconnect\_service::SPECCallback::OnQueryTime（0x2ab5e）。沿用基类实现，未见业务处理。 | 已注释、重点复核 | unresolved 0x280da 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x64 指向 easyconnect\_service::SPECCallback::OnQueryTime（0x2ab5e） |
-| [0x280dc](0x280dc.c) | `ToolKitListener::onQueryGPS` | 转发GPS查询。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x68 指向 easyconnect\_service::SPECCallback::OnQueryGPS（0x2ab60）。沿用基类实现，未见业务处理。 | 已注释、重点复核 | unresolved 0x280e2 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x68 指向 easyconnect\_service::SPECCallback::OnQueryGPS（0x2ab60） |
-| [0x280e4](0x280e4.c) | `ToolKitListener::onBulkDataReceived` | 转发批量数据。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x6c 指向 easyconnect\_service::SPECCallback::OnBulkDataReceived（0x2ab62）。沿用基类实现，未见业务处理。 | 已注释、重点复核 | unresolved 0x280ea 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x6c 指向 easyconnect\_service::SPECCallback::OnBulkDataReceived（0x2ab62） |
+| [0x280d4](0x280d4.c) | `ToolKitListener::onQueryTime` | 转发时间查询。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x64 指向 easyconnect\_service::SPECCallback::OnQueryTime（0x2ab5e）。沿用基类实现，未见业务处理。 | 已注释、重点复核 | conditional 0x280da 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x64 指向 easyconnect\_service::SPECCallback::OnQueryTime（0x2ab5e） 已核对原件跳转指令。限 0x2ea6c 的激活路径 |
+| [0x280dc](0x280dc.c) | `ToolKitListener::onQueryGPS` | 转发GPS查询。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x68 指向 easyconnect\_service::SPECCallback::OnQueryGPS（0x2ab60）。沿用基类实现，未见业务处理。 | 已注释、重点复核 | conditional 0x280e2 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x68 指向 easyconnect\_service::SPECCallback::OnQueryGPS（0x2ab60） 已核对原件跳转指令。限 0x2ea6c 的激活路径 |
+| [0x280e4](0x280e4.c) | `ToolKitListener::onBulkDataReceived` | 转发批量数据。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x6c 指向 easyconnect\_service::SPECCallback::OnBulkDataReceived（0x2ab62）。沿用基类实现，未见业务处理。 | 已注释、重点复核 | conditional 0x280ea 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x6c 指向 easyconnect\_service::SPECCallback::OnBulkDataReceived（0x2ab62） 已核对原件跳转指令。限 0x2ea6c 的激活路径 |
 | [0x280ec](0x280ec.c) | `ToolKitListener::onGenerateQRCodeUrl` | 转发二维码地址。在 0x2ea6c 的激活路径上，监听器 +8 所指对象的 ECCallBack 虚表 +0x74 指向 ECCallBack::GetQRCodeUrl（0x2e894）。 | 已注释、重点复核 | — |
 | [0x28118](0x28118.c) | `ToolKitListener::~ToolKitListener` | 析构 ToolKitListener 对象。 | 已注释 | — |
 | [0x281a4](0x281a4.c) | `ToolKitListener::~ToolKitListener` | 析构 ToolKitListener 对象。 | 已注释 | — |
@@ -549,7 +549,7 @@
 | [0x28542](0x28542.c) | `std::_Sp_counted_ptr_inplace<OTAListener,std::allocator<OTAListener>,(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_ptr\_inplace：销毁受管理的对象或存储。 | 已注释 | — |
 | [0x28546](0x28546.c) | `ECSDKFrameWork::ECMirrorConfig::~ECMirrorConfig` | 析构 ECMirrorConfig 对象。 | 已注释 | — |
 | [0x2855c](0x2855c.c) | `ECSDKFrameWork::ECOTAConfig::~ECOTAConfig` | 析构 ECOTAConfig 对象。 | 已注释 | — |
-| [0x2858c](0x2858c.c) | `easyconnect_service::ECIntegration::realse` | 关闭投屏时按镜像、音频、应用、升级、工具、框架的顺序调用各自虚表 +4，具体 SDK 实现待核。 | 已注释、重点复核 | unresolved 0x285c2 尾跳到框架实例的虚表 +4。管理器类型见 0x2a0e4，外部 SDK 槽位实现未确认 |
+| [0x2858c](0x2858c.c) | `easyconnect_service::ECIntegration::realse` | 关闭投屏时按镜像、音频、应用、升级、工具、框架的顺序调用各自虚表 +4，具体 SDK 实现待核。 | 已注释、重点复核 | partial 0x285c2 尾跳到框架实例的虚表 +4。管理器类型见 0x2a0e4，外部 SDK 槽位实现未确认 已核对原件跳转指令。框架实例待核 |
 | [0x285c4](0x285c4.c) | `easyconnect_service::ECIntegration::startMirror` | ECIntegration：启动 Mirror。 | 已注释 | — |
 | [0x28614](0x28614.c) | `easyconnect_service::ECIntegration::stopMirror` | ECIntegration：停止 Mirror。 | 已注释 | — |
 | [0x28664](0x28664.c) | `easyconnect_service::ECIntegration::notifyWifiStateChanged` | ECIntegration：通知 WifiStateChanged。 | 已注释 | — |

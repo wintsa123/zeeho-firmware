@@ -1,4 +1,4 @@
-// 功能：功能未能确认；升级服务 slots_errorUnZIP 中可见停止定时器。
+// 功能：解压出错时检查对象 +0x18 的定时器及其状态，活动时停表。所有路径都转发 errorUnZIP，未发出 0x17184 成功路径的 100% 通知。
 // 名称：slots_errorUnZIP
 // 地址：0x17168
 // 组件：libotamodule.so

@@ -1,4 +1,4 @@
-// 功能：MCUCOMModule：检查 Uint8AndEmitSignalInt。
+// 功能：比较缓存引用和新字节，相同返回 0。变化时写回，成员指针可用则发射信号，缺失时仅记录日志，两种变化路径均返回 1。
 // 名称：checkUint8AndEmitSignalInt
 // 地址：0x470e8
 // 组件：libmcucommodule.so
@@ -23,6 +23,7 @@ MCUCOMModule::checkUint8AndEmitSignalInt
   char *local_30;
   char *local_2c;
 
+  // 0x470f0 从 r1 指向的字节读取旧值，r2 是新值。反编译原型遗漏隐式 this，类型错位。
   if ((_func_void_int *)(uint)*(byte *)(uint)param_2 == param_3) {
     uVar2 = 0;
   }
@@ -59,6 +60,7 @@ MCUCOMModule::checkUint8AndEmitSignalInt
       if ((in_stack_00000000 & 1) != 0) {
         param_4 = *(char **)(param_4 + *(int *)(param_1 + ((int)in_stack_00000000 >> 1)));
       }
+      // 0x47194 起按成员指针调整接收者，0x471a4 调用 r5，r1 携带新值。
       (*(code *)param_4)(param_1 + ((int)in_stack_00000000 >> 1),param_3);
     }
     uVar2 = 1;

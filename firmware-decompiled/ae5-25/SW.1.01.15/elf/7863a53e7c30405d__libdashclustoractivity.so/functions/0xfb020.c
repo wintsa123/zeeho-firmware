@@ -1,4 +1,4 @@
-// 功能：BaseWidget：初始化 McuSignal。
+// 功能：连接仪表的 MCU 信号。0xfbba4 将 POWER_BATTERY_LELECTRICITY_ALL(int) 接到本对象的 slots_battery_all(int)，由 0x1056f8 转给主题。
 // 名称：initMcuSignal
 // 地址：0xfb020
 // 组件：libdashclustoractivity.so
@@ -304,7 +304,7 @@ void __thiscall BaseWidget::initMcuSignal(BaseWidget *this)
                    "2MCUCOM_SIGNAL_LAMP_ABS_off(int)",this);
   QMetaObject::Connection::~Connection((QByteArray *)&local_3c);
   QObject::connect((QByteArray *)&local_3c,*(undefined4 *)(this + 0x54),
-                   "2MCUCOM_SIGNAL_POWER_BATTERY_LELECTRICITY_ALL(int)",this);
+                   "2MCUCOM_SIGNAL_POWER_BATTERY_LELECTRICITY_ALL(int)",this,"1slots_battery_all(int)",0);
   QMetaObject::Connection::~Connection((QByteArray *)&local_3c);
   QObject::connect((QByteArray *)&local_3c,*(undefined4 *)(this + 0x54),
                    "2MCUCOM_SIGNAL_LAMP_REVERSE_ASSIST_POWER(int)",this);

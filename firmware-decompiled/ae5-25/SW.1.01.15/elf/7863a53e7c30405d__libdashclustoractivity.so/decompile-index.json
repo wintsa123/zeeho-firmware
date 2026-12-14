@@ -28979,7 +28979,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xba104 按 CustomFunction 的槽（int,bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xba130",
@@ -28992,7 +28994,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xba162 按 CustomFunction 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xba18e",
@@ -29970,7 +29974,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xbd11c 按 DashTheme01 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xbd148",
@@ -29983,7 +29989,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xbd17a 按 DashTheme01 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xbd1a6",
@@ -29996,7 +30004,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xbd1d8 按 DrawSportMode 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xbd204",
@@ -31888,7 +31898,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xcd04c 按 platformtheme 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xcd078",
@@ -31901,7 +31913,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xcd0ae 按 platformtheme 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xcd0da",
@@ -31914,7 +31928,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xcd11a 按 platformtheme 的槽（_tStrInfo_SetIt6）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xcd146",
@@ -33305,7 +33321,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xdb7c4 按 PasswordUL 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xdb7f0",
@@ -33318,7 +33336,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xdb822 按 StateDisable 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xdb84e",
@@ -33331,7 +33351,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xdb880 按 StateStop 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xdb8ac",
@@ -33344,7 +33366,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xdb8de 按 PasswordULFB70 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xdb90a",
@@ -33357,7 +33381,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xdb940 按 PasswordULFB70 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xdb96c",
@@ -34399,7 +34425,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xdf862 按 KeyDelegate 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xdf88e",
@@ -34743,7 +34771,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xe0ae6 按 ChargeWidget 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xe0b12",
@@ -35494,7 +35524,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xe6a50 按 BaseDialog 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xe6a7c",
@@ -35507,7 +35539,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xe6ab6 按 DialogControl 的槽（int,bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xe6ae2",
@@ -35520,7 +35554,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xe6b14 按 DialogControl 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xe6b40",
@@ -35533,7 +35569,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xe6b84 按 DialogControl 的槽（int,int,int,int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xe6bb0",
@@ -35546,7 +35584,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xe6bea 按 DialogControl 的槽（bool,bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xe6c16",
@@ -35559,7 +35599,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xe6c4c 按 DialogControl 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xe6c78",
@@ -38340,7 +38382,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xf75fc 按 BaseWidget 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xf7628",
@@ -38353,7 +38397,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xf765e 按 BaseWidget 的槽（bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0xf768a",
@@ -38428,7 +38474,9 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "0xf772a 为虚方法尾调用。主题虚表 +0x2ac viewHideABSCloseLight，01/04/升级 0xf0d8c，密码页 0x17d802（空实现）；+0x2a8 viewShowABSCloseLight，五种视图 0xf0ae0",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。按 0xbbc44 所选主题查槽位"
     },
     {
       "address": "0xf7730",
@@ -38441,7 +38489,9 @@
       "control_flow_warning": true,
       "status": "written",
       "reviewed": true,
-      "flow_review": "0xf77a2 为虚方法尾调用。主题虚表 +0x194 updateViewSpeed，01 0xcb4bc，04/升级 0x16a184，密码页 0x17d77a（空实现）"
+      "flow_review": "0xf77a2 为虚方法尾调用。主题虚表 +0x194 updateViewSpeed，01 0xcb4bc，04/升级 0x16a184，密码页 0x17d77a（空实现）",
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。按 0xbbc44 所选主题查槽位"
     },
     {
       "address": "0xf78fc",
@@ -38545,7 +38595,9 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "0xf7c66 为虚方法尾调用。主题虚表 +0x128 updatePhoneLevel，01/04/升级 0x17ca5e（空实现），密码页 0x17d744（空实现）",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。按 0xbbc44 所选主题查槽位"
     },
     {
       "address": "0xf7c68",
@@ -38568,7 +38620,9 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "0xf7c72 为虚方法尾调用。主题虚表 +0x124 callIdle，01 0xc936a，04/升级/密码页 0x17cfc0（空实现）",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。按 0xbbc44 所选主题查槽位"
     },
     {
       "address": "0xf7c74",
@@ -38581,7 +38635,9 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "0xf7c7c 为虚方法尾调用。主题虚表 +0x134 updateHelmet1Level，01/04/升级 0xedca0（空实现），密码页 0x17d74a（空实现）",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。按 0xbbc44 所选主题查槽位"
     },
     {
       "address": "0xf7c7e",
@@ -38594,7 +38650,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xf7c8e 为虚方法尾调用。主题虚表 +0x138 updateHelmet1Connected，01/04/升级 0xf66e8，密码页 0x17d74c（空实现）；+0x13c updateHelmet1DisConnected，01/04/升级 0xf67e8，密码页 0x17d74e（空实现）",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。按 0xbbc44 所选主题查槽位"
     },
     {
       "address": "0xf7c90",
@@ -38607,7 +38665,9 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "0xf7c98 为虚方法尾调用。主题虚表 +0x140 updateHelmet2Level，01/04/升级 0x17ca60（空实现），密码页 0x17d750（空实现）",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。按 0xbbc44 所选主题查槽位"
     },
     {
       "address": "0xf7c9a",
@@ -38620,7 +38680,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xf7caa 为虚方法尾调用。主题虚表 +0x138 updateHelmet1Connected，01/04/升级 0xf66e8，密码页 0x17d74c（空实现）；+0x13c updateHelmet1DisConnected，01/04/升级 0xf67e8，密码页 0x17d74e（空实现）",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。按 0xbbc44 所选主题查槽位"
     },
     {
       "address": "0xf7cac",
@@ -38643,7 +38705,9 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "0xf7cd4 为虚方法尾调用。主题虚表 +0x228 updateViewLimitSpeed，01/04/升级 0x17caa6（空实现），密码页 0x17d7c0（空实现）",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。按 0xbbc44 所选主题查槽位"
     },
     {
       "address": "0xf7cd6",
@@ -38656,7 +38720,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xf7cfa 为虚方法尾调用。主题虚表 +0x288 viewShowQSLight，01/04/升级 0x17cace（空实现），密码页 0x17d7f0（空实现）；+0x28c viewHideQSLight，01/04/升级 0x17cad0（空实现），密码页 0x17d7f2（空实现）",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。按 0xbbc44 所选主题查槽位"
     },
     {
       "address": "0xf7d10",
@@ -38669,7 +38735,9 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "0xf7d84、0xf7d6e 为虚方法尾调用。主题虚表 +0x190 updateViewMotoRpm，01/04/升级 0x17ca74（空实现），密码页 0x17d778（空实现）；+0x2e8 viewHideHandlebarLevel，01/04/升级 0x17cae4（空实现），密码页 0x17d820（空实现）；+0x2e4 viewShowHandlebarLevel，01/04/升级 0x17cae2（空实现），密码页 0x17d81e（空实现）",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。按 0xbbc44 所选主题查槽位"
     },
     {
       "address": "0xf7d90",
@@ -38702,7 +38770,9 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "0xf7ec0 为虚方法尾调用。主题虚表 +0x27c viewHideShiftReminder，01/04/升级 0x17cac8（空实现），密码页 0x17d7ea（空实现）；+0x18c updateViewRpm，01/04/升级 0x17ca72（空实现），密码页 0x17d776（空实现）",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。按 0xbbc44 所选主题查槽位"
     },
     {
       "address": "0xf7edc",
@@ -38725,7 +38795,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xf7f6c 为虚方法尾调用。主题虚表 +0x280 viewShowOffEngineLight，01/04/升级 0x17caca（空实现），密码页 0x17d7ec（空实现）；+0x284 viewHideOffEngineLight，01/04/升级 0x17cacc（空实现），密码页 0x17d7ee（空实现）",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。按 0xbbc44 所选主题查槽位"
     },
     {
       "address": "0xf7f6e",
@@ -38738,7 +38810,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0xf7f7e 为虚方法尾调用。主题虚表 +0x298 viewShowSideStandLight，01/04/升级 0xf08c0，密码页 0x17d7f8（空实现）；+0x29c viewHideSideStandLight，01/04/升级 0xf09d0，密码页 0x17d7fa（空实现）",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。按 0xbbc44 所选主题查槽位"
     },
     {
       "address": "0xf7f80",
@@ -38751,7 +38825,9 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "0xf7fcc 为虚方法尾调用。主题虚表 +0x2a0 viewShowOFFROADLight，01/04/升级 0x17cad2（空实现），密码页 0x17d7fc（空实现）；+0x2a4 viewHideOFFROADLight，01/04/升级 0x17cad4（空实现），密码页 0x17d7fe（空实现）；+0x2ac viewHideABSCloseLight，01/04/升级 0xf0d8c，密码页 0x17d802（空实现）",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。按 0xbbc44 所选主题查槽位"
     },
     {
       "address": "0xf7fd0",
@@ -38764,7 +38840,9 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "0xf8006 为虚方法尾调用。主题虚表 +0x188 updateViewFuel，01/04/升级 0x17ca70（空实现），密码页 0x17d774（空实现）；+0x258 viewShowFuelWhileLight，01/04/升级 0x17cabe（空实现），密码页 0x17d7d8（空实现）；+0x254 viewShowFuelYellowLight，01/04/升级 0x17cabc（空实现），密码页 0x17d7d6（空实现）",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。按 0xbbc44 所选主题查槽位"
     },
     {
       "address": "0xf8012",
@@ -38827,7 +38905,9 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "0xf8086 为虚方法尾调用。主题虚表 +0x46c SetAutoLight，五种视图 0xf3e74",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。按 0xbbc44 所选主题查槽位"
     },
     {
       "address": "0xf8088",
@@ -39552,8 +39632,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseWidget::initMcuSignal",
       "relative_path": "functions/0xfb020.c",
-      "sha256": "0cf0e73e648bafec00cb07b92d4cdf8c36871d0920f8fdf4ba21868c74587303",
-      "status": "written"
+      "sha256": "91f44c50064ba96a01b0e7eab2af7ece9e4f0ce2c260e39ce036f837c6cf4f78",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0xfbb8e 至 0xfbba4 分别取 0x19569e 与 0x19566b 两个字面量，前者写入栈顶，后者装入 r2。0xfbba0 将 r6 的零值存入栈顶加 4"
     },
     {
       "address": "0xfc550",
@@ -41534,7 +41616,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x10e2f2 按 FnClickDialog 的槽（_tStrInfo_SetIt2）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x10e31e",
@@ -45459,7 +45543,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x11dcbe 按 Music 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x11dcea",
@@ -45472,7 +45558,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x11dd20 按 MusicThread 的槽（BtMusicInfo*）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x11dd4c",
@@ -45485,7 +45573,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x11dd82 按 Music 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x11ddae",
@@ -46868,7 +46958,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x12389c 按 CallInfo 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x1238c8",
@@ -47289,7 +47381,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x124fb2 按 ZeehoSet 的槽（bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x124fe0",
@@ -47574,7 +47668,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x126842 按 CurrentDataInfo 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x126870",
@@ -47639,7 +47735,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x12731e 按 CurrentDataInfo 的槽（int,int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x12734a",
@@ -47652,7 +47750,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x127380 按 CurrentDataInfo 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x1273ac",
@@ -47665,7 +47765,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x1273f6 按 CurrentDataInfo 的槽（_tStrInfo_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x127422",
@@ -47978,7 +48080,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x12aac4 按 RideDataInfo 的槽（int,int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x12aaf0",
@@ -47991,7 +48095,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x12ab26 按 RideDataInfo 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x12ab52",
@@ -48004,7 +48110,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x12ab9c 按 RideDataInfo 的槽（_tStrInfo_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x12abc8",
@@ -48017,7 +48125,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x12abfa 按 RideDataInfo 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x12ac26",
@@ -48786,7 +48896,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x1307f8 按 PkwhDataInfo 的槽（_tStrInfo_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x130824",
@@ -49140,7 +49252,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x133180 按 StatusDataInfo 的槽（bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x1331ac",
@@ -49381,7 +49495,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x135a3c 按 DialogConnect 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x135a68",
@@ -49683,7 +49799,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x1376bc 按 MenuSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x1376e8",
@@ -49821,7 +49939,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x13822c 按 MotoSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x138258",
@@ -49834,7 +49954,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x13829a 按 MotoSet 的槽（_tStrInfo_SetIt2）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x1382c6",
@@ -50019,7 +50141,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x139be6 按 AmbientLight 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x139c12",
@@ -50330,7 +50454,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x13b704 按 RideSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x13b730",
@@ -50693,7 +50819,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x13db44 按 LockSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x13db70",
@@ -50855,7 +50983,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x13e5bc 按 CommonMessageBox 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x13e5e8",
@@ -50868,7 +50998,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x13e61e 按 SystemSet 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x13e64a",
@@ -50881,7 +51013,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x13e67c 按 SystemSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x13e6a8",
@@ -50894,7 +51028,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x13e6f2 按 SystemSet 的槽（_tStrInfo_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x13e71e",
@@ -51356,7 +51492,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x141332 按 LanguageSet 的槽（_tStrInfo_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x14135e",
@@ -51506,7 +51644,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x141c3e 按 UnitSet 的槽（_tStrInfo_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x141c6a",
@@ -51519,7 +51659,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x141ca0 按 UnitSet 的槽（bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x141ccc",
@@ -51691,7 +51833,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x142998 按 TimeSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x1429c4",
@@ -51704,7 +51848,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x142a0e 按 TimeSet 的槽（_tStrInfo_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x142a3a",
@@ -51717,7 +51863,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x142a70 按 TimeSet 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x142a9c",
@@ -52190,7 +52338,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x145c4a 按 CustomFunction 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x145c76",
@@ -52678,7 +52828,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x148990 按 ProblemFeedback 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x1489bc",
@@ -52691,7 +52843,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x1489f2 按 ProblemFeedback 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x148a26",
@@ -53046,7 +53200,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x14be02 按 SystemInfo 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x14be2e",
@@ -53059,7 +53215,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x14be60 按 SystemInfo 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x14be94",
@@ -53371,7 +53529,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x14e47a 按 Connection 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x14e4a6",
@@ -53384,7 +53544,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x14e4dc 按 Connection 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x14e508",
@@ -53931,7 +54093,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x150456 按 BtPhone 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x150482",
@@ -54718,7 +54882,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x154458 按 WifiDevice 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x154484",
@@ -54731,7 +54897,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x1544c0 按 WifiDevice 的槽（std::__cxx11::string_const&,std::__cxx11::string_const&,bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x1544ec",
@@ -54744,7 +54912,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x154522 按 WifiDevice 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x15454e",
@@ -55387,7 +55557,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x158c72 按 WifiConnect 的槽（std::__cxx11::string_const&,std::__cxx11::string_const&,bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x158c9e",
@@ -55400,7 +55572,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x158cd4 按 WifiConnect 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x158d00",
@@ -55413,7 +55587,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x158d32 按 WifiConnect 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x158d5e",
@@ -56780,7 +56956,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x15ff4c 按 Upgrade 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x15ff78",
@@ -57855,7 +58033,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x1665a2 按 LoadAnima 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x1665d0",
@@ -58001,7 +58181,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x1669a8 按 BtFindDevice 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x1669d4",
@@ -58014,7 +58196,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x166a14 按 BtFindDevice 的槽（unsigned_int,unsigned_int,unsigned_int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x166a40",
@@ -58677,7 +58861,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x169dc0 按 DashTheme04 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x169dec",
@@ -58690,7 +58876,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x169e22 按 DashTheme04 的槽（CommonMessageBox::BtnId）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x169e4e",
@@ -60146,7 +60334,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x173a74 按 SetMessageBox 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x173aa0",
@@ -70416,7 +70606,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x1816ca 按 DoubleClickDelegate 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。需追溯建立连接时写入的成员指针"
     },
     {
       "address": "0x1816f6",

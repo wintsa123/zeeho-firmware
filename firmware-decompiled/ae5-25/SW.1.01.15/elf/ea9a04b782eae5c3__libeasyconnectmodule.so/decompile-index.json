@@ -9,7 +9,7 @@
     "external": 178,
     "entries": 928,
     "functions": 750,
-    "unconfirmed": 87,
+    "unconfirmed": 86,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -3374,9 +3374,10 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectPlugin::getEasyConnectModule",
       "relative_path": "functions/0x24b26.c",
-      "sha256": "89026247a925b3b7b30da67776f7e2e64b28b7bdd9c271371571d96df943088c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "373b3034c8255055982b14cd0d4a5be0b19cdc5b58f9543af7d590b856258a18",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x24b26 至 0x24b3c 的两个字复制和 CBZ，0x24b10 先后传入控制块首址及首址加 4"
     },
     {
       "address": "0x24b3e",
@@ -3879,7 +3880,9 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "0x2699e 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x8 指向 ECCallBack::OnSdkConnectStatus（0x2f090）",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。限 0x2ea6c 的激活路径"
     },
     {
       "address": "0x269a0",
@@ -3944,7 +3947,9 @@
       "reviewed": true,
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "0x26afa 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x14 指向 ECCallBack::OnMirrorStatus（0x2f534）"
+      "flow_review": "0x26afa 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x14 指向 ECCallBack::OnMirrorStatus（0x2f534）",
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。限 0x2ea6c 的激活路径"
     },
     {
       "address": "0x26afc",
@@ -4276,7 +4281,9 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "0x275b0 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x1c 指向 ECCallBack::OnECStatusMessage（0x2eebc）",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。限 0x2ea6c 的激活路径"
     },
     {
       "address": "0x275b2",
@@ -4289,7 +4296,9 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "0x275b8 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x30 指向 easyconnect_service::SPECCallback::OnInputCancel（0x2ab4e）",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。限 0x2ea6c 的激活路径"
     },
     {
       "address": "0x275ba",
@@ -4302,7 +4311,9 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "0x275c0 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x34 指向 easyconnect_service::SPECCallback::OnInputSelection（0x2ab50）",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。限 0x2ea6c 的激活路径"
     },
     {
       "address": "0x275c2",
@@ -4823,7 +4834,9 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "0x280da 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x64 指向 easyconnect_service::SPECCallback::OnQueryTime（0x2ab5e）",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。限 0x2ea6c 的激活路径"
     },
     {
       "address": "0x280dc",
@@ -4836,7 +4849,9 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "0x280e2 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x68 指向 easyconnect_service::SPECCallback::OnQueryGPS（0x2ab60）",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。限 0x2ea6c 的激活路径"
     },
     {
       "address": "0x280e4",
@@ -4849,7 +4864,9 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "0x280ea 为回调尾跳。0x2ea6c 创建的 ECCallBack 虚表 +0x6c 指向 easyconnect_service::SPECCallback::OnBulkDataReceived（0x2ab62）",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "conditional",
+      "flow_evidence": "已核对原件跳转指令。限 0x2ea6c 的激活路径"
     },
     {
       "address": "0x280ec",
@@ -5449,7 +5466,9 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "0x285c2 尾跳到框架实例的虚表 +4。管理器类型见 0x2a0e4，外部 SDK 槽位实现未确认",
-      "reviewed": true
+      "reviewed": true,
+      "flow_status": "partial",
+      "flow_evidence": "已核对原件跳转指令。框架实例待核"
     },
     {
       "address": "0x285c4",

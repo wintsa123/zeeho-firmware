@@ -6552,8 +6552,9 @@
       "mode": "Thumb",
       "qualified_name": "VehicleSignalModuleImpl::updateInfo",
       "relative_path": "functions/0x303d2.c",
-      "sha256": "ca2568ad971b426830fd94dede8a19c56fd3713108a03d8ccee6cc00adef2045",
-      "status": "written"
+      "sha256": "7eaa696ef562cc1c44644cd5049c94b99a26f68b0490696d233f79890db087ec",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x30446",
@@ -11229,8 +11230,9 @@
       "mode": "Thumb",
       "qualified_name": "VehicleSignalModule::updateElectricPercent",
       "relative_path": "functions/0x3fc9c.c",
-      "sha256": "f254565e64bb8f685fb7ad1c7d884894b86e8bac42aeb76b895230d6203dcb24",
-      "status": "written"
+      "sha256": "cb1a2ca6d3a11d8e36ede664b260d8cd86bde02f902c3e61a83481965c346f30",
+      "status": "written",
+      "reviewed": true
     },
     {
       "address": "0x3fcc8",

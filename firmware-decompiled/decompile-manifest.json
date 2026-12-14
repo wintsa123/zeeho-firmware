@@ -11,7 +11,7 @@
     "external": 38034,
     "entries": 396943,
     "functions": 358631,
-    "unconfirmed": 161523,
+    "unconfirmed": 161516,
     "truncated": 564,
     "candidates": 3398,
     "truncated_bodies": 400,
@@ -30,7 +30,7 @@
       "external": 38034,
       "entries": 362987,
       "functions": 324830,
-      "unconfirmed": 135201,
+      "unconfirmed": 135198,
       "truncated": 349,
       "candidates": 3398,
       "truncated_bodies": 232,
@@ -68,7 +68,7 @@
       "failed": 24,
       "entries": 31224,
       "functions": 31192,
-      "unconfirmed": 23865,
+      "unconfirmed": 23861,
       "truncated": 85,
       "candidates": 0,
       "truncated_bodies": 62,
@@ -92,9 +92,9 @@
     }
   },
   "comparison": {
-    "identical": 345590,
+    "identical": 345588,
     "external": 38034,
-    "changed": 11756,
+    "changed": 11758,
     "failed": 165,
     "misidentified": 109,
     "legacy": 35,
@@ -9475,7 +9475,7 @@
         "elf_entry": "0x9a8c0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/decompile-index.json",
-      "index_sha256": "0889deb13cf4366fe3aefe874c2692ec4aff9f37241e09843665be5ea0227d99",
+      "index_sha256": "8af60e1036adce19b2e8aefcd2fe9b5bd6541f6507e53c5e6a2b429e148c9ae2",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/activity/default/libdashclustoractivity.so.c"
       ],
@@ -9483,8 +9483,9 @@
       "old_entries": 8618,
       "fresh_entries": 8618,
       "comparison": {
-        "identical": 7461,
-        "external": 1157
+        "identical": 7460,
+        "external": 1157,
+        "changed": 1
       },
       "function_counts": {
         "written": 7461,
@@ -12524,7 +12525,7 @@
         "elf_entry": "0x1c408"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/a61f742ae43a2b13__libvehiclesignalmodule.so/decompile-index.json",
-      "index_sha256": "b208d173201d6f8805eb75040d3fa2b39c3b4b6aba40e58d2f2c9485a3d49bcd",
+      "index_sha256": "a9125769de159cffbd21cd647a426f093708285bc5310febb92d9445fedaf148",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/libvehiclesignalmodule.so.c"
       ],
@@ -14543,7 +14544,7 @@
         "elf_entry": "0x6df8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/beb2dd53c05d497a__libotamodule.so/decompile-index.json",
-      "index_sha256": "e83fcd3dbc11d9e0d3b6a80f0e4eab056ae1da3dde7e37b78bb4f006244e4f93",
+      "index_sha256": "c54dd41c7161c477c979ee0f721ae9300306d21ec3cbf5d78b202e88efab9369",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/libotamodule.so.c"
       ],
@@ -14559,7 +14560,7 @@
         "external": 116,
         "entries": 493,
         "functions": 377,
-        "unconfirmed": 33,
+        "unconfirmed": 31,
         "truncated": 0
       },
       "body_sources": {
@@ -17295,7 +17296,7 @@
         "elf_entry": "0x1fda8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ea7e5f26677355a8__libmcucommodule.so/decompile-index.json",
-      "index_sha256": "a6c37d180720ef9fcbaa7fca44c84d0f349ec6d33bb20dcb69cade3007dde833",
+      "index_sha256": "abae2f899af195f3ea76059bcddd56ea3769fe81f0dbc1655e3f6da4f98d384b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/default/libmcucommodule.so.c"
       ],
@@ -17336,7 +17337,7 @@
         "elf_entry": "0x14830"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ea9a04b782eae5c3__libeasyconnectmodule.so/decompile-index.json",
-      "index_sha256": "a72e45b8bab3ebd33220646d5db416996e83cc10d059915d6fe7a53238fc5cc3",
+      "index_sha256": "9d7bdaca032374f55e8f3abafa4363c5e6ee325d8c10968a573eba62ee025e71",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/libeasyconnectmodule.so.c"
       ],
@@ -17352,7 +17353,7 @@
         "external": 178,
         "entries": 928,
         "functions": 750,
-        "unconfirmed": 87,
+        "unconfirmed": 86,
         "truncated": 0
       },
       "body_sources": {
@@ -18944,7 +18945,7 @@
         "input_sha256": "6bf63fbd7485ea1023d34ed7090304278c5ec716a3db674ace2d7fd466f481f7"
       },
       "index_file": "ae5-25/SW.1.01.15/firmware/gd32/decompile-index.json",
-      "index_sha256": "0a6b2c2d4f8280de2ebb8c24200bad89e798b5be89816044c08b917f017fd869",
+      "index_sha256": "e83b108fb840c426e0867768eec4e0151ff9875c1131d1a35ec66546cebe2af3",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/firmware/GD32_APP.c"
       ],
@@ -18952,15 +18953,15 @@
       "old_entries": 1474,
       "fresh_entries": 1474,
       "comparison": {
-        "identical": 1448,
-        "changed": 26,
+        "identical": 1447,
+        "changed": 27,
         "added": 1203
       },
       "function_counts": {
         "written": 2677,
         "entries": 2677,
         "functions": 2677,
-        "unconfirmed": 98,
+        "unconfirmed": 94,
         "truncated": 0
       },
       "body_sources": {

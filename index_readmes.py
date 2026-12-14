@@ -142,6 +142,8 @@ def component(c, diag, pages):
                     if len(edges) >= 6 and a not in picks:
                         break
         status = ['待确认' if r.get('unconfirmed') else '已注释']
+        if r.get('analysis_evidence'):
+            status.append('指令复核')
         if r.get('reviewed'):
             status.append('重点复核')
         if cand:
@@ -198,6 +200,8 @@ def component(c, diag, pages):
                    '## 建议阅读顺序', cell(role) + '。以下功能依据静态注释推断。', '\n'.join(order),
                    '## 调用线索', (calls or '未提取到唯一匹配的本地调用。') + '\n\n仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。',
                    '## 待复核', '在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。']
+    if name in ('GD32_APP','libmcucommodule.so','libvehiclesignalmodule.so','libdashclustoractivity.so'):
+        pages[base].append('[跨组件电量链路与待验证项](../../../../battery-review.md)')
     if missing:
         pages[base].append(table(['无正文地址','名称','诊断依据'], missing))
     return stats, sources, flow, role, idx['language']
@@ -253,6 +257,7 @@ def generate():
             lines += ['[版本导航](firmware-decompiled/ae5-25/README.md) · [生成与校验工具](index_readmes.py)',
                       '更新正文、组件索引和总清单的摘要与计数后，在仓库根运行 `python3 index_readmes.py` 更新变化的页面，再运行 `python3 index_readmes.py --check`。']
         if folder == DATA:
+            lines += ['[电量链路复核](battery-review.md)']
             lines += ['[组件清单](decompile-manifest.json) · [逐项诊断](function-diagnostics.tsv)',
                       ' · '.join(f'`{k}` {flow[k]:,}' for k in FLOW),
                       '已解释包括 resolved（目标及行为有证据）与 misidentified（证实误识别）。疑点包括 conditional（依赖运行条件）、partial（部分恢复）、unresolved（证据不足，含未标状态）。原始警告保留。',
@@ -292,6 +297,9 @@ def main():
         if old != text:
             changes[dest] = text
         links = re.findall(r'(?<!\\)\[[^\[\]\n]*\]\(([^)]+)\)', re.sub(r'`[^`\n]*`', '', text))
+        for extra in folder.glob('*.md'):
+            if extra != dest:
+                links.extend(re.findall(r'\]\(([^)]+)\)', extra.read_text()))
         if folder.name == 'functions':
             # 每行正文文件在 component 内已按目录、入口、摘要逐一核对。
             require([x for x in links if x.endswith('.c')] == sorted((x for x in os.listdir(folder) if x.endswith('.c')),key=lambda x:int(x[:-2],16)), dest)

@@ -1,4 +1,4 @@
-// 功能：VehicleSignalModule：更新 ElectricPercent。
+// 功能：把传入的整数电量百分比交给 VehicleSignalModule 元对象的 0 号信号，0x2fad8 将实现对象的同名信号转接到这里。
 // 名称：updateElectricPercent
 // 地址：0x3fc9c
 // 组件：libvehiclesignalmodule.so

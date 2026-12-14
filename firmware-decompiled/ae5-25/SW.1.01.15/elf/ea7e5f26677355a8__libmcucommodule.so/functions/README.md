@@ -1450,13 +1450,13 @@
 | [0x46814](0x46814.c) | `MCUCOMModule::mcucom_rx_RTC_report_handle` | 处理实时时钟上报，关联信号 MCUCOM\_SIGNAL\_DATETIME。 | 已注释 | — |
 | [0x46c60](0x46c60.c) | `MCUCOMModule::mcucom_rx_vehicle_info1_handle` | 解析车辆信息第一组，按条件发出轮速、瞬时电耗、转速和水温信号。 | 已注释、重点复核 | — |
 | [0x47018](0x47018.c) | `MCUCOMModule::api_getdata_instant_fule_consume` | 功能未能确认；可见对 \_\_aeabi\_uidiv、MCUCOM\_SIGNAL\_INSTANT\_FUEL\_CONSUM 的调用。 | 待确认 | — |
-| [0x470e8](0x470e8.c) | `MCUCOMModule::checkUint8AndEmitSignalInt` | MCUCOMModule：检查 Uint8AndEmitSignalInt。 | 已注释 | — |
+| [0x470e8](0x470e8.c) | `MCUCOMModule::checkUint8AndEmitSignalInt` | 比较缓存引用和新字节，相同返回 0。变化时写回，成员指针可用则发射信号，缺失时仅记录日志，两种变化路径均返回 1。 | 已注释、重点复核 | — |
 | [0x47200](0x47200.c) | `MCUCOMModule::checkUint16AndEmitSignalInt` | MCUCOMModule：检查 Uint16AndEmitSignalInt。 | 已注释 | — |
 | [0x47318](0x47318.c) | `MCUCOMModule::mcucom_rx_vehicle_info3_handle` | 处理车辆信息第三组，关联驾驶模式、电机和电池温度、电压、电流及充电时间信号。 | 已注释、重点复核 | — |
 | [0x47590](0x47590.c) | `MCUCOMModule::checkInt32AndEmitSignalInt` | MCUCOMModule：检查 Int32AndEmitSignalInt。 | 已注释 | — |
 | [0x476a8](0x476a8.c) | `MCUCOMModule::mcucom_rx_vehicle_info2_handle` | 处理车辆信息第二组，按报文字段分派剩余油量、挡位、自动驻车、剩余里程及电压信号。 | 已注释、重点复核 | — |
 | [0x4783c](0x4783c.c) | `MCUCOMModule::checkUint8AndEmitSignalIntWithBit` | MCUCOMModule：检查 Uint8AndEmitSignalIntWithBit。 | 已注释 | — |
-| [0x4796c](0x4796c.c) | `MCUCOMModule::mcucom_rx_power_battery_handle` | 处理 MCU 动力电池报文，接收长度与预期的 16 字节不符时记录实际长度。 | 已注释、重点复核 | — |
+| [0x4796c](0x4796c.c) | `MCUCOMModule::mcucom_rx_power_battery_handle` | 校验动力电池载荷长度为 16 字节，复制到对象 +0x64，取前三字节按电池一、电池二、总电量顺序经 0x470e8 比较再通知。长度不符仅记录日志。 | 已注释、指令复核、重点复核 | — |
 | [0x47ab8](0x47ab8.c) | `MCUCOMModule::mcucom_ATE_BATTERY_GET` | 功能未能确认；可见对 at、combinByteToInt 的调用。 | 待确认 | — |
 | [0x48080](0x48080.c) | `MCUCOMModule::mcucom_rx_fault_list_handle` | 处理故障列表，关联位域提取与信号 MCUCOM\_SIGNAL\_FRONT\_TIRE\_PRESSURE\_SENSOR\_FAILURE、MCUCOM\_SIGNAL\_REAR\_TIRE\_PRESSURE\_SENSOR\_FAILURE。 | 已注释 | — |
 | [0x48e84](0x48e84.c) | `MCUCOMModule::mcucom_rx_cruise_shock_level_handle` | 处理巡航与减震等级，关联信号 MCUCOM\_SIGNAL\_CRUISE\_DEST\_SPEED。 | 已注释 | — |

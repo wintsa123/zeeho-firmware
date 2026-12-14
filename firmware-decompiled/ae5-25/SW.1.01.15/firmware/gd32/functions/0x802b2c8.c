@@ -1,4 +1,4 @@
-// 功能：检查 VHAL 同步状态，更新两组电量及总电量字段，按条件提交 POWER_BATTERY 信号。
+// 功能：VHAL 未同步返回 0，已同步则比较两组电量与总电量，仅变化时更新缓存并提交 0x2d，已同步路径均返回 1。
 // 名称：FUN_0802b2c8
 // 地址：0x802b2c8
 // 组件：GD32_APP
@@ -35,6 +35,7 @@ LAB_0802b316:
   FUN_080206f0(2,"NO_TAG",
                "E:/VigoSVN/2R/CFMOTO/AE4I/source_code/branches/cym/CF_AE5IMA12261-2607OTA/CODE/Application/src/middleware/cfcp/CFCPInf.c"
                ,0x13a,"soc1=%d,soc2=%d,socT=%d",param_1,param_2,param_3);
+  // 0x8028394 的信号表将 0x2d 标为 CFCP_SIG_POWER_BATTERY。
   FUN_0802af30(0x2d);
   return 1;
 }

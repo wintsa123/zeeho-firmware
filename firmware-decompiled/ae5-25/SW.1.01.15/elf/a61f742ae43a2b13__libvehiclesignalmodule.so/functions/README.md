@@ -668,7 +668,7 @@
 | [0x30360](0x30360.c) | `VehicleSignalModuleImpl::VehicleSignalModuleImpl` | 构造 VehicleSignalModuleImpl 对象。 | 已注释 | — |
 | [0x303a0](0x303a0.c) | `VehicleSignalModuleImpl::~VehicleSignalModuleImpl` | 析构 VehicleSignalModuleImpl 对象。 | 已注释 | — |
 | [0x303c0](0x303c0.c) | `VehicleSignalModuleImpl::~VehicleSignalModuleImpl` | 析构 VehicleSignalModuleImpl 对象。 | 已注释 | — |
-| [0x303d2](0x303d2.c) | `VehicleSignalModuleImpl::updateInfo` | VehicleSignalModuleImpl：更新 Info。 | 已注释 | — |
+| [0x303d2](0x303d2.c) | `VehicleSignalModuleImpl::updateInfo` | 在对象内循环生成电量和车速样本，发出电量、速度、灯光和元对象通知。该函数的电量来自本地计数，不能用来证明 MCU 数据流。 | 已注释、重点复核 | — |
 | [0x30446](0x30446.c) | `Aws::AmazonWebServiceRequest::AddQueryStringParameters` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x30448](0x30448.c) | `Aws::AmazonWebServiceRequest::PutToPresignedUrl` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00030462） |
 | [0x30464](0x30464.c) | `Aws::AmazonWebServiceRequest::IsStreaming` | 直接返回常量 0。 | 已注释 | — |
@@ -1126,7 +1126,7 @@
 | [0x3fc40](0x3fc40.c) | `Aws::SimpleStringStream::~SimpleStringStream` | 析构 SimpleStringStream 对象。 | 已注释 | — |
 | [0x3fc4c](0x3fc4c.c) | `VehicleSignalPlugin::metaObject` | VehicleSignalPlugin：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x3fc74](0x3fc74.c) | `VehicleSignalModule::metaObject` | VehicleSignalModule：返回 Qt 元对象信息。 | 已注释 | — |
-| [0x3fc9c](0x3fc9c.c) | `VehicleSignalModule::updateElectricPercent` | VehicleSignalModule：更新 ElectricPercent。 | 已注释 | — |
+| [0x3fc9c](0x3fc9c.c) | `VehicleSignalModule::updateElectricPercent` | 把传入的整数电量百分比交给 VehicleSignalModule 元对象的 0 号信号，0x2fad8 将实现对象的同名信号转接到这里。 | 已注释、重点复核 | — |
 | [0x3fcc8](0x3fcc8.c) | `VehicleSignalModule::updateElectricDistanceRemain` | VehicleSignalModule：更新 ElectricDistanceRemain。 | 已注释 | — |
 | [0x3fcf8](0x3fcf8.c) | `VehicleSignalModule::updateCurrentSpeend` | VehicleSignalModule：更新 CurrentSpeend。 | 已注释 | — |
 | [0x3fd28](0x3fd28.c) | `VehicleSignalModule::updateCurrentPower` | VehicleSignalModule：更新 CurrentPower。 | 已注释 | — |

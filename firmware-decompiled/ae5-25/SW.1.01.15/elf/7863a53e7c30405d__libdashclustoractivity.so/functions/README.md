@@ -2944,8 +2944,8 @@
 | [0xba09c](0xba09c.c) | `FUN_000ba09c` | 将 \*param\_1 + param\_2 \* 4 写入 \*param\_1。 | 已注释 | — |
 | [0xba0a6](0xba0a6.c) | `QtMetaTypePrivate::IteratorOwner<QList<QString>::const_iterator>::advance` | 将调用转交给 FUN\_000ba09c。 | 已注释 | — |
 | [0xba0ac](0xba0ac.c) | `QtMetaTypePrivate::QSequentialIterableImpl::atImpl<QList<QString>>` | 功能未能确认；函数体调用了 FUN\_000ba09c。 | 待确认 | — |
-| [0xba0ca](0xba0ca.c) | `QtPrivate::QSlotObject<void(CustomFunction::*)(int,bool),QtPrivate::List<int,bool>,void>::impl` | CustomFunction 的槽（int,bool）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xba104 按 CustomFunction 的槽（int,bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0xba130](0xba130.c) | `QtPrivate::QSlotObject<void(CustomFunction::*)(),QtPrivate::List<>,void>::impl` | CustomFunction 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xba162 按 CustomFunction 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0xba0ca](0xba0ca.c) | `QtPrivate::QSlotObject<void(CustomFunction::*)(int,bool),QtPrivate::List<int,bool>,void>::impl` | CustomFunction 的槽（int,bool）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xba104 按 CustomFunction 的槽（int,bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0xba130](0xba130.c) | `QtPrivate::QSlotObject<void(CustomFunction::*)(),QtPrivate::List<>,void>::impl` | CustomFunction 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xba162 按 CustomFunction 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0xba18e](0xba18e.c) | `QtPrivate::QSlotObject<void(CustomFunction::*)(_tStrInfo_SetIt4),QtPrivate::List<_tStrInfo_SetIt4>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | — |
 | [0xba20a](0xba20a.c) | `FUN_000ba20a` | 将 \*param\_1 + param\_2 写入 \*param\_1。 | 已注释 | — |
 | [0xba212](0xba212.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::advance` | 将调用转交给 FUN\_000ba20a。 | 已注释 | — |
@@ -3044,9 +3044,9 @@
 | [0xbd0b8](0xbd0b8.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QGraphicsScene,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000bd0c0） |
 | [0xbd0c4](0xbd0c4.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<ChargeWidget,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000bd0cc） |
 | [0xbd0d0](0xbd0d0.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QGraphicsView,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000bd0d8） |
-| [0xbd0e6](0xbd0e6.c) | `QtPrivate::QSlotObject<void(DashTheme01::*)(int),QtPrivate::List<int>,void>::impl` | DashTheme01 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xbd11c 按 DashTheme01 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0xbd148](0xbd148.c) | `QtPrivate::QSlotObject<void(DashTheme01::*)(),QtPrivate::List<>,void>::impl` | DashTheme01 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xbd17a 按 DashTheme01 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0xbd1a6](0xbd1a6.c) | `QtPrivate::QSlotObject<void(DrawSportMode::*)(),QtPrivate::List<>,void>::impl` | DrawSportMode 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xbd1d8 按 DrawSportMode 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0xbd0e6](0xbd0e6.c) | `QtPrivate::QSlotObject<void(DashTheme01::*)(int),QtPrivate::List<int>,void>::impl` | DashTheme01 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xbd11c 按 DashTheme01 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0xbd148](0xbd148.c) | `QtPrivate::QSlotObject<void(DashTheme01::*)(),QtPrivate::List<>,void>::impl` | DashTheme01 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xbd17a 按 DashTheme01 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0xbd1a6](0xbd1a6.c) | `QtPrivate::QSlotObject<void(DrawSportMode::*)(),QtPrivate::List<>,void>::impl` | DrawSportMode 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xbd1d8 按 DrawSportMode 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0xbd204](0xbd204.c) | `QString::fromUtf8` | 功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。 | 待确认 | — |
 | [0xbd224](0xbd224.c) | `QString::arg` | 功能未能确认；可见对 QString::arg 的调用。 | 待确认 | — |
 | [0xbd244](0xbd244.c) | `QString::operator!=` | QString：比较两个值是否不同。 | 已注释 | — |
@@ -3231,9 +3231,9 @@
 | [0xccff4](0xccff4.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStrInfo_SetIt6,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
 | [0xccffe](0xccffe.c) | `platformtheme::slots_FestivalEggsIndex` | 功能未能确认；平台主题 slots\_FestivalEggsIndex 中可见启动定时器。 | 待确认 | — |
 | [0xcd00e](0xcd00e.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<MyQGraphicsPixmapItem,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000cd016） |
-| [0xcd01a](0xcd01a.c) | `QtPrivate::QSlotObject<void(platformtheme::*)(),QtPrivate::List<>,void>::impl` | platformtheme 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xcd04c 按 platformtheme 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0xcd078](0xcd078.c) | `QtPrivate::QSlotObject<void(platformtheme::*)(int),QtPrivate::List<int>,void>::impl` | platformtheme 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xcd0ae 按 platformtheme 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0xcd0da](0xcd0da.c) | `QtPrivate::QSlotObject<void(platformtheme::*)(_tStrInfo_SetIt6),QtPrivate::List<_tStrInfo_SetIt6>,void>::impl` | platformtheme 的槽（\_tStrInfo\_SetIt6）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xcd11a 按 platformtheme 的槽（\_tStrInfo\_SetIt6）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0xcd01a](0xcd01a.c) | `QtPrivate::QSlotObject<void(platformtheme::*)(),QtPrivate::List<>,void>::impl` | platformtheme 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xcd04c 按 platformtheme 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0xcd078](0xcd078.c) | `QtPrivate::QSlotObject<void(platformtheme::*)(int),QtPrivate::List<int>,void>::impl` | platformtheme 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xcd0ae 按 platformtheme 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0xcd0da](0xcd0da.c) | `QtPrivate::QSlotObject<void(platformtheme::*)(_tStrInfo_SetIt6),QtPrivate::List<_tStrInfo_SetIt6>,void>::impl` | platformtheme 的槽（\_tStrInfo\_SetIt6）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xcd11a 按 platformtheme 的槽（\_tStrInfo\_SetIt6）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0xcd146](0xcd146.c) | `QStringList::join` | 功能未能确认；可见对 QtPrivate::QStringList\_join 的调用。 | 待确认 | — |
 | [0xcd15a](0xcd15a.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
 | [0xcd16e](0xcd16e.c) | `QGraphicsItem::show` | 将调用转交给 QGraphicsItem::setVisible。 | 已注释 | — |
@@ -3367,11 +3367,11 @@
 | [0xdb73a](0xdb73a.c) | `platformtheme::updateACCStatusLightState` | platformtheme：更新 ACCStatusLightState。 | 已注释 | — |
 | [0xdb74c](0xdb74c.c) | `PasswordUL::slot_restartTimeout` | 调用 QTimer::stop 停止 Qt 定时器；调用 QTimer::start 启动 Qt 定时器。 | 已注释 | — |
 | [0xdb774](0xdb774.c) | `FUN_000db774` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0xdb792](0xdb792.c) | `QtPrivate::QSlotObject<void(PasswordUL::*)(),QtPrivate::List<>,void>::impl` | PasswordUL 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xdb7c4 按 PasswordUL 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0xdb7f0](0xdb7f0.c) | `QtPrivate::QSlotObject<void(StateDisable::*)(),QtPrivate::List<>,void>::impl` | StateDisable 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xdb822 按 StateDisable 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0xdb84e](0xdb84e.c) | `QtPrivate::QSlotObject<void(StateStop::*)(),QtPrivate::List<>,void>::impl` | StateStop 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xdb880 按 StateStop 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0xdb8ac](0xdb8ac.c) | `QtPrivate::QSlotObject<void(PasswordULFB70::*)(),QtPrivate::List<>,void>::impl` | PasswordULFB70 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xdb8de 按 PasswordULFB70 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0xdb90a](0xdb90a.c) | `QtPrivate::QSlotObject<void(PasswordULFB70::*)(int),QtPrivate::List<int>,void>::impl` | PasswordULFB70 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xdb940 按 PasswordULFB70 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0xdb792](0xdb792.c) | `QtPrivate::QSlotObject<void(PasswordUL::*)(),QtPrivate::List<>,void>::impl` | PasswordUL 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xdb7c4 按 PasswordUL 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0xdb7f0](0xdb7f0.c) | `QtPrivate::QSlotObject<void(StateDisable::*)(),QtPrivate::List<>,void>::impl` | StateDisable 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xdb822 按 StateDisable 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0xdb84e](0xdb84e.c) | `QtPrivate::QSlotObject<void(StateStop::*)(),QtPrivate::List<>,void>::impl` | StateStop 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xdb880 按 StateStop 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0xdb8ac](0xdb8ac.c) | `QtPrivate::QSlotObject<void(PasswordULFB70::*)(),QtPrivate::List<>,void>::impl` | PasswordULFB70 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xdb8de 按 PasswordULFB70 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0xdb90a](0xdb90a.c) | `QtPrivate::QSlotObject<void(PasswordULFB70::*)(int),QtPrivate::List<int>,void>::impl` | PasswordULFB70 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xdb940 按 PasswordULFB70 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0xdb96c](0xdb96c.c) | `QRectF::QRectF` | 构造 QRectF 对象。 | 已注释 | — |
 | [0xdb9b0](0xdb9b0.c) | `QPainter::drawPixmap` | QPainter：绘制 Pixmap。 | 已注释 | — |
 | [0xdb9da](0xdb9da.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
@@ -3471,7 +3471,7 @@
 | [0xdf648](0xdf648.c) | `PassNumberSeclect::drawNone` | PassNumberSeclect：绘制 None。 | 已注释 | — |
 | [0xdf6c0](0xdf6c0.c) | `PassNumberSeclect::drawStart` | PassNumberSeclect：绘制 Start。 | 已注释 | — |
 | [0xdf7e4](0xdf7e4.c) | `PassNumberSeclect::paintEvent` | PassNumberSeclect：处理重绘事件。 | 已注释 | — |
-| [0xdf830](0xdf830.c) | `QtPrivate::QSlotObject<void(KeyDelegate::*)(),QtPrivate::List<>,void>::impl` | KeyDelegate 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xdf862 按 KeyDelegate 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0xdf830](0xdf830.c) | `QtPrivate::QSlotObject<void(KeyDelegate::*)(),QtPrivate::List<>,void>::impl` | KeyDelegate 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xdf862 按 KeyDelegate 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0xdf88e](0xdf88e.c) | `operator+` | 功能未能确认；可见对 strlen、QString::fromUtf8\_helper 的调用。 | 待确认 | — |
 | [0xdf8c6](0xdf8c6.c) | `KeyDelegate::do_button_click` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
 | [0xdf936](0xdf936.c) | `KeyDelegate::app_key_press_up` | 功能未能确认；KeyDelegate app\_key\_press\_up 中可见启动定时器。 | 待确认 | — |
@@ -3503,7 +3503,7 @@
 | [0xe0a90](0xe0a90.c) | `DashClustorView::~DashClustorView` | 析构 DashClustorView 对象。 | 已注释 | — |
 | [0xe0a98](0xe0a98.c) | `DashClustorView::~DashClustorView` | 析构 DashClustorView 对象。 | 已注释 | — |
 | [0xe0aac](0xe0aac.c) | `DashClustorView::~DashClustorView` | 析构 DashClustorView 对象。 | 已注释 | — |
-| [0xe0ab4](0xe0ab4.c) | `QtPrivate::QSlotObject<void(ChargeWidget::*)(),QtPrivate::List<>,void>::impl` | ChargeWidget 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xe0ae6 按 ChargeWidget 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0xe0ab4](0xe0ab4.c) | `QtPrivate::QSlotObject<void(ChargeWidget::*)(),QtPrivate::List<>,void>::impl` | ChargeWidget 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xe0ae6 按 ChargeWidget 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0xe0b12](0xe0b12.c) | `FUN_000e0b12` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
 | [0xe0b44](0xe0b44.c) | `ChargeWidget::slot_updateTimeout` | 功能未能确认；可见对 QGraphicsItem::update 的调用。 | 待确认 | — |
 | [0xe0bd8](0xe0bd8.c) | `FUN_000e0bd8` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
@@ -3577,12 +3577,12 @@
 | [0xe69f8](0xe69f8.c) | `ActiveView::~ActiveView` | 析构 ActiveView 对象。 | 已注释 | — |
 | [0xe6a0c](0xe6a0c.c) | `ActiveView::~ActiveView` | 析构 ActiveView 对象。 | 已注释 | — |
 | [0xe6a12](0xe6a12.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<GeneralDialog,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000e6a1a） |
-| [0xe6a1e](0xe6a1e.c) | `QtPrivate::QSlotObject<void(BaseDialog::*)(),QtPrivate::List<>,void>::impl` | BaseDialog 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xe6a50 按 BaseDialog 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0xe6a7c](0xe6a7c.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int,bool),QtPrivate::List<int,bool>,void>::impl` | DialogControl 的槽（int,bool）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xe6ab6 按 DialogControl 的槽（int,bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0xe6ae2](0xe6ae2.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(),QtPrivate::List<>,void>::impl` | DialogControl 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xe6b14 按 DialogControl 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0xe6b40](0xe6b40.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int,int,int,int),QtPrivate::List<int,int,int,int>,void>::impl` | DialogControl 的槽（int,int,int,int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xe6b84 按 DialogControl 的槽（int,int,int,int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0xe6bb0](0xe6bb0.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(bool,bool),QtPrivate::List<bool,bool>,void>::impl` | DialogControl 的槽（bool,bool）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xe6bea 按 DialogControl 的槽（bool,bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0xe6c16](0xe6c16.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int),QtPrivate::List<int>,void>::impl` | DialogControl 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xe6c4c 按 DialogControl 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0xe6a1e](0xe6a1e.c) | `QtPrivate::QSlotObject<void(BaseDialog::*)(),QtPrivate::List<>,void>::impl` | BaseDialog 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xe6a50 按 BaseDialog 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0xe6a7c](0xe6a7c.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int,bool),QtPrivate::List<int,bool>,void>::impl` | DialogControl 的槽（int,bool）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xe6ab6 按 DialogControl 的槽（int,bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0xe6ae2](0xe6ae2.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(),QtPrivate::List<>,void>::impl` | DialogControl 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xe6b14 按 DialogControl 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0xe6b40](0xe6b40.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int,int,int,int),QtPrivate::List<int,int,int,int>,void>::impl` | DialogControl 的槽（int,int,int,int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xe6b84 按 DialogControl 的槽（int,int,int,int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0xe6bb0](0xe6bb0.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(bool,bool),QtPrivate::List<bool,bool>,void>::impl` | DialogControl 的槽（bool,bool）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xe6bea 按 DialogControl 的槽（bool,bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0xe6c16](0xe6c16.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int),QtPrivate::List<int>,void>::impl` | DialogControl 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xe6c4c 按 DialogControl 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0xe6c78](0xe6c78.c) | `QWidget::setGeometry` | QWidget：设置 Geometry。 | 已注释 | — |
 | [0xe6c98](0xe6c98.c) | `BaseDialog::viewShowFCWWarnLight` | BaseDialog viewShowFCWWarnLight 中可见更新图形项可见性。 | 已注释 | — |
 | [0xe6cb6](0xe6cb6.c) | `BaseDialog::viewHideFCWWarnLight` | BaseDialog viewHideFCWWarnLight 中可见更新图形项可见性。 | 已注释 | — |
@@ -3855,16 +3855,16 @@
 | [0xf7590](0xf7590.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStrInfo_SetIt3,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
 | [0xf759a](0xf759a.c) | `FUN_000f759a` | 功能未能确认；可见对 clock\_gettime 的调用。 | 待确认 | — |
 | [0xf75b4](0xf75b4.c) | `FUN_000f75b4` | 功能未能确认；可见对 std::\_\_throw\_bad\_alloc 的调用。 | 待确认 | — |
-| [0xf75ca](0xf75ca.c) | `QtPrivate::QSlotObject<void(BaseWidget::*)(),QtPrivate::List<>,void>::impl` | BaseWidget 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xf75fc 按 BaseWidget 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0xf7628](0xf7628.c) | `QtPrivate::QSlotObject<void(BaseWidget::*)(bool),QtPrivate::List<bool>,void>::impl` | BaseWidget 的槽（bool）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0xf765e 按 BaseWidget 的槽（bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0xf75ca](0xf75ca.c) | `QtPrivate::QSlotObject<void(BaseWidget::*)(),QtPrivate::List<>,void>::impl` | BaseWidget 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xf75fc 按 BaseWidget 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0xf7628](0xf7628.c) | `QtPrivate::QSlotObject<void(BaseWidget::*)(bool),QtPrivate::List<bool>,void>::impl` | BaseWidget 的槽（bool）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0xf765e 按 BaseWidget 的槽（bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0xf768a](0xf768a.c) | `FUN_000f768a` | 将 \*param\_1 + param\_2 \* 4 写入 \*param\_1。 | 已注释 | — |
 | [0xf7694](0xf7694.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::advance` | 将调用转交给 FUN\_000f768a。 | 已注释 | — |
 | [0xf769a](0xf769a.c) | `QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<int,std::allocator<int>>>` | 功能未能确认；函数体调用了 FUN\_000f768a。 | 待确认 | — |
 | [0xf76b6](0xf76b6.c) | `QtMetaTypePrivate::QSequentialIterableImpl::moveToBeginImpl<std::vector<int,std::allocator<int>>>` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0xf76c8](0xf76c8.c) | `QString::fromLocal8Bit` | 功能未能确认；可见对 strlen、QString::fromLocal8Bit\_helper 的调用。 | 待确认 | — |
 | [0xf76e8](0xf76e8.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
-| [0xf76fc](0xf76fc.c) | `BaseWidget::ABS_close_show` | 配置字节 +0x19 的位 5 为零时请求隐藏 ABS 关闭灯，否则传入 1 请求显示并停止定时器。 | 已注释、重点复核 | unresolved 0xf772a 为虚方法尾调用。主题虚表 +0x2ac viewHideABSCloseLight，01/04/升级 0xf0d8c，密码页 0x17d802（空实现）；+0x2a8 viewShowABSCloseLight，五种视图 0xf0ae0 |
-| [0xf7730](0xf7730.c) | `BaseWidget::refresh_speed` | 从偏移 0x1c0 读取车速，跳过 0xffff，按配置分段换算并按需转为英里单位。0xf77a2 尾跳到当前主题的 updateViewSpeed。 | 已注释、重点复核 | unresolved 0xf77a2 为虚方法尾调用。主题虚表 +0x194 updateViewSpeed，01 0xcb4bc，04/升级 0x16a184，密码页 0x17d77a（空实现） |
+| [0xf76fc](0xf76fc.c) | `BaseWidget::ABS_close_show` | 配置字节 +0x19 的位 5 为零时请求隐藏 ABS 关闭灯，否则传入 1 请求显示并停止定时器。 | 已注释、重点复核 | conditional 0xf772a 为虚方法尾调用。主题虚表 +0x2ac viewHideABSCloseLight，01/04/升级 0xf0d8c，密码页 0x17d802（空实现）；+0x2a8 viewShowABSCloseLight，五种视图 0xf0ae0 已核对原件跳转指令。按 0xbbc44 所选主题查槽位 |
+| [0xf7730](0xf7730.c) | `BaseWidget::refresh_speed` | 从偏移 0x1c0 读取车速，跳过 0xffff，按配置分段换算并按需转为英里单位。0xf77a2 尾跳到当前主题的 updateViewSpeed。 | 已注释、重点复核 | conditional 0xf77a2 为虚方法尾调用。主题虚表 +0x194 updateViewSpeed，01 0xcb4bc，04/升级 0x16a184，密码页 0x17d77a（空实现） 已核对原件跳转指令。按 0xbbc44 所选主题查槽位 |
 | [0xf78fc](0xf78fc.c) | `BaseWidget::viewShowPasswordUi` | 功能未能确认；可见对 QVariant 的调用。 | 待确认 | — |
 | [0xf7934](0xf7934.c) | `BaseWidget::initSignals` | BaseWidget：初始化 Signals。 | 已注释 | — |
 | [0xf7b88](0xf7b88.c) | `BaseWidget::initAteTest` | BaseWidget：初始化 AteTest。 | 已注释 | — |
@@ -3874,31 +3874,31 @@
 | [0xf7c04](0xf7c04.c) | `BaseWidget::button_click_fn` | 仪表主控件 button\_click\_fn 中可见显示控件。 | 已注释 | — |
 | [0xf7c38](0xf7c38.c) | `BaseWidget::isInterceptClick` | BaseWidget：判断是否为 InterceptClick。 | 已注释 | — |
 | [0xf7c3e](0xf7c3e.c) | `BaseWidget::isMusicPlayOrCall` | BaseWidget：判断是否为 MusicPlayOrCall。 | 已注释 | — |
-| [0xf7c5e](0xf7c5e.c) | `BaseWidget::app_phone_level` | 将手机电量转交当前主题的 updatePhoneLevel，原型把对象与单字节参数混在一起。 | 已注释、重点复核 | unresolved 0xf7c66 为虚方法尾调用。主题虚表 +0x128 updatePhoneLevel，01/04/升级 0x17ca5e（空实现），密码页 0x17d744（空实现） |
+| [0xf7c5e](0xf7c5e.c) | `BaseWidget::app_phone_level` | 将手机电量转交当前主题的 updatePhoneLevel，原型把对象与单字节参数混在一起。 | 已注释、重点复核 | conditional 0xf7c66 为虚方法尾调用。主题虚表 +0x128 updatePhoneLevel，01/04/升级 0x17ca5e（空实现），密码页 0x17d744（空实现） 已核对原件跳转指令。按 0xbbc44 所选主题查槽位 |
 | [0xf7c68](0xf7c68.c) | `BaseWidget::app_phone_signal` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xf7c6a](0xf7c6a.c) | `BaseWidget::appCallidle` | 通知当前主题切换到通话空闲状态。 | 已注释、重点复核 | unresolved 0xf7c72 为虚方法尾调用。主题虚表 +0x124 callIdle，01 0xc936a，04/升级/密码页 0x17cfc0（空实现） |
-| [0xf7c74](0xf7c74.c) | `BaseWidget::app_helmet_1_level` | 把第一副头盔的电量交给主题更新。 | 已注释、重点复核 | unresolved 0xf7c7c 为虚方法尾调用。主题虚表 +0x134 updateHelmet1Level，01/04/升级 0xedca0（空实现），密码页 0x17d74a（空实现） |
-| [0xf7c7e](0xf7c7e.c) | `BaseWidget::app_helmet_1_status` | 状态为 1 时通知第一副头盔已连接，其他值通知断开。 | 已注释、重点复核 | unresolved 0xf7c8e 为虚方法尾调用。主题虚表 +0x138 updateHelmet1Connected，01/04/升级 0xf66e8，密码页 0x17d74c（空实现）；+0x13c updateHelmet1DisConnected，01/04/升级 0xf67e8，密码页 0x17d74e（空实现） |
-| [0xf7c90](0xf7c90.c) | `BaseWidget::app_helmet_2_level` | 把第二副头盔的电量交给主题的 updateHelmet2Level，与连接状态回调使用不同槽位。 | 已注释、重点复核 | unresolved 0xf7c98 为虚方法尾调用。主题虚表 +0x140 updateHelmet2Level，01/04/升级 0x17ca60（空实现），密码页 0x17d750（空实现） |
-| [0xf7c9a](0xf7c9a.c) | `BaseWidget::app_helmet_2_status` | 第二副头盔的状态入口与 0xf7c7e 的 18 字节指令完全相同。状态为 1 选用第一副头盔的连接槽，否则选其断开槽。 | 已注释、重点复核 | unresolved 0xf7caa 为虚方法尾调用。主题虚表 +0x138 updateHelmet1Connected，01/04/升级 0xf66e8，密码页 0x17d74c（空实现）；+0x13c updateHelmet1DisConnected，01/04/升级 0xf67e8，密码页 0x17d74e（空实现） |
+| [0xf7c6a](0xf7c6a.c) | `BaseWidget::appCallidle` | 通知当前主题切换到通话空闲状态。 | 已注释、重点复核 | conditional 0xf7c72 为虚方法尾调用。主题虚表 +0x124 callIdle，01 0xc936a，04/升级/密码页 0x17cfc0（空实现） 已核对原件跳转指令。按 0xbbc44 所选主题查槽位 |
+| [0xf7c74](0xf7c74.c) | `BaseWidget::app_helmet_1_level` | 把第一副头盔的电量交给主题更新。 | 已注释、重点复核 | conditional 0xf7c7c 为虚方法尾调用。主题虚表 +0x134 updateHelmet1Level，01/04/升级 0xedca0（空实现），密码页 0x17d74a（空实现） 已核对原件跳转指令。按 0xbbc44 所选主题查槽位 |
+| [0xf7c7e](0xf7c7e.c) | `BaseWidget::app_helmet_1_status` | 状态为 1 时通知第一副头盔已连接，其他值通知断开。 | 已注释、重点复核 | conditional 0xf7c8e 为虚方法尾调用。主题虚表 +0x138 updateHelmet1Connected，01/04/升级 0xf66e8，密码页 0x17d74c（空实现）；+0x13c updateHelmet1DisConnected，01/04/升级 0xf67e8，密码页 0x17d74e（空实现） 已核对原件跳转指令。按 0xbbc44 所选主题查槽位 |
+| [0xf7c90](0xf7c90.c) | `BaseWidget::app_helmet_2_level` | 把第二副头盔的电量交给主题的 updateHelmet2Level，与连接状态回调使用不同槽位。 | 已注释、重点复核 | conditional 0xf7c98 为虚方法尾调用。主题虚表 +0x140 updateHelmet2Level，01/04/升级 0x17ca60（空实现），密码页 0x17d750（空实现） 已核对原件跳转指令。按 0xbbc44 所选主题查槽位 |
+| [0xf7c9a](0xf7c9a.c) | `BaseWidget::app_helmet_2_status` | 第二副头盔的状态入口与 0xf7c7e 的 18 字节指令完全相同。状态为 1 选用第一副头盔的连接槽，否则选其断开槽。 | 已注释、重点复核 | conditional 0xf7caa 为虚方法尾调用。主题虚表 +0x138 updateHelmet1Connected，01/04/升级 0xf66e8，密码页 0x17d74c（空实现）；+0x13c updateHelmet1DisConnected，01/04/升级 0xf67e8，密码页 0x17d74e（空实现） 已核对原件跳转指令。按 0xbbc44 所选主题查槽位 |
 | [0xf7cac](0xf7cac.c) | `BaseWidget::slots_setItem2_data` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xf7cb8](0xf7cb8.c) | `BaseWidget::slots_setItem3_data` | 从设置数据提取 r2 的位 8 至 15，交给主题更新限速显示。 | 已注释、重点复核 | unresolved 0xf7cd4 为虚方法尾调用。主题虚表 +0x228 updateViewLimitSpeed，01/04/升级 0x17caa6（空实现），密码页 0x17d7c0（空实现） |
-| [0xf7cd6](0xf7cd6.c) | `BaseWidget::signal_indLight` | 取 r2 的位 8 至 9，值 1 请求显示 QS 灯，0 请求隐藏，其他值原样返回。 | 已注释、重点复核 | unresolved 0xf7cfa 为虚方法尾调用。主题虚表 +0x288 viewShowQSLight，01/04/升级 0x17cace（空实现），密码页 0x17d7f0（空实现）；+0x28c viewHideQSLight，01/04/升级 0x17cad0（空实现），密码页 0x17d7f2（空实现） |
-| [0xf7d10](0xf7d10.c) | `BaseWidget::update_rpm_data` | 转发电机转速，小于 501 时清零缓存并请求隐藏手把档位，501 至 2000 范围仅在差值超过 79 时改写缓存。 | 已注释、重点复核 | unresolved 0xf7d84、0xf7d6e 为虚方法尾调用。主题虚表 +0x190 updateViewMotoRpm，01/04/升级 0x17ca74（空实现），密码页 0x17d778（空实现）；+0x2e8 viewHideHandlebarLevel，01/04/升级 0x17cae4（空实现），密码页 0x17d820（空实现）；+0x2e4 viewShowHandlebarLevel，01/04/升级 0x17cae2（空实现），密码页 0x17d81e（空实现） |
+| [0xf7cb8](0xf7cb8.c) | `BaseWidget::slots_setItem3_data` | 从设置数据提取 r2 的位 8 至 15，交给主题更新限速显示。 | 已注释、重点复核 | conditional 0xf7cd4 为虚方法尾调用。主题虚表 +0x228 updateViewLimitSpeed，01/04/升级 0x17caa6（空实现），密码页 0x17d7c0（空实现） 已核对原件跳转指令。按 0xbbc44 所选主题查槽位 |
+| [0xf7cd6](0xf7cd6.c) | `BaseWidget::signal_indLight` | 取 r2 的位 8 至 9，值 1 请求显示 QS 灯，0 请求隐藏，其他值原样返回。 | 已注释、重点复核 | conditional 0xf7cfa 为虚方法尾调用。主题虚表 +0x288 viewShowQSLight，01/04/升级 0x17cace（空实现），密码页 0x17d7f0（空实现）；+0x28c viewHideQSLight，01/04/升级 0x17cad0（空实现），密码页 0x17d7f2（空实现） 已核对原件跳转指令。按 0xbbc44 所选主题查槽位 |
+| [0xf7d10](0xf7d10.c) | `BaseWidget::update_rpm_data` | 转发电机转速，小于 501 时清零缓存并请求隐藏手把档位，501 至 2000 范围仅在差值超过 79 时改写缓存。 | 已注释、重点复核 | conditional 0xf7d84、0xf7d6e 为虚方法尾调用。主题虚表 +0x190 updateViewMotoRpm，01/04/升级 0x17ca74（空实现），密码页 0x17d778（空实现）；+0x2e8 viewHideHandlebarLevel，01/04/升级 0x17cae4（空实现），密码页 0x17d820（空实现）；+0x2e4 viewShowHandlebarLevel，01/04/升级 0x17cae2（空实现），密码页 0x17d81e（空实现） 已核对原件跳转指令。按 0xbbc44 所选主题查槽位 |
 | [0xf7d90](0xf7d90.c) | `BaseWidget::get_damping` | BaseWidget：读取 damping。 | 已注释 | — |
 | [0xf7e34](0xf7e34.c) | `BaseWidget::get_rpm` | BaseWidget：读取 rpm。 | 已注释 | — |
-| [0xf7e50](0xf7e50.c) | `BaseWidget::refresh_rpm` | 把负转速按零处理，经阻尼和转速函数更新缓存。按阈值及车辆状态决定是否隐藏换挡提醒，最后把计算值交给主题。 | 已注释、重点复核 | unresolved 0xf7ec0 为虚方法尾调用。主题虚表 +0x27c viewHideShiftReminder，01/04/升级 0x17cac8（空实现），密码页 0x17d7ea（空实现）；+0x18c updateViewRpm，01/04/升级 0x17ca72（空实现），密码页 0x17d776（空实现） |
+| [0xf7e50](0xf7e50.c) | `BaseWidget::refresh_rpm` | 把负转速按零处理，经阻尼和转速函数更新缓存。按阈值及车辆状态决定是否隐藏换挡提醒，最后把计算值交给主题。 | 已注释、重点复核 | conditional 0xf7ec0 为虚方法尾调用。主题虚表 +0x27c viewHideShiftReminder，01/04/升级 0x17cac8（空实现），密码页 0x17d7ea（空实现）；+0x18c updateViewRpm，01/04/升级 0x17ca72（空实现），密码页 0x17d776（空实现） 已核对原件跳转指令。按 0xbbc44 所选主题查槽位 |
 | [0xf7edc](0xf7edc.c) | `BaseWidget::update_360_camera_info` | BaseWidget：更新 360\_camera\_info。 | 已注释 | — |
-| [0xf7f5c](0xf7f5c.c) | `BaseWidget::update_app_iconId_FaultIPK` | 值为 1 时请求显示熄火指示灯，其他值请求隐藏。 | 已注释、重点复核 | unresolved 0xf7f6c 为虚方法尾调用。主题虚表 +0x280 viewShowOffEngineLight，01/04/升级 0x17caca（空实现），密码页 0x17d7ec（空实现）；+0x284 viewHideOffEngineLight，01/04/升级 0x17cacc（空实现），密码页 0x17d7ee（空实现） |
-| [0xf7f6e](0xf7f6e.c) | `BaseWidget::update_side_stand` | 值为 1 时请求显示侧撑灯，其他值请求隐藏。 | 已注释、重点复核 | unresolved 0xf7f7e 为虚方法尾调用。主题虚表 +0x298 viewShowSideStandLight，01/04/升级 0xf08c0，密码页 0x17d7f8（空实现）；+0x29c viewHideSideStandLight，01/04/升级 0xf09d0，密码页 0x17d7fa（空实现） |
-| [0xf7f80](0xf7f80.c) | `BaseWidget::update_OFF_ROAD_show` | 按状态更新越野指示，输入 0 或 255 时停止定时器，依次请求隐藏越野和 ABS 关闭指示。 | 已注释、重点复核 | unresolved 0xf7fcc 为虚方法尾调用。主题虚表 +0x2a0 viewShowOFFROADLight，01/04/升级 0x17cad2（空实现），密码页 0x17d7fc（空实现）；+0x2a4 viewHideOFFROADLight，01/04/升级 0x17cad4（空实现），密码页 0x17d7fe（空实现）；+0x2ac viewHideABSCloseLight，01/04/升级 0xf0d8c，密码页 0x17d802（空实现） |
-| [0xf7fd0](0xf7fd0.c) | `BaseWidget::update_fuel` | 根据输入更新提示灯与偏移 0xcc 的状态，最后将原值交给主题的 updateViewFuel。 | 已注释、重点复核 | unresolved 0xf8006 为虚方法尾调用。主题虚表 +0x188 updateViewFuel，01/04/升级 0x17ca70（空实现），密码页 0x17d774（空实现）；+0x258 viewShowFuelWhileLight，01/04/升级 0x17cabe（空实现），密码页 0x17d7d8（空实现）；+0x254 viewShowFuelYellowLight，01/04/升级 0x17cabc（空实现），密码页 0x17d7d6（空实现） |
+| [0xf7f5c](0xf7f5c.c) | `BaseWidget::update_app_iconId_FaultIPK` | 值为 1 时请求显示熄火指示灯，其他值请求隐藏。 | 已注释、重点复核 | conditional 0xf7f6c 为虚方法尾调用。主题虚表 +0x280 viewShowOffEngineLight，01/04/升级 0x17caca（空实现），密码页 0x17d7ec（空实现）；+0x284 viewHideOffEngineLight，01/04/升级 0x17cacc（空实现），密码页 0x17d7ee（空实现） 已核对原件跳转指令。按 0xbbc44 所选主题查槽位 |
+| [0xf7f6e](0xf7f6e.c) | `BaseWidget::update_side_stand` | 值为 1 时请求显示侧撑灯，其他值请求隐藏。 | 已注释、重点复核 | conditional 0xf7f7e 为虚方法尾调用。主题虚表 +0x298 viewShowSideStandLight，01/04/升级 0xf08c0，密码页 0x17d7f8（空实现）；+0x29c viewHideSideStandLight，01/04/升级 0xf09d0，密码页 0x17d7fa（空实现） 已核对原件跳转指令。按 0xbbc44 所选主题查槽位 |
+| [0xf7f80](0xf7f80.c) | `BaseWidget::update_OFF_ROAD_show` | 按状态更新越野指示，输入 0 或 255 时停止定时器，依次请求隐藏越野和 ABS 关闭指示。 | 已注释、重点复核 | conditional 0xf7fcc 为虚方法尾调用。主题虚表 +0x2a0 viewShowOFFROADLight，01/04/升级 0x17cad2（空实现），密码页 0x17d7fc（空实现）；+0x2a4 viewHideOFFROADLight，01/04/升级 0x17cad4（空实现），密码页 0x17d7fe（空实现）；+0x2ac viewHideABSCloseLight，01/04/升级 0xf0d8c，密码页 0x17d802（空实现） 已核对原件跳转指令。按 0xbbc44 所选主题查槽位 |
+| [0xf7fd0](0xf7fd0.c) | `BaseWidget::update_fuel` | 根据输入更新提示灯与偏移 0xcc 的状态，最后将原值交给主题的 updateViewFuel。 | 已注释、重点复核 | conditional 0xf8006 为虚方法尾调用。主题虚表 +0x188 updateViewFuel，01/04/升级 0x17ca70（空实现），密码页 0x17d774（空实现）；+0x258 viewShowFuelWhileLight，01/04/升级 0x17cabe（空实现），密码页 0x17d7d8（空实现）；+0x254 viewShowFuelYellowLight，01/04/升级 0x17cabc（空实现），密码页 0x17d7d6（空实现） 已核对原件跳转指令。按 0xbbc44 所选主题查槽位 |
 | [0xf8012](0xf8012.c) | `BaseWidget::initMenu` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xf8014](0xf8014.c) | `BaseWidget::slots_lamp_downhill` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xf8016](0xf8016.c) | `BaseWidget::slots_keyUpLong` | 仪表主控件 slots\_keyUpLong 中可见停止定时器、启动定时器。 | 已注释 | — |
 | [0xf8048](0xf8048.c) | `BaseWidget::slots_keyDownLong` | 仪表主控件 slots\_keyDownLong 中可见停止定时器、启动定时器。 | 已注释 | — |
 | [0xf807c](0xf807c.c) | `BaseWidget::slots_get_bike_type` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xf807e](0xf807e.c) | `BaseWidget::slots_auto_light` | 将自动灯光事件转交当前主题的 SetAutoLight。 | 已注释、重点复核 | unresolved 0xf8086 为虚方法尾调用。主题虚表 +0x46c SetAutoLight，五种视图 0xf3e74 |
+| [0xf807e](0xf807e.c) | `BaseWidget::slots_auto_light` | 将自动灯光事件转交当前主题的 SetAutoLight。 | 已注释、重点复核 | conditional 0xf8086 为虚方法尾调用。主题虚表 +0x46c SetAutoLight，五种视图 0xf3e74 已核对原件跳转指令。按 0xbbc44 所选主题查槽位 |
 | [0xf8088](0xf8088.c) | `BaseWidget::closeAteScreenColor` | BaseWidget：关闭 AteScreenColor。 | 已注释 | — |
 | [0xf8094](0xf8094.c) | `BaseWidget::getPropertyTireisLearn` | BaseWidget：读取 PropertyTireisLearn。 | 已注释 | — |
 | [0xf80ec](0xf80ec.c) | `QObject::connect<void(QTimer::*)(QTimer::QPrivateSignal),void(BaseWidget::*)()>` | 连接 Qt 信号与接收端。 | 已注释 | — |
@@ -3970,7 +3970,7 @@
 | [0xfac2c](0xfac2c.c) | `BaseWidget::~BaseWidget` | 析构 BaseWidget 对象。 | 已注释 | — |
 | [0xfac42](0xfac42.c) | `BaseWidget::~BaseWidget` | 析构 BaseWidget 对象。 | 已注释 | — |
 | [0xfac4c](0xfac4c.c) | `BaseWidget::BaseWidget` | 构造 BaseWidget 对象。 | 已注释 | — |
-| [0xfb020](0xfb020.c) | `BaseWidget::initMcuSignal` | BaseWidget：初始化 McuSignal。 | 已注释 | — |
+| [0xfb020](0xfb020.c) | `BaseWidget::initMcuSignal` | 连接仪表的 MCU 信号。0xfbba4 将 POWER\_BATTERY\_LELECTRICITY\_ALL(int) 接到本对象的 slots\_battery\_all(int)，由 0x1056f8 转给主题。 | 已注释、指令复核、重点复核 | — |
 | [0xfc550](0xfc550.c) | `BaseWidget::initCfmotoRide` | BaseWidget：初始化 CfmotoRide。 | 已注释 | — |
 | [0xfc708](0xfc708.c) | `BaseWidget::slots_init_ate` | 仪表主控件 slots\_init\_ate 中可见停止定时器、建立信号连接，间接调用目标待核。 | 已注释 | — |
 | [0xfca98](0xfca98.c) | `BaseWidget::app_key_up` | 仪表主控件 app\_key\_up 中可见停止定时器、启动定时器。 | 已注释 | — |
@@ -4159,7 +4159,7 @@
 | [0x10df30](0x10df30.c) | `BaseWidget::update_tire_isLearn` | BaseWidget：更新 tire\_isLearn。 | 已注释 | — |
 | [0x10e0ac](0x10e0ac.c) | `BaseWidget::slot_delayCheckisLearn` | 功能未能确认；仪表主控件 slot\_delayCheckisLearn 中可见停止定时器。 | 待确认 | — |
 | [0x10e240](0x10e240.c) | `BaseWidget::eventFilter` | BaseWidget：过滤 Qt 事件。 | 已注释 | — |
-| [0x10e2b0](0x10e2b0.c) | `QtPrivate::QSlotObject<void(FnClickDialog::*)(_tStrInfo_SetIt2),QtPrivate::List<_tStrInfo_SetIt2>,void>::impl` | FnClickDialog 的槽（\_tStrInfo\_SetIt2）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x10e2f2 按 FnClickDialog 的槽（\_tStrInfo\_SetIt2）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x10e2b0](0x10e2b0.c) | `QtPrivate::QSlotObject<void(FnClickDialog::*)(_tStrInfo_SetIt2),QtPrivate::List<_tStrInfo_SetIt2>,void>::impl` | FnClickDialog 的槽（\_tStrInfo\_SetIt2）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x10e2f2 按 FnClickDialog 的槽（\_tStrInfo\_SetIt2）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x10e31e](0x10e31e.c) | `FnClickDialog::refreshCloseTimer` | 调用 QTimer::stop 停止 Qt 定时器；调用 QTimer::start 启动 Qt 定时器。 | 已注释 | — |
 | [0x10e33c](0x10e33c.c) | `FnClickDialog::~FnClickDialog` | 析构 FnClickDialog 对象。 | 已注释 | — |
 | [0x10e370](0x10e370.c) | `FnClickDialog::~FnClickDialog` | 析构 FnClickDialog 对象。 | 已注释 | — |
@@ -4539,9 +4539,9 @@
 | [0x11dc08](0x11dc08.c) | `AbstractDoubleClickDelegate<Music>::~AbstractDoubleClickDelegate` | 析构 AbstractDoubleClickDelegate 对象。 | 已注释 | — |
 | [0x11dc28](0x11dc28.c) | `AbstractDoubleClickDelegate<Music>::~AbstractDoubleClickDelegate` | 析构 AbstractDoubleClickDelegate 对象。 | 已注释 | — |
 | [0x11dc3c](0x11dc3c.c) | `AbstractDoubleClickDelegate<Music>::clickEvent` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0011dc88） |
-| [0x11dc8c](0x11dc8c.c) | `QtPrivate::QSlotObject<void(Music::*)(),QtPrivate::List<>,void>::impl` | Music 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x11dcbe 按 Music 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x11dcea](0x11dcea.c) | `QtPrivate::QSlotObject<void(MusicThread::*)(BtMusicInfo*),QtPrivate::List<BtMusicInfo*>,void>::impl` | MusicThread 的槽（BtMusicInfo\*）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x11dd20 按 MusicThread 的槽（BtMusicInfo\*）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x11dd4c](0x11dd4c.c) | `QtPrivate::QSlotObject<void(Music::*)(int),QtPrivate::List<int>,void>::impl` | Music 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x11dd82 按 Music 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x11dc8c](0x11dc8c.c) | `QtPrivate::QSlotObject<void(Music::*)(),QtPrivate::List<>,void>::impl` | Music 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x11dcbe 按 Music 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x11dcea](0x11dcea.c) | `QtPrivate::QSlotObject<void(MusicThread::*)(BtMusicInfo*),QtPrivate::List<BtMusicInfo*>,void>::impl` | MusicThread 的槽（BtMusicInfo\*）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x11dd20 按 MusicThread 的槽（BtMusicInfo\*）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x11dd4c](0x11dd4c.c) | `QtPrivate::QSlotObject<void(Music::*)(int),QtPrivate::List<int>,void>::impl` | Music 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x11dd82 按 Music 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x11ddae](0x11ddae.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
 | [0x11ddd2](0x11ddd2.c) | `Music::LeftOperator` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x11ddd4](0x11ddd4.c) | `Music::UpOperator` | 功能未能确认；可见对 ConfigWord::GetInstance 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0011ddee） |
@@ -4674,7 +4674,7 @@
 | [0x1234a0](0x1234a0.c) | `HistoryBookDelegate::paint` | 绘制 HistoryBookDelegate 的界面内容，涉及位图、文本。 | 已注释 | — |
 | [0x123848](0x123848.c) | `CallInfo::slot_SerachTimerOUt` | 将调用转交给 QWidget::update，不传入参数。 | 已注释 | — |
 | [0x12384c](0x12384c.c) | `FUN_0012384c` | 调用 operator\_new 分配对象存储空间；调用 memcpy 复制指定字节数的内存。 | 已注释 | — |
-| [0x12386a](0x12386a.c) | `QtPrivate::QSlotObject<void(CallInfo::*)(),QtPrivate::List<>,void>::impl` | CallInfo 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x12389c 按 CallInfo 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x12386a](0x12386a.c) | `QtPrivate::QSlotObject<void(CallInfo::*)(),QtPrivate::List<>,void>::impl` | CallInfo 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x12389c 按 CallInfo 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x1238c8](0x1238c8.c) | `FUN_001238c8` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
 | [0x1238fc](0x1238fc.c) | `CallInfo::LeftOperator` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x1238fe](0x1238fe.c) | `CallInfo::UpOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::SetSelectRow 的调用。 | 待确认 | — |
@@ -4714,7 +4714,7 @@
 | [0x124bd8](0x124bd8.c) | `CallInfo::slot_btphone_finish_history` | CallInfo slot\_btphone\_finish\_history 中可见停止定时器、请求重绘，间接调用目标待核。 | 已注释 | — |
 | [0x124e34](0x124e34.c) | `CallInfo::slot_btphone_telphone_connect` | 功能未能确认；可见对 QMessageLogger::debug、QByteArray::toHex 的调用。 | 待确认 | — |
 | [0x124ed8](0x124ed8.c) | `CallInfo::slot_btphone_telphone_disconnect` | 功能未能确认；可见对 QMessageLogger::debug、QByteArray::toHex 的调用。 | 待确认 | — |
-| [0x124f7c](0x124f7c.c) | `QtPrivate::QSlotObject<void(ZeehoSet::*)(bool),QtPrivate::List<bool>,void>::impl` | ZeehoSet 的槽（bool）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x124fb2 按 ZeehoSet 的槽（bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x124f7c](0x124f7c.c) | `QtPrivate::QSlotObject<void(ZeehoSet::*)(bool),QtPrivate::List<bool>,void>::impl` | ZeehoSet 的槽（bool）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x124fb2 按 ZeehoSet 的槽（bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x124fe0](0x124fe0.c) | `ReflectFactory::newInstance` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0012508a） |
 | [0x1250ac](0x1250ac.c) | `ZeehoSet::LeftOperator` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x1250ae](0x1250ae.c) | `FUN_001250ae` | 功能未能确认；可见对 QString、QListData::dispose 的调用。 | 待确认 | — |
@@ -4741,15 +4741,15 @@
 | [0x126568](0x126568.c) | `ZeehoSet::ModesubOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。 | 待确认 | — |
 | [0x126640](0x126640.c) | `ZeehoSet::ModeaddOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。 | 待确认 | — |
 | [0x126718](0x126718.c) | `ZeehoSet::RightLongOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。 | 待确认 | — |
-| [0x126810](0x126810.c) | `QtPrivate::QSlotObject<void(CurrentDataInfo::*)(),QtPrivate::List<>,void>::impl` | CurrentDataInfo 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x126842 按 CurrentDataInfo 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x126810](0x126810.c) | `QtPrivate::QSlotObject<void(CurrentDataInfo::*)(),QtPrivate::List<>,void>::impl` | CurrentDataInfo 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x126842 按 CurrentDataInfo 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x126870](0x126870.c) | `LastDataInfo::LastDataInfo` | 构造 LastDataInfo 对象。 | 已注释 | — |
 | [0x126898](0x126898.c) | `CurrentDataInfo::SetRideInfo` | 功能未能确认；可见对 QString::fromLocal8Bit\_helper、QString 的调用。 | 待确认 | — |
 | [0x126a58](0x126a58.c) | `LastDataInfo::requestData` | LastDataInfo requestData 中可见启动定时器、请求重绘，间接调用目标待核。 | 已注释 | — |
 | [0x126d74](0x126d74.c) | `LastDataInfo::parseData` | LastDataInfo：解析 数据。 | 已注释 | — |
 | [0x1270f8](0x1270f8.c) | `LastDataInfo::GetRideInfoRecord` | 功能未能确认；可见对 MCUCOMModule::GetInstance、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x1272e4](0x1272e4.c) | `QtPrivate::QSlotObject<void(CurrentDataInfo::*)(int,int),QtPrivate::List<int,int>,void>::impl` | CurrentDataInfo 的槽（int,int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x12731e 按 CurrentDataInfo 的槽（int,int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x12734a](0x12734a.c) | `QtPrivate::QSlotObject<void(CurrentDataInfo::*)(int),QtPrivate::List<int>,void>::impl` | CurrentDataInfo 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x127380 按 CurrentDataInfo 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x1273ac](0x1273ac.c) | `QtPrivate::QSlotObject<void(CurrentDataInfo::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::impl` | CurrentDataInfo 的槽（\_tStrInfo\_SetIt1）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x1273f6 按 CurrentDataInfo 的槽（\_tStrInfo\_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x1272e4](0x1272e4.c) | `QtPrivate::QSlotObject<void(CurrentDataInfo::*)(int,int),QtPrivate::List<int,int>,void>::impl` | CurrentDataInfo 的槽（int,int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x12731e 按 CurrentDataInfo 的槽（int,int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x12734a](0x12734a.c) | `QtPrivate::QSlotObject<void(CurrentDataInfo::*)(int),QtPrivate::List<int>,void>::impl` | CurrentDataInfo 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x127380 按 CurrentDataInfo 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x1273ac](0x1273ac.c) | `QtPrivate::QSlotObject<void(CurrentDataInfo::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::impl` | CurrentDataInfo 的槽（\_tStrInfo\_SetIt1）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x1273f6 按 CurrentDataInfo 的槽（\_tStrInfo\_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x127422](0x127422.c) | `QRectF::center` | 把宽高的一半分别加到左上角坐标，返回矩形中心点。 | 已注释 | — |
 | [0x127444](0x127444.c) | `CurrentDataInfo::Init` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x127448](0x127448.c) | `CurrentDataInfo::drawNoData` | CurrentDataInfo：绘制 NoData。 | 已注释 | — |
@@ -4779,10 +4779,10 @@
 | [0x12a7b4](0x12a7b4.c) | `CurrentDataInfo::paintEvent` | CurrentDataInfo：处理重绘事件。 | 已注释 | — |
 | [0x12a9a0](0x12a9a0.c) | `FUN_0012a9a0` | 功能未能确认；可见将 0x1901000b 写入 param\_1 偏移 0x140 处的操作。 | 待确认 | — |
 | [0x12aa6c](0x12aa6c.c) | `FUN_0012aa6c` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x12aa8a](0x12aa8a.c) | `QtPrivate::QSlotObject<void(RideDataInfo::*)(int,int),QtPrivate::List<int,int>,void>::impl` | RideDataInfo 的槽（int,int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x12aac4 按 RideDataInfo 的槽（int,int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x12aaf0](0x12aaf0.c) | `QtPrivate::QSlotObject<void(RideDataInfo::*)(int),QtPrivate::List<int>,void>::impl` | RideDataInfo 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x12ab26 按 RideDataInfo 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x12ab52](0x12ab52.c) | `QtPrivate::QSlotObject<void(RideDataInfo::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::impl` | RideDataInfo 的槽（\_tStrInfo\_SetIt1）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x12ab9c 按 RideDataInfo 的槽（\_tStrInfo\_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x12abc8](0x12abc8.c) | `QtPrivate::QSlotObject<void(RideDataInfo::*)(),QtPrivate::List<>,void>::impl` | RideDataInfo 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x12abfa 按 RideDataInfo 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x12aa8a](0x12aa8a.c) | `QtPrivate::QSlotObject<void(RideDataInfo::*)(int,int),QtPrivate::List<int,int>,void>::impl` | RideDataInfo 的槽（int,int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x12aac4 按 RideDataInfo 的槽（int,int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x12aaf0](0x12aaf0.c) | `QtPrivate::QSlotObject<void(RideDataInfo::*)(int),QtPrivate::List<int>,void>::impl` | RideDataInfo 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x12ab26 按 RideDataInfo 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x12ab52](0x12ab52.c) | `QtPrivate::QSlotObject<void(RideDataInfo::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::impl` | RideDataInfo 的槽（\_tStrInfo\_SetIt1）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x12ab9c 按 RideDataInfo 的槽（\_tStrInfo\_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x12abc8](0x12abc8.c) | `QtPrivate::QSlotObject<void(RideDataInfo::*)(),QtPrivate::List<>,void>::impl` | RideDataInfo 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x12abfa 按 RideDataInfo 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x12ac26](0x12ac26.c) | `FUN_0012ac26` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
 | [0x12ac58](0x12ac58.c) | `FUN_0012ac58` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
 | [0x12ac8a](0x12ac8a.c) | `qRound` | 功能未能确认；可见对 SUB41、NAN 的调用。 | 待确认 | — |
@@ -4856,7 +4856,7 @@
 | [0x130328](0x130328.c) | `RideDataInfo::drawLoading` | RideDataInfo：绘制 Loading。 | 已注释 | — |
 | [0x13052c](0x13052c.c) | `RideDataInfo::paintEvent` | RideDataInfo：处理重绘事件。 | 已注释 | — |
 | [0x130780](0x130780.c) | `PkwhDataInfo::slot_setItem1_updata` | 功能未能确认；PkwhDataInfo slot\_setItem1\_updata 中可见请求重绘。 | 待确认 | — |
-| [0x1307ae](0x1307ae.c) | `QtPrivate::QSlotObject<void(PkwhDataInfo::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::impl` | PkwhDataInfo 的槽（\_tStrInfo\_SetIt1）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x1307f8 按 PkwhDataInfo 的槽（\_tStrInfo\_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x1307ae](0x1307ae.c) | `QtPrivate::QSlotObject<void(PkwhDataInfo::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::impl` | PkwhDataInfo 的槽（\_tStrInfo\_SetIt1）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x1307f8 按 PkwhDataInfo 的槽（\_tStrInfo\_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x130824](0x130824.c) | `FUN_00130824` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
 | [0x130856](0x130856.c) | `QPainterPath::lineTo` | 功能未能确认；可见对 QPainterPath::lineTo 的调用。 | 待确认 | — |
 | [0x13086c](0x13086c.c) | `QPainter::drawLine` | QPainter：绘制 Line。 | 已注释 | — |
@@ -4890,7 +4890,7 @@
 | [0x1329a8](0x1329a8.c) | `PkwhDataInfo::slot_MCUCOM_SIGNAL_TRIP1_AVERAGE_POWER_CONSUM` | 功能未能确认；PkwhDataInfo slot\_MCUCOM\_SIGNAL\_TRIP1\_AVERAGE\_POWER\_CONSUM 中可见请求重绘。 | 待确认 | — |
 | [0x132a44](0x132a44.c) | `PkwhDataInfo::drawTab` | PkwhDataInfo：绘制 Tab。 | 已注释 | — |
 | [0x1330a0](0x1330a0.c) | `PkwhDataInfo::paintEvent` | PkwhDataInfo：处理重绘事件。 | 已注释 | — |
-| [0x13314a](0x13314a.c) | `QtPrivate::QSlotObject<void(StatusDataInfo::*)(bool),QtPrivate::List<bool>,void>::impl` | StatusDataInfo 的槽（bool）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x133180 按 StatusDataInfo 的槽（bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x13314a](0x13314a.c) | `QtPrivate::QSlotObject<void(StatusDataInfo::*)(bool),QtPrivate::List<bool>,void>::impl` | StatusDataInfo 的槽（bool）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x133180 按 StatusDataInfo 的槽（bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x1331ac](0x1331ac.c) | `StatusDataInfo::checkStatusUpdate` | StatusDataInfo：检查 StatusUpdate。 | 已注释 | — |
 | [0x13320e](0x13320e.c) | `StatusDataInfo::CloseWidget` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x133210](0x133210.c) | `QObject::connect<void(DashTheme04::*)(QString,bool),void(StatusDataInfo::*)(QString,bool)>` | 连接 Qt 信号与接收端。 | 已注释 | — |
@@ -4913,7 +4913,7 @@
 | [0x133fa8](0x133fa8.c) | `StatusDataInfo::updateRearDeviceNoLearn` | StatusDataInfo：更新 RearDeviceNoLearn。 | 已注释 | — |
 | [0x134034](0x134034.c) | `StatusDataInfo::paintEvent` | StatusDataInfo：处理重绘事件。 | 已注释 | — |
 | [0x1359f4](0x1359f4.c) | `DialogConnect::slot_volumeTimeout` | 调用 QTimer::stop 停止 Qt 定时器。 | 已注释 | — |
-| [0x135a0a](0x135a0a.c) | `QtPrivate::QSlotObject<void(DialogConnect::*)(),QtPrivate::List<>,void>::impl` | DialogConnect 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x135a3c 按 DialogConnect 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x135a0a](0x135a0a.c) | `QtPrivate::QSlotObject<void(DialogConnect::*)(),QtPrivate::List<>,void>::impl` | DialogConnect 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x135a3c 按 DialogConnect 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x135a68](0x135a68.c) | `FUN_00135a68` | 功能未能确认；可见停止 Qt 定时器的操作。 | 待确认 | — |
 | [0x135a72](0x135a72.c) | `DialogConnect::UpOperator` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x135a74](0x135a74.c) | `DialogConnect::CloseWidget` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -4942,7 +4942,7 @@
 | [0x136c50](0x136c50.c) | `DialogConnect::slot_callProcessingTimeOut` | 功能未能确认；DialogConnect slot\_callProcessingTimeOut 中可见请求重绘。 | 待确认 | — |
 | [0x136d40](0x136d40.c) | `DialogConnect::paintEvent` | DialogConnect：处理重绘事件。 | 已注释 | — |
 | [0x137684](0x137684.c) | `MenuSet::slot_ClearSelect` | 将调用转交给 FirstBaseWidget::SetSelectRow。 | 已注释 | — |
-| [0x13768a](0x13768a.c) | `QtPrivate::QSlotObject<void(MenuSet::*)(),QtPrivate::List<>,void>::impl` | MenuSet 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x1376bc 按 MenuSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x13768a](0x13768a.c) | `QtPrivate::QSlotObject<void(MenuSet::*)(),QtPrivate::List<>,void>::impl` | MenuSet 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x1376bc 按 MenuSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x1376e8](0x1376e8.c) | `MenuSet::UpOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::SetSelectRow 的调用。 | 待确认 | — |
 | [0x137722](0x137722.c) | `MenuSet::DownOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::SetSelectRow 的调用。 | 待确认 | — |
 | [0x137760](0x137760.c) | `MenuSet::LeftOperator` | 原样返回传入的 param\_1。 | 已注释 | — |
@@ -4955,8 +4955,8 @@
 | [0x137e14](0x137e14.c) | `MenuSet::RightOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。 | 待确认 | — |
 | [0x1381d0](0x1381d0.c) | `MenuSet::ModeaddOperator` | 功能未能确认；可见对 RightOperator、QSharedPointer 的调用。 | 待确认 | — |
 | [0x1381f4](0x1381f4.c) | `MotoSet::slot_ClearSelect` | 将调用转交给 FirstBaseWidget::SetSelectRow。 | 已注释 | — |
-| [0x1381fa](0x1381fa.c) | `QtPrivate::QSlotObject<void(MotoSet::*)(),QtPrivate::List<>,void>::impl` | MotoSet 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x13822c 按 MotoSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x138258](0x138258.c) | `QtPrivate::QSlotObject<void(MotoSet::*)(_tStrInfo_SetIt2),QtPrivate::List<_tStrInfo_SetIt2>,void>::impl` | MotoSet 的槽（\_tStrInfo\_SetIt2）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x13829a 按 MotoSet 的槽（\_tStrInfo\_SetIt2）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x1381fa](0x1381fa.c) | `QtPrivate::QSlotObject<void(MotoSet::*)(),QtPrivate::List<>,void>::impl` | MotoSet 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x13822c 按 MotoSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x138258](0x138258.c) | `QtPrivate::QSlotObject<void(MotoSet::*)(_tStrInfo_SetIt2),QtPrivate::List<_tStrInfo_SetIt2>,void>::impl` | MotoSet 的槽（\_tStrInfo\_SetIt2）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x13829a 按 MotoSet 的槽（\_tStrInfo\_SetIt2）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x1382c6](0x1382c6.c) | `QtPrivate::QSlotObject<void(MotoSet::*)(_tStrInfo_SetIt3),QtPrivate::List<_tStrInfo_SetIt3>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | — |
 | [0x13833e](0x13833e.c) | `QtPrivate::QSlotObject<void(MotoSet::*)(_tStrInfo_SetIt4),QtPrivate::List<_tStrInfo_SetIt4>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | — |
 | [0x1383ba](0x1383ba.c) | `MotoSet::UpOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::IsRowHidden 的调用。 | 待确认 | — |
@@ -4973,7 +4973,7 @@
 | [0x139b48](0x139b48.c) | `MotoSet::ModesubOperator` | 功能未能确认；可见对 RightOperator、QSharedPointer 的调用。 | 待确认 | — |
 | [0x139b7c](0x139b7c.c) | `MotoSet::ModeaddOperator` | 功能未能确认；可见对 RightOperator、QSharedPointer 的调用。 | 待确认 | — |
 | [0x139bae](0x139bae.c) | `AmbientLight::slot_ClearSelect` | 将调用转交给 FirstBaseWidget::SetSelectRow。 | 已注释 | — |
-| [0x139bb4](0x139bb4.c) | `QtPrivate::QSlotObject<void(AmbientLight::*)(),QtPrivate::List<>,void>::impl` | AmbientLight 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x139be6 按 AmbientLight 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x139bb4](0x139bb4.c) | `QtPrivate::QSlotObject<void(AmbientLight::*)(),QtPrivate::List<>,void>::impl` | AmbientLight 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x139be6 按 AmbientLight 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x139c12](0x139c12.c) | `QtPrivate::QSlotObject<void(AmbientLight::*)(_tStrInfo_SetIt3),QtPrivate::List<_tStrInfo_SetIt3>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | — |
 | [0x139c8a](0x139c8a.c) | `AmbientLight::UpOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::IsRowHidden 的调用。 | 待确认 | — |
 | [0x139cf2](0x139cf2.c) | `AmbientLight::DownOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::IsRowHidden 的调用。 | 待确认 | — |
@@ -5002,7 +5002,7 @@
 | [0x13b150](0x13b150.c) | `AmbientLightSetting::ReInit` | 功能未能确认；AmbientLightSetting ReInit 中可见请求重绘。 | 待确认 | — |
 | [0x13b1f8](0x13b1f8.c) | `AmbientLightSetting::paintEvent` | AmbientLightSetting：处理重绘事件。 | 已注释 | — |
 | [0x13b6cc](0x13b6cc.c) | `RideSet::slot_ClearSelect` | 将调用转交给 FirstBaseWidget::SetSelectRow。 | 已注释 | — |
-| [0x13b6d2](0x13b6d2.c) | `QtPrivate::QSlotObject<void(RideSet::*)(),QtPrivate::List<>,void>::impl` | RideSet 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x13b704 按 RideSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x13b6d2](0x13b6d2.c) | `QtPrivate::QSlotObject<void(RideSet::*)(),QtPrivate::List<>,void>::impl` | RideSet 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x13b704 按 RideSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x13b730](0x13b730.c) | `QtPrivate::QSlotObject<void(RideSet::*)(_tStrInfo_SetIt3),QtPrivate::List<_tStrInfo_SetIt3>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | — |
 | [0x13b7a8](0x13b7a8.c) | `QtPrivate::QSlotObject<void(RideSet::*)(_tStrInfo_SetIt4),QtPrivate::List<_tStrInfo_SetIt4>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | — |
 | [0x13b824](0x13b824.c) | `RideSet::UpOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::IsRowHidden 的调用。 | 待确认 | — |
@@ -5041,7 +5041,7 @@
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x13db12](0x13db12.c) | `QtPrivate::QSlotObject<void(LockSet::*)(),QtPrivate::List<>,void>::impl` | LockSet 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x13db44 按 LockSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x13db12](0x13db12.c) | `QtPrivate::QSlotObject<void(LockSet::*)(),QtPrivate::List<>,void>::impl` | LockSet 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x13db44 按 LockSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x13db70](0x13db70.c) | `QtPrivate::QSlotObject<void(LockSet::*)(_tStrInfo_SetIt4),QtPrivate::List<_tStrInfo_SetIt4>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | — |
 | [0x13dbec](0x13dbec.c) | `LockSet::UpOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::SetSelectRow 的调用。 | 待确认 | — |
 | [0x13dc26](0x13dc26.c) | `LockSet::DownOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::SetSelectRow 的调用。 | 待确认 | — |
@@ -5056,10 +5056,10 @@
 | [0x13dfb4](0x13dfb4.c) | `LockSet::Init` | 功能未能确认；可见对 QString::QString、QString 的调用。 | 待确认 | — |
 | [0x13e384](0x13e384.c) | `LockSet::RightOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。 | 待确认 | — |
 | [0x13e584](0x13e584.c) | `SystemSet::slot_ClearSelect` | 将调用转交给 FirstBaseWidget::SetSelectRow。 | 已注释 | — |
-| [0x13e58a](0x13e58a.c) | `QtPrivate::QSlotObject<void(CommonMessageBox::*)(),QtPrivate::List<>,void>::impl` | CommonMessageBox 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x13e5bc 按 CommonMessageBox 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x13e5e8](0x13e5e8.c) | `QtPrivate::QSlotObject<void(SystemSet::*)(int),QtPrivate::List<int>,void>::impl` | SystemSet 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x13e61e 按 SystemSet 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x13e64a](0x13e64a.c) | `QtPrivate::QSlotObject<void(SystemSet::*)(),QtPrivate::List<>,void>::impl` | SystemSet 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x13e67c 按 SystemSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x13e6a8](0x13e6a8.c) | `QtPrivate::QSlotObject<void(SystemSet::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::impl` | SystemSet 的槽（\_tStrInfo\_SetIt1）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x13e6f2 按 SystemSet 的槽（\_tStrInfo\_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x13e58a](0x13e58a.c) | `QtPrivate::QSlotObject<void(CommonMessageBox::*)(),QtPrivate::List<>,void>::impl` | CommonMessageBox 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x13e5bc 按 CommonMessageBox 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x13e5e8](0x13e5e8.c) | `QtPrivate::QSlotObject<void(SystemSet::*)(int),QtPrivate::List<int>,void>::impl` | SystemSet 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x13e61e 按 SystemSet 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x13e64a](0x13e64a.c) | `QtPrivate::QSlotObject<void(SystemSet::*)(),QtPrivate::List<>,void>::impl` | SystemSet 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x13e67c 按 SystemSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x13e6a8](0x13e6a8.c) | `QtPrivate::QSlotObject<void(SystemSet::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::impl` | SystemSet 的槽（\_tStrInfo\_SetIt1）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x13e6f2 按 SystemSet 的槽（\_tStrInfo\_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x13e71e](0x13e71e.c) | `QtPrivate::QSlotObject<void(SystemSet::*)(_tStrInfo_SetIt4),QtPrivate::List<_tStrInfo_SetIt4>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | — |
 | [0x13e7a2](0x13e7a2.c) | `SystemSet::UpOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::SetSelectRow 的调用。 | 待确认 | — |
 | [0x13e7dc](0x13e7dc.c) | `SystemSet::DownOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::SetSelectRow 的调用。 | 待确认 | — |
@@ -5102,7 +5102,7 @@
 | [0x141030](0x141030.c) | `VolumeSet::UpOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。 | 待确认 | — |
 | [0x141160](0x141160.c) | `VolumeSet::DownOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。 | 待确认 | — |
 | [0x14128c](0x14128c.c) | `VolumeSet::LeftOperator` | 功能未能确认；可见对 Menu::GetInstance、QString::QString 的调用。 | 待确认 | — |
-| [0x1412e8](0x1412e8.c) | `QtPrivate::QSlotObject<void(LanguageSet::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::impl` | LanguageSet 的槽（\_tStrInfo\_SetIt1）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x141332 按 LanguageSet 的槽（\_tStrInfo\_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x1412e8](0x1412e8.c) | `QtPrivate::QSlotObject<void(LanguageSet::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::impl` | LanguageSet 的槽（\_tStrInfo\_SetIt1）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x141332 按 LanguageSet 的槽（\_tStrInfo\_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x14135e](0x14135e.c) | `LanguageSet::UpOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::SetSelectRow 的调用。 | 待确认 | — |
 | [0x141398](0x141398.c) | `LanguageSet::DownOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::SetSelectRow 的调用。 | 待确认 | — |
 | [0x1413d6](0x1413d6.c) | `FUN_001413d6` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
@@ -5116,8 +5116,8 @@
 | [0x14198c](0x14198c.c) | `LanguageSet::LeftOperator` | 功能未能确认；可见对 Menu::GetInstance、QString::QString 的调用。 | 待确认 | — |
 | [0x1419e8](0x1419e8.c) | `LanguageSet::VHAL_Languageset` | 功能未能确认；可见对 IpcModule::getInstance、IpcModule::get\_ipc\_setItem1 的调用。 | 待确认 | — |
 | [0x141ae0](0x141ae0.c) | `LanguageSet::RightOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。 | 待确认 | — |
-| [0x141bf4](0x141bf4.c) | `QtPrivate::QSlotObject<void(UnitSet::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::impl` | UnitSet 的槽（\_tStrInfo\_SetIt1）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x141c3e 按 UnitSet 的槽（\_tStrInfo\_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x141c6a](0x141c6a.c) | `QtPrivate::QSlotObject<void(UnitSet::*)(bool),QtPrivate::List<bool>,void>::impl` | UnitSet 的槽（bool）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x141ca0 按 UnitSet 的槽（bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x141bf4](0x141bf4.c) | `QtPrivate::QSlotObject<void(UnitSet::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::impl` | UnitSet 的槽（\_tStrInfo\_SetIt1）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x141c3e 按 UnitSet 的槽（\_tStrInfo\_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x141c6a](0x141c6a.c) | `QtPrivate::QSlotObject<void(UnitSet::*)(bool),QtPrivate::List<bool>,void>::impl` | UnitSet 的槽（bool）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x141ca0 按 UnitSet 的槽（bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x141ccc](0x141ccc.c) | `UnitSet::UpOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::IsRowHidden 的调用。 | 待确认 | — |
 | [0x141d34](0x141d34.c) | `UnitSet::DownOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::IsRowHidden 的调用。 | 待确认 | — |
 | [0x141da0](0x141da0.c) | `UnitSet::VHAL_Unitset` | 功能未能确认；可见对 IpcModule::getInstance、IpcModule::get\_ipc\_setItem1 的调用。 | 待确认 | — |
@@ -5133,9 +5133,9 @@
 | [0x142240](0x142240.c) | `UnitSet::Init` | 功能未能确认；可见对 QString::QString、QString 的调用。 | 待确认 | — |
 | [0x1427b8](0x1427b8.c) | `UnitSet::RightOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。 | 待确认 | — |
 | [0x142960](0x142960.c) | `TimeSet::slot_ClearSelect` | 将调用转交给 FirstBaseWidget::SetSelectRow。 | 已注释 | — |
-| [0x142966](0x142966.c) | `QtPrivate::QSlotObject<void(TimeSet::*)(),QtPrivate::List<>,void>::impl` | TimeSet 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x142998 按 TimeSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x1429c4](0x1429c4.c) | `QtPrivate::QSlotObject<void(TimeSet::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::impl` | TimeSet 的槽（\_tStrInfo\_SetIt1）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x142a0e 按 TimeSet 的槽（\_tStrInfo\_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x142a3a](0x142a3a.c) | `QtPrivate::QSlotObject<void(TimeSet::*)(int),QtPrivate::List<int>,void>::impl` | TimeSet 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x142a70 按 TimeSet 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x142966](0x142966.c) | `QtPrivate::QSlotObject<void(TimeSet::*)(),QtPrivate::List<>,void>::impl` | TimeSet 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x142998 按 TimeSet 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x1429c4](0x1429c4.c) | `QtPrivate::QSlotObject<void(TimeSet::*)(_tStrInfo_SetIt1),QtPrivate::List<_tStrInfo_SetIt1>,void>::impl` | TimeSet 的槽（\_tStrInfo\_SetIt1）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x142a0e 按 TimeSet 的槽（\_tStrInfo\_SetIt1）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x142a3a](0x142a3a.c) | `QtPrivate::QSlotObject<void(TimeSet::*)(int),QtPrivate::List<int>,void>::impl` | TimeSet 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x142a70 按 TimeSet 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x142a9c](0x142a9c.c) | `TimeSet::UpOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::SetSelectRow 的调用。 | 待确认 | — |
 | [0x142ad6](0x142ad6.c) | `TimeSet::DownOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::SetSelectRow 的调用。 | 待确认 | — |
 | [0x142b14](0x142b14.c) | `TimeSet::CloseWidget` | 停止 Qt 定时器（QTimer::stop）。 | 已注释 | — |
@@ -5179,7 +5179,7 @@
 | [0x145780](0x145780.c) | `CustomButtons::PROwrite_CustomFun` | 功能未能确认；可见对 QtPrivate::RefCount::ref、PROread\_CustomFun 的调用。 | 待确认 | — |
 | [0x1458d4](0x1458d4.c) | `CustomButtons::slot_setItem4_updata` | 功能未能确认；可见对 QString::QString、FirstBaseWidget::GetTitleRow 的调用。 | 待确认 | — |
 | [0x145bd4](0x145bd4.c) | `CustomButtons::ReInit` | 功能未能确认；可见对 IpcModule::getInstance、IpcModule::get\_ipc\_setItem4 的调用。 | 待确认 | — |
-| [0x145c14](0x145c14.c) | `QtPrivate::QSlotObject<void(CustomFunction::*)(int),QtPrivate::List<int>,void>::impl` | CustomFunction 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x145c4a 按 CustomFunction 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x145c14](0x145c14.c) | `QtPrivate::QSlotObject<void(CustomFunction::*)(int),QtPrivate::List<int>,void>::impl` | CustomFunction 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x145c4a 按 CustomFunction 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x145c76](0x145c76.c) | `QByteRef::operator.cast.to.char` | 校验字节数组索引，位于范围内时取对应字节。 | 已注释 | — |
 | [0x145c8c](0x145c8c.c) | `FUN_00145c8c` | 功能未能确认；可见对 QString、QListData::dispose 的调用。 | 待确认 | — |
 | [0x145cb8](0x145cb8.c) | `FUN_00145cb8` | 功能未能确认；可见对 QString 的调用。 | 待确认 | — |
@@ -5225,8 +5225,8 @@
 | [0x1488f0](0x1488f0.c) | `ProblemFeedback::slots_MoveTimeout` | 功能未能确认；ProblemFeedback slots\_MoveTimeout 中可见请求重绘。 | 待确认 | — |
 | [0x14891c](0x14891c.c) | `ProblemFeedback::slots_QTimerTimeout` | ProblemFeedback slots\_QTimerTimeout 中可见停止定时器、请求重绘。 | 已注释 | — |
 | [0x148940](0x148940.c) | `FUN_00148940` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x14895e](0x14895e.c) | `QtPrivate::QSlotObject<void(ProblemFeedback::*)(),QtPrivate::List<>,void>::impl` | ProblemFeedback 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x148990 按 ProblemFeedback 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x1489bc](0x1489bc.c) | `QtPrivate::QSlotObject<void(ProblemFeedback::*)(int),QtPrivate::List<int>,void>::impl` | ProblemFeedback 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x1489f2 按 ProblemFeedback 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x14895e](0x14895e.c) | `QtPrivate::QSlotObject<void(ProblemFeedback::*)(),QtPrivate::List<>,void>::impl` | ProblemFeedback 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x148990 按 ProblemFeedback 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x1489bc](0x1489bc.c) | `QtPrivate::QSlotObject<void(ProblemFeedback::*)(int),QtPrivate::List<int>,void>::impl` | ProblemFeedback 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x1489f2 按 ProblemFeedback 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x148a26](0x148a26.c) | `ProblemFeedback::CloseWidget` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x148a28](0x148a28.c) | `ProblemFeedback::UpOperatorPress` | 功能未能确认；ProblemFeedback UpOperatorPress 中可见启动定时器。 | 待确认 | — |
 | [0x148a56](0x148a56.c) | `ProblemFeedback::DownOperatorPress` | 功能未能确认；ProblemFeedback DownOperatorPress 中可见启动定时器。 | 待确认 | — |
@@ -5260,8 +5260,8 @@
 | [0x14bb60](0x14bb60.c) | `VerProcessBar::~VerProcessBar` | 析构 VerProcessBar 对象。 | 已注释 | — |
 | [0x14bb68](0x14bb68.c) | `VerProcessBar::paintEvent` | VerProcessBar：处理重绘事件。 | 已注释 | — |
 | [0x14bdc4](0x14bdc4.c) | `SystemInfo::slot_ClearSelect` | 将 0 写入 this 偏移 0xd0 处的字段。 | 已注释 | — |
-| [0x14bdcc](0x14bdcc.c) | `QtPrivate::QSlotObject<void(SystemInfo::*)(int),QtPrivate::List<int>,void>::impl` | SystemInfo 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x14be02 按 SystemInfo 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x14be2e](0x14be2e.c) | `QtPrivate::QSlotObject<void(SystemInfo::*)(),QtPrivate::List<>,void>::impl` | SystemInfo 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x14be60 按 SystemInfo 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x14bdcc](0x14bdcc.c) | `QtPrivate::QSlotObject<void(SystemInfo::*)(int),QtPrivate::List<int>,void>::impl` | SystemInfo 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x14be02 按 SystemInfo 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x14be2e](0x14be2e.c) | `QtPrivate::QSlotObject<void(SystemInfo::*)(),QtPrivate::List<>,void>::impl` | SystemInfo 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x14be60 按 SystemInfo 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x14be94](0x14be94.c) | `SystemInfo::getHaveNextPage` | SystemInfo：读取 HaveNextPage。 | 已注释 | — |
 | [0x14bea8](0x14bea8.c) | `SystemInfo::UpOperator` | 功能未能确认；SystemInfo UpOperator 中可见请求重绘。 | 待确认 | — |
 | [0x14beca](0x14beca.c) | `SystemInfo::DownOperator` | 功能未能确认；SystemInfo DownOperator 中可见请求重绘。 | 待确认 | — |
@@ -5290,8 +5290,8 @@
 | [0x14e400](0x14e400.c) | `Connection::slot_ClearSelect` | 功能未能确认；可见对 QTableView::selectRow 的调用。 | 待确认 | — |
 | [0x14e40c](0x14e40c.c) | `FUN_0014e40c` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
 | [0x14e42a](0x14e42a.c) | `FUN_0014e42a` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x14e448](0x14e448.c) | `QtPrivate::QSlotObject<void(Connection::*)(),QtPrivate::List<>,void>::impl` | Connection 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x14e47a 按 Connection 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x14e4a6](0x14e4a6.c) | `QtPrivate::QSlotObject<void(Connection::*)(int),QtPrivate::List<int>,void>::impl` | Connection 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x14e4dc 按 Connection 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x14e448](0x14e448.c) | `QtPrivate::QSlotObject<void(Connection::*)(),QtPrivate::List<>,void>::impl` | Connection 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x14e47a 按 Connection 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x14e4a6](0x14e4a6.c) | `QtPrivate::QSlotObject<void(Connection::*)(int),QtPrivate::List<int>,void>::impl` | Connection 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x14e4dc 按 Connection 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x14e508](0x14e508.c) | `QWidget::isHidden` | QWidget：判断是否为 Hidden。 | 已注释 | — |
 | [0x14e512](0x14e512.c) | `ItemStyle::~ItemStyle` | 析构 ItemStyle 对象。 | 已注释 | — |
 | [0x14e530](0x14e530.c) | `TitleInfoArrowStyle::TitleInfoArrowStyle` | 构造 TitleInfoArrowStyle 对象。 | 已注释 | — |
@@ -5343,7 +5343,7 @@
 | [0x1503c0](0x1503c0.c) | `BtPhone::slot_local_bt_name` | 功能未能确认；蓝牙电话 slot\_local\_bt\_name 中可见请求重绘。 | 待确认 | — |
 | [0x1503d4](0x1503d4.c) | `FUN_001503d4` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
 | [0x1503f2](0x1503f2.c) | `FUN_001503f2` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
-| [0x150424](0x150424.c) | `QtPrivate::QSlotObject<void(BtPhone::*)(),QtPrivate::List<>,void>::impl` | BtPhone 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x150456 按 BtPhone 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x150424](0x150424.c) | `QtPrivate::QSlotObject<void(BtPhone::*)(),QtPrivate::List<>,void>::impl` | BtPhone 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x150456 按 BtPhone 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x150482](0x150482.c) | `FUN_00150482` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
 | [0x1504b4](0x1504b4.c) | `QByteArray::data` | QByteArray：获取底层数据的指针。 | 已注释 | — |
 | [0x1504ee](0x1504ee.c) | `ItemStyle::ItemStyle` | 构造 ItemStyle 对象。 | 已注释 | — |
@@ -5417,9 +5417,9 @@
 | [0x1540ec](0x1540ec.c) | `BtPhone::paintEvent` | BtPhone：处理重绘事件。 | 已注释 | — |
 | [0x154254](0x154254.c) | `BtPhone::InitListView` | 蓝牙电话 InitListView 中可见隐藏控件。 | 已注释 | — |
 | [0x154328](0x154328.c) | `BtPhone::InitWidget` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x154426](0x154426.c) | `QtPrivate::QSlotObject<void(WifiDevice::*)(),QtPrivate::List<>,void>::impl` | WifiDevice 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x154458 按 WifiDevice 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x154484](0x154484.c) | `QtPrivate::QSlotObject<void(WifiDevice::*)(std::__cxx11::string_const&,std::__cxx11::string_const&,bool),QtPrivate::List<std::__cxx11::string_const&,std::__cxx11::string_const&,bool>,void>::impl` | WifiDevice 的槽（std::\_\_cxx11::string\_const&amp;,std::\_\_cxx11::string\_const&amp;,bool）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x1544c0 按 WifiDevice 的槽（std::\_\_cxx11::string\_const&amp;,std::\_\_cxx11::string\_const&amp;,bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x1544ec](0x1544ec.c) | `QtPrivate::QSlotObject<void(WifiDevice::*)(int),QtPrivate::List<int>,void>::impl` | WifiDevice 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x154522 按 WifiDevice 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x154426](0x154426.c) | `QtPrivate::QSlotObject<void(WifiDevice::*)(),QtPrivate::List<>,void>::impl` | WifiDevice 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x154458 按 WifiDevice 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x154484](0x154484.c) | `QtPrivate::QSlotObject<void(WifiDevice::*)(std::__cxx11::string_const&,std::__cxx11::string_const&,bool),QtPrivate::List<std::__cxx11::string_const&,std::__cxx11::string_const&,bool>,void>::impl` | WifiDevice 的槽（std::\_\_cxx11::string\_const&amp;,std::\_\_cxx11::string\_const&amp;,bool）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x1544c0 按 WifiDevice 的槽（std::\_\_cxx11::string\_const&amp;,std::\_\_cxx11::string\_const&amp;,bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x1544ec](0x1544ec.c) | `QtPrivate::QSlotObject<void(WifiDevice::*)(int),QtPrivate::List<int>,void>::impl` | WifiDevice 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x154522 按 WifiDevice 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x15454e](0x15454e.c) | `WifiDevice::UpOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、\_\_aeabi\_idivmod 的调用。 | 待确认 | — |
 | [0x1545ce](0x1545ce.c) | `WifiDevice::DownOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、\_\_aeabi\_idivmod 的调用。 | 待确认 | — |
 | [0x154650](0x154650.c) | `WifiDevice::ConnectSignal` | 功能未能确认；可见对 QObject::connectImpl、Connection 的调用。 | 待确认 | — |
@@ -5480,9 +5480,9 @@
 | [0x158bc0](0x158bc0.c) | `WifiConnect::slot_otaRotate` | 功能未能确认；WifiConnect slot\_otaRotate 中可见请求重绘。 | 待确认 | — |
 | [0x158be0](0x158be0.c) | `WifiConnect::slot_otaTimerFunc` | WifiConnect slot\_otaTimerFunc 中可见停止定时器、请求重绘。 | 已注释 | — |
 | [0x158c0e](0x158c0e.c) | `FUN_00158c0e` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x158c36](0x158c36.c) | `QtPrivate::QSlotObject<void(WifiConnect::*)(std::__cxx11::string_const&,std::__cxx11::string_const&,bool),QtPrivate::List<std::__cxx11::string_const&,std::__cxx11::string_const&,bool>,void>::impl` | WifiConnect 的槽（std::\_\_cxx11::string\_const&amp;,std::\_\_cxx11::string\_const&amp;,bool）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x158c72 按 WifiConnect 的槽（std::\_\_cxx11::string\_const&amp;,std::\_\_cxx11::string\_const&amp;,bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x158c9e](0x158c9e.c) | `QtPrivate::QSlotObject<void(WifiConnect::*)(int),QtPrivate::List<int>,void>::impl` | WifiConnect 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x158cd4 按 WifiConnect 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x158d00](0x158d00.c) | `QtPrivate::QSlotObject<void(WifiConnect::*)(),QtPrivate::List<>,void>::impl` | WifiConnect 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x158d32 按 WifiConnect 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x158c36](0x158c36.c) | `QtPrivate::QSlotObject<void(WifiConnect::*)(std::__cxx11::string_const&,std::__cxx11::string_const&,bool),QtPrivate::List<std::__cxx11::string_const&,std::__cxx11::string_const&,bool>,void>::impl` | WifiConnect 的槽（std::\_\_cxx11::string\_const&amp;,std::\_\_cxx11::string\_const&amp;,bool）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x158c72 按 WifiConnect 的槽（std::\_\_cxx11::string\_const&amp;,std::\_\_cxx11::string\_const&amp;,bool）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x158c9e](0x158c9e.c) | `QtPrivate::QSlotObject<void(WifiConnect::*)(int),QtPrivate::List<int>,void>::impl` | WifiConnect 的槽（int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x158cd4 按 WifiConnect 的槽（int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x158d00](0x158d00.c) | `QtPrivate::QSlotObject<void(WifiConnect::*)(),QtPrivate::List<>,void>::impl` | WifiConnect 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x158d32 按 WifiConnect 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x158d5e](0x158d5e.c) | `WifiConnect::UpOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、\_\_aeabi\_idivmod 的调用。 | 待确认 | — |
 | [0x158dde](0x158dde.c) | `WifiConnect::DownOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、\_\_aeabi\_idivmod 的调用。 | 待确认 | — |
 | [0x158e60](0x158e60.c) | `WifiConnect::DisConnectSignal` | 功能未能确认；可见对 QObject::disconnectImpl、MCUCOMModule::GetInstance 的调用。 | 待确认 | — |
@@ -5613,7 +5613,7 @@
 | [0x15fc34](0x15fc34.c) | `SystemUpgrade::slot_Version` | SystemUpgrade slot\_Version（版本） 中可见更新标签文本。 | 已注释 | — |
 | [0x15fd28](0x15fd28.c) | `SystemUpgrade::InitWidget` | SystemUpgrade InitWidget 中可见取本地化文本、更新标签文本、请求重绘，间接调用目标待核。 | 已注释 | — |
 | [0x15ff10](0x15ff10.c) | `FUN_0015ff10` | 功能未能确认；通过 \*param\_1 + 0x34 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0015ff16） |
-| [0x15ff1a](0x15ff1a.c) | `QtPrivate::QSlotObject<void(Upgrade::*)(),QtPrivate::List<>,void>::impl` | Upgrade 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x15ff4c 按 Upgrade 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x15ff1a](0x15ff1a.c) | `QtPrivate::QSlotObject<void(Upgrade::*)(),QtPrivate::List<>,void>::impl` | Upgrade 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x15ff4c 按 Upgrade 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x15ff78](0x15ff78.c) | `FUN_0015ff78` | 功能未能确认；可见对 QString、QListData::dispose 的调用。 | 待确认 | — |
 | [0x15ffa4](0x15ffa4.c) | `FUN_0015ffa4` | 功能未能确认；可见调用方 Upgrade::ConnectSignal。 | 待确认 | — |
 | [0x15ffca](0x15ffca.c) | `FUN_0015ffca` | 功能未能确认；可见对 QSharedPointer、QListData::dispose 的调用。 | 待确认 | — |
@@ -5716,7 +5716,7 @@
 | [0x165fb0](0x165fb0.c) | `CommonMessageBox::paintEvent` | CommonMessageBox：处理重绘事件。 | 已注释 | — |
 | [0x166524](0x166524.c) | `CommonMessageBox::showEvent` | CommonMessageBox：显示 Event。 | 已注释 | — |
 | [0x16654a](0x16654a.c) | `LoadAnima::slot_timeout` | 功能未能确认；LoadAnima slot\_timeout 中可见请求重绘。 | 待确认 | — |
-| [0x166570](0x166570.c) | `QtPrivate::QSlotObject<void(LoadAnima::*)(),QtPrivate::List<>,void>::impl` | LoadAnima 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x1665a2 按 LoadAnima 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x166570](0x166570.c) | `QtPrivate::QSlotObject<void(LoadAnima::*)(),QtPrivate::List<>,void>::impl` | LoadAnima 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x1665a2 按 LoadAnima 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x1665d0](0x1665d0.c) | `LoadAnima::LoadAnima` | 构造 LoadAnima 对象。 | 已注释 | — |
 | [0x1666c8](0x1666c8.c) | `LoadAnima::showEvent` | LoadAnima：显示 Event。 | 已注释 | — |
 | [0x1666d0](0x1666d0.c) | `LoadAnima::hideEvent` | LoadAnima：隐藏 Event。 | 已注释 | — |
@@ -5730,8 +5730,8 @@
 | [0x1668ea](0x1668ea.c) | `FUN_001668ea` | 功能未能确认；通过 \*param\_1 + 0x34 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x001668f0） |
 | [0x166912](0x166912.c) | `FUN_00166912` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
 | [0x166944](0x166944.c) | `FUN_00166944` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
-| [0x166976](0x166976.c) | `QtPrivate::QSlotObject<void(BtFindDevice::*)(),QtPrivate::List<>,void>::impl` | BtFindDevice 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x1669a8 按 BtFindDevice 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x1669d4](0x1669d4.c) | `QtPrivate::QSlotObject<void(BtFindDevice::*)(unsigned_int,unsigned_int,unsigned_int),QtPrivate::List<unsigned_int,unsigned_int,unsigned_int>,void>::impl` | BtFindDevice 的槽（unsigned\_int,unsigned\_int,unsigned\_int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x166a14 按 BtFindDevice 的槽（unsigned\_int,unsigned\_int,unsigned\_int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x166976](0x166976.c) | `QtPrivate::QSlotObject<void(BtFindDevice::*)(),QtPrivate::List<>,void>::impl` | BtFindDevice 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x1669a8 按 BtFindDevice 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x1669d4](0x1669d4.c) | `QtPrivate::QSlotObject<void(BtFindDevice::*)(unsigned_int,unsigned_int,unsigned_int),QtPrivate::List<unsigned_int,unsigned_int,unsigned_int>,void>::impl` | BtFindDevice 的槽（unsigned\_int,unsigned\_int,unsigned\_int）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x166a14 按 BtFindDevice 的槽（unsigned\_int,unsigned\_int,unsigned\_int）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x166a40](0x166a40.c) | `FUN_00166a40` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
 | [0x166a72](0x166a72.c) | `BtFindDevice::UpOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、\_\_aeabi\_idivmod 的调用。 | 待确认 | — |
 | [0x166afc](0x166afc.c) | `BtFindDevice::DownOperator` | 功能未能确认；可见对 QAbstractItemView::currentIndex、\_\_aeabi\_idivmod 的调用。 | 待确认 | — |
@@ -5795,8 +5795,8 @@
 | [0x169d40](0x169d40.c) | `FUN_00169d40` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x169d5a](0x169d5a.c) | `FUN_00169d5a` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x169d74](0x169d74.c) | `FUN_00169d74` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x169d8e](0x169d8e.c) | `QtPrivate::QSlotObject<void(DashTheme04::*)(),QtPrivate::List<>,void>::impl` | DashTheme04 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x169dc0 按 DashTheme04 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
-| [0x169dec](0x169dec.c) | `QtPrivate::QSlotObject<void(DashTheme04::*)(CommonMessageBox::BtnId),QtPrivate::List<CommonMessageBox::BtnId>,void>::impl` | DashTheme04 的槽（CommonMessageBox::BtnId）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x169e22 按 DashTheme04 的槽（CommonMessageBox::BtnId）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x169d8e](0x169d8e.c) | `QtPrivate::QSlotObject<void(DashTheme04::*)(),QtPrivate::List<>,void>::impl` | DashTheme04 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x169dc0 按 DashTheme04 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
+| [0x169dec](0x169dec.c) | `QtPrivate::QSlotObject<void(DashTheme04::*)(CommonMessageBox::BtnId),QtPrivate::List<CommonMessageBox::BtnId>,void>::impl` | DashTheme04 的槽（CommonMessageBox::BtnId）分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x169e22 按 DashTheme04 的槽（CommonMessageBox::BtnId）的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x169e4e](0x169e4e.c) | `FUN_00169e4e` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
 | [0x169e80](0x169e80.c) | `FUN_00169e80` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
 | [0x169eb2](0x169eb2.c) | `FUN_00169eb2` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
@@ -5935,7 +5935,7 @@
 | [0x173998](0x173998.c) | `SetMessageBox::CloseSeatCushionSensingLong` | 功能未能确认；可见对 IpcModule::get\_ipc\_setItem4、IpcModule::ipc\_set\_setItem4 的调用。 | 待确认 | — |
 | [0x1739d2](0x1739d2.c) | `SetMessageBox::CloseEdgeSEnsingLong` | 功能未能确认；可见对 IpcModule::get\_ipc\_setItem4、IpcModule::ipc\_set\_setItem4 的调用。 | 待确认 | — |
 | [0x173a0c](0x173a0c.c) | `SetMessageBox::CloseSeatCushionSensingShort` | 功能未能确认；可见对 IpcModule::get\_ipc\_setItem4、IpcModule::ipc\_set\_setItem4 的调用。 | 待确认 | — |
-| [0x173a42](0x173a42.c) | `QtPrivate::QSlotObject<void(SetMessageBox::*)(),QtPrivate::List<>,void>::impl` | SetMessageBox 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x173a74 按 SetMessageBox 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x173a42](0x173a42.c) | `QtPrivate::QSlotObject<void(SetMessageBox::*)(),QtPrivate::List<>,void>::impl` | SetMessageBox 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x173a74 按 SetMessageBox 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x173aa0](0x173aa0.c) | `QtPrivate::QSlotObject<void(SetMessageBox::*)(_tStrInfo_SetIt3),QtPrivate::List<_tStrInfo_SetIt3>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | — |
 | [0x173b20](0x173b20.c) | `FUN_00173b20` | 功能未能确认；可见对 QString、QListData::dispose 的调用。 | 待确认 | — |
 | [0x173b4c](0x173b4c.c) | `SetMessageBox::PopMessage` | SetMessageBox PopMessage 中可见取本地化文本、显示控件，间接调用目标待核。 | 已注释 | — |
@@ -6966,7 +6966,7 @@
 | [0x1815d0](0x1815d0.c) | `DoubleClickDelegate::NewTimer` | 功能未能确认；可见对 QTimer::QTimer、QObject::connectImpl 的调用。 | 待确认 | — |
 | [0x181664](0x181664.c) | `DoubleClickDelegate::~DoubleClickDelegate` | 析构 DoubleClickDelegate 对象。 | 已注释 | — |
 | [0x181684](0x181684.c) | `DoubleClickDelegate::~DoubleClickDelegate` | 析构 DoubleClickDelegate 对象。 | 已注释 | — |
-| [0x181698](0x181698.c) | `QtPrivate::QSlotObject<void(DoubleClickDelegate::*)(),QtPrivate::List<>,void>::impl` | DoubleClickDelegate 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | unresolved 0x1816ca 按 DoubleClickDelegate 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 |
+| [0x181698](0x181698.c) | `QtPrivate::QSlotObject<void(DoubleClickDelegate::*)(),QtPrivate::List<>,void>::impl` | DoubleClickDelegate 的无参槽分派，操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员函数指针并写回结果。 | 已注释、重点复核 | conditional 0x1816ca 按 DoubleClickDelegate 的无参槽的成员函数指针尾调用。目标由连接时保存的两个字决定，无法仅凭分派入口绑定到单一实现 已核对原件跳转指令。需追溯建立连接时写入的成员指针 |
 | [0x1816f6](0x1816f6.c) | `DoubleClickDelegate::qt_metacall` | DoubleClickDelegate：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x181728](0x181728.c) | `FUN_00181728` | 由 Music::qt\_metacall（0x181984）转入，按元方法编号分派调用。 | 已注释 | — |
 | [0x1817f0](0x1817f0.c) | `FUN_001817f0` | 功能未能确认；可见对 MusicThread::slot\_btGetMusicInfo、QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
