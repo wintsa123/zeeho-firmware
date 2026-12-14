@@ -31,3 +31,8 @@
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
 
 在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `2d6f32ad9e0a1e64` 和地址查找待复核项。
+
+| 误识别地址 | 原名称 | 排除依据 |
+| --- | --- | --- |
+| 0x41e60228 | FUN\_41e60228 | 非代码节 .data.rel.ro |
+| 0x41e604b8 | FUN\_41e604b8 | 非代码节 .data.rel.ro |

@@ -1,31 +1,22 @@
-// 功能：功能未能确认；__fget_light 附近 0xc04a444c 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。
+// 功能：文件表独占时直接按描述符查询并过滤模式。共享时委托 __fget，成功后将返回值最低位置一以标记需释放引用。
 // 名称：__fget_light
 // 地址：0xc04a4424
 // 组件：Linux
-// 反编译器：Ghidra 12.2
+// 反编译器：ARM 指令复核，手工还原伪 C
 
-/* WARNING: Control flow encountered bad instruction data */
-
-uint __fget_light(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
-
+uint __fget_light(uint fd, uint exclude_mode)
 {
-  uint uVar1;
-  int *piVar2;
-  undefined4 uStack_10;
-
-  piVar2 = *(int **)(*(int *)(((uint)&uStack_10 & 0xffffe000) + 0xc) + 0x330);
-  if (*piVar2 == 1) {
-    if (param_1 < *(uint *)piVar2[4]) {
-                    /* WARNING: Bad instruction - Truncating control flow here */
-      halt_baddata();
-    }
+  struct files_struct *files = current->files;
+  if (files->count != 1) {
+    struct file *f = __fget(fd, exclude_mode);
+    return f ? (uint)f | 1 : 0;
   }
-  else {
-    uStack_10 = param_4;
-    uVar1 = __fget();
-    if (uVar1 != 0) {
-      return uVar1 | 1;
-    }
-  }
-  return 0;
+  struct fdtable *table = files->fdt;
+  uint limit = table->max_fds;
+  if (fd >= limit)
+    return 0;
+  uint mask = -(uint)(fd < limit);
+  CSDB();
+  struct file *f = table->fd[fd & mask];
+  return f && !(f->f_mode & exclude_mode) ? (uint)f : 0;
 }

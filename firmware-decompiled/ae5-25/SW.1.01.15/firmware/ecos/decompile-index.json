@@ -5,12 +5,12 @@
   "language": "NDS32:LE:32:default",
   "image_base": "ram:02d00040",
   "function_counts": {
-    "written": 8023,
-    "failed": 18,
+    "written": 7988,
     "entries": 8041,
-    "functions": 8023,
-    "unconfirmed": 7028,
-    "truncated": 47
+    "functions": 7988,
+    "unconfirmed": 6973,
+    "truncated": 0,
+    "misidentified": 53
   },
   "external_index": "external-symbols.json",
   "external_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
@@ -50,36 +50,45 @@
       "name": "FUN_ram_02d10b0c",
       "block": ".text",
       "relative_path": "functions/0x2d10b0c.c",
-      "sha256": "886e06c5b18900b8383d4d33d83ca61e4ff3d09a21d00de96d1d5aa294810f76",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3f114db16b965256583f8e0b45ed3d1d558580dedaad3812a3dacd89fa17f7bf",
+      "status": "written",
+      "analysis_evidence": "gp−0x1bd20 在两处 setgie(0) 和 dsb 后分别加一和减一",
+      "reviewed": true
     },
     {
       "address": "0x2d10b50",
       "name": "FUN_ram_02d10b50",
       "block": ".text",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "独立重解码 0 条指令，原工程记录 25 条入口引用。存在多条调用引用，入口字节 3a2008063a308c06 未能按当前 NDS32 语言解码，不能判成空函数"
+      "status": "written",
+      "reason": "0x2d10b50 和 0x2d10b54 取两组字节，0x2d10b58 的 ffzmism 查找零或差异。0x2d10b5e 至 0x2d10b68 取字节、相减并返回。0x2d5f53c 与 0x2d6b4a2 分别比较 DVDVIDEO-VMG 和 ENTRYVCD",
+      "analysis_evidence": "0x2d10b50 和 0x2d10b54 取两组字节，0x2d10b58 的 ffzmism 查找零或差异。0x2d10b5e 至 0x2d10b68 取字节、相减并返回。0x2d5f53c 与 0x2d6b4a2 分别比较 DVDVIDEO-VMG 和 ENTRYVCD",
+      "entry_bytes": "3a2008063a308c06",
+      "prior_reason": "独立重解码 0 条指令，原工程记录 25 条入口引用。存在多条调用引用，入口字节 3a2008063a308c06 未能按当前 NDS32 语言解码，不能判成空函数",
+      "source": "independent",
+      "relative_path": "functions/0x2d10b50.c",
+      "reviewed": true,
+      "sha256": "6be27c212f4527d2b366f04b11854c007eddbdc1a2287eb94788845184433030"
     },
     {
       "address": "0x2d10b6c",
       "name": "FUN_ram_02d10b6c",
       "block": ".text",
       "relative_path": "functions/0x2d10b6c.c",
-      "sha256": "bf5c994a51e44b72848b2624951bcd3f63b89a75d322e2a83993e918a2696f37",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "794c6b2992740531e81b4f95a7d90c305e715b998760d86c6eda399e88a49fa1",
+      "status": "written",
+      "analysis_evidence": "0x2d10b70 将长度右移两位，0x2d10b74 取余数，0x2d10b9a 起处理尾部",
+      "reviewed": true
     },
     {
       "address": "0x2d10ba6",
       "name": "FUN_ram_02d10ba6",
       "block": ".text",
       "relative_path": "functions/0x2d10ba6.c",
-      "sha256": "58346ba761068be0add258c2ee09c240a377ea1cffcc729e6c28e8210b1515d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5a6e5e0165079841387e3f0140d4cc42196bbf478e9752ec9a15ff70c8ab185a",
+      "status": "written",
+      "analysis_evidence": "比较源、目的及长度，0x2e0658e 用它复制 AVC 配置，0x2e5bdf4 用它复制 DSP 代码",
+      "reviewed": true
     },
     {
       "address": "0x2d10c3a",
@@ -2461,9 +2470,10 @@
       "name": "FUN_ram_02d1a22a",
       "block": ".text",
       "relative_path": "functions/0x2d1a22a.c",
-      "sha256": "e6a5119abc73b9d6f1686de67bfb6c80e5d22ba4eb83888e1d65dedbf7024b92",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "818656c72cb68362f8dd1c7baa8f323bbcbb304489f720989b4f64cb9c8bb3a4",
+      "status": "written",
+      "analysis_evidence": "两次掩码 0x1f，Flush/Invalidate 消息与 0x2e065a8 对齐后调用相符",
+      "reviewed": true
     },
     {
       "address": "0x2d1a29e",
@@ -2701,18 +2711,20 @@
       "name": "FUN_ram_02d1adb8",
       "block": ".text",
       "relative_path": "functions/0x2d1adb8.c",
-      "sha256": "1908042425f27306ad45c86a81b2ff5dd24cbccd20c1548db4378e152787ac4c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d80e4b3f7865711153c1f68bbc19710993d06a2e33c43675e60e206747d8b3db",
+      "status": "written",
+      "analysis_evidence": "比较 +0x2c 和 +0x28，未满时调用 0x2e68b6a。0x2e4c0d8 的成功与失败路径均调用本入口",
+      "reviewed": true
     },
     {
       "address": "0x2d1adfc",
       "name": "FUN_ram_02d1adfc",
       "block": ".text",
       "relative_path": "functions/0x2d1adfc.c",
-      "sha256": "a42fb5837c472c04f0b5b41fdda0d107a31ac99e3506bf114d63a590eac36f6e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ce625f20c1a8d16aff8d67395cc3c804d56145a0311eee184d893bd4b0d834f9",
+      "status": "written",
+      "analysis_evidence": "对象 +0x2c 交给 0x2e68b5e、0x2e68b46 或 0x2e68b52，结合 0x2d1adb8 的计数上限检查",
+      "reviewed": true
     },
     {
       "address": "0x2d1aea2",
@@ -2854,9 +2866,10 @@
       "name": "FUN_ram_02d1b4fc",
       "block": ".text",
       "relative_path": "functions/0x2d1b4fc.c",
-      "sha256": "800a317556090a507e8c0f1e3755a281630d39197c08a2d9c0bcbf255dd78922",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ad828b92477cd2f4e814667de922321d28d522b8d31df6075af56c186c104f74",
+      "status": "written",
+      "analysis_evidence": "0x2e06580 传入配置长度，分配量增加 0x40，指针按 0xffffffe0 对齐，-8 与 -4 保存元数据",
+      "reviewed": true
     },
     {
       "address": "0x2d1b552",
@@ -45439,9 +45452,10 @@
       "name": "FUN_ram_02e05dbc",
       "block": ".text",
       "relative_path": "functions/0x2e05dbc.c",
-      "sha256": "844cb7c39d0d1b3a550136243a387aea30ea195e24589ebb995ee99f47c73f9d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "03cf7b5e53a3b2adaa248f03fa64a8a2b4bb29acf4a7fe2ffaef26642004f382",
+      "status": "written",
+      "analysis_evidence": "0x2e06560 在视频类型 2 分支调用，输出偏移 0x1b0、0x1b4 和 0x1bc，末项写 0x31564c46",
+      "reviewed": true
     },
     {
       "address": "0x2e05e78",
@@ -45494,25 +45508,37 @@
       "block": ".text",
       "old_status": "failed",
       "relative_path": "functions/0x2e0652c.c",
-      "sha256": "b3a9a69a18c4f89c7cc6ca84d2f5e0253fe81271c269b704f49be16a1f743f75",
-      "unconfirmed": true,
-      "truncated": true,
-      "source": "relaxed",
+      "sha256": "5d867808ade716e9a89e1779650cbe88f7d0012ec0954770349915968ab42cc2",
+      "source": "independent",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属",
-      "flow_review": "指令边界重叠（0x02e06654）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text NDS32，入口 lbi333 a3,[a1 + 0x0]。从分支源核对重叠指令"
+      "reason": "0x2e06558 起 6 个字节偏移，落点为0x2e0655e、0x2e06566、0x2e065be。逐地址比对 66 条 NDS32 指令，末指令 0x2e065f4，未跨越 0x2e065f6",
+      "flow_review": "按表长重建分派并核对所有分支",
+      "flow_status": "resolved",
+      "flow_evidence": "0x2e06558 起 6 个字节偏移，落点为0x2e0655e、0x2e06566、0x2e065be。逐地址比对 66 条 NDS32 指令，末指令 0x2e065f4，未跨越 0x2e065f6",
+      "analysis_evidence": "0x2e06558 起 6 个字节偏移，落点为0x2e0655e、0x2e06566、0x2e065be。逐地址比对 66 条 NDS32 指令，末指令 0x2e065f4，未跨越 0x2e065f6",
+      "entry_bytes": "a6c8926410300292",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Instruction at (ram,0x02e06657) overlaps instruction at (ram,0x02e06654)\n    */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "b3a9a69a18c4f89c7cc6ca84d2f5e0253fe81271c269b704f49be16a1f743f75",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属",
+      "original_flow_review": "指令边界重叠（0x02e06654）",
+      "original_flow_evidence": ".text NDS32，入口 lbi333 a3,[a1 + 0x0]。从分支源核对重叠指令",
+      "reviewed": true
     },
     {
       "address": "0x2e065f8",
       "name": "FUN_ram_02e065f8",
       "block": ".text",
       "relative_path": "functions/0x2e065f8.c",
-      "sha256": "4f19bd98d0c9f619f81340e6cf486daa9f0b63248474c4aa81f61726fb5cd52b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7de85f9f713bd0428aeeade82959195d95b2af0941e1d2f718bb9e39263a6efb",
+      "status": "written",
+      "analysis_evidence": "编号 2 与 14 共用 0x55，10 写 0xff 并置 +0x222 和 +0x223 为 1、0",
+      "reviewed": true
     },
     {
       "address": "0x2e06660",
@@ -57585,16 +57611,35 @@
       "block": ".text",
       "old_status": "failed",
       "relative_path": "functions/0x2e326e4.c",
-      "sha256": "60a00b41bcfda2426bf02e73b3ff0b1a12e532a86b5516f6658da1288988e4d2",
-      "unconfirmed": true,
-      "truncated": true,
-      "source": "relaxed",
+      "sha256": "678d3fe2c277edc9161e4251bf79baf888db68fbd46156d4005920f38fd8b2b2",
+      "source": "independent",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属",
-      "flow_review": "指令边界重叠，跳转目标未完全恢复（0x02e362b0、0x02e337a0）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text NDS32，入口 push25 s8,0x40。从分支源核对重叠指令"
+      "reason": "0x2e32b18 起 7 个小端半字偏移，落点为0x2e32b26、0x2e32b68、0x2e32ba0、0x2e32e0e。逐地址比对 584 条 NDS32 指令，末指令 0x2e32e26，未跨越 0x2e32e28",
+      "flow_review": "按表长重建分派并核对所有分支",
+      "flow_status": "resolved",
+      "flow_evidence": "0x2e32b18 起 7 个小端半字偏移，落点为0x2e32b26、0x2e32b68、0x2e32ba0、0x2e32e0e。逐地址比对 584 条 NDS32 指令，末指令 0x2e32e26，未跨越 0x2e32e28",
+      "analysis_evidence": "0x2e32b18 起 7 个小端半字偏移，落点为0x2e32b26、0x2e32b68、0x2e32ba0、0x2e32e0e。逐地址比对 584 条 NDS32 指令，末指令 0x2e32e26，未跨越 0x2e32e28",
+      "entry_bytes": "fc6851cf807080c0",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Instruction at (ram,0x02e362b2) overlaps instruction at (ram,0x02e362b0)\n    */",
+        "/* WARNING: Removing unreachable block (ram,0x02e36a32) */",
+        "/* WARNING: Removing unreachable block (ram,0x02e36a36) */",
+        "/* WARNING: Removing unreachable block (ram,0x02e36a3e) */",
+        "/* WARNING: Type propagation algorithm not settling */",
+        "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */",
+        "/* WARNING: Bad instruction - Truncating control flow here */",
+        "/* WARNING: Do nothing block with infinite loop */",
+        "/* WARNING: Could not recover jumptable at 0x02e337a0. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ],
+      "prior_sha256": "60a00b41bcfda2426bf02e73b3ff0b1a12e532a86b5516f6658da1288988e4d2",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属",
+      "original_flow_review": "指令边界重叠，跳转目标未完全恢复（0x02e362b0、0x02e337a0）",
+      "original_flow_evidence": ".text NDS32，入口 push25 s8,0x40。从分支源核对重叠指令",
+      "reviewed": true
     },
     {
       "address": "0x2e32e28",
@@ -60259,16 +60304,28 @@
       "block": ".text",
       "old_status": "failed",
       "relative_path": "functions/0x2e42934.c",
-      "sha256": "f955cf84d2c279b4cc43e22be0161c199e4252c939c1cfe9bfb8f247890addfd",
-      "unconfirmed": true,
-      "truncated": true,
-      "source": "relaxed",
+      "sha256": "ba45b8dde87c03551178485cb3b7338b0bdd27d5347d146226feadc46a16239a",
+      "source": "independent",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属",
-      "flow_review": "指令边界重叠（0x02e51fa2）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text NDS32，入口 lbi333 a1,[a0 + 0x0]。从分支源核对重叠指令"
+      "reason": "0x2e4295c 起 11 个小端半字偏移，落点为0x2e42972、0x2e42a4c、0x2e42b54。逐地址比对 170 条 NDS32 指令，末指令 0x2e42b5a，未跨越 0x2e42b5c。0x2e42abc 左移，0x2e42ac2 合并逻辑右移结果",
+      "flow_review": "按表长重建分派并核对所有分支",
+      "flow_status": "resolved",
+      "flow_evidence": "0x2e4295c 起 11 个小端半字偏移，落点为0x2e42972、0x2e42a4c、0x2e42b54。逐地址比对 170 条 NDS32 指令，末指令 0x2e42b5a，未跨越 0x2e42b5c。0x2e42abc 左移，0x2e42ac2 合并逻辑右移结果",
+      "analysis_evidence": "0x2e4295c 起 11 个小端半字偏移，落点为0x2e42972、0x2e42a4c、0x2e42b54。逐地址比对 170 条 NDS32 指令，末指令 0x2e42b5a，未跨越 0x2e42b5c。0x2e42abc 左移，0x2e42ac2 合并逻辑右移结果",
+      "entry_bytes": "a6405020fff8e64b",
+      "original_warnings": [
+        "/* WARNING: Instruction at (ram,0x02e51fa5) overlaps instruction at (ram,0x02e51fa2)\n    */",
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */",
+        "/* WARNING: Do nothing block with infinite loop */"
+      ],
+      "prior_sha256": "f955cf84d2c279b4cc43e22be0161c199e4252c939c1cfe9bfb8f247890addfd",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属",
+      "original_flow_review": "指令边界重叠（0x02e51fa2）",
+      "original_flow_evidence": ".text NDS32，入口 lbi333 a1,[a0 + 0x0]。从分支源核对重叠指令",
+      "reviewed": true
     },
     {
       "address": "0x2e42b5c",
@@ -61483,9 +61540,15 @@
       "name": "FUN_ram_02e47ac8",
       "block": ".text",
       "relative_path": "functions/0x2e47ac8.c",
-      "sha256": "e737c42cf4eeb2da3ae86f165d6a504a3907de76ecc74b36b7f4e79cc8689241",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7473bdb53184e7530302151765cac18b87fb36b33fa504c7f18c09a9471972a8",
+      "status": "written",
+      "analysis_evidence": "0x2e47bec 至 0x2e47c54 分别组合六个寄存器字并向栈复制 40+40+4+2 字节，首参数分支 0x12",
+      "entry_bytes": "fc6c51cf809080c1",
+      "prior_sha256": "e737c42cf4eeb2da3ae86f165d6a504a3907de76ecc74b36b7f4e79cc8689241",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "reason": "0x2e47bec 至 0x2e47c54 分别组合六个寄存器字并向栈复制 40+40+4+2 字节，首参数分支 0x12",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x2e47dc4",
@@ -62370,9 +62433,15 @@
       "name": "FUN_ram_02e4c0d8",
       "block": ".text",
       "old_status": "failed",
-      "source": "relaxed",
-      "status": "failed",
-      "reason": "独立重解码 79 条指令，原工程记录 1 条入口引用。NDS32 仍报 Cannot properly adjust input varnodes。AUD_Set_Loudness_Extend 按 400、800、2400 三种峰值频率选择分支，异常路径返回 -8，参数布局未恢复"
+      "source": "independent",
+      "status": "written",
+      "reason": "0x2e47c54 按值传 110 字节。0x2e4c0f2 取 +4 的频率，0x2e4c14c 起复制 40+40+24 字节。0x2e4c18a 用 sub_srli 右移一级，0x2e4c19c 写参数，0x2e4c1a8 发命令。日志 0x2eb8e78 为 AUD_Set_Loudness_Extend",
+      "analysis_evidence": "0x2e47c54 按值传 110 字节。0x2e4c0f2 取 +4 的频率，0x2e4c14c 起复制 40+40+24 字节。0x2e4c18a 用 sub_srli 右移一级，0x2e4c19c 写参数，0x2e4c1a8 发命令。日志 0x2eb8e78 为 AUD_Set_Loudness_Extend",
+      "entry_bytes": "3a0f943c3a6f9ebc",
+      "prior_reason": "独立重解码 79 条指令，原工程记录 1 条入口引用。NDS32 仍报 Cannot properly adjust input varnodes。AUD_Set_Loudness_Extend 按 400、800、2400 三种峰值频率选择分支，异常路径返回 -8，参数布局未恢复",
+      "relative_path": "functions/0x2e4c0d8.c",
+      "reviewed": true,
+      "sha256": "690b1b20b0923ad14646fea743539d439d395fdc6e0f3e65b98673b459c7a754"
     },
     {
       "address": "0x2e4c1ea",
@@ -64009,27 +64078,30 @@
       "name": "FUN_ram_02e5bd38",
       "block": ".text",
       "relative_path": "functions/0x2e5bd38.c",
-      "sha256": "388b4c00e532f793c8800b5073dcbc08125cc0a59a83270d2e36ff3f05a56295",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b8b8e99859b2c35f8b87e89232ce50d050673e372d074f125390e97b4b74088a",
+      "status": "written",
+      "analysis_evidence": "EnableCodebank 的两处分支写 0x9c001748 和 0x9c001758 并读取寄存器记录结果",
+      "reviewed": true
     },
     {
       "address": "0x2e5bdf4",
       "name": "FUN_ram_02e5bdf4",
       "block": ".text",
       "relative_path": "functions/0x2e5bdf4.c",
-      "sha256": "833bd39a7270a2207eb69caf72ea501d62f17f039da28bda393e4b84e784abf9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6cf7329ef09d84b0ba9e04c14efe22d07fa43c0d904bfa1ac36a780729c29983",
+      "status": "written",
+      "analysis_evidence": "DownloadCode，描述符 +0x44 对应程序地址，+8 为长度，+2 的位 2 决定是否解压",
+      "reviewed": true
     },
     {
       "address": "0x2e5bf60",
       "name": "FUN_ram_02e5bf60",
       "block": ".text",
       "relative_path": "functions/0x2e5bf60.c",
-      "sha256": "c485b374cb14db7a8a862106bd634d1ba4eb8fb99066295400560eca243098fb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc7c09b09a29e2d064fe4ecb8a804ff8d5e53a0843ae5f6fcc077a6af36bcf18",
+      "status": "written",
+      "analysis_evidence": "DownloadData 从描述符 +0x48 读源地址，+0xc 读长度，最终调用 0x2e5bd38",
+      "reviewed": true
     },
     {
       "address": "0x2e5c064",
@@ -64265,27 +64337,30 @@
       "name": "FUN_ram_02e5c8e2",
       "block": ".text",
       "relative_path": "functions/0x2e5c8e2.c",
-      "sha256": "cd1265ecf0513edb8ea6cbe8bd81505f38f0173225a14026fd93e5a53a9ce706",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "84b2d25fd44757971969f4927c59e16f5b7e2ca4ea9eaa274503fba7210bb240",
+      "status": "written",
+      "analysis_evidence": "DSP_InitSystem 日志，0x2e5bdf4 与 0x2e5bf60 各调用两次，第二对的实参为 0x1c、5",
+      "reviewed": true
     },
     {
       "address": "0x2e5c9a4",
       "name": "FUN_ram_02e5c9a4",
       "block": ".text",
       "relative_path": "functions/0x2e5c9a4.c",
-      "sha256": "65ac24360aebe273fa3562f861129fe2c23b9ba45ed861845e648ba05da16e71",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dfe2e041bf84c3972e7a8648047babc219617bda3ea1daff4093e016b3c276db",
+      "status": "written",
+      "analysis_evidence": "DSP_SetCodecStop，状态值 2，依次调用 0x2e5cf44 和 0x2e5c224",
+      "reviewed": true
     },
     {
       "address": "0x2e5ca60",
       "name": "FUN_ram_02e5ca60",
       "block": ".text",
       "relative_path": "functions/0x2e5ca60.c",
-      "sha256": "fa601eb0d70e4ae74b08b27e7ee8a97418db4b51f6c24cd0fd93329e5969e12c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "11c5b5009337bce052583e86dced9933a17bfee6905a1a02bbfe884c90f0d245",
+      "status": "written",
+      "analysis_evidence": "DSP_SetCodecPlay，向 0x2e5cf44 和 0x2e5c224 传入 3",
+      "reviewed": true
     },
     {
       "address": "0x2e5cb38",
@@ -64345,9 +64420,10 @@
       "name": "FUN_ram_02e5cf44",
       "block": ".text",
       "relative_path": "functions/0x2e5cf44.c",
-      "sha256": "cd6aaf3ca52a84818844925c385af178c5230aff36899ed4fa96901b4cb15522",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "09611390e91ced21df310058c77efe8c9017ced9948f22593a179df64edb7fd0",
+      "status": "written",
+      "analysis_evidence": "DSP_SendCmd 把前三项组合到 0x9c001880，第四项写 0x9c001884，检查高位并轮询时间",
+      "reviewed": true
     },
     {
       "address": "0x2e5d128",
@@ -64583,9 +64659,10 @@
       "name": "FUN_ram_02e5e2f4",
       "block": ".text",
       "relative_path": "functions/0x2e5e2f4.c",
-      "sha256": "b9cb67a2c020e3b6aa76c424d88b8ac421f4c3ddca4387128e04a8d1b79df025",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e585e6a41cb45479d1603c058907e5b0ad8cefbeec84764c6e6f852aea75c15d",
+      "status": "written",
+      "analysis_evidence": "与 0x2e5e3f0 共用 gp+0x126c 指针表基址，0x2e4c19c 写入参数 0x3c",
+      "reviewed": true
     },
     {
       "address": "0x2e5e314",
@@ -64619,9 +64696,10 @@
       "name": "FUN_ram_02e5e3f0",
       "block": ".text",
       "relative_path": "functions/0x2e5e3f0.c",
-      "sha256": "21747a0c47edc4a30a1b88704185028400a5706b5c630b2616f7aa8446280daa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3a4eed0a3f59fd6b8bba8037c1deabb2114311100b562ef4622e4285f6e97ad1",
+      "status": "written",
+      "analysis_evidence": "DSP_GetRiscAppParam 检查编号小于 0x81，0x2e4c168 读取参数 0x3d",
+      "reviewed": true
     },
     {
       "address": "0x2e5e448",
@@ -65077,9 +65155,10 @@
       "name": "FUN_ram_02e60566",
       "block": ".text",
       "relative_path": "functions/0x2e60566.c",
-      "sha256": "026cc0133f81d5cce2fcc104859b6d9f7f790eddf3c8c940d2a675fe058491fb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b6971e6911ce6068490e53a070f693962d73f0434f743ef23fe324ae27ff342f",
+      "status": "written",
+      "analysis_evidence": "0x2e5bdf4 与 0x2e5bf60 的压缩分支均调用此函数，+0xd 为输入起点，失败消息含 Lzmalib.c",
+      "reviewed": true
     },
     {
       "address": "0x2e605de",
@@ -65176,45 +65255,50 @@
       "name": "FUN_ram_02e6188c",
       "block": ".text",
       "relative_path": "functions/0x2e6188c.c",
-      "sha256": "8d8f9bcc21235dacbeb7d3331d163e2f88acd37a32238f61539a9e74b0eb02b1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8d0b1462f0efa221e2690d6239273efd8e585190d99a1d944aefc0824ad6bc7e",
+      "status": "written",
+      "analysis_evidence": "按 3、2、1、0 的逆序组装字节，0x2e618fc 连续调用读取 64 字节的 DSP 头",
+      "reviewed": true
     },
     {
       "address": "0x2e618b2",
       "name": "FUN_ram_02e618b2",
       "block": ".text",
       "relative_path": "functions/0x2e618b2.c",
-      "sha256": "88cce3a60e08c1b8c41fe5fd12b13f91fd31a1090abb3de5157035e94f2241ca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "383cf96f0ba14ceb273eb42516f5eb7944a31cd20615aed3e9b7e36712b4846f",
+      "status": "written",
+      "analysis_evidence": "gp+0x22a0 为就绪标志，gp+0x2c54 为 0x2e618fc 写入的指针表",
+      "reviewed": true
     },
     {
       "address": "0x2e618d6",
       "name": "FUN_ram_02e618d6",
       "block": ".text",
       "relative_path": "functions/0x2e618d6.c",
-      "sha256": "714e764dda1e6e2cca46a0d7da386fbeef4e3d14e429efd5b3c68721594f5596",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b87022174115cf76761602cd893298e17422d3faccca38a2229d7bf932acefd5",
+      "status": "written",
+      "analysis_evidence": "与 0x2e618fc 末尾的 gp+0x22a0 标记和 gp+0x22a4 地址一致",
+      "reviewed": true
     },
     {
       "address": "0x2e618e8",
       "name": "FUN_ram_02e618e8",
       "block": ".text",
       "relative_path": "functions/0x2e618e8.c",
-      "sha256": "21bd80110abe493642c9304b2cd69799d7812b7a9a2d992dc3e1d709c6131f36",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "36983629f521c995b0ff0b2bae69ed39ff8edc6491d651f5db0e9130536ee4ae",
+      "status": "written",
+      "analysis_evidence": "调用 0x2e618b2(0) 后读取 +0x28，0x2e5bdf4 同位置以 dwSvnRevision 输出",
+      "reviewed": true
     },
     {
       "address": "0x2e618fc",
       "name": "FUN_ram_02e618fc",
       "block": ".text",
       "relative_path": "functions/0x2e618fc.c",
-      "sha256": "ae11c477e43e77574a7aacb53283f84062dc7d85b36371bf06f34351c6449c5c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "18cfea88bdf061a41c0b5983f07932d531231e05a937be10f226f7c183c0d554",
+      "status": "written",
+      "analysis_evidence": "0x2e61908 步长 0x4c，0x2e61920 循环 32 次，0x2e61a94 和 0x2e61a9e 检查头部，+0x44 指向头后 64 字节处",
+      "reviewed": true
     },
     {
       "address": "0x2e61cd8",
@@ -71030,573 +71114,870 @@
       "address": "0x2ec6996",
       "name": "FUN_ram_02ec6996",
       "block": ".text",
-      "relative_path": "functions/0x2ec6996.c",
-      "sha256": "e9ed535aa4124410be164ffe61eb7048a6fd8809a9d421f96b734ce549361a42",
-      "status": "written"
+      "status": "misidentified",
+      "analysis_evidence": "0x2e618fc 在 0x2e61a74 构造 DSP 槽 0x1c 的数据指针，头 0x2ec78c4 的 69 66 标记和大端长度定位静态数据区 [0x2ebcec4, 0x2ec78c4)。0x2e5bf60 从描述符 +0x48 复制。该偏移 +0x9ad2 属于 DSP 载荷",
+      "embedded_offset": "0x9ad2",
+      "embedded_image": "DSP 0x1c 静态数据",
+      "entry_bytes": "fc7dfc6dfc5efc4f",
+      "prior_sha256": "e9ed535aa4124410be164ffe61eb7048a6fd8809a9d421f96b734ce549361a42",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "reason": "0x2e618fc 在 0x2e61a74 构造 DSP 槽 0x1c 的数据指针，头 0x2ec78c4 的 69 66 标记和大端长度定位静态数据区 [0x2ebcec4, 0x2ec78c4)。0x2e5bf60 从描述符 +0x48 复制。该偏移 +0x9ad2 属于 DSP 载荷"
     },
     {
       "address": "0x2ec7512",
       "name": "FUN_ram_02ec7512",
       "block": ".text",
-      "relative_path": "functions/0x2ec7512.c",
-      "sha256": "057a0da0df4d9b3880de291705b74cc4345d676d9896ba8f2760185769de2ebe",
-      "status": "written"
+      "status": "misidentified",
+      "analysis_evidence": "0x2e618fc 在 0x2e61a74 构造 DSP 槽 0x1c 的数据指针，头 0x2ec78c4 的 69 66 标记和大端长度定位静态数据区 [0x2ebcec4, 0x2ec78c4)。0x2e5bf60 从描述符 +0x48 复制。该偏移 +0xa64e 属于 DSP 载荷",
+      "embedded_offset": "0xa64e",
+      "embedded_image": "DSP 0x1c 静态数据",
+      "entry_bytes": "fc7bfc6afc5afc4b",
+      "prior_sha256": "057a0da0df4d9b3880de291705b74cc4345d676d9896ba8f2760185769de2ebe",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "reason": "0x2e618fc 在 0x2e61a74 构造 DSP 槽 0x1c 的数据指针，头 0x2ec78c4 的 69 66 标记和大端长度定位静态数据区 [0x2ebcec4, 0x2ec78c4)。0x2e5bf60 从描述符 +0x48 复制。该偏移 +0xa64e 属于 DSP 载荷"
     },
     {
       "address": "0x2ecd44e",
       "name": "FUN_ram_02ecd44e",
       "block": ".text",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "独立重解码 7 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc5001800001efc6f5980980"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61a68 构造 DSP 槽 0x1c 的头指针，头 0x2ec78c4 的 69 66 标记和大端长度定位代码区 [0x2ec7904, 0x2edbd9c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x5b4a 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61a68 构造 DSP 槽 0x1c 的头指针，头 0x2ec78c4 的 69 66 标记和大端长度定位代码区 [0x2ec7904, 0x2edbd9c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x5b4a 属于 DSP 载荷",
+      "embedded_offset": "0x5b4a",
+      "embedded_image": "DSP 0x1c 代码",
+      "entry_bytes": "fc5001800001efc6",
+      "prior_reason": "独立重解码 7 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc5001800001efc6f5980980"
     },
     {
       "address": "0x2ecd484",
       "name": "FUN_ram_02ecd484",
       "block": ".text",
-      "relative_path": "functions/0x2ecd484.c",
-      "sha256": "81bdf8906eeda0d55e90827e1d42feef5a2a07b2e0e384c3ee8941886aca73dc",
-      "status": "written"
+      "status": "misidentified",
+      "analysis_evidence": "0x2e618fc 在 0x2e61a68 构造 DSP 槽 0x1c 的头指针，头 0x2ec78c4 的 69 66 标记和大端长度定位代码区 [0x2ec7904, 0x2edbd9c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x5b80 属于 DSP 载荷",
+      "embedded_offset": "0x5b80",
+      "embedded_image": "DSP 0x1c 代码",
+      "entry_bytes": "fc50058d0001efc6",
+      "prior_sha256": "81bdf8906eeda0d55e90827e1d42feef5a2a07b2e0e384c3ee8941886aca73dc",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "reason": "0x2e618fc 在 0x2e61a68 构造 DSP 槽 0x1c 的头指针，头 0x2ec78c4 的 69 66 标记和大端长度定位代码区 [0x2ec7904, 0x2edbd9c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x5b80 属于 DSP 载荷"
     },
     {
       "address": "0x2ecd4ae",
       "name": "FUN_ram_02ecd4ae",
       "block": ".text",
-      "relative_path": "functions/0x2ecd4ae.c",
-      "sha256": "24ea19ee07624d86c4f08dd3f1711b08f0546550e9452b1f77206a363d3a2c5d",
-      "status": "written"
+      "status": "misidentified",
+      "analysis_evidence": "0x2e618fc 在 0x2e61a68 构造 DSP 槽 0x1c 的头指针，头 0x2ec78c4 的 69 66 标记和大端长度定位代码区 [0x2ec7904, 0x2edbd9c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x5baa 属于 DSP 载荷",
+      "embedded_offset": "0x5baa",
+      "embedded_image": "DSP 0x1c 代码",
+      "entry_bytes": "fc50058d0001efc6",
+      "prior_sha256": "24ea19ee07624d86c4f08dd3f1711b08f0546550e9452b1f77206a363d3a2c5d",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "reason": "0x2e618fc 在 0x2e61a68 构造 DSP 槽 0x1c 的头指针，头 0x2ec78c4 的 69 66 标记和大端长度定位代码区 [0x2ec7904, 0x2edbd9c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x5baa 属于 DSP 载荷"
     },
     {
       "address": "0x2ed9d9e",
       "name": "FUN_ram_02ed9d9e",
       "block": ".text",
-      "relative_path": "functions/0x2ed9d9e.c",
-      "sha256": "43f1f52d396846e3f7921651325f7176f97716ee6d47576a6c1d300ca1347d5e",
-      "status": "written"
+      "status": "misidentified",
+      "analysis_evidence": "0x2e618fc 在 0x2e61a68 构造 DSP 槽 0x1c 的头指针，头 0x2ec78c4 的 69 66 标记和大端长度定位代码区 [0x2ec7904, 0x2edbd9c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x1249a 属于 DSP 载荷",
+      "embedded_offset": "0x1249a",
+      "embedded_image": "DSP 0x1c 代码",
+      "entry_bytes": "fc1803d80001fcb8",
+      "prior_sha256": "43f1f52d396846e3f7921651325f7176f97716ee6d47576a6c1d300ca1347d5e",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "reason": "0x2e618fc 在 0x2e61a68 构造 DSP 槽 0x1c 的头指针，头 0x2ec78c4 的 69 66 标记和大端长度定位代码区 [0x2ec7904, 0x2edbd9c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x1249a 属于 DSP 载荷"
     },
     {
       "address": "0x2ede8ca",
       "name": "FUN_ram_02ede8ca",
       "block": ".text",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "独立重解码 3 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc5005c80001ec2df91c0189"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61a50 构造 DSP 槽 0x1b 的头指针，头 0x2edc41c 的 69 66 标记和大端长度定位代码区 [0x2edc45c, 0x2edf602)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x246e 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61a50 构造 DSP 槽 0x1b 的头指针，头 0x2edc41c 的 69 66 标记和大端长度定位代码区 [0x2edc45c, 0x2edf602)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x246e 属于 DSP 载荷",
+      "embedded_offset": "0x246e",
+      "embedded_image": "DSP 0x1b 代码",
+      "entry_bytes": "fc5005c80001ec2d",
+      "prior_reason": "独立重解码 3 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc5005c80001ec2df91c0189"
     },
     {
       "address": "0x2ede9cc",
       "name": "FUN_ram_02ede9cc",
       "block": ".text",
       "old_status": "failed",
-      "relative_path": "functions/0x2ede9cc.c",
-      "sha256": "0cdcb2fa07759cce77681e7fef7689681b8ec70e3d980fb5ce9e2525079a66f9",
-      "unconfirmed": true,
-      "truncated": true,
-      "source": "relaxed",
       "control_flow_warning": true,
-      "status": "written",
-      "reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属",
-      "flow_review": "指令边界重叠（0x02ede986）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text NDS32，入口 push25 s4,0x80。从分支源核对重叠指令"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61a50 构造 DSP 槽 0x1b 的头指针，头 0x2edc41c 的 69 66 标记和大端长度定位代码区 [0x2edc45c, 0x2edf602)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x2570 属于 DSP 载荷",
+      "flow_status": "misidentified",
+      "flow_evidence": "0x2e618fc 在 0x2e61a50 构造 DSP 槽 0x1b 的头指针，头 0x2edc41c 的 69 66 标记和大端长度定位代码区 [0x2edc45c, 0x2edf602)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x2570 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61a50 构造 DSP 槽 0x1b 的头指针，头 0x2edc41c 的 69 66 标记和大端长度定位代码区 [0x2edc45c, 0x2edf602)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x2570 属于 DSP 载荷",
+      "embedded_offset": "0x2570",
+      "embedded_image": "DSP 0x1b 代码",
+      "entry_bytes": "fc50018d0001d4ef",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Instruction at (ram,0x02ede988) overlaps instruction at (ram,0x02ede986)\n    */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "0cdcb2fa07759cce77681e7fef7689681b8ec70e3d980fb5ce9e2525079a66f9",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属",
+      "original_flow_review": "指令边界重叠（0x02ede986）",
+      "original_flow_evidence": ".text NDS32，入口 push25 s4,0x80。从分支源核对重叠指令"
     },
     {
       "address": "0x2eea514",
       "name": "FUN_ram_02eea514",
       "block": ".text",
       "old_status": "truncated",
-      "relative_path": "functions/0x2eea514.c",
-      "sha256": "232e7b5ae076c5c1d358753cbeac08a459bb0f9dc7e9a87a9e2287bbbd8b2d94",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61a20 构造 DSP 槽 0x18 的头指针，头 0x2ee92d8 的 69 66 标记和大端长度定位代码区 [0x2ee9318, 0x2eecebc)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x11fc 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61a20 构造 DSP 槽 0x18 的头指针，头 0x2ee92d8 的 69 66 标记和大端长度定位代码区 [0x2ee9318, 0x2eecebc)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x11fc 属于 DSP 载荷",
+      "embedded_offset": "0x11fc",
+      "embedded_image": "DSP 0x18 代码",
+      "entry_bytes": "fc5005c00001efc4",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "232e7b5ae076c5c1d358753cbeac08a459bb0f9dc7e9a87a9e2287bbbd8b2d94",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2eea544",
       "name": "FUN_ram_02eea544",
       "block": ".text",
       "old_status": "truncated",
-      "relative_path": "functions/0x2eea544.c",
-      "sha256": "cc9cc1b5c4314f85e1093a28213d12c6d5eafd5aeaf46054b3013f36b2580999",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61a20 构造 DSP 槽 0x18 的头指针，头 0x2ee92d8 的 69 66 标记和大端长度定位代码区 [0x2ee9318, 0x2eecebc)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x122c 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61a20 构造 DSP 槽 0x18 的头指针，头 0x2ee92d8 的 69 66 标记和大端长度定位代码区 [0x2ee9318, 0x2eecebc)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x122c 属于 DSP 载荷",
+      "embedded_offset": "0x122c",
+      "embedded_image": "DSP 0x18 代码",
+      "entry_bytes": "fc5005c00001efc4",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "cc9cc1b5c4314f85e1093a28213d12c6d5eafd5aeaf46054b3013f36b2580999",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2eea574",
       "name": "FUN_ram_02eea574",
       "block": ".text",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "独立重解码 8 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc5005c00001efc4fc5005ca"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61a20 构造 DSP 槽 0x18 的头指针，头 0x2ee92d8 的 69 66 标记和大端长度定位代码区 [0x2ee9318, 0x2eecebc)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x125c 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61a20 构造 DSP 槽 0x18 的头指针，头 0x2ee92d8 的 69 66 标记和大端长度定位代码区 [0x2ee9318, 0x2eecebc)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x125c 属于 DSP 载荷",
+      "embedded_offset": "0x125c",
+      "embedded_image": "DSP 0x18 代码",
+      "entry_bytes": "fc5005c00001efc4",
+      "prior_reason": "独立重解码 8 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc5005c00001efc4fc5005ca"
     },
     {
       "address": "0x2eea594",
       "name": "FUN_ram_02eea594",
       "block": ".text",
       "old_status": "truncated",
-      "relative_path": "functions/0x2eea594.c",
-      "sha256": "9aab19c56515e3fd45e443e11248c5b06d8a3a3f91b3a24c2f74d2e8a4eb3c64",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61a20 构造 DSP 槽 0x18 的头指针，头 0x2ee92d8 的 69 66 标记和大端长度定位代码区 [0x2ee9318, 0x2eecebc)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x127c 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61a20 构造 DSP 槽 0x18 的头指针，头 0x2ee92d8 的 69 66 标记和大端长度定位代码区 [0x2ee9318, 0x2eecebc)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x127c 属于 DSP 载荷",
+      "embedded_offset": "0x127c",
+      "embedded_image": "DSP 0x18 代码",
+      "entry_bytes": "fc5005c00001efc4",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "9aab19c56515e3fd45e443e11248c5b06d8a3a3f91b3a24c2f74d2e8a4eb3c64",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2eecea8",
       "name": "FUN_ram_02eecea8",
       "block": ".text",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "独立重解码 232 条指令，原工程记录 0 条入口引用。入口后 20 字节处出现连续递增的 16 位数列，线性解码疑似跨入表格"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61a20 构造 DSP 槽 0x18 的头指针，头 0x2ee92d8 的 69 66 标记和大端长度定位代码区 [0x2ee9318, 0x2eecebc)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x3b90 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61a20 构造 DSP 槽 0x18 的头指针，头 0x2ee92d8 的 69 66 标记和大端长度定位代码区 [0x2ee9318, 0x2eecebc)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x3b90 属于 DSP 载荷",
+      "embedded_offset": "0x3b90",
+      "embedded_image": "DSP 0x18 代码",
+      "entry_bytes": "fc5001800001efc6",
+      "prior_reason": "独立重解码 232 条指令，原工程记录 0 条入口引用。入口后 20 字节处出现连续递增的 16 位数列，线性解码疑似跨入表格"
     },
     {
       "address": "0x2eeddb2",
       "name": "FUN_ram_02eeddb2",
       "block": ".text",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "独立重解码 8 条指令，原工程记录 0 条入口引用。缺少可闭合控制流，代码与数据边界待核。起始字节 fc030304fd04040304fdfdfc"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61a14 构造 DSP 槽 0x16 的数据指针，头 0x2ef6a3c 的 69 66 标记和大端长度定位静态数据区 [0x2eecebc, 0x2ef6a3c)。0x2e5bf60 从描述符 +0x48 复制。该偏移 +0xef6 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61a14 构造 DSP 槽 0x16 的数据指针，头 0x2ef6a3c 的 69 66 标记和大端长度定位静态数据区 [0x2eecebc, 0x2ef6a3c)。0x2e5bf60 从描述符 +0x48 复制。该偏移 +0xef6 属于 DSP 载荷",
+      "embedded_offset": "0xef6",
+      "embedded_image": "DSP 0x16 静态数据",
+      "entry_bytes": "fc030304fd040403",
+      "prior_reason": "独立重解码 8 条指令，原工程记录 0 条入口引用。缺少可闭合控制流，代码与数据边界待核。起始字节 fc030304fd04040304fdfdfc"
     },
     {
       "address": "0x2efe5f6",
       "name": "FUN_ram_02efe5f6",
       "block": ".text",
       "old_status": "truncated",
-      "relative_path": "functions/0x2efe5f6.c",
-      "sha256": "14f02d0868059f777cbfb658f42c9d7de623d2b2eef1f8f1db3290954ec4b0db",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61a08 构造 DSP 槽 0x16 的头指针，头 0x2ef6a3c 的 69 66 标记和大端长度定位代码区 [0x2ef6a7c, 0x2f070f2)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x7b7a 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61a08 构造 DSP 槽 0x16 的头指针，头 0x2ef6a3c 的 69 66 标记和大端长度定位代码区 [0x2ef6a7c, 0x2f070f2)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x7b7a 属于 DSP 载荷",
+      "embedded_offset": "0x7b7a",
+      "embedded_image": "DSP 0x16 代码",
+      "entry_bytes": "fc4801820001d300",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "14f02d0868059f777cbfb658f42c9d7de623d2b2eef1f8f1db3290954ec4b0db",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2f17e20",
       "name": "FUN_ram_02f17e20",
       "block": ".text",
       "old_status": "truncated",
-      "relative_path": "functions/0x2f17e20.c",
-      "sha256": "92fe24e33753b15fb6e318f7b0c8ea1d379a7b5968e6ccbcf46baf1f6d835265",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e619c0 构造 DSP 槽 0xa 的头指针，头 0x2f15120 的 69 66 标记和大端长度定位代码区 [0x2f15160, 0x2f1f580)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x2cc0 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e619c0 构造 DSP 槽 0xa 的头指针，头 0x2f15120 的 69 66 标记和大端长度定位代码区 [0x2f15160, 0x2f1f580)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x2cc0 属于 DSP 载荷",
+      "embedded_offset": "0x2cc0",
+      "embedded_image": "DSP 0xa 代码",
+      "entry_bytes": "fc00018840000000",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "92fe24e33753b15fb6e318f7b0c8ea1d379a7b5968e6ccbcf46baf1f6d835265",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2f1bdde",
       "name": "FUN_ram_02f1bdde",
       "block": ".text",
       "old_status": "failed",
-      "relative_path": "functions/0x2f1bdde.c",
-      "sha256": "78a401c8524ce9588ab775bb86d36ce7b142845d78b7a9cbfaaea408ccf3126e",
-      "unconfirmed": true,
-      "truncated": true,
-      "source": "relaxed",
-      "status": "written",
-      "reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e619c0 构造 DSP 槽 0xa 的头指针，头 0x2f15120 的 69 66 标记和大端长度定位代码区 [0x2f15160, 0x2f1f580)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x6c7e 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e619c0 构造 DSP 槽 0xa 的头指针，头 0x2f15120 的 69 66 标记和大端长度定位代码区 [0x2f15160, 0x2f1f580)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x6c7e 属于 DSP 载荷",
+      "embedded_offset": "0x6c7e",
+      "embedded_image": "DSP 0xa 代码",
+      "entry_bytes": "fc5005c80001d156",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "78a401c8524ce9588ab775bb86d36ce7b142845d78b7a9cbfaaea408ccf3126e",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2f1be0e",
       "name": "FUN_ram_02f1be0e",
       "block": ".text",
       "old_status": "failed",
-      "relative_path": "functions/0x2f1be0e.c",
-      "sha256": "322d918cc3f73dce0966e63ec59a9e5b1676b6cd48aae25aa404a7c430c6545d",
-      "unconfirmed": true,
-      "truncated": true,
-      "source": "relaxed",
-      "status": "written",
-      "reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e619c0 构造 DSP 槽 0xa 的头指针，头 0x2f15120 的 69 66 标记和大端长度定位代码区 [0x2f15160, 0x2f1f580)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x6cae 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e619c0 构造 DSP 槽 0xa 的头指针，头 0x2f15120 的 69 66 标记和大端长度定位代码区 [0x2f15160, 0x2f1f580)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x6cae 属于 DSP 载荷",
+      "embedded_offset": "0x6cae",
+      "embedded_image": "DSP 0xa 代码",
+      "entry_bytes": "fc5005c80001d156",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "322d918cc3f73dce0966e63ec59a9e5b1676b6cd48aae25aa404a7c430c6545d",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2f1be3e",
       "name": "FUN_ram_02f1be3e",
       "block": ".text",
       "old_status": "failed",
-      "relative_path": "functions/0x2f1be3e.c",
-      "sha256": "0bcc05e051b6cf2b60b384d1ccabf0d6772149efa735ba241e9da75c0a8fb5e4",
-      "unconfirmed": true,
-      "truncated": true,
-      "source": "relaxed",
-      "status": "written",
-      "reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e619c0 构造 DSP 槽 0xa 的头指针，头 0x2f15120 的 69 66 标记和大端长度定位代码区 [0x2f15160, 0x2f1f580)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x6cde 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e619c0 构造 DSP 槽 0xa 的头指针，头 0x2f15120 的 69 66 标记和大端长度定位代码区 [0x2f15160, 0x2f1f580)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x6cde 属于 DSP 载荷",
+      "embedded_offset": "0x6cde",
+      "embedded_image": "DSP 0xa 代码",
+      "entry_bytes": "fc5005c80001d156",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "0bcc05e051b6cf2b60b384d1ccabf0d6772149efa735ba241e9da75c0a8fb5e4",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2f1be6e",
       "name": "FUN_ram_02f1be6e",
       "block": ".text",
       "old_status": "failed",
-      "relative_path": "functions/0x2f1be6e.c",
-      "sha256": "2049bb5f324fea58adacd4e3eff19b3144b55148bc21e85d422a6958c4d80129",
-      "unconfirmed": true,
-      "truncated": true,
-      "source": "relaxed",
       "control_flow_warning": true,
-      "status": "written",
-      "reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属",
-      "flow_review": "指令边界重叠（0x02f1c240）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text NDS32，入口 push25 s4,0x80。从分支源核对重叠指令"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e619c0 构造 DSP 槽 0xa 的头指针，头 0x2f15120 的 69 66 标记和大端长度定位代码区 [0x2f15160, 0x2f1f580)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x6d0e 属于 DSP 载荷",
+      "flow_status": "misidentified",
+      "flow_evidence": "0x2e618fc 在 0x2e619c0 构造 DSP 槽 0xa 的头指针，头 0x2f15120 的 69 66 标记和大端长度定位代码区 [0x2f15160, 0x2f1f580)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x6d0e 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e619c0 构造 DSP 槽 0xa 的头指针，头 0x2f15120 的 69 66 标记和大端长度定位代码区 [0x2f15160, 0x2f1f580)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x6d0e 属于 DSP 载荷",
+      "embedded_offset": "0x6d0e",
+      "embedded_image": "DSP 0xa 代码",
+      "entry_bytes": "fc5005c80001d156",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Instruction at (ram,0x02f1c242) overlaps instruction at (ram,0x02f1c240)\n    */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "2049bb5f324fea58adacd4e3eff19b3144b55148bc21e85d422a6958c4d80129",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属",
+      "original_flow_review": "指令边界重叠（0x02f1c240）",
+      "original_flow_evidence": ".text NDS32，入口 push25 s4,0x80。从分支源核对重叠指令"
     },
     {
       "address": "0x2f1be9e",
       "name": "FUN_ram_02f1be9e",
       "block": ".text",
       "old_status": "failed",
-      "relative_path": "functions/0x2f1be9e.c",
-      "sha256": "2e42ca11479a4b67c97e805c8c28fdac1d6f70d43a475c0a16fa97c394ebdc7b",
-      "unconfirmed": true,
-      "truncated": true,
-      "source": "relaxed",
-      "status": "written",
-      "reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e619c0 构造 DSP 槽 0xa 的头指针，头 0x2f15120 的 69 66 标记和大端长度定位代码区 [0x2f15160, 0x2f1f580)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x6d3e 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e619c0 构造 DSP 槽 0xa 的头指针，头 0x2f15120 的 69 66 标记和大端长度定位代码区 [0x2f15160, 0x2f1f580)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x6d3e 属于 DSP 载荷",
+      "embedded_offset": "0x6d3e",
+      "embedded_image": "DSP 0xa 代码",
+      "entry_bytes": "fc5005c80001d156",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "2e42ca11479a4b67c97e805c8c28fdac1d6f70d43a475c0a16fa97c394ebdc7b",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2f1cec8",
       "name": "FUN_ram_02f1cec8",
       "block": ".text",
       "old_status": "truncated",
-      "relative_path": "functions/0x2f1cec8.c",
-      "sha256": "d71946071dabad8e3883c2cba3ab1ec8bdf28bf69304703db026f97330554964",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e619c0 构造 DSP 槽 0xa 的头指针，头 0x2f15120 的 69 66 标记和大端长度定位代码区 [0x2f15160, 0x2f1f580)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x7d68 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e619c0 构造 DSP 槽 0xa 的头指针，头 0x2f15120 的 69 66 标记和大端长度定位代码区 [0x2f15160, 0x2f1f580)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x7d68 属于 DSP 载荷",
+      "embedded_offset": "0x7d68",
+      "embedded_image": "DSP 0xa 代码",
+      "entry_bytes": "fc5001c00001d37f",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "d71946071dabad8e3883c2cba3ab1ec8bdf28bf69304703db026f97330554964",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2f2ffba",
       "name": "FUN_ram_02f2ffba",
       "block": ".text",
       "old_status": "failed",
-      "relative_path": "functions/0x2f2ffba.c",
-      "sha256": "a84dcda4010bdb754762bc6f83d181cab930891ae35fc80d857cd8c73cd57562",
-      "unconfirmed": true,
-      "truncated": true,
-      "source": "relaxed",
-      "status": "written",
-      "reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e619a8 构造 DSP 槽 0x9 的头指针，头 0x2f26800 的 69 66 标记和大端长度定位代码区 [0x2f26840, 0x2f333be)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x977a 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e619a8 构造 DSP 槽 0x9 的头指针，头 0x2f26800 的 69 66 标记和大端长度定位代码区 [0x2f26840, 0x2f333be)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x977a 属于 DSP 载荷",
+      "embedded_offset": "0x977a",
+      "embedded_image": "DSP 0x9 代码",
+      "entry_bytes": "fc5005c90001d040",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "a84dcda4010bdb754762bc6f83d181cab930891ae35fc80d857cd8c73cd57562",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2f2ffde",
       "name": "FUN_ram_02f2ffde",
       "block": ".text",
       "old_status": "truncated",
-      "relative_path": "functions/0x2f2ffde.c",
-      "sha256": "e744f8b25dfbcef7dc6c934c132789d1629f72500e22f20e9197980260a0dfe2",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e619a8 构造 DSP 槽 0x9 的头指针，头 0x2f26800 的 69 66 标记和大端长度定位代码区 [0x2f26840, 0x2f333be)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x979e 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e619a8 构造 DSP 槽 0x9 的头指针，头 0x2f26800 的 69 66 标记和大端长度定位代码区 [0x2f26840, 0x2f333be)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x979e 属于 DSP 载荷",
+      "embedded_offset": "0x979e",
+      "embedded_image": "DSP 0x9 代码",
+      "entry_bytes": "fc5005c90001d040",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "e744f8b25dfbcef7dc6c934c132789d1629f72500e22f20e9197980260a0dfe2",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2f30000",
       "name": "FUN_ram_02f30000",
       "block": ".text",
       "old_status": "failed",
-      "relative_path": "functions/0x2f30000.c",
-      "sha256": "a393085f2893131618950acba942495de7657b633842aafbeb4c1482d84f207c",
-      "unconfirmed": true,
-      "truncated": true,
-      "source": "relaxed",
       "control_flow_warning": true,
-      "status": "written",
-      "reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属",
-      "flow_review": "指令边界重叠（0x02f30148）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text NDS32，入口 push25 s4,0x80。从分支源核对重叠指令"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e619a8 构造 DSP 槽 0x9 的头指针，头 0x2f26800 的 69 66 标记和大端长度定位代码区 [0x2f26840, 0x2f333be)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x97c0 属于 DSP 载荷",
+      "flow_status": "misidentified",
+      "flow_evidence": "0x2e618fc 在 0x2e619a8 构造 DSP 槽 0x9 的头指针，头 0x2f26800 的 69 66 标记和大端长度定位代码区 [0x2f26840, 0x2f333be)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x97c0 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e619a8 构造 DSP 槽 0x9 的头指针，头 0x2f26800 的 69 66 标记和大端长度定位代码区 [0x2f26840, 0x2f333be)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x97c0 属于 DSP 载荷",
+      "embedded_offset": "0x97c0",
+      "embedded_image": "DSP 0x9 代码",
+      "entry_bytes": "fc5005c90001d040",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Instruction at (ram,0x02f3014a) overlaps instruction at (ram,0x02f30148)\n    */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "a393085f2893131618950acba942495de7657b633842aafbeb4c1482d84f207c",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属",
+      "original_flow_review": "指令边界重叠（0x02f30148）",
+      "original_flow_evidence": ".text NDS32，入口 push25 s4,0x80。从分支源核对重叠指令"
     },
     {
       "address": "0x2f30022",
       "name": "FUN_ram_02f30022",
       "block": ".text",
       "old_status": "truncated",
-      "relative_path": "functions/0x2f30022.c",
-      "sha256": "34bce60f5af7e67d0b09a60528f261bd3f832ffab2672767646f2b141d7c2a69",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e619a8 构造 DSP 槽 0x9 的头指针，头 0x2f26800 的 69 66 标记和大端长度定位代码区 [0x2f26840, 0x2f333be)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x97e2 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e619a8 构造 DSP 槽 0x9 的头指针，头 0x2f26800 的 69 66 标记和大端长度定位代码区 [0x2f26840, 0x2f333be)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x97e2 属于 DSP 载荷",
+      "embedded_offset": "0x97e2",
+      "embedded_image": "DSP 0x9 代码",
+      "entry_bytes": "fc5005c90001d040",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "34bce60f5af7e67d0b09a60528f261bd3f832ffab2672767646f2b141d7c2a69",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2f30044",
       "name": "FUN_ram_02f30044",
       "block": ".text",
       "old_status": "truncated",
-      "relative_path": "functions/0x2f30044.c",
-      "sha256": "e5d8acd714c7a154e0add5a0aaf87dc722e6baec340ad2f4c8cba1012af6f886",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e619a8 构造 DSP 槽 0x9 的头指针，头 0x2f26800 的 69 66 标记和大端长度定位代码区 [0x2f26840, 0x2f333be)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x9804 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e619a8 构造 DSP 槽 0x9 的头指针，头 0x2f26800 的 69 66 标记和大端长度定位代码区 [0x2f26840, 0x2f333be)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x9804 属于 DSP 载荷",
+      "embedded_offset": "0x9804",
+      "embedded_image": "DSP 0x9 代码",
+      "entry_bytes": "fc5005c90001d040",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "e5d8acd714c7a154e0add5a0aaf87dc722e6baec340ad2f4c8cba1012af6f886",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2f30066",
       "name": "FUN_ram_02f30066",
       "block": ".text",
       "old_status": "failed",
-      "relative_path": "functions/0x2f30066.c",
-      "sha256": "01ff06468624a35f95526845e5a5547ab5816510c9dbf67087528cc58a39fa82",
-      "unconfirmed": true,
-      "truncated": true,
-      "source": "relaxed",
-      "status": "written",
-      "reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e619a8 构造 DSP 槽 0x9 的头指针，头 0x2f26800 的 69 66 标记和大端长度定位代码区 [0x2f26840, 0x2f333be)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x9826 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e619a8 构造 DSP 槽 0x9 的头指针，头 0x2f26800 的 69 66 标记和大端长度定位代码区 [0x2f26840, 0x2f333be)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x9826 属于 DSP 载荷",
+      "embedded_offset": "0x9826",
+      "embedded_image": "DSP 0x9 代码",
+      "entry_bytes": "fc5005c90001d040",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "01ff06468624a35f95526845e5a5547ab5816510c9dbf67087528cc58a39fa82",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2f43aca",
       "name": "FUN_ram_02f43aca",
       "block": ".text",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "独立重解码 2 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc5005c00001fe40f8180380"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61990 构造 DSP 槽 0x8 的头指针，头 0x2f3f0c0 的 69 66 标记和大端长度定位代码区 [0x2f3f100, 0x2f5714e)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x49ca 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61990 构造 DSP 槽 0x8 的头指针，头 0x2f3f0c0 的 69 66 标记和大端长度定位代码区 [0x2f3f100, 0x2f5714e)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x49ca 属于 DSP 载荷",
+      "embedded_offset": "0x49ca",
+      "embedded_image": "DSP 0x8 代码",
+      "entry_bytes": "fc5005c00001fe40",
+      "prior_reason": "独立重解码 2 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc5005c00001fe40f8180380"
     },
     {
       "address": "0x2f48986",
       "name": "FUN_ram_02f48986",
       "block": ".text",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "独立重解码 2 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc5001c10001fff0fc5005c9"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61990 构造 DSP 槽 0x8 的头指针，头 0x2f3f0c0 的 69 66 标记和大端长度定位代码区 [0x2f3f100, 0x2f5714e)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x9886 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61990 构造 DSP 槽 0x8 的头指针，头 0x2f3f0c0 的 69 66 标记和大端长度定位代码区 [0x2f3f100, 0x2f5714e)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x9886 属于 DSP 载荷",
+      "embedded_offset": "0x9886",
+      "embedded_image": "DSP 0x8 代码",
+      "entry_bytes": "fc5001c10001fff0",
+      "prior_reason": "独立重解码 2 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc5001c10001fff0fc5005c9"
     },
     {
       "address": "0x2f506da",
       "name": "FUN_ram_02f506da",
       "block": ".text",
-      "relative_path": "functions/0x2f506da.c",
-      "sha256": "81287e9a470f400ca2c2ee7a82892aef87518d5f4ce5733f5c5a09fd7ea4008f",
-      "status": "written"
+      "status": "misidentified",
+      "analysis_evidence": "0x2e618fc 在 0x2e61990 构造 DSP 槽 0x8 的头指针，头 0x2f3f0c0 的 69 66 标记和大端长度定位代码区 [0x2f3f100, 0x2f5714e)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x115da 属于 DSP 载荷",
+      "embedded_offset": "0x115da",
+      "embedded_image": "DSP 0x8 代码",
+      "entry_bytes": "fc5005c6000202d6",
+      "prior_sha256": "81287e9a470f400ca2c2ee7a82892aef87518d5f4ce5733f5c5a09fd7ea4008f",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "reason": "0x2e618fc 在 0x2e61990 构造 DSP 槽 0x8 的头指针，头 0x2f3f0c0 的 69 66 标记和大端长度定位代码区 [0x2f3f100, 0x2f5714e)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x115da 属于 DSP 载荷"
     },
     {
       "address": "0x2f506fe",
       "name": "FUN_ram_02f506fe",
       "block": ".text",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "独立重解码 1 条指令，原工程记录 0 条入口引用。缺少可闭合控制流，代码与数据边界待核。起始字节 fc5b6180ffff7501f520018c"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61990 构造 DSP 槽 0x8 的头指针，头 0x2f3f0c0 的 69 66 标记和大端长度定位代码区 [0x2f3f100, 0x2f5714e)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x115fe 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61990 构造 DSP 槽 0x8 的头指针，头 0x2f3f0c0 的 69 66 标记和大端长度定位代码区 [0x2f3f100, 0x2f5714e)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x115fe 属于 DSP 载荷",
+      "embedded_offset": "0x115fe",
+      "embedded_image": "DSP 0x8 代码",
+      "entry_bytes": "fc5b6180ffff7501",
+      "prior_reason": "独立重解码 1 条指令，原工程记录 0 条入口引用。缺少可闭合控制流，代码与数据边界待核。起始字节 fc5b6180ffff7501f520018c"
     },
     {
       "address": "0x2f50cc6",
       "name": "FUN_ram_02f50cc6",
       "block": ".text",
-      "relative_path": "functions/0x2f50cc6.c",
-      "sha256": "ee1febf9a8bf365ce0ebe3a247d05cb5f93213299d457543448ca3c0a6f0760b",
-      "status": "written"
+      "status": "misidentified",
+      "analysis_evidence": "0x2e618fc 在 0x2e61990 构造 DSP 槽 0x8 的头指针，头 0x2f3f0c0 的 69 66 标记和大端长度定位代码区 [0x2f3f100, 0x2f5714e)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x11bc6 属于 DSP 载荷",
+      "embedded_offset": "0x11bc6",
+      "embedded_image": "DSP 0x8 代码",
+      "entry_bytes": "fc5001c00001fcf8",
+      "prior_sha256": "ee1febf9a8bf365ce0ebe3a247d05cb5f93213299d457543448ca3c0a6f0760b",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "reason": "0x2e618fc 在 0x2e61990 构造 DSP 槽 0x8 的头指针，头 0x2f3f0c0 的 69 66 标记和大端长度定位代码区 [0x2f3f100, 0x2f5714e)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x11bc6 属于 DSP 载荷"
     },
     {
       "address": "0x2f50cce",
       "name": "FUN_ram_02f50cce",
       "block": ".text",
       "old_status": "truncated",
-      "relative_path": "functions/0x2f50cce.c",
-      "sha256": "baf1dcc77454edc61d4871cdd5627aa166fe244e5b9550f2bda1e1ae1b5e6d2a",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61990 构造 DSP 槽 0x8 的头指针，头 0x2f3f0c0 的 69 66 标记和大端长度定位代码区 [0x2f3f100, 0x2f5714e)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x11bce 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61990 构造 DSP 槽 0x8 的头指针，头 0x2f3f0c0 的 69 66 标记和大端长度定位代码区 [0x2f3f100, 0x2f5714e)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x11bce 属于 DSP 载荷",
+      "embedded_offset": "0x11bce",
+      "embedded_image": "DSP 0x8 代码",
+      "entry_bytes": "fc5005c6000202d6",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "baf1dcc77454edc61d4871cdd5627aa166fe244e5b9550f2bda1e1ae1b5e6d2a",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2f5f146",
       "name": "FUN_ram_02f5f146",
       "block": ".text",
       "old_status": "failed",
-      "relative_path": "functions/0x2f5f146.c",
-      "sha256": "163c13dca40414030e574d700b63cc1363984018a68895520e0f2bbee032968a",
-      "unconfirmed": true,
-      "truncated": true,
-      "source": "relaxed",
-      "status": "written",
-      "reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61974 构造 DSP 槽 0x6 的头指针，头 0x2f5d8d0 的 69 66 标记和大端长度定位代码区 [0x2f5d910, 0x2f6a112)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x1836 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61974 构造 DSP 槽 0x6 的头指针，头 0x2f5d8d0 的 69 66 标记和大端长度定位代码区 [0x2f5d910, 0x2f6a112)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x1836 属于 DSP 载荷",
+      "embedded_offset": "0x1836",
+      "embedded_image": "DSP 0x6 代码",
+      "entry_bytes": "fc4801800001d000",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "163c13dca40414030e574d700b63cc1363984018a68895520e0f2bbee032968a",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2f6d5ee",
       "name": "FUN_ram_02f6d5ee",
       "block": ".text",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "独立重解码 3 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc50048c0001ec36ff29e981"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e6194e 构造 DSP 槽 0x2 的头指针，头 0x2f6a314 的 69 66 标记和大端长度定位代码区 [0x2f6a354, 0x2f747d0)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x329a 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e6194e 构造 DSP 槽 0x2 的头指针，头 0x2f6a314 的 69 66 标记和大端长度定位代码区 [0x2f6a354, 0x2f747d0)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x329a 属于 DSP 载荷",
+      "embedded_offset": "0x329a",
+      "embedded_image": "DSP 0x2 代码",
+      "entry_bytes": "fc50048c0001ec36",
+      "prior_reason": "独立重解码 3 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc50048c0001ec36ff29e981"
     },
     {
       "address": "0x2f8b41a",
       "name": "FUN_ram_02f8b41a",
       "block": ".text",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "独立重解码 14 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc4801895167f18dfd81b468"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x6ee6 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x6ee6 属于 DSP 载荷",
+      "embedded_offset": "0x6ee6",
+      "embedded_image": "DSP 0x0 代码",
+      "entry_bytes": "fc4801895167f18d",
+      "prior_reason": "独立重解码 14 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc4801895167f18dfd81b468"
     },
     {
       "address": "0x2f8bc54",
       "name": "FUN_ram_02f8bc54",
       "block": ".text",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "独立重解码 2 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc480189719661e1fd81b468"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x7720 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x7720 属于 DSP 载荷",
+      "embedded_offset": "0x7720",
+      "embedded_image": "DSP 0x0 代码",
+      "entry_bytes": "fc480189719661e1",
+      "prior_reason": "独立重解码 2 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc480189719661e1fd81b468"
     },
     {
       "address": "0x2f90d30",
       "name": "FUN_ram_02f90d30",
       "block": ".text",
       "old_status": "truncated",
-      "relative_path": "functions/0x2f90d30.c",
-      "sha256": "2c5d5613fad7a8fc17c20bd69d795a2ea90687eedcce5087616e806fec337727",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0xc7fc 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0xc7fc 属于 DSP 载荷",
+      "embedded_offset": "0xc7fc",
+      "embedded_image": "DSP 0x0 代码",
+      "entry_bytes": "fc4801800002083e",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "2c5d5613fad7a8fc17c20bd69d795a2ea90687eedcce5087616e806fec337727",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2f9a2d8",
       "name": "FUN_ram_02f9a2d8",
       "block": ".text",
       "old_status": "failed",
-      "relative_path": "functions/0x2f9a2d8.c",
-      "sha256": "545fe534547a8a1c2e2a6306acb4ae99d5c1407f074603e9b7380389df136211",
-      "unconfirmed": true,
-      "truncated": true,
-      "source": "relaxed",
-      "status": "written",
-      "reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x15da4 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x15da4 属于 DSP 载荷",
+      "embedded_offset": "0x15da4",
+      "embedded_image": "DSP 0x0 代码",
+      "entry_bytes": "fc5001880001d922",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "545fe534547a8a1c2e2a6306acb4ae99d5c1407f074603e9b7380389df136211",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2fa5b3c",
       "name": "FUN_ram_02fa5b3c",
       "block": ".text",
       "old_status": "truncated",
-      "relative_path": "functions/0x2fa5b3c.c",
-      "sha256": "f555a53a91b7ddcb27b47c0af2537eb72659acc8cc7c7b63ef738873a5835f87",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x21608 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x21608 属于 DSP 载荷",
+      "embedded_offset": "0x21608",
+      "embedded_image": "DSP 0x0 代码",
+      "entry_bytes": "fc4801810001fc00",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "f555a53a91b7ddcb27b47c0af2537eb72659acc8cc7c7b63ef738873a5835f87",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2fa6e16",
       "name": "FUN_ram_02fa6e16",
       "block": ".text",
-      "relative_path": "functions/0x2fa6e16.c",
-      "sha256": "4bb2789a46bad271363d33d065b219a3f9938b23e8b3e9443161e3b2bce8f80f",
-      "status": "written"
+      "status": "misidentified",
+      "analysis_evidence": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x228e2 属于 DSP 载荷",
+      "embedded_offset": "0x228e2",
+      "embedded_image": "DSP 0x0 代码",
+      "entry_bytes": "fc4801800001fc80",
+      "prior_sha256": "4bb2789a46bad271363d33d065b219a3f9938b23e8b3e9443161e3b2bce8f80f",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "reason": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x228e2 属于 DSP 载荷"
     },
     {
       "address": "0x2fa6e1e",
       "name": "FUN_ram_02fa6e1e",
       "block": ".text",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "独立重解码 17 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc4801810001fe84fc480184"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x228ea 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x228ea 属于 DSP 载荷",
+      "embedded_offset": "0x228ea",
+      "embedded_image": "DSP 0x0 代码",
+      "entry_bytes": "fc4801810001fe84",
+      "prior_reason": "独立重解码 17 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc4801810001fe84fc480184"
     },
     {
       "address": "0x2fa7162",
       "name": "FUN_ram_02fa7162",
       "block": ".text",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "独立重解码 19 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc4801810001fe84fc480182"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x22c2e 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x22c2e 属于 DSP 载荷",
+      "embedded_offset": "0x22c2e",
+      "embedded_image": "DSP 0x0 代码",
+      "entry_bytes": "fc4801810001fe84",
+      "prior_reason": "独立重解码 19 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc4801810001fe84fc480182"
     },
     {
       "address": "0x2fa8e38",
       "name": "FUN_ram_02fa8e38",
       "block": ".text",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "独立重解码 9 条指令，原工程记录 1 条入口引用。缺少可闭合控制流，代码与数据边界待核。起始字节 0001f4fc5e003045fc5005c0"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x24904 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x24904 属于 DSP 载荷",
+      "embedded_offset": "0x24904",
+      "embedded_image": "DSP 0x0 代码",
+      "entry_bytes": "0001f4fc5e003045",
+      "prior_reason": "独立重解码 9 条指令，原工程记录 1 条入口引用。缺少可闭合控制流，代码与数据边界待核。起始字节 0001f4fc5e003045fc5005c0"
     },
     {
       "address": "0x2fa8f02",
       "name": "FUN_ram_02fa8f02",
       "block": ".text",
-      "relative_path": "functions/0x2fa8f02.c",
-      "sha256": "c12bad0045c02d7ebd33e19c82a1f262961782fa4d3055f351e0adce882616b1",
-      "status": "written"
+      "status": "misidentified",
+      "analysis_evidence": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x249ce 属于 DSP 载荷",
+      "embedded_offset": "0x249ce",
+      "embedded_image": "DSP 0x0 代码",
+      "entry_bytes": "fc5001c10001d598",
+      "prior_sha256": "c12bad0045c02d7ebd33e19c82a1f262961782fa4d3055f351e0adce882616b1",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "reason": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x249ce 属于 DSP 载荷"
     },
     {
       "address": "0x2fa91c6",
       "name": "FUN_ram_02fa91c6",
       "block": ".text",
       "old_status": "truncated",
-      "relative_path": "functions/0x2fa91c6.c",
-      "sha256": "51c8aa32b847351cb953d6beb8506f297d2f6b7fbe1b66942dfd72f587a4ade7",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x24c92 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x24c92 属于 DSP 载荷",
+      "embedded_offset": "0x24c92",
+      "embedded_image": "DSP 0x0 代码",
+      "entry_bytes": "0001f4095c3f000c",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "51c8aa32b847351cb953d6beb8506f297d2f6b7fbe1b66942dfd72f587a4ade7",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2fa9284",
       "name": "FUN_ram_02fa9284",
       "block": ".text",
-      "relative_path": "functions/0x2fa9284.c",
-      "sha256": "a92854e866128d2ebbe3bade9d1fbe9cea8e03c661c2cb718ddaa6ffe2d121fa",
-      "status": "written"
+      "status": "misidentified",
+      "analysis_evidence": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x24d50 属于 DSP 载荷",
+      "embedded_offset": "0x24d50",
+      "embedded_image": "DSP 0x0 代码",
+      "entry_bytes": "fc5001c10001d59e",
+      "prior_sha256": "a92854e866128d2ebbe3bade9d1fbe9cea8e03c661c2cb718ddaa6ffe2d121fa",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "reason": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x24d50 属于 DSP 载荷"
     },
     {
       "address": "0x2fa93e4",
       "name": "FUN_ram_02fa93e4",
       "block": ".text",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "独立重解码 19 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc4801810001fe84fc480182"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x24eb0 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x24eb0 属于 DSP 载荷",
+      "embedded_offset": "0x24eb0",
+      "embedded_image": "DSP 0x0 代码",
+      "entry_bytes": "fc4801810001fe84",
+      "prior_reason": "独立重解码 19 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc4801810001fe84fc480182"
     },
     {
       "address": "0x2fa9d00",
       "name": "FUN_ram_02fa9d00",
       "block": ".text",
       "old_status": "truncated",
-      "relative_path": "functions/0x2fa9d00.c",
-      "sha256": "417b3a561285a7ef06d07ff74349bbe5d7fce8c1a61a1d5d3c23bf641551d6f0",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x257cc 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x257cc 属于 DSP 载荷",
+      "embedded_offset": "0x257cc",
+      "embedded_image": "DSP 0x0 代码",
+      "entry_bytes": "fc4801810001fc00",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "417b3a561285a7ef06d07ff74349bbe5d7fce8c1a61a1d5d3c23bf641551d6f0",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2fb02d8",
       "name": "FUN_ram_02fb02d8",
       "block": ".text",
       "old_status": "truncated",
-      "relative_path": "functions/0x2fb02d8.c",
-      "sha256": "2522f8ccd21eb7d432f9af36b3ddd7f611eb40572673416dca641aea2435a443",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x2bda4 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x2bda4 属于 DSP 载荷",
+      "embedded_offset": "0x2bda4",
+      "embedded_image": "DSP 0x0 代码",
+      "entry_bytes": "fc480189ffc4ed59",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "2522f8ccd21eb7d432f9af36b3ddd7f611eb40572673416dca641aea2435a443",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     },
     {
       "address": "0x2fb2c8e",
       "name": "FUN_ram_02fb2c8e",
       "block": ".text",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "独立重解码 2 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc480189f5d1f830fd81b468"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x2e75a 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x2e75a 属于 DSP 载荷",
+      "embedded_offset": "0x2e75a",
+      "embedded_image": "DSP 0x0 代码",
+      "entry_bytes": "fc480189f5d1f830",
+      "prior_reason": "独立重解码 2 条指令，原工程记录 0 条入口引用。入口与附近重复的 fc48 或 fc50 记录相似，缺少独立边界证据。起始字节 fc480189f5d1f830fd81b468"
     },
     {
       "address": "0x2fb7584",
       "name": "FUN_ram_02fb7584",
       "block": ".text",
       "old_status": "failed",
-      "relative_path": "functions/0x2fb7584.c",
-      "sha256": "fc7f2bb8e240ad4e87278728989d94d4fe511073e450756c5506a38ce16c8366",
-      "unconfirmed": true,
-      "truncated": true,
-      "source": "relaxed",
-      "status": "written",
-      "reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
+      "status": "misidentified",
+      "reason": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x33050 属于 DSP 载荷",
+      "analysis_evidence": "0x2e618fc 在 0x2e61924 构造 DSP 槽 0x0 的头指针，头 0x2f844f4 的 69 66 标记和大端长度定位代码区 [0x2f84534, 0x2fb7a7c)。0x2e5bdf4 从描述符 +0x44 复制。该偏移 +0x33050 属于 DSP 载荷",
+      "embedded_offset": "0x33050",
+      "embedded_image": "DSP 0x0 代码",
+      "entry_bytes": "fc480189dddc5b40",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "fc7f2bb8e240ad4e87278728989d94d4fe511073e450756c5506a38ce16c8366",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "提高坏指令阈值后重试；NDS32 独立解码仍有停止指令，需核实入口边界与数据归属"
     }
   ]
 }

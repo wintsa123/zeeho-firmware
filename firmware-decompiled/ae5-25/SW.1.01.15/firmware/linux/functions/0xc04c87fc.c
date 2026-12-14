@@ -1,51 +1,47 @@
-// 功能：功能未能确认；tid_fd_revalidate 附近 0xc04c882c 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。
+// 功能：重新校验 /proc 的描述符项，依据任务和文件状态刷新 inode 的属主及符号链接模式。查找标志含 0x40 时返回 -10。
 // 名称：tid_fd_revalidate
 // 地址：0xc04c87fc
 // 组件：Linux
-// 反编译器：Ghidra 12.2
+// 反编译器：ARM 指令复核，手工还原伪 C
 
-/* WARNING: Control flow encountered bad instruction data */
-
-undefined4 tid_fd_revalidate(int param_1,uint param_2)
-
+int tid_fd_revalidate(struct dentry *dentry, uint flags)
 {
-  bool bVar1;
-  int iVar2;
-  int *piVar3;
-  int iVar4;
-  undefined4 uVar5;
-  uint uVar6;
-
-  if ((param_2 & 0x40) == 0) {
-    iVar4 = *(int *)(param_1 + 0x28);
-    iVar2 = get_pid_task(*(undefined4 *)(iVar4 + -0x28));
-    if (iVar2 != 0) {
-      uVar6 = *(uint *)(iVar4 + -0x24);
-      iVar4 = get_files_struct();
-      if (iVar4 != 0) {
-        if (uVar6 < **(uint **)(iVar4 + 0x10)) {
-                    /* WARNING: Bad instruction - Truncating control flow here */
-          halt_baddata();
-        }
-        put_files_struct(iVar4);
-      }
-      piVar3 = (int *)(iVar2 + 8);
-      HintPreloadData(piVar3);
-      do {
-        ExclusiveAccess(piVar3);
-        iVar4 = *piVar3;
-        bVar1 = (bool)hasExclusiveAccess(piVar3);
-      } while (!bVar1);
-      *piVar3 = iVar4 + -1;
-      if (iVar4 + -1 == 0) {
-        __put_task_struct(iVar2);
-        return 0;
-      }
-    }
-    uVar5 = 0;
+  if (flags & 0x40)
+    return -10;
+  struct inode *inode = dentry->d_inode;
+  struct task_struct *task = get_pid_task(proc_pid(inode), 0);
+  if (!task)
+    return 0;
+  uint fd = proc_fd(inode);
+  struct files_struct *files = get_files_struct(task);
+  int valid = 0;
+  if (!files)
+    goto done;
+  struct fdtable *table = files->fdt;
+  uint count = table->max_fds;
+  struct file *file = NULL;
+  if (fd < count) {
+    uint mask = -(uint)(fd < count);
+    CSDB();
+    file = table->fd[fd & mask];
   }
-  else {
-    uVar5 = 0xfffffff6;
+  if (!file) {
+    put_files_struct(files);
+    goto done;
   }
-  return uVar5;
+  uint mode = file->f_mode;
+  put_files_struct(files);
+  if (task->mm && (task->mm->flags & 3) == 1) {
+    inode->i_uid = task->cred->euid;
+    inode->i_gid = task->cred->egid;
+  } else {
+    inode->i_uid = inode->i_gid = 0;
+  }
+  if ((inode->i_mode & 0xf000) == 0xa000)
+    inode->i_mode = 0xa000 | ((mode & 1) ? 0x140 : 0) | ((mode & 2) ? 0xc0 : 0);
+  valid = 1;
+done:
+  if (atomic_dec_and_test(&task->usage))
+    __put_task_struct(task);
+  return valid;
 }

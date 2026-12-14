@@ -1,37 +1,25 @@
-// 功能：功能未能确认；vector_swi 附近 0xc040da5e 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。
+// 功能：保存用户寄存器、状态和原始 r0，切换上下文后进入系统调用分派。
 // 名称：vector_swi
 // 地址：0xc040d9e0
 // 组件：Linux
-// 反编译器：Ghidra 12.2
+// 反编译器：ARM 指令复核，手工还原伪 C
 
-/* WARNING: Control flow encountered bad instruction data */
-
-void vector_swi(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
-
+/* 按异常入口寄存器约定表示。regs 指向 0x48 字节的栈帧，+0x34、+0x38 取自用户寄存器组。 */
+void vector_swi(void)
 {
-  int iVar1;
-  undefined4 in_cr0;
-  undefined4 in_cr1;
-  undefined4 uStack_48;
-  undefined4 uStack_44;
-  undefined4 uStack_40;
-  undefined4 uStack_3c;
-
-  iVar1 = coprocessor_movefromRt(0xf,0,0,in_cr1,in_cr0);
-  if (*___cr_alignment != iVar1) {
-    coprocessor_moveto(0xf,0,0,*___cr_alignment,in_cr1,in_cr0);
-  }
+  struct pt_regs *regs = push_frame(0x48);
+  save_r0_to_r12(regs);
+  regs->sp = user_sp;
+  regs->lr = user_lr;
+  regs->pc = svc_lr;
+  regs->cpsr = spsr;
+  regs->orig_r0 = r0;
+  uint control = *(uint *)0xc0804fe4;
+  if (read_cp15_c1() != control)
+    write_cp15_c1(control);
   enableIRQinterrupts();
-  uStack_48 = param_1;
-  uStack_44 = param_2;
-  uStack_40 = param_3;
-  uStack_3c = param_4;
-  context_tracking_user_exit();
-  if ((*(uint *)((uint)&uStack_48 & 0xffffe000) & 0xf0) == 0) {
-                    /* WARNING: Bad instruction - Truncating control flow here */
-    halt_baddata();
-  }
-  syscall_trace_enter(&uStack_48);
-                    /* WARNING: Bad instruction - Truncating control flow here */
-  halt_baddata();
+  context_tracking_user_exit();  /* 调用前后压栈并恢复 r0 至 r3、ip、lr。 */
+  r9 = (uint)regs & ~0x1fff;
+  r8 = 0xc040dae4;
+  local_restart(regs);
 }

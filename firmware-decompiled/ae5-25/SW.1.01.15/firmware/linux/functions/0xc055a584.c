@@ -1,10 +1,9 @@
-// 功能：功能未能确认；vt_ioctl 的内核分支仍截断，需核实汇编边界，正文不完整。
+// 功能：分派虚拟终端控制命令。补回允许路径中 0x560f 的控制台选择、模式更新和进程引用替换，保留原有权限分支及参数复制错误处理。
 // 名称：vt_ioctl
 // 地址：0xc055a584
 // 组件：Linux
-// 反编译器：Ghidra 12.2
+// 反编译器：ARM 指令复核，手工还原伪 C
 
-/* WARNING: Control flow encountered bad instruction data */
 /* WARNING: Type propagation algorithm not settling */
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
@@ -253,7 +252,7 @@ switchD_c055a9c4_caseD_4b2f:
         uVar12 = 0;
       }
       if (uVar12 != 0) goto LAB_c055b2b2;
-      iVar5 = arm_copy_from_user(&uStack_30,param_3);
+      iVar5 = arm_copy_from_user(&uStack_30,param_3,8);
       if (iVar5 == 0) {
         iVar5 = kbd_rate(&uStack_30);
         if (iVar5 != 0) {
@@ -305,7 +304,7 @@ LAB_c055b2b2:
         iVar5 = 8;
         goto LAB_c055b2b6;
       }
-      iVar5 = arm_copy_from_user(&uStack_30,param_3);
+      iVar5 = arm_copy_from_user(&uStack_30,param_3,8);
       if (iVar5 == 0) {
         if (uStack_2c != 0) {
           uVar12 = *(uint *)(((uint)&uStack_38 & 0xffffe000) + 8);
@@ -794,8 +793,27 @@ LAB_c055b266:
       iVar5 = arm_copy_from_user(&uStack_30,param_3,0xc);
       if (iVar5 == 0) {
         if (uStack_30 - 1 < 0x3f) {
-                    /* WARNING: Bad instruction - Truncating control flow here */
-          halt_baddata();
+          uint mask = -(uint)(uStack_30 < 64);
+          CSDB();
+          uStack_30 = (uStack_30 & mask) - 1;
+          console_lock();
+          iVar5 = vc_allocate(uStack_30);
+          if (iVar5 != 0) {
+            console_unlock();
+            return iVar5;
+          }
+          int vc = *(int *)(&DAT_c0848738 + uStack_30 * 0x14);
+          *(uint *)(vc + 0x160) = uStack_2c;
+          *(uint *)(vc + 0x164) = uStack_28;
+          *(ushort *)(vc + 0x166) = 0;
+          put_pid(*(uint *)(vc + 0x168));
+          uint pid = *(uint *)((uint)current + 0x224);
+          if (pid)
+            atomic_inc((uint *)pid);
+          *(uint *)(vc + 0x168) = pid;
+          console_unlock();
+          set_console(uStack_30);
+          return 0;
         }
         return -6;
       }

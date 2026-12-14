@@ -5,13 +5,12 @@
   "language": "ARM:LE:32:v7",
   "image_base": "c0408000",
   "function_counts": {
-    "written": 19246,
-    "misidentified": 8,
-    "failed": 6,
+    "written": 19242,
+    "misidentified": 18,
     "entries": 19260,
-    "functions": 19246,
-    "unconfirmed": 15608,
-    "truncated": 37
+    "functions": 19242,
+    "unconfirmed": 15577,
+    "truncated": 0
   },
   "external_index": "external-symbols.json",
   "external_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
@@ -1425,11 +1424,19 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc040d9e0.c",
-      "sha256": "212c0ed2408c03d0022fb40579e597144570eecb1fe901b76b1b1ca511207b14",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "86610ee81f1b39c91992d2238921d116c4aab87d3e63a31668b790bc19cdef87",
       "status": "written",
-      "reason": "vector_swi 附近 0xc040da5e 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc040d9e0 分配 72 字节，0xc040da16 经字面量 0xc040dae0 读取对齐控制字，0xc040da2e 调用 context_tracking_user_exit，0xc040da40 计算 r8 后顺序进入 local_restart",
+      "analysis_evidence": "0xc040d9e0 分配 72 字节，0xc040da16 经字面量 0xc040dae0 读取对齐控制字，0xc040da2e 调用 context_tracking_user_exit，0xc040da40 计算 r8 后顺序进入 local_restart",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "212c0ed2408c03d0022fb40579e597144570eecb1fe901b76b1b1ca511207b14",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "vector_swi 附近 0xc040da5e 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc040da44",
@@ -1438,11 +1445,19 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc040da44.c",
-      "sha256": "96e557d5dcd643f5289b1732879f81888b4f3cc16a6e0a91872b85fd74d93b4e",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "49723e6907fa25f05ca76ad98edc0c2ff5fc57caf2dc0d8046b8b2c892919af5",
       "status": "written",
-      "reason": "local_restart 附近 0xc040da5e 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc040da5e 为 Thumb CSDB（af f3 14 80）。0xc040d96c 可重入本标签，0xc040da50 条件跳到 __sys_trace。0xc040da62 将 LR 设为 0xc040d941，0xc040da68 取表目标，表外分支 0xc040da76 和 0xc040da7e 分别到 arm_syscall 和 sys_ni_syscall 的共用地址",
+      "analysis_evidence": "0xc040da5e 为 Thumb CSDB（af f3 14 80）。0xc040d96c 可重入本标签，0xc040da50 条件跳到 __sys_trace。0xc040da62 将 LR 设为 0xc040d941，0xc040da68 取表目标，表外分支 0xc040da76 和 0xc040da7e 分别到 arm_syscall 和 sys_ni_syscall 的共用地址",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "96e557d5dcd643f5289b1732879f81888b4f3cc16a6e0a91872b85fd74d93b4e",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "local_restart 附近 0xc040da5e 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc040da82",
@@ -1451,11 +1466,19 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc040da82.c",
-      "sha256": "a3985425622442e508290fa9894256cafd3465174173b5ca93e8cdc5fb3371e3",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "5b7ba0111cf791bec6a7cdd8ffd67dcfb562f36eeaad54b06bc3cf86a397b96e",
       "status": "written",
-      "reason": "__sys_trace 附近 0xc040da98 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc040da98 为 Thumb CSDB（af f3 14 80）。0xc040da86 调 syscall_trace_enter，0xc040daa4 至 0xc040daaa 还原 r0 至 r6 并分派。0xc040dab2 可复用 0xc040da6e 的越界处理，-1 时顺序进入 0xc040dab6",
+      "analysis_evidence": "0xc040da98 为 Thumb CSDB（af f3 14 80）。0xc040da86 调 syscall_trace_enter，0xc040daa4 至 0xc040daaa 还原 r0 至 r6 并分派。0xc040dab2 可复用 0xc040da6e 的越界处理，-1 时顺序进入 0xc040dab6",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "a3985425622442e508290fa9894256cafd3465174173b5ca93e8cdc5fb3371e3",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "__sys_trace 附近 0xc040da98 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc040dab6",
@@ -1482,12 +1505,16 @@
       "block": ".text",
       "mode": "Thumb",
       "old_status": "truncated",
-      "relative_path": "functions/0xc040dae0.c",
-      "sha256": "f8a83b9e2cc91be7670ef438eece9c04565b0a463a58c39046d54853c66f7d5c",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "内核对齐控制字紧邻系统调用表，需复核数据边界"
+      "status": "misidentified",
+      "reason": "vector_swi 的 0xc040da16 从 PC 相对地址 0xc040dae0 取 0xc0804fe4，再由 0xc040da1a 解引用并与 CP15 c1 比较，0xc040dae4 起为系统调用表",
+      "analysis_evidence": "vector_swi 的 0xc040da16 从 PC 相对地址 0xc040dae0 取 0xc0804fe4，再由 0xc040da1a 解引用并与 CP15 c1 比较，0xc040dae4 起为系统调用表",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "f8a83b9e2cc91be7670ef438eece9c04565b0a463a58c39046d54853c66f7d5c",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "内核对齐控制字紧邻系统调用表，需复核数据边界"
     },
     {
       "address": "0xc040dae4",
@@ -1495,12 +1522,16 @@
       "block": ".text",
       "mode": "Thumb",
       "old_status": "truncated",
-      "relative_path": "functions/0xc040dae4.c",
-      "sha256": "b47ea9752ea3709e537a096acbddcb3cc15632740c028aca93e912f821cb6d3a",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "符号为系统调用表，起始字节与代码指针表一致，疑似误解为函数"
+      "status": "misidentified",
+      "reason": "0xc040da40 将 0xc040dae4 装入 r8，0xc040da54 与 400 比较，0xc040da68 按下标乘 4 取 PC。到 0xc040e124 前的 400 个奇数指针逐一匹配 kallsyms，共 323 个不同目标",
+      "analysis_evidence": "0xc040da40 将 0xc040dae4 装入 r8，0xc040da54 与 400 比较，0xc040da68 按下标乘 4 取 PC。到 0xc040e124 前的 400 个奇数指针逐一匹配 kallsyms，共 323 个不同目标",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "b47ea9752ea3709e537a096acbddcb3cc15632740c028aca93e912f821cb6d3a",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "符号为系统调用表，起始字节与代码指针表一致，疑似误解为函数"
     },
     {
       "address": "0xc040e124",
@@ -1508,9 +1539,14 @@
       "block": ".text",
       "mode": "Thumb",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "独立 Thumb 重试仍在 0xc040e134 停止。Capstone 将该处解为 CSDB，后续可见系统调用表分派，保留未恢复状态"
+      "status": "written",
+      "reason": "0xc040e134 为 Thumb CSDB（af f3 14 80）。0xc040e128 比较 0x71，相等时跳过与 400 的比较并保留进位。0xc040e13a 存 r5、r6，0xc040e13e 至 0xc040e146 将 r1..r4 前移，0xc040e148 或 0xc040e14c 尾跳。表槽 113 指向 0xc04302d1，本入口未由该槽引用",
+      "analysis_evidence": "0xc040e134 为 Thumb CSDB（af f3 14 80）。0xc040e128 比较 0x71，相等时跳过与 400 的比较并保留进位。0xc040e13a 存 r5、r6，0xc040e13e 至 0xc040e146 将 r1..r4 前移，0xc040e148 或 0xc040e14c 尾跳。表槽 113 指向 0xc04302d1，本入口未由该槽引用",
+      "prior_reason": "独立 Thumb 重试仍在 0xc040e134 停止。Capstone 将该处解为 CSDB，后续可见系统调用表分派，保留未恢复状态",
+      "source": "independent",
+      "relative_path": "functions/0xc040e124.c",
+      "reviewed": true,
+      "sha256": "8d0b30e0ab830781a153f18b29e52840f28e30314514f407b02d3d09c83d6354"
     },
     {
       "address": "0xc040e150",
@@ -46349,11 +46385,19 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc04a41b8.c",
-      "sha256": "13f1ee7f84a82bd7c5f87716a16881c357b9a207e7bdf2e83403630ba4eca58c",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "6e2534788cc1252272e69ba804dd9318bb508a617425c92d238fd6e452979ac0",
       "status": "written",
-      "reason": "__fget 附近 0xc04a41dc 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc04a41dc 为 Thumb CSDB（af f3 14 80）。0xc04a41ce 经 files +0x10 取表，0xc04a41e4 取槽，0xc04a41ee 测试文件 +0x20。0xc04a41f8 至 0xc04a420e 对 +0x18 做独占更新，0xc04a4212 回到 0xc04a41ce",
+      "analysis_evidence": "0xc04a41dc 为 Thumb CSDB（af f3 14 80）。0xc04a41ce 经 files +0x10 取表，0xc04a41e4 取槽，0xc04a41ee 测试文件 +0x20。0xc04a41f8 至 0xc04a420e 对 +0x18 做独占更新，0xc04a4212 回到 0xc04a41ce",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "13f1ee7f84a82bd7c5f87716a16881c357b9a207e7bdf2e83403630ba4eca58c",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "__fget 附近 0xc04a41dc 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc04a421c",
@@ -46400,11 +46444,19 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc04a4424.c",
-      "sha256": "98c322de695b0d76210dfc099b390a8b52c79afbca1441827e6877ea9dfab0b8",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "3335f085e767f3e11bd0855ba692b15ff2165d8943d8b40563a46b1b0fcb3eac",
       "status": "written",
-      "reason": "__fget_light 附近 0xc04a444c 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc04a444c 为 Thumb CSDB（af f3 14 80）。0xc04a4436 检查 files 首字是否为 1，0xc04a4454 取槽，0xc04a445a 取文件 +0x20。另一分支 0xc04a4466 调 __fget，0xc04a446e 执行 ORR #1",
+      "analysis_evidence": "0xc04a444c 为 Thumb CSDB（af f3 14 80）。0xc04a4436 检查 files 首字是否为 1，0xc04a4454 取槽，0xc04a445a 取文件 +0x20。另一分支 0xc04a4466 调 __fget，0xc04a446e 执行 ORR #1",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "98c322de695b0d76210dfc099b390a8b52c79afbca1441827e6877ea9dfab0b8",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "__fget_light 附近 0xc04a444c 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc04a4474",
@@ -46587,11 +46639,19 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc04a4b30.c",
-      "sha256": "a8a7bba7f5c2baf6e2732b815100ced3b530118549c4cfe005cd4b9123cadd25",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "9a9473cbf2c9103e14e795c5729877151dc95669ce60b4b4ffb5cb0aaad9812d",
       "status": "written",
-      "reason": "sys_dup3 附近 0xc04a4b8c 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc04a4b8c 为 Thumb CSDB（af f3 14 80）。0xc04a4b42 仅允许 0x80000，0xc04a4b64 取目标上限，0xc04a4b70 调 expand_files，0xc04a4b94 读取源文件。0xc04a4ba8 尾跳 do_dup2，0xc04a4bbc 特判 -24",
+      "analysis_evidence": "0xc04a4b8c 为 Thumb CSDB（af f3 14 80）。0xc04a4b42 仅允许 0x80000，0xc04a4b64 取目标上限，0xc04a4b70 调 expand_files，0xc04a4b94 读取源文件。0xc04a4ba8 尾跳 do_dup2，0xc04a4bbc 特判 -24",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "a8a7bba7f5c2baf6e2732b815100ced3b530118549c4cfe005cd4b9123cadd25",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "sys_dup3 附近 0xc04a4b8c 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc04a4bd0",
@@ -46600,11 +46660,19 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc04a4bd0.c",
-      "sha256": "eab2f25b0e64e99fcfd3c18b14b464f89565beff8f97d7e958859313dae41fb2",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "be74a125dd91dda7fd0f74e62d9991c8d2de2f70d17fe2020a01bc81ec718da3",
       "status": "written",
-      "reason": "sys_dup2 附近 0xc04a4c00 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc04a4c00 为 Thumb CSDB（af f3 14 80）。0xc04a4bd6 设置 r2 = 0 后尾跳 sys_dup3，0xc04a4bf0 比较表容量，0xc04a4c08 取文件指针，0xc04a4c10 与 0xc04a4c12 分别选择原号与 -9",
+      "analysis_evidence": "0xc04a4c00 为 Thumb CSDB（af f3 14 80）。0xc04a4bd6 设置 r2 = 0 后尾跳 sys_dup3，0xc04a4bf0 比较表容量，0xc04a4c08 取文件指针，0xc04a4c10 与 0xc04a4c12 分别选择原号与 -9",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "eab2f25b0e64e99fcfd3c18b14b464f89565beff8f97d7e958859313dae41fb2",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "sys_dup2 附近 0xc04a4c00 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc04a4c18",
@@ -53730,11 +53798,19 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc04bcce0.c",
-      "sha256": "be335fb94a44856b751709c611da2c2505be6d2a3f77598a128c762f005d2c65",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "55b47c78b2b3da3e6731dc129a7b04ddd86a41f5db002de8e3326f1c35bd31a8",
       "status": "written",
-      "reason": "lookup_ioctx 附近 0xc04bcd12 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc04bcd12 为 Thumb CSDB（af f3 14 80）。0xc04bccf8 调 __get_user_4，0xc04bcd06 取表 +8 的容量，0xc04bcd1a 按编号加三取槽，0xc04bcd20 比较对象 +0x3c。0xc04bcd32 至 0xc04bcd3e 关中断更新，0xc04bcd5a 至 0xc04bcd70 走独占更新",
+      "analysis_evidence": "0xc04bcd12 为 Thumb CSDB（af f3 14 80）。0xc04bccf8 调 __get_user_4，0xc04bcd06 取表 +8 的容量，0xc04bcd1a 按编号加三取槽，0xc04bcd20 比较对象 +0x3c。0xc04bcd32 至 0xc04bcd3e 关中断更新，0xc04bcd5a 至 0xc04bcd70 走独占更新",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "be335fb94a44856b751709c611da2c2505be6d2a3f77598a128c762f005d2c65",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "lookup_ioctx 附近 0xc04bcd12 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc04bcd7c",
@@ -54491,11 +54567,19 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc04c060c.c",
-      "sha256": "752eec37766fadda04dc0a97deed7678be076d4bd270df3b780498bbe99aa1d5",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "b84e63b6b1b970f04cf358ce59c7b0eab4242de5cef5bbd55e67236e6054c9df",
       "status": "written",
-      "reason": "fcntl_setlk 附近 0xc04c06c0 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc04c06c0 为 Thumb CSDB（af f3 14 80）。0xc04c0648 调 arm_copy_from_user，0xc04c065c 调 flock_to_posix_lock，0xc04c0688 与 0xc04c06de 均调 do_lock_file_wait。撤销失败使用一次性标志 0xc0834798 和 fs/locks.c 行号 2304",
+      "analysis_evidence": "0xc04c06c0 为 Thumb CSDB（af f3 14 80）。0xc04c0648 调 arm_copy_from_user，0xc04c065c 调 flock_to_posix_lock，0xc04c0688 与 0xc04c06de 均调 do_lock_file_wait。撤销失败使用一次性标志 0xc0834798 和 fs/locks.c 行号 2304",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "752eec37766fadda04dc0a97deed7678be076d4bd270df3b780498bbe99aa1d5",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "fcntl_setlk 附近 0xc04c06c0 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc04c0768",
@@ -54514,11 +54598,19 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc04c0888.c",
-      "sha256": "0d5b5bf080bd52b06382ec3657675ecb6b34ca043827fe5cc54245cf855de2fd",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "fba3b7bd1e691e91de5e1341893a4b88b1e4ecd80cbb745a744dd908db9d567b",
       "status": "written",
-      "reason": "fcntl_setlk64 附近 0xc04c093c 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc04c093c 为 Thumb CSDB（af f3 14 80）。0xc04c08c4 调 arm_copy_from_user，0xc04c08d8 调 flock64_to_posix_lock，0xc04c0904 与 0xc04c095a 均调 do_lock_file_wait。撤销失败使用一次性标志 0xc0834799 和 fs/locks.c 行号 2449",
+      "analysis_evidence": "0xc04c093c 为 Thumb CSDB（af f3 14 80）。0xc04c08c4 调 arm_copy_from_user，0xc04c08d8 调 flock64_to_posix_lock，0xc04c0904 与 0xc04c095a 均调 do_lock_file_wait。撤销失败使用一次性标志 0xc0834799 和 fs/locks.c 行号 2449",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "0d5b5bf080bd52b06382ec3657675ecb6b34ca043827fe5cc54245cf855de2fd",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "fcntl_setlk64 附近 0xc04c093c 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc04c09e4",
@@ -56596,11 +56688,19 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc04c876c.c",
-      "sha256": "1fbb82f4a59dd5d8dba8b629cc34de5ee8dc9e07605c6438f6221c4ca8f703d7",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "f6fd6e1ca2ee83cc77c5f0f0b2ab51412d7065dde1e7ac6a9bd5c10ba3c938f9",
       "status": "written",
-      "reason": "proc_fd_link 附近 0xc04c87bc 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc04c87bc 为 Thumb CSDB（af f3 14 80）。0xc04c877a 由 inode -0x28 取任务，0xc04c87aa 从 inode -0x24 取 fd。0xc04c87ce 至 0xc04c87d8 复制文件 +8 的两个字并调用 path_get，0xc04c87e4 释放文件表",
+      "analysis_evidence": "0xc04c87bc 为 Thumb CSDB（af f3 14 80）。0xc04c877a 由 inode -0x28 取任务，0xc04c87aa 从 inode -0x24 取 fd。0xc04c87ce 至 0xc04c87d8 复制文件 +8 的两个字并调用 path_get，0xc04c87e4 释放文件表",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "1fbb82f4a59dd5d8dba8b629cc34de5ee8dc9e07605c6438f6221c4ca8f703d7",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "proc_fd_link 附近 0xc04c87bc 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc04c87fc",
@@ -56609,11 +56709,19 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc04c87fc.c",
-      "sha256": "dcdaee49d87a7a03623a20b443cda2824693a840468c8e7900f46a73c4772407",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "b89484cf14e9fb45f6e47ea2cc3537eba6567e58dda33e8719d3b91d5e04c43d",
       "status": "written",
-      "reason": "tid_fd_revalidate 附近 0xc04c882c 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc04c882c 为 Thumb CSDB（af f3 14 80）。0xc04c8802 至 0xc04c88ea 是标志提前返回分支，0xc04c8834 取槽，0xc04c887a 检查 mm +0x178 低两位。0xc04c88da 读取 task +0x304，0xc04c88ae 写入按文件读写位组合的模式",
+      "analysis_evidence": "0xc04c882c 为 Thumb CSDB（af f3 14 80）。0xc04c8802 至 0xc04c88ea 是标志提前返回分支，0xc04c8834 取槽，0xc04c887a 检查 mm +0x178 低两位。0xc04c88da 读取 task +0x304，0xc04c88ae 写入按文件读写位组合的模式",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "dcdaee49d87a7a03623a20b443cda2824693a840468c8e7900f46a73c4772407",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "tid_fd_revalidate 附近 0xc04c882c 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc04c88f0",
@@ -56642,11 +56750,19 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc04c89a0.c",
-      "sha256": "c70492695644f08cee08f007c2c55f77024101c5150f7898bc076b64257f95b4",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "d57ba3abd894195ec1492e326905a538c4147df7b2a4e7fbaf4775c9722cef9d",
       "status": "written",
-      "reason": "proc_readfd_common 附近 0xc04c8a04 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc04c8a04 为 Thumb CSDB（af f3 14 80）。0xc04c8b04 和 0xc04c8b10 分别提供实例化回调。0xc04c8aa6、0xc04c8ade 调目录回调，名称来自 0xc0775024 与 0xc0755e34。0xc04c8a1c 用 0xc07594b8 的 %u 格式，0xc04c8a32 调 proc_fill_cache",
+      "analysis_evidence": "0xc04c8a04 为 Thumb CSDB（af f3 14 80）。0xc04c8b04 和 0xc04c8b10 分别提供实例化回调。0xc04c8aa6、0xc04c8ade 调目录回调，名称来自 0xc0775024 与 0xc0755e34。0xc04c8a1c 用 0xc07594b8 的 %u 格式，0xc04c8a32 调 proc_fill_cache",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "c70492695644f08cee08f007c2c55f77024101c5150f7898bc076b64257f95b4",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "proc_readfd_common 附近 0xc04c8a04 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc04c8b04",
@@ -56692,11 +56808,19 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc04c8b68.c",
-      "sha256": "61191f295d3a8178ff0b38fbb730cff96c5b6a459909e2e643b6eec5f26de412",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "3ea3671b846f2e457859af9760a0e5aef0f1e4e417919420aa44343e500e0fd9",
       "status": "written",
-      "reason": "seq_show 附近 0xc04c8bbc 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc04c8bbc 为 Thumb CSDB（af f3 14 80）。0xc04c8bc4 取文件，0xc04c8bf4 按位图合入 0x80000，0xc04c8c2c 使用 0xc0757778 的 pos、flags、mnt_id 格式，0xc04c8c36 调 show_fd_locks，0xc04c8c4c 调 f_op +0x68",
+      "analysis_evidence": "0xc04c8bbc 为 Thumb CSDB（af f3 14 80）。0xc04c8bc4 取文件，0xc04c8bf4 按位图合入 0x80000，0xc04c8c2c 使用 0xc0757778 的 pos、flags、mnt_id 格式，0xc04c8c36 调 show_fd_locks，0xc04c8c4c 调 f_op +0x68",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "61191f295d3a8178ff0b38fbb730cff96c5b6a459909e2e643b6eec5f26de412",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "seq_show 附近 0xc04c8bbc 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc04c8c70",
@@ -84020,9 +84144,14 @@
       "block": ".text",
       "mode": "Thumb",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "独立 Thumb 重试仍在 0xc052bb58 停止。Capstone 将该处解为 CSDB，后续可见保存寄存器及按长度分支，保留未恢复状态"
+      "status": "written",
+      "reason": "0xc052bb58 为 Thumb CSDB（af f3 14 80）。0xc052bb42 读取线程地址上界，0xc052bb56 以条件移动清零越界源指针。[0xc07bb358, 0xc07bb4e0) 的 49 项异常表逐项对应所有用户侧读指令，经 0xc052bf74、0xc052bf7a、0xc052bf7e 汇入原长度减目标前移量",
+      "analysis_evidence": "0xc052bb58 为 Thumb CSDB（af f3 14 80）。0xc052bb42 读取线程地址上界，0xc052bb56 以条件移动清零越界源指针。[0xc07bb358, 0xc07bb4e0) 的 49 项异常表逐项对应所有用户侧读指令，经 0xc052bf74、0xc052bf7a、0xc052bf7e 汇入原长度减目标前移量",
+      "prior_reason": "独立 Thumb 重试仍在 0xc052bb58 停止。Capstone 将该处解为 CSDB，后续可见保存寄存器及按长度分支，保留未恢复状态",
+      "source": "independent",
+      "relative_path": "functions/0xc052bb38.c",
+      "reviewed": true,
+      "sha256": "ae4431b5fc3ac98212034b6c710e4509691ab2d6bf93553574b935c958f0427a"
     },
     {
       "address": "0xc052bfa0",
@@ -84039,9 +84168,14 @@
       "block": ".text",
       "mode": "Thumb",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "独立 Thumb 重试仍在 0xc052c030 停止。Capstone 将该处解为 CSDB，后续可见保存寄存器及按长度分支，保留未恢复状态"
+      "status": "written",
+      "reason": "0xc052c030 为 Thumb CSDB（af f3 14 80）。0xc052c01a 读取线程地址上界，0xc052c02e 以条件移动清零越界目标指针。[0xc07bb4e0, 0xc07bb660) 的 48 项异常表逐项对应所有用户侧写指令，经 0xc052c44c、0xc052c452、0xc052c456 汇入原长度减目标前移量",
+      "analysis_evidence": "0xc052c030 为 Thumb CSDB（af f3 14 80）。0xc052c01a 读取线程地址上界，0xc052c02e 以条件移动清零越界目标指针。[0xc07bb4e0, 0xc07bb660) 的 48 项异常表逐项对应所有用户侧写指令，经 0xc052c44c、0xc052c452、0xc052c456 汇入原长度减目标前移量",
+      "prior_reason": "独立 Thumb 重试仍在 0xc052c030 停止。Capstone 将该处解为 CSDB，后续可见保存寄存器及按长度分支，保留未恢复状态",
+      "source": "independent",
+      "relative_path": "functions/0xc052c010.c",
+      "reviewed": true,
+      "sha256": "58fa51fc027699efb9ad6e855845f509a3c7195de6eb7289f9ca798fe83ae60a"
     },
     {
       "address": "0xc052c464",
@@ -84236,11 +84370,20 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc052cfbc.c",
-      "sha256": "90056b4cb9a7a07d97facbac5deb5dcb461bbc0b14033b386c546ec8c71e220c",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "3dd54491182fda2debd979586e276287051110223183fcac8e2f0e5bb44ad61d",
       "status": "written",
-      "reason": "__get_user_1 附近 0xc052cfca 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc052cfca 为 Thumb CSDB（af f3 14 80）。0xc052cfce ldrb。异常表 0xc07bb798 与越界分支均指向 0xc052d030，成功以 r0 = 0 返回",
+      "analysis_evidence": "0xc052cfca 为 Thumb CSDB（af f3 14 80）。0xc052cfce ldrb。异常表 0xc07bb798 与越界分支均指向 0xc052d030，成功以 r0 = 0 返回",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Removing unreachable block (ram,0xc052cfc8) */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "90056b4cb9a7a07d97facbac5deb5dcb461bbc0b14033b386c546ec8c71e220c",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "__get_user_1 附近 0xc052cfca 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc052cfd8",
@@ -84249,11 +84392,19 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc052cfd8.c",
-      "sha256": "a04c94bd6f39c599918ef8ac534a06cb41fbe86cedf47792ac02a53cb20e0807",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "a6e850af939616c45aeeb11e886b37f49e8851462b8d71486131690e91340833",
       "status": "written",
-      "reason": "__get_user_2 附近 0xc052cfe6 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc052cfe6 为 Thumb CSDB（af f3 14 80）。0xc052cfea ldrh。异常表 0xc07bb7a0 与越界分支均指向 0xc052d030，成功以 r0 = 0 返回",
+      "analysis_evidence": "0xc052cfe6 为 Thumb CSDB（af f3 14 80）。0xc052cfea ldrh。异常表 0xc07bb7a0 与越界分支均指向 0xc052d030，成功以 r0 = 0 返回",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "a04c94bd6f39c599918ef8ac534a06cb41fbe86cedf47792ac02a53cb20e0807",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "__get_user_2 附近 0xc052cfe6 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc052cff4",
@@ -84262,11 +84413,19 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc052cff4.c",
-      "sha256": "935e3a762a201343d6b54e5f53f70d2792816c173b257bd42d23109eb8f98c48",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "2c2884d2d9157adee92cc98f6ff14348b38c507a5ff3f64a2dac091961b879ca",
       "status": "written",
-      "reason": "__get_user_4 附近 0xc052d002 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc052d002 为 Thumb CSDB（af f3 14 80）。0xc052d006 ldr。异常表 0xc07bb7a8 与越界分支均指向 0xc052d030，成功以 r0 = 0 返回",
+      "analysis_evidence": "0xc052d002 为 Thumb CSDB（af f3 14 80）。0xc052d006 ldr。异常表 0xc07bb7a8 与越界分支均指向 0xc052d030，成功以 r0 = 0 返回",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "935e3a762a201343d6b54e5f53f70d2792816c173b257bd42d23109eb8f98c48",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "__get_user_4 附近 0xc052d002 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc052d010",
@@ -84275,11 +84434,19 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc052d010.c",
-      "sha256": "9e347a101ac43ba1e58776d6bca09e2086e1c46de4ad5c23273867247f569402",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "e6dcf3fe650c824b425c01f4fda897a31117579e82cb912c6fd072b80698cef3",
       "status": "written",
-      "reason": "__get_user_8 附近 0xc052d01e 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc052d01e 为 Thumb CSDB（af f3 14 80）。0xc052d022 ldr、0xc052d024 ldr。异常表 0xc07bb7b0 和 0xc07bb7b8 与越界分支均指向 0xc052d02c，成功以 r0 = 0 返回",
+      "analysis_evidence": "0xc052d01e 为 Thumb CSDB（af f3 14 80）。0xc052d022 ldr、0xc052d024 ldr。异常表 0xc07bb7b0 和 0xc07bb7b8 与越界分支均指向 0xc052d02c，成功以 r0 = 0 返回",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "9e347a101ac43ba1e58776d6bca09e2086e1c46de4ad5c23273867247f569402",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "__get_user_8 附近 0xc052d01e 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc052d02c",
@@ -84503,11 +84670,20 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc052dfd4.c",
-      "sha256": "bc1a2fa0d781e580fb41e86ee08844a0694fc22dfdfb6548a05eeb6774c9de34",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "b227755b9dba609d71b864a9589cb74f104ba14974962c024607340b51f1eaed",
       "status": "written",
-      "reason": "__put_user_1 附近 0xc052dfe4 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc052dfe4 为 Thumb CSDB（af f3 14 80）。0xc052dfe8 strb。异常表 0xc07bb7c0 与越界分支均指向 0xc052e046，成功以 r0 = 0 返回",
+      "analysis_evidence": "0xc052dfe4 为 Thumb CSDB（af f3 14 80）。0xc052dfe8 strb。异常表 0xc07bb7c0 与越界分支均指向 0xc052e046，成功以 r0 = 0 返回",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Removing unreachable block (ram,0xc052dfe2) */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "bc1a2fa0d781e580fb41e86ee08844a0694fc22dfdfb6548a05eeb6774c9de34",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "__put_user_1 附近 0xc052dfe4 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc052dff0",
@@ -84516,11 +84692,19 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc052dff0.c",
-      "sha256": "9488443032b467be28e54f992d36347451adc765953243e2759511dd0d2a4d4d",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "53e7b450bab67c001f0b2ba6dc869e92202982b0f30f04fd591c55ff9f3e849a",
       "status": "written",
-      "reason": "__put_user_2 附近 0xc052e000 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc052e000 为 Thumb CSDB（af f3 14 80）。0xc052e004 strh。异常表 0xc07bb7c8 与越界分支均指向 0xc052e046，成功以 r0 = 0 返回",
+      "analysis_evidence": "0xc052e000 为 Thumb CSDB（af f3 14 80）。0xc052e004 strh。异常表 0xc07bb7c8 与越界分支均指向 0xc052e046，成功以 r0 = 0 返回",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "9488443032b467be28e54f992d36347451adc765953243e2759511dd0d2a4d4d",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "__put_user_2 附近 0xc052e000 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc052e00c",
@@ -84529,11 +84713,19 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc052e00c.c",
-      "sha256": "642e18763d8e2bc790669638eb3a6b6e789b19c733af25db7076c0bc2a52a20e",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "95a48f4a15be74e94b915323c33fbe088cf5adac85dd3eb524de34d04d5065c6",
       "status": "written",
-      "reason": "__put_user_4 附近 0xc052e01c 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc052e01c 为 Thumb CSDB（af f3 14 80）。0xc052e020 str。异常表 0xc07bb7d0 与越界分支均指向 0xc052e046，成功以 r0 = 0 返回",
+      "analysis_evidence": "0xc052e01c 为 Thumb CSDB（af f3 14 80）。0xc052e020 str。异常表 0xc07bb7d0 与越界分支均指向 0xc052e046，成功以 r0 = 0 返回",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "642e18763d8e2bc790669638eb3a6b6e789b19c733af25db7076c0bc2a52a20e",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "__put_user_4 附近 0xc052e01c 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc052e028",
@@ -84542,11 +84734,19 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc052e028.c",
-      "sha256": "229f0e4ed88b9ad5ba4e626692bd4724927a5817184ff15e5ff74558b72efb4b",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "44d9121a74e16186bc38cb68de043dc8510da8c551e12b1ee40f5430d0dfdd07",
       "status": "written",
-      "reason": "__put_user_8 附近 0xc052e038 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc052e038 为 Thumb CSDB（af f3 14 80）。0xc052e03c str、0xc052e03e str。异常表 0xc07bb7d8 和 0xc07bb7e0 与越界分支均指向 0xc052e046，成功以 r0 = 0 返回",
+      "analysis_evidence": "0xc052e038 为 Thumb CSDB（af f3 14 80）。0xc052e03c str、0xc052e03e str。异常表 0xc07bb7d8 和 0xc07bb7e0 与越界分支均指向 0xc052e046，成功以 r0 = 0 返回",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "229f0e4ed88b9ad5ba4e626692bd4724927a5817184ff15e5ff74558b72efb4b",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "__put_user_8 附近 0xc052e038 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc052e046",
@@ -98980,11 +99180,21 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc055a584.c",
-      "sha256": "78b66c4cc0f3243ee70821e47a7c4899bf91d32c989764149e8184c3f3df3543",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "5df80604ab14ac29ce584178098f524c8ba3ac76df0f0e7041e2b9eeaa0728c4",
       "status": "written",
-      "reason": "vt_ioctl 的内核分支仍截断，需核实汇编边界"
+      "reason": "0xc055b42e 为 Thumb CSDB（af f3 14 80）。0xc055a980 的 TBH 第 15 号索引经 0xc055a9a2 到 0xc055afb0，另一表 0xc055abe8 指向拒绝分支。0xc055b438 至 0xc055b4a4 锁定、分配、写入 +0x160 至 +0x168、解锁并调用 set_console。两处省略的 8 字节复制参数由 0xc055a8b8 和 0xc055adc4 的 r2 确认",
+      "analysis_evidence": "0xc055b42e 为 Thumb CSDB（af f3 14 80）。0xc055a980 的 TBH 第 15 号索引经 0xc055a9a2 到 0xc055afb0，另一表 0xc055abe8 指向拒绝分支。0xc055b438 至 0xc055b4a4 锁定、分配、写入 +0x160 至 +0x168、解锁并调用 set_console。两处省略的 8 字节复制参数由 0xc055a8b8 和 0xc055adc4 的 r2 确认",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Type propagation algorithm not settling */",
+        "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "78b66c4cc0f3243ee70821e47a7c4899bf91d32c989764149e8184c3f3df3543",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "vt_ioctl 的内核分支仍截断，需核实汇编边界",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc055b538",
@@ -156828,11 +157038,19 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xc06462dc.c",
-      "sha256": "0527f1267935999be24cc4032f1ca5d74f561608d085b7627e17f841685ed387",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "f6508075554319b1ff77e6c8e61b698ec8bb9590a8800995d68bf2c17a13a94c",
       "status": "written",
-      "reason": "netlink_create 附近 0xc0646304 存在 Thumb CSDB 编码，当前解码仍有停止指令"
+      "reason": "0xc0646304 为 Thumb CSDB（af f3 14 80）。0xc06462ea 至 0xc06462f8 检查类型 2、3 和协议 0..31。0xc0646326 取表步长 0x8c，0xc064636a 调 __request_module，0xc0646414 调 try_module_get。0xc06463ca 调 __netlink_create，成功写入新对象 +0x250 至 +0x258，失败在 0xc0646456 调 module_put",
+      "analysis_evidence": "0xc0646304 为 Thumb CSDB（af f3 14 80）。0xc06462ea 至 0xc06462f8 检查类型 2、3 和协议 0..31。0xc0646326 取表步长 0x8c，0xc064636a 调 __request_module，0xc0646414 调 try_module_get。0xc06463ca 调 __netlink_create，成功写入新对象 +0x250 至 +0x258，失败在 0xc0646456 调 module_put",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "0527f1267935999be24cc4032f1ca5d74f561608d085b7627e17f841685ed387",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "netlink_create 附近 0xc0646304 存在 Thumb CSDB 编码，当前解码仍有停止指令",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xc0646478",
@@ -182686,9 +182904,10 @@
       "name": "FUN_c06d3d90",
       "block": ".text",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "位于 _etext 与 _sinittext 之间，起始字为 -22、2、0xc0755e18，疑为结构化数据。原始字节 eaffffff02000000185e75c0"
+      "status": "misidentified",
+      "reason": "0xc04c0408 将操作减一，0xc04c040a 限制下标至 0..7。0xc04c0496 至 0xc04c04a2 从 0xc06d3ccc + 0xac + 下标 × 4 取值，表为 [0, 1, -22, -22, -22, -22, -22, 2]，下标 6 落在本地址。该地址在 _etext 至 _sinittext 之间",
+      "analysis_evidence": "0xc04c0408 将操作减一，0xc04c040a 限制下标至 0..7。0xc04c0496 至 0xc04c04a2 从 0xc06d3ccc + 0xac + 下标 × 4 取值，表为 [0, 1, -22, -22, -22, -22, -22, 2]，下标 6 落在本地址。该地址在 _etext 至 _sinittext 之间",
+      "prior_reason": "位于 _etext 与 _sinittext 之间，起始字为 -22、2、0xc0755e18，疑为结构化数据。原始字节 eaffffff02000000185e75c0"
     },
     {
       "address": "0xc07559e8",
@@ -182696,12 +182915,16 @@
       "block": ".text",
       "mode": "ARM",
       "old_status": "truncated",
-      "relative_path": "functions/0xc07559e8.c",
-      "sha256": "fde335262207d04cd33a2835dc210b60da4722b3934a7a19dbf9817d8d49aca2",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "位于内核正文及初始化代码范围外，需排除静态数据"
+      "status": "misidentified",
+      "reason": "0xc0819860 的名称指针指向以零结尾的 pipefs，同条记录 0xc0819868 为 Thumb 回调 0xc0497715（pipefs_mount）。该地址在 _etext 至 _sinittext 之间",
+      "analysis_evidence": "0xc0819860 的名称指针指向以零结尾的 pipefs，同条记录 0xc0819868 为 Thumb 回调 0xc0497715（pipefs_mount）。该地址在 _etext 至 _sinittext 之间",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "fde335262207d04cd33a2835dc210b60da4722b3934a7a19dbf9817d8d49aca2",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "位于内核正文及初始化代码范围外，需排除静态数据"
     },
     {
       "address": "0xc0765d04",
@@ -182709,9 +182932,10 @@
       "block": ".text",
       "mode": "ARM",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "该处为 database 和 dump_trigger 两段字符串。强制 Thumb 解码虽有输出，按数据候选处理。原始字节 646174616261736500000000"
+      "status": "misidentified",
+      "reason": "0xc0821188 的名称指针指向以零结尾的 database，同条记录 0xc082118c 为 Thumb 回调 0xc0569c81（gc_db_show）。该地址在 _etext 至 _sinittext 之间",
+      "analysis_evidence": "0xc0821188 的名称指针指向以零结尾的 database，同条记录 0xc082118c 为 Thumb 回调 0xc0569c81（gc_db_show）。该地址在 _etext 至 _sinittext 之间",
+      "prior_reason": "该处为 database 和 dump_trigger 两段字符串。强制 Thumb 解码虽有输出，按数据候选处理。原始字节 646174616261736500000000"
     },
     {
       "address": "0xc076e224",
@@ -182719,12 +182943,16 @@
       "block": ".text",
       "mode": "ARM",
       "old_status": "truncated",
-      "relative_path": "functions/0xc076e224.c",
-      "sha256": "cc278606e68ebdb0707703c253a891caba5e64d27a736953d963178c1bbed754",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "位于内核正文及初始化代码范围外，需排除静态数据"
+      "status": "misidentified",
+      "reason": "0xc0822e9c 的名称指针指向以零结尾的 cmdlinepart，同条记录 0xc0822ea0 为 Thumb 回调 0xc05abdf5（parse_cmdline_partitions）。该地址在 _etext 至 _sinittext 之间",
+      "analysis_evidence": "0xc0822e9c 的名称指针指向以零结尾的 cmdlinepart，同条记录 0xc0822ea0 为 Thumb 回调 0xc05abdf5（parse_cmdline_partitions）。该地址在 _etext 至 _sinittext 之间",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "cc278606e68ebdb0707703c253a891caba5e64d27a736953d963178c1bbed754",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "位于内核正文及初始化代码范围外，需排除静态数据"
     },
     {
       "address": "0xc0789b2c",
@@ -182732,12 +182960,16 @@
       "block": ".text",
       "mode": "ARM",
       "old_status": "truncated",
-      "relative_path": "functions/0xc0789b2c.c",
-      "sha256": "86ec4f5c5252692421e0adfc3bf9dd6bba35eaf93535793cd613bfce7f0f7ae7",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "位于内核正文及初始化代码范围外，需排除静态数据"
+      "status": "misidentified",
+      "reason": "0xc08321f0 的名称指针指向以零结尾的 xfrm_aevent_etime，同条记录 0xc0832204 为 Thumb 回调 0xc0423061（proc_douintvec）。该地址在 _etext 至 _sinittext 之间",
+      "analysis_evidence": "0xc08321f0 的名称指针指向以零结尾的 xfrm_aevent_etime，同条记录 0xc0832204 为 Thumb 回调 0xc0423061（proc_douintvec）。该地址在 _etext 至 _sinittext 之间",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "86ec4f5c5252692421e0adfc3bf9dd6bba35eaf93535793cd613bfce7f0f7ae7",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "位于内核正文及初始化代码范围外，需排除静态数据"
     },
     {
       "address": "0xc07de2e0",
@@ -191066,16 +191298,31 @@
       "block": ".text",
       "mode": "ARM",
       "old_status": "truncated",
-      "relative_path": "functions/0xc08210d0.c",
-      "sha256": "32602c89d19a76e9a0992cec0bd99de851468cc71dcce062be7c0b2dfb7fad91",
-      "unconfirmed": true,
-      "truncated": true,
       "control_flow_warning": true,
-      "status": "written",
-      "flow_review": "跳转目标未完全恢复（0xc08211a4、0xc08211a8）",
-      "reason": "位于内核正文及初始化代码范围外，需排除静态数据",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text ARM，入口 andeq r0, r0, sl。比较末端指令与相邻入口"
+      "status": "misidentified",
+      "reason": "rand_initialize 的 0xc056894e 和 _random_read.part.0 的 0xc0568ed0 通过 0xc05689d8、0xc0569030 指向 0xc0820ef4。该对象 +8 指向 blocking，首字指向本表 [10, 32, 128, 1024, 8192, 26, 19, 14, 7, 1]，相邻 0xc08210a8 亦有同布局的十个数值。该地址在 _einittext 之后",
+      "flow_status": "misidentified",
+      "flow_evidence": "rand_initialize 的 0xc056894e 和 _random_read.part.0 的 0xc0568ed0 通过 0xc05689d8、0xc0569030 指向 0xc0820ef4。该对象 +8 指向 blocking，首字指向本表 [10, 32, 128, 1024, 8192, 26, 19, 14, 7, 1]，相邻 0xc08210a8 亦有同布局的十个数值。该地址在 _einittext 之后",
+      "analysis_evidence": "rand_initialize 的 0xc056894e 和 _random_read.part.0 的 0xc0568ed0 通过 0xc05689d8、0xc0569030 指向 0xc0820ef4。该对象 +8 指向 blocking，首字指向本表 [10, 32, 128, 1024, 8192, 26, 19, 14, 7, 1]，相邻 0xc08210a8 亦有同布局的十个数值。该地址在 _einittext 之后",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Type propagation algorithm not settling */",
+        "/* WARNING: Could not recover jumptable at 0xc08211a4. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */",
+        "/* WARNING: Could not recover jumptable at 0xc08211a8. Too many branches */",
+        "/* WARNING: Could not recover jumptable at 0xc08211b8. Too many branches */",
+        "/* WARNING: Could not recover jumptable at 0xc08211bc. Too many branches */",
+        "/* WARNING: Could not recover jumptable at 0xc08211c0. Too many branches */",
+        "/* WARNING: Could not recover jumptable at 0xc08211c4. Too many branches */",
+        "/* WARNING: Could not recover jumptable at 0xc08211c8. Too many branches */",
+        "/* WARNING: Could not recover jumptable at 0xc08211d4. Too many branches */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "32602c89d19a76e9a0992cec0bd99de851468cc71dcce062be7c0b2dfb7fad91",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "位于内核正文及初始化代码范围外，需排除静态数据",
+      "original_flow_review": "跳转目标未完全恢复（0xc08211a4、0xc08211a8）",
+      "original_flow_evidence": ".text ARM，入口 andeq r0, r0, sl。比较末端指令与相邻入口"
     },
     {
       "address": "0xc0821930",
@@ -191083,9 +191330,10 @@
       "block": ".text",
       "mode": "ARM",
       "old_status": "truncated",
-      "truncated": true,
-      "status": "failed",
-      "reason": "位于初始化代码段之后，连续 16 字节记录含地址、0x124、奇数指针与零值，疑为数据表。原始字节 3c9476c024010000897f58c0"
+      "status": "misidentified",
+      "reason": "0xc08218ec 指向此处。0xc0821900 起六项均按 16 字节排列，名称逐项匹配 show 符号。本项为 0xc076943c（thread_siblings）、0x124、0xc0587f89（thread_siblings_show）、0。该地址在 _einittext 之后",
+      "analysis_evidence": "0xc08218ec 指向此处。0xc0821900 起六项均按 16 字节排列，名称逐项匹配 show 符号。本项为 0xc076943c（thread_siblings）、0x124、0xc0587f89（thread_siblings_show）、0。该地址在 _einittext 之后",
+      "prior_reason": "位于初始化代码段之后，连续 16 字节记录含地址、0x124、奇数指针与零值，疑为数据表。原始字节 3c9476c024010000897f58c0"
     },
     {
       "address": "0xc08321e4",
@@ -191093,12 +191341,16 @@
       "block": ".text",
       "mode": "ARM",
       "old_status": "truncated",
-      "relative_path": "functions/0xc08321e4.c",
-      "sha256": "de3f2a55c46a7c332524e5b739cd331576b83680bd024bd555617895c2cab3d5",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "位于内核正文及初始化代码范围外，需排除静态数据"
+      "status": "misidentified",
+      "reason": "__xfrm_state_destroy 在 0xc068dea2、xfrm_state_fini 在 0xc069035a 分别经 0xc068decc、0xc069041c 取工作项 0xc08321e0。其 +4、+8 都指向 0xc08321e4，+12 指向 xfrm_state_gc_task 0xc068dd65。该地址在 _einittext 之后",
+      "analysis_evidence": "__xfrm_state_destroy 在 0xc068dea2、xfrm_state_fini 在 0xc069035a 分别经 0xc068decc、0xc069041c 取工作项 0xc08321e0。其 +4、+8 都指向 0xc08321e4，+12 指向 xfrm_state_gc_task 0xc068dd65。该地址在 _einittext 之后",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "de3f2a55c46a7c332524e5b739cd331576b83680bd024bd555617895c2cab3d5",
+      "prior_commit": "7e2cfc87037f4fba691dffa4db7fb529383a4437",
+      "prior_reason": "位于内核正文及初始化代码范围外，需排除静态数据"
     },
     {
       "address": "0xc1397408",

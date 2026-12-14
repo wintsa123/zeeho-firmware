@@ -1,74 +1,48 @@
-// 功能：功能未能确认；proc_readfd_common 附近 0xc04c8a04 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。
+// 功能：枚举 /proc 的 fd 与 fdinfo 目录。先输出点项，再用目录位置减二作为描述符，跳过空槽，缓冲不足时保留当前游标。
 // 名称：proc_readfd_common
 // 地址：0xc04c89a0
 // 组件：Linux
-// 反编译器：Ghidra 12.2
+// 反编译器：ARM 指令复核，手工还原伪 C
 
-/* WARNING: Control flow encountered bad instruction data */
-
-undefined4 proc_readfd_common(int param_1,undefined4 *param_2)
-
+int proc_readfd_common(struct file *dir, struct dir_context *ctx, void *instantiate)
 {
-  bool bVar1;
-  int iVar2;
-  uint uVar3;
-  int *piVar4;
-  uint uVar5;
-  int iVar6;
-  int iVar7;
-
-  iVar2 = get_pid_task(*(undefined4 *)(*(int *)(param_1 + 0x10) + -0x28),0);
-  if (iVar2 == 0) {
-    return 0xfffffffe;
+  struct task_struct *task = get_pid_task(proc_pid(dir->f_inode), 0);
+  if (!task)
+    return -2;
+  if (ctx->pos == 0) {
+    if (ctx->actor(ctx, ".", 1, 0, dir->f_path.dentry->d_inode->i_ino, 4))
+      goto done;
+    ctx->pos = 1;
   }
-  iVar6 = param_2[2];
-  iVar7 = param_2[3];
-  if (iVar6 == 0 && iVar7 == 0) {
-    iVar6 = (*(code *)*param_2)(param_2,".",1,(code *)*param_2,iVar6,iVar7,
-                                *(undefined4 *)(*(int *)(*(int *)(param_1 + 0xc) + 0x28) + 0x24),0,4
-                               );
-    if (iVar6 != 0) goto LAB_c04c8a5a;
-    param_2[2] = 1;
-    param_2[3] = 0;
-LAB_c04c8ab4:
-    iVar6 = (*(code *)*param_2)(param_2,&DAT_c0755e34,2,(code *)*param_2,1,0,
-                                *(undefined4 *)
-                                 (*(int *)(*(int *)(*(int *)(param_1 + 0xc) + 0x10) + 0x28) + 0x24),
-                                0,4);
-    if (iVar6 != 0) goto LAB_c04c8a5a;
-    param_2[2] = 2;
-    param_2[3] = 0;
+  if (ctx->pos == 1) {
+    if (ctx->actor(ctx, "..", 2, 1, dir->f_path.dentry->d_parent->d_inode->i_ino, 4))
+      goto done;
+    ctx->pos = 2;
   }
-  else if (iVar7 == 0 && iVar6 == 1) goto LAB_c04c8ab4;
-  iVar6 = get_files_struct(iVar2);
-  if (iVar6 != 0) {
-    uVar5 = param_2[2] - 2;
-    if (uVar5 < **(uint **)(iVar6 + 0x10)) {
-      do {
-        if (uVar5 < **(uint **)(iVar6 + 0x10)) {
-                    /* WARNING: Bad instruction - Truncating control flow here */
-          halt_baddata();
+  struct files_struct *files = get_files_struct(task);
+  if (files) {
+    uint fd = (uint)ctx->pos - 2;
+    while (fd < files->fdt->max_fds) {
+      struct fdtable *table = files->fdt;
+      uint count = table->max_fds;
+      if (fd < count) {
+        uint mask = -(uint)(fd < count);
+        CSDB();
+        if (table->fd[fd & mask]) {
+          char name[13];
+          int len = snprintf(name, sizeof(name), "%u", fd);
+          if (!proc_fill_cache(dir, ctx, name, len, instantiate, task, fd))
+            break;
+          _cond_resched();
         }
-        uVar3 = param_2[2];
-        uVar5 = uVar5 + 1;
-        param_2[2] = uVar3 + 1;
-        param_2[3] = param_2[3] + (uint)(0xfffffffe < uVar3);
-      } while (uVar5 < **(uint **)(iVar6 + 0x10));
+      }
+      ++fd;
+      ++ctx->pos;
     }
-    put_files_struct(iVar6);
+    put_files_struct(files);
   }
-LAB_c04c8a5a:
-  piVar4 = (int *)(iVar2 + 8);
-  HintPreloadData(piVar4);
-  do {
-    ExclusiveAccess(piVar4);
-    iVar6 = *piVar4;
-    bVar1 = (bool)hasExclusiveAccess(piVar4);
-  } while (!bVar1);
-  *piVar4 = iVar6 + -1;
-  if (iVar6 + -1 == 0) {
-    __put_task_struct(iVar2);
-    return 0;
-  }
+done:
+  if (atomic_dec_and_test(&task->usage))
+    __put_task_struct(task);
   return 0;
 }

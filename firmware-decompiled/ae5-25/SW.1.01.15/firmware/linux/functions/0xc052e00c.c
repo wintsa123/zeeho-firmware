@@ -1,17 +1,20 @@
-// 功能：功能未能确认；__put_user_4 附近 0xc052e01c 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。
+// 功能：检查地址加 3 的进位与末地址上界，按 4 字节写入用户数据，值来自r2。越界或异常返回 -14。
 // 名称：__put_user_4
 // 地址：0xc052e00c
 // 组件：Linux
-// 反编译器：Ghidra 12.2
+// 反编译器：ARM 指令复核，手工还原伪 C
 
-/* WARNING: Control flow encountered bad instruction data */
-
-undefined4 __put_user_4(uint param_1,uint param_2)
-
+/* ARM 寄存器约定，r0 返回状态，r2 提供写值。last 为包含末字节的地址上界。 */
+int __put_user_4(uint addr, uint last, uint r2)
 {
-  if (param_1 < 0xfffffffd && param_1 + 3 <= param_2) {
-                    /* WARNING: Bad instruction - Truncating control flow here */
-    halt_baddata();
-  }
-  return 0xfffffff2;
+  uint end = addr + 3u;
+  if (end < addr || end > last)
+    goto bad;
+  CSDB();
+  /* 本次访存异常由异常表转至 bad。 */
+  *(uint *)addr = (uint)r2;
+  return 0;
+
+bad:
+  return -14;
 }

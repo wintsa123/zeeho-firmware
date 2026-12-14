@@ -1,20 +1,23 @@
-// 功能：功能未能确认；__fget 附近 0xc04a41dc 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。
+// 功能：按描述符取文件，过滤指定模式，尝试原子增加非零引用计数。若计数已降至零则重新查表。
 // 名称：__fget
 // 地址：0xc04a41b8
 // 组件：Linux
-// 反编译器：Ghidra 12.2
+// 反编译器：ARM 指令复核，手工还原伪 C
 
-/* WARNING: Control flow encountered bad instruction data */
-
-undefined4 __fget(uint param_1)
-
+struct file *__fget(uint fd, uint exclude_mode)
 {
-  undefined1 auStack_94 [128];
-
-  if (param_1 < **(uint **)(*(int *)(*(int *)(((uint)(auStack_94 + 0x80) & 0xffffe000) + 0xc) +
-                                    0x330) + 0x10)) {
-                    /* WARNING: Bad instruction - Truncating control flow here */
-    halt_baddata();
+  struct files_struct *files = current->files;
+  for (;;) {
+    struct fdtable *table = files->fdt;
+    uint limit = table->max_fds;
+    if (fd >= limit)
+      return NULL;
+    uint mask = -(uint)(fd < limit);
+    CSDB();
+    struct file *f = table->fd[fd & mask];
+    if (!f || (f->f_mode & exclude_mode))
+      return NULL;
+    if (atomic_inc_not_zero(&f->f_count))
+      return f;
   }
-  return 0;
 }

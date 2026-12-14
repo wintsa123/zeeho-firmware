@@ -7,21 +7,21 @@
   "legacy_entries": 400270,
   "component_count": 464,
   "counts": {
-    "written": 358782,
+    "written": 359383,
     "external": 38034,
-    "entries": 397094,
-    "functions": 358782,
-    "unconfirmed": 160573,
-    "truncated": 561,
+    "entries": 397734,
+    "functions": 359383,
+    "unconfirmed": 160365,
+    "truncated": 476,
     "candidates": 3398,
-    "truncated_bodies": 397,
+    "truncated_bodies": 335,
     "truncated_candidates": 203,
     "flow_warnings": 6386,
-    "failed": 165,
-    "misidentified": 113,
-    "stops_only": 164,
-    "valid_non_candidate": 355384,
-    "annotated": 358782,
+    "failed": 141,
+    "misidentified": 176,
+    "stops_only": 141,
+    "valid_non_candidate": 355985,
+    "annotated": 359383,
     "annotation_coverage_percent": 100
   },
   "by_group": {
@@ -64,18 +64,16 @@
       "flow_warnings": 31
     },
     "firmware": {
-      "written": 31192,
-      "failed": 24,
-      "entries": 31224,
-      "functions": 31192,
-      "unconfirmed": 23767,
-      "truncated": 85,
+      "written": 31793,
+      "entries": 31864,
+      "functions": 31793,
+      "unconfirmed": 23559,
+      "truncated": 0,
       "candidates": 0,
-      "truncated_bodies": 62,
+      "truncated_bodies": 0,
       "truncated_candidates": 0,
       "flow_warnings": 502,
-      "stops_only": 23,
-      "misidentified": 8
+      "misidentified": 71
     },
     "wireless/realtek": {
       "failed": 24,
@@ -92,43 +90,42 @@
     }
   },
   "comparison": {
-    "identical": 345570,
+    "identical": 345519,
     "external": 38034,
-    "changed": 11776,
-    "failed": 165,
-    "misidentified": 109,
+    "changed": 11788,
+    "failed": 141,
+    "misidentified": 172,
     "legacy": 35,
-    "added": 1405
+    "added": 2045
   },
   "body_sources": {
-    "fresh": 357237,
-    "relaxed": 72,
+    "fresh": 357180,
+    "relaxed": 56,
     "thumb": 22,
     "legacy": 35,
     "section": 31,
-    "independent": 1376,
+    "independent": 2050,
     "angr": 2,
     "raw": 7
   },
   "diagnostics": {
     "output": "function-diagnostics.tsv",
-    "sha256": "fe435b36ac635d9e61b9a4d1eb5ed49cfb0a199739ff157fcd44a81dfbbc4390",
-    "rows": 41210,
+    "sha256": "b69a81dcf62de40bd95ac724fe64719f71bbc7a846e4571504b476bce5b6efab",
+    "rows": 41860,
     "legacy_results": {
       "truncated": {
         "external": 38947,
-        "truncated": 373,
-        "failed": 164,
-        "recovered": 97,
-        "misidentified": 20,
+        "truncated": 327,
+        "failed": 141,
+        "recovered": 125,
+        "misidentified": 61,
         "partial": 2
       },
       "failed": {
-        "misidentified": 2,
-        "truncated": 24,
-        "recovered": 3,
-        "partial": 50,
-        "failed": 1
+        "misidentified": 14,
+        "truncated": 8,
+        "recovered": 8,
+        "partial": 50
       }
     }
   },
@@ -18863,7 +18860,7 @@
         "input_sha256": "2116da149c7c941608dd13bb0de1642dacfdd057a3bb4256f4cdd228901fe7d2"
       },
       "index_file": "ae5-25/SW.1.01.15/firmware/ecos/decompile-index.json",
-      "index_sha256": "1f30131e9be4aec7fa0d4b530ce5a5d74cf35e9facbfa4bc722b9444f3c95cce",
+      "index_sha256": "b268b6860ad0f2fbe8a25bea217863ddac47fe82087d2fb633baa3f86a31dd41",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/firmware/ecos.c"
       ],
@@ -18872,35 +18869,34 @@
       "fresh_entries": 8034,
       "comparison": {
         "added": 3,
-        "identical": 5549,
-        "failed": 18,
-        "changed": 2470,
-        "legacy": 1
+        "identical": 5523,
+        "changed": 2461,
+        "legacy": 1,
+        "misidentified": 53
       },
       "function_counts": {
-        "written": 8023,
-        "failed": 18,
+        "written": 7988,
         "entries": 8041,
-        "functions": 8023,
-        "unconfirmed": 7028,
-        "truncated": 47
+        "functions": 7988,
+        "unconfirmed": 6973,
+        "truncated": 0,
+        "misidentified": 53
       },
       "raw_recheck": {
         "entries": 8038,
         "sha256": "b0f6d4a419642fa36bc8f7b050568aeb498422e2fc196436cf418e7fa11f5644"
       },
       "body_sources": {
-        "fresh": 8000,
+        "fresh": 7974,
         "raw": 7,
-        "relaxed": 15,
-        "legacy": 1
+        "legacy": 1,
+        "independent": 6
       },
       "body_details": {
         "candidates": 0,
-        "truncated_bodies": 30,
+        "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 21,
-        "stops_only": 17
+        "flow_warnings": 21
       }
     },
     {
@@ -19037,7 +19033,7 @@
         "input_sha256": "e1c7ad9b291a3d20b88cfc6fe839cc1dddb67dbc97c08b8e1b901c108284f50b"
       },
       "index_file": "ae5-25/SW.1.01.15/firmware/linux/decompile-index.json",
-      "index_sha256": "870da822c505b5b5c276b60f11bf9d7a5ff8acd65c1430280e5d7fe8f25a75fc",
+      "index_sha256": "e2a021fbc54a17e786974f26cb374a4947945035a37b74e559a5de6628bf1b5a",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/firmware/linux-4.9.217.c"
       ],
@@ -19045,32 +19041,30 @@
       "old_entries": 19259,
       "fresh_entries": 19248,
       "comparison": {
-        "changed": 9136,
+        "changed": 9157,
         "added": 1,
-        "identical": 10085,
+        "identical": 10060,
         "legacy": 24,
-        "misidentified": 8,
-        "failed": 6
+        "misidentified": 18
       },
       "function_counts": {
-        "written": 19246,
-        "misidentified": 8,
-        "failed": 6,
+        "written": 19242,
+        "misidentified": 18,
         "entries": 19260,
-        "functions": 19246,
-        "unconfirmed": 15608,
-        "truncated": 37
+        "functions": 19242,
+        "unconfirmed": 15577,
+        "truncated": 0
       },
       "body_sources": {
-        "fresh": 19222,
-        "legacy": 24
+        "fresh": 19191,
+        "legacy": 24,
+        "independent": 27
       },
       "body_details": {
         "candidates": 0,
-        "truncated_bodies": 31,
+        "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 475,
-        "stops_only": 6
+        "flow_warnings": 475
       }
     },
     {
@@ -19107,7 +19101,7 @@
         "input_sha256": "5f8e284344190ac83ffc278dca7af5fcd2021838e548505b6f46fc80afe5a63d"
       },
       "index_file": "ae5-25/SW.1.01.15/firmware/uboot/decompile-index.json",
-      "index_sha256": "4ae0945e93d23257b6c20efee9979d147d3d7dca3230c7aa0376d7cb85924363",
+      "index_sha256": "768779f481896f648252699530a6d193bf993136f0a5b51326d35e20bb23326f",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/firmware/uboot2.c"
       ],
@@ -19115,24 +19109,24 @@
       "old_entries": 1228,
       "fresh_entries": 1235,
       "comparison": {
-        "added": 7,
+        "added": 647,
         "identical": 1226,
         "changed": 2
       },
       "function_counts": {
-        "written": 1235,
-        "entries": 1235,
-        "functions": 1235,
-        "unconfirmed": 1122,
-        "truncated": 1
+        "written": 1875,
+        "entries": 1875,
+        "functions": 1875,
+        "unconfirmed": 1000,
+        "truncated": 0
       },
       "body_sources": {
         "fresh": 1234,
-        "relaxed": 1
+        "independent": 641
       },
       "body_details": {
         "candidates": 0,
-        "truncated_bodies": 1,
+        "truncated_bodies": 0,
         "truncated_candidates": 0,
         "flow_warnings": 6
       }
@@ -19936,8 +19930,8 @@
   ],
   "entry_review": {
     "output": "entry-review.tsv",
-    "sha256": "3eeaaf88292b90d4de92a53ec609102ed565f8a33c59d252ecf05873770cf524",
-    "rows": 162117,
+    "sha256": "0a0c9ff35921822d08d766fa8f03c9d175dee57af658ccfeed84fbadec07f975",
+    "rows": 161981,
     "baseline": "04a09b08142dfd478f6b8beeece816d7a11ea18f",
     "retries": 565
   }

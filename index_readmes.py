@@ -15,8 +15,9 @@ MARK = '<!-- index_readmes.py -->'
 FLOW = ('resolved', 'conditional', 'partial', 'unresolved', 'misidentified')
 ROLES = {
     'GD32_APP': ('采集输入、调度任务、处理车辆信号', '0x80112dc 0x8020204 0x8041988'),
-    'Linux': ('内核初始化、任务和驱动', '0xc07de6e6'),
-    'U-Boot': ('引导与硬件初始化', ''), 'eCos': ('实时任务与音频处理', ''),
+    'Linux': ('内核初始化、任务和驱动', '0xc07de6e6 0xc040d9e0 0xc040da44'),
+    'U-Boot': ('引导与硬件初始化', '0xf00040 0xf083a8 0xf2212c'),
+    'eCos': ('实时任务与音频处理', '0x2d00040 0x2e618fc 0x2e4c0d8'),
     'FLASH_DRIVER': ('闪存驱动', ''), 'Launcher': ('应用启动与服务初始化', '0x14c90 0x15c2c'),
     'libmcucommodule.so': ('MCU 通信及报文分派', '0x4796c 0x470e8 0x63d44'),
     'libvehiclesignalmodule.so': ('车辆属性映射与持久化', '0x3fe48 0x2db8c 0x303d2'),
@@ -135,7 +136,7 @@ def component(c, diag, pages, review):
     picks = list(dict.fromkeys(a for a in picks if a in written))[:3]
     names = Counter(r['name'] for r in rows + external)
     unique = {r['name']: a for a, r in written.items() if names[r['name']] == 1}
-    edges, notes, listing, missing = [], {}, [], []
+    edges, notes, listing, missing, rejected = [], {}, [], [], []
     prefix = str(base.relative_to(DATA))
     for r in rows + external:
         a, state = r['address'], r['status']
@@ -146,6 +147,14 @@ def component(c, diag, pages, review):
         review.discard(key)
         if state != 'written':
             require(state in ('failed', 'misidentified', 'external') and records and all(x['result'] == state for x in records), (prefix, a))
+            require('relative_path' not in r and 'sha256' not in r, (prefix, a))
+            if state == 'misidentified':
+                require(r.get('reason') and not r.get('truncated') and not r.get('unconfirmed'), (prefix, a))
+                if r.get('control_flow_warning'):
+                    require(r.get('flow_status') == state and r.get('flow_evidence'), (prefix, a))
+                    details['flow_warnings'] += 1
+                    flow[state] += 1
+                rejected.append([a, cell(r['name']), cell(r['reason'])])
             if state == 'failed':
                 details['stops_only'] += int(bool(r.get('truncated')))
                 missing.append([a, cell(r['name']), cell(records[0]['reason'])])
@@ -246,6 +255,8 @@ def component(c, diag, pages, review):
         pages[base].append('[跨组件电量链路与待验证项](../../../../battery-review.md)')
     if missing:
         pages[base].append(table(['无正文地址','名称','诊断依据'], missing))
+    if rejected:
+        pages[base].append(table(['误识别地址','原名称','排除依据'], rejected))
     return stats, sources, flow, role, idx['language']
 
 
@@ -300,8 +311,12 @@ def generate():
                   '用 `rg -n "待确认|截断|unresolved" -g README.md .` 找到待复核项。']
         if folder == ROOT:
             lines += ['[版本导航](firmware-decompiled/ae5-25/README.md) · [生成与校验工具](index_readmes.py)',
+                      '[主固件入口复核](firmware-decompiled/ae5-25/SW.1.01.15/firmware/recovery.md) · [诊断表](firmware-decompiled/function-diagnostics.tsv)',
+                      '“未确认”统计已有正文但功能尚未核实的项。“已解释”和“剩余疑点”只统计控制流警告。误识别地址保留在组件页和诊断表中。',
                       '[本轮复核结果](firmware-decompiled/review.md) · [电量链路](firmware-decompiled/battery-review.md) · [逐入口复查](firmware-decompiled/entry-review.tsv)',
                       '更新正文、组件索引、复查记录和总清单的摘要与计数后，在仓库根运行 `python3 index_readmes.py` 更新变化的页面，再运行 `python3 index_readmes.py --check`。']
+        if folder.name == 'firmware':
+            lines += ['[主固件入口复核与 DSP 载荷范围](recovery.md)']
         if folder == DATA:
             lines += ['[电量链路复核](battery-review.md) · [静态复核说明](review.md) · [入口和调用线索](entry-review.tsv)']
             lines += ['[组件清单](decompile-manifest.json) · [逐项诊断](function-diagnostics.tsv)',

@@ -4,13 +4,13 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 19,246 · 未确认 15,608 · 截断正文 31 · 无正文 6 · 候选 0 · 原始警告 475 · 已解释 0 · 剩余疑点 475
+正文 19,242 · 未确认 15,577 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 475 · 已解释 1 · 剩余疑点 474
 
-建议从 0xc07de6e6 → 0xc0408000 → 0xc040900c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0xc07de6e6 → 0xc040d9e0 → 0xc040da44 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
-[0xc0408000–0xc04250d0](#range-0) · [0xc042510c–0xc043f724](#range-1000) · [0xc043f74c–0xc0460754](#range-2000) · [0xc0460798–0xc048b6a8](#range-3000) · [0xc048b70c–0xc04abb48](#range-4000) · [0xc04abbb8–0xc04cf5ac](#range-5000) · [0xc04cf664–0xc04f77cc](#range-6000) · [0xc04f77f4–0xc051c33c](#range-7000) · [0xc051c484–0xc053cba0](#range-8000) · [0xc053cbb8–0xc055b718](#range-9000) · [0xc055bacc–0xc0585640](#range-10000) · [0xc0585654–0xc059fe24](#range-11000) · [0xc059fe70–0xc05ce52c](#range-12000) · [0xc05ce55c–0xc05f1f4c](#range-13000) · [0xc05f1f60–0xc06280d0](#range-14000) · [0xc06281a8–0xc064e43c](#range-15000) · [0xc064e574–0xc0688474](#range-16000) · [0xc068848c–0xc06be51c](#range-17000) · [0xc06be52c–0xc07ed8b4](#range-18000) · [0xc07ed964–0xc08321e4](#range-19000)
+[0xc0408000–0xc042510c](#range-0) · [0xc042520c–0xc043f74c](#range-1000) · [0xc043f7e8–0xc0460798](#range-2000) · [0xc04607ac–0xc048b70c](#range-3000) · [0xc048b860–0xc04abbb8](#range-4000) · [0xc04abbbc–0xc04cf664](#range-5000) · [0xc04cf684–0xc04f77f4](#range-6000) · [0xc04f781c–0xc051c484](#range-7000) · [0xc051c618–0xc053cb14](#range-8000) · [0xc053cba0–0xc055b6cc](#range-9000) · [0xc055b718–0xc05855e0](#range-10000) · [0xc0585640–0xc059fde0](#range-11000) · [0xc059fe24–0xc05ce508](#range-12000) · [0xc05ce52c–0xc05f1f24](#range-13000) · [0xc05f1f4c–0xc06280c4](#range-14000) · [0xc06280d0–0xc064e3ac](#range-15000) · [0xc064e43c–0xc0688418](#range-16000) · [0xc0688474–0xc06be50c](#range-17000) · [0xc06be51c–0xc07eda64](#range-18000) · [0xc07edb38–0xc07f3664](#range-19000)
 
 <a id="range-0"></a>
 
@@ -151,13 +151,12 @@
 | [0xc040d974](0xc040d974.c) | `ret_to_user_from_irq` | 功能未能确认；可见对 do\_work\_pending、local\_restart 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0xc040d9bc） .text Thumb，入口 ldr.w r1, \[sb\]。核对间接跳转目标及返回寄存器 |
 | [0xc040d97e](0xc040d97e.c) | `no_work_pending` | 功能未能确认；可见对 context\_tracking\_user\_enter、software\_udf 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0xc040d9bc） .text Thumb，入口 bl #0xc0460810。核对间接跳转目标及返回寄存器 |
 | [0xc040d9c4](0xc040d9c4.c) | `ret_from_fork` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0xc040d9d2） .text Thumb，入口 bl #0xc043451c。核对间接跳转目标及返回寄存器 |
-| [0xc040d9e0](0xc040d9e0.c) | `vector_swi` | 功能未能确认；vector\_swi 附近 0xc040da5e 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
-| [0xc040da44](0xc040da44.c) | `local_restart` | 功能未能确认；local\_restart 附近 0xc040da5e 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
-| [0xc040da82](0xc040da82.c) | `__sys_trace` | 功能未能确认；\_\_sys\_trace 附近 0xc040da98 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
+| [0xc040d9e0](0xc040d9e0.c) | `vector_swi` | 保存用户寄存器、状态和原始 r0，切换上下文后进入系统调用分派。 | 已确认（静态）、重点复核 | — |
+| [0xc040da44](0xc040da44.c) | `local_restart` | 按线程标志选择跟踪或普通分派，检查调用号后跳入系统调用表或 ARM 专用处理。 | 已确认（静态）、重点复核 | — |
+| [0xc040da82](0xc040da82.c) | `__sys_trace` | 跟踪系统调用入口，按跟踪返回的调用号重新装载参数或走跳过调用的返回路径。 | 已确认（静态）、重点复核 | — |
 | [0xc040dab6](0xc040dab6.c) | `__sys_trace_return_nosave` | 调用 enableIRQinterrupts 开启 IRQ 中断。 | 已注释 | — |
 | [0xc040dac0](0xc040dac0.c) | `__sys_trace_return` | 功能未能确认；可见对 syscall\_trace\_exit、ret\_to\_user 的调用。 | 待确认 | — |
-| [0xc040dae0](0xc040dae0.c) | `__cr_alignment` | 功能未能确认；内核对齐控制字紧邻系统调用表，需复核数据边界，正文不完整。 | 待确认、截断 | — |
-| [0xc040dae4](0xc040dae4.c) | `sys_call_table` | 功能未能确认；符号为系统调用表，起始字节与代码指针表一致，疑似误解为函数，正文不完整。 | 待确认、截断 | — |
+| [0xc040e124](0xc040e124.c) | `sys_syscall` | 剥去调用号中的 0x900000 位，排除 113 和越界编号后前移参数并尾跳系统调用表。 | 已确认（静态）、重点复核 | — |
 | [0xc040e150](0xc040e150.c) | `sys_sigreturn_wrapper` | 功能未能确认；可见对 sys\_sigreturn 的调用。 | 待确认 | — |
 | [0xc040e15a](0xc040e15a.c) | `sys_rt_sigreturn_wrapper` | 功能未能确认；可见对 sys\_rt\_sigreturn 的调用。 | 待确认 | — |
 | [0xc040e164](0xc040e164.c) | `sys_statfs64_wrapper` | 功能未能确认；可见对 sys\_statfs64 的调用。 | 待确认 | — |
@@ -1016,12 +1015,12 @@
 | [0xc0424ee4](0xc0424ee4.c) | `check_kill_permission` | 检查 kill\_permission。 | 已注释 | — |
 | [0xc0424f74](0xc0424f74.c) | `do_sigaltstack.constprop.0` | 功能未能确认；可见对 \_\_get\_user\_4、\_\_put\_user\_4 的调用。 | 待确认 | — |
 | [0xc04250d0](0xc04250d0.c) | `next_signal` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | — |
+| [0xc042510c](0xc042510c.c) | `dequeue_signal` | 功能未能确认；可见对 next\_signal、recalc\_sigpending 的调用。 | 待确认 | — |
 
 <a id="range-1000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0xc042510c](0xc042510c.c) | `dequeue_signal` | 功能未能确认；可见对 next\_signal、recalc\_sigpending 的调用。 | 待确认 | — |
 | [0xc042520c](0xc042520c.c) | `task_set_jobctl_pending` | 功能未能确认；可见对 software\_udf 的调用。 | 待确认 | — |
 | [0xc0425264](0xc0425264.c) | `task_clear_jobctl_trapping` | 功能未能确认；可见对 wake\_up\_bit 的调用。 | 待确认 | — |
 | [0xc0425280](0xc0425280.c) | `task_clear_jobctl_pending` | 功能未能确认；可见对 software\_udf、wake\_up\_bit 的调用。 | 待确认 | — |
@@ -2021,12 +2020,12 @@
 | [0xc043f664](0xc043f664.c) | `irq_forced_thread_fn` | 功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。 | 待确认 | — |
 | [0xc043f6d4](0xc043f6d4.c) | `irq_thread_fn` | 功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。 | 待确认 | — |
 | [0xc043f724](0xc043f724.c) | `wake_threads_waitq` | 功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。 | 待确认 | — |
+| [0xc043f74c](0xc043f74c.c) | `irq_thread_dtor` | 功能未能确认；可见对 kthread\_data、printk 的调用。 | 待确认 | — |
 
 <a id="range-2000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0xc043f74c](0xc043f74c.c) | `irq_thread_dtor` | 功能未能确认；可见对 kthread\_data、printk 的调用。 | 待确认 | — |
 | [0xc043f7e8](0xc043f7e8.c) | `irq_thread` | 功能未能确认；可见关闭和开启 IRQ 中断的操作。 | 待确认 | — |
 | [0xc043f8e4](0xc043f8e4.c) | `__disable_irq` | 功能未能确认；可见对 irq\_disable 的调用。 | 待确认 | — |
 | [0xc043f8f4](0xc043f8f4.c) | `__enable_irq` | 功能未能确认；可见对 warn\_slowpath\_fmt、irq\_enable 的调用。 | 待确认 | — |
@@ -3026,12 +3025,12 @@
 | [0xc046068c](0xc046068c.c) | `context_tracking_recursion_enter` | 功能未能确认；可见对 warn\_slowpath\_fmt 的调用。 | 待确认 | — |
 | [0xc04606dc](0xc04606dc.c) | `__context_tracking_enter` | 功能未能确认；可见对 warn\_slowpath\_null、context\_tracking\_recursion\_enter 的调用。 | 待确认 | — |
 | [0xc0460754](0xc0460754.c) | `__context_tracking_exit.part.0` | 功能未能确认；可见对 vtime\_account\_user 的调用。 | 待确认 | — |
+| [0xc0460798](0xc0460798.c) | `__context_tracking_exit` | 功能未能确认；可见对 context\_tracking\_recursion\_enter、\_\_context\_tracking\_exit\_part\_0 的调用。 | 待确认 | — |
 
 <a id="range-3000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0xc0460798](0xc0460798.c) | `__context_tracking_exit` | 功能未能确认；可见对 context\_tracking\_recursion\_enter、\_\_context\_tracking\_exit\_part\_0 的调用。 | 待确认 | — |
 | [0xc04607ac](0xc04607ac.c) | `context_tracking_exit.part.0` | 功能未能确认；可见对 disableIRQinterrupts、context\_tracking\_recursion\_enter 的调用。 | 待确认 | — |
 | [0xc04607c8](0xc04607c8.c) | `context_tracking_exit` | 功能未能确认；可见对 context\_tracking\_exit\_part\_0 的调用。 | 待确认 | — |
 | [0xc04607e4](0xc04607e4.c) | `context_tracking_enter` | 功能未能确认；可见对 disableIRQinterrupts、\_\_context\_tracking\_enter 的调用。 | 待确认 | — |
@@ -4031,12 +4030,12 @@
 | [0xc048b488](0xc048b488.c) | `__kmem_cache_release` | 功能未能确认；可见对 free\_percpu、kfree 的调用。 | 待确认 | — |
 | [0xc048b4a8](0xc048b4a8.c) | `__do_tune_cpucache` | 功能未能确认；可见关闭和开启 IRQ 中断的操作。 | 待确认 | — |
 | [0xc048b6a8](0xc048b6a8.c) | `enable_cpucache` | 启用 cpucache。 | 已注释 | — |
+| [0xc048b70c](0xc048b70c.c) | `__kmem_cache_create` | 功能未能确认；可见对 slab\_is\_available、calculate\_slab\_order 的调用。 | 待确认 | — |
 
 <a id="range-4000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0xc048b70c](0xc048b70c.c) | `__kmem_cache_create` | 功能未能确认；可见对 slab\_is\_available、calculate\_slab\_order 的调用。 | 待确认 | — |
 | [0xc048b860](0xc048b860.c) | `get_slabinfo` | 功能未能确认；可见关闭和开启 IRQ 中断的操作。 | 待确认 | — |
 | [0xc048b98c](0xc048b98c.c) | `slabinfo_show_stats` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xc048b990](0xc048b990.c) | `slabinfo_write` | 功能未能确认；可见对 CARRY4、arm\_copy\_from\_user 的调用。 | 待确认 | — |
@@ -4738,12 +4737,12 @@
 | [0xc04a4064](0xc04a4064.c) | `alloc_fdmem` | 功能未能确认；可见对 \_\_kmalloc、\_\_vmalloc 的调用。 | 待确认 | — |
 | [0xc04a409c](0xc04a409c.c) | `alloc_fdtable` | 功能未能确认；可见对 LZCOUNT、kmem\_cache\_alloc 的调用。 | 待确认 | — |
 | [0xc04a4130](0xc04a4130.c) | `copy_fd_bitmaps` | 复制 fd\_bitmaps。 | 已注释 | — |
-| [0xc04a41b8](0xc04a41b8.c) | `__fget` | 功能未能确认；\_\_fget 附近 0xc04a41dc 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
+| [0xc04a41b8](0xc04a41b8.c) | `__fget` | 按描述符取文件，过滤指定模式，尝试原子增加非零引用计数。若计数已降至零则重新查表。 | 已确认（静态）、重点复核 | — |
 | [0xc04a421c](0xc04a421c.c) | `fget` | 将调用转交给 \_\_fget。 | 已注释 | — |
 | [0xc04a4224](0xc04a4224.c) | `fget_raw` | 将调用转交给 \_\_fget。 | 已注释 | — |
 | [0xc04a4228](0xc04a4228.c) | `do_dup2` | 功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。 | 待确认 | — |
 | [0xc04a4310](0xc04a4310.c) | `expand_files` | 功能未能确认；可见对 alloc\_fdtable、synchronize\_sched 的调用。 | 待确认 | — |
-| [0xc04a4424](0xc04a4424.c) | `__fget_light` | 功能未能确认；\_\_fget\_light 附近 0xc04a444c 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
+| [0xc04a4424](0xc04a4424.c) | `__fget_light` | 文件表独占时直接按描述符查询并过滤模式。共享时委托 \_\_fget，成功后将返回值最低位置一以标记需释放引用。 | 已确认（静态）、重点复核 | — |
 | [0xc04a4474](0xc04a4474.c) | `__fdget` | 将调用转交给 \_\_fget\_light。 | 已注释 | — |
 | [0xc04a447c](0xc04a447c.c) | `dup_fd` | 功能未能确认；可见对 kmem\_cache\_alloc、\_\_init\_waitqueue\_head 的调用。 | 待确认 | — |
 | [0xc04a4644](0xc04a4644.c) | `get_files_struct` | 功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。 | 待确认 | — |
@@ -4762,8 +4761,8 @@
 | [0xc04a4a20](0xc04a4a20.c) | `set_close_on_exec` | 设置 close\_on\_exec。 | 已注释 | — |
 | [0xc04a4aa0](0xc04a4aa0.c) | `get_close_on_exec` | 读取 close\_on\_exec。 | 已注释 | — |
 | [0xc04a4ad4](0xc04a4ad4.c) | `replace_fd` | 功能未能确认；可见对 \_\_close\_fd、expand\_files 的调用。 | 待确认 | — |
-| [0xc04a4b30](0xc04a4b30.c) | `sys_dup3` | 功能未能确认；sys\_dup3 附近 0xc04a4b8c 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
-| [0xc04a4bd0](0xc04a4bd0.c) | `sys_dup2` | 功能未能确认；sys\_dup2 附近 0xc04a4c00 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
+| [0xc04a4b30](0xc04a4b30.c) | `sys_dup3` | 检查复制标志和目标描述符上限，扩展文件表后复查源槽，最后交给 do\_dup2。扩表返回 -24 时转换为 -9。 | 已确认（静态）、重点复核 | — |
+| [0xc04a4bd0](0xc04a4bd0.c) | `sys_dup2` | 不同描述符以零标志调用 sys\_dup3。描述符相同时只验证原槽，存在则返回原号，否则返回 -9。 | 已确认（静态）、重点复核 | — |
 | [0xc04a4c18](0xc04a4c18.c) | `sys_dup` | 功能未能确认；可见对 \_\_fget、get\_unused\_fd\_flags 的调用。 | 待确认 | — |
 | [0xc04a4c5c](0xc04a4c5c.c) | `f_dupfd` | 功能未能确认；可见对 \_\_alloc\_fd、HintPreloadData 的调用。 | 待确认 | — |
 | [0xc04a4cc4](0xc04a4cc4.c) | `find_filesystem` | 查找 filesystem。 | 已注释 | — |
@@ -5036,12 +5035,12 @@
 | [0xc04aba0c](0xc04aba0c.c) | `wb_start_writeback.part.0` | 功能未能确认；可见对 kmem\_cache\_alloc、wb\_wakeup 的调用。 | 待确认 | — |
 | [0xc04aba60](0xc04aba60.c) | `writeback_single_inode` | 功能未能确认；可见对 warn\_slowpath\_null、\_\_inode\_wait\_for\_writeback 的调用。 | 待确认 | — |
 | [0xc04abb48](0xc04abb48.c) | `write_inode_now` | 写入 inode\_now。 | 已注释 | — |
+| [0xc04abbb8](0xc04abbb8.c) | `sync_inode` | 功能未能确认；可见对 warn\_slowpath\_null、\_\_inode\_wait\_for\_writeback 的调用。 | 待确认 | — |
 
 <a id="range-5000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0xc04abbb8](0xc04abbb8.c) | `sync_inode` | 功能未能确认；可见对 warn\_slowpath\_null、\_\_inode\_wait\_for\_writeback 的调用。 | 待确认 | — |
 | [0xc04abbbc](0xc04abbbc.c) | `sync_inode_metadata` | 功能未能确认；可见对 mmioset、writeback\_single\_inode 的调用。 | 待确认 | — |
 | [0xc04abbe4](0xc04abbe4.c) | `wb_start_writeback` | 功能未能确认；可见对 wb\_start\_writeback\_part\_0 的调用。 | 待确认 | — |
 | [0xc04abbf4](0xc04abbf4.c) | `wb_start_background_writeback` | 功能未能确认；可见对 mod\_delayed\_work\_on、\_\_local\_bh\_enable\_ip 的调用。 | 待确认 | — |
@@ -5490,7 +5489,7 @@
 | [0xc04bcc00](0xc04bcc00.c) | `put_reqs_available` | 功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。 | 待确认 | — |
 | [0xc04bcc4c](0xc04bcc4c.c) | `refill_reqs_available` | 功能未能确认；可见对 \_\_aeabi\_uidivmod、put\_reqs\_available 的调用。 | 待确认 | — |
 | [0xc04bcc7c](0xc04bcc7c.c) | `get_reqs_available` | 读取 reqs\_available。 | 已注释 | — |
-| [0xc04bcce0](0xc04bcce0.c) | `lookup_ioctx` | 功能未能确认；lookup\_ioctx 附近 0xc04bcd12 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
+| [0xc04bcce0](0xc04bcce0.c) | `lookup_ioctx` | 从用户地址读取异步 I/O 上下文编号，核对当前地址空间的槽位和原始句柄，再按引用模式取得对象。 | 已确认（静态）、重点复核 | — |
 | [0xc04bcd7c](0xc04bcd7c.c) | `free_ioctx_users` | 功能未能确认；可见关闭和开启 IRQ 中断的操作。 | 待确认 | — |
 | [0xc04bcdf8](0xc04bcdf8.c) | `kill_ioctx` | 功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。 | 待确认 | — |
 | [0xc04bce80](0xc04bce80.c) | `free_ioctx_reqs` | 功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。 | 待确认 | — |
@@ -5564,9 +5563,9 @@
 | [0xc04c035c](0xc04c035c.c) | `fcntl_setlease` | 功能未能确认；可见对 vfs\_setlease、lease\_alloc 的调用。 | 待确认 | — |
 | [0xc04c03d0](0xc04c03d0.c) | `sys_flock` | 功能未能确认；可见对 \_\_fdget、locks\_alloc\_lock 的调用。 | 待确认 | — |
 | [0xc04c04d4](0xc04c04d4.c) | `fcntl_getlk` | 功能未能确认；可见对 \_\_memzero、arm\_copy\_from\_user 的调用。 | 待确认 | — |
-| [0xc04c060c](0xc04c060c.c) | `fcntl_setlk` | 功能未能确认；fcntl\_setlk 附近 0xc04c06c0 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
+| [0xc04c060c](0xc04c060c.c) | `fcntl_setlk` | 复制 16 字节锁参数并转换为 POSIX 锁，处理等待和 OFD 命令。加锁成功后若描述符已指向其他文件，撤销本次锁并返回 -9。 | 已确认（静态）、重点复核 | — |
 | [0xc04c0768](0xc04c0768.c) | `fcntl_getlk64` | 功能未能确认；可见对 \_\_memzero、arm\_copy\_from\_user 的调用。 | 待确认 | — |
-| [0xc04c0888](0xc04c0888.c) | `fcntl_setlk64` | 功能未能确认；fcntl\_setlk64 附近 0xc04c093c 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
+| [0xc04c0888](0xc04c0888.c) | `fcntl_setlk64` | 复制 32 字节锁参数并转换为 POSIX 锁，处理等待和 OFD 命令。加锁成功后若描述符已指向其他文件，撤销本次锁并返回 -9。 | 已确认（静态）、重点复核 | — |
 | [0xc04c09e4](0xc04c09e4.c) | `locks_remove_file` | 功能未能确认；可见对 locks\_remove\_posix、locks\_remove\_flock 的调用。 | 待确认 | — |
 | [0xc04c0a88](0xc04c0a88.c) | `show_fd_locks` | 显示 fd\_locks。 | 已注释 | — |
 | [0xc04c0ad0](0xc04c0ad0.c) | `total_mapping_size` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | — |
@@ -5779,16 +5778,16 @@
 | [0xc04c8694](0xc04c8694.c) | `proc_lookupfd_common` | 功能未能确认；可见对 get\_pid\_task、HintPreloadData 的调用。 | 待确认 | — |
 | [0xc04c8754](0xc04c8754.c) | `proc_lookupfd` | 将调用转交给 proc\_lookupfd\_common。 | 已注释 | — |
 | [0xc04c8760](0xc04c8760.c) | `proc_lookupfdinfo` | 将调用转交给 proc\_lookupfd\_common。 | 已注释 | — |
-| [0xc04c876c](0xc04c876c.c) | `proc_fd_link` | 功能未能确认；proc\_fd\_link 附近 0xc04c87bc 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
-| [0xc04c87fc](0xc04c87fc.c) | `tid_fd_revalidate` | 功能未能确认；tid\_fd\_revalidate 附近 0xc04c882c 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
+| [0xc04c876c](0xc04c876c.c) | `proc_fd_link` | 解析 /proc 下的描述符链接，取目标任务文件表并复制文件路径。以 path\_get 固定路径引用，槽缺失返回 -2。 | 已确认（静态）、重点复核 | — |
+| [0xc04c87fc](0xc04c87fc.c) | `tid_fd_revalidate` | 重新校验 /proc 的描述符项，依据任务和文件状态刷新 inode 的属主及符号链接模式。查找标志含 0x40 时返回 -10。 | 已确认（静态）、重点复核 | — |
 | [0xc04c88f0](0xc04c88f0.c) | `proc_fd_instantiate` | 功能未能确认；可见对 proc\_pid\_make\_inode、d\_set\_d\_op 的调用。 | 待确认 | — |
 | [0xc04c8954](0xc04c8954.c) | `proc_fdinfo_instantiate` | 功能未能确认；可见对 proc\_pid\_make\_inode、d\_set\_d\_op 的调用。 | 待确认 | — |
-| [0xc04c89a0](0xc04c89a0.c) | `proc_readfd_common` | 功能未能确认；proc\_readfd\_common 附近 0xc04c8a04 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
+| [0xc04c89a0](0xc04c89a0.c) | `proc_readfd_common` | 枚举 /proc 的 fd 与 fdinfo 目录。先输出点项，再用目录位置减二作为描述符，跳过空槽，缓冲不足时保留当前游标。 | 已确认（静态）、重点复核 | — |
 | [0xc04c8b04](0xc04c8b04.c) | `proc_readfd` | 将调用转交给 proc\_readfd\_common。 | 已注释 | — |
 | [0xc04c8b10](0xc04c8b10.c) | `proc_readfdinfo` | 将调用转交给 proc\_readfd\_common。 | 已注释 | — |
 | [0xc04c8b1c](0xc04c8b1c.c) | `proc_fd_permission` | 功能未能确认；可见对 generic\_permission、pid\_task 的调用。 | 待确认 | — |
 | [0xc04c8b58](0xc04c8b58.c) | `seq_fdinfo_open` | 将调用转交给 single\_open。 | 已注释 | — |
-| [0xc04c8b68](0xc04c8b68.c) | `seq_show` | 功能未能确认；seq\_show 附近 0xc04c8bbc 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
+| [0xc04c8b68](0xc04c8b68.c) | `seq_show` | 生成 /proc 的 fdinfo 内容，输出偏移、合入关闭执行位的标志、挂载编号和锁信息。缓冲未满时调用文件专用回调。 | 已确认（静态）、重点复核 | — |
 | [0xc04c8c70](0xc04c8c70.c) | `tty_drivers_open` | 将调用转交给 seq\_open。 | 已注释 | — |
 | [0xc04c8c80](0xc04c8c80.c) | `show_tty_range` | 显示 tty\_range。 | 已注释 | — |
 | [0xc04c8dc8](0xc04c8dc8.c) | `show_tty_driver` | 显示 tty\_driver。 | 已注释 | — |
@@ -6041,12 +6040,12 @@
 | [0xc04cf560](0xc04cf560.c) | `configfs_get_name` | 功能未能确认；可见对 software\_udf 的调用。 | 待确认 | — |
 | [0xc04cf580](0xc04cf580.c) | `configfs_drop_dentry` | 功能未能确认；可见对 \_\_d\_drop、simple\_unlink 的调用。 | 待确认 | — |
 | [0xc04cf5ac](0xc04cf5ac.c) | `configfs_hash_and_remove` | 功能未能确认；可见对 down\_write、configfs\_get\_name 的调用。 | 待确认 | — |
+| [0xc04cf664](0xc04cf664.c) | `configfs_release` | 功能未能确认；可见对 module\_put、free\_pages 的调用。 | 待确认 | — |
 
 <a id="range-6000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0xc04cf664](0xc04cf664.c) | `configfs_release` | 功能未能确认；可见对 module\_put、free\_pages 的调用。 | 待确认 | — |
 | [0xc04cf684](0xc04cf684.c) | `__configfs_open_file` | 功能未能确认；可见对 kmem\_cache\_alloc、down\_read 的调用。 | 待确认 | — |
 | [0xc04cf7b8](0xc04cf7b8.c) | `configfs_open_file` | 将调用转交给 \_\_configfs\_open\_file。 | 已注释 | — |
 | [0xc04cf7bc](0xc04cf7bc.c) | `configfs_open_bin_file` | 将调用转交给 \_\_configfs\_open\_file。 | 已注释 | — |
@@ -7046,12 +7045,12 @@
 | [0xc04f76f4](0xc04f76f4.c) | `nval_list` | 功能未能确认；可见对 yaffs\_do\_endian\_s32、SBORROW4 的调用。 | 待确认 | — |
 | [0xc04f77bc](0xc04f77bc.c) | `nval_hasvalues` | 功能未能确认；可见对 nval\_used 的调用。 | 待确认 | — |
 | [0xc04f77cc](0xc04f77cc.c) | `yaffs_load_attribs` | 功能未能确认。 | 待确认 | — |
+| [0xc04f77f4](0xc04f77f4.c) | `yaffs_load_attribs_oh` | 功能未能确认。 | 待确认 | — |
 
 <a id="range-7000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0xc04f77f4](0xc04f77f4.c) | `yaffs_load_attribs_oh` | 功能未能确认。 | 待确认 | — |
 | [0xc04f781c](0xc04f781c.c) | `yaffs_load_current_time` | 功能未能确认；YAFFS的载入路径（yaffs\_load\_current\_time），调用 current\_kernel\_time64。 | 待确认 | — |
 | [0xc04f783c](0xc04f783c.c) | `yaffs_attribs_init` | 功能未能确认；YAFFS的初始化路径（yaffs\_attribs\_init），调用 current\_kernel\_time64。 | 待确认 | — |
 | [0xc04f7860](0xc04f7860.c) | `yaffs_set_attribs` | 功能未能确认；YAFFS的设置路径（yaffs\_set\_attribs），调用 yaffs\_resize\_file、yaffs\_update\_oh。 | 待确认 | — |
@@ -8051,12 +8050,12 @@
 | [0xc051c2b0](0xc051c2b0.c) | `blk_rq_bio_prep` | 功能未能确认；可见对 bio\_phys\_segments 的调用。 | 待确认 | — |
 | [0xc051c2f8](0xc051c2f8.c) | `init_request_from_bio` | 初始化 request\_from\_bio。 | 已注释 | — |
 | [0xc051c33c](0xc051c33c.c) | `blk_flush_plug_list` | 功能未能确认；块设备的刷新路径（blk\_flush\_plug\_list），调用 blk\_mq\_flush\_plug\_list、list\_sort、software\_udf。 | 待确认 | — |
+| [0xc051c484](0xc051c484.c) | `blk_queue_bio` | 功能未能确认；块设备的入队路径（blk\_queue\_bio），调用 blk\_queue\_split、blk\_attempt\_plug\_merge、elv\_merge。 | 待确认 | — |
 
 <a id="range-8000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0xc051c484](0xc051c484.c) | `blk_queue_bio` | 功能未能确认；块设备的入队路径（blk\_queue\_bio），调用 blk\_queue\_split、blk\_attempt\_plug\_merge、elv\_merge。 | 待确认 | — |
 | [0xc051c618](0xc051c618.c) | `blk_finish_plug` | 功能未能确认；可见对 blk\_flush\_plug\_list 的调用。 | 待确认 | — |
 | [0xc051c648](0xc051c648.c) | `blk_poll` | 功能未能确认；块设备的轮询路径（blk\_poll），调用 blk\_flush\_plug\_list。 | 待确认 | — |
 | [0xc051c734](0xc051c734.c) | `blk_queue_free_tags` | 功能未能确认。 | 待确认 | — |
@@ -8547,7 +8546,9 @@
 | [0xc052ba60](0xc052ba60.c) | `_change_bit` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
 | [0xc052ba90](0xc052ba90.c) | `arm_clear_user` | 功能未能确认；检查 uVar2 与掩码 2 按位与的结果是否为零。 | 待确认 | — |
 | [0xc052bb08](0xc052bb08.c) | `_clear_bit` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
+| [0xc052bb38](0xc052bb38.c) | `arm_copy_from_user` | 从用户空间按块复制到内核，处理目标对齐、跨字拼接和尾字节。正常返回 0，访存异常返回尚未写入的字节数。 | 已确认（静态）、重点复核 | — |
 | [0xc052bfa0](0xc052bfa0.c) | `copy_page` | 复制 page。 | 已注释 | — |
+| [0xc052c010](0xc052c010.c) | `arm_copy_to_user` | 从内核按块复制到用户空间，处理目标对齐、跨字拼接和尾字节。正常返回 0，访存异常返回尚未写入的字节数。 | 已确认（静态）、重点复核 | — |
 | [0xc052c464](0xc052c464.c) | `__csum_ipv6_magic` | 功能未能确认；可见检测 32 位加法进位的操作。 | 待确认 | — |
 | [0xc052c4f4](0xc052c4f4.c) | `FUN_c052c4f4` | 功能未能确认；检查 param\_1 与掩码 1 按位与的结果是否为零。 | 待确认 | — |
 | [0xc052c518](0xc052c518.c) | `csum_partial` | 功能未能确认；可见检测 32 位加法进位的操作。 | 待确认 | — |
@@ -8567,10 +8568,10 @@
 | [0xc052cf34](0xc052cf34.c) | `_find_next_zero_bit_le` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | — |
 | [0xc052cf5c](0xc052cf5c.c) | `_find_first_bit_le` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | — |
 | [0xc052cf7c](0xc052cf7c.c) | `_find_next_bit_le` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | — |
-| [0xc052cfbc](0xc052cfbc.c) | `__get_user_1` | 功能未能确认；\_\_get\_user\_1 附近 0xc052cfca 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
-| [0xc052cfd8](0xc052cfd8.c) | `__get_user_2` | 功能未能确认；\_\_get\_user\_2 附近 0xc052cfe6 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
-| [0xc052cff4](0xc052cff4.c) | `__get_user_4` | 功能未能确认；\_\_get\_user\_4 附近 0xc052d002 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
-| [0xc052d010](0xc052d010.c) | `__get_user_8` | 功能未能确认；\_\_get\_user\_8 附近 0xc052d01e 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
+| [0xc052cfbc](0xc052cfbc.c) | `__get_user_1` | 检查地址加 0 的进位与末地址上界，按 1 字节读取用户数据到r2。越界或异常返回 -14，并清零r2。 | 已确认（静态）、重点复核 | — |
+| [0xc052cfd8](0xc052cfd8.c) | `__get_user_2` | 检查地址加 1 的进位与末地址上界，按 2 字节读取用户数据到r2。越界或异常返回 -14，并清零r2。 | 已确认（静态）、重点复核 | — |
+| [0xc052cff4](0xc052cff4.c) | `__get_user_4` | 检查地址加 3 的进位与末地址上界，按 4 字节读取用户数据到r2。越界或异常返回 -14，并清零r2。 | 已确认（静态）、重点复核 | — |
+| [0xc052d010](0xc052d010.c) | `__get_user_8` | 检查地址加 7 的进位与末地址上界，按 8 字节读取用户数据到r2、r3。越界或异常返回 -14，并清零r2、r3。 | 已确认（静态）、重点复核 | — |
 | [0xc052d02c](0xc052d02c.c) | `__get_user_bad8` | 直接返回常量 0xfffffff2。 | 已注释 | — |
 | [0xc052d030](0xc052d030.c) | `__get_user_bad` | 直接返回常量 0xfffffff2。 | 已注释 | — |
 | [0xc052d068](0xc052d068.c) | `__raw_readsb` | 功能未能确认；检查 uVar15 与掩码 0xf 按位与的结果是否为零。 | 待确认 | — |
@@ -8593,10 +8594,10 @@
 | [0xc052de60](0xc052de60.c) | `mmioset` | 功能未能确认；检查 \_\_n 与掩码 0x20 按位与的结果是否为零。 | 待确认 | — |
 | [0xc052df1c](0xc052df1c.c) | `__memzero` | 功能未能确认；检查 param\_2 与掩码 0x20 按位与的结果是否为零。 | 待确认 | — |
 | [0xc052df98](0xc052df98.c) | `__muldi3` | 功能未能确认；可见检测 32 位加法进位的操作。 | 待确认 | — |
-| [0xc052dfd4](0xc052dfd4.c) | `__put_user_1` | 功能未能确认；\_\_put\_user\_1 附近 0xc052dfe4 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
-| [0xc052dff0](0xc052dff0.c) | `__put_user_2` | 功能未能确认；\_\_put\_user\_2 附近 0xc052e000 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
-| [0xc052e00c](0xc052e00c.c) | `__put_user_4` | 功能未能确认；\_\_put\_user\_4 附近 0xc052e01c 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
-| [0xc052e028](0xc052e028.c) | `__put_user_8` | 功能未能确认；\_\_put\_user\_8 附近 0xc052e038 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
+| [0xc052dfd4](0xc052dfd4.c) | `__put_user_1` | 检查地址加 0 的进位与末地址上界，按 1 字节写入用户数据，值来自r2。越界或异常返回 -14。 | 已确认（静态）、重点复核 | — |
+| [0xc052dff0](0xc052dff0.c) | `__put_user_2` | 检查地址加 1 的进位与末地址上界，按 2 字节写入用户数据，值来自r2。越界或异常返回 -14。 | 已确认（静态）、重点复核 | — |
+| [0xc052e00c](0xc052e00c.c) | `__put_user_4` | 检查地址加 3 的进位与末地址上界，按 4 字节写入用户数据，值来自r2。越界或异常返回 -14。 | 已确认（静态）、重点复核 | — |
+| [0xc052e028](0xc052e028.c) | `__put_user_8` | 检查地址加 7 的进位与末地址上界，按 8 字节写入用户数据，值来自r2、r3。越界或异常返回 -14。 | 已确认（静态）、重点复核 | — |
 | [0xc052e046](0xc052e046.c) | `__put_user_bad` | 直接返回常量 0xfffffff2。 | 已注释 | — |
 | [0xc052e04c](0xc052e04c.c) | `_set_bit` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
 | [0xc052e080](0xc052e080.c) | `strchr` | 查找字符串中的字符。 | 已注释 | — |
@@ -9055,12 +9056,12 @@
 | [0xc053ca04](0xc053ca04.c) | `rhashtable_walk_stop` | 功能未能确认；可见将 0 写入 param\_1 偏移 4 处的操作。 | 待确认 | — |
 | [0xc053ca38](0xc053ca38.c) | `rhashtable_jhash2` | 功能未能确认；检查条件 param\_2 &lt; 4。 | 待确认 | — |
 | [0xc053cb14](0xc053cb14.c) | `rhashtable_lookup_one` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
-| [0xc053cba0](0xc053cba0.c) | `bucket_table_free` | 功能未能确认；可见对 kvfree 的调用。 | 待确认 | — |
 
 <a id="range-9000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
+| [0xc053cba0](0xc053cba0.c) | `bucket_table_free` | 功能未能确认；可见对 kvfree 的调用。 | 待确认 | — |
 | [0xc053cbb8](0xc053cbb8.c) | `bucket_table_free_rcu` | 将调用转交给 bucket\_table\_free。 | 已注释 | — |
 | [0xc053cbbc](0xc053cbbc.c) | `rhashtable_free_and_destroy` | 功能未能确认；可见对 cancel\_work\_sync、mutex\_lock 的调用。 | 待确认 | — |
 | [0xc053cc50](0xc053cc50.c) | `rhashtable_destroy` | 将调用转交给 rhashtable\_free\_and\_destroy。 | 已注释 | — |
@@ -10052,7 +10053,7 @@
 | [0xc055a3d8](0xc055a3d8.c) | `vt_waitactive` | 功能未能确认；可见对 disableIRQinterrupts、SBORROW4 的调用。 | 待确认 | — |
 | [0xc055a49c](0xc055a49c.c) | `reset_vc` | 重置 vc。 | 已注释 | — |
 | [0xc055a4ec](0xc055a4ec.c) | `complete_change_console` | 功能未能确认；可见对 redraw\_screen、do\_blank\_screen 的调用。 | 待确认 | — |
-| [0xc055a584](0xc055a584.c) | `vt_ioctl` | 功能未能确认；vt\_ioctl 的内核分支仍截断，需核实汇编边界，正文不完整。 | 待确认、截断 | — |
+| [0xc055a584](0xc055a584.c) | `vt_ioctl` | 分派虚拟终端控制命令。补回允许路径中 0x560f 的控制台选择、模式更新和进程引用替换，保留原有权限分支及参数复制错误处理。 | 已确认（静态）、重点复核 | — |
 | [0xc055b538](0xc055b538.c) | `vc_SAK` | 功能未能确认；可见对 console\_lock、\_\_do\_SAK 的调用。 | 待确认 | — |
 | [0xc055b55c](0xc055b55c.c) | `change_console` | 功能未能确认；可见对 kill\_pid、reset\_vc 的调用。 | 待确认 | — |
 | [0xc055b5c8](0xc055b5c8.c) | `vt_move_to_console` | 功能未能确认；可见对 console\_lock、console\_unlock 的调用。 | 待确认 | — |
@@ -10060,12 +10061,12 @@
 | [0xc055b648](0xc055b648.c) | `vcs_open` | 功能未能确认；可见对 console\_lock、vc\_cons\_allocated 的调用。 | 待确认 | — |
 | [0xc055b670](0xc055b670.c) | `vcs_vc` | 功能未能确认；可见对 is\_console\_locked、warn\_slowpath\_null 的调用。 | 待确认 | — |
 | [0xc055b6cc](0xc055b6cc.c) | `vcs_size` | 功能未能确认；可见对 is\_console\_locked、warn\_slowpath\_null 的调用。 | 待确认 | — |
-| [0xc055b718](0xc055b718.c) | `vcs_write` | 功能未能确认；可见对 \_\_get\_free\_pages、console\_lock 的调用。 | 待确认 | — |
 
 <a id="range-10000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
+| [0xc055b718](0xc055b718.c) | `vcs_write` | 功能未能确认；可见对 \_\_get\_free\_pages、console\_lock 的调用。 | 待确认 | — |
 | [0xc055bacc](0xc055bacc.c) | `vcs_read` | 功能未能确认；可见对 \_\_get\_free\_pages、console\_lock 的调用。 | 待确认 | — |
 | [0xc055bdf0](0xc055bdf0.c) | `vcs_lseek` | 功能未能确认；可见对 console\_lock、vcs\_size 的调用。 | 待确认 | — |
 | [0xc055be38](0xc055be38.c) | `vcs_notifier` | 功能未能确认；可见对 \_\_wake\_up、kill\_fasync 的调用。 | 待确认 | — |
@@ -11065,12 +11066,12 @@
 | [0xc0585560](0xc0585560.c) | `driver_sysfs_remove` | 功能未能确认；可见对 sysfs\_remove\_link 的调用。 | 待确认 | — |
 | [0xc0585588](0xc0585588.c) | `wait_for_device_probe` | 功能未能确认；可见对 flush\_work、async\_synchronize\_full 的调用。 | 待确认 | — |
 | [0xc05855e0](0xc05855e0.c) | `__device_attach_async_helper` | 功能未能确认；可见对 mutex\_lock、\_\_pm\_runtime\_resume 的调用。 | 待确认 | — |
-| [0xc0585640](0xc0585640.c) | `driver_attach` | 将调用转交给 bus\_for\_each\_dev。 | 已注释 | — |
 
 <a id="range-11000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
+| [0xc0585640](0xc0585640.c) | `driver_attach` | 将调用转交给 bus\_for\_each\_dev。 | 已注释 | — |
 | [0xc0585654](0xc0585654.c) | `driver_deferred_probe_trigger.part.0` | 功能未能确认；可见对 mutex\_lock、HintPreloadData 的调用。 | 待确认 | — |
 | [0xc05856cc](0xc05856cc.c) | `deferred_probe_initcall` | 功能未能确认；可见对 driver\_deferred\_probe\_trigger\_part\_0、flush\_work 的调用。 | 待确认 | — |
 | [0xc05856ec](0xc05856ec.c) | `driver_allows_async_probing.part.0` | 功能未能确认。 | 待确认 | — |
@@ -12070,12 +12071,12 @@
 | [0xc059fc1c](0xc059fc1c.c) | `sd_config_discard` | 功能未能确认；可见对 blk\_queue\_max\_discard\_sectors 的调用。 | 待确认 | — |
 | [0xc059fd24](0xc059fd24.c) | `provisioning_mode_store` | 功能未能确认；可见对 capable、strcmp 的调用。 | 待确认 | — |
 | [0xc059fde0](0xc059fde0.c) | `manage_start_stop_store` | 功能未能确认；可见对 capable、kstrtobool 的调用。 | 待确认 | — |
-| [0xc059fe24](0xc059fe24.c) | `allow_restart_store` | 功能未能确认；可见对 capable、kstrtobool 的调用。 | 待确认 | — |
 
 <a id="range-12000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
+| [0xc059fe24](0xc059fe24.c) | `allow_restart_store` | 功能未能确认；可见对 capable、kstrtobool 的调用。 | 待确认 | — |
 | [0xc059fe70](0xc059fe70.c) | `sd_rescan` | 将调用转交给 revalidate\_disk。 | 已注释 | — |
 | [0xc059fe7c](0xc059fe7c.c) | `sd_set_flush_flag` | 功能未能确认；可见对 blk\_queue\_write\_cache 的调用。 | 待确认 | — |
 | [0xc059fe9c](0xc059fe9c.c) | `cache_type_store` | 功能未能确认；可见对 strncmp、strlen 的调用。 | 待确认 | — |
@@ -13075,12 +13076,12 @@
 | [0xc05ce46c](0xc05ce46c.c) | `usb_stor_euscsi_init` | 功能未能确认；USB 设备的初始化路径（usb\_stor\_euscsi\_init），调用 usb\_stor\_control\_msg。 | 待确认 | — |
 | [0xc05ce494](0xc05ce494.c) | `usb_stor_ucr61s2b_init` | 功能未能确认；USB 设备的初始化路径（usb\_stor\_ucr61s2b\_init），调用 \_\_memzero、builtin\_strncpy、usb\_stor\_bulk\_transfer\_buf。 | 待确认 | — |
 | [0xc05ce508](0xc05ce508.c) | `usb_stor_huawei_e220_init` | 功能未能确认；USB 设备的初始化路径（usb\_stor\_huawei\_e220\_init），调用 usb\_stor\_control\_msg。 | 待确认 | — |
-| [0xc05ce52c](0xc05ce52c.c) | `sierra_get_swoc_info` | 将调用转交给 usb\_control\_msg。 | 已注释 | — |
 
 <a id="range-13000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
+| [0xc05ce52c](0xc05ce52c.c) | `sierra_get_swoc_info` | 将调用转交给 usb\_control\_msg。 | 已注释 | — |
 | [0xc05ce55c](0xc05ce55c.c) | `show_truinst` | 显示 truinst。 | 已注释 | — |
 | [0xc05ce61c](0xc05ce61c.c) | `sierra_set_ms_mode.constprop.0` | 将调用转交给 usb\_control\_msg。 | 已注释 | — |
 | [0xc05ce648](0xc05ce648.c) | `sierra_ms_init` | 功能未能确认；可见对 scsi\_get\_host\_dev、kmem\_cache\_alloc 的调用。 | 待确认 | — |
@@ -14080,12 +14081,12 @@
 | [0xc05f1af8](0xc05f1af8.c) | `__cpufreq_driver_target` | 功能未能确认；可见对 cpufreq\_table\_index\_unsorted、printk 的调用。 | 待确认 | — |
 | [0xc05f1ef0](0xc05f1ef0.c) | `cpufreq_generic_suspend` | 功能未能确认；可见对 \_\_cpufreq\_driver\_target、printk 的调用。 | 待确认 | — |
 | [0xc05f1f24](0xc05f1f24.c) | `cpufreq_driver_target` | 功能未能确认；可见对 down\_write、\_\_cpufreq\_driver\_target 的调用。 | 待确认 | — |
-| [0xc05f1f4c](0xc05f1f4c.c) | `disable_cpufreq` | 禁用 cpufreq。 | 已注释 | — |
 
 <a id="range-14000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
+| [0xc05f1f4c](0xc05f1f4c.c) | `disable_cpufreq` | 禁用 cpufreq。 | 已注释 | — |
 | [0xc05f1f60](0xc05f1f60.c) | `cpufreq_suspend` | 功能未能确认；可见对 down\_write、up\_write 的调用。 | 待确认 | — |
 | [0xc05f200c](0xc05f200c.c) | `cpufreq_resume` | 功能未能确认；可见对 printk、down\_write 的调用。 | 待确认 | — |
 | [0xc05f20e0](0xc05f20e0.c) | `cpufreq_init_governor` | 功能未能确认；可见对 cpufreq\_fallback\_governor、printk 的调用。 | 待确认 | — |
@@ -15085,12 +15086,12 @@
 | [0xc0628048](0xc0628048.c) | `unregister_netdev` | 注销 netdev。 | 已注释 | — |
 | [0xc0628060](0xc0628060.c) | `unregister_netdevice_many.part.0` | 功能未能确认；可见对 rollback\_registered\_many 的调用。 | 待确认 | — |
 | [0xc06280c4](0xc06280c4.c) | `unregister_netdevice_many` | 注销 netdevice\_many。 | 已注释 | — |
-| [0xc06280d0](0xc06280d0.c) | `netif_rx_internal` | 功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。 | 待确认 | — |
 
 <a id="range-15000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
+| [0xc06280d0](0xc06280d0.c) | `netif_rx_internal` | 功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。 | 待确认 | — |
 | [0xc06281a8](0xc06281a8.c) | `dev_forward_skb` | 功能未能确认；可见对 \_\_dev\_forward\_skb、netif\_rx\_internal 的调用。 | 待确认 | — |
 | [0xc06281bc](0xc06281bc.c) | `netif_rx` | 功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。 | 待确认 | — |
 | [0xc06281c0](0xc06281c0.c) | `netif_rx_ni` | 功能未能确认；可见对 netif\_rx\_internal、do\_softirq 的调用。 | 待确认 | — |
@@ -15887,7 +15888,7 @@
 | [0xc064625c](0xc064625c.c) | `netlink_walk_start` | 功能未能确认；可见对 rhashtable\_walk\_enter、rhashtable\_walk\_start 的调用。 | 待确认 | — |
 | [0xc0646288](0xc0646288.c) | `__netlink_seq_next` | 功能未能确认；可见对 rhashtable\_walk\_next、rhashtable\_walk\_stop 的调用。 | 待确认 | — |
 | [0xc06462cc](0xc06462cc.c) | `netlink_seq_next` | 功能未能确认；可见对 \_\_netlink\_seq\_next 的调用。 | 待确认 | — |
-| [0xc06462dc](0xc06462dc.c) | `netlink_create` | 功能未能确认；netlink\_create 附近 0xc0646304 存在 Thumb CSDB 编码，当前解码仍有停止指令，正文不完整。 | 待确认、截断 | — |
+| [0xc06462dc](0xc06462dc.c) | `netlink_create` | 创建 Netlink 套接字，限制套接字类型和协议号，按需请求协议模块，持有模块引用后创建并登记回调。创建失败释放引用。 | 已确认（静态）、重点复核 | — |
 | [0xc0646478](0xc0646478.c) | `deferred_put_nlk_sk` | 功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。 | 待确认 | — |
 | [0xc06464e4](0xc06464e4.c) | `netlink_has_listeners` | 功能未能确认；可见对 software\_udf 的调用。 | 待确认 | — |
 | [0xc0646538](0xc0646538.c) | `netlink_seq_start` | 功能未能确认；可见对 netlink\_walk\_start、\_\_netlink\_seq\_next 的调用。 | 待确认 | — |
@@ -16090,12 +16091,12 @@
 | [0xc064e38c](0xc064e38c.c) | `tcp_mt_check` | 功能未能确认；检查 bVar1 与掩码 0xf0 按位与的结果是否为零。 | 待确认 | — |
 | [0xc064e39c](0xc064e39c.c) | `udp_mt_check` | 功能未能确认；检查 bVar1 与掩码 0xfc 按位与的结果是否为零。 | 待确认 | — |
 | [0xc064e3ac](0xc064e3ac.c) | `udp_mt` | 功能未能确认；可见对 skb\_copy\_bits 的调用。 | 待确认 | — |
-| [0xc064e43c](0xc064e43c.c) | `tcp_mt` | 功能未能确认；可见对 skb\_copy\_bits 的调用。 | 待确认 | — |
 
 <a id="range-16000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
+| [0xc064e43c](0xc064e43c.c) | `tcp_mt` | 功能未能确认；可见对 skb\_copy\_bits 的调用。 | 待确认 | — |
 | [0xc064e574](0xc064e574.c) | `mark_tg` | 功能未能确认。 | 待确认 | — |
 | [0xc064e594](0xc064e594.c) | `mark_mt` | 功能未能确认。 | 待确认 | — |
 | [0xc064e5b4](0xc064e5b4.c) | `classify_tg` | 功能未能确认。 | 待确认 | — |
@@ -17095,12 +17096,12 @@
 | [0xc06882cc](0xc06882cc.c) | `inet_diag_rcv_msg_compat` | 功能未能确认；可见对 SUB41、inet\_diag\_cmd\_exact 的调用。 | 待确认 | — |
 | [0xc0688394](0xc0688394.c) | `inet_diag_handler_cmd` | 功能未能确认；可见对 inet\_diag\_cmd\_exact、nla\_find 的调用。 | 待确认 | — |
 | [0xc0688418](0xc0688418.c) | `tcp_diag_get_info` | 功能未能确认；可见对 tcp\_get\_info 的调用。 | 待确认 | — |
-| [0xc0688474](0xc0688474.c) | `tcp_diag_dump_one` | 将调用转交给 inet\_diag\_dump\_one\_icsk。 | 已注释 | — |
 
 <a id="range-17000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
+| [0xc0688474](0xc0688474.c) | `tcp_diag_dump_one` | 将调用转交给 inet\_diag\_dump\_one\_icsk。 | 已注释 | — |
 | [0xc068848c](0xc068848c.c) | `tcp_diag_dump` | 将调用转交给 inet\_diag\_dump\_icsk。 | 已注释 | — |
 | [0xc06884b0](0xc06884b0.c) | `bictcp_recalc_ssthresh` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x328 处的操作。 | 待确认 | — |
 | [0xc06884f8](0xc06884f8.c) | `bictcp_undo_cwnd` | 功能未能确认。 | 待确认 | — |
@@ -18100,12 +18101,12 @@
 | [0xc06be4f4](0xc06be4f4.c) | `eafnosupport_ipv6_dst_lookup` | 直接返回常量 0xffffff9f。 | 已注释 | — |
 | [0xc06be4fc](0xc06be4fc.c) | `register_inet6addr_notifier` | 注册 inet6addr\_notifier。 | 已注释 | — |
 | [0xc06be50c](0xc06be50c.c) | `unregister_inet6addr_notifier` | 注销 inet6addr\_notifier。 | 已注释 | — |
-| [0xc06be51c](0xc06be51c.c) | `inet6addr_notifier_call_chain` | 将调用转交给 atomic\_notifier\_call\_chain。 | 已注释 | — |
 
 <a id="range-18000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
+| [0xc06be51c](0xc06be51c.c) | `inet6addr_notifier_call_chain` | 将调用转交给 atomic\_notifier\_call\_chain。 | 已注释 | — |
 | [0xc06be52c](0xc06be52c.c) | `in6_dev_finish_destroy` | 功能未能确认；可见对 warn\_slowpath\_null、disableIRQinterrupts 的调用。 | 待确认 | — |
 | [0xc06be5c0](0xc06be5c0.c) | `in6_dev_finish_destroy_rcu` | 功能未能确认；可见对 kfree、free\_percpu 的调用。 | 待确认 | — |
 | [0xc06be5e8](0xc06be5e8.c) | `__ipv6_addr_type` | 功能未能确认；检查条件 param\_1\[2\] != 0。 | 待确认 | — |
@@ -18496,9 +18497,6 @@
 | [0xc06cee38](0xc06cee38.c) | `cpu_idle_poll` | 功能未能确认；可见开启 IRQ 中断的操作。 | 待确认 | — |
 | [0xc06cee6c](0xc06cee6c.c) | `default_idle_call` | 功能未能确认；可见对 enableIRQinterrupts、arch\_cpu\_idle 的调用。 | 待确认 | — |
 | [0xc06cee88](0xc06cee88.c) | `c06cee8c` | 功能未能确认；可见对 disableIRQinterrupts、qdisc\_reset 的调用。 | 待确认 | — |
-| [0xc07559e8](0xc07559e8.c) | `FUN_c07559e8` | 功能未能确认；位于内核正文及初始化代码范围外，需排除静态数据，正文不完整。 | 待确认、截断 | — |
-| [0xc076e224](0xc076e224.c) | `FUN_c076e224` | 功能未能确认；位于内核正文及初始化代码范围外，需排除静态数据，正文不完整。 | 待确认、截断 | — |
-| [0xc0789b2c](0xc0789b2c.c) | `FUN_c0789b2c` | 功能未能确认；位于内核正文及初始化代码范围外，需排除静态数据，正文不完整。 | 待确认、截断 | — |
 | [0xc07de2e0](0xc07de2e0.c) | `__mmap_switched` | 在内存映射切换后整理启动数据，将控制权交给 start\_kernel。 | 已注释 | — |
 | [0xc07de340](0xc07de340.c) | `set_reset_devices` | 设置 reset\_devices。 | 已注释 | — |
 | [0xc07de34e](0xc07de34e.c) | `debug_kernel` | 功能未能确认；可见将 10 写入 DAT\_c080a5e8 的操作。 | 待确认 | — |
@@ -19106,13 +19104,13 @@
 | [0xc07ed800](0xc07ed800.c) | `hidraw_init` | 功能未能确认；可见对 alloc\_chrdev\_region、printk 的调用。 | 待确认 | — |
 | [0xc07ed89e](0xc07ed89e.c) | `hid_generic_init` | 将调用转交给 \_\_hid\_register\_driver。 | 已注释 | — |
 | [0xc07ed8b4](0xc07ed8b4.c) | `ashmem_init` | 功能未能确认；可见对 kmem\_cache\_create、printk 的调用。 | 待确认 | — |
+| [0xc07ed964](0xc07ed964.c) | `logger_init` | 功能未能确认；可见对 vmalloc、kmem\_cache\_alloc 的调用。 | 待确认 | — |
+| [0xc07eda64](0xc07eda64.c) | `binder_init` | 功能未能确认；可见对 debugfs\_create\_dir、misc\_register 的调用。 | 待确认 | — |
 
 <a id="range-19000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0xc07ed964](0xc07ed964.c) | `logger_init` | 功能未能确认；可见对 vmalloc、kmem\_cache\_alloc 的调用。 | 待确认 | — |
-| [0xc07eda64](0xc07eda64.c) | `binder_init` | 功能未能确认；可见对 debugfs\_create\_dir、misc\_register 的调用。 | 待确认 | — |
 | [0xc07edb38](0xc07edb38.c) | `sensors_init` | 功能未能确认；可见对 \_\_class\_create 的调用。 | 待确认 | — |
 | [0xc07edb60](0xc07edb60.c) | `sock_init` | 功能未能确认；可见对 net\_sysctl\_init、skb\_init 的调用。 | 待确认 | — |
 | [0xc07edbd8](0xc07edbd8.c) | `proto_init` | 将调用转交给 register\_pernet\_subsys。 | 已注释 | — |
@@ -19355,5 +19353,3 @@
 | [0xc07f3644](0xc07f3644.c) | `init_reserve_notifier` | 当前伪代码仅见 return 0，未见其他操作，实际返回约定待核。 | 已注释 | — |
 | [0xc07f3648](0xc07f3648.c) | `_einittext` | 功能未能确认；可见对 misc\_deregister、kfree 的调用。 | 待确认 | — |
 | [0xc07f3664](0xc07f3664.c) | `FUN_c07f3664` | 功能未能确认；可见对 sp\_bootup\_prot\_remove\_sysfs、misc\_deregister 的调用。 | 待确认 | — |
-| [0xc08210d0](0xc08210d0.c) | `FUN_c08210d0` | 功能未能确认；位于内核正文及初始化代码范围外，需排除静态数据，正文不完整。 | 待确认、截断 | unresolved 跳转目标未完全恢复（0xc08211a4、0xc08211a8） .text ARM，入口 andeq r0, r0, sl。比较末端指令与相邻入口 |
-| [0xc08321e4](0xc08321e4.c) | `FUN_c08321e4` | 功能未能确认；位于内核正文及初始化代码范围外，需排除静态数据，正文不完整。 | 待确认、截断 | — |
