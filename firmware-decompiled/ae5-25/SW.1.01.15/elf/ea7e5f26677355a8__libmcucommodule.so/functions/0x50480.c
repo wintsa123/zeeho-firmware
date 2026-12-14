@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mcucom_set_system_send、ManualupdateCustomizeSoundEffectsProcess 的调用。
+// 功能：按 500 字节分段装入音效缓存，首段重置游标并启动发送，后续比较已缓存与已发送字节数，等待状态机推进或退出。
 // 名称：SplitSignalChunkSoundEffectHandleData
 // 地址：0x50480
 // 组件：libmcucommodule.so

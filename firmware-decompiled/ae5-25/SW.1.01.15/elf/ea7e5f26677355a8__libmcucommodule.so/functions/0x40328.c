@@ -1,4 +1,4 @@
-// 功能：Rule1：关闭 CurrentDialog。
+// 功能：Rule1 关闭当前弹窗时先把计数置 10，再调用当前对象的超时方法。
 // 名称：closeCurrentDialog
 // 地址：0x40328
 // 组件：libmcucommodule.so

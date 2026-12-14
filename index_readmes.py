@@ -249,34 +249,6 @@ def component(c, diag, pages, review):
     return stats, sources, flow, role, idx['language']
 
 
-def archive_pages(pages):
-    archive = DATA / 'ae5-25/WS.2.11'
-    counts = Counter()
-    for path, dirs, files in os.walk(archive, topdown=False):
-        folder = Path(path)
-        rows = []
-        for name in sorted(dirs):
-            count = counts[folder / name]
-            counts[folder] += count
-            rows.append([f'[{cell(name)}]({name}/README.md)', str(count), '—'])
-        for name in sorted(files):
-            if name == 'README.md':
-                continue
-            require(name.endswith('.c'), folder / name)
-            digest = hashlib.sha256((folder / name).read_bytes()).hexdigest()
-            rows.append([f'[{cell(name)}]({name})', '1', digest])
-            counts[folder] += 1
-        pages[folder] = [f'# AE5i · WS.2.11 · {folder.name if folder != archive else "归档"}',
-                         '[上级目录](../README.md)',
-                         f'收录 {counts[folder]} 份归档文件，来自 `ae5-25` 的 `fc986bbadcc`。按文件保留旧版伪代码，独立于 SW.1.01.15 的逐函数统计。',
-                         '用 `rg -n "FUNCTION |/\\* 0x" -g "*.c" .` 定位入口。表中摘要对应归档文件。',
-                         table(['子目录或文件', '文件数', 'SHA-256'], rows)]
-    require(counts[archive] == 477, 'WS.2.11 归档文件不完整')
-    for folder in (ROOT, DATA, archive.parent):
-        link = os.path.relpath(archive / 'README.md', folder)
-        pages[folder].insert(1, f'[WS.2.11 归档 · {counts[archive]} 份文件]({link})。下表仅统计原厂 SW.1.01.15。')
-
-
 def generate():
     m = json.loads((DATA/'decompile-manifest.json').read_bytes())
     diag = diagnostics(m)
@@ -316,9 +288,9 @@ def generate():
     for folder, dirs in children.items():
         title = GROUP.get(folder.name, folder.name)
         if folder == ROOT:
-            title = 'AE5i 固件，仅供学习，不做任何买卖。'
+            title = 'AE5i 原厂固件，仅供学习，不做任何买卖。'
         if folder == DATA:
-            title = 'AE5i 反编译索引'
+            title = 'AE5i 原厂反编译索引'
         lines = [f'# {title}', summary(stats[folder])]
         if folder != ROOT:
             lines.insert(1, '[上级目录](../README.md)')
@@ -343,7 +315,6 @@ def generate():
                          *[str(stats[d][key]) for key in FIELDS]])
         lines.insert(5,table(['目录','职责或入口线索',*LABELS],rows))
         pages[folder] = lines
-    archive_pages(pages)
     return pages
 
 

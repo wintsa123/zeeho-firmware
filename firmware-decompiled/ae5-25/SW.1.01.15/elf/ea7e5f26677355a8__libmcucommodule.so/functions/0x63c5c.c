@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、QWeakPointer 的调用。
+// 功能：改绑 QObject 弱引用，目标控制块变化时增加新引用并递减旧引用，必要时回收旧控制块，空目标清除关联。
 // 名称：assign<QObject>
 // 地址：0x63c5c
 // 组件：libmcucommodule.so

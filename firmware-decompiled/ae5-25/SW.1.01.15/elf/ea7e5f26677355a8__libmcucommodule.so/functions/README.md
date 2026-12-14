@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,986 · 未确认 143 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
+正文 1,986 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
 
 建议从 0x4796c → 0x470e8 → 0x63d44 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -1046,7 +1046,7 @@
 | [0x2fd80](0x2fd80.c) | `MCUCOMModule::mcucom_signal_camera_status` | 通过过程链接表转发对 MCUCOMModule::mcucom\_signal\_camera\_status 的调用。 | 已注释 | — |
 | [0x2fd8c](0x2fd8c.c) | `MCUCOMModule::MCUCOM_SIGNAL_LAMP_SYS_FAULT` | 通过过程链接表转发对 MCUCOMModule::MCUCOM\_SIGNAL\_LAMP\_SYS\_FAULT 的调用。 | 已注释 | — |
 | [0x2fd98](0x2fd98.c) | `MCUCOMModule::MCUCOM_SIGNAL_BUZZER_SHORT_CIRCUIT` | 通过过程链接表转发对 MCUCOMModule::MCUCOM\_SIGNAL\_BUZZER\_SHORT\_CIRCUIT 的调用。 | 已注释 | — |
-| [0x2fda8](0x2fda8.c) | `entry` | 功能未能确认；可见对 std::ios\_base::Init::Init、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x2fda8](0x2fda8.c) | `entry` | 初始化 0x99968 的 C++ 流对象，并把其析构函数及本库句柄登记到退出回调。 | 已确认（静态）、重点复核 | — |
 | [0x2fde0](0x2fde0.c) | `FUN_0002fde0` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x2fe04](0x2fe04.c) | `FUN_0002fe04` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2fe30](0x2fe30.c) | `FUN_0002fe30` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -1054,38 +1054,38 @@
 | [0x2fea4](0x2fea4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2fea8](0x2fea8.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Destruct` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x2feaa](0x2feaa.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Construct` | 在调用方提供的存储中构造 Qt 元类型实例。 | 已注释 | — |
-| [0x2feec](0x2feec.c) | `QtPrivate::ConverterFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::convert` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x2feec](0x2feec.c) | `QtPrivate::ConverterFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::convert` | 把字节向量包装为 Qt 顺序迭代接口，输出中保存源地址、类型号 0x25 和大小、寻址、移动及销毁等回调。 | 已确认（静态）、重点复核 | — |
 | [0x2ff64](0x2ff64.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::equal` | 返回表达式 \*(int \*)\*param\_1 == \*(int \*)\*param\_2 的值。 | 已注释 | — |
 | [0x2ff74](0x2ff74.c) | `QtMetaTypePrivate::QSequentialIterableImpl::sizeImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 返回表达式 \*(int \*)((int)param\_1 + 4) - \*(int \*)param\_1 的值。 | 已注释 | — |
-| [0x2ff7c](0x2ff7c.c) | `QtMetaTypePrivate::QSequentialIterableImpl::getImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 功能未能确认；可见将 param\_3 写入 this 偏移 8 处的操作。 | 待确认 | — |
+| [0x2ff7c](0x2ff7c.c) | `QtMetaTypePrivate::QSequentialIterableImpl::getImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 为当前字节迭代位置组装三字记录，在 +4 写迭代器所指地址，两侧保存调用方传入的类型和标志。 | 已确认（静态）、重点复核 | — |
 | [0x2ff8a](0x2ff8a.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::assign` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x2ffa0](0x2ffa0.c) | `QtMetaTypePrivate::QSequentialIterableImpl::moveToEndImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x2ffb2](0x2ffb2.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
-| [0x2ffba](0x2ffba.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::destroy` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
-| [0x2ffc4](0x2ffc4.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002fff4） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
-| [0x30020](0x30020.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int),QtPrivate::List<int>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00030054） .text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段 |
-| [0x30080](0x30080.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int,int),QtPrivate::List<int,int>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x000300b8） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
-| [0x300e4](0x300e4.c) | `QtPrivate::QSlotObject<void(BaseRule::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00030114） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x2ffba](0x2ffba.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::destroy` | 销毁字节向量的迭代器包装对象，空指针直接返回，未释放容器数据。 | 已确认（静态）、重点复核 | — |
+| [0x2ffc4](0x2ffc4.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(),QtPrivate::List<>,void>::impl` | DialogControl 的无参槽分派。操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员指针并写回布尔结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0002fff4） 0x2fff4 按槽 +0xc 的最低位选择直接地址或虚表偏移。0x3fc40 连接的超时槽为 0x3ff60 |
+| [0x30020](0x30020.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int),QtPrivate::List<int>,void>::impl` | DialogControl 的单整数槽分派。操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员指针并写回布尔结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00030054） 0x30054 按槽 +0xc 的最低位选择直接地址或虚表偏移。0x3003e 取得参数数组第 1 项，0x30048 读取整数 |
+| [0x30080](0x30080.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int,int),QtPrivate::List<int,int>,void>::impl` | DialogControl 的双整数槽分派。操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员指针并写回布尔结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000300b8） 0x300b8 按槽 +0xc 的最低位选择直接地址或虚表偏移。0x300ac 取得参数数组第 1、2 项，0x300b0 和 0x300b4 取值 |
+| [0x300e4](0x300e4.c) | `QtPrivate::QSlotObject<void(BaseRule::*)(),QtPrivate::List<>,void>::impl` | BaseRule 的无参槽分派。操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员指针并写回布尔结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00030114） 0x30114 按槽 +0xc 的最低位选择直接地址或虚表偏移。0x31774 的定时连接保存 0x40 和 1，按规则类型转到 0x405fc 或 0x40e0c |
 | [0x30140](0x30140.c) | `FUN_00030140` | 将 \*param\_1 + param\_2 写入 \*param\_1。 | 已注释 | — |
 | [0x30148](0x30148.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::advance` | 将调用转交给 FUN\_00030140。 | 已注释 | — |
-| [0x3014e](0x3014e.c) | `QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 功能未能确认；函数体调用了 FUN\_00030140。 | 待确认 | — |
+| [0x3014e](0x3014e.c) | `QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 从字节向量首指针开始，经 0x30140 累加索引字节数，返回对应元素地址。 | 已确认（静态）、重点复核 | — |
 | [0x30162](0x30162.c) | `QtMetaTypePrivate::QSequentialIterableImpl::moveToBeginImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x30174](0x30174.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Create` | 为 Qt 元类型实例创建存储并初始化。 | 已注释 | — |
 | [0x301c0](0x301c0.c) | `QtPrivate::RefCount::ref` | 尝试获取 Qt 共享引用，计数为零时失败，-1 时直接成功，其余计数用独占访问循环原子加一并返回真。 | 已确认（静态）、重点复核 | — |
-| [0x301e2](0x301e2.c) | `QtPrivate::RefCount::deref` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
+| [0x301e2](0x301e2.c) | `QtPrivate::RefCount::deref` | 对 Qt 共享数据减引用，零直接返回假，静态值 -1 返回真，普通引用通过独占写重试并返回递减后是否非零。 | 已确认（静态）、重点复核 | — |
 | [0x3020c](0x3020c.c) | `QByteArray::~QByteArray` | 析构 QByteArray 对象。 | 已注释 | — |
-| [0x30226](0x30226.c) | `QString::fromUtf8` | 功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。 | 待确认 | — |
+| [0x30226](0x30226.c) | `QString::fromUtf8` | 为非空且长度为 -1 的 UTF-8 输入先计算字节数，再转交 fromUtf8\_helper 构造结果字符串。 | 已确认（静态）、重点复核 | — |
 | [0x30246](0x30246.c) | `QString::QString` | 构造 QString 对象。 | 已注释 | — |
-| [0x30268](0x30268.c) | `QString::arg` | 功能未能确认；可见对 QString::arg 的调用。 | 待确认 | — |
+| [0x30268](0x30268.c) | `QString::arg` | 将有符号整数以算术右移补齐高字，保留宽度、进制及填充字符后调用 QString::arg 的宽整数重载。 | 已确认（静态）、重点复核 | — |
 | [0x30288](0x30288.c) | `QString::~QString` | 析构 QString 对象。 | 已注释 | — |
 | [0x302a2](0x302a2.c) | `QString::operator=` | QString：执行赋值操作。 | 已注释 | — |
-| [0x302c6](0x302c6.c) | `FUN_000302c6` | 功能未能确认；可见对 QString、QListData::dispose 的调用。 | 待确认 | — |
+| [0x302c6](0x302c6.c) | `FUN_000302c6` | 从尾向前遍历列表有效区，析构每个非空节点的字符串并释放节点，最后释放列表数据块。 | 已确认（静态）、重点复核 | — |
 | [0x302fe](0x302fe.c) | `QString::operator!=` | QString：比较两个值是否不同。 | 已注释 | — |
 | [0x30320](0x30320.c) | `QMetaTypeId<QtMetaTypePrivate::QSequentialIterableImpl>::qt_metatype_id` | 按规范化类型名向 Qt 元类型系统注册类型，取得信号和槽传参使用的类型编号。 | 已注释 | — |
 | [0x303ac](0x303ac.c) | `QDebug::maybeSpace` | 检查调试流的自动空格标志，启用时追加一个空格并返回当前流。 | 已注释 | — |
-| [0x303c0](0x303c0.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
-| [0x303d4](0x303d4.c) | `QDebug::operator<<` | 功能未能确认；可见对 QString::fromUtf8、QString 的调用。 | 待确认 | — |
-| [0x30408](0x30408.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
+| [0x303c0](0x303c0.c) | `QDebug::operator<<` | 把有符号整数送入内部 QTextStream，随后由 maybeSpace 根据日志格式补空格。 | 已确认（静态）、重点复核 | — |
+| [0x303d4](0x303d4.c) | `QDebug::operator<<` | 把零结尾文本按 UTF-8 转成临时 QString，写入调试流后析构临时对象并处理间隔。 | 已确认（静态）、重点复核 | — |
+| [0x30408](0x30408.c) | `QDebug::operator<<` | 先后写入双引号、QString 内容和闭合双引号，再处理调试输出间隔。 | 已确认（静态）、重点复核 | — |
 | [0x3042c](0x3042c.c) | `QDebug::operator<<` | 将底层文本流交给传入的操作函数，随后返回当前调试流。 | 已注释 | — |
 | [0x30438](0x30438.c) | `DIALOG_INFO::DIALOG_INFO` | 构造 DIALOG\_INFO 对象。 | 已注释 | — |
 | [0x30464](0x30464.c) | `DialogControl::createDialog` | DialogControl：创建 Dialog。 | 已注释 | — |
@@ -1108,13 +1108,13 @@
 | [0x31b0a](0x31b0a.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(std::vector<unsigned_char,std::allocator<unsigned_char>>),QtPrivate::List<std::vector<unsigned_char,std::allocator<unsigned_char>>>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | — |
 | [0x31b84](0x31b84.c) | `QTypedArrayData<unsigned_char>::deallocate` | 将调用转交给 QArrayData::deallocate。 | 已注释 | — |
 | [0x31b8c](0x31b8c.c) | `QVector<unsigned_char>::~QVector` | 析构 QVector 对象。 | 已注释 | — |
-| [0x31ba2](0x31ba2.c) | `QList<DIALOG_INFO>::detach_helper` | 功能未能确认；可见对 QListData::detach、DIALOG\_INFO::DIALOG\_INFO 的调用。 | 待确认 | — |
-| [0x31c40](0x31c40.c) | `QList<DIALOG_INFO>::detach` | 功能未能确认；可见对 QListData::detach、DIALOG\_INFO::DIALOG\_INFO 的调用。 | 待确认 | — |
+| [0x31ba2](0x31ba2.c) | `QList<DIALOG_INFO>::detach_helper` | 分离弹窗列表存储，逐项分配并复制 DIALOG\_INFO，递减旧块引用，最后一个引用释放时转到 0x302c6。 | 已确认（静态）、重点复核 | — |
+| [0x31c40](0x31c40.c) | `QList<DIALOG_INFO>::detach` | 检查弹窗列表的共享计数，按无符号数大于 1 时携带原容量尾跳到分离助手，否则直接返回。 | 已确认（静态）、重点复核 | — |
 | [0x31c50](0x31c50.c) | `QList<DIALOG_INFO>::operator[]` | QList：按下标访问元素。 | 已注释 | — |
 | [0x31c68](0x31c68.c) | `QList<DIALOG_INFO>::removeAt` | QList：移除 At。 | 已注释 | — |
 | [0x31ca8](0x31ca8.c) | `DialogControl::checkMAITIANDialog` | DialogControl：检查 MAITIANDialog。 | 已注释 | — |
-| [0x31d24](0x31d24.c) | `QVector<unsigned_char>::reallocData` | 功能未能确认；可见对 QArrayData::allocate、qBadAlloc 的调用。 | 待确认 | — |
-| [0x31df8](0x31df8.c) | `FUN_00031df8` | 功能未能确认；可见对 QArrayData::allocate、reallocData 的调用。 | 待确认 | — |
+| [0x31d24](0x31d24.c) | `QVector<unsigned_char>::reallocData` | 调整字节向量长度和容量。零容量改用共享空块，可原地增长时对新增区清零，另行分配时复制旧内容并释放旧引用。 | 已确认（静态）、重点复核 | — |
+| [0x31df8](0x31df8.c) | `FUN_00031df8` | 按索引写入胎压组合向量的单个字节。共享时先分离存储，再通过数据偏移定位元素。 | 已确认（静态）、重点复核 | — |
 | [0x31e34](0x31e34.c) | `QtPrivate::ValueTypeIsMetaType<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::registerConverter` | ValueTypeIsMetaType：注册 Converter。 | 已注释 | — |
 | [0x31ebc](0x31ebc.c) | `QMetaTypeId<std::vector<unsigned_char,std::allocator<unsigned_char>>>::qt_metatype_id` | 按规范化类型名向 Qt 元类型系统注册类型，取得信号和槽传参使用的类型编号。 | 已注释 | — |
 | [0x31fe4](0x31fe4.c) | `DialogControl::bindMcuModule` | 首次取得 MCU 实例并连接通知，建立 1000 毫秒定时器。已绑定且当前弹窗编号非负时复制记录并重新发出显示通知。 | 已确认（静态）、重点复核 | — |
@@ -1235,72 +1235,72 @@
 | [0x3ff60](0x3ff60.c) | `DialogControl::slots_customizeKeyFeedbackTimeout` | 按键反馈超时后清除对象 +0x7c 的掩码，使后来的状态通知跳过 0x88 弹窗请求。 | 已确认（静态）、重点复核 | — |
 | [0x40078](0x40078.c) | `DialogControl::slots_sound_update` | 声音更新状态为零时隐藏 0x56，否则传空字符串请求显示同一编号。 | 已确认（静态）、重点复核 | — |
 | [0x401ec](0x401ec.c) | `DialogControl::slots_CustomDialog` | 收到自定义弹窗通知后以空字符串请求编号 0x74、子项 0，实际展示由公共弹窗逻辑决定。 | 已确认（静态）、重点复核 | — |
-| [0x40328](0x40328.c) | `Rule1::closeCurrentDialog` | Rule1：关闭 CurrentDialog。 | 已注释 | unresolved 跳转目标未完全恢复（0x00040330） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x40328](0x40328.c) | `Rule1::closeCurrentDialog` | Rule1 关闭当前弹窗时先把计数置 10，再调用当前对象的超时方法。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00040330） 0x40330 经虚表 +0x40 尾跳。0x403cc 安装的 Rule1 表 0x97bd8 对应 0x405fc |
 | [0x40332](0x40332.c) | `Rule1::dialogTime` | 直接返回常量 1000。 | 已注释 | — |
-| [0x40338](0x40338.c) | `Rule1::changePriority` | 功能未能确认；可见将 2 写入 param\_1 偏移 4 处的操作。 | 待确认 | — |
+| [0x40338](0x40338.c) | `Rule1::changePriority` | 修改特定弹窗的两级排序值。编号 0 写入 2、10，编号 0x18 写入 2、9，其余保持原样。 | 已确认（静态）、重点复核 | — |
 | [0x40354](0x40354.c) | `Rule1::~Rule1` | 析构 Rule1 对象。 | 已注释 | — |
 | [0x40374](0x40374.c) | `Rule1::~Rule1` | 析构 Rule1 对象。 | 已注释 | — |
-| [0x40386](0x40386.c) | `FUN_00040386` | 功能未能确认；可见对 QString 的调用。 | 待确认 | — |
-| [0x403a8](0x403a8.c) | `FUN_000403a8` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
+| [0x40386](0x40386.c) | `FUN_00040386` | 逆序清理指针区间中的弹窗节点，逐个析构字符串并释放非空节点，不负责释放外层列表。 | 已确认（静态）、重点复核 | — |
+| [0x403a8](0x403a8.c) | `FUN_000403a8` | 从列表头取首尾索引换算成节点地址，调用 0x40386 清空区间后释放列表头。 | 已确认（静态）、重点复核 | — |
 | [0x403cc](0x403cc.c) | `Rule1::Rule1` | 构造 Rule1 对象。 | 已注释 | — |
 | [0x403f0](0x403f0.c) | `DIALOG_INFO::operator=` | DIALOG\_INFO：执行赋值操作。 | 已注释 | — |
 | [0x4041a](0x4041a.c) | `QList<DIALOG_INFO>::node_copy` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x4046e](0x4046e.c) | `QList<DIALOG_INFO>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、node\_copy 的调用。 | 待确认 | — |
+| [0x4046e](0x4046e.c) | `QList<DIALOG_INFO>::detach_helper_grow` | 分离并扩展弹窗列表，两段复制保留插入位置前后的节点，旧块引用归零后释放。 | 已确认（静态）、重点复核 | — |
 | [0x40530](0x40530.c) | `QList<DIALOG_INFO>::append` | QList：在末尾追加内容。 | 已注释 | — |
-| [0x40598](0x40598.c) | `Rule1::reassignDialog` | 功能未能确认；可见对 DialogControl::showDialog、append 的调用。 | 待确认 | — |
-| [0x405fc](0x405fc.c) | `Rule1::dialogTimeOver` | 功能未能确认；Rule1 dialogTimeOver 中可见停止定时器。 | 待确认 | — |
-| [0x406f8](0x406f8.c) | `Rule2::closeCurrentDialog` | Rule2：关闭 CurrentDialog。 | 已注释 | unresolved 跳转目标未完全恢复（0x000406fc） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0x40700](0x40700.c) | `Rule2::dialogTime` | 功能未能确认；可见将 3000 写入 DAT\_00099900 的操作。 | 待确认 | — |
+| [0x40598](0x40598.c) | `Rule1::reassignDialog` | Rule1 按编号合并请求。队列中已有同号则覆盖，当前同号则刷新显示，其余追加到待显示列表。 | 已确认（静态）、重点复核 | — |
+| [0x405fc](0x405fc.c) | `Rule1::dialogTimeOver` | Rule1 每次超时增加计数。空队列累计到 10 停表并清空当前编号，有候选时按两级排序值择优，更高优先级可提前切换。 | 已确认（静态）、重点复核 | — |
+| [0x406f8](0x406f8.c) | `Rule2::closeCurrentDialog` | Rule2 关闭当前弹窗时直接转到本规则的超时处理，不预置 Rule1 的计数。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000406fc） 0x406fc 经虚表 +0x40 尾跳。0x407c4 安装的 Rule2 表 0x97c30 对应 0x40e0c |
+| [0x40700](0x40700.c) | `Rule2::dialogTime` | Rule2 根据当前弹窗决定时长，控制器 +0x24 非零取 86400000，否则类型 6 取 3000，其他取 10000，写到 0x99900 并返回。 | 已确认（静态）、重点复核 | — |
 | [0x40748](0x40748.c) | `Rule2::changePriority` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x4074c](0x4074c.c) | `Rule2::~Rule2` | 析构 Rule2 对象。 | 已注释 | — |
 | [0x4076c](0x4076c.c) | `Rule2::~Rule2` | 析构 Rule2 对象。 | 已注释 | — |
-| [0x4077e](0x4077e.c) | `FUN_0004077e` | 功能未能确认；可见对 QString 的调用。 | 待确认 | — |
+| [0x4077e](0x4077e.c) | `FUN_0004077e` | 逆序遍历待释放的节点指针区间，跳过空节点，析构字符串并释放节点存储。 | 已确认（静态）、重点复核 | — |
 | [0x407c4](0x407c4.c) | `Rule2::Rule2` | 构造 Rule2 对象。 | 已注释 | — |
-| [0x407e8](0x407e8.c) | `Rule2::reassignDialog` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x40e0c](0x40e0c.c) | `Rule2::dialogTimeOver` | 功能未能确认；Rule2 dialogTimeOver 中可见停止定时器。 | 待确认 | — |
+| [0x407e8](0x407e8.c) | `Rule2::reassignDialog` | Rule2 覆盖队列中同编号的记录，当前同号则重显。不同号比较类型与次序，决定新项排队或替换当前项，类型 6 有单独路径。 | 已确认（静态）、重点复核 | — |
+| [0x40e0c](0x40e0c.c) | `Rule2::dialogTimeOver` | Rule2 超时先停止定时器，空队列清除当前编号并通知隐藏，否则按记录 +4、+8 顺序择优，移出队列后显示。 | 已确认（静态）、重点复核 | — |
 | [0x41040](0x41040.c) | `spappframework::Module::getModuleObj` | Module：读取 ModuleObj。 | 已注释 | — |
 | [0x41044](0x41044.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Destruct` | 将调用转交给 std::\_\_cxx11::string::\_M\_dispose，不传入参数。 | 已注释 | — |
 | [0x41048](0x41048.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Construct` | 在调用方提供的存储中构造 Qt 元类型实例。 | 已注释 | — |
-| [0x41064](0x41064.c) | `QtPrivate::ConverterFunctor<std::vector<int,std::allocator<int>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<int,std::allocator<int>>>>::convert` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x41064](0x41064.c) | `QtPrivate::ConverterFunctor<std::vector<int,std::allocator<int>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<int,std::allocator<int>>>>::convert` | 为整数向量建立 Qt 顺序迭代接口，写入类型号 2 和能力值 7，填充长度、取项及迭代器操作的函数指针。 | 已确认（静态）、重点复核 | — |
 | [0x410dc](0x410dc.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::equal` | 返回表达式 \*(int \*)\*param\_1 == \*(int \*)\*param\_2 的值。 | 已注释 | — |
 | [0x410ec](0x410ec.c) | `QtMetaTypePrivate::QSequentialIterableImpl::sizeImpl<std::vector<int,std::allocator<int>>>` | 返回表达式 \*(int \*)((int)param\_1 + 4) - \*(int \*)param\_1 &gt;&gt; 2 的值。 | 已注释 | — |
-| [0x410f6](0x410f6.c) | `QtMetaTypePrivate::QSequentialIterableImpl::getImpl<std::vector<int,std::allocator<int>>>` | 功能未能确认；可见将 param\_3 写入 this 偏移 8 处的操作。 | 待确认 | — |
+| [0x410f6](0x410f6.c) | `QtMetaTypePrivate::QSequentialIterableImpl::getImpl<std::vector<int,std::allocator<int>>>` | 从整数迭代器取当前元素指针写入输出 +4，并在偏移 0 和 8 保存类型与标志。 | 已确认（静态）、重点复核 | — |
 | [0x41104](0x41104.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::assign` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x4111a](0x4111a.c) | `QtMetaTypePrivate::QSequentialIterableImpl::moveToEndImpl<std::vector<int,std::allocator<int>>>` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x4112c](0x4112c.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::destroy` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
+| [0x4112c](0x4112c.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::destroy` | 释放整数向量迭代器的包装对象，包装指针为零时不做操作。 | 已确认（静态）、重点复核 | — |
 | [0x41136](0x41136.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
 | [0x4114c](0x4114c.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Create` | 为 Qt 元类型实例创建存储并初始化。 | 已注释 | — |
-| [0x41180](0x41180.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<MCUCOMModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00041188） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x41180](0x41180.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<MCUCOMModule,QtSharedPointer::NormalDeleter>::deleter` | 取控制块 +0xc 的模块指针，空时直接返回，非空则调用对象的删除析构函数。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00041188） 0x41188 经虚表 +0x10 尾跳。MCUCOMModule 地址点 0x97de8 对应 0x41fa4，实际类型决定目标 |
 | [0x41194](0x41194.c) | `FUN_00041194` | 将 \*param\_1 + param\_2 \* 4 写入 \*param\_1。 | 已注释 | — |
 | [0x4119e](0x4119e.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::advance` | 将调用转交给 FUN\_00041194。 | 已注释 | — |
-| [0x411a4](0x411a4.c) | `QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<int,std::allocator<int>>>` | 功能未能确认；函数体调用了 FUN\_00041194。 | 待确认 | — |
+| [0x411a4](0x411a4.c) | `QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<int,std::allocator<int>>>` | 取整数向量首址，调用 0x41194 按每个元素四字节移动临时迭代器并返回地址。 | 已确认（静态）、重点复核 | — |
 | [0x411b8](0x411b8.c) | `QtMetaTypePrivate::QSequentialIterableImpl::moveToBeginImpl<std::vector<int,std::allocator<int>>>` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x411ca](0x411ca.c) | `QByteArray::detach` | 功能未能确认；可见对 QByteArray::reallocData 的调用。 | 待确认 | — |
+| [0x411ca](0x411ca.c) | `QByteArray::detach` | 判断字节数组是否可原地使用，独占且数据偏移为 16 时直接返回，否则按长度加一和保留标志重新分配。 | 已确认（静态）、重点复核 | — |
 | [0x411f8](0x411f8.c) | `QByteArray::reserve` | QByteArray：预留存储容量。 | 已注释 | — |
-| [0x41234](0x41234.c) | `QString::fromUtf8` | 功能未能确认；可见对 fromUtf8 的调用。 | 待确认 | — |
+| [0x41234](0x41234.c) | `QString::fromUtf8` | 从 QByteArray 的数据偏移取 UTF-8 起点，以首个零字节或数组末端确定有效长度后转换。 | 已确认（静态）、重点复核 | — |
 | [0x4125c](0x4125c.c) | `QString::operator==` | QString：比较两个值是否相等。 | 已注释 | — |
-| [0x4127e](0x4127e.c) | `QString::fromStdString` | 功能未能确认；可见对 fromUtf8 的调用。 | 待确认 | — |
-| [0x41290](0x41290.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
-| [0x412b8](0x412b8.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
-| [0x412cc](0x412cc.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
-| [0x412e0](0x412e0.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
+| [0x4127e](0x4127e.c) | `QString::fromStdString` | 把标准字符串的首指针与显式字节长度交给 UTF-8 转换，不另行扫描终止符。 | 已确认（静态）、重点复核 | — |
+| [0x41290](0x41290.c) | `QDebug::operator<<` | 根据布尔参数选择 true 或 false 文本，送入调试流后处理分隔空格。 | 已确认（静态）、重点复核 | — |
+| [0x412b8](0x412b8.c) | `QDebug::operator<<` | 将无符号短整数写入内部文本流，再调用 maybeSpace 处理日志间隔。 | 已确认（静态）、重点复核 | — |
+| [0x412cc](0x412cc.c) | `QDebug::operator<<` | 将无符号整数写入内部文本流，再处理下一项前的间隔。 | 已确认（静态）、重点复核 | — |
+| [0x412e0](0x412e0.c) | `QDebug::operator<<` | 用一对双引号包围字节数组输出到调试流，末尾按配置添加间隔。 | 已确认（静态）、重点复核 | — |
 | [0x41304](0x41304.c) | `MCUCOMModule::writeMCUBootFlag` | MCUCOMModule：写入 MCUBootFlag。 | 已注释 | — |
 | [0x41364](0x41364.c) | `MCUCOMModule::closeMCULogFile` | MCUCOMModule：关闭 MCULogFile。 | 已注释 | — |
 | [0x41388](0x41388.c) | `MCUCOMModule::setInitValue` | MCUCOMModule：设置 InitValue。 | 已注释 | — |
 | [0x4138e](0x4138e.c) | `MCUCOMModule::checkSum` | MCUCOMModule：检查 Sum。 | 已注释 | — |
 | [0x413a4](0x413a4.c) | `MCUCOMModule::buildsoundeffectcreatefile` | 调用 strlen 计算字符串长度；调用 memcpy 复制指定字节数的内存。 | 已注释 | — |
-| [0x413e2](0x413e2.c) | `MCUCOMModule::buildsoundeffectupdateinfo` | 功能未能确认；可见对 checkSum 的调用。 | 待确认 | — |
+| [0x413e2](0x413e2.c) | `MCUCOMModule::buildsoundeffectupdateinfo` | 组装十字节音效更新信息帧，四字节数值按高字节在前写入偏移 4 至 7，附加校验和尾标记后返回 10。 | 已确认（静态）、重点复核 | — |
 | [0x41416](0x41416.c) | `MCUCOMModule::buildsoundeffecttrandata` | 调用 memcpy 复制指定字节数的内存。 | 已注释 | — |
-| [0x41450](0x41450.c) | `MCUCOMModule::buildsoundeffectclosedownstatus` | 功能未能确认；可见对 checkSum 的调用。 | 待确认 | — |
+| [0x41450](0x41450.c) | `MCUCOMModule::buildsoundeffectclosedownstatus` | 组装五字节音效关闭状态帧，计算中间两字节的校验和，写入结束标记并返回 5。 | 已确认（静态）、重点复核 | — |
 | [0x41472](0x41472.c) | `MCUCOMModule::sound_effect_notify` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x41474](0x41474.c) | `MCUCOMModule::sound_effect_volume_restore` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x41476](0x41476.c) | `MCUCOMModule::getFileName` | 功能未能确认；可见对 strrchr、strlen 的调用。 | 待确认 | — |
+| [0x41476](0x41476.c) | `MCUCOMModule::getFileName` | 从最后一个斜线后复制文件名，找不到斜线直接返回。复制长度取 strlen，结束零不在复制范围内。 | 已确认（静态）、重点复核 | — |
 | [0x4149c](0x4149c.c) | `MCUCOMModule::mcucom_update_soundEffectFile` | 返回音效文件更新的全局状态 g\_stUpdateInfo。 | 已注释 | — |
 | [0x414c0](0x414c0.c) | `MCUCOMModule::set_lcd_black_light` | MCUCOMModule：设置 lcd\_black\_light。 | 已注释 | — |
 | [0x414d6](0x414d6.c) | `MCUCOMPlugin::getModuleObj` | MCUCOMPlugin：读取 ModuleObj。 | 已注释 | — |
-| [0x414da](0x414da.c) | `MCUCOMModule::mcucom_rx_RspAutoHeadLight` | 功能未能确认；可见对 MCUCOM\_SIGNAL\_CAR\_AUTO\_HEADLIGHT 的调用。 | 待确认 | — |
+| [0x414da](0x414da.c) | `MCUCOMModule::mcucom_rx_RspAutoHeadLight` | 自动大灯应答值与对象 +0x134 相同时返回，变化时更新缓存并转发到自动大灯通知。 | 已确认（静态）、重点复核 | — |
 | [0x414f8](0x414f8.c) | `MCUCOMModule::mcucom_get_commonSet_Info` | 将通用设置缓存复制到调用方缓冲区，输出指针与对象由寄存器传入，原型待核。 | 已注释 | — |
-| [0x41514](0x41514.c) | `MCUCOMModule::mcucom_set_ride_info_status` | 功能未能确认；可见将 0x202 写入 this 偏移 0x270 处的操作。 | 待确认 | — |
+| [0x41514](0x41514.c) | `MCUCOMModule::mcucom_set_ride_info_status` | 重设骑行记录的前三个状态字节，+0x270 和 +0x271 置 2，+0x272 置零，未改写第四字节。 | 已确认（静态）、重点复核 | — |
 | [0x41524](0x41524.c) | `MCUCOMModule::mcucom_ble_tire_temp` | MCU 通信 mcucom\_ble\_tire\_temp 中可见提交整型车辆属性。 | 已注释 | — |
 | [0x41548](0x41548.c) | `MCUCOMModule::mcucom_ble_tire_pressure` | MCU 通信 mcucom\_ble\_tire\_pressure 中可见提交整型车辆属性。 | 已注释 | — |
 | [0x41564](0x41564.c) | `MCUCOMModule::combinByteToUint` | 按低字节在前的顺序将四个输入字节合成 32 位无符号值。 | 已注释 | — |
@@ -1346,9 +1346,9 @@
 | [0x41986](0x41986.c) | `MCUCOMModule::buildsoundeffectplay` | 调用 strlen 计算字符串长度；调用 memcpy 复制指定字节数的内存。 | 已注释 | — |
 | [0x419c4](0x419c4.c) | `MCUCOMModule::set_file_audio_track` | MCUCOMModule：设置 file\_audio\_track。 | 已注释 | — |
 | [0x419f8](0x419f8.c) | `QBasicAtomicInteger<int>::ref` | 通过独占访问更新原子值，失败时按循环条件重试，操作为 ref。 | 已注释 | — |
-| [0x41a12](0x41a12.c) | `FUN_00041a12` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
-| [0x41a2e](0x41a2e.c) | `MCUCOMPlugin::getProperty` | 功能未能确认；可见对 ref 的调用。 | 待确认 | — |
-| [0x41a44](0x41a44.c) | `MCUCOMPlugin::getMCUCOMModule` | 功能未能确认；可见对 ref 的调用。 | 待确认 | — |
+| [0x41a12](0x41a12.c) | `FUN_00041a12` | 由 0x41fb6 等调用，按目标区间逐项复制字符串数据指针，每复制一项就增加共享引用。 | 已确认（静态）、重点复核 | — |
+| [0x41a2e](0x41a2e.c) | `MCUCOMPlugin::getProperty` | 取插件 +8 和 +0xc 的属性数据，按返回对象布局写出，控制块非空时增加引用计数。 | 已确认（静态）、重点复核 | — |
+| [0x41a44](0x41a44.c) | `MCUCOMPlugin::getMCUCOMModule` | 把插件 +0x10 的 MCU 实例和 +0x14 的控制块复制到返回缓冲，控制块存在时增加两项引用。 | 已确认（静态）、重点复核 | — |
 | [0x41a62](0x41a62.c) | `QList<QString>::QList` | 构造 QList 对象。 | 已注释 | — |
 | [0x41aa2](0x41aa2.c) | `std::vector<unsigned_char,std::allocator<unsigned_char>>::~vector` | 析构 vector 对象。 | 已注释 | — |
 | [0x41ab0](0x41ab0.c) | `std::vector<int,std::allocator<int>>::at` | vector：按位置访问元素。 | 已注释 | — |
@@ -1356,41 +1356,41 @@
 | [0x41af8](0x41af8.c) | `QSharedPointer<QStringList>::QSharedPointer` | 构造 QSharedPointer 对象。 | 已注释 | — |
 | [0x41b2c](0x41b2c.c) | `QSharedPointer<QStringList>::QSharedPointer` | 构造 QSharedPointer 对象。 | 已注释 | — |
 | [0x41b4a](0x41b4a.c) | `std::__cxx11::string::string<__gnu_cxx::__normal_iterator<unsigned_char*,std::vector<unsigned_char,std::allocator<unsigned_char>>>,void>` | 构造 string 对象。 | 已注释 | — |
-| [0x41b90](0x41b90.c) | `std::atan2<int,int>` | 功能未能确认；可见对 VectorSignedToFloat、atan2 的调用。 | 待确认 | — |
-| [0x41ba8](0x41ba8.c) | `MCUCOMModule::qmi8658_read_sensordata` | 功能未能确认；可见对 open64、read 的调用。 | 待确认 | — |
+| [0x41b90](0x41b90.c) | `std::atan2<int,int>` | 将两个有符号整数转为双精度浮点，保持参数顺序尾跳到 atan2，供六轴采样计算角度。 | 已确认（静态）、重点复核 | — |
+| [0x41ba8](0x41ba8.c) | `MCUCOMModule::qmi8658_read_sensordata` | 从 QMI8658 系统节点读取六个整数，以前三个值分别按第二与第三、第一与第三、第一与第二的组合计算角度，打开失败时结果 +0x18 置 -1。 | 已确认（静态）、重点复核 | — |
 | [0x41cb0](0x41cb0.c) | `QBasicAtomicOps<4>::deref<int>` | 通过独占访问更新原子值，失败时按循环条件重试，操作为 deref&lt;int&gt;。 | 已注释 | — |
 | [0x41cca](0x41cca.c) | `QString::append` | QString：在末尾追加内容。 | 已注释 | — |
-| [0x41cfc](0x41cfc.c) | `FUN_00041cfc` | 功能未能确认；可见对 QProcessEnvironment::systemEnvironment、QProcessEnvironment::value 的调用。 | 待确认 | — |
-| [0x41d50](0x41d50.c) | `FUN_00041d50` | 功能未能确认；可见对 QString、QListData::dispose 的调用。 | 待确认 | — |
+| [0x41cfc](0x41cfc.c) | `FUN_00041cfc` | 从系统进程环境按键读取字符串，未提供值时使用空字符串，释放临时环境对象并返回输出缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x41d50](0x41d50.c) | `FUN_00041d50` | 从尾部向前析构字符串列表的有效元素，然后释放 QListData，供列表扩容及最后一次解除引用使用。 | 已确认（静态）、重点复核 | — |
 | [0x41d7c](0x41d7c.c) | `QHash<QString,QVariant>::deleteNode2` | QHash：删除 Node2。 | 已注释 | — |
-| [0x41d92](0x41d92.c) | `QHash<QString,QVariant>::duplicateNode` | 功能未能确认；可见对 QtPrivate::RefCount::ref、QVariant::QVariant 的调用。 | 待确认 | — |
+| [0x41d92](0x41d92.c) | `QHash<QString,QVariant>::duplicateNode` | 复制字符串到 QVariant 哈希节点，清空新链指针，复制哈希值并增加键引用，再在 +0x10 复制构造值。 | 已确认（静态）、重点复核 | — |
 | [0x41dc4](0x41dc4.c) | `QHash<QString,QVariant>::~QHash` | 析构 QHash 对象。 | 已注释 | — |
 | [0x41df4](0x41df4.c) | `QList<QString>::~QList` | 析构 QList 对象。 | 已注释 | — |
-| [0x41e0a](0x41e0a.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见对 QList 的调用。 | 待确认 | — |
+| [0x41e0a](0x41e0a.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter` | 取控制块 +0xc 的字符串列表，非空时先析构 QList 再释放对象存储。 | 已确认（静态）、重点复核 | — |
 | [0x41e22](0x41e22.c) | `QList<QString>::operator[]` | QList：按下标访问元素。 | 已注释 | — |
-| [0x41e78](0x41e78.c) | `FUN_00041e78` | 功能未能确认；可见调用方 QSharedPointer::\~QSharedPointer。 | 待确认 | — |
+| [0x41e78](0x41e78.c) | `FUN_00041e78` | 先减控制块 +4 的强引用，归零时调用 +8 的删除器。再减首字计数，最后一个引用消失时释放控制块。 | 已确认（静态）、重点复核 | — |
 | [0x41e9e](0x41e9e.c) | `QSharedPointer<BlueToothModule>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x41eae](0x41eae.c) | `QSharedPointer<spappframework::ModuleManager>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x41ebe](0x41ebe.c) | `QSharedPointer<spappframework::Module>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x41ece](0x41ece.c) | `QSharedPointer<BlueToothModulePlugin>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x41ede](0x41ede.c) | `QSharedPointer<InfoModulePlugin>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x41eee](0x41eee.c) | `QSharedPointer<QStringList>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
-| [0x41efe](0x41efe.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见对 QSharedPointer、QString 的调用。 | 待确认 | — |
+| [0x41efe](0x41efe.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter` | 销毁共享的模块属性对象，依次释放 +0xc 和 +4 的两个共享列表，析构首个字符串并释放对象。 | 已确认（静态）、重点复核 | — |
 | [0x41f24](0x41f24.c) | `QSharedPointer<spappframework::ModuleProperty>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x41f34](0x41f34.c) | `MCUCOMModule::~MCUCOMModule` | 析构 MCUCOMModule 对象。 | 已注释 | — |
 | [0x41fa4](0x41fa4.c) | `MCUCOMModule::~MCUCOMModule` | 析构 MCUCOMModule 对象。 | 已注释 | — |
-| [0x41fb6](0x41fb6.c) | `QList<QString>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、QtPrivate::RefCount::deref 的调用。 | 待确认 | — |
+| [0x41fb6](0x41fb6.c) | `QList<QString>::detach_helper_grow` | 扩展字符串列表并分离共享块，调用 0x41a12 复制插入区间两侧的字符串引用，按旧块剩余引用决定是否销毁。 | 已确认（静态）、重点复核 | — |
 | [0x4202e](0x4202e.c) | `QList<QString>::append` | QList：在末尾追加内容。 | 已注释 | — |
-| [0x42080](0x42080.c) | `QHash<QString,QVariant>::detach` | 功能未能确认；可见对 QHashData::detach\_helper、QtPrivate::RefCount::deref 的调用。 | 待确认 | — |
+| [0x42080](0x42080.c) | `QHash<QString,QVariant>::detach` | 分离共享的字符串到 QVariant 哈希表，复制 32 字节节点，递减旧表引用并在归零后释放。 | 已确认（静态）、重点复核 | — |
 | [0x420d0](0x420d0.c) | `QHash<QString,QVariant>::findNode` | QHash：查找 Node。 | 已注释 | — |
-| [0x4212a](0x4212a.c) | `QHash<QString,QVariant>::value` | 功能未能确认；可见对 findNode、QVariant::QVariant 的调用。 | 待确认 | — |
+| [0x4212a](0x4212a.c) | `QHash<QString,QVariant>::value` | 在非空哈希表按字符串查找，找到时复制节点 +0x10 的 QVariant，否则复制调用方的默认值。 | 已确认（静态）、重点复核 | — |
 | [0x4215a](0x4215a.c) | `QHash<QString,QVariant>::insert` | QHash：插入元素。 | 已注释 | — |
 | [0x421ec](0x421ec.c) | `std::_Vector_base<int,std::allocator<int>>::~_Vector_base` | 析构 \_Vector\_base 对象。 | 已注释 | — |
 | [0x421fc](0x421fc.c) | `std::vector<int,std::allocator<int>>::~vector` | 析构 vector 对象。 | 已注释 | — |
 | [0x42208](0x42208.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Destruct` | 执行 Qt 元类型实例的析构处理。 | 已注释 | — |
 | [0x4220c](0x4220c.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
-| [0x42224](0x42224.c) | `qSharedPointerDynamicCast<BlueToothModulePlugin,spappframework::Module>` | 功能未能确认；可见对 \_\_dynamic\_cast、ExclusiveAccess 的调用。 | 待确认 | — |
-| [0x422cc](0x422cc.c) | `qSharedPointerDynamicCast<InfoModulePlugin,spappframework::Module>` | 功能未能确认；可见对 \_\_dynamic\_cast、ExclusiveAccess 的调用。 | 待确认 | — |
+| [0x42224](0x42224.c) | `qSharedPointerDynamicCast<BlueToothModulePlugin,spappframework::Module>` | 把框架模块动态转换为蓝牙插件共享指针，空对象或转换失败返回空指针对，成功时复用控制块并维护引用。 | 已确认（静态）、重点复核 | — |
+| [0x422cc](0x422cc.c) | `qSharedPointerDynamicCast<InfoModulePlugin,spappframework::Module>` | 把框架模块动态转换为信息插件，成功时共享原控制块，空输入或类型不匹配时清空结果的两个字。 | 已确认（静态）、重点复核 | — |
 | [0x42374](0x42374.c) | `std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::_M_create_storage` | \_Vector\_base：创建内部存储。 | 已注释 | — |
 | [0x42398](0x42398.c) | `MCUCOMModule::mcucom_tx_DownLinkData` | MCU 通信 mcucom\_tx\_DownLinkData 中可见提交字节型车辆属性。 | 已注释 | — |
 | [0x423e4](0x423e4.c) | `MCUCOMModule::mcucom_set_BT_Name` | MCU 通信 mcucom\_set\_BT\_Name 中可见提交字节型车辆属性。 | 已注释 | — |
@@ -1404,53 +1404,53 @@
 | [0x42672](0x42672.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Create` | 为 Qt 元类型实例创建存储并初始化。 | 已注释 | — |
 | [0x426a4](0x426a4.c) | `std::vector<int,std::allocator<int>>::vector` | 构造 vector 对象。 | 已注释 | — |
 | [0x426e0](0x426e0.c) | `qRegisterNormalizedMetaType<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 按规范化类型名向 Qt 元类型系统注册类型，取得信号和槽传参使用的类型编号。 | 已注释 | — |
-| [0x42760](0x42760.c) | `qRegisterMetaType<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 功能未能确认；可见对 QMetaObject::normalizedType、QByteArray 的调用。 | 待确认 | — |
+| [0x42760](0x42760.c) | `qRegisterMetaType<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 规范化字节向量的 Qt 类型名，用临时字节数组执行元类型注册，析构临时对象并返回注册编号。 | 已确认（静态）、重点复核 | — |
 | [0x42794](0x42794.c) | `QtPrivate::ValueTypeIsMetaType<std::vector<int,std::allocator<int>>,true>::registerConverter` | ValueTypeIsMetaType：注册 Converter。 | 已注释 | — |
 | [0x4281c](0x4281c.c) | `qRegisterNormalizedMetaType<std::vector<int,std::allocator<int>>>` | 按规范化类型名向 Qt 元类型系统注册类型，取得信号和槽传参使用的类型编号。 | 已注释 | — |
-| [0x4289c](0x4289c.c) | `qRegisterMetaType<std::vector<int,std::allocator<int>>>` | 功能未能确认；可见对 QMetaObject::normalizedType、QByteArray 的调用。 | 待确认 | — |
-| [0x428d0](0x428d0.c) | `QMetaTypeId<std::vector<int,std::allocator<int>>>::qt_metatype_id` | 功能未能确认；可见对 qt\_metatype\_id、QMetaType::typeName 的调用。 | 待确认 | — |
+| [0x4289c](0x4289c.c) | `qRegisterMetaType<std::vector<int,std::allocator<int>>>` | 规范化整数向量的类型名，转交 qRegisterNormalizedMetaType，释放临时字节数组后返回类型编号。 | 已确认（静态）、重点复核 | — |
+| [0x428d0](0x428d0.c) | `QMetaTypeId<std::vector<int,std::allocator<int>>>::qt_metatype_id` | 首次查询整数向量类型时从类型号 2 取得元素名，拼接容器名并注册，经内存屏障缓存编号，后续直接读取。 | 已确认（静态）、重点复核 | — |
 | [0x4297c](0x4297c.c) | `QtPrivate::ConverterFunctor<std::vector<int,std::allocator<int>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<int,std::allocator<int>>>>::~ConverterFunctor` | 析构 ConverterFunctor 对象。 | 已注释 | — |
 | [0x42998](0x42998.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_realloc_insert<std::__cxx11::string>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0x42a90](0x42a90.c) | `std::vector<unsigned_char,std::allocator<unsigned_char>>::_M_realloc_insert<unsigned_char>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0x42b24](0x42b24.c) | `std::vector<unsigned_char,std::allocator<unsigned_char>>::emplace_back<unsigned_char>` | vector：在末尾就地构造元素。 | 已注释 | — |
-| [0x42b48](0x42b48.c) | `QSharedPointer<MCUCOMModule>::deref` | 功能未能确认；函数体调用了 FUN\_00041e78。 | 待确认 | — |
+| [0x42b48](0x42b48.c) | `QSharedPointer<MCUCOMModule>::deref` | 忽略空的 MCU 共享控制块，非空时尾跳 0x41e78 依次处理对象销毁和控制块回收。 | 已确认（静态）、重点复核 | — |
 | [0x42b50](0x42b50.c) | `MCUCOMPlugin::~MCUCOMPlugin` | 析构 MCUCOMPlugin 对象。 | 已注释 | — |
 | [0x42b98](0x42b98.c) | `MCUCOMPlugin::~MCUCOMPlugin` | 析构 MCUCOMPlugin 对象。 | 已注释 | — |
 | [0x42bac](0x42bac.c) | `std::__cxx11::string::_M_construct<char_const*>` | string：构造内部数据。 | 已注释 | — |
 | [0x42bf4](0x42bf4.c) | `FUN_00042bf4` | 调用 strlen 计算字符串长度。 | 已注释 | — |
-| [0x42c18](0x42c18.c) | `QString::toStdString[abi:cxx11]` | 功能未能确认；可见对 QString::toUtf8\_helper、QByteArray 的调用。 | 待确认 | — |
-| [0x42c58](0x42c58.c) | `MCUCOMModule::unZIPEggFilePackage` | 功能未能确认；可见对 fork、QString::toStdString\_abi\_cxx11\_ 的调用。 | 待确认 | — |
+| [0x42c18](0x42c18.c) | `QString::toStdString[abi:cxx11]` | 将 QString 转换为 UTF-8 字节数组，按有效区间构造标准字符串后释放临时数组。 | 已确认（静态）、重点复核 | — |
+| [0x42c58](0x42c58.c) | `MCUCOMModule::unZIPEggFilePackage` | 通过子进程调用 unzip 解压彩蛋包，父进程等待子进程结束，未见将退出状态转换为成功通知。 | 已确认（静态）、重点复核 | — |
 | [0x42cbc](0x42cbc.c) | `MCUCOMModule::MCUCOMModule` | 构造 MCUCOMModule 对象。 | 已注释 | — |
 | [0x42f28](0x42f28.c) | `MCUCOMModule::openMCULogFile` | MCUCOMModule：打开 MCULogFile。 | 已注释 | — |
-| [0x4305c](0x4305c.c) | `MCUCOMModule::mcu_log_write` | 功能未能确认；可见对 lseek64、SBORROW4 的调用。 | 待确认 | — |
+| [0x4305c](0x4305c.c) | `MCUCOMModule::mcu_log_write` | 对有效日志描述符检查文件末端，超过 2 MiB 时轮转两份历史日志后重开。描述符无效返回零，否则返回 write 的结果。 | 已确认（静态）、重点复核 | — |
 | [0x43118](0x43118.c) | `MCUCOMModule::getInstance` | MCUCOMModule：读取 Instance。 | 已注释 | — |
 | [0x43264](0x43264.c) | `MCUCOMModule::mcucom_getBluetoothModule_init` | MCU 通信 mcucom\_getBluetoothModule\_init（蓝牙） 中可见建立信号连接，间接调用目标待核。 | 已注释 | — |
-| [0x43900](0x43900.c) | `MCUCOMModule::moduleStateChanged` | 功能未能确认；可见对 mcucom\_getBluetoothModule\_init 的调用。 | 待确认 | — |
+| [0x43900](0x43900.c) | `MCUCOMModule::moduleStateChanged` | 只在模块名为 bluetooth 且状态编号为 2 时转入蓝牙模块初始化，其他通知直接返回。 | 已确认（静态）、重点复核 | — |
 | [0x43928](0x43928.c) | `MCUCOMModule::read_file_size` | MCUCOMModule：读取 file\_size。 | 已注释 | — |
-| [0x43a6c](0x43a6c.c) | `MCUCOMModule::mcucom_rx_ride_info_status_handle` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x43a6c](0x43a6c.c) | `MCUCOMModule::mcucom_rx_ride_info_status_handle` | 处理四类骑行记录状态，状态 0 按类型更新 +0x270 起的缓存，状态 1 请求记录，状态 2 和 3 转发记录通知。 | 已确认（静态）、重点复核 | — |
 | [0x43db0](0x43db0.c) | `MCUCOMModule::send_F7cmd_soundeffectbuf` | MCUCOMModule：发送 F7cmd\_soundeffectbuf。 | 已注释 | — |
 | [0x43eb0](0x43eb0.c) | `MCUCOMModule::send_soundeffectbuf` | MCUCOMModule：发送 soundeffectbuf。 | 已注释 | — |
 | [0x440cc](0x440cc.c) | `MCUCOMModule::updateCustomizeSoundEffectsHandle` | MCUCOMModule：更新 CustomizeSoundEffectsHandle。 | 已注释 | — |
 | [0x441a4](0x441a4.c) | `MCUCOMModule::sendBleGattData` | MCUCOMModule：发送 BleGattData。 | 已注释 | — |
 | [0x4422c](0x4422c.c) | `MCUCOMModule::slotSendBleSoundEffectCrcCheckHandle` | 处理 MCUCOMModule 的 SendBleSoundEffectCrcCheckHandle 槽调用。 | 已注释 | — |
 | [0x44394](0x44394.c) | `MCUCOMModule::slotSendTestBleResponseDataCmdHandle` | 处理 MCUCOMModule 的 SendTestBleResponseDataCmdHandle 槽调用。 | 已注释 | — |
-| [0x44418](0x44418.c) | `MCUCOMModule::ManualupdateCustomizeSoundEffectsProcess` | 功能未能确认；可见对 QString::toStdString\_abi\_cxx11\_、getFileName 的调用。 | 待确认 | — |
-| [0x4489c](0x4489c.c) | `MCUCOMModule::BytesSoundEffectFileOneFrameToSend` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::maybeSpace 的调用。 | 待确认 | — |
+| [0x44418](0x44418.c) | `MCUCOMModule::ManualupdateCustomizeSoundEffectsProcess` | 推进手动音效更新状态机，分阶段发送建文件、长度、数据和关闭消息。完整块按 230 字节推进发送游标，末块另行判断已缓存长度。 | 已确认（静态）、重点复核 | — |
+| [0x4489c](0x4489c.c) | `MCUCOMModule::BytesSoundEffectFileOneFrameToSend` | 从输入偏移 10 起收集音效字节，向 +0x14cc 起的缓存追加并更新 +0x1014cc 的累计值。拷贝长度仍取原参数，尾部字节含义待核。 | 已确认（静态）、重点复核 | — |
 | [0x44970](0x44970.c) | `MCUCOMModule::read_soundfile` | MCUCOMModule：读取 soundfile。 | 已注释 | — |
-| [0x44c58](0x44c58.c) | `MCUCOMModule::unZIPSoundEffectFilePackage` | 功能未能确认；可见对 fork、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x44d7c](0x44d7c.c) | `MCUCOMModule::getAudioFileNames[abi:cxx11]` | 功能未能确认；可见对 opendir、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x44f60](0x44f60.c) | `MCUCOMModule::final` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x45130](0x45130.c) | `MCUCOMPlugin::final` | 功能未能确认；可见对 MCUCOMModule::final 的调用。 | 待确认 | — |
+| [0x44c58](0x44c58.c) | `MCUCOMModule::unZIPSoundEffectFilePackage` | 启动解压子进程将 cfmoto\_audio.zip 展开到用户数据目录，父进程等待结束。返回分支依据进程号，不能作为解压成功标记。 | 已确认（静态）、重点复核 | — |
+| [0x44d7c](0x44d7c.c) | `MCUCOMModule::getAudioFileNames[abi:cxx11]` | 枚举 cfmoto\_audio 目录并把类型为普通文件的名称逐项追加到标准字符串向量，关闭目录后返回向量。 | 已确认（静态）、重点复核 | — |
+| [0x44f60](0x44f60.c) | `MCUCOMModule::final` | 模块退出时检查 +0x101538 的 CFCP 对象，若线程仍运行则记录错误。两条路径均返回零，本函数没有停止线程的调用。 | 已确认（静态）、重点复核 | — |
+| [0x45130](0x45130.c) | `MCUCOMPlugin::final` | 插件退出时检查 +0x10 的 MCU 对象，非空才调用模块 final，不转发其返回值。 | 已确认（静态）、重点复核 | — |
 | [0x45140](0x45140.c) | `MCUCOMPlugin::MCUCOMPlugin` | 构造 MCUCOMPlugin 对象。 | 已注释 | — |
-| [0x452ec](0x452ec.c) | `MCUCOMPlugin::initial` | 功能未能确认；可见对 MCUCOMModule::MCUCOMModule、QtSharedPointer::ExternalRefCountData::setQObjectShared 的调用。 | 待确认 | — |
-| [0x453e8](0x453e8.c) | `MCUCOMModule::pfc_server_start` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x452ec](0x452ec.c) | `MCUCOMPlugin::initial` | 在插件 +0x10 为空时分配并构造 MCU 对象，设置共享控制块和删除器，替换旧引用后返回。 | 已确认（静态）、重点复核 | — |
+| [0x453e8](0x453e8.c) | `MCUCOMModule::pfc_server_start` | 收到服务启动通知且 MCU 单例已存在时，启动间隔 100 毫秒的对象定时器，把编号写入单例 +8。 | 已确认（静态）、重点复核 | — |
 | [0x45478](0x45478.c) | `MCUCOMModule::timerEvent` | MCUCOMModule：处理定时器事件。 | 已注释 | — |
 | [0x4560c](0x4560c.c) | `MCUCOMModule::checkAndGetSaveVendorDataString` | MCUCOMModule：检查 AndGetSaveVendorDataString。 | 已注释 | — |
 | [0x45ad8](0x45ad8.c) | `MCUCOMModule::parse_string_value` | MCUCOMModule：解析 string\_value。 | 已注释 | — |
-| [0x467d8](0x467d8.c) | `MCUCOMModule::mcucom_get_data_stri` | 功能未能确认；可见对 std::\_\_cxx11::string::string、parse\_string\_value 的调用。 | 待确认 | — |
+| [0x467d8](0x467d8.c) | `MCUCOMModule::mcucom_get_data_stri` | 复制输入字符串，保留前三个参数交给 parse\_string\_value，再释放副本。 | 已确认（静态）、重点复核 | — |
 | [0x46814](0x46814.c) | `MCUCOMModule::mcucom_rx_RTC_report_handle` | 处理实时时钟上报，关联信号 MCUCOM\_SIGNAL\_DATETIME。 | 已注释 | — |
 | [0x46c60](0x46c60.c) | `MCUCOMModule::mcucom_rx_vehicle_info1_handle` | 解析车辆信息第一组，按条件发出轮速、瞬时电耗、转速和水温信号。 | 已注释、重点复核 | — |
-| [0x47018](0x47018.c) | `MCUCOMModule::api_getdata_instant_fule_consume` | 功能未能确认；可见对 \_\_aeabi\_uidiv、MCUCOM\_SIGNAL\_INSTANT\_FUEL\_CONSUM 的调用。 | 待确认 | — |
+| [0x47018](0x47018.c) | `MCUCOMModule::api_getdata_instant_fule_consume` | 输入无效或对象 +0xc 低于 10 时取无效值，否则将输入乘 360 后除以该字段的十分之一。结果变化才缓存并发出瞬时油耗信号。 | 已确认（静态）、重点复核 | — |
 | [0x470e8](0x470e8.c) | `MCUCOMModule::checkUint8AndEmitSignalInt` | 比较缓存引用和新字节，相同返回 0。变化时写回，成员指针可用则发射信号，缺失时仅记录日志，两种变化路径均返回 1。 | 已注释、重点复核 | — |
 | [0x47200](0x47200.c) | `MCUCOMModule::checkUint16AndEmitSignalInt` | MCUCOMModule：检查 Uint16AndEmitSignalInt。 | 已注释 | — |
 | [0x47318](0x47318.c) | `MCUCOMModule::mcucom_rx_vehicle_info3_handle` | 处理车辆信息第三组，关联驾驶模式、电机和电池温度、电压、电流及充电时间信号。 | 已注释、重点复核 | — |
@@ -1458,7 +1458,7 @@
 | [0x476a8](0x476a8.c) | `MCUCOMModule::mcucom_rx_vehicle_info2_handle` | 处理车辆信息第二组，按报文字段分派剩余油量、挡位、自动驻车、剩余里程及电压信号。 | 已注释、重点复核 | — |
 | [0x4783c](0x4783c.c) | `MCUCOMModule::checkUint8AndEmitSignalIntWithBit` | MCUCOMModule：检查 Uint8AndEmitSignalIntWithBit。 | 已注释 | — |
 | [0x4796c](0x4796c.c) | `MCUCOMModule::mcucom_rx_power_battery_handle` | 校验动力电池载荷长度为 16 字节，复制到对象 +0x64，取前三字节按电池一、电池二、总电量顺序经 0x470e8 比较再通知。长度不符仅记录日志。 | 已确认（静态）、重点复核 | — |
-| [0x47ab8](0x47ab8.c) | `MCUCOMModule::mcucom_ATE_BATTERY_GET` | 功能未能确认；可见对 at、combinByteToInt 的调用。 | 待确认 | — |
+| [0x47ab8](0x47ab8.c) | `MCUCOMModule::mcucom_ATE_BATTERY_GET` | 从产测电池向量组合多个整数和单字节状态，按字段变化更新第二份显示缓存，末尾从本地时间填入两组时分秒。 | 已确认（静态）、重点复核 | — |
 | [0x48080](0x48080.c) | `MCUCOMModule::mcucom_rx_fault_list_handle` | 处理故障列表，关联位域提取与信号 MCUCOM\_SIGNAL\_FRONT\_TIRE\_PRESSURE\_SENSOR\_FAILURE、MCUCOM\_SIGNAL\_REAR\_TIRE\_PRESSURE\_SENSOR\_FAILURE。 | 已注释 | — |
 | [0x48e84](0x48e84.c) | `MCUCOMModule::mcucom_rx_cruise_shock_level_handle` | 处理巡航与减震等级，关联信号 MCUCOM\_SIGNAL\_CRUISE\_DEST\_SPEED。 | 已注释 | — |
 | [0x48f78](0x48f78.c) | `MCUCOMModule::mcucom_rx_trip_1` | 处理第一组分段行程数据，按条件通知里程、油耗、电耗、平均速度和行驶时间变化。 | 已注释、重点复核 | — |
@@ -1474,22 +1474,22 @@
 | [0x4aec8](0x4aec8.c) | `MCUCOMModule::mcucom_rx_RspDriveMode` | 处理驾驶模式响应，关联信号 MCUCOM\_SIGNAL\_CAR\_DRIVEMODE。 | 已注释 | — |
 | [0x4af54](0x4af54.c) | `MCUCOMModule::mcucom_rx_RspAdjBrighness` | 处理亮度设置响应，关联信号 MCUCOM\_SIGNAL\_CAR\_BRIGHTNESS。 | 已注释 | — |
 | [0x4afe0](0x4afe0.c) | `MCUCOMModule::mcucom_rx_tire_temp` | 将前后轮温度整理为向量，按条件发出轮胎温度信号并记录两路读数。 | 已注释、重点复核 | — |
-| [0x4b190](0x4b190.c) | `MCUCOMModule::mcucom_slot_ATE_wifi_selfChkDone` | 功能未能确认；可见对 vector、CfcpControl::setIntVectorVehiclePropValue 的调用。 | 待确认 | — |
+| [0x4b190](0x4b190.c) | `MCUCOMModule::mcucom_slot_ATE_wifi_selfChkDone` | 若 CFCP 实例存在则复制 Wi-Fi 自检结果的整数向量，提交属性 0x21419505，并分别记录数量和强度。 | 已确认（静态）、重点复核 | — |
 | [0x4b264](0x4b264.c) | `MCUCOMModule::mcucom_ATE_Requ_WifiTest` | MCU 通信 mcucom\_ATE\_Requ\_WifiTest（无线网络） 中可见建立信号连接。 | 已注释 | — |
-| [0x4b3a8](0x4b3a8.c) | `MCUCOMModule::mcucom_ATE_Requ_btVersion` | 功能未能确认；可见对 QMessageLogger::debug、at 的调用。 | 待确认 | — |
-| [0x4b440](0x4b440.c) | `MCUCOMModule::mcucom_ATE_Requ_btVersion960` | 功能未能确认；可见对 QMessageLogger::debug、at 的调用。 | 待确认 | — |
-| [0x4b4d8](0x4b4d8.c) | `MCUCOMModule::mcucom_ATE_Requ_btDeviceTest` | 功能未能确认；可见对 QMessageLogger::debug、at 的调用。 | 待确认 | — |
-| [0x4b578](0x4b578.c) | `MCUCOMModule::mcucom_ATE_Six_Axis_Angle_Offset` | 功能未能确认；可见对 QMessageLogger::debug、at 的调用。 | 待确认 | — |
+| [0x4b3a8](0x4b3a8.c) | `MCUCOMModule::mcucom_ATE_Requ_btVersion` | 取产测向量首字节并以整数转发给普通蓝牙版本请求信号，日志与通知各读取一次。 | 已确认（静态）、重点复核 | — |
+| [0x4b440](0x4b440.c) | `MCUCOMModule::mcucom_ATE_Requ_btVersion960` | 把产测向量首字节交给 BTVersion960 专用信号，与 0x4b3a8 共用取值方式但目标信号不同。 | 已确认（静态）、重点复核 | — |
+| [0x4b4d8](0x4b4d8.c) | `MCUCOMModule::mcucom_ATE_Requ_btDeviceTest` | 取并记录输入向量的第一个字节，将其零扩展后发出蓝牙设备测试请求。 | 已确认（静态）、重点复核 | — |
+| [0x4b578](0x4b578.c) | `MCUCOMModule::mcucom_ATE_Six_Axis_Angle_Offset` | 读取六轴角度偏移配置，按分支采样并更新持久化偏移或解析缓存值，结果用于车身六轴上报。 | 已确认（静态）、重点复核 | — |
 | [0x4b7e4](0x4b7e4.c) | `MCUCOMModule::set_main_audio_track_volume_default` | MCUCOMModule：设置 main\_audio\_track\_volume\_default。 | 已注释 | — |
-| [0x4b8c8](0x4b8c8.c) | `MCUCOMModule::mcucom_ATE_SYSTEM_COMMON_SET` | 功能未能确认；可见对 QMessageLogger::debug、at 的调用。 | 待确认 | — |
-| [0x4bb0c](0x4bb0c.c) | `MCUCOMModule::mcucom_ATE_VERSION_INFO_GET` | 功能未能确认；可见对 QMessageLogger::debug、at 的调用。 | 待确认 | — |
+| [0x4b8c8](0x4b8c8.c) | `MCUCOMModule::mcucom_ATE_SYSTEM_COMMON_SET` | 将前两字节合成产测设置类别，类别 1 置位 +0x1014d4 并把去掉首尾各两字节的内容复制到 +0x1014d5。 | 已确认（静态）、重点复核 | — |
+| [0x4bb0c](0x4bb0c.c) | `MCUCOMModule::mcucom_ATE_VERSION_INFO_GET` | 按 40 字节版本记录处理四组十字节缓存，从对象 +0x184 起依次对应仪表、TBOX、雷达和电机，并分别发出向量信号。 | 已确认（静态）、重点复核 | — |
 | [0x4bff8](0x4bff8.c) | `MCUCOMModule::mcucom_ATE_Resp_btVersion` | MCU 通信 mcucom\_ATE\_Resp\_btVersion（版本） 中可见提交字节型车辆属性。 | 已注释 | — |
 | [0x4c164](0x4c164.c) | `MCUCOMModule::mcucom_ATE_Resp_btDeviceTest` | MCU 通信 mcucom\_ATE\_Resp\_btDeviceTest 中可见提交字节型车辆属性。 | 已注释 | — |
 | [0x4c294](0x4c294.c) | `MCUCOMModule::mcucom_ATE_Resp_btVersion960` | MCU 通信 mcucom\_ATE\_Resp\_btVersion960（版本） 中可见提交字节型车辆属性。 | 已注释 | — |
-| [0x4c4c8](0x4c4c8.c) | `MCUCOMModule::mcucom_ATE_CtrlBackLight` | 功能未能确认；可见对 property\_get、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x4c930](0x4c930.c) | `MCUCOMModule::mcucom_ATE_Requ_chkScreen` | 功能未能确认；可见对 QMessageLogger::debug、at 的调用。 | 待确认 | — |
-| [0x4cc68](0x4cc68.c) | `MCUCOMModule::mcucom_Requ_QRCode` | 功能未能确认；可见对 QMessageLogger::debug、at 的调用。 | 待确认 | — |
-| [0x4cd14](0x4cd14.c) | `MCUCOMModule::mcucom_rx_CFRide` | 功能未能确认；可见对 QMessageLogger::debug、at 的调用。 | 待确认 | — |
+| [0x4c4c8](0x4c4c8.c) | `MCUCOMModule::mcucom_ATE_CtrlBackLight` | 读取并按模式更新自动背光属性，再按配置选择平台调光接口或系统背光命令，记录各分支结果。 | 已确认（静态）、重点复核 | — |
+| [0x4c930](0x4c930.c) | `MCUCOMModule::mcucom_ATE_Requ_chkScreen` | 屏幕产测仅处理八字节记录，开启分支设置背光并合成三字节颜色，关闭分支把亮度传为 100 并关闭颜色显示。 | 已确认（静态）、重点复核 | — |
+| [0x4cc68](0x4cc68.c) | `MCUCOMModule::mcucom_Requ_QRCode` | 记录二维码请求首字节，仅当值为 1 时发出无参二维码请求信号。 | 已确认（静态）、重点复核 | — |
+| [0x4cd14](0x4cd14.c) | `MCUCOMModule::mcucom_rx_CFRide` | 根据首字节更新 +0x1438 的 CFRide 标志，值为 1 时置位并通知，其余输入只清零。 | 已确认（静态）、重点复核 | — |
 | [0x4cdcc](0x4cdcc.c) | `MCUCOMModule::mcucom_rx_bleSensorAddr` | 处理蓝牙传感器地址，关联信号 mcucom\_signal\_bletpmsid。 | 已注释 | — |
 | [0x4d2ec](0x4d2ec.c) | `MCUCOMModule::mcucom_rx_sportCamera` | 处理运动相机，关联信号 mcucom\_signal\_camera\_status、mcucom\_signal\_camera。 | 已注释 | — |
 | [0x4d408](0x4d408.c) | `MCUCOMModule::mcucom_tx_cfgwordFun` | MCU 通信 mcucom\_tx\_cfgwordFun 中可见提交字节型车辆属性。 | 已注释 | — |
@@ -1499,13 +1499,13 @@
 | [0x4dc94](0x4dc94.c) | `MCUCOMModule::mcucom_rx_setitem3` | 处理设置项第3组，关联信号 mcucom\_signal\_setitem3。 | 已注释 | — |
 | [0x4de2c](0x4de2c.c) | `MCUCOMModule::mcucom_rx_setitem4` | 处理设置项第4组，关联信号 mcucom\_signal\_setitem4。 | 已注释 | — |
 | [0x4e04c](0x4e04c.c) | `MCUCOMModule::mcucom_rx_setitem6` | 处理设置项第6组，关联信号 mcucom\_signal\_setitem6。 | 已注释 | — |
-| [0x4e26c](0x4e26c.c) | `MCUCOMModule::mcucom_send_cfwordfun` | 功能未能确认；可见对 vector、at 的调用。 | 待确认 | — |
-| [0x4e374](0x4e374.c) | `MCUCOMModule::mcucom_send_tboxconfiglist` | 功能未能确认；可见对 vector、at 的调用。 | 待确认 | — |
-| [0x4e47c](0x4e47c.c) | `MCUCOMModule::mcucom_send_setitem1` | 功能未能确认；可见对 vector、at 的调用。 | 待确认 | — |
-| [0x4e584](0x4e584.c) | `MCUCOMModule::mcucom_send_setitem2` | 功能未能确认；可见对 vector、at 的调用。 | 待确认 | — |
-| [0x4e68c](0x4e68c.c) | `MCUCOMModule::mcucom_send_setitem3` | 功能未能确认；可见对 vector、at 的调用。 | 待确认 | — |
-| [0x4e794](0x4e794.c) | `MCUCOMModule::mcucom_send_setitem4` | 功能未能确认；可见对 vector、at 的调用。 | 待确认 | — |
-| [0x4e89c](0x4e89c.c) | `MCUCOMModule::mcucom_send_setitem6` | 功能未能确认；可见对 vector、at 的调用。 | 待确认 | — |
+| [0x4e26c](0x4e26c.c) | `MCUCOMModule::mcucom_send_cfwordfun` | 从 +0x1439 起逐字节取 16 字节配置，复制成向量并发出 cfgword，最后销毁两个临时向量。 | 已确认（静态）、重点复核 | — |
+| [0x4e374](0x4e374.c) | `MCUCOMModule::mcucom_send_tboxconfiglist` | 取 +0x1473 起的八字节 TBOX 配置列表，经临时向量发给 MCUCOM\_SIGNAL\_VEHICLE\_TBOX\_CONFIG\_LIST。 | 已确认（静态）、重点复核 | — |
+| [0x4e47c](0x4e47c.c) | `MCUCOMModule::mcucom_send_setitem1` | 将对象 +0x1449 的八字节设置项 1 逐项复制并记录，通过 setitem1 信号传出副本。 | 已确认（静态）、重点复核 | — |
+| [0x4e584](0x4e584.c) | `MCUCOMModule::mcucom_send_setitem2` | 将 +0x1451 至 +0x1458 的设置缓存打包为独立向量，发出设置项 2 通知。 | 已确认（静态）、重点复核 | — |
+| [0x4e68c](0x4e68c.c) | `MCUCOMModule::mcucom_send_setitem3` | 从 +0x1459 复制十字节设置项 3，经向量副本通知订阅者。下一组从 +0x1463 开始。 | 已确认（静态）、重点复核 | — |
+| [0x4e794](0x4e794.c) | `MCUCOMModule::mcucom_send_setitem4` | 逐字节读取 +0x1463 起的八字节设置项 4，记录内容后发送向量副本。 | 已确认（静态）、重点复核 | — |
+| [0x4e89c](0x4e89c.c) | `MCUCOMModule::mcucom_send_setitem6` | 取 +0x146b 起的八字节设置项 6，通过 setitem6 信号发出，缓存末端紧接 TBOX 列表。 | 已确认（静态）、重点复核 | — |
 | [0x4e9a4](0x4e9a4.c) | `MCUCOMModule::mcucom_tx_OtaQRCodeUrl` | MCU 通信 mcucom\_tx\_OtaQRCodeUrl（二维码） 中可见提交字节型车辆属性。 | 已注释 | — |
 | [0x4eabc](0x4eabc.c) | `MCUCOMModule::mcucom_tx_WifiStatus` | MCU 通信 mcucom\_tx\_WifiStatus（无线网络） 中可见提交字节型车辆属性。 | 已注释 | — |
 | [0x4eb8c](0x4eb8c.c) | `MCUCOMModule::getWifiMac` | MCUCOMModule：读取 WifiMac。 | 已注释 | — |
@@ -1518,14 +1518,14 @@
 | [0x4f3d8](0x4f3d8.c) | `MCUCOMModule::mcucom_tx_setItem6` | MCU 通信 mcucom\_tx\_setItem6 中可见提交字节型车辆属性。 | 已注释 | — |
 | [0x4f4d4](0x4f4d4.c) | `MCUCOMModule::mcucom_set_common_send` | MCU 通信 mcucom\_set\_common\_send 中可见提交字节型车辆属性。 | 已注释 | — |
 | [0x4f5b4](0x4f5b4.c) | `MCUCOMModule::sendCustomWallpaperUsedStatusResp` | MCUCOMModule：发送 CustomWallpaperUsedStatusResp。 | 已注释 | — |
-| [0x4f618](0x4f618.c) | `MCUCOMModule::mcucom_reset_ride_info` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x4f618](0x4f618.c) | `MCUCOMModule::mcucom_reset_ride_info` | 比较同步状态 +0x179 的低两位，变化时清空 +0x270 起的骑行缓存。输入为零时也清空并发出恢复出厂通知。 | 已确认（静态）、重点复核 | — |
 | [0x4f824](0x4f824.c) | `MCUCOMModule::mcucom_set_system_send` | MCU 通信 mcucom\_set\_system\_send 中可见提交字节型车辆属性。 | 已注释 | — |
 | [0x4f938](0x4f938.c) | `MCUCOMModule::start_get_ride_info_from_cloud` | MCUCOMModule：启动 get\_ride\_info\_from\_cloud。 | 已注释 | — |
 | [0x4f940](0x4f940.c) | `MCUCOMModule::sound_effect_timeout_detect_notify` | 调用 QTimer::stop 停止 Qt 定时器。 | 已注释 | — |
-| [0x4f95c](0x4f95c.c) | `MCUCOMModule::mcucom_tx_send_get_ride_info_timeout` | 功能未能确认；MCU 通信 mcucom\_tx\_send\_get\_ride\_info\_timeout 中可见停止定时器。 | 待确认 | — |
+| [0x4f95c](0x4f95c.c) | `MCUCOMModule::mcucom_tx_send_get_ride_info_timeout` | 定时用 0x99858 缓存的序号请求云端骑行记录，调用结果非零才递增序号，超过 10 时停止定时器。 | 已确认（静态）、重点复核 | — |
 | [0x4faec](0x4faec.c) | `MCUCOMModule::updateCustomizeSoundEffectsProcess` | MCUCOMModule：更新 CustomizeSoundEffectsProcess。 | 已注释 | — |
 | [0x500dc](0x500dc.c) | `MCUCOMModule::slotBytesBleSoundEffectOneFrameHandle` | 处理 MCUCOMModule 的 BytesBleSoundEffectOneFrameHandle 槽调用。 | 已注释 | — |
-| [0x50480](0x50480.c) | `MCUCOMModule::SplitSignalChunkSoundEffectHandleData` | 功能未能确认；可见对 mcucom\_set\_system\_send、ManualupdateCustomizeSoundEffectsProcess 的调用。 | 待确认 | — |
+| [0x50480](0x50480.c) | `MCUCOMModule::SplitSignalChunkSoundEffectHandleData` | 按 500 字节分段装入音效缓存，首段重置游标并启动发送，后续比较已缓存与已发送字节数，等待状态机推进或退出。 | 已确认（静态）、重点复核 | — |
 | [0x507f8](0x507f8.c) | `MCUCOMModule::update_audio_file` | MCUCOMModule：更新 audio\_file。 | 已注释 | — |
 | [0x50ed8](0x50ed8.c) | `MCUCOMModule::mcucom_tx_BtAddr` | MCU 通信 mcucom\_tx\_BtAddr 中可见提交字节型车辆属性。 | 已注释 | — |
 | [0x51118](0x51118.c) | `MCUCOMModule::mcucom_tx_BLEAddr` | MCU 通信 mcucom\_tx\_BLEAddr 中可见提交字节型车辆属性。 | 已注释 | — |
@@ -1536,11 +1536,11 @@
 | [0x514b8](0x514b8.c) | `MCUCOMModule::m_signal_bleTireFrontLost` | MCU 通信 m\_signal\_bleTireFrontLost（轮胎） 中可见提交整型车辆属性。 | 已注释 | — |
 | [0x51548](0x51548.c) | `MCUCOMModule::m_signal_bleTireRearLost` | MCU 通信 m\_signal\_bleTireRearLost（轮胎） 中可见提交整型车辆属性。 | 已注释 | — |
 | [0x515d8](0x515d8.c) | `MCUCOMModule::mcucom_ble_tire_warn` | MCU 通信 mcucom\_ble\_tire\_warn 中可见提交整型车辆属性。 | 已注释 | — |
-| [0x516ac](0x516ac.c) | `MCUCOMModule::mcucom_tx_tire_front` | 功能未能确认；可见对 mcucom\_ble\_tire\_pressure、mcucom\_ble\_tire\_temp 的调用。 | 待确认 | — |
-| [0x51764](0x51764.c) | `MCUCOMModule::mcucom_tx_tire_rear` | 功能未能确认；可见对 mcucom\_ble\_tire\_pressure、mcucom\_ble\_tire\_temp 的调用。 | 待确认 | — |
+| [0x516ac](0x516ac.c) | `MCUCOMModule::mcucom_tx_tire_front` | 将前轮压力、温度、告警分送到三个蓝牙胎压接口，三次都使用轮位编号 1。 | 已确认（静态）、重点复核 | — |
+| [0x51764](0x51764.c) | `MCUCOMModule::mcucom_tx_tire_rear` | 依次提交后轮压力、温度和警告信息，三次调用均使用轮位编号 4，与前轮的编号 1 区分。 | 已确认（静态）、重点复核 | — |
 | [0x5181c](0x5181c.c) | `MCUCOMModule::mcucom_rx_tire_warn` | 处理胎压告警，关联信号 MCUCOM\_SIGNAL\_TIRE\_WARN。 | 已注释 | — |
 | [0x51b40](0x51b40.c) | `MCUCOMModule::parse_int_vector_value` | MCUCOMModule：解析 int\_vector\_value。 | 已注释 | — |
-| [0x51ba4](0x51ba4.c) | `MCUCOMModule::mcucom_get_data_vect` | 功能未能确认；可见对 vector、parse\_int\_vector\_value 的调用。 | 待确认 | — |
+| [0x51ba4](0x51ba4.c) | `MCUCOMModule::mcucom_get_data_vect` | 复制整数向量，与属性及附加参数一同交给 parse\_int\_vector\_value，调用结束后释放副本。 | 已确认（静态）、重点复核 | — |
 | [0x51be0](0x51be0.c) | `MCUCOMModule::mcucom_rx_tire_match` | 处理胎压传感器匹配，关联信号 MCUCOM\_SIGNAL\_TIRE\_MATCH。 | 已注释 | — |
 | [0x51e58](0x51e58.c) | `MCUCOMModule::mcucom_rx_tire_voltage` | 处理胎压传感器电压，关联信号 MCUCOM\_SIGNAL\_TIRE\_VOLTAGE。 | 已注释 | — |
 | [0x520d0](0x520d0.c) | `MCUCOMModule::mcucom_rx_tire_pressure` | 整理胎压数值并通过 MCUCOM\_SIGNAL\_TIRE\_PRESSURE 通知接收方。 | 已注释、重点复核 | — |
@@ -1548,7 +1548,7 @@
 | [0x5230c](0x5230c.c) | `MCUCOMModule::mcucom_rx_tbox_newversion_req` | 处理TBox版本请求，关联信号 MCUCOM\_SIGNAL\_TBOX\_NEWVERSION\_EVENT。 | 已注释 | — |
 | [0x524fc](0x524fc.c) | `MCUCOMModule::mcucom_rx_online_time_switch_handle` | 处理联网时间开关，关联信号 MCUCOM\_SIGNAL\_ONLINE\_TIME\_SWITCH。 | 已注释 | — |
 | [0x52588](0x52588.c) | `MCUCOMModule::parse_int_value` | MCUCOMModule：解析 int\_value。 | 已注释 | — |
-| [0x52698](0x52698.c) | `MCUCOMModule::mcucom_get_data_int` | 功能未能确认；可见对 parse\_int\_value 的调用。 | 待确认 | — |
+| [0x52698](0x52698.c) | `MCUCOMModule::mcucom_get_data_int` | 仅一条跳转，把原寄存器参数直接交给整数属性解析器 parse\_int\_value，不建立临时向量。 | 已确认（静态）、重点复核 | — |
 | [0x5269c](0x5269c.c) | `MCUCOMModule::mcucom_set_lanuage` | MCU 通信 mcucom\_set\_lanuage 中可见提交整型车辆属性。 | 已注释 | — |
 | [0x5274c](0x5274c.c) | `MCUCOMModule::mcucom_set_ESS` | MCU 通信 mcucom\_set\_ESS 中可见提交整型车辆属性。 | 已注释 | — |
 | [0x527fc](0x527fc.c) | `MCUCOMModule::mcucom_set_ABS` | MCU 通信 mcucom\_set\_ABS 中可见提交整型车辆属性。 | 已注释 | — |
@@ -1566,63 +1566,63 @@
 | [0x534e0](0x534e0.c) | `MCUCOMModule::mcucom_set_online_time_switch` | MCU 通信 mcucom\_set\_online\_time\_switch 中可见提交整型车辆属性。 | 已注释 | — |
 | [0x5359c](0x5359c.c) | `MCUCOMModule::mcucom_set_resetMaintanceODO` | MCU 通信 mcucom\_set\_resetMaintanceODO 中可见提交整型车辆属性。 | 已注释 | — |
 | [0x536b4](0x536b4.c) | `MCUCOMModule::internal_set_SWVersion` | MCU 通信 internal\_set\_SWVersion（版本） 中可见提交字节型车辆属性。 | 已注释 | — |
-| [0x53a3c](0x53a3c.c) | `MCUCOMModule::mcucom_tx_send_internal_version_info_timeout` | 功能未能确认；MCU 通信 mcucom\_tx\_send\_internal\_version\_info\_timeout 中可见停止定时器。 | 待确认 | — |
+| [0x53a3c](0x53a3c.c) | `MCUCOMModule::mcucom_tx_send_internal_version_info_timeout` | 内部版本上报定时槽记录触发事件，调用 internal\_set\_SWVersion 后停止计时。 | 已确认（静态）、重点复核 | — |
 | [0x53ac0](0x53ac0.c) | `MCUCOMModule::mcucom_rx_weather_festival_handle` | 处理天气与节日，关联位域提取与信号 MCUCOM\_SIGNAL\_WEATHER\_TEMPERATURE、MCUCOM\_SIGNAL\_INTERACT\_EGGS、MCUCOM\_SIGNAL\_LOCATION\_EGGS。 | 已注释 | — |
 | [0x53ccc](0x53ccc.c) | `MCUCOMModule::mcucom_rx_car_control_state_handle` | 处理车辆控制状态，关联位域提取与信号 MCUCOM\_SIGNAL\_THROTTLE\_RESPONSE\_MODE、MCUCOM\_SIGNAL\_HANDLE\_HEATING\_MODE。 | 已注释 | — |
-| [0x53ef0](0x53ef0.c) | `MCUCOMModule::mcucom_setVehicle_select` | 功能未能确认；可见对 spplfctrl::SPPlatformControl::GetInstance、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x540f4](0x540f4.c) | `MCUCOMModule::mcucom_rx_synchronization_status` | 功能未能确认；可见对 checkUint8AndEmitSignalInt、checkUint8AndEmitSignalIntWithBit 的调用。 | 待确认 | — |
+| [0x53ef0](0x53ef0.c) | `MCUCOMModule::mcucom_setVehicle_select` | 从 +0x177 提取位 3 至 6 的车型选择值，经平台虚表 +0x74 读取配置项 0x1cf，值不一致时调用 +0x80 写回。 | 已确认（静态）、重点复核 | — |
+| [0x540f4](0x540f4.c) | `MCUCOMModule::mcucom_rx_synchronization_status` | 只接收八字节同步状态，保存到 +0x176，按变化分别处理自动关机、车型选择、四组骑行状态、绑定状态及服务到期时间。 | 已确认（静态）、重点复核 | — |
 | [0x544b8](0x544b8.c) | `MCUCOMModule::mcucom_rx_pop_up_handle` | 处理弹窗，关联位域提取与信号 MCUCOM\_SIGNAL\_STEEP\_SLOPE\_DESCENT\_WEAKENED、MCUCOM\_SIGNAL\_STEEP\_SLOPE\_DESCENT\_NOT\_AVAILABLE。 | 已注释 | — |
-| [0x54cdc](0x54cdc.c) | `MCUCOMModule::mcucom_rx_ride_info_update` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x55580](0x55580.c) | `MCUCOMModule::connect_to_wifi_timeout` | 功能未能确认；MCU 通信 connect\_to\_wifi\_timeout 中可见停止定时器。 | 待确认 | — |
+| [0x54cdc](0x54cdc.c) | `MCUCOMModule::mcucom_rx_ride_info_update` | 按记录类别和月份选择骑行数据区域，遍历 CF 系列字段标识，分段复制字符串并组合数值，月份越界或不支持的字段进入日志分支。 | 已确认（静态）、重点复核 | — |
+| [0x55580](0x55580.c) | `MCUCOMModule::connect_to_wifi_timeout` | 网络定时回调在 Wi-Fi 状态为 4 时请求站点连接。接口返回零时通知状态零并停表，连接最终结果仍取决于后续回调。 | 已确认（静态）、重点复核 | — |
 | [0x557cc](0x557cc.c) | `MCUCOMModule::connect_to_wifi` | MCU 通信 connect\_to\_wifi 中可见停止定时器、启动定时器。 | 已注释 | — |
-| [0x55930](0x55930.c) | `MCUCOMModule::mcucom_rx_weather_text_wifi_info` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x55930](0x55930.c) | `MCUCOMModule::mcucom_rx_weather_text_wifi_info` | 复用天气文本、网络信息与骑行记录的接收入口。检查向量长度和标记后按类别分流，天气分片累积后通知，骑行分片交给 0x54cdc。 | 已确认（静态）、重点复核 | — |
 | [0x56d88](0x56d88.c) | `MCUCOMModule::check_time_is_same_day` | MCUCOMModule：检查 time\_is\_same\_day。 | 已注释 | — |
 | [0x56e94](0x56e94.c) | `MCUCOMModule::saveResumeFestivalEggsInfo` | MCUCOMModule：保存 ResumeFestivalEggsInfo。 | 已注释 | — |
 | [0x57204](0x57204.c) | `MCUCOMModule::mcucom_rx_indicator_lamp_handle` | 处理指示灯状态，关联位域提取与信号 MCUCOM\_SIGNAL\_LAMP\_ABS\_off、MCUCOM\_SIGNAL\_LAMP\_ABS\_fault、MCUCOM\_SIGNAL\_LAMP\_camera 等。 | 已注释 | — |
-| [0x57c60](0x57c60.c) | `MCUCOMModule::mcucom_ATE_Requ_chkLED` | 功能未能确认；可见对 QMessageLogger::debug、at 的调用。 | 待确认 | — |
+| [0x57c60](0x57c60.c) | `MCUCOMModule::mcucom_ATE_Requ_chkLED` | LED 产测按首字节选择指示灯和背光处理路径，最后把该字节转成整数发出测试 LED 通知。 | 已确认（静态）、重点复核 | — |
 | [0x57da0](0x57da0.c) | `MCUCOMModule::checkFestivalEggsHandle` | MCUCOMModule：检查 FestivalEggsHandle。 | 已注释 | — |
 | [0x58438](0x58438.c) | `MCUCOMModule::mcucom_rx_trip_total_ODO` | 处理累计行程报文，按条件发出总里程、平均油耗、电耗、平均速度和行驶时间信号，长度异常时记录日志。 | 已注释、重点复核 | — |
 | [0x589a4](0x589a4.c) | `MCUCOMModule::readResumeFestivalEggsInfo` | MCUCOMModule：读取 ResumeFestivalEggsInfo。 | 已注释 | — |
 | [0x58fe0](0x58fe0.c) | `MCUCOMModule::resetRideEggOdoInfoHandle` | MCUCOMModule：重置 RideEggOdoInfoHandle。 | 已注释 | — |
-| [0x5907c](0x5907c.c) | `MCUCOMModule::mcucom_get_ride_eggs_info` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x59108](0x59108.c) | `MCUCOMModule::mcucom_rx_power_on_passwd_handle` | 功能未能确认；可见对 checkUint8AndEmitSignalIntWithBit、QMessageLogger::debug 的调用。 | 待确认 | — |
+| [0x5907c](0x5907c.c) | `MCUCOMModule::mcucom_get_ride_eggs_info` | 将 +0x239 至 +0x24c 的骑行彩蛋缓存按五个字复制到返回缓冲，伪代码的 in\_r0 指向输出。 | 已确认（静态）、重点复核 | — |
+| [0x59108](0x59108.c) | `MCUCOMModule::mcucom_rx_power_on_passwd_handle` | 仅接收六字节开机状态记录，复制到 +0xa4，比较状态后分别发出验证结果和锁定提示通知。 | 已确认（静态）、重点复核 | — |
 | [0x592a4](0x592a4.c) | `MCUCOMModule::mcucom_tx_power_on_passwd` | MCU 通信 mcucom\_tx\_power\_on\_passwd 中可见提交字节型车辆属性。 | 已注释 | — |
 | [0x5947c](0x5947c.c) | `MCUCOMModule::FBL_Service_NegtiveResp` | MCU 通信 FBL\_Service\_NegtiveResp 中可见提交字节型车辆属性。 | 已注释 | — |
 | [0x595d8](0x595d8.c) | `MCUCOMModule::FBL_Service_PossitiveResp` | MCU 通信 FBL\_Service\_PossitiveResp 中可见提交字节型车辆属性。 | 已注释 | — |
-| [0x5971c](0x5971c.c) | `MCUCOMModule::FBL_BootJumpRequest_10` | 功能未能确认；可见对 QString::QString、QByteArray::resize 的调用。 | 待确认 | — |
-| [0x59b6c](0x59b6c.c) | `MCUCOMModule::FBL_RequestDownload_34` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x59db8](0x59db8.c) | `MCUCOMModule::FBL_TransferData_36` | 功能未能确认；可见对 FBL\_Service\_NegtiveResp、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x59ff0](0x59ff0.c) | `MCUCOMModule::FBL_TransferExit_37` | 功能未能确认；可见对 memcpy、FBL\_Service\_PossitiveResp 的调用。 | 待确认 | — |
+| [0x5971c](0x5971c.c) | `MCUCOMModule::FBL_BootJumpRequest_10` | 彩蛋文件接收的会话准备阶段，检查请求长度和类型，准备目录和文件并保存会话字段，错误路径调用否定应答。 | 已确认（静态）、重点复核 | — |
+| [0x59b6c](0x59b6c.c) | `MCUCOMModule::FBL_RequestDownload_34` | 彩蛋包下载准备回调，检查请求格式并保存传输长度，重置块进度，按处理结果选择肯定或否定应答。 | 已确认（静态）、重点复核 | — |
+| [0x59db8](0x59db8.c) | `MCUCOMModule::FBL_TransferData_36` | 彩蛋文件分块接收，按偏移定位文件后写入当前块，更新已处理长度并向上层反馈处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x59ff0](0x59ff0.c) | `MCUCOMModule::FBL_TransferExit_37` | 处理彩蛋传输结束通知，根据长度检查决定应答，文件校验另由 0x5a350 执行。 | 已确认（静态）、重点复核 | — |
 | [0x5a0e0](0x5a0e0.c) | `MCUCOMModule::read_file` | MCUCOMModule：读取 file。 | 已注释 | — |
-| [0x5a350](0x5a350.c) | `MCUCOMModule::FBL_RoutineControl_31` | 功能未能确认；可见对 FBL\_Service\_NegtiveResp、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x5a5b4](0x5a5b4.c) | `MCUCOMModule::mcucom_rx_upgrade_egg_handle` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x5a88c](0x5a88c.c) | `MCUCOMModule::mcucom_rx_upgrade_sound_effect_handle` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x5a350](0x5a350.c) | `MCUCOMModule::FBL_RoutineControl_31` | 在彩蛋文件例程阶段读取文件计算校验结果，与请求中的结果比较，匹配路径调用解压并反馈状态。 | 已确认（静态）、重点复核 | — |
+| [0x5a5b4](0x5a5b4.c) | `MCUCOMModule::mcucom_rx_upgrade_egg_handle` | 彩蛋升级的消息分派入口，按服务类型分给会话、下载准备、块传输、传输结束和例程处理函数。 | 已确认（静态）、重点复核 | — |
+| [0x5a88c](0x5a88c.c) | `MCUCOMModule::mcucom_rx_upgrade_sound_effect_handle` | 校验音效应答的首尾、长度和校验和，根据创建、信息、传输及关闭应答更新 +0x14b8 的发送状态。 | 已确认（静态）、重点复核 | — |
 | [0x5b0a4](0x5b0a4.c) | `MCUCOMModule::mcucom_rx_pilotlight_and_pop_handle` | 处理指示灯与弹窗，关联位域提取与信号 MCUCOM\_SIGNAL\_SHOW\_ACC\_DEST\_SPEED、MCUCOM\_SIGNAL\_ACC\_FUNCTION\_SET\_FAILURE\_POP\_UP、MCUCOM\_SIGNAL\_ACC\_FOLLOW\_CAR\_DISTANCE\_SET\_FAILURE\_POP\_UP。 | 已注释 | — |
-| [0x5b56c](0x5b56c.c) | `MCUCOMModule::mcucom_rx_tbox_config_list_handle` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x5b83c](0x5b83c.c) | `MCUCOMModule::mcucom_tx_soundeffect_play` | 功能未能确认；可见对 sprintf、buildsoundeffectplay 的调用。 | 待确认 | — |
-| [0x5b99c](0x5b99c.c) | `MCUCOMModule::initeggplayermsgqueue` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x5badc](0x5badc.c) | `MCUCOMModule::writeeggplayermsgqueue` | 功能未能确认；可见对 QString::toLatin1\_helper、QByteArray::detach 的调用。 | 待确认 | — |
-| [0x5bc20](0x5bc20.c) | `MCUCOMModule::readeggplayermsgqueue` | 功能未能确认；可见对 msgrcv、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x5bd68](0x5bd68.c) | `MCUCOMModule::playfestivaleggfile` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x5bed0](0x5bed0.c) | `MCUCOMModule::playnewfestivaleggfile` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x5b56c](0x5b56c.c) | `MCUCOMModule::mcucom_rx_tbox_config_list_handle` | 接受八字节 TBOX 配置记录，通过平台接口处理配置项 0x1c7，更新 +0x1473 的缓存并通知列表变化。 | 已确认（静态）、重点复核 | — |
+| [0x5b83c](0x5b83c.c) | `MCUCOMModule::mcucom_tx_soundeffect_play` | 音效更新期间跳过按键播放，空闲时将编号格式化为至少四位十进制文本，组装播放请求并返回发送结果。 | 已确认（静态）、重点复核 | — |
+| [0x5b99c](0x5b99c.c) | `MCUCOMModule::initeggplayermsgqueue` | 获取播放器的系统消息队列并保存到 +0x101560，创建失败返回 -1，成功返回零。 | 已确认（静态）、重点复核 | — |
+| [0x5badc](0x5badc.c) | `MCUCOMModule::writeeggplayermsgqueue` | 把播放器消息转为 Latin-1 文本，向 +0x101560 的队列非阻塞提交十字节。发送失败记录日志，函数仍返回零。 | 已确认（静态）、重点复核 | — |
+| [0x5bc20](0x5bc20.c) | `MCUCOMModule::readeggplayermsgqueue` | 非阻塞读取播放器队列，按 playfinished 和 audiofinished 前缀分别发出彩蛋播放完成和音频接收完成通知。 | 已确认（静态）、重点复核 | — |
+| [0x5bd68](0x5bd68.c) | `MCUCOMModule::playfestivaleggfile` | 建立子进程并把文件路径作为参数传给 eggplayer，创建子进程失败时记录错误，未在本函数等待播放结束。 | 已确认（静态）、重点复核 | — |
+| [0x5bed0](0x5bed0.c) | `MCUCOMModule::playnewfestivaleggfile` | 把新格式节日彩蛋路径交给子进程中的 neweggplayer，父进程记录启动结果，播放完成需另查通知。 | 已确认（静态）、重点复核 | — |
 | [0x5c038](0x5c038.c) | `MCUCOMModule::set_bt_audio_track` | MCUCOMModule：设置 bt\_audio\_track。 | 已注释 | — |
-| [0x5c134](0x5c134.c) | `MCUCOMModule::playfestivalegglocalsoundeffectfile` | 功能未能确认；可见对 AudioControl::getInstance、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x5c374](0x5c374.c) | `MCUCOMModule::recvMcuTOSocNoticeHandle` | 功能未能确认；可见对 set\_main\_audio\_track\_volume\_default、resetRideEggOdoInfoHandle 的调用。 | 待确认 | — |
-| [0x5c3b4](0x5c3b4.c) | `MCUCOMModule::mcucom_ATE_SYSTEM_FACTORY_SET` | 功能未能确认；可见对 QMessageLogger::debug、at 的调用。 | 待确认 | — |
-| [0x5c548](0x5c548.c) | `MCUCOMModule::checklocalaudioplayerpidstatus` | 功能未能确认；可见对 waitpid、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x5c770](0x5c770.c) | `MCUCOMModule::poweron_gunCharger_detect_notify` | 功能未能确认；可见对 open64、ioctl 的调用。 | 待确认 | — |
+| [0x5c134](0x5c134.c) | `MCUCOMModule::playfestivalegglocalsoundeffectfile` | 本地音频空闲时启动播放器子进程并保存进程号，按启动结果处理蓝牙音轨，已有播放标志时跳过创建。 | 已确认（静态）、重点复核 | — |
+| [0x5c374](0x5c374.c) | `MCUCOMModule::recvMcuTOSocNoticeHandle` | 收到 MCU 到主机的通知后恢复主音轨默认音量，重置骑行彩蛋里程，再请求播放节日音频 1.mp3。 | 已确认（静态）、重点复核 | — |
+| [0x5c3b4](0x5c3b4.c) | `MCUCOMModule::mcucom_ATE_SYSTEM_FACTORY_SET` | 按产测通知类别分派，包含重置彩蛋里程、用户数据恢复通知和自定义壁纸传输请求，处理路径分别调用对应信号。 | 已确认（静态）、重点复核 | — |
+| [0x5c548](0x5c548.c) | `MCUCOMModule::checklocalaudioplayerpidstatus` | 轮询本地播放器进程，按退出结果清除播放标志并处理蓝牙音轨，等待计数超过 20 时进入超时处理。 | 已确认（静态）、重点复核 | — |
+| [0x5c770](0x5c770.c) | `MCUCOMModule::poweron_gunCharger_detect_notify` | 启动时读取充电检测输入，区分 GPIO93 与 GPIO17 的高低电平及读取错误，更新 +0x204 的状态并关闭设备描述符。 | 已确认（静态）、重点复核 | — |
 | [0x5cbd8](0x5cbd8.c) | `MCUCOMModule::check_burglar_alarm` | MCUCOMModule：检查 burglar\_alarm。 | 已注释 | — |
 | [0x5cddc](0x5cddc.c) | `MCUCOMModule::initial` | MCU 通信 initial 中可见建立信号连接、启动定时器，间接调用目标待核。 | 已注释 | — |
 | [0x5daf0](0x5daf0.c) | `MCUCOMPlugin::startup` | MCUCOMPlugin startup 中可见建立信号连接、启动定时器，间接调用目标待核。 | 已注释 | — |
 | [0x5db00](0x5db00.c) | `MCUCOMModule::peridic_task` | MCU 通信 peridic\_task 中可见提交整型车辆属性。 | 已注释 | — |
 | [0x5dd6c](0x5dd6c.c) | `MCUCOMModule::mcucom_ATE_Requ_WifiVersion` | MCU 通信 mcucom\_ATE\_Requ\_WifiVersion（版本） 中可见提交字节型车辆属性。 | 已注释 | — |
 | [0x5e138](0x5e138.c) | `MCUCOMModule::parse_byte_vector_value` | 按属性编号选择字节向量处理函数。0x21709600 转入动力电池接收，0x21709602 转入故障列表接收。 | 已确认（静态）、重点复核 | — |
-| [0x5e850](0x5e850.c) | `MCUCOMModule::mcucom_get_data_byte` | 功能未能确认；可见对 vector、parse\_byte\_vector\_value 的调用。 | 待确认 | — |
-| [0x5e88c](0x5e88c.c) | `FUN_0005e88c` | 功能未能确认；可见对 strlen、std::\_\_cxx11::string::\_M\_create 的调用。 | 待确认 | — |
+| [0x5e850](0x5e850.c) | `MCUCOMModule::mcucom_get_data_byte` | 复制输入字节向量并转交 0x5e138 进行属性分派，解析返回后销毁临时向量。 | 已确认（静态）、重点复核 | — |
+| [0x5e88c](0x5e88c.c) | `FUN_0005e88c` | 按输入文本长度构造标准字符串，超过 15 字节时申请独立存储，否则使用对象内缓冲，由扫描完成回调调用。 | 已确认（静态）、重点复核 | — |
 | [0x5e8d2](0x5e8d2.c) | `WifiControl::WifiStaInfo::~WifiStaInfo` | 析构 WifiStaInfo 对象。 | 已注释 | — |
 | [0x5e92c](0x5e92c.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<WifiControl::WifiStaInfo,true>::Destruct` | 执行 Qt 元类型实例的析构处理。 | 已注释 | — |
 | [0x5e930](0x5e930.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<WifiControl::WifiStaInfo,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
-| [0x5e946](0x5e946.c) | `FUN_0005e946` | 功能未能确认；可见对 WifiStaInfo、QListData::dispose 的调用。 | 待确认 | — |
+| [0x5e946](0x5e946.c) | `FUN_0005e946` | 逆序销毁站点列表中的非空 WifiStaInfo 节点并释放内存，最后释放列表数据块。 | 已确认（静态）、重点复核 | — |
 | [0x5e97e](0x5e97e.c) | `WifiControl::WifiStaInfo::WifiStaInfo` | 构造 WifiStaInfo 对象。 | 已注释 | — |
 | [0x5e9e0](0x5e9e0.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<WifiControl::WifiStaInfo,true>::Construct` | 在调用方提供的存储中构造 Qt 元类型实例。 | 已注释 | — |
 | [0x5ea14](0x5ea14.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<WifiControl::WifiStaInfo,true>::Create` | 为 Qt 元类型实例创建存储并初始化。 | 已注释 | — |
@@ -1633,16 +1633,16 @@
 | [0x5eb00](0x5eb00.c) | `QList<WifiControl::WifiStaInfo>::QList` | 构造 QList 对象。 | 已注释 | — |
 | [0x5eb5c](0x5eb5c.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QList<WifiControl::WifiStaInfo>,true>::Construct` | 在调用方提供的存储中构造 Qt 元类型实例。 | 已注释 | — |
 | [0x5eb80](0x5eb80.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QList<WifiControl::WifiStaInfo>,true>::Create` | 为 Qt 元类型实例创建存储并初始化。 | 已注释 | — |
-| [0x5ebbc](0x5ebbc.c) | `QList<WifiControl::WifiStaInfo>::detach_helper` | 功能未能确认；可见对 QListData::detach、node\_copy 的调用。 | 待确认 | — |
+| [0x5ebbc](0x5ebbc.c) | `QList<WifiControl::WifiStaInfo>::detach_helper` | 分离 Wi-Fi 站点列表数据，复制原节点并递减旧块引用，引用归零时转入 0x5e946。 | 已确认（静态）、重点复核 | — |
 | [0x5ec18](0x5ec18.c) | `ATETest::ATETest` | 构造 ATETest 对象。 | 已注释 | — |
-| [0x5ecb4](0x5ecb4.c) | `ATETest::wifiTest` | 功能未能确认；ATETest wifiTest 中可见建立信号连接。 | 待确认 | — |
+| [0x5ecb4](0x5ecb4.c) | `ATETest::wifiTest` | 取得 Wi-Fi 控制器后注册网络列表类型，连接列表更新、扫描和连接结束回调并启动站点模式，缺少控制器则记录错误。 | 已确认（静态）、重点复核 | — |
 | [0x5eec4](0x5eec4.c) | `ATETest::updateNetworks` | ATETest：更新 Networks。 | 已注释 | — |
-| [0x5f178](0x5f178.c) | `ATETest::scanComplete` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x5f2cc](0x5f2cc.c) | `ATETest::connComplete` | 功能未能确认；可见对 QMessageLogger::debug、QString::fromUtf8 的调用。 | 待确认 | — |
-| [0x5f424](0x5f424.c) | `Crc_CalculateCRC16` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x5f464](0x5f464.c) | `Crc_CalculateCRC32` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0x5f178](0x5f178.c) | `ATETest::scanComplete` | 产测扫描成功后构造连接参数并提交站点连接，释放临时字符串，扫描失败时只记录日志。 | 已确认（静态）、重点复核 | — |
+| [0x5f2cc](0x5f2cc.c) | `ATETest::connComplete` | 依据连接完成标志分别输出成功或失败日志，并记录接口和网络名称，本回调未发起下一次连接。 | 已确认（静态）、重点复核 | — |
+| [0x5f424](0x5f424.c) | `Crc_CalculateCRC16` | 逐字节更新 CRC16，非空首块使用 0xffff，续块沿用传入值。每字节做八轮左移及条件异或，末值保留在 r0，按 r0 推断返回无符号半字。 | 已确认（静态）、重点复核 | — |
+| [0x5f464](0x5f464.c) | `Crc_CalculateCRC32` | 按首块标志初始化或续算 CRC32，逐字节反转位序后按 0x04c11db7 递推，末尾反转并取反结果。 | 已确认（静态）、重点复核 | — |
 | [0x5f504](0x5f504.c) | `initCRC32` | 初始化 CRC32。 | 已注释 | — |
-| [0x5f510](0x5f510.c) | `calCRC` | 功能未能确认；可见对 Crc\_CalculateCRC32 的调用。 | 待确认 | — |
+| [0x5f510](0x5f510.c) | `calCRC` | 对传入上下文分块累计 CRC32。首次计算后清零首字标志，后续从 +4 读取上次结果，每次将新结果写回 +4。 | 已确认（静态）、重点复核 | — |
 | [0x5f536](0x5f536.c) | `BaseRule::closeCurrentDialog` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x5f538](0x5f538.c) | `BaseRule::dialogTime` | 直接返回常量 1000。 | 已注释 | — |
 | [0x5f53e](0x5f53e.c) | `BaseRule::reassignDialog` | 原样返回传入的 param\_1。 | 已注释 | — |
@@ -1992,8 +1992,8 @@
 | [0x63c1c](0x63c1c.c) | `QBasicAtomicOps<4>::ref<int>` | 通过独占访问更新原子值，失败时按循环条件重试，操作为 ref&lt;int&gt;。 | 已注释 | — |
 | [0x63c36](0x63c36.c) | `QWeakPointer<QObject>::~QWeakPointer` | 析构 QWeakPointer 对象。 | 已注释 | — |
 | [0x63c50](0x63c50.c) | `QPointer<QObject>::~QPointer` | 析构 QPointer 对象。 | 已注释 | — |
-| [0x63c5c](0x63c5c.c) | `QWeakPointer<QObject>::assign<QObject>` | 功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、QWeakPointer 的调用。 | 待确认 | — |
-| [0x63ca4](0x63ca4.c) | `qt_plugin_instance` | 功能未能确认；可见对 DataMemoryBarrier、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x63c5c](0x63c5c.c) | `QWeakPointer<QObject>::assign<QObject>` | 改绑 QObject 弱引用，目标控制块变化时增加新引用并递减旧引用，必要时回收旧控制块，空目标清除关联。 | 已确认（静态）、重点复核 | — |
+| [0x63ca4](0x63ca4.c) | `qt_plugin_instance` | 通过静态初始化守卫管理插件弱引用，已有对象失效时重新分配 MCUCOMPlugin 并关联，返回仍有强引用的实例。 | 已确认（静态）、重点复核 | — |
 | [0x63d44](0x63d44.c) | `FUN_00063d44` | 由 MCUCOMModule::qt\_metacall（0x6792c）转入，按元方法编号分派调用，支持按信号指针反查编号。 | 已注释 | — |
 | [0x678bc](0x678bc.c) | `MCUCOMPlugin::qt_metacast` | MCUCOMPlugin：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x678f8](0x678f8.c) | `MCUCOMModule::qt_metacast` | MCUCOMModule：根据类型名转换 Qt 对象指针。 | 已注释 | — |

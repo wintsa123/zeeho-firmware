@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：将 +0x239 至 +0x24c 的骑行彩蛋缓存按五个字复制到返回缓冲，伪代码的 in_r0 指向输出。
 // 名称：mcucom_get_ride_eggs_info
 // 地址：0x5907c
 // 组件：libmcucommodule.so

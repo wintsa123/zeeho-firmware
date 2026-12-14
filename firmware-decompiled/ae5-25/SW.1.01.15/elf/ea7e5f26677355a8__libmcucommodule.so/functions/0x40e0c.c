@@ -1,4 +1,4 @@
-// 功能：功能未能确认；Rule2 dialogTimeOver 中可见停止定时器。
+// 功能：Rule2 超时先停止定时器，空队列清除当前编号并通知隐藏，否则按记录 +4、+8 顺序择优，移出队列后显示。
 // 名称：dialogTimeOver
 // 地址：0x40e0c
 // 组件：libmcucommodule.so

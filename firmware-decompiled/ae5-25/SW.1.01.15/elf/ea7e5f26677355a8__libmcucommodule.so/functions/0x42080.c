@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::detach_helper、QtPrivate::RefCount::deref 的调用。
+// 功能：分离共享的字符串到 QVariant 哈希表，复制 32 字节节点，递减旧表引用并在归零后释放。
 // 名称：detach
 // 地址：0x42080
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 opendir、QMessageLogger::debug 的调用。
+// 功能：枚举 cfmoto_audio 目录并把类型为普通文件的名称逐项追加到标准字符串向量，关闭目录后返回向量。
 // 名称：getAudioFileNames[abi:cxx11]
 // 地址：0x44d7c
 // 组件：libmcucommodule.so

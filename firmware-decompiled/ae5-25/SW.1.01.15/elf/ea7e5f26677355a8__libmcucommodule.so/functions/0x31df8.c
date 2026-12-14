@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QArrayData::allocate、reallocData 的调用。
+// 功能：按索引写入胎压组合向量的单个字节。共享时先分离存储，再通过数据偏移定位元素。
 // 名称：FUN_00031df8
 // 地址：0x31df8
 // 组件：libmcucommodule.so

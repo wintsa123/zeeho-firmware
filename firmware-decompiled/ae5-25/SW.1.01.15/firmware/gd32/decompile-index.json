@@ -8,7 +8,7 @@
     "written": 2677,
     "entries": 2677,
     "functions": 2677,
-    "unconfirmed": 92,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1587,9 +1587,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x80130ba.c",
-      "sha256": "a90f7be43091251c434114fa4ff93eea778070bf35ac52d5d5446861ee68d116",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5a09b36d43d31e11eba455e331a8b8b92a8ec1a24369178cb03cfa4680f8b6bb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8013178、0x8013584、0x8013c5c，0x80130ba cmp r0, #7，0x80130c4 cmp r3, r0"
     },
     {
       "address": "0x80130d6",
@@ -1646,9 +1647,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x80131d0.c",
-      "sha256": "e5d335c692b86447be1ce0a2c5141409f7334840716cb0b388de773924be6f9f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ccd621c7566477de09286ec473519d0068c5d3687d8abe01a6cf094e19c433f9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8013678、0x8013724、0x8013990，0x80131fe → 0x80140ac，0x801325e → 0x8014214，0x80132f2 → 0x80205fa，0x80132f8 → 0x80130d6，0x80131d0 cmp r0, #4，0x801330c cmp r3, r5"
     },
     {
       "address": "0x8013320",
@@ -1656,9 +1658,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8013320.c",
-      "sha256": "83b59be576c5f72bd56cb4100f7b3a17f7383811631103f91a8fdb3afc670915",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d00acb692f01b8f4e6dd9751eb9662adbafdfd82c0ea9640bdd73c03e0e8b2eb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8013990，0x8013346 → 0x80130f4，0x8013374 → 0x8014216，0x8013396 → 0x80205fa，0x801339c → 0x80130d6，0x801332e and r0, r3, #0x4a，0x8013400 strb r2, [r3, #2]"
     },
     {
       "address": "0x8013410",
@@ -1711,9 +1714,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8013480.c",
-      "sha256": "03fd9ee77d7ab2dedb1b8849ca1061210507c7deab8e041b24dc8b34aaac765f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0a76219d1d041b5ba9de30a7992d1b53adf7227b956b79788ca3313b6b9322fc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8013584、0x8013a0c，0x801349a → 0x80140fa，0x80134fa → 0x801345c，0x801348a cmp r3, #8，0x801356e cmp r2, #0"
     },
     {
       "address": "0x8013584",
@@ -1721,9 +1725,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8013584.c",
-      "sha256": "93a92f3ab21f965b5eb855df6091ac1b360565b5f2fcd7c4297a1fb258184642",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "adf9ed05bd2651be3600ecf40a42f070426a2c9b3b9aa8aab664142222b03f73",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8013970、0x8013a0c、0x8013fa4，0x801358e → 0x8013440，0x80135d0 → 0x80130ba，0x801361c → 0x8013480，0x801363e → 0x80205fa，0x8013594 cmp r5, #0，0x8013632 ands r4, r4, #6"
     },
     {
       "address": "0x8013678",
@@ -1771,9 +1776,11 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8013970.c",
-      "sha256": "18988affd91eb1387393bf59b65ee5fa4d1185761c02fe3cc1f8f25af69625b0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3f6e9b7df29d8f372a8c575e4eb997d77a8333ff9aeb383c6c7cca141fbd1ffc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x801397a 比较 r1 和 3，0x801397e 原样转发 r0、r1 至 0x8013584",
+      "body_review": "已对照 Thumb 指令修正伪代码，保留原始导出来源"
     },
     {
       "address": "0x8013990",
@@ -1781,9 +1788,11 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8013990.c",
-      "sha256": "88bf8e10a7e870825be1df43bd84f85d55d48bbdfc53e0335eafe868c32a818e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5cca385ce9e2c95cf90e34e3ce1a2ef62353d7c0fd6774ccacbfbd6ced9999f9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x80139a4、0x80139a6 保存 r0 与 r1，0x80139a8 直接调用 0x80131d0",
+      "body_review": "已对照 Thumb 指令修正伪代码，保留原始导出来源"
     },
     {
       "address": "0x8013a0c",
@@ -1795,8 +1804,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x802fa04 内 0x802fbe6 的 BL 指向该入口，独立导出范围 0x8013a0c–0x8013a89",
-      "unconfirmed": true,
-      "sha256": "07e256fbe874fba8091529056c4a4a7a017666ac395f067c1c0c1fecc14a3b8e"
+      "sha256": "6589f4b50d354eb877c3fdc0a5daf23faba1adf9250c3c04bc8a55c07b3f0c08",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x802fa04、0x8031e44、0x8032614，0x8013a2a → 0x803d674，0x8013a3e → 0x8013584，0x8013a42 → 0x803d6b8，0x8013a4e → 0x8013440，0x8013a10 cmp r3, #0，0x8013a82 cmp r3, #2"
     },
     {
       "address": "0x8013a94",
@@ -1881,9 +1891,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8013c5c.c",
-      "sha256": "69e9ab8bf3b27a115aa1309dd7bb96041935224426d23dc64dd2e037c764d5f0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "91ee84dadf21f52252d5ce7f5d96c432b5f825f4b18c5b002d87a91cc36585dc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8016744，0x8013c74 → 0x803d674，0x8013c96 → 0x80130ba，0x8013cde → 0x80141ec，0x8013d14 → 0x803d6b8，0x8013c7e cmp.w fp, #2，0x8013dbc blx r3"
     },
     {
       "address": "0x8013e00",
@@ -1904,9 +1915,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8013e44.c",
-      "sha256": "16453039add09067dd6d317a97628a6b72d89a37b7c81ee44c7c0dfdf5556d66",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "76c443bc9e40f2764f125ce4553a4d8475e2af657ba54824143ac32fdddeef1b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8015690、0x80166cc、0x80172d6，0x8013e48 cmp r3, #2，0x8013e5a strb r2, [r3, #8]"
     },
     {
       "address": "0x8013e68",
@@ -1914,9 +1926,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8013e68.c",
-      "sha256": "32f15159bba2049b617f7c10abb67474ab626c2a8c92aca9a3c43e2e6fdca555",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3f6c33bb2e350a8e832441da2097c12284392308284c4e5e4192ea2044e644ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x80167ac，0x8013e74 → 0x803d674，0x8013e82 → 0x803d6b8，0x8013e9a → 0x8013140，0x8013e7c cmp r4, #2，0x8013f54 strh r4, [r3]"
     },
     {
       "address": "0x8013f6c",
@@ -1924,9 +1937,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8013f6c.c",
-      "sha256": "719d23b9df45efd33186e1db8e7d37d439fe9063072dc522b9bb48b1606e01a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "610363bb0e590c63e0f0eb57561811b89216f6d5465173221999a721a426d607",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x802f7c4、0x802fa04、0x8039568，0x8013f70 cmp r3, #2，0x8013f7e strb r1, [r3, r0]"
     },
     {
       "address": "0x8013f90",
@@ -1957,9 +1971,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x80140ac.c",
-      "sha256": "443069375a6734b3de600a4c6233aba92e6fac5ead9daec6721ef237830a887e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cec5c1a028fb4cf52d8c09acb9a420e28f7e1c6a069921b074297497514c5c0a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x80131d0、0x8013678、0x8013c5c，0x80140b6 → 0x8013440，0x80140bc cbz r3, #0x80140f2，0x80140c6 cmp r2, #1"
     },
     {
       "address": "0x80140fa",
@@ -1967,9 +1982,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x80140fa.c",
-      "sha256": "3a1974947fb2f6db56121216893b810106caf91dd42f284c39e5ea01d1d7ea11",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e41239421d511e67b9c3364ef502598f2f47799dbdd0d5110da022a60e813e12",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x8014108 条件跳入共享计数段，0x801410a 不修改入参 r0 即返回"
     },
     {
       "address": "0x801410c",
@@ -1977,9 +1993,11 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801410c.c",
-      "sha256": "d79b3427258a38d042ea774cf3b59fd858ad74cefebc985498230ab8a165215b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "09da7c294a0d875297985813459996aead105f475a8dc228adfbcc9b9195b0f0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x8014108 的 BEQ 为进入此段的证据，0x80141ca 写当前归一值，0x80141d6 写峰值",
+      "shared_tail_of": "0x80140fa"
     },
     {
       "address": "0x80141ec",
@@ -2055,9 +2073,11 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x80142d0.c",
-      "sha256": "9705f20fec4e8071104b968ee78bf6b298f2555cb6d35a824b9f19d542f96d4e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "489d0d6d8ce143c2e01cafd259507c4aa2d8cd66fa1b65474df68b9aa9c27991",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x80142e2 在调用前把 r3 置零，r1、r2 保留总长和输出指针",
+      "body_review": "已对照 Thumb 指令修正伪代码，保留原始导出来源"
     },
     {
       "address": "0x80142f4",
@@ -2065,9 +2085,11 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x80142f4.c",
-      "sha256": "9c7845ed8ba2372aa0477473aca4e2982307f9c589e22dd30b20e27015f242c4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8924a16a373c4a38bd46be13d62b8c53b6d7caaa2139a41227eaa9405128d77e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x8014304 恢复通道，0x8014306 调 0x8015d84，未修改 r1 和 r2",
+      "body_review": "已对照 Thumb 指令修正伪代码，保留原始导出来源"
     },
     {
       "address": "0x8014314",
@@ -2075,9 +2097,11 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8014314.c",
-      "sha256": "77ba3be53ed4e1543984d261643b8c908bff3e60de28effe19f722e248b81728",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "69e28ca58b96fc58d875ff288b0ea9b2f88fa2c6ada4473eb282aead3188500c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x8014324 设置 r2 为 0，0x8014326 调 0x8015e5c。0x8017dd4 和 0x8018744 两处 r1 均为 0",
+      "body_review": "已对照 Thumb 指令修正伪代码，保留原始导出来源"
     },
     {
       "address": "0x8014330",
@@ -2125,9 +2149,11 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8014374.c",
-      "sha256": "09418ee5a50fb3ee8b4b326778064d9f02b5a73fe93857546d368bad4f6f69b7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "db3657140cf7ca5be5c0a2f4b19802aaa14446d3cf4de2f68c802b5cab5b1ce3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x8014384 转发 r0 和 r1，0x8017f78、0x8017fb8 的 r1 分别为 6 和 10",
+      "body_review": "已对照 Thumb 指令修正伪代码，保留原始导出来源"
     },
     {
       "address": "0x8014390",
@@ -2135,9 +2161,11 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8014390.c",
-      "sha256": "abd37f8fecee190b1dfe42d5db67e180721c6d39c19a43d7918a0c4f0d2c90c1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ad822bdb2e6f981b76e99348617cb8072daf433e3281dab30090c23fa2c2c7dd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x8017e08 至 0x8017e12 分别准备剩余量地址、零值、片段描述符与通道，0x801439e 条件跳入 0x80143a2",
+      "body_review": "已对照 Thumb 指令修正伪代码，保留原始导出来源"
     },
     {
       "address": "0x80143a2",
@@ -2145,8 +2173,12 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x80143a2.c",
-      "sha256": "d59e06d3c629bfc26b7b3d2972715cb685907b3ca0472a1d6d15adf01fbf3439",
-      "status": "written"
+      "sha256": "bd32ec7f71208c8da227b3a81597ae6cec9b538294d91f2dedab8c6f7bb1aa9c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x80143a4 恢复 r0，0x80143a6 直接调用 0x8016110，0x80143aa 弹栈返回",
+      "body_review": "已对照 Thumb 指令修正伪代码，保留原始导出来源",
+      "shared_tail_of": "0x8014390"
     },
     {
       "address": "0x80143b4",
@@ -2702,8 +2734,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x804f80c 处存放 Thumb 指针 0x8015179，独立导出范围 0x8015178–0x80151d1",
-      "unconfirmed": true,
-      "sha256": "b2132457be040c792e46033e12b6841432e5b92c29a7dc3d4b4889633e777a17"
+      "sha256": "91f06a4428cd01d9cd49e95f5ae4878175c2fa6716a08dc7687404b13f0a92da",
+      "reviewed": true,
+      "analysis_evidence": "Thumb 指针位于 0x804f80c、0x804f82c，0x8015180 → 0x803e584，0x8015184 → 0x804ab48，0x8015188 → 0x804aba4，0x80151c6 → 0x80206f0，0x801518c strb r0, [r4]，0x80151cc strb r0, [r5]"
     },
     {
       "address": "0x80151e4",
@@ -2715,8 +2748,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x804f810 处存放 Thumb 指针 0x80151e5，独立导出范围 0x80151e4–0x801527f",
-      "unconfirmed": true,
-      "sha256": "a60ce220b1c4e672d34c68422f6e6d62dd87c907bdd760dfffd4c36ae953863c"
+      "sha256": "4822e1a5f054242d6e80dd30baf13f903e2d86c0174a7d28d52bf4f7075fa446",
+      "reviewed": true,
+      "analysis_evidence": "Thumb 指针位于 0x804f810、0x804f830，0x801522c eor.w r3, r3, lr，0x801526c and r2, r2, #0xbc"
     },
     {
       "address": "0x8015288",
@@ -2737,9 +2771,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x80152a4.c",
-      "sha256": "8c4eec8a33f1035fe13f74f9b57ba55c58d677d1ceecd685f1cbca78919b196e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "60f02e7fcd383de2e27db3f0ac2eeb6859637e3ce7713071c7d9ab4dd2fce24f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8015318、0x8015578，0x80152c2 → 0x80159b0，0x80152ce → 0x8015850，0x80152b4 cmp r3, #1，0x80152fc strh r1, [r3, #4]"
     },
     {
       "address": "0x8015314",
@@ -2836,9 +2871,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x80156f0.c",
-      "sha256": "2593f2764ea06e0a0ad6db292742be39503aa763dd928a98a093c43b7c52c096",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "659e12c738905d898c69861706ebaaf230479d7b7753e18e2bf9b80babe101cd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x80159b4，0x8015704 → 0x803d674，0x801571a → 0x8015628，0x8015728 → 0x803d6b8，0x8015768 → 0x8018270，0x801571e cbz r0, #0x8015728，0x801575c strb.w r3, [r1, #0x3c]"
     },
     {
       "address": "0x8015770",
@@ -2913,9 +2949,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8015850.c",
-      "sha256": "b7b7a8a1edea1812c52e9d8588dfae933ccb1c2528faa623f467e52daf8b93e4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "80c5e407c257e86b4552cfa96270094af9a1451d2fb2afbb890cff152b56e8c0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x80152a4、0x8015318、0x8015578，0x8015872 → 0x8015628，0x8015876 cbz r0, #0x801587e，0x801592e strb r3, [r2, #0x1c]"
     },
     {
       "address": "0x8015934",
@@ -2941,9 +2978,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x80159b4.c",
-      "sha256": "07549031df1ef543c828baa4b0995e26aef7ccb18d15d08012465bc672d8a78b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc87e2f43867dac458a9caaa92e5d0a06768e751222a76d7b4919ff5a49e7772",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x80142ac，0x80159ea → 0x8015690，0x8015a34 → 0x8015814，0x8015a5e → 0x80156f0，0x8015a72 → 0x8016478，0x80159c8 cmp r3, #0，0x8015cb6 strb r6, [r3, #0x1c]"
     },
     {
       "address": "0x8015cc0",
@@ -2951,9 +2989,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8015cc0.c",
-      "sha256": "ba59a60993e5122560558cd56d2da2d160c47e1ecf2b03bc92e6bf661f3e518c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a07a53528e54172378fb642026067679025ddd11e734bb793f248fe6799b150",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x80142d0、0x8016098，0x8015cda → 0x803d674，0x8015cee → 0x8015628，0x8015d6c → 0x803d6b8，0x8015cf2 cmp r0, #0，0x8015d64 strh.w r3, [r8]"
     },
     {
       "address": "0x8015d84",
@@ -2961,9 +3000,11 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8015d84.c",
-      "sha256": "04eb5d41c234d3f2398a294e721a22726def0d55403324d5819bc9bd62a26c80",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "135be6cf747651fac1acd24d7aae37d010f9333a755a5ba235e69b26203027b1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x8015dd6 和 0x8015e18 从描述符 +4 读 r2，0x8015dee 和 0x8015e30 复制片段",
+      "body_review": "已对照 Thumb 指令修正伪代码，保留原始导出来源"
     },
     {
       "address": "0x8015e5c",
@@ -2971,9 +3012,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8015e5c.c",
-      "sha256": "64aaa0957a3cf626dda488b89334a7530b6537a72707061047051254c61816fc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "da90cc7a7e098dd448f820d0cc1ad2a9a66094924ffcc4102bf21ff640c8be54",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8014314、0x8016098，0x8015e82 → 0x8015628，0x8015e92 → 0x803d674，0x8015ea8 → 0x803d6b8，0x8015ed8 → 0x8015770，0x8015e86 cbnz r0, #0x8015e8e，0x801607c cmp r2, #0"
     },
     {
       "address": "0x8016098",
@@ -2981,9 +3023,11 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8016098.c",
-      "sha256": "86dcb0df06726d339db447e3461f520d26ea4f40caa401ee3939f9e7d1a07d33",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f0dcdbd3e465af2d7b50556b1b47695393727ddf8903e28d69f0f34477da1c64",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x80160ee 与 0x80160fa 调用 0x8015e5c，r1 分别为 0 和 1，r2 均为 1",
+      "body_review": "已对照 Thumb 指令修正伪代码，保留原始导出来源"
     },
     {
       "address": "0x8016110",
@@ -2991,8 +3035,11 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8016110.c",
-      "sha256": "5c1d78eb6c1295ad474f66a5314bbbc8702eaa4bf46f9a4967e5a3bb859fc945",
-      "status": "written"
+      "sha256": "fb76704e0db13cf33dd6969ba7c1615615be1c44df98df6a608868f3ae97d6da",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x8016146、0x80161a6 读取半字长度，0x8016172、0x80161c2 调用 0x802028c",
+      "body_review": "已对照 Thumb 指令修正伪代码，保留原始导出来源"
     },
     {
       "address": "0x80161f0",
@@ -3009,9 +3056,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x80162e0.c",
-      "sha256": "8ad0e46bd8bb3506720d1d67351dce08372224843d3e66538155c5a164cf8331",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6e2465c834af722b38bf46a19f441a4670ef9db95df4ca00628f4b189056b7bb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8016478、0x8016b8c、0x8016ea8，0x80162ea cmp r2, r0，0x8016308 str r3, [r1]"
     },
     {
       "address": "0x801631c",
@@ -3058,8 +3106,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x8016470 内 0x8016472 的 BL 指向该入口，独立导出范围 0x80163d0–0x801646b",
-      "unconfirmed": true,
-      "sha256": "cbafda0206a1de4e9da35787da4d29b87cb48c4544dc21f40fde6daa92d3cf46"
+      "sha256": "f43233856809eae8b8f9ff486c67269d554cca730870a132d0e1688f313de767",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8016470，0x8016442 → 0x8016098，0x80163da cmp r3, #0，0x8016460 strb.w sl, [r5, #0xd]"
     },
     {
       "address": "0x8016470",
@@ -3079,9 +3128,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8016478.c",
-      "sha256": "73dffab4da092b6494a37a246952b556f24b28237f947a63d2b105bbc87e8450",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b253c579c0c40e79c551366b26d62b4d33b94369d0565471e0f3ec32e2e665a6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x80159b4，0x80164a2 → 0x80162e0，0x8016480 cbnz r4, #0x8016498，0x80164d4 blx r3"
     },
     {
       "address": "0x80164e8",
@@ -3089,9 +3139,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x80164e8.c",
-      "sha256": "02ef6898c41b7923056a72802497267692a8e133476e0f3bfb9377d9c6d70a91",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ef1b58f2ca99592f92d79e51d6aeeb2ed5de9cd5626ab32086643e5784c9806",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8015318、0x8016b8c、0x8016ea8，0x80164f2 → 0x80157f8，0x80164f6 cbnz r0, #0x8016522，0x8016514 cmp r2, #0"
     },
     {
       "address": "0x801652c",
@@ -3099,9 +3150,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801652c.c",
-      "sha256": "616bc3427bf74dab21eb781d3e2d1e2b28275828723a14f988d45cc5c15cc4ac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "61bc98b65296d5a24af1010fa2b02ccf7186e7236a88ca654610739a3a9c4304",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8015318、0x8016b8c、0x8016ea8，0x8016536 → 0x80157c0，0x801653a cbnz r0, #0x8016566，0x8016558 cmp r2, #0"
     },
     {
       "address": "0x8016570",
@@ -3148,8 +3200,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x8015318 内 0x8015490 的 BL 指向该入口，独立导出范围 0x80167ac–0x801682d、0x8016858–0x8016863、0x8016888–0x8016947、0x8016970–0x8016a2f、0x8016a38–0x8016b8b",
-      "unconfirmed": true,
-      "sha256": "e68f961ab0ca6bea42e49c15a6702ac1830b5c55fb1821fe29d1a546349eca2c"
+      "sha256": "0819b46769e614ccb9c48710a47efdf9ed7232b4bfe73054e935f29e33700101",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8015318，0x8016800 → 0x8015578，0x8016898 → 0x8013aa8，0x80168f0 → 0x8013b64，0x8016908 → 0x8013a94，0x80167c6 str r0, [ip], #4，0x8016b56 strb r3, [r2, #5]"
     },
     {
       "address": "0x8016b8c",
@@ -3161,8 +3214,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x8015318 内 0x801549c 的 BL 指向该入口，独立导出范围 0x8016b8c–0x8016e65、0x8016e6c–0x8016ea5",
-      "unconfirmed": true,
-      "sha256": "9decdca2b8d19c32e10108cf62cab1de380595ee351ebd8b875eae678495ba1e"
+      "sha256": "d0b7a6505e520780be77bb5e1a253b6ed9d9665bcd5b9c5f725f14add9a22446",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8015318、0x8017020，0x8016c1a → 0x80164e8，0x8016c56 → 0x801652c，0x8016e50 → 0x8015578，0x8016e8e → 0x80162e0，0x8016b98 tst.w r3, #1，0x8016e9c cmp sb, r4"
     },
     {
       "address": "0x8016ea8",
@@ -3170,9 +3224,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8016ea8.c",
-      "sha256": "f87b5cd5e64f82a516f82b03304d850e2f41352702e060c4be60a1c312276dc1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ad09585bc525e24ab5c44d1640a4752eadf5c71293d72cea1afafdd877d3d613",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8015318、0x8017020，0x8016ec0 → 0x8015578，0x8016ede → 0x80162e0，0x8016f0e → 0x80164e8，0x8016f24 → 0x801652c，0x8016eb4 cmp r7, #2，0x8017016 str r5, [r3, #8]"
     },
     {
       "address": "0x8017020",
@@ -3285,8 +3340,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x80177ac 内 0x80177de 的 BL 指向该入口，独立导出范围 0x80174ec–0x80176b5",
-      "unconfirmed": true,
-      "sha256": "479a2c62f613152cdd6b7bc11b726e7ec2881fcaae6e42ccbcc874e365ae07d6"
+      "sha256": "2efe268c67e4790a4dfaf1ea7375a0f85d62b3be0075ce64bb771e7d521550aa",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x80177ac，0x801755a → 0x8014330，0x8017614 → 0x80202a2，0x8017634 → 0x8017438，0x8017654 → 0x8015288，0x8017508 cmp r3, r2，0x801769a blx r5"
     },
     {
       "address": "0x80176c0",
@@ -3298,8 +3354,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x80177ac 内 0x80177e6 的 BL 指向该入口，独立导出范围 0x80176c0–0x80177a1",
-      "unconfirmed": true,
-      "sha256": "9e1a5b7a33ede293aeb93bbce390549b70aad94d7ef111f1615ec317e08e9fbd"
+      "sha256": "7c2032f9606983e0742d46df215e7f835552aca4e868a98d3423da48ea56d868",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x80177ac，0x801771e → 0x8017438，0x8017726 → 0x80157b0，0x80176d0 cmp r0, r3，0x8017786 str r1, [r3, #8]"
     },
     {
       "address": "0x80177ac",
@@ -3311,8 +3368,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x8015318 内 0x80154a8 的 BL 指向该入口，独立导出范围 0x80177ac–0x80177eb",
-      "unconfirmed": true,
-      "sha256": "814d7b454c2bbf595956c6af0688c3ac4cff02dad883c77aa46f74431b64332f"
+      "sha256": "96225cf5f414a240af73aaa5fd5cc714d5e1cfff27dc9c547a0615c636eb91fc",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8015318，0x80177ca → 0x8015578，0x80177de → 0x80174ec，0x80177e6 → 0x80176c0，0x80177b6 cmp r3, #1，0x80177d6 tst.w r2, #1"
     },
     {
       "address": "0x80177ec",
@@ -3320,9 +3378,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x80177ec.c",
-      "sha256": "0c847072a15ab99da836be92672fceeba6afda25e7a25bbd6f0633acc49ebb5c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aef07fe94e7a6dc684f478e9888394ab54140e3f34c85a77e52495a3be479009",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8017894，0x80177fa → 0x8032a40，0x8017804 → 0x803b908，0x8017822 → 0x8019060，0x801786a → 0x8017438，0x80177fe cmp r0, #1，0x8017886 cmp r1, #0"
     },
     {
       "address": "0x8017894",
@@ -3343,8 +3402,10 @@
       "status": "written",
       "source": "independent",
       "reason": "0x80183d0 内 0x801841e 的 BL 指向该入口，独立导出范围 0x8017954–0x80179ab",
-      "unconfirmed": true,
-      "sha256": "ca04ab03a3c9c4e3e825a85fcfe2c5ac29a4a8aa4245aad63d6e93151bf1ba3c"
+      "sha256": "7d6f948064d9629cf60e02f253d880cf9fc9ecad301e14f74abc12bfc0c9ae59",
+      "reviewed": true,
+      "analysis_evidence": "0x8017984、0x8017994、0x80179a8 分别返回 2、4、3，0x801841e 的调用结果用于帧型分派",
+      "body_review": "已对照 Thumb 指令修正伪代码，保留原始导出来源"
     },
     {
       "address": "0x80179ac",
@@ -3352,9 +3413,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x80179ac.c",
-      "sha256": "03c16dfc7003f47f095fb5388e58383c2a84a623babdf3092ad882e58a4ee2ef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "72c5bd73acffcdc4346d5bb164e038857498f34a62cb474a22afcd52fad1c812",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8017fe8、0x80180e4，0x80179ae cbz r3, #0x80179c2，0x80179d6 and r2, r0, #0xf00"
     },
     {
       "address": "0x80179e8",
@@ -3407,9 +3469,11 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8017c24.c",
-      "sha256": "6e95e447cc0752e94aebf87eea828a5f95ced47f1b850421200fc8a3f981c6e2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "46d23a3498b869ab73da199ff4355aee1cd504e33b819ed9c70325053a7c5726",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x80183d0，0x8017c6e → 0x8014314，0x8017cae → 0x80179e8，0x8017d2c → 0x8017a60，0x8017d90 → 0x8017b20，0x8017c38 cbnz r3, #0x8017c4a，0x8017dce strb.w r1, [r4, #0x24]",
+      "body_review": "已对照 Thumb 指令修正伪代码，保留原始导出来源"
     },
     {
       "address": "0x8017dda",
@@ -3426,8 +3490,11 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8017e5c.c",
-      "sha256": "c16831688e24c1a4e890d0351d5fb85774f9889ce8c8835900682bb0dac421f2",
-      "status": "written"
+      "sha256": "533a6bd47d0722f794586f3da64fc4631267631c35054febba64c04c5d635f5f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x80184e8，0x8017ec2 → 0x8014374，0x8017edc → 0x8017dda，0x8017e68 strh r3, [r1, #2]，0x8017f34 strb r3, [r4, #0x10]",
+      "body_review": "已对照 Thumb 指令修正伪代码，保留原始导出来源"
     },
     {
       "address": "0x8017f3c",
@@ -3439,8 +3506,10 @@
       "status": "written",
       "source": "independent",
       "reason": "0x80183d0 内 0x80184a4 的 BL 指向该入口，独立导出范围 0x8017f3c–0x8017fe5",
-      "unconfirmed": true,
-      "sha256": "5634c42730633db50fa9ce440f0a52aa269815bf2a4ae482e097c02d6d9d0bc4"
+      "sha256": "b494325d0af1b6b66521488b20fb0e6414028adce10494ae975090bb5e2082ca",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x80183d0，0x8017f78 → 0x8014374，0x8017f42 cbnz r3, #0x8017f54，0x8017fe2 strb r3, [r4, #0x10]",
+      "body_review": "已对照 Thumb 指令修正伪代码，保留原始导出来源"
     },
     {
       "address": "0x8017fe8",
@@ -3448,9 +3517,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8017fe8.c",
-      "sha256": "a8cb05dca41960433ed38f0083b573ac23b8e924700a2bf7a0d081a93e43e7f3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4d3f87c3f00374681938313e6e3bde3b66129857c350a21c4623ffd8a226edac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x80183d0，0x801803a → 0x80179ac，0x801806c → 0x80179e8，0x80180a0 → 0x8014314，0x80180d0 → 0x8017a60，0x8017ff8 cmp r2, #1，0x80180da strb.w r3, [r4, #0x24]"
     },
     {
       "address": "0x80180e4",
@@ -3458,9 +3528,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x80180e4.c",
-      "sha256": "2be258f111b2fed8b5434a0c95e88a8a2da78808dad99024237b3822ce593dad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d3538ff50484d7bbd0327e9f3eb58655a0fee1439376c1af1db3af2344db726",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x80183d0，0x8018132 → 0x80179ac，0x8018176 → 0x80179e8，0x80181ae → 0x8014314，0x80181e6 → 0x8017b20，0x80180f2 cbnz r3, #0x8018100，0x8018236 strb.w r3, [r4, #0x24]"
     },
     {
       "address": "0x8018240",
@@ -3477,9 +3548,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8018270.c",
-      "sha256": "44f2970b2502f0bd7d31a3b38aeb1b12592e40b442dca8e8939a1d2e7e0c59ad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc633af2ba100ad1b5dc1dac645b514724d281725ad5b85c1fdd9a44c00ade0f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x80156f0、0x80159b4，0x80182ca → 0x8018240，0x8018296 cmp r6, #1，0x801833e strb r2, [r3, #0xe]"
     },
     {
       "address": "0x801834c",
@@ -3504,8 +3576,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x8057248 处存放 Thumb 指针 0x80183d1，独立导出范围 0x80183d0–0x80184c3、0x80184d0–0x80184df",
-      "unconfirmed": true,
-      "sha256": "933408bcadc50f7292684061d92edfc5b465de9ef9078e7222a5d244987e4cd1"
+      "sha256": "38039917deecfca0d71c8f1984d0277997ba41980473df27a806cb38e46147fe",
+      "reviewed": true,
+      "analysis_evidence": "Thumb 指针位于 0x8057248，0x801841e → 0x8017954，0x8018458 → 0x8017fe8，0x80184a4 → 0x8017f3c，0x80184d2 → 0x80180e4，0x80183da cmp r2, #0，0x80184ba cmp r2, #2"
     },
     {
       "address": "0x80184e8",
@@ -3530,8 +3603,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x80186bc 内 0x80187d4 的 BL 指向该入口，独立导出范围 0x8018548–0x80185b3",
-      "unconfirmed": true,
-      "sha256": "e39e2adc7047fb2518f8d98189467fed3adeede906c42153e8d7f5eb65b95d2f"
+      "sha256": "4df1bf4ee4a3a69369b2a4f11c399458127c422d6a618e641981a501084daf57",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x80186bc、0x80187fc，0x8018570 → 0x80179e8，0x8018594 → 0x8014314，0x801855a cmp r3, r2，0x80185ae cmp r3, #0"
     },
     {
       "address": "0x80185b8",
@@ -3543,8 +3617,10 @@
       "status": "written",
       "source": "independent",
       "reason": "0x801880c 内 0x801884e 的 BL 指向该入口，独立导出范围 0x80185b8–0x80185c9、0x80185ce–0x80186b7",
-      "unconfirmed": true,
-      "sha256": "bd7ab90220c6eec450ce029b047d30143c0b6c040c08ef2c7ee7fea3e2940303"
+      "sha256": "eda2dae67816f59e80154c2ba91e453e1a448b081ccf18b66de0ecb2ddabac9d",
+      "reviewed": true,
+      "analysis_evidence": "阶段 7 的两条失败路径均传 1，0x8018692 与 0x80186aa 对应阶段 8 和 9 的超时结果 3 和 2",
+      "body_review": "已对照 Thumb 指令修正伪代码，保留原始导出来源"
     },
     {
       "address": "0x80186bc",
@@ -3557,7 +3633,9 @@
       "source": "independent",
       "reason": "0x801880c 内 0x8018866 的 BL 指向该入口，独立导出范围 0x80186bc–0x80187f7",
       "reviewed": true,
-      "sha256": "341e7dac210525a4be7d1b1d0a86f319cc2394c35c0ac565b4ec4ca3394b1b7a"
+      "sha256": "3954d562a46c00fad6d66d7f28075fce1c8b465f8b878b3ded3c850f5edd211a",
+      "analysis_evidence": "直接引用来自 0x801880c，0x8018710 → 0x80179e8，0x8018724 → 0x8017b20，0x8018744 → 0x8014314，0x80187d4 → 0x8018548，0x80186c6 cmp r3, #4，0x80187f2 strb.w r3, [r4, #0x24]",
+      "body_review": "已对照 Thumb 指令修正伪代码，保留原始导出来源"
     },
     {
       "address": "0x80187fc",
@@ -3582,8 +3660,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x8048120 内 0x804821e 的 BL 指向该入口，独立导出范围 0x801880c–0x8018883",
-      "unconfirmed": true,
-      "sha256": "3ffdff1253614b67f2f486c88399aeaf7ea2b836258122d0c8570d7a936f9105"
+      "sha256": "ec40892d6dbc4298f21303a555e23627e8bfd15e14365fadb2ab52145ad5d851",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8048120，0x801884e → 0x80185b8，0x8018866 → 0x80186bc，0x801887e → 0x80187fc，0x8018812 cmp r3, #1，0x8018836 cmp r4, r3"
     },
     {
       "address": "0x8018898",
@@ -8241,8 +8320,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x801ddcc 内 0x801dde8 的 BL 指向该入口，独立导出范围 0x801dcb4–0x801dd79",
-      "unconfirmed": true,
-      "sha256": "83017d57667ef151485780c33dfef9b8c4096eb841f975ba28723f69b660b82c"
+      "sha256": "640b752cc1e18cb4dce4cb65bccda402c3f2b1383f6afabed0a44d569bd1200e",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x801ddcc，0x801dcee → 0x801dc7c，0x801dcdc strb r3, [r2]，0x801dd72 strb r2, [r3]"
     },
     {
       "address": "0x801dd98",
@@ -8605,9 +8685,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801e5f8.c",
-      "sha256": "18062a4c5a775a577607327ef947453d90ba64e80588eb3e11fc0fa17808984e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "385075287f397651171297e70d7aec8f77a646264467fe31fa12dcdea0602361",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x801e914，0x801e61e → 0x801213a，0x801e5fe cbnz r3, #0x801e618，0x801e770 strb r3, [r4, #0x12]"
     },
     {
       "address": "0x801e780",
@@ -8931,9 +9012,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801ed46.c",
-      "sha256": "3bf8f1dcdd7a95704b3850c8f9258780c8cb53c59df247d773d9c5a9b44240d1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e589602c069e170db7fee348db41679ab912821414a3a9578a3179fc63104d6d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x801f170、0x80371ec、0x80486a0，0x801ed52 → 0x803b578，0x801ed48 cmp r0, #1"
     },
     {
       "address": "0x801ed58",
@@ -8941,9 +9023,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801ed58.c",
-      "sha256": "7599fa609f1d4faef48778294247a2f5ef1e5367d49e04e95591a82dbbc8503c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e8b799359e98ec28554d36a2bf8c32417b6577f3c6d7b4e38c2c7fff720d2bd9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x801eda4，0x801ed62 → 0x803b578，0x801ed5a cmp r0, #1"
     },
     {
       "address": "0x801ed84",
@@ -8960,9 +9043,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801eda4.c",
-      "sha256": "5a69d041fff807f606e3907fc2e89551e8145040c6d1ba57166fc1dc9a3ad06f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3c7b1abb2224434a00ed2e15073d3c65d373c3e376c70abc576a2655b7f97b4a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x801f170、0x801fbbc，0x801edaa → 0x803b578，0x801edb2 → 0x801ed84，0x801edb8 → 0x801ed58"
     },
     {
       "address": "0x801ee1c",
@@ -8970,9 +9054,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801ee1c.c",
-      "sha256": "f36472b55dbf1e646c055c22031cd8edbc2c556a0c46b324ce8a917675f4a206",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "85aa87be539289606325b77614c0f6dfd5e25ba3bda2732c7ff73cfe549ca5bf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x801f110，0x801ee22 → 0x803b578，0x801ee2a → 0x801ed84"
     },
     {
       "address": "0x801ee38",
@@ -8989,9 +9074,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801ee54.c",
-      "sha256": "90cca28c51b700140daf9239bcbcae88604efa99e6c34e98de386fa3986968aa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2efdff546902a03013c09a25be9ec60ba545005a7f89ab9c9de9f10ad19e1694",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x801f170，0x801ee70 → 0x803b578，0x801ee9e → 0x801ed84，0x801eea4 → 0x801ee38，0x801eec2 → 0x801ed28，0x801ee82 cmp.w fp, #0，0x801ef64 strb r5, [r3]"
     },
     {
       "address": "0x801ef8c",
@@ -8999,9 +9085,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801ef8c.c",
-      "sha256": "69e8d918b60202ccac9cdf2f0f47e54ae2db27cecf013c96d4bfbe4e7eade5ce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8ee1f1fe55ea97226e240d26c5f61f66fa2c1f9c0afb5d34031ace72f3d9f9ed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x801f2f0，0x801ef90 → 0x803b540，0x801efa0 → 0x803b578，0x801ef94 tst.w r0, #0x7f"
     },
     {
       "address": "0x801efa6",
@@ -9009,9 +9096,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801efa6.c",
-      "sha256": "88bf458c97fcd380c4ba5a5daef288f91ca672b5cb6a561a6e16610935b6fbc5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "22bfb6164c7fe3fa21ed908119e049dbf7dfa588b6e2f3bdc58ac0c406d7b5dd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x801f2f0，0x801efae → 0x803b5ac，0x801efb8 → 0x803b5c4，0x801efa8 cbz r0, #0x801efb4"
     },
     {
       "address": "0x801efbe",
@@ -9019,9 +9107,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801efbe.c",
-      "sha256": "6337d17a147362768c10a0e11b905c7eb502bfa38aa751dff0e91ed0544908f6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3ec8604623b9e427c0e8c072069815c43d3791bad60109cad85d0a3a3b6bf761",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x801f2f0，0x801efc6 → 0x803b5ac，0x801efd0 → 0x803b5c4，0x801efc0 cbz r0, #0x801efcc"
     },
     {
       "address": "0x801efd6",
@@ -9047,9 +9136,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801f07c.c",
-      "sha256": "5fcb116c24c8b6a1bf6c8745a3d6c95048c8d50bfcf55e0b373dabbd9b7ce8b8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cb1d852cbeb1c6311409e409ecfb68bd386658c0a7ce45f4c9dfb3154c17537d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x801f170，0x801f080 → 0x803b540，0x801f08e → 0x801ed84，0x801f094 → 0x801ee38"
     },
     {
       "address": "0x801f09a",
@@ -9066,9 +9156,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801f0bc.c",
-      "sha256": "b73a1e6e7871ff8385bb30f322a9d766748cc99aeb8856e1233e9be031f4a04a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f4233e857a264e983615d2ce75137fa51a8195bad3c448c867f05639f39acce9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x801f110、0x801f170、0x801faec，0x801f0ce → 0x803b5c4，0x801f0d6 → 0x803b5ac，0x801f0ec → 0x801ed28，0x801f0c0 cbz r0, #0x801f0dc，0x801f0e4 cmp r4, #3"
     },
     {
       "address": "0x801f110",
@@ -9076,9 +9167,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801f110.c",
-      "sha256": "b7a2ab757144ff044c33e3d83b55a08b6872f9a6fa124b9f9e24f80f7fd6171e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a6cdf160c61de256bb33451f480dede68ee0e31a9b6acfb938c8282473dbf957",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x80371ec、0x80486a0、0x8048a6c，0x801f11e → 0x801ee38，0x801f126 → 0x803b540，0x801f12c → 0x801ee1c，0x801f144 → 0x801f0bc，0x801f116 strb r3, [r4]，0x801f138 and r3, r3, #1"
     },
     {
       "address": "0x801f170",
@@ -9095,9 +9187,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801f1cc.c",
-      "sha256": "738cdc5a917a721cc0c1f84af43ad9f2229be08e0c4f9c27974fd92ecb0ec46d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a2dd82912b4f40f3e1830204ad3ed3ddb259d5dbfa916bfe854ebc53b19c7cd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x801fa6c、0x801faec、0x801fbe4，0x801f1d4 → 0x803b5c4，0x801f1dc → 0x803b5ac，0x801f1e4 → 0x803b578"
     },
     {
       "address": "0x801f252",
@@ -9105,9 +9198,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801f252.c",
-      "sha256": "a9dfbf10641aa8103f59ebdb014330c50e9c94f2ccdb035b910e2063f4284d4c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ada5d53b592c9c8fc17fef3a2369bc47cf937b697d43e829c0d0815c89334acd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x801fa6c、0x801faec，0x801f25a → 0x803b5c4，0x801f262 → 0x803b578"
     },
     {
       "address": "0x801f2f0",
@@ -9142,9 +9236,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801f634.c",
-      "sha256": "b2d613e52dc305a5f51c1e6bcfa5971ecee3ce0b29674654269d70aa72f707b5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "789301b57aed35510bff51b757164969b531d02da65101e147650c09693c24bb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x801fbe4、0x801fd14，0x801f684 → 0x801f2f0，0x801f694 → 0x803b540，0x801f68a cbz r0, #0x801f692，0x801f698 tst.w r0, #8"
     },
     {
       "address": "0x801f6a2",
@@ -9188,9 +9283,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801f8d4.c",
-      "sha256": "da10d879cd110b304ddbc7fdbed9d7ad3f3214dfcabe77469d10953be8b291a8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ea5c8569bce24bdd40b067a58b566cd013890a5daf1318442adb15722e57e543",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x801fa6c、0x801faec，0x801f91a → 0x801f2f0，0x801f91e cbnz r0, #0x801f954，0x801f950 strb r2, [r3, #0x16]"
     },
     {
       "address": "0x801f964",
@@ -9198,9 +9294,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801f964.c",
-      "sha256": "53e53e538e6ec93f1222e0f1a130c0175dee92277bb043bffc22bd637cb36e20",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "17c39ef6bbd75efebfcf4d6dcd85d2c30711467e96f29208abf2e57e45fa507b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x801faec，0x801f9ce → 0x801f2f0，0x801f9d2 cbnz r0, #0x801f9ea，0x801f9e6 strb r2, [r3, #0x17]"
     },
     {
       "address": "0x801f9f8",
@@ -9208,9 +9305,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801f9f8.c",
-      "sha256": "7b9d3acedad8ea32b2b389ced2ff49887c3dcc48c3da0ad0f098d472f0ffefda",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "af36321653e690adde6a6441ea1a9cf61fff0855121ad11b07513a9e3b475a08",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x801faec，0x801fa48 → 0x801f2f0，0x801fa4c cbnz r0, #0x801fa64，0x801fa5a str.w r2, [r3, #0x25]"
     },
     {
       "address": "0x801fa6c",
@@ -9245,9 +9343,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801fbe4.c",
-      "sha256": "47bca61189f480e88135339a46b7de7d27ab83faedb2c8a27dfdfa7c854ece0f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d046276df289c6247cd5dbcfae925594b9ca83e4fbf95a94bb3b22314effa675",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8048568，0x801fbf6 → 0x801f09a，0x801fbfc → 0x801f0bc，0x801fc0e → 0x801fa6c，0x801fc36 → 0x801f1cc，0x801fc14 cmp r0, #0，0x801fcd2 cmp r0, #0"
     },
     {
       "address": "0x801fd14",
@@ -9255,9 +9354,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x801fd14.c",
-      "sha256": "d325d41e8b9bfd42e055dc3276cc2ae6427a62b319bb30f5f0f3ac41f9de22c7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "77d337cbaac3a79ac3ab68a09f276dc5802cadbcd1310b2450525593fbf9f6b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x80483c0，0x801fd1a → 0x801f09a，0x801fd20 → 0x801f0bc，0x801fd32 → 0x801fa6c，0x801fd54 → 0x801f1cc，0x801fd36 cbnz r0, #0x801fd92，0x801fd7c cbnz r0, #0x801fd9a"
     },
     {
       "address": "0x801fda4",
@@ -10074,8 +10174,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x8021614 内 0x8021636 的 BL 指向该入口，独立导出范围 0x8020ed4–0x8020f59",
-      "unconfirmed": true,
-      "sha256": "e71fbdaff0ad2bcd2b3a7ed7b0ad60e2a99b33494e0ed3789f0fa426b045c890"
+      "sha256": "6370d13e8d4d299eae4bc5839787c13a007d2dc5d982d8ff642f4e5609688284",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8021614，0x8020ef6 → 0x8020e20，0x8020efc → 0x80458bc，0x8020f10 → 0x8041ff0，0x8020eda cbnz r3, #0x8020ee6，0x8020f48 cmp r3, #0xe"
     },
     {
       "address": "0x8020f70",
@@ -10100,8 +10201,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x8021614 内 0x802163a 的 BL 指向该入口，独立导出范围 0x8020fe0–0x802105f",
-      "unconfirmed": true,
-      "sha256": "01a72fa1a53b06252462c78bbcf1159cd5148a5835a344d2c2da65db17bd2f84"
+      "sha256": "61b60f173260b6af523d822e973b18f77b7a2d2f719177e6bedadf9294ca4457",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8021614，0x8020fe2 → 0x8046a10，0x8020fea → 0x8022d50，0x8020ff4 → 0x803c2ec，0x802105a → 0x8020e20，0x8020fe6 cbz r0, #0x8020fea，0x8021056 strb r2, [r3]"
     },
     {
       "address": "0x802106c",
@@ -12515,9 +12617,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8023fcc.c",
-      "sha256": "e3bdd01d48ef09746003809acbb11ba36d95d91711de4e688d502745a68e90f0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e26b62d10b8907e9f27facfd89557201bbbe7cbf920778eb6c991f5f6c827448",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x80465e0，0x8023fd2 cbz r0, #0x802401c，0x8024018 cmp lr, r3"
     },
     {
       "address": "0x8024024",
@@ -14006,8 +14109,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x8053984 处存放 Thumb 指针 0x8028c95，独立导出范围 0x8028c94–0x8028d37",
-      "unconfirmed": true,
-      "sha256": "64dd85bfd2395dbb8375becc553e7d6a3ec337513e7002a0922334b24431d595"
+      "sha256": "cb49b385dc691389501b23393b14b068076e4561a88d04683cc5e954b90a2138",
+      "reviewed": true,
+      "analysis_evidence": "Thumb 指针位于 0x8053984，0x8028caa → 0x80206f0，0x8028cf2 → 0x802339c，0x8028cf8 → 0x8020e20，0x8028d08 → 0x80458bc，0x8028c98 cmp r1, #6，0x8028d0c cmp r0, #2"
     },
     {
       "address": "0x8028d4c",
@@ -16881,9 +16985,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x802e334.c",
-      "sha256": "38d346088e504315f90736aeefabe61187f8561ee73abb6e7e5b21f1c639b21f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "347c5929db575ff1a77067cd23d7dc660f351e99d1b176a5209eda1e023f2531",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x802e284，0x802e344 → 0x802edf0，0x802e35c → 0x802edfc，0x802e372 → 0x802ee4c，0x802e380 → 0x802ea56，0x802e348 cmp r0, #1，0x802e3da cmp r3, #1"
     },
     {
       "address": "0x802e3e4",
@@ -16925,8 +17030,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x80480e0 内 0x804810e 的 BL 指向该入口，独立导出范围 0x802e568–0x802e6b3，反编译器移除了不可达块，保留原警告",
-      "unconfirmed": true,
-      "sha256": "d59caedc691acca1a58dac2a9759187e2cb5929bb3c3bef85d8d4aaaeb735d33"
+      "sha256": "c4208598dd7f8f8c622e5456777b863a34f869bcfa2f528eb915653a248a3fe8",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x80480e0，0x802e5b2 → 0x802eab4，0x802e5e8 → 0x802ebd6，0x802e656 → 0x802ee4c，0x802e56c strb r2, [r3]，0x802e69e cmp r5, #0"
     },
     {
       "address": "0x802e6bc",
@@ -16938,8 +17044,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x802e6fc 内 0x802e7c0 的 BL 指向该入口，独立导出范围 0x802e6bc–0x802e6f1",
-      "unconfirmed": true,
-      "sha256": "1e988d5d90628f155555293b7e9360157a7bd3fa323d1502443047bb1f23e80b"
+      "sha256": "27d203404f1886b08dfb989761e807c90c78d64a35df1728ae3115e00d5caf45",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x802e6fc，0x802e6c0 cbz r2, #0x802e6ee，0x802e6e4 cmp r2, #0"
     },
     {
       "address": "0x802e6fc",
@@ -17300,9 +17407,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x802f7c4.c",
-      "sha256": "5dab1c1707255ea250369b582319dc8f93568e0ecd060ed4a6a13ecd783bf16a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2405d6f2794d79117a6c78c14f93f95a3fbc79757b18e74cd2728b99613a4f12",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "Thumb 指针位于 0x805723c，0x802f7ea → 0x8013f6c，0x802f816 → 0x802f64c，0x802f7ca cbz r3, #0x802f81a，0x802f80c strbeq.w lr, [r5, #4]"
     },
     {
       "address": "0x802f824",
@@ -17392,8 +17500,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x802fa04 内 0x802fb02 的 BL 指向该入口，独立导出范围 0x802fdf4–0x802ff01",
-      "unconfirmed": true,
-      "sha256": "1ea0513c6a2020f5c0eca14fbb1cfafc6f4b6398c1b004e1ec00ef9b21f8b6db"
+      "sha256": "e7b5cf522c5bb01022920476223f0235b2fca8c6b55b07ee81b7767148b27113",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x802f6d8、0x802fa04，0x802fe2c → 0x802f908，0x802fe44 → 0x802f9a0，0x802fe96 → 0x803e584，0x802fdfe cbnz r3, #0x802fe3a，0x802fee8 strb r3, [r4, #0x16]"
     },
     {
       "address": "0x802ff0c",
@@ -20671,9 +20780,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8036af4.c",
-      "sha256": "a84fde8116e475895f7eb4eccd3b35181512643b781bb707e532e86a4414d00c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "165cef6dfe451602225b3e629b62e717f31be2f32b4baddf3034ec1966b6802e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8036c22，0x8036b12 → 0x8020034，0x8036b3a → 0x8036ae4，0x8036b8c → 0x803e584，0x8036b90 → 0x804ab48，0x8036afe cmp r3, #1，0x8036be4 cmp r0, #9"
     },
     {
       "address": "0x8036c18",
@@ -24783,9 +24893,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8040930.c",
-      "sha256": "5a8458d67de63bec5118117102f3a463cc4b688c4668c000b1cd1b90747b5cd0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9dc307fe737b296c5d28812a2edaa0b79f54fe47a3cc0497b622111608066a1f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "Thumb 指针位于 0x805be20，0x8040934 → 0x8021584，0x8040940 → 0x801b738，0x8040946 → 0x801b6c0，0x8040956 → 0x801b72c，0x8040938 cmp r0, #9，0x8040a1e cmp r0, #2"
     },
     {
       "address": "0x8040a68",
@@ -25780,9 +25891,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8043464.c",
-      "sha256": "fc9c26a703539a9112b655951da0b93dc7f731d45f346013dade79922216e616",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c86114f03ffada2fa9d5d61dc03ac03ea2bfdebb0dc971a38b227d0729b3936f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8047d54，0x8043468 → 0x801b928，0x8043472 → 0x8021584，0x8043478 → 0x801bbe0，0x804348e → 0x801c148，0x804346c cmp r0, #0，0x804374a cmp r0, #0"
     },
     {
       "address": "0x804377c",
@@ -25911,8 +26023,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x805c1e8 处存放 Thumb 指针 0x8043c95，独立导出范围 0x8043c94–0x8043ce1",
-      "unconfirmed": true,
-      "sha256": "6848061f63f65b15a48a1e297efb69255667d91b89265530811e34361bc10133"
+      "sha256": "30626ce0f6c1241c649c36b42ad105bf84226d2fa4c187542e2ba3af19eb84dc",
+      "reviewed": true,
+      "analysis_evidence": "Thumb 指针位于 0x805c1e8、0x805c1f0，0x8043c9e → 0x801c518，0x8043ca6 → 0x802e284，0x8043cac → 0x801c268，0x8043cbc → 0x8043c78，0x8043c98 cmp r0, #0xb，0x8043cd2 strb r2, [r3]"
     },
     {
       "address": "0x8043cf0",
@@ -26015,8 +26128,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x8047d54 内 0x8047d8c 的 BL 指向该入口，独立导出范围 0x80442e0–0x80445b1、0x80445ec–0x80446a7",
-      "unconfirmed": true,
-      "sha256": "dee2424795fbf1a6fb13dea15447784ca45aacf93f3ded45ba2ff6b59e681d4a"
+      "sha256": "d5efa3af4fc72f5b89fec3269cbd42255787da90f5c4fb912d65475f1c1b1200",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8047d54，0x80442e8 → 0x801bb1c，0x804430a → 0x803e584，0x804431e → 0x803c0d8，0x8044324 → 0x801b9b4，0x80442ec cmp r0, #1，0x8044686 strb r5, [r3]"
     },
     {
       "address": "0x80446c8",
@@ -26079,8 +26193,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x8047d54 内 0x8047d94 的 BL 指向该入口，独立导出范围 0x8044a0c–0x8044bdb",
-      "unconfirmed": true,
-      "sha256": "4021e3e575c02f3e5638a93a16206ecec9bdf191385c4ea97bd32918cd3c1b0f"
+      "sha256": "d93c20a641e1728b64222a4cdac7f7dc3ec752f1264fdd465276b7262f83cbef",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8047d54，0x8044a0e → 0x80232e8，0x8044a18 → 0x801c0f4，0x8044a1e → 0x8022d50，0x8044a28 → 0x8021f00，0x8044a12 cbz r0, #0x8044a1e，0x8044ba6 cmp r0, #0"
     },
     {
       "address": "0x8044bdc",
@@ -26474,8 +26589,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x8047d54 内 0x8047dd6 的 BL 指向该入口，独立导出范围 0x80465e0–0x8046757",
-      "unconfirmed": true,
-      "sha256": "a4a1836393ddac89876c8b10598cbe57b2a01ae6c8fd1068d048e37ca2b0bb3e"
+      "sha256": "28f9a0938a312f8fbeacdcfca13da8f2e6c7e41026ebb225532725e42af329b7",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x8047d54，0x80465e4 → 0x803e578，0x8046604 → 0x8024024，0x8046618 → 0x801c71c，0x804661c → 0x801c014，0x80465ee cmp.w r0, #0x12c，0x8046738 cmp r0, #1"
     },
     {
       "address": "0x8046770",
@@ -26981,9 +27097,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8048a6c.c",
-      "sha256": "a2750b29f248880a0253acfb8b1f6e80922fde79d978427e093998b9529f82b3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0b9e4addc0b53bf0cb93e46aa0210e27c00e94426036b9f31a76323090543df9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x803bbac，0x8048a72 → 0x801ed46，0x8048a76 → 0x801f110，0x8048a88 → 0x801fbbc，0x8048a96 → 0x8046a10，0x8048a80 ands r4, r3, #0xff，0x8048aa4 cmp r0, #1"
     },
     {
       "address": "0x8048abc",
@@ -27817,8 +27934,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x804a008 内 0x804a546 的 BL 指向该入口，独立导出范围 0x8049afc–0x8049c29",
-      "unconfirmed": true,
-      "sha256": "4a1c2385c4f9a9a43374c3e50c791494c12091141bd6f1b1cd3b1871ac68a4ea"
+      "sha256": "8d7f9fcd9f6bd8c81d14fc233f0d749ff9354c2a5c1877ae025b2ec7a3a2be1c",
+      "reviewed": true,
+      "analysis_evidence": "0x8010b18 计算乘积，0x8010908 加法和 0x8010904 减法组合成三行九项，0x804a008 使用结果计算姿态角"
     },
     {
       "address": "0x8049c40",

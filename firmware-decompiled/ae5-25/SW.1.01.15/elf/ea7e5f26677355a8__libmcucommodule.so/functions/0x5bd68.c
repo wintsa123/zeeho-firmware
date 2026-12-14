@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：建立子进程并把文件路径作为参数传给 eggplayer，创建子进程失败时记录错误，未在本函数等待播放结束。
 // 名称：playfestivaleggfile
 // 地址：0x5bd68
 // 组件：libmcucommodule.so

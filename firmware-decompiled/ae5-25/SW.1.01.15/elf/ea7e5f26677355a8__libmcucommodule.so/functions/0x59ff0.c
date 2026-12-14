@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、FBL_Service_PossitiveResp 的调用。
+// 功能：处理彩蛋传输结束通知，根据长度检查决定应答，文件校验另由 0x5a350 执行。
 // 名称：FBL_TransferExit_37
 // 地址：0x59ff0
 // 组件：libmcucommodule.so

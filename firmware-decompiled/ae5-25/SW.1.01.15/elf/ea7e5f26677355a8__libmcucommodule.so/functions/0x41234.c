@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fromUtf8 的调用。
+// 功能：从 QByteArray 的数据偏移取 UTF-8 起点，以首个零字节或数组末端确定有效长度后转换。
 // 名称：fromUtf8
 // 地址：0x41234
 // 组件：libmcucommodule.so

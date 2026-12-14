@@ -1,4 +1,4 @@
-// 功能：功能未能确认；在需要时比对地址字段，解析接收帧中的控制信息并推进分段传输状态。
+// 功能：处理连续帧。核对地址与四位序号，按剩余长度和帧内可用量截取数据，按缓冲结果继续、发流控或结束本次接收。
 // 名称：FUN_08017c24
 // 地址：0x8017c24
 // 组件：GD32_APP
@@ -25,6 +25,7 @@ void FUN_08017c24(int param_1,short *param_2,int *param_3)
     iVar3 = 0;
   }
   if ((char)param_2[8] == '\x03') {
+    // 比较当前序号的低四位，错序路径在 0x8017c6a 设置结果 5。
     if ((*(byte *)(*param_3 + iVar3) & 0xf) == (param_2[1] & 0xfU)) {
       uVar5 = (uint)(ushort)param_2[10] - (uint)(ushort)param_2[0xb] & 0xffff;
       uVar4 = 7U - iVar3 & 0xffff;
@@ -87,7 +88,7 @@ void FUN_08017c24(int param_1,short *param_2,int *param_3)
           *(undefined1 *)(param_2 + 8) = 1;
           param_2[0x14] = -1;
           *(undefined1 *)(param_2 + 0x12) = 0;
-          FUN_08014314(*(undefined2 *)(param_1 + 4));
+          FUN_08014314(*(undefined2 *)(param_1 + 4),0);
         }
         else {
           param_2[1] = param_2[1] + 1;

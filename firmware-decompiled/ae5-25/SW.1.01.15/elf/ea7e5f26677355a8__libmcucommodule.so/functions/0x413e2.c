@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 checkSum 的调用。
+// 功能：组装十字节音效更新信息帧，四字节数值按高字节在前写入偏移 4 至 7，附加校验和尾标记后返回 10。
 // 名称：buildsoundeffectupdateinfo
 // 地址：0x413e2
 // 组件：libmcucommodule.so

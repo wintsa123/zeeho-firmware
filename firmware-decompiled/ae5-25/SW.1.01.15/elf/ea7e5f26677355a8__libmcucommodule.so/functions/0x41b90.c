@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、atan2 的调用。
+// 功能：将两个有符号整数转为双精度浮点，保持参数顺序尾跳到 atan2，供六轴采样计算角度。
 // 名称：atan2<int,int>
 // 地址：0x41b90
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mcucom_ble_tire_pressure、mcucom_ble_tire_temp 的调用。
+// 功能：将前轮压力、温度、告警分送到三个蓝牙胎压接口，三次都使用轮位编号 1。
 // 名称：mcucom_tx_tire_front
 // 地址：0x516ac
 // 组件：libmcucommodule.so

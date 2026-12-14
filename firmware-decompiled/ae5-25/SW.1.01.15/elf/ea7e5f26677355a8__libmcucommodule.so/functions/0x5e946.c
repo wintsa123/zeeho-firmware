@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WifiStaInfo、QListData::dispose 的调用。
+// 功能：逆序销毁站点列表中的非空 WifiStaInfo 节点并释放内存，最后释放列表数据块。
 // 名称：FUN_0005e946
 // 地址：0x5e946
 // 组件：libmcucommodule.so

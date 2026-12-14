@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::normalizedType、QByteArray 的调用。
+// 功能：规范化整数向量的类型名，转交 qRegisterNormalizedMetaType，释放临时字节数组后返回类型编号。
 // 名称：qRegisterMetaType<std::vector<int,std::allocator<int>>>
 // 地址：0x4289c
 // 组件：libmcucommodule.so

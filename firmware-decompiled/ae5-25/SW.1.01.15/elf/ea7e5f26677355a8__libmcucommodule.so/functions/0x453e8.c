@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：收到服务启动通知且 MCU 单例已存在时，启动间隔 100 毫秒的对象定时器，把编号写入单例 +8。
 // 名称：pfc_server_start
 // 地址：0x453e8
 // 组件：libmcucommodule.so

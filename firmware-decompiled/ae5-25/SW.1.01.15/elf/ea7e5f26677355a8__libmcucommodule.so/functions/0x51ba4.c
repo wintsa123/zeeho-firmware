@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、parse_int_vector_value 的调用。
+// 功能：复制整数向量，与属性及附加参数一同交给 parse_int_vector_value，调用结束后释放副本。
 // 名称：mcucom_get_data_vect
 // 地址：0x51ba4
 // 组件：libmcucommodule.so

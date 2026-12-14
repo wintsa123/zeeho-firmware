@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、CfcpControl::setIntVectorVehiclePropValue 的调用。
+// 功能：若 CFCP 实例存在则复制 Wi-Fi 自检结果的整数向量，提交属性 0x21419505，并分别记录数量和强度。
 // 名称：mcucom_slot_ATE_wifi_selfChkDone
 // 地址：0x4b190
 // 组件：libmcucommodule.so

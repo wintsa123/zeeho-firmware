@@ -1,4 +1,4 @@
-// 功能：功能未能确认；按传输状态字段分派处理，部分路径转入 0x8014374，错误类型待核。
+// 功能：发送侧周期状态机。阶段 6 扣减间隔，阶段 7 取下一段数据，按忙、失败和超时结果选择重试或通知上层结束。
 // 名称：FUN_080185b8
 // 地址：0x80185b8
 // 组件：GD32_APP
@@ -43,16 +43,17 @@ void FUN_080185b8(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
         *(undefined1 *)(param_2 + 0x10) = 1;
         *(undefined2 *)(param_2 + 0x28) = 0xffff;
         *(undefined1 *)(param_2 + 0x24) = 2;
-        FUN_08014374(*(undefined2 *)(param_1 + 2));
+        FUN_08014374(*(undefined2 *)(param_1 + 2),1);
       }
       else {
         *(undefined1 *)(param_2 + 0x10) = 1;
         *(undefined2 *)(param_2 + 0x28) = 0xffff;
         *(undefined1 *)(param_2 + 0x24) = 2;
-        FUN_08014374(*(undefined2 *)(param_1 + 2));
+        FUN_08014374(*(undefined2 *)(param_1 + 2),1);
       }
     }
     break;
+  // 流控等待到期时 0x8018692 把结果 3 放入 r1，下一状态的超时结果为 2。
   case 8:
     uVar1 = *(uint *)*_DAT_20000bb0;
     if (*(uint *)(param_2 + 4) < uVar1) {
@@ -68,7 +69,7 @@ void FUN_080185b8(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
     *(undefined1 *)(param_2 + 0x10) = 1;
     *(undefined2 *)(param_2 + 0x28) = 0xffff;
     *(undefined1 *)(param_2 + 0x24) = 2;
-    FUN_08014374(*(undefined2 *)(param_1 + 2),3,uVar1,2,param_4);
+    FUN_08014374(*(undefined2 *)(param_1 + 2),3);
     break;
   case 9:
     if (*(uint *)(param_2 + 4) < *(uint *)*_DAT_20000bb0) {
@@ -84,7 +85,7 @@ void FUN_080185b8(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
     *(undefined1 *)(param_2 + 0x10) = 1;
     *(undefined2 *)(param_2 + 0x28) = 0xffff;
     *(undefined1 *)(param_2 + 0x24) = 2;
-    FUN_08014374(*(undefined2 *)(param_1 + 2));
+    FUN_08014374(*(undefined2 *)(param_1 + 2),2);
   }
   return;
 }

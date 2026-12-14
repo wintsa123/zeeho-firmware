@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、at 的调用。
+// 功能：LED 产测按首字节选择指示灯和背光处理路径，最后把该字节转成整数发出测试 LED 通知。
 // 名称：mcucom_ATE_Requ_chkLED
 // 地址：0x57c60
 // 组件：libmcucommodule.so

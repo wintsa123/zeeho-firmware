@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fromUtf8 的调用。
+// 功能：把标准字符串的首指针与显式字节长度交给 UTF-8 转换，不另行扫描终止符。
 // 名称：fromStdString
 // 地址：0x4127e
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：通过静态初始化守卫管理插件弱引用，已有对象失效时重新分配 MCUCOMPlugin 并关联，返回仍有强引用的实例。
 // 名称：qt_plugin_instance
 // 地址：0x63ca4
 // 组件：libmcucommodule.so

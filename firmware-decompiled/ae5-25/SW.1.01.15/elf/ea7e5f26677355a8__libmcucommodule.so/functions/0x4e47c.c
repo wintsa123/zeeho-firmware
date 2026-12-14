@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、at 的调用。
+// 功能：将对象 +0x1449 的八字节设置项 1 逐项复制并记录，通过 setitem1 信号传出副本。
 // 名称：mcucom_send_setitem1
 // 地址：0x4e47c
 // 组件：libmcucommodule.so

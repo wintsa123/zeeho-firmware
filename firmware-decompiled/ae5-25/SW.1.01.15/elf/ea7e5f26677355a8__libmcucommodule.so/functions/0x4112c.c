@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：释放整数向量迭代器的包装对象，包装指针为零时不做操作。
 // 名称：destroy
 // 地址：0x4112c
 // 组件：libmcucommodule.so

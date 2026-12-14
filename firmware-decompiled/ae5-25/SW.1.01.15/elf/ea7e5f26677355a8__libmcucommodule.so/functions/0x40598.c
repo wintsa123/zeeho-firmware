@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DialogControl::showDialog、append 的调用。
+// 功能：Rule1 按编号合并请求。队列中已有同号则覆盖，当前同号则刷新显示，其余追加到待显示列表。
 // 名称：reassignDialog
 // 地址：0x40598
 // 组件：libmcucommodule.so

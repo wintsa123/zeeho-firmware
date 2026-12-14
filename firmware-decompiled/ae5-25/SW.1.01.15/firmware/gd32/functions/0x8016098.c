@@ -1,4 +1,4 @@
-// 功能：功能未能确认；校验活动上下文，申请三字节诊断缓冲并按完成或失败状态转交通道处理。涉及地址 0x200008a0。
+// 功能：为周期数据调度构造三字节内部请求，复用接收申请、复制和完成接口，区别于从外部通道收到的报文。
 // 名称：FUN_08016098
 // 地址：0x8016098
 // 组件：GD32_APP
@@ -28,6 +28,7 @@ undefined4 FUN_08016098(undefined1 param_1,undefined4 param_2)
     iVar1 = FUN_08015cc0(param_2,3,auStack_1e,1);
     if (iVar1 == 0) {
       local_18 = &local_1c;
+      // 该请求由本地轮询合成，复制成功和失败都用 r2 等于 1 通知收尾。
       local_1c = 0x2a;
       local_1b = 0;
       local_14 = 3;
@@ -38,7 +39,7 @@ undefined4 FUN_08016098(undefined1 param_1,undefined4 param_2)
         FUN_08015e5c(param_2,0,1);
       }
       else {
-        FUN_08015e5c(param_2,1);
+        FUN_08015e5c(param_2,1,1);
       }
     }
     else {

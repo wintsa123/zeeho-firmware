@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qt_metatype_id、QMetaType::typeName 的调用。
+// 功能：首次查询整数向量类型时从类型号 2 取得元素名，拼接容器名并注册，经内存屏障缓存编号，后续直接读取。
 // 名称：qt_metatype_id
 // 地址：0x428d0
 // 组件：libmcucommodule.so

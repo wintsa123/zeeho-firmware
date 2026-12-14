@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、at 的调用。
+// 功能：取并记录输入向量的第一个字节，将其零扩展后发出蓝牙设备测试请求。
 // 名称：mcucom_ATE_Requ_btDeviceTest
 // 地址：0x4b4d8
 // 组件：libmcucommodule.so

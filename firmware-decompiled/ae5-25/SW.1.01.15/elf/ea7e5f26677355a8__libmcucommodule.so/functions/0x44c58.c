@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fork、QMessageLogger::debug 的调用。
+// 功能：启动解压子进程将 cfmoto_audio.zip 展开到用户数据目录，父进程等待结束。返回分支依据进程号，不能作为解压成功标记。
 // 名称：unZIPSoundEffectFilePackage
 // 地址：0x44c58
 // 组件：libmcucommodule.so

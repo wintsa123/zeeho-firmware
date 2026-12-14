@@ -1,4 +1,4 @@
-// 功能：功能未能确认；Rule1 dialogTimeOver 中可见停止定时器。
+// 功能：Rule1 每次超时增加计数。空队列累计到 10 停表并清空当前编号，有候选时按两级排序值择优，更高优先级可提前切换。
 // 名称：dialogTimeOver
 // 地址：0x405fc
 // 组件：libmcucommodule.so
@@ -26,6 +26,7 @@ void __thiscall Rule1::dialogTimeOver(Rule1 *this)
   iVar3 = *(int *)(*(int *)(this + 8) + 8);
   iVar4 = *(int *)(iVar3 + 8);
   iVar3 = *(int *)(iVar3 + 0xc);
+  // 空队列按超时次数计数，当前函数没有给出每次回调的实际时间间隔。
   if (iVar3 == iVar4) {
     if (9 < iVar5 + 1) {
       *(undefined4 *)(this + 0x10) = 0;

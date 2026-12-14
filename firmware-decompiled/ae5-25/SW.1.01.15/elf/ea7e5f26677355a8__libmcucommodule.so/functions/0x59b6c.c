@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：彩蛋包下载准备回调，检查请求格式并保存传输长度，重置块进度，按处理结果选择肯定或否定应答。
 // 名称：FBL_RequestDownload_34
 // 地址：0x59b6c
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、at 的调用。
+// 功能：将 +0x1451 至 +0x1458 的设置缓存打包为独立向量，发出设置项 2 通知。
 // 名称：mcucom_send_setitem2
 // 地址：0x4e584
 // 组件：libmcucommodule.so

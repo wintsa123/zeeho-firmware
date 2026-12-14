@@ -1,4 +1,4 @@
-// 功能：功能未能确认；按输入类别选择记录计数阈值并更新状态字段，与 0x80140fa 共享后段。
+// 功能：计数去抖主体。结果 0 和 1 直接取下限和上限，2 和 3 分别按步长递减和递增并限幅。归一结果保存到 +8，+9 保留较高值。
 // 名称：FUN_0801410c
 // 地址：0x801410c
 // 组件：GD32_APP
@@ -58,6 +58,7 @@ void FUN_0801410c(undefined4 param_1,int *param_2)
 LAB_080141b0:
   iVar1 = iVar1 - *(short *)(pcVar4 + 0xc);
   cVar2 = (char)(((iVar3 - *(short *)(pcVar4 + 0xc)) * 0xff + iVar1 * -0x80) / iVar1);
+  // 当前归一值写在 +8，随后只在新值较大时抬高 +9 的峰值。
   *(char *)(param_2 + 2) = cVar2;
   if (cVar2 < *(char *)((int)param_2 + 9)) {
     cVar2 = *(char *)((int)param_2 + 9);

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AudioControl::getInstance、QMessageLogger::debug 的调用。
+// 功能：本地音频空闲时启动播放器子进程并保存进程号，按启动结果处理蓝牙音轨，已有播放标志时跳过创建。
 // 名称：playfestivalegglocalsoundeffectfile
 // 地址：0x5c134
 // 组件：libmcucommodule.so

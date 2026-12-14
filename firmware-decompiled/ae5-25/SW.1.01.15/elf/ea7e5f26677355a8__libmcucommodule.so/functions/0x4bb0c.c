@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、at 的调用。
+// 功能：按 40 字节版本记录处理四组十字节缓存，从对象 +0x184 起依次对应仪表、TBOX、雷达和电机，并分别发出向量信号。
 // 名称：mcucom_ATE_VERSION_INFO_GET
 // 地址：0x4bb0c
 // 组件：libmcucommodule.so

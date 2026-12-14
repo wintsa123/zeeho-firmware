@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、at 的调用。
+// 功能：从 +0x1439 起逐字节取 16 字节配置，复制成向量并发出 cfgword，最后销毁两个临时向量。
 // 名称：mcucom_send_cfwordfun
 // 地址：0x4e26c
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strrchr、strlen 的调用。
+// 功能：从最后一个斜线后复制文件名，找不到斜线直接返回。复制长度取 strlen，结束零不在复制范围内。
 // 名称：getFileName
 // 地址：0x41476
 // 组件：libmcucommodule.so

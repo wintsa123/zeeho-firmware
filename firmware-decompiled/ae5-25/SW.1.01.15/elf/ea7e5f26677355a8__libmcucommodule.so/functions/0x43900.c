@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mcucom_getBluetoothModule_init 的调用。
+// 功能：只在模块名为 bluetooth 且状态编号为 2 时转入蓝牙模块初始化，其他通知直接返回。
 // 名称：moduleStateChanged
 // 地址：0x43900
 // 组件：libmcucommodule.so

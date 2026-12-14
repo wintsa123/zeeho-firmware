@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、at 的调用。
+// 功能：取 +0x146b 起的八字节设置项 6，通过 setitem6 信号发出，缓存末端紧接 TBOX 列表。
 // 名称：mcucom_send_setitem6
 // 地址：0x4e89c
 // 组件：libmcucommodule.so

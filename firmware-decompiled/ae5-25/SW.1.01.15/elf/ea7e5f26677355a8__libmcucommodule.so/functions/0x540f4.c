@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 checkUint8AndEmitSignalInt、checkUint8AndEmitSignalIntWithBit 的调用。
+// 功能：只接收八字节同步状态，保存到 +0x176，按变化分别处理自动关机、车型选择、四组骑行状态、绑定状态及服务到期时间。
 // 名称：mcucom_rx_synchronization_status
 // 地址：0x540f4
 // 组件：libmcucommodule.so
@@ -25,6 +25,7 @@ void __thiscall MCUCOMModule::mcucom_rx_synchronization_status(MCUCOMModule *thi
   puVar3 = (undefined4 *)*param_2;
   iVar4 = param_2[1];
   if (iVar4 - (int)puVar3 == 8) {
+    // 八字节同步记录从 +0x176 开始，车型选择和骑行类型分别比较后再通知。
     *(undefined4 *)(this + 0x176) = *puVar3;
     *(undefined4 *)(this + 0x17a) = puVar3[1];
     checkUint8AndEmitSignalInt

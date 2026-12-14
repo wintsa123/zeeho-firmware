@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QString::fromUtf8 的调用。
+// 功能：依据连接完成标志分别输出成功或失败日志，并记录接口和网络名称，本回调未发起下一次连接。
 // 名称：connComplete
 // 地址：0x5f2cc
 // 组件：libmcucommodule.so

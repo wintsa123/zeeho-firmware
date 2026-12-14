@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、at 的调用。
+// 功能：读取六轴角度偏移配置，按分支采样并更新持久化偏移或解析缓存值，结果用于车身六轴上报。
 // 名称：mcucom_ATE_Six_Axis_Angle_Offset
 // 地址：0x4b578
 // 组件：libmcucommodule.so

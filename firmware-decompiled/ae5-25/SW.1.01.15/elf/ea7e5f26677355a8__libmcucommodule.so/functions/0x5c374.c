@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_main_audio_track_volume_default、resetRideEggOdoInfoHandle 的调用。
+// 功能：收到 MCU 到主机的通知后恢复主音轨默认音量，重置骑行彩蛋里程，再请求播放节日音频 1.mp3。
 // 名称：recvMcuTOSocNoticeHandle
 // 地址：0x5c374
 // 组件：libmcucommodule.so

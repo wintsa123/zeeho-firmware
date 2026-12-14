@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：逐字节更新 CRC16，非空首块使用 0xffff，续块沿用传入值。每字节做八轮左移及条件异或，末值保留在 r0，按 r0 推断返回无符号半字。
 // 名称：Crc_CalculateCRC16
 // 地址：0x5f424
 // 组件：libmcucommodule.so
@@ -6,10 +6,11 @@
 
 /* Crc_CalculateCRC16(unsigned char const*, unsigned int, unsigned short, unsigned char) */
 
-void Crc_CalculateCRC16(uchar *param_1,uint param_2,ushort param_3,uchar param_4)
+ushort Crc_CalculateCRC16(uchar *param_1,uint param_2,ushort param_3,uchar param_4)
 
 {
-  ushort uVar1;
+  // 0x5f428 的空输入分支直接以零值 r0 返回，0x5f460 不再覆盖累计值。
+  ushort uVar1 = 0;
   char cVar2;
   ushort uVar3;
   byte *pbVar4;
@@ -38,5 +39,5 @@ void Crc_CalculateCRC16(uchar *param_1,uint param_2,ushort param_3,uchar param_4
       } while (cVar2 != '\0');
     }
   }
-  return;
+  return uVar1;
 }

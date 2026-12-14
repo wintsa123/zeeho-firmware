@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、parse_string_value 的调用。
+// 功能：复制输入字符串，保留前三个参数交给 parse_string_value，再释放副本。
 // 名称：mcucom_get_data_stri
 // 地址：0x467d8
 // 组件：libmcucommodule.so

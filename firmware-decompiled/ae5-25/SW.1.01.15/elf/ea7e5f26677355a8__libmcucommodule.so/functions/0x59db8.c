@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FBL_Service_NegtiveResp、QMessageLogger::debug 的调用。
+// 功能：彩蛋文件分块接收，按偏移定位文件后写入当前块，更新已处理长度并向上层反馈处理结果。
 // 名称：FBL_TransferData_36
 // 地址：0x59db8
 // 组件：libmcucommodule.so

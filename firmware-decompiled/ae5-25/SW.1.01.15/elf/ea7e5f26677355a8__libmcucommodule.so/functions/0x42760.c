@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::normalizedType、QByteArray 的调用。
+// 功能：规范化字节向量的 Qt 类型名，用临时字节数组执行元类型注册，析构临时对象并返回注册编号。
 // 名称：qRegisterMetaType<std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // 地址：0x42760
 // 组件：libmcucommodule.so

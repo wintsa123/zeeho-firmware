@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：按记录类别和月份选择骑行数据区域，遍历 CF 系列字段标识，分段复制字符串并组合数值，月份越界或不支持的字段进入日志分支。
 // 名称：mcucom_rx_ride_info_update
 // 地址：0x54cdc
 // 组件：libmcucommodule.so

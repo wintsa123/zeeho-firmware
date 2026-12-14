@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toStdString_abi_cxx11_、getFileName 的调用。
+// 功能：推进手动音效更新状态机，分阶段发送建文件、长度、数据和关闭消息。完整块按 230 字节推进发送游标，末块另行判断已缓存长度。
 // 名称：ManualupdateCustomizeSoundEffectsProcess
 // 地址：0x44418
 // 组件：libmcucommodule.so
@@ -39,6 +39,7 @@ void __thiscall MCUCOMModule::ManualupdateCustomizeSoundEffectsProcess(MCUCOMMod
   if (0xe5 < uVar5) {
     uVar5 = 0xe6;
   }
+  // 该状态由 0x5a88c 的应答路径推进，+0x14c0 是已发送量，+0x1014cc 是已缓存量。
   switch(*(undefined4 *)(this + 0x14b8)) {
   case 0:
     uStack_248 = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x4);

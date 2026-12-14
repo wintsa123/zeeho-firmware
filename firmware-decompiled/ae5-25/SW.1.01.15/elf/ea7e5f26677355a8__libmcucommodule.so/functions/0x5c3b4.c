@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、at 的调用。
+// 功能：按产测通知类别分派，包含重置彩蛋里程、用户数据恢复通知和自定义壁纸传输请求，处理路径分别调用对应信号。
 // 名称：mcucom_ATE_SYSTEM_FACTORY_SET
 // 地址：0x5c3b4
 // 组件：libmcucommodule.so

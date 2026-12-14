@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、at 的调用。
+// 功能：记录二维码请求首字节，仅当值为 1 时发出无参二维码请求信号。
 // 名称：mcucom_Requ_QRCode
 // 地址：0x4cc68
 // 组件：libmcucommodule.so

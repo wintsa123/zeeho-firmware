@@ -1,4 +1,4 @@
-// 功能：功能未能确认；结合串口输入、引脚电平和通道状态更新接收计数与状态字段。调用方含 0x801e914。
+// 功能：对输入引脚做定时采样和软件组字节。空闲计数达到 500 后的电平变化启动接收，累计八位后在缓冲计数小于 64 时写入并复位位计数。
 // 名称：FUN_0801e5f8
 // 地址：0x801e5f8
 // 组件：GD32_APP
@@ -89,6 +89,7 @@ void FUN_0801e5f8(undefined4 *param_1,undefined4 param_2,undefined4 param_3,unde
               cVar3 = *(char *)((int)param_1 + 0x12) + '\x01';
               *(char *)((int)param_1 + 0x12) = cVar3;
               if (cVar3 == '\b') {
+                // 收满八位才进入此分支，缓冲已满时跳过入队。
                 if ((short)piVar4[1] < 0x40) {
                   *(undefined1 *)(*piVar4 + (int)(short)piVar4[1]) =
                        *(undefined1 *)((int)param_1 + 0x13);

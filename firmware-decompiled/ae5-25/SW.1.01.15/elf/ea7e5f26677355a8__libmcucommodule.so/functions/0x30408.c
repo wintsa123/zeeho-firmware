@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：先后写入双引号、QString 内容和闭合双引号，再处理调试输出间隔。
 // 名称：operator<<
 // 地址：0x30408
 // 组件：libmcucommodule.so

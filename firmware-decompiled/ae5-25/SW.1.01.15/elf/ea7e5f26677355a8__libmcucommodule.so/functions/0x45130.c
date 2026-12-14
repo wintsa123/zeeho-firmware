@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::final 的调用。
+// 功能：插件退出时检查 +0x10 的 MCU 对象，非空才调用模块 final，不转发其返回值。
 // 名称：final
 // 地址：0x45130
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toLatin1_helper、QByteArray::detach 的调用。
+// 功能：把播放器消息转为 Latin-1 文本，向 +0x101560 的队列非阻塞提交十字节。发送失败记录日志，函数仍返回零。
 // 名称：writeeggplayermsgqueue
 // 地址：0x5badc
 // 组件：libmcucommodule.so

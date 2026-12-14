@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、ioctl 的调用。
+// 功能：启动时读取充电检测输入，区分 GPIO93 与 GPIO17 的高低电平及读取错误，更新 +0x204 的状态并关闭设备描述符。
 // 名称：poweron_gunCharger_detect_notify
 // 地址：0x5c770
 // 组件：libmcucommodule.so

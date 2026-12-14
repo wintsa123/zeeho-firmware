@@ -1,4 +1,4 @@
-// 功能：Rule2：关闭 CurrentDialog。
+// 功能：Rule2 关闭当前弹窗时直接转到本规则的超时处理，不预置 Rule1 的计数。
 // 名称：closeCurrentDialog
 // 地址：0x406f8
 // 组件：libmcucommodule.so

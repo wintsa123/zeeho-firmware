@@ -1,4 +1,4 @@
-// 功能：功能未能确认；MCU 通信 mcucom_tx_send_internal_version_info_timeout 中可见停止定时器。
+// 功能：内部版本上报定时槽记录触发事件，调用 internal_set_SWVersion 后停止计时。
 // 名称：mcucom_tx_send_internal_version_info_timeout
 // 地址：0x53a3c
 // 组件：libmcucommodule.so

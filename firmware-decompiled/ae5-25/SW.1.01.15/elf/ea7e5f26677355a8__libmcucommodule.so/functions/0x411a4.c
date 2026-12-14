@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00041194。
+// 功能：取整数向量首址，调用 0x41194 按每个元素四字节移动临时迭代器并返回地址。
 // 名称：atImpl<std::vector<int,std::allocator<int>>>
 // 地址：0x411a4
 // 组件：libmcucommodule.so

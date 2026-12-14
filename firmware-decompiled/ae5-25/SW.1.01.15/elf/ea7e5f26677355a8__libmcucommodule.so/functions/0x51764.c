@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mcucom_ble_tire_pressure、mcucom_ble_tire_temp 的调用。
+// 功能：依次提交后轮压力、温度和警告信息，三次调用均使用轮位编号 4，与前轮的编号 1 区分。
 // 名称：mcucom_tx_tire_rear
 // 地址：0x51764
 // 组件：libmcucommodule.so

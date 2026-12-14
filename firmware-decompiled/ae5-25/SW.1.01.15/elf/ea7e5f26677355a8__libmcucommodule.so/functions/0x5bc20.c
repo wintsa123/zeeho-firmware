@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 msgrcv、QMessageLogger::debug 的调用。
+// 功能：非阻塞读取播放器队列，按 playfinished 和 audiofinished 前缀分别发出彩蛋播放完成和音频接收完成通知。
 // 名称：readeggplayermsgqueue
 // 地址：0x5bc20
 // 组件：libmcucommodule.so
@@ -36,6 +36,7 @@ undefined4 __thiscall MCUCOMModule::readeggplayermsgqueue(MCUCOMModule *this)
     pQVar2 = (QDebug *)QDebug::operator<<(pQVar2,sVar1);
     QDebug::operator<<(pQVar2,acStack_58);
     QDebug::~QDebug(aQStack_74);
+    // 按消息前缀区分播放完成和接收完成，后者另发独立信号。
     iVar3 = strncmp(acStack_58,"playfinished",0xc);
     if (iVar3 == 0) {
       MCUCOM_SIGNAL_PLAY_FESTIVALEGG_FILE_FINISH(this);

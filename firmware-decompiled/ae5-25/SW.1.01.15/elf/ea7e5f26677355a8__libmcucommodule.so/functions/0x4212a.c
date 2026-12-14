@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 findNode、QVariant::QVariant 的调用。
+// 功能：在非空哈希表按字符串查找，找到时复制节点 +0x10 的 QVariant，否则复制调用方的默认值。
 // 名称：value
 // 地址：0x4212a
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：接受八字节 TBOX 配置记录，通过平台接口处理配置项 0x1c7，更新 +0x1473 的缓存并通知列表变化。
 // 名称：mcucom_rx_tbox_config_list_handle
 // 地址：0x5b56c
 // 组件：libmcucommodule.so

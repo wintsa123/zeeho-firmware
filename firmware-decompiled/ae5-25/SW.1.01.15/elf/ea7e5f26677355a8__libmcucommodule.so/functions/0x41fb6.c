@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、QtPrivate::RefCount::deref 的调用。
+// 功能：扩展字符串列表并分离共享块，调用 0x41a12 复制插入区间两侧的字符串引用，按旧块剩余引用决定是否销毁。
 // 名称：detach_helper_grow
 // 地址：0x41fb6
 // 组件：libmcucommodule.so

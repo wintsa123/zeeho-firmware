@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fork、QString::toStdString_abi_cxx11_ 的调用。
+// 功能：通过子进程调用 unzip 解压彩蛋包，父进程等待子进程结束，未见将退出状态转换为成功通知。
 // 名称：unZIPEggFilePackage
 // 地址：0x42c58
 // 组件：libmcucommodule.so

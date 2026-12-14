@@ -1,4 +1,4 @@
-// 功能：功能未能确认；MCU 通信 connect_to_wifi_timeout 中可见停止定时器。
+// 功能：网络定时回调在 Wi-Fi 状态为 4 时请求站点连接。接口返回零时通知状态零并停表，连接最终结果仍取决于后续回调。
 // 名称：connect_to_wifi_timeout
 // 地址：0x55580
 // 组件：libmcucommodule.so
@@ -46,6 +46,7 @@ void __thiscall MCUCOMModule::connect_to_wifi_timeout(MCUCOMModule *this)
     std::__cxx11::string::_M_dispose();
     std::__cxx11::string::_M_dispose();
     std::__cxx11::string::_M_dispose();
+    // 此处只检查连接请求的返回值，不能据此认定网络已连通。
     if (iVar1 == 0) {
       mcucom_signal_wifi_status(this,0);
       QTimer::stop();

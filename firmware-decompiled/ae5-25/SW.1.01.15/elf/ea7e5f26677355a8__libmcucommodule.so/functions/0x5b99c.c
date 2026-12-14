@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：获取播放器的系统消息队列并保存到 +0x101560，创建失败返回 -1，成功返回零。
 // 名称：initeggplayermsgqueue
 // 地址：0x5b99c
 // 组件：libmcucommodule.so

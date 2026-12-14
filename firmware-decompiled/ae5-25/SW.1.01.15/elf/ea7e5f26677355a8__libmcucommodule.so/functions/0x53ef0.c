@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spplfctrl::SPPlatformControl::GetInstance、QMessageLogger::debug 的调用。
+// 功能：从 +0x177 提取位 3 至 6 的车型选择值，经平台虚表 +0x74 读取配置项 0x1cf，值不一致时调用 +0x80 写回。
 // 名称：mcucom_setVehicle_select
 // 地址：0x53ef0
 // 组件：libmcucommodule.so

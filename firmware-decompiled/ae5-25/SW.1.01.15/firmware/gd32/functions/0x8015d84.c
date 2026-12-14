@@ -1,4 +1,4 @@
-// 功能：功能未能确认；对有效诊断通道进行加锁查询，检查记录并返回相应缓冲状态。调用方含 0x80142f4、0x8016098。
+// 功能：追加诊断接收片段并报告剩余空间。按通道和占用标志选择主区或八字节备用区，长度为零时只查询容量。
 // 名称：FUN_08015d84
 // 地址：0x8015d84
 // 组件：GD32_APP
@@ -24,6 +24,7 @@ undefined4 FUN_08015d84(uint param_1,undefined4 *param_2,short *param_3)
     uVar3 = 1;
   }
   else {
+    // 主缓冲与备用区均由描述符 +4 的半字指定片段长度，零长度只查询剩余容量。
     if (*(char *)(local_2c + 8) == '\x02') {
       iVar1 = *(int *)(local_28[0] + 8);
       if (*(ushort *)(*(int *)(iVar1 + 0xc) + 4) == param_1) {
@@ -36,7 +37,7 @@ undefined4 FUN_08015d84(uint param_1,undefined4 *param_2,short *param_3)
             uVar3 = 1;
           }
           else {
-            FUN_0802028c(uVar2 + *(int *)(local_2c + 0xc),*param_2);
+            FUN_0802028c(uVar2 + *(int *)(local_2c + 0xc),*param_2,*(ushort *)(param_2 + 1));
             *(short *)(*(int *)(iVar1 + 0xc) + 2) =
                  *(short *)(*(int *)(iVar1 + 0xc) + 2) + *(short *)(param_2 + 1);
             uVar3 = 0;
@@ -56,7 +57,7 @@ undefined4 FUN_08015d84(uint param_1,undefined4 *param_2,short *param_3)
           uVar3 = 1;
         }
         else {
-          FUN_0802028c((uint)*(ushort *)(local_2c + 0x34) + *(int *)(local_2c + 0x2c),*param_2);
+          FUN_0802028c((uint)*(ushort *)(local_2c + 0x34) + *(int *)(local_2c + 0x2c),*param_2,*(ushort *)(param_2 + 1));
           *(short *)(local_2c + 0x34) = *(short *)(local_2c + 0x34) + *(short *)(param_2 + 1);
           uVar3 = 0;
         }

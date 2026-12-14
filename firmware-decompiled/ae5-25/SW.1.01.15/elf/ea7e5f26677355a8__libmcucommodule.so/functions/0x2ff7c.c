@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 this 偏移 8 处的操作。
+// 功能：为当前字节迭代位置组装三字记录，在 +4 写迭代器所指地址，两侧保存调用方传入的类型和标志。
 // 名称：getImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // 地址：0x2ff7c
 // 组件：libmcucommodule.so

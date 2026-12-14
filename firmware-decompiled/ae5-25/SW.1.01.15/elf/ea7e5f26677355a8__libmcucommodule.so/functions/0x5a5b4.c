@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：彩蛋升级的消息分派入口，按服务类型分给会话、下载准备、块传输、传输结束和例程处理函数。
 // 名称：mcucom_rx_upgrade_egg_handle
 // 地址：0x5a5b4
 // 组件：libmcucommodule.so

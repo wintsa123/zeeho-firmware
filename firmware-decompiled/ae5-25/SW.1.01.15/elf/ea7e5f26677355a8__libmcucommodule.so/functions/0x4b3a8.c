@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、at 的调用。
+// 功能：取产测向量首字节并以整数转发给普通蓝牙版本请求信号，日志与通知各读取一次。
 // 名称：mcucom_ATE_Requ_btVersion
 // 地址：0x4b3a8
 // 组件：libmcucommodule.so

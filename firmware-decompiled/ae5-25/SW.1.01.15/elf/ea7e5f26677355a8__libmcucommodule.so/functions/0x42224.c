@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dynamic_cast、ExclusiveAccess 的调用。
+// 功能：把框架模块动态转换为蓝牙插件共享指针，空对象或转换失败返回空指针对，成功时复用控制块并维护引用。
 // 名称：qSharedPointerDynamicCast<BlueToothModulePlugin,spappframework::Module>
 // 地址：0x42224
 // 组件：libmcucommodule.so

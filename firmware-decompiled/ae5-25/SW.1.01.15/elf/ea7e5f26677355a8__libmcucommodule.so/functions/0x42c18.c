@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toUtf8_helper、QByteArray 的调用。
+// 功能：将 QString 转换为 UTF-8 字节数组，按有效区间构造标准字符串后释放临时数组。
 // 名称：toStdString[abi:cxx11]
 // 地址：0x42c18
 // 组件：libmcucommodule.so

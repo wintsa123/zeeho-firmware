@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lseek64、SBORROW4 的调用。
+// 功能：对有效日志描述符检查文件末端，超过 2 MiB 时轮转两份历史日志后重开。描述符无效返回零，否则返回 write 的结果。
 // 名称：mcu_log_write
 // 地址：0x4305c
 // 组件：libmcucommodule.so
@@ -17,6 +17,7 @@ ssize_t __thiscall MCUCOMModule::mcu_log_write(MCUCOMModule *this,char *param_1,
   char acStack_120 [260];
 
   if (0 < DAT_00099960) {
+    // 0x43080 至 0x4308a 比较 64 位文件末端，恰好 2 MiB 时仍写当前文件。
     _Var4 = lseek64(DAT_00099960,0,2);
     iVar2 = (int)((ulonglong)_Var4 >> 0x20);
     bVar3 = 0x200000 < (uint)_Var4;
@@ -31,6 +32,7 @@ ssize_t __thiscall MCUCOMModule::mcu_log_write(MCUCOMModule *this,char *param_1,
       openMCULogFile(this);
     }
   }
+  // 当前实现仅向正数描述符写入。
   if (DAT_00099960 < 1) {
     sVar1 = 0;
   }

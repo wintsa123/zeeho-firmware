@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QVariant::QVariant 的调用。
+// 功能：复制字符串到 QVariant 哈希节点，清空新链指针，复制哈希值并增加键引用，再在 +0x10 复制构造值。
 // 名称：duplicateNode
 // 地址：0x41d92
 // 组件：libmcucommodule.so

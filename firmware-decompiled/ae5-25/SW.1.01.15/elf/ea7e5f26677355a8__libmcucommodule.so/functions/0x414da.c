@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOM_SIGNAL_CAR_AUTO_HEADLIGHT 的调用。
+// 功能：自动大灯应答值与对象 +0x134 相同时返回，变化时更新缓存并转发到自动大灯通知。
 // 名称：mcucom_rx_RspAutoHeadLight
 // 地址：0x414da
 // 组件：libmcucommodule.so

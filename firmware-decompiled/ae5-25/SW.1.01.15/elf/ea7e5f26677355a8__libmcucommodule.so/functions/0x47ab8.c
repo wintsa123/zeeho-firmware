@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、combinByteToInt 的调用。
+// 功能：从产测电池向量组合多个整数和单字节状态，按字段变化更新第二份显示缓存，末尾从本地时间填入两组时分秒。
 // 名称：mcucom_ATE_BATTERY_GET
 // 地址：0x47ab8
 // 组件：libmcucommodule.so

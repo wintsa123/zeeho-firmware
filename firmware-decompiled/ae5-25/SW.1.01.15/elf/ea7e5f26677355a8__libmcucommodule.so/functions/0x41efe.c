@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer、QString 的调用。
+// 功能：销毁共享的模块属性对象，依次释放 +0xc 和 +4 的两个共享列表，析构首个字符串并释放对象。
 // 名称：deleter
 // 地址：0x41efe
 // 组件：libmcucommodule.so

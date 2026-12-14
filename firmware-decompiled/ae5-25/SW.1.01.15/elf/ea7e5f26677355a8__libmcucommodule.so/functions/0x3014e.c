@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00030140。
+// 功能：从字节向量首指针开始，经 0x30140 累加索引字节数，返回对应元素地址。
 // 名称：atImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // 地址：0x3014e
 // 组件：libmcucommodule.so

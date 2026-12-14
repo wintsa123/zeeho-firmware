@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、at 的调用。
+// 功能：从 +0x1459 复制十字节设置项 3，经向量副本通知订阅者。下一组从 +0x1463 开始。
 // 名称：mcucom_send_setitem3
 // 地址：0x4e68c
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::~QSharedPointer。
+// 功能：先减控制块 +4 的强引用，归零时调用 +8 的删除器。再减首字计数，最后一个引用消失时释放控制块。
 // 名称：FUN_00041e78
 // 地址：0x41e78
 // 组件：libmcucommodule.so

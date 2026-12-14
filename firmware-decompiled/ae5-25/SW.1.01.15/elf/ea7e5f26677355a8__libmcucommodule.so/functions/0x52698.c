@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 parse_int_value 的调用。
+// 功能：仅一条跳转，把原寄存器参数直接交给整数属性解析器 parse_int_value，不建立临时向量。
 // 名称：mcucom_get_data_int
 // 地址：0x52698
 // 组件：libmcucommodule.so

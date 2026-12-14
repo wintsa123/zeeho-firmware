@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、at 的调用。
+// 功能：取 +0x1473 起的八字节 TBOX 配置列表，经临时向量发给 MCUCOM_SIGNAL_VEHICLE_TBOX_CONFIG_LIST。
 // 名称：mcucom_send_tboxconfiglist
 // 地址：0x4e374
 // 组件：libmcucommodule.so

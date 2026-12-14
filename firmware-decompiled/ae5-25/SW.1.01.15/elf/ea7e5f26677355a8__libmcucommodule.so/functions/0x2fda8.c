@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::Init::Init、__aeabi_atexit 的调用。
+// 功能：初始化 0x99968 的 C++ 流对象，并把其析构函数及本库句柄登记到退出回调。
 // 名称：entry
 // 地址：0x2fda8
 // 组件：libmcucommodule.so

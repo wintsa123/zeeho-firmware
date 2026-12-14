@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、at 的调用。
+// 功能：把产测向量首字节交给 BTVersion960 专用信号，与 0x4b3a8 共用取值方式但目标信号不同。
 // 名称：mcucom_ATE_Requ_btVersion960
 // 地址：0x4b440
 // 组件：libmcucommodule.so

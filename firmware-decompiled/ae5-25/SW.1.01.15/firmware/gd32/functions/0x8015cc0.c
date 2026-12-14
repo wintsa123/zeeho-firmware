@@ -1,4 +1,4 @@
-// 功能：功能未能确认；进入临界区查找通道和运行上下文，按请求长度及状态准备接收缓冲。调用方含 0x80142d0、0x8016098。
+// 功能：在临界区申请诊断接收空间，根据请求总长及占用状态选择主缓冲或备用八字节缓冲，成功时写回可用容量。
 // 名称：FUN_08015cc0
 // 地址：0x8015cc0
 // 组件：GD32_APP
@@ -52,6 +52,7 @@ char FUN_08015cc0(undefined4 param_1,uint param_2,undefined2 *param_3,int param_
           *(short *)(local_2c + 0x30) = (short)param_2;
           *(undefined2 *)(local_2c + 0x34) = 0;
           *(short *)(local_2c + 0x38) = (short)param_1;
+          // 备用区容量只有 8 字节，主缓冲容量由通道描述符给出。
           *param_3 = 8;
         }
         cVar2 = '\0';

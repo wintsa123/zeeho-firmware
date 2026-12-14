@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：比较同步状态 +0x179 的低两位，变化时清空 +0x270 起的骑行缓存。输入为零时也清空并发出恢复出厂通知。
 // 名称：mcucom_reset_ride_info
 // 地址：0x4f618
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、at 的调用。
+// 功能：屏幕产测仅处理八字节记录，开启分支设置背光并合成三字节颜色，关闭分支把亮度传为 100 并关闭颜色显示。
 // 名称：mcucom_ATE_Requ_chkScreen
 // 地址：0x4c930
 // 组件：libmcucommodule.so

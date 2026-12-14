@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查配置是否启用计数处理，满足条件时进入 0x801410c 的分支逻辑。调用方含 0x8013480。
+// 功能：选择事件去抖方式。配置缺失或类型不为 1 时原样返回输入状态，启用计数模式时条件跳入 0x801410c 的共享代码。
 // 名称：FUN_080140fa
 // 地址：0x80140fa
 // 组件：GD32_APP
@@ -19,6 +19,7 @@ undefined4 FUN_080140fa(undefined4 param_1,int *param_2,int param_3)
   }
   pcVar4 = *(char **)(*(int *)(*(int *)(*param_2 + 4) + 0x10) + 4);
   uVar1 = 1;
+  // 0x8014108 跳入 0x801410c 的共享段。0、1 直接给出边界，2、3 逐步逼近阈值。
   switch(param_1) {
   case 0:
     *(undefined2 *)((int)param_2 + 0xe) = *(undefined2 *)(pcVar4 + 0xc);

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：复用天气文本、网络信息与骑行记录的接收入口。检查向量长度和标记后按类别分流，天气分片累积后通知，骑行分片交给 0x54cdc。
 // 名称：mcucom_rx_weather_text_wifi_info
 // 地址：0x55930
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 waitpid、QMessageLogger::debug 的调用。
+// 功能：轮询本地播放器进程，按退出结果清除播放标志并处理蓝牙音轨，等待计数超过 20 时进入超时处理。
 // 名称：checklocalaudioplayerpidstatus
 // 地址：0x5c548
 // 组件：libmcucommodule.so
@@ -80,6 +80,7 @@ void __thiscall MCUCOMModule::checklocalaudioplayerpidstatus(MCUCOMModule *this)
     }
     iVar3 = *(int *)(this + 0x10155c);
     *(int *)(this + 0x10155c) = iVar3 + 1;
+    // 这里只确定等待次数阈值，实际等待时长取决于外层轮询频率。
     if (0x14 < iVar3 + 1) {
       local_34[0] = '\x01';
       local_34[1] = '\0';

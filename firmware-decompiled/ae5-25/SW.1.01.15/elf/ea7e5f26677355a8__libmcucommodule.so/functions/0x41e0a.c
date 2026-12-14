@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList 的调用。
+// 功能：取控制块 +0xc 的字符串列表，非空时先析构 QList 再释放对象存储。
 // 名称：deleter
 // 地址：0x41e0a
 // 组件：libmcucommodule.so

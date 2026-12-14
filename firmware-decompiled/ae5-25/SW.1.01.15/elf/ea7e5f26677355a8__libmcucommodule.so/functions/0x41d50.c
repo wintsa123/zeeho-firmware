@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、QListData::dispose 的调用。
+// 功能：从尾部向前析构字符串列表的有效元素，然后释放 QListData，供列表扩容及最后一次解除引用使用。
 // 名称：FUN_00041d50
 // 地址：0x41d50
 // 组件：libmcucommodule.so

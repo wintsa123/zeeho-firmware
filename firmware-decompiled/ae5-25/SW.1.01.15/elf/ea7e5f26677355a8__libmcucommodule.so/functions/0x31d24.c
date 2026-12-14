@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QArrayData::allocate、qBadAlloc 的调用。
+// 功能：调整字节向量长度和容量。零容量改用共享空块，可原地增长时对新增区清零，另行分配时复制旧内容并释放旧引用。
 // 名称：reallocData
 // 地址：0x31d24
 // 组件：libmcucommodule.so

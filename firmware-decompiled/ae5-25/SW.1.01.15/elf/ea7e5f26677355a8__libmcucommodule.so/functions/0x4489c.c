@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::maybeSpace 的调用。
+// 功能：从输入偏移 10 起收集音效字节，向 +0x14cc 起的缓存追加并更新 +0x1014cc 的累计值。拷贝长度仍取原参数，尾部字节含义待核。
 // 名称：BytesSoundEffectFileOneFrameToSend
 // 地址：0x4489c
 // 组件：libmcucommodule.so
@@ -40,6 +40,7 @@ MCUCOMModule::BytesSoundEffectFileOneFrameToSend(MCUCOMModule *this,int param_1,
     QDebug::~QDebug(aQStack_240);
     pcVar4 = pcVar4 + 1;
   }
+  // 临时区写入循环从偏移 10 开始，这里保留原调用长度，未自行减去头部。
   memcpy(this + *(int *)(this + 0x1014cc) + 0x14cc,acStack_228,param_1);
   *(int *)(this + 0x1014cc) = *(int *)(this + 0x1014cc) + param_1;
   return;

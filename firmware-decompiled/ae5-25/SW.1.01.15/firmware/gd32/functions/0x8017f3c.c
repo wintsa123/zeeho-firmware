@@ -1,4 +1,4 @@
-// 功能：功能未能确认；按输入缓冲区和传输上下文更新记录长度及计数，帧类型待核。
+// 功能：在发送等待阶段处理流控帧。继续时保存块大小与间隔，等待时重装计时，溢出及异常分支通知上层并释放索引。
 // 名称：FUN_08017f3c
 // 地址：0x8017f3c
 // 组件：GD32_APP
@@ -23,12 +23,13 @@ void FUN_08017f3c(int param_1,ushort *param_2,int *param_3,undefined4 param_4)
   if ((char)param_2[8] == '\b') {
     bVar1 = *(byte *)(*param_3 + iVar2);
     bVar3 = bVar1 & 0xf;
+    // 流控低四位为 1 时重新等待，2 时报告结果 10，0 时装入块大小及帧间隔。
     if (bVar3 == 1) {
       *(uint *)(param_2 + 2) = *(ushort *)(param_1 + 10) + 1;
       *(undefined1 *)(param_2 + 8) = 8;
     }
     else if (bVar3 == 2) {
-      FUN_08014374(*(undefined2 *)(param_1 + 2),10,param_3,2,param_4);
+      FUN_08014374(*(undefined2 *)(param_1 + 2),10);
       *(undefined1 *)(param_2 + 8) = 1;
       param_2[0x14] = 0xffff;
       *(undefined1 *)(param_2 + 0x12) = 2;
@@ -43,7 +44,7 @@ void FUN_08017f3c(int param_1,ushort *param_2,int *param_3,undefined4 param_4)
       *(undefined1 *)(param_2 + 8) = 6;
     }
     else {
-      FUN_08014374(*(undefined2 *)(param_1 + 2),6,param_3,bVar3,param_4);
+      FUN_08014374(*(undefined2 *)(param_1 + 2),6);
       *(undefined1 *)(param_2 + 8) = 1;
       param_2[0x14] = 0xffff;
       *(undefined1 *)(param_2 + 0x12) = 2;

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：对 Qt 共享数据减引用，零直接返回假，静态值 -1 返回真，普通引用通过独占写重试并返回递减后是否非零。
 // 名称：deref
 // 地址：0x301e2
 // 组件：libmcucommodule.so

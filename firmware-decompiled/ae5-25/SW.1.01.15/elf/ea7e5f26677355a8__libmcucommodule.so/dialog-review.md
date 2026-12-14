@@ -33,3 +33,16 @@
 - [天气编号](functions/0x33e60.c) 与 [天气文字](functions/0x345c4.c) 分开接收，文字回调可使用缓存编号再次请求弹窗。49 个跳转表目标均已核对子项，具体天气类别未逐一确定。
 
 在组件目录运行 `rg -n '0x88|0x99878|0x3f8a0|slots_customizeKeyFeedback' functions/README.md` 可定位相关入口。以上只说明 SW.1.01.15 的静态路径。
+
+## 两套弹窗规则与超时通知
+
+[控制器构造](functions/0x32f10.c) 仅在参数等于 1 时选择 Rule2，其余走 Rule1。选定对象存入控制器 +0x28。[BaseRule 构造](functions/0x31774.c) 将 `QTimer::timeout` 绑定到[无参分派器](functions/0x300e4.c)，保存的两个字为 `0x40` 和 `1`。第二字最低位指示虚方法，右移后的接收者调整量为零。第一字因此是虚表偏移。
+
+| 规则与虚表地址点 | +0x30 关闭 | +0x38 重新分配 | +0x40 超时 |
+| --- | --- | --- | --- |
+| [Rule1](functions/0x403cc.c) `0x97bd8` | [计数先写 10](functions/0x40328.c) | [同号覆盖或追加](functions/0x40598.c) | [比较两级排序值和等待次数](functions/0x405fc.c) |
+| [Rule2](functions/0x407c4.c) `0x97c30` | [转入超时逻辑](functions/0x406f8.c) | [按类型和次序决定替换或排队](functions/0x407e8.c) | [停表，取出候选或隐藏](functions/0x40e0c.c) |
+
+[Rule2 时长](functions/0x40700.c) 读取控制器字段 +0x24 与 +0x10。前者非零取 86400000，前者为零且类型为 6 时取 3000，其余取 10000。Rule1 空队列路径中的 10 是次数，不能直接当作秒数。
+
+另外三个 DialogControl 分派器分别处理[无参数](functions/0x2ffc4.c)、[一个整数](functions/0x30020.c)和[两个整数](functions/0x30080.c)。例如按键反馈的超时连接指向 [0x3ff60](functions/0x3ff60.c)。其他连接需要查看各自保存的成员指针。[模块删除器](functions/0x41180.c) 取非空模块对象的虚表 +0x10，原件中的 MCUCOMModule 表对应[删除析构函数](functions/0x41fa4.c)。四个分派器、两处关闭和模块删除器均保留原始间接跳转警告，具体调用取决于实际对象和连接。

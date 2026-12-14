@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、DIALOG_INFO::DIALOG_INFO 的调用。
+// 功能：检查弹窗列表的共享计数，按无符号数大于 1 时携带原容量尾跳到分离助手，否则直接返回。
 // 名称：detach
 // 地址：0x31c40
 // 组件：libmcucommodule.so

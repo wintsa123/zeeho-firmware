@@ -1,4 +1,4 @@
-// 功能：管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。
+// 功能：DialogControl 的单整数槽分派。操作 0 释放槽对象，1 调用保存的成员函数，2 比较成员指针并写回布尔结果。
 // 名称：impl
 // 地址：0x30020
 // 组件：libmcucommodule.so
@@ -15,6 +15,7 @@ void QtPrivate::QSlotObject<void(DialogControl::*)(int),QtPrivate::List<int>,voi
   code *UNRECOVERED_JUMPTABLE;
   int iVar2;
 
+  // 槽 +0xc 算术右移一位得到接收者调整量，低位决定 +8 是直接地址还是虚表字节偏移。
   if (param_1 == 1) {
     UNRECOVERED_JUMPTABLE = *(code **)(param_2 + 8);
     iVar2 = *(int *)(param_2 + 0xc) >> 1;

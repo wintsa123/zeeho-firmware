@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：将无符号短整数写入内部文本流，再调用 maybeSpace 处理日志间隔。
 // 名称：operator<<
 // 地址：0x412b8
 // 组件：libmcucommodule.so

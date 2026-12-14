@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：校验音效应答的首尾、长度和校验和，根据创建、信息、传输及关闭应答更新 +0x14b8 的发送状态。
 // 名称：mcucom_rx_upgrade_sound_effect_handle
 // 地址：0x5a88c
 // 组件：libmcucommodule.so
@@ -284,6 +284,7 @@ LAB_0005ab14:
     uVar6 = 8;
   }
 LAB_0005ab20:
+  // 把应答对应的下一阶段写给 0x44418，实际完成还要核对后续状态。
   *(undefined4 *)(this + 0x14b8) = uVar6;
 LAB_0005ab22:
   QString::~QString((QString *)&local_144);

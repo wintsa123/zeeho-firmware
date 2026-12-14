@@ -1,4 +1,4 @@
-// 功能：递增分段序号，按寻址模式确定帧头长度并更新连续帧及下一步等待状态。
+// 功能：更新待发帧序号与间隔，发送完成经 0x8014374 提交通道和结果码，0x8017ec2 处传零，0x8017ef8 处传 1。
 // 名称：FUN_08017e5c
 // 地址：0x8017e5c
 // 组件：GD32_APP
@@ -33,7 +33,7 @@ void FUN_08017e5c(int param_1,short *param_2,undefined4 param_3,undefined4 param
     uVar3 = param_2[0xb];
     if ((ushort)param_2[10] <= uVar3) {
 LAB_08017ebe:
-      FUN_08014374(*(undefined2 *)(param_1 + 2),0,uVar3,uVar4,param_4);
+      FUN_08014374(*(undefined2 *)(param_1 + 2),0);
       *(undefined1 *)(param_2 + 8) = 1;
       param_2[0x14] = -1;
       *(undefined1 *)(param_2 + 0x12) = 2;

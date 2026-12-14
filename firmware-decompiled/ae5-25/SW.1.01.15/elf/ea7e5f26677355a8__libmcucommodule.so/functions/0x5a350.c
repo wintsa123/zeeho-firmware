@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FBL_Service_NegtiveResp、QMessageLogger::debug 的调用。
+// 功能：在彩蛋文件例程阶段读取文件计算校验结果，与请求中的结果比较，匹配路径调用解压并反馈状态。
 // 名称：FBL_RoutineControl_31
 // 地址：0x5a350
 // 组件：libmcucommodule.so
@@ -66,6 +66,7 @@ MCUCOMModule::FBL_RoutineControl_31(MCUCOMModule *this,uchar *param_1,ushort par
     local_84 = CONCAT31(local_84._1_3_,2);
     uVar5 = *(uint *)(this + 0x14a4);
     local_9c = 1;
+    // 此处比较文件计算值与接收值，匹配后才进入解压路径。
     if (uVar5 == uVar6) {
       local_98 = 0x1a4a;
       local_94 = "mcucommodule.cpp";

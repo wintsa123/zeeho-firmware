@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：把新格式节日彩蛋路径交给子进程中的 neweggplayer，父进程记录启动结果，播放完成需另查通知。
 // 名称：playnewfestivaleggfile
 // 地址：0x5bed0
 // 组件：libmcucommodule.so

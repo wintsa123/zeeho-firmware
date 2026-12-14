@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 this 偏移 8 处的操作。
+// 功能：从整数迭代器取当前元素指针写入输出 +4，并在偏移 0 和 8 保存类型与标志。
 // 名称：getImpl<std::vector<int,std::allocator<int>>>
 // 地址：0x410f6
 // 组件：libmcucommodule.so

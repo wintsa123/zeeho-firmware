@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 checkSum 的调用。
+// 功能：组装五字节音效关闭状态帧，计算中间两字节的校验和，写入结束标记并返回 5。
 // 名称：buildsoundeffectclosedownstatus
 // 地址：0x41450
 // 组件：libmcucommodule.so

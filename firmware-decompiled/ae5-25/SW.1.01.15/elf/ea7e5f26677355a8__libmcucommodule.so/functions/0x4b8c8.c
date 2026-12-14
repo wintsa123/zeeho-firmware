@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、at 的调用。
+// 功能：将前两字节合成产测设置类别，类别 1 置位 +0x1014d4 并把去掉首尾各两字节的内容复制到 +0x1014d5。
 // 名称：mcucom_ATE_SYSTEM_COMMON_SET
 // 地址：0x4b8c8
 // 组件：libmcucommodule.so

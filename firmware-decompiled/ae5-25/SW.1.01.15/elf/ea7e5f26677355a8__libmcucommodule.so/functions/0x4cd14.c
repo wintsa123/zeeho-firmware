@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、at 的调用。
+// 功能：根据首字节更新 +0x1438 的 CFRide 标志，值为 1 时置位并通知，其余输入只清零。
 // 名称：mcucom_rx_CFRide
 // 地址：0x4cd14
 // 组件：libmcucommodule.so

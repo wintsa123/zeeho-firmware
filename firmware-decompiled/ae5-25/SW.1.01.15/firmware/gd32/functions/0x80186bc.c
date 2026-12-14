@@ -1,4 +1,4 @@
-// 功能：依据记录偏移 0x10 的状态更新传输进度，状态 4 交给 0x8018548，结束时复位记录。
+// 功能：推进接收侧的分段计时，状态 4 转交 0x8018548。正常完成时通知结果 0，失败或超时路径按分支传递其他结果。
 // 名称：FUN_080186bc
 // 地址：0x80186bc
 // 组件：GD32_APP
@@ -33,7 +33,7 @@ void FUN_080186bc(int param_1,int param_2)
         *(undefined1 *)(param_2 + 0x10) = 1;
         *(undefined2 *)(param_2 + 0x28) = 0xffff;
         *(undefined1 *)(param_2 + 0x24) = 0;
-        FUN_08014314(*(undefined2 *)(param_1 + 4));
+        FUN_08014314(*(undefined2 *)(param_1 + 4),0);
       }
       else {
         FUN_08017b20(param_1,param_2,0);

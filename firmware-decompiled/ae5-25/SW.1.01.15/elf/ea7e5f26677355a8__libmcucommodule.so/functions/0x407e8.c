@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：Rule2 覆盖队列中同编号的记录，当前同号则重显。不同号比较类型与次序，决定新项排队或替换当前项，类型 6 有单独路径。
 // 名称：reassignDialog
 // 地址：0x407e8
 // 组件：libmcucommodule.so

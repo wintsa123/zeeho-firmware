@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：分离 Wi-Fi 站点列表数据，复制原节点并递减旧块引用，引用归零时转入 0x5e946。
 // 名称：detach_helper
 // 地址：0x5ebbc
 // 组件：libmcucommodule.so

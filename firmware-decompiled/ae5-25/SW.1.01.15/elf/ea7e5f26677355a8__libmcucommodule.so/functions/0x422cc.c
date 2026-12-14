@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dynamic_cast、ExclusiveAccess 的调用。
+// 功能：把框架模块动态转换为信息插件，成功时共享原控制块，空输入或类型不匹配时清空结果的两个字。
 // 名称：qSharedPointerDynamicCast<InfoModulePlugin,spappframework::Module>
 // 地址：0x422cc
 // 组件：libmcucommodule.so

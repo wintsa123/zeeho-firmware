@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 checkUint8AndEmitSignalIntWithBit、QMessageLogger::debug 的调用。
+// 功能：仅接收六字节开机状态记录，复制到 +0xa4，比较状态后分别发出验证结果和锁定提示通知。
 // 名称：mcucom_rx_power_on_passwd_handle
 // 地址：0x59108
 // 组件：libmcucommodule.so

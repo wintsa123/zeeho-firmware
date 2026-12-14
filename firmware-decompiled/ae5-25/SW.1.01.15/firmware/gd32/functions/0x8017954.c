@@ -1,10 +1,10 @@
-// 功能：功能未能确认；根据请求描述和数据内容生成状态码，部分返回分支的含义待核。
+// 功能：解析传输控制字节，按寻址方式选首字节或第二字节。返回 1 至 4 分别表示单帧、首帧、连续帧和流控帧，返回零表示未分类。
 // 名称：FUN_08017954
 // 地址：0x8017954
 // 组件：GD32_APP
 // 反编译器：Ghidra 12.2
 
-bool FUN_08017954(char *param_1,int *param_2)
+uint FUN_08017954(char *param_1,int *param_2)
 
 {
   byte bVar1;
@@ -22,12 +22,13 @@ bool FUN_08017954(char *param_1,int *param_2)
     bVar1 = *(byte *)*param_2;
   }
   if ((bVar1 & 0xc0) != 0) {
-    return false;
+    return 0;
   }
 LAB_08017972:
+  // 0x8017984、0x8017994、0x80179a8 分别将 2、4、3 装入 r0，调用者按类别分派。
   bVar3 = bVar1 & 0x30;
   if (bVar3 == 0x20) {
-    return (bool)3;
+    return 3;
   }
   if (bVar3 < 0x21) {
     if (bVar3 == 0) {
@@ -39,10 +40,10 @@ LAB_08017972:
     else {
       uVar2 = 0;
     }
-    return (bool)uVar2;
+    return uVar2;
   }
   if (bVar3 != 0x30) {
-    return false;
+    return 0;
   }
   if ((bVar1 & 0xf) < 3) {
     uVar2 = 4;
@@ -50,5 +51,5 @@ LAB_08017972:
   else {
     uVar2 = 0;
   }
-  return (bool)uVar2;
+  return uVar2;
 }

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理四类骑行记录状态，状态 0 按类型更新 +0x270 起的缓存，状态 1 请求记录，状态 2 和 3 转发记录通知。
 // 名称：mcucom_rx_ride_info_status_handle
 // 地址：0x43a6c
 // 组件：libmcucommodule.so
@@ -103,6 +103,7 @@ MCUCOMModule::mcucom_rx_ride_info_status_handle(MCUCOMModule *this,int param_2,i
       send_ride_info_record_req(this,&local_34,2);
       return 0;
     }
+    // 无数据与超时分支都发出记录通知，具体原因见各分支日志。
     if (param_3 == 2) {
       MCU_SIGNAL_RIDE_INFO_RECORD(this,(uint)bStack_33,2);
       local_2c = 1;

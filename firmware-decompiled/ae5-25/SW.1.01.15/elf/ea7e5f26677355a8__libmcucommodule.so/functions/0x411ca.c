@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::reallocData 的调用。
+// 功能：判断字节数组是否可原地使用，独占且数据偏移为 16 时直接返回，否则按长度加一和保留标志重新分配。
 // 名称：detach
 // 地址：0x411ca
 // 组件：libmcucommodule.so

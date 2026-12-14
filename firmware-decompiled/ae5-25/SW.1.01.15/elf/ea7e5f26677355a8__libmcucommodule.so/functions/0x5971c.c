@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QByteArray::resize 的调用。
+// 功能：彩蛋文件接收的会话准备阶段，检查请求长度和类型，准备目录和文件并保存会话字段，错误路径调用否定应答。
 // 名称：FBL_BootJumpRequest_10
 // 地址：0x5971c
 // 组件：libmcucommodule.so

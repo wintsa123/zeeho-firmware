@@ -9,7 +9,7 @@
     "external": 270,
     "entries": 2256,
     "functions": 1986,
-    "unconfirmed": 143,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -10261,9 +10261,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2fda8.c",
-      "sha256": "e58a13fec27c9854b5132198cbe217b7927afec0058fe8516969c3a025f271a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "67621d3eaa874e5d61c5b7fe7a47ca3bd896bd8e7341fd4f9885721e6f125357",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2fdb4 → 0x2d6b0 Init，0x2fdcc → 0x2dc48，0x2fdd4 strh r4, [r1, #0x12]，0x2fdd8 asrs r0, r7, #0x14"
     },
     {
       "address": "0x2fde0",
@@ -10339,9 +10340,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::ConverterFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::convert",
       "relative_path": "functions/0x2feec.c",
-      "sha256": "e900ec699bb7a1492643a3f8dd80569b5a04ebfca267e0a171c8b7cccdfb13c7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "573031718004718b81f5e2d492e5f88799fdfb8c3ab8b30fa48d40b0d8b4eb73",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2fef0 str r1, [r2]，0x2ff60 asrs r0, r4, #0x17"
     },
     {
       "address": "0x2ff64",
@@ -10370,9 +10372,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QSequentialIterableImpl::getImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>",
       "relative_path": "functions/0x2ff7c.c",
-      "sha256": "f9bd5899deb0b1f7702865767ed0358cb4b730da1ddb49e00cadeeba79f7ffcc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf17557fa5ec7fc55a0427cbe62dc405a8ef58b19e93f0b9b13bf4e38d654e81",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2ff82 str r3, [r0, #8]，0x2ff84 strd r2, r1, [r0]"
     },
     {
       "address": "0x2ff8a",
@@ -10411,9 +10414,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::destroy",
       "relative_path": "functions/0x2ffba.c",
-      "sha256": "511b0ea718f55b0b384e15c6c7892bd1774fd9c59a573ccd9358f056839c9c84",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "59613c5134f2b296fce8399b7ff5f62fb665c20579d9eb12fc569a7504345103",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x2ffbe → 0x2dbc0，0x2ffbc cbz r0, #0x2ffc2"
     },
     {
       "address": "0x2ffc4",
@@ -10422,12 +10426,14 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DialogControl::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x2ffc4.c",
-      "sha256": "854b82ba788871eaa265c8ae84ac5af060493f421e198e2699fdab853d5a8587",
+      "sha256": "bb1f1f213614b86402f7a56157b5459bb39f3ff6c12dccc5718a9a0104acfc0b",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "跳转目标未完全恢复（0x0002fff4）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "0x2fff4 按槽 +0xc 的最低位选择直接地址或虚表偏移。0x3fc40 连接的超时槽为 0x3ff60",
+      "reviewed": true,
+      "analysis_evidence": "0x2fff4 按槽 +0xc 的最低位选择直接地址或虚表偏移。0x3fc40 连接的超时槽为 0x3ff60"
     },
     {
       "address": "0x30020",
@@ -10436,12 +10442,14 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DialogControl::*)(int),QtPrivate::List<int>,void>::impl",
       "relative_path": "functions/0x30020.c",
-      "sha256": "165f58c8284d47f22727a7338749787c58a6e41214f0559a23e7cd18817631f6",
+      "sha256": "2cbe6350c14175a0f3adf32ce6257afc84318b0941a270b24a979ecc3579c974",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "跳转目标未完全恢复（0x00030054）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段"
+      "flow_status": "conditional",
+      "flow_evidence": "0x30054 按槽 +0xc 的最低位选择直接地址或虚表偏移。0x3003e 取得参数数组第 1 项，0x30048 读取整数",
+      "reviewed": true,
+      "analysis_evidence": "0x30054 按槽 +0xc 的最低位选择直接地址或虚表偏移。0x3003e 取得参数数组第 1 项，0x30048 读取整数"
     },
     {
       "address": "0x30080",
@@ -10450,12 +10458,14 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(DialogControl::*)(int,int),QtPrivate::List<int,int>,void>::impl",
       "relative_path": "functions/0x30080.c",
-      "sha256": "afac6f4b72652d7c198a8eac22c3302334322cf37c43c5c22e54b1d716cdc67c",
+      "sha256": "11d3872022490516cb8b6c4b6e0d66c8f0433ffc55a070d8d4847179be43c16a",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "跳转目标未完全恢复（0x000300b8）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "0x300b8 按槽 +0xc 的最低位选择直接地址或虚表偏移。0x300ac 取得参数数组第 1、2 项，0x300b0 和 0x300b4 取值",
+      "reviewed": true,
+      "analysis_evidence": "0x300b8 按槽 +0xc 的最低位选择直接地址或虚表偏移。0x300ac 取得参数数组第 1、2 项，0x300b0 和 0x300b4 取值"
     },
     {
       "address": "0x300e4",
@@ -10464,12 +10474,14 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QSlotObject<void(BaseRule::*)(),QtPrivate::List<>,void>::impl",
       "relative_path": "functions/0x300e4.c",
-      "sha256": "96613fcb1308c355c636495c526353dcea551dc4f0d794bf5cd8caa6c22a56d5",
+      "sha256": "9651a7c3bdad5a879d078a4f5180eb29c0431bdbfa70f256c147721bd677aa15",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "跳转目标未完全恢复（0x00030114）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "0x30114 按槽 +0xc 的最低位选择直接地址或虚表偏移。0x31774 的定时连接保存 0x40 和 1，按规则类型转到 0x405fc 或 0x40e0c",
+      "reviewed": true,
+      "analysis_evidence": "0x30114 按槽 +0xc 的最低位选择直接地址或虚表偏移。0x31774 的定时连接保存 0x40 和 1，按规则类型转到 0x405fc 或 0x40e0c"
     },
     {
       "address": "0x30140",
@@ -10497,9 +10509,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>",
       "relative_path": "functions/0x3014e.c",
-      "sha256": "9f7324fc7e2f2ee1b5d21eadb968db4c2ee866ac94024ef745985b679a115d6b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d9092b77b76be3a2f7c2c3e59a5d35f8ede8e0ffce8783129f1b11f815a71df2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x30156 → 0x30140 FUN_00030140"
     },
     {
       "address": "0x30162",
@@ -10540,9 +10553,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::deref",
       "relative_path": "functions/0x301e2.c",
-      "sha256": "761f24c7bf1d98807de504dd812d750c853a93a99f402defaef76bf9719a2839",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d9bf43d7c28a3db504cba5599b7d7c70905b5f9b01faed23bd28aaf93ccb77a8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x301e4 cbz r3, #0x30204，0x301f2 strex r2, r3, [r0]"
     },
     {
       "address": "0x3020c",
@@ -10561,9 +10575,10 @@
       "mode": "Thumb",
       "qualified_name": "QString::fromUtf8",
       "relative_path": "functions/0x30226.c",
-      "sha256": "6999e2a215729cee32611b1d485a86223205e4523efd1fed4f6d5fa5cf412c8f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e97208112e54ac07dacba162d5aad26f558c209391ed30c42ccf09dacb8e9e5f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x30234 → 0x2f280 strlen，0x3023e → 0x2ef60 fromUtf8_helper，0x3022c cbz r1, #0x3023a"
     },
     {
       "address": "0x30246",
@@ -10582,9 +10597,10 @@
       "mode": "Thumb",
       "qualified_name": "QString::arg",
       "relative_path": "functions/0x30268.c",
-      "sha256": "a65d12004643260471cdd3b8253e91141fa1adf14e4d70216f75ddd295044334",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d43fc74e4153c27c5cc1135cda9d7a8325d3efd718631c8fa7c47594d14a7eca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3027c asrs r3, r2, #0x1f"
     },
     {
       "address": "0x30288",
@@ -10612,9 +10628,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x302c6.c",
-      "sha256": "79bb979a04967bb482ecbb6acf19156fb2f0865e5c49e6f8238f7321bdd9c974",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "71a9b70cf5ec416d0113978327c9eabca958ba17e063cc7991f1179c2c84cfe0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x3189e、0x31ba2，0x302ee → 0x2dbc4 operator.delete，0x302fa → 0x2eb3c，0x302da cmp r7, r5，0x302e2 cmp r6, #0"
     },
     {
       "address": "0x302fe",
@@ -10653,9 +10670,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x303c0.c",
-      "sha256": "902c55e0b1b0e17bac037462984ef3357ac701860f29fcbbbe964f34accd6139",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d753c72fb5f970644b978618924d224f337ce7048cda2c7a04e9ec12575aeb34",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x303c6 调用整数输出 0x2d8d0，经 0x2d3e4 切至 0x2d3e8 的 maybeSpace"
     },
     {
       "address": "0x303d4",
@@ -10664,9 +10682,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x303d4.c",
-      "sha256": "b0754c4a5d9fbd407eb603bf7a626a1a908c4c8072bd6e825b4fab7cc1255df3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "295373e23a9f51cddb0947ee5122e3869d7977f6ef4e1adb02b4cc06c35395d7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x303e2 → 0x2d900 fromUtf8"
     },
     {
       "address": "0x30408",
@@ -10675,9 +10694,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x30408.c",
-      "sha256": "c649b8755da1a4bfa00ff8176779df606538b98adc9e5d6bd4ee6ea33e3ca242",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4befb0c363fd149265425e9ddb2c083e281c55622e28f5bc20b9eb011ad212b2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x30412 和 0x3041e 输出引号，0x30418 写入字符串，经 0x2d3e4 切至 0x2d3e8 的 maybeSpace"
     },
     {
       "address": "0x3042c",
@@ -10908,9 +10928,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<DIALOG_INFO>::detach_helper",
       "relative_path": "functions/0x31ba2.c",
-      "sha256": "92d5b68fe84ea9442eac3e72d100fd53d4286f10fee66787669b2cf9feae4632",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9cee12d5c2b49425bfe531bf63512544e92ee23b20fd05154d80552f3447570f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x31bac → 0x2d81c detach，0x31bd2 → 0x2eb30 operator.new，0x31bdc → 0x2dfe8 DIALOG_INFO，0x31bfe → 0x2dbc4 operator.delete，0x31bcc cmp sb, r6，0x31c2e str r7, [r5]"
     },
     {
       "address": "0x31c40",
@@ -10919,9 +10940,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<DIALOG_INFO>::detach",
       "relative_path": "functions/0x31c40.c",
-      "sha256": "ff07e3d11bf2d0a313d26500e9abe5337b8c9446c32cbf8ee24d83d1d7c73d28",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "431ee11abd3d59bbad8429ded639ef06e1450d6e2767120738fe9baa1b62fcf1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x31c44 比较引用计数，0x31c46 以无符号条件返回，0x31c4a 经 0x2fcc8 转交分离"
     },
     {
       "address": "0x31c50",
@@ -10960,9 +10982,10 @@
       "mode": "Thumb",
       "qualified_name": "QVector<unsigned_char>::reallocData",
       "relative_path": "functions/0x31d24.c",
-      "sha256": "c2cc76a89b79621a444e0985f1ab518222b4871bb6f620b464f17abdf1367cb8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a8fef79f1ff3ab9e613944ff3a87d8945fa6cde0a055728abda699288562b1a4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x31d48 → 0x2f37c allocate，0x31d50 → 0x2e440 qBadAlloc，0x31d74 → 0x2f1b0 memcpy，0x31d8e → 0x2dc3c memset，0x31d2e cmp r2, #0，0x31df4 asrs r4, r0, #0xd"
     },
     {
       "address": "0x31df8",
@@ -10970,9 +10993,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x31df8.c",
-      "sha256": "adbd90adab83ea320e09af6ede552c0868ffb82176f05b660a23d240b08df8c7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6eb0bf1cd04e8f2761794acd40b30b1970e9e260507f031aaf767f549c8d8f4c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x3dbcc，0x31e16 → 0x2f37c allocate，0x31e2e → 0x2d378 reallocData，0x31e04 cmp r3, #1，0x31e22 strb r5, [r3, r2]"
     },
     {
       "address": "0x31e34",
@@ -12405,12 +12429,14 @@
       "mode": "Thumb",
       "qualified_name": "Rule1::closeCurrentDialog",
       "relative_path": "functions/0x40328.c",
-      "sha256": "08fb8460f49c4cf51cfb90baad68b617864923ac621d7a9f1f4cd726de940928",
+      "sha256": "2a8c40b309752f4465a416b07902587c92dbc18d3910dd8dd3db23f09fdbcf12",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00040330）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "0x40330 经虚表 +0x40 尾跳。0x403cc 安装的 Rule1 表 0x97bd8 对应 0x405fc",
+      "reviewed": true,
+      "analysis_evidence": "0x40330 经虚表 +0x40 尾跳。0x403cc 安装的 Rule1 表 0x97bd8 对应 0x405fc"
     },
     {
       "address": "0x40332",
@@ -12429,9 +12455,10 @@
       "mode": "Thumb",
       "qualified_name": "Rule1::changePriority",
       "relative_path": "functions/0x40338.c",
-      "sha256": "9640b95e8db1f3157307b207bb90331015b51eeea826bdefa2276b156b6b41dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "14f73c661d4b291acc9fd0a1f5541f706051b34c83d615d5db9571b590042e67",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4033a cbz r3, #0x40342，0x4034e str r3, [r1, #4]"
     },
     {
       "address": "0x40354",
@@ -12459,9 +12486,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x40386.c",
-      "sha256": "2de2829c656bdb8ae3ff34b4bc45c7f82e883adf68c7ba42c53c730c3a61bafb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3be85669598d3f4d7ee505dc3f604e4a3b4695a977c0d93ed4173a21af9f4e6e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x403a8、0x4046e，0x403a0 → 0x2dbc4 operator.delete，0x4038c cmp r4, r6，0x40394 cmp r5, #0"
     },
     {
       "address": "0x403a8",
@@ -12469,9 +12497,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x403a8.c",
-      "sha256": "bdf2a76bed867614b0a1fb42b297129b331447188726a75a62cb856e917797f2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "93c5776cd2324d2e344b7dfa62020722c370f20d5a3ce5ec9113795bd8f1a155",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x4046e，0x403bc → 0x40386 FUN_00040386，0x403c6 → 0x2eb3c"
     },
     {
       "address": "0x403cc",
@@ -12510,9 +12539,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<DIALOG_INFO>::detach_helper_grow",
       "relative_path": "functions/0x4046e.c",
-      "sha256": "f9eb7c9e096e21354ebb625f5133c92893c6fcfc80969649f7c3c675465f0e90",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "32cdc39340ba216ca8d367974c86c59d1031ffe8f580dc10c197979d8059932b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x40484 → 0x2fa40 detach_grow，0x404a2 → 0x2efe8 node_copy，0x404ca → 0x2fc50 deref，0x404d2 → 0x403a8 FUN_000403a8，0x404ce cbnz r0, #0x404d6，0x40524 str r6, [r4]"
     },
     {
       "address": "0x40530",
@@ -12531,9 +12561,10 @@
       "mode": "Thumb",
       "qualified_name": "Rule1::reassignDialog",
       "relative_path": "functions/0x40598.c",
-      "sha256": "21380ffe54a4f1484bc027c25a14e44fbe24750c80f61ea1706c21ad7345d0a9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "edc5218ab08511d21a5bddbdd33e00794575547fe7bf68b18f92539eeb01f227",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x405b4 → 0x2ef54 operator[]，0x405d0 → 0x2ef44，0x405e6 → 0x2ef48 operator=，0x405f0 → 0x2cc80，0x405ae cmp r6, r2，0x405dc cmp r1, r2"
     },
     {
       "address": "0x405fc",
@@ -12542,9 +12573,10 @@
       "mode": "Thumb",
       "qualified_name": "Rule1::dialogTimeOver",
       "relative_path": "functions/0x405fc.c",
-      "sha256": "ac76b4262862c37d0716cd41657326481d3f35e996174ce80847fd27ef027bb5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "db79b2982ae315cff37561852b8aab1781162e1770b98f6656ea09c94b916e01",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4061e → 0x2eae8 stop，0x4062a → 0x2ed54 signalsHideDialog，0x40638 → 0x2ef54 operator[]，0x40646 → 0x2dfe8 DIALOG_INFO，0x40604 str r2, [r0, #0x10]，0x406e0 str r3, [r4, #0x10]"
     },
     {
       "address": "0x406f8",
@@ -12553,12 +12585,14 @@
       "mode": "Thumb",
       "qualified_name": "Rule2::closeCurrentDialog",
       "relative_path": "functions/0x406f8.c",
-      "sha256": "eb8d54c7b3c8fc3c98376375001042ddbb0e90541bda776f216443ace22d383f",
+      "sha256": "36fa941f99b651ed00e994e26d495c20c2e930ca4f4f1a00ada6ae99142873d7",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000406fc）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "0x406fc 经虚表 +0x40 尾跳。0x407c4 安装的 Rule2 表 0x97c30 对应 0x40e0c",
+      "reviewed": true,
+      "analysis_evidence": "0x406fc 经虚表 +0x40 尾跳。0x407c4 安装的 Rule2 表 0x97c30 对应 0x40e0c"
     },
     {
       "address": "0x40700",
@@ -12567,9 +12601,10 @@
       "mode": "Thumb",
       "qualified_name": "Rule2::dialogTime",
       "relative_path": "functions/0x40700.c",
-      "sha256": "cfd4614774b9bbfe2b8f229b1727477369bd5676a9b5c3e119908776a3e8eaed",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8ce97d00543496bb99bd4b57bed6b09468d376f1fd26008fffb25059eff3402b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x40706 cbz r2, #0x40718，0x4071a cmp r3, #6"
     },
     {
       "address": "0x40748",
@@ -12607,9 +12642,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x4077e.c",
-      "sha256": "cbf29a34609f71522dd67c0726fb4c5ca3421ff027843b6a49ee6e55de449745",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fbdc9c905791f4a2143f7146db22d5b4c7be30f7fde960783a8f31a9ca4641a7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x40798 → 0x2dbc4 operator.delete，0x407b4 → 0x4077e FUN_0004077e，0x407be → 0x2eb3c，0x40784 cmp r4, r6，0x4078c cmp r5, #0"
     },
     {
       "address": "0x407c4",
@@ -12628,9 +12664,10 @@
       "mode": "Thumb",
       "qualified_name": "Rule2::reassignDialog",
       "relative_path": "functions/0x407e8.c",
-      "sha256": "ec3de2f49289f3e946011737dc4576094be7b6a734cdd46e8b7f6b785461ace6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8f032c5bc8d8ae48192c87c494f795e4622fb9f70f4dc8d6d898eba42fcbd674",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x408ba → 0x2ef54 operator[]，0x408d6 → 0x2ef48 operator=，0x409a8 → 0x2cc84 showDialog，0x40a58 → 0x2daac append，0x408b4 cmp r8, r3，0x40d7c cbnz r5, #0x40dd0"
     },
     {
       "address": "0x40e0c",
@@ -12639,9 +12676,10 @@
       "mode": "Thumb",
       "qualified_name": "Rule2::dialogTimeOver",
       "relative_path": "functions/0x40e0c.c",
-      "sha256": "0bebf6934ed5f33219a5900a6e14d52b3ceb8d353468ebe4c0e63838c05faa5e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9344ead3accaf63b2cd65f639da1b17073c10156d0d017d9a108b2d04f1c5bc2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x40e1e → 0x2eae8 stop，0x40f0e → 0x2ed54 signalsHideDialog，0x40f1c → 0x2ef54 operator[]，0x40f28 → 0x2dfe8 DIALOG_INFO，0x40eba asrs r3, r2, #0x1f，0x4101c strb r2, [r4, #7]"
     },
     {
       "address": "0x41040",
@@ -12680,9 +12718,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::ConverterFunctor<std::vector<int,std::allocator<int>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<int,std::allocator<int>>>>::convert",
       "relative_path": "functions/0x41064.c",
-      "sha256": "0665096c9825b197db5646027b30ac1f899e3ab3999d56a77a7e1934934ca8b4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca83607112dd377b2c5d026293e78bd48a88e374f69aa1425eeb0d6538a7c6ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x41068 str r1, [r2]，0x410d8 asrs r0, r5, #0x16"
     },
     {
       "address": "0x410dc",
@@ -12711,9 +12750,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QSequentialIterableImpl::getImpl<std::vector<int,std::allocator<int>>>",
       "relative_path": "functions/0x410f6.c",
-      "sha256": "40d8e25b542534607e2ec7d7166d288b7bf4df523a2616cce22ad67536796ca3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ee650e7a64197d2165b3cc604617199b8a86394c7a12f2cfaf4c4b9646fabff1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x410fc str r3, [r0, #8]，0x410fe strd r2, r1, [r0]"
     },
     {
       "address": "0x41104",
@@ -12742,9 +12782,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::destroy",
       "relative_path": "functions/0x4112c.c",
-      "sha256": "0557361d50274adad88ac1baa30d4d79a57f32076a3237da96ba06768d619f31",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb631311d624152378a3f29d1e25220805a6a3354211a89768b197e2c55ae2a4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x41130 → 0x2dbc0，0x4112e cbz r0, #0x41134"
     },
     {
       "address": "0x41136",
@@ -12773,12 +12814,14 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<MCUCOMModule,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41180.c",
-      "sha256": "bbf0505dba5314cfb88627af250cc2a2c999d677cf3bb858d9f1f16fb8a40242",
+      "sha256": "2333249a942a0eb27284559cb3f3fdc2a26cf03096d0f2e868c32914b70cddad",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00041188）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "0x41188 经虚表 +0x10 尾跳。MCUCOMModule 地址点 0x97de8 对应 0x41fa4，实际类型决定目标",
+      "reviewed": true,
+      "analysis_evidence": "0x41188 经虚表 +0x10 尾跳。MCUCOMModule 地址点 0x97de8 对应 0x41fa4，实际类型决定目标"
     },
     {
       "address": "0x41194",
@@ -12806,9 +12849,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<int,std::allocator<int>>>",
       "relative_path": "functions/0x411a4.c",
-      "sha256": "3815d3e5e8b236b12dd81ba9f6de25a97e2fd5a606cad2fcd7ac0903d58fe5db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8f8b2587015c5b3b72547c6cb6afaf53c39ea32b8288b1623f867f29f5f4bef5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x411ac → 0x41194 FUN_00041194"
     },
     {
       "address": "0x411b8",
@@ -12827,9 +12871,10 @@
       "mode": "Thumb",
       "qualified_name": "QByteArray::detach",
       "relative_path": "functions/0x411ca.c",
-      "sha256": "5e7d44f9ccbf6a5bc1b989b3fc205f84ff2a5930997e1a8af12b5d27ec5f12a6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "37a5d7ff6b0d8f9fe7849346744fdd80032f2899d3b2a6cf7ef87f57977b319e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x411f2 → 0x2f9c0，0x411ce cmp r2, #1，0x411e6 cmp r3, #0"
     },
     {
       "address": "0x411f8",
@@ -12848,9 +12893,10 @@
       "mode": "Thumb",
       "qualified_name": "QString::fromUtf8",
       "relative_path": "functions/0x41234.c",
-      "sha256": "77b8003f1deb84f910e50c9dfc2cd2547687ca325946b3deecd47323f5bb1bc8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9dfc113e97fe5b4ec2a208136160e61abd13a01acdcecbe2a26ba37610e740f0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x41254 → 0x2d900 fromUtf8，0x41244 cmp r3, r2，0x4124a cbz r0, #0x41252"
     },
     {
       "address": "0x4125c",
@@ -12869,9 +12915,10 @@
       "mode": "Thumb",
       "qualified_name": "QString::fromStdString",
       "relative_path": "functions/0x4127e.c",
-      "sha256": "7ac37e13d08b4100c8f56d4e1a23fdfc1fd2a7f8f8d1da1876ab73e973ebeacd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7576fee10fd16fb8b530c66ac608388b7b9f1dcfbe74258c0fcf6c47652ab9eb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x41286 → 0x2d900 fromUtf8"
     },
     {
       "address": "0x41290",
@@ -12880,9 +12927,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x41290.c",
-      "sha256": "2e7870380378550171fbaa6ce3714d881501110fc600846b8a5b0e84248a69ff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5c888286ffb7886de1719e297a9c79b2690e9d6ac62bc0767dedf9bd40eab968",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x412a6 → 0x2d3e4，0x41296 cbnz r1, #0x412aa"
     },
     {
       "address": "0x412b8",
@@ -12891,9 +12939,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x412b8.c",
-      "sha256": "ff16b8fbef08d085c2f881b7a09a7b2a96e50a7e576f402f098a4d3cd883f6a5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dfaa9881191cc52d18346ab767c036c7c87c214e7f80a3b475a525eaad687d3c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x412be 调用无符号短整数输出 0x2ec00，经 0x2d3e4 切至 0x2d3e8 的 maybeSpace"
     },
     {
       "address": "0x412cc",
@@ -12902,9 +12951,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x412cc.c",
-      "sha256": "c1f61a7f00cb8018a8d3e57f496f5b8966ce59933c94529c868b6e261c48cf71",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "84e072c7228a8cc7425a5727a3cef0219d46a44aee01f9da9477a9f5d87b8359",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x412d2 调用无符号整数输出 0x2def8，经 0x2d3e4 切至 0x2d3e8 的 maybeSpace"
     },
     {
       "address": "0x412e0",
@@ -12913,9 +12963,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x412e0.c",
-      "sha256": "f049acf188b5ba981d19a020f3642563211e080562a506b6958e2d8574a461ae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc10ba7c774d25685695df52748b229e1545d409c5b67f6b04c7997b9c72c1c5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x412ea 和 0x412f6 输出引号，0x412f0 写入字节数组，经 0x2d3e4 切至 0x2d3e8 的 maybeSpace"
     },
     {
       "address": "0x41304",
@@ -12974,9 +13025,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::buildsoundeffectupdateinfo",
       "relative_path": "functions/0x413e2.c",
-      "sha256": "5cc11523224aab670a4d5c0edef4d529066c219c3eff2e5af517003d759a6dc1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b0a8d73a8029bf2d0f8b310560d359633a4e16898d17b1460f4699279e37fd28",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x41408 → 0x2d990 checkSum，0x413e8 strb r3, [r1]，0x41410 strb r0, [r4, #8]"
     },
     {
       "address": "0x41416",
@@ -12995,9 +13047,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::buildsoundeffectclosedownstatus",
       "relative_path": "functions/0x41450.c",
-      "sha256": "a6259049c1df5e20d0e5307aa7a57f17b6842a8b3e01042b5f85ba0849333124",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "383182dece0116a7f1d4f871b9bc643ee19f6331e224cd19aefa69fede9b8fd3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x41464 → 0x2d990 checkSum，0x41456 strb r3, [r1]，0x4146c strb r0, [r4, #3]"
     },
     {
       "address": "0x41472",
@@ -13026,9 +13079,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::getFileName",
       "relative_path": "functions/0x41476.c",
-      "sha256": "6d393e58148e41896f156fd0185e3685c4cde304bd4a5d0849963fa569e5fda2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b47b5909081a157f8fe0e851746bcc981124d890d8fc1cc80014cf2a5be8fcb5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4147e → 0x2f9b4 strrchr，0x41488 → 0x2f280 strlen，0x41496 → 0x2f1ac，0x41482 cbz r0, #0x4149a"
     },
     {
       "address": "0x4149c",
@@ -13067,9 +13121,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_rx_RspAutoHeadLight",
       "relative_path": "functions/0x414da.c",
-      "sha256": "281b26e535a7e741babc31c5252f2d84ce72f9bd95fea15f40cb51a831445e9c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "94b491ed8e58ada8ae90a01d977960158e9863af8b0476c14ff9ad40bb0718fc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x414dc 读 +0x134，0x414e2 跳过重复值，0x414e8 写 r1，0x414ec 尾跳到通知入口"
     },
     {
       "address": "0x414f8",
@@ -13088,9 +13143,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_set_ride_info_status",
       "relative_path": "functions/0x41514.c",
-      "sha256": "dd7ed7269116c21b86ff5dcaf7acfd2bf98ba7409ed66a73760b16a7dbc73183",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ef92ed9ada7bf96442d3354091800875a5bcb039f47628afc5d2e8e8dbd9cd40",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x41514 装入 0x0202，0x41518 写半字，0x4151e 写入单个零字节"
     },
     {
       "address": "0x41524",
@@ -13550,9 +13606,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41a12.c",
-      "sha256": "6a029333656a022b41e347bb02e7d298c7add991454e1ea4ef95befc7046c1f8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4e06bbedc604c218e396552907b23cfbca02840efc45eaecd0778942b89039f6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x41a62、0x41e22、0x41fb6，0x41a26 → 0x2e354 ref，0x41a1a cmp r4, r6，0x41a22 str r0, [r4], #4"
     },
     {
       "address": "0x41a2e",
@@ -13561,9 +13618,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMPlugin::getProperty",
       "relative_path": "functions/0x41a2e.c",
-      "sha256": "6efe9b9bdc81834fb94fbfff2260a12411b1a206de7ca4402846da14f185d909",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9cc9f3a8aae9203d18eab110e25ebbd4f6944d93aeaab3cb577e4193f755a25b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x41a3c → 0x2e8e4 ref，0x41a36 str r3, [r4, #4]，0x41a3a cbz r0, #0x41a40"
     },
     {
       "address": "0x41a44",
@@ -13572,9 +13630,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMPlugin::getMCUCOMModule",
       "relative_path": "functions/0x41a44.c",
-      "sha256": "b2dc53b50511d22ede215ea4e2e8b296ff32b5f8acac520fd105d153764c9fb7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0066e7085121b3473c142cd6ff7e9c87ff9cd53c4a48e47bec3942e52f7579d0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x41a52 → 0x2e8e4 ref，0x41a4a str r3, [r0]，0x41a50 cbz r0, #0x41a5e"
     },
     {
       "address": "0x41a62",
@@ -13653,9 +13712,10 @@
       "mode": "Thumb",
       "qualified_name": "std::atan2<int,int>",
       "relative_path": "functions/0x41b90.c",
-      "sha256": "8d78cda9c93b4e57b284af10fade6e487b0f0eb67d547bd54074765b98d19d30",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ccc453577048be024075248788f6ce928b48b5114a516a75fc968f2c16e993c2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x41b98 与 0x41b9c 将两个整数转成双精度，0x41ba0 尾跳至 atan2 的链接入口"
     },
     {
       "address": "0x41ba8",
@@ -13664,9 +13724,11 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::qmi8658_read_sensordata",
       "relative_path": "functions/0x41ba8.c",
-      "sha256": "075216eeb076feacf16c6667e8a111cea1e4f967e506e59a86e3da3d0c1f2e41",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a24dab7fa8d3b8f6610e86f0084d8328bcca79ff53b0f14eacac5d28880d00a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x41baa 置零 q8，0x41bba 与 0x41bc6 写入偏移 0 和 12 的两个十六字节区间，0x41c34、0x41c44、0x41c50 调用角度计算",
+      "body_review": "已对照 Thumb 指令修正伪代码，保留原始导出来源"
     },
     {
       "address": "0x41cb0",
@@ -13694,9 +13756,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41cfc.c",
-      "sha256": "75f9053a1742dc5a38edb0946854fbcaf41658d6e6e64ee2e912ccebf90928fb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e9e708e39e2be1ffcb9c9c46ca79a5e68a7607af0b97d90a0762063541ae00de",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x536b4，0x41d08 → 0x2e920 systemEnvironment，0x41d1e → 0x2ed18 value，0x41d2c → 0x2d984 ~QProcessEnvironment，0x41d48 str r6, [r5, #0x2c]，0x41d4c asrs r4, r0, #0xd"
     },
     {
       "address": "0x41d50",
@@ -13704,9 +13767,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41d50.c",
-      "sha256": "3aca043037b3da17775c8bd2415288dc7dc900fa2a6fdf56e812f8d6ae62093d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bcacf341ac69593b3369fd3c3662b7eced9b11f3d049c840a9fc645af466c37c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x41df4、0x41e22、0x41fb6，0x41d78 → 0x2eb3c，0x41d64 cmp r6, r4"
     },
     {
       "address": "0x41d7c",
@@ -13725,9 +13789,10 @@
       "mode": "Thumb",
       "qualified_name": "QHash<QString,QVariant>::duplicateNode",
       "relative_path": "functions/0x41d92.c",
-      "sha256": "91ccffae0dce7e17bd6b46ac345ae77c546103c09610118efec24a1dbb28130b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1dc734d8f5e423c33f37b282fe3aeab58b120acf797386f3dd63177106d06af8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x41da4 → 0x2e354 ref，0x41db0 → 0x2d788 QVariant，0x41d9e strd r2, r3, [r1]，0x41da2 str r0, [r1, #8]"
     },
     {
       "address": "0x41dc4",
@@ -13756,9 +13821,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41e0a.c",
-      "sha256": "e3fb34beb5649f3fc437ee644ac535f2494bfd35796666ed75802f42ff408bf8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b07cb156bcdd43a123bc015c4774aa0f07006bbb12035f314d1f69ed5c656ed6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x41e12 → 0x2f4bc ~QList，0x41e1c → 0x2dbc0，0x41e0e cbz r4, #0x41e20"
     },
     {
       "address": "0x41e22",
@@ -13776,9 +13842,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e78.c",
-      "sha256": "825ed7fb6fa6d073597c02241cf9e5ef92916b39ae3f72eec3ce4c366d7555ad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f5ff0db07678b2b5822eff936e5f5963c0ab2c36f4c56ba6af013bf614d93a8e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x41e9e、0x41eae、0x41ebe，0x41e7e → 0x2ee0c deref<int>，0x41e98 → 0x2dbc0，0x41e82 cbnz r0, #0x41e8a，0x41e90 cbnz r0, #0x41e9c"
     },
     {
       "address": "0x41e9e",
@@ -13847,9 +13914,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41efe.c",
-      "sha256": "27384b5bc5cdbc08194bd178bb0795591e8f6068a1632b13410b8e9faacd24f7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0b48f7b0d389e32ac2fabe1a94cd39840e108aea57ffdac61bbd397debe97e8d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x41f08 → 0x2f1d4 ~QSharedPointer，0x41f1e → 0x2dbc0，0x41f02 cbz r4, #0x41f22"
     },
     {
       "address": "0x41f24",
@@ -13888,9 +13956,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QString>::detach_helper_grow",
       "relative_path": "functions/0x41fb6.c",
-      "sha256": "caa3c67f47e2d2465dbc44e5d84e2c47bfcd4ae409b31d53b333ddf69db0c798",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c67bea4ffdf3f314dc4550f3335823cdab6539be8f56c919429d294341f3aab3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x41fcc → 0x2fa40 detach_grow，0x41fe8 → 0x41a12 FUN_00041a12，0x4200e → 0x2fc50 deref，0x42016 → 0x41d50 FUN_00041d50，0x42012 cbnz r0, #0x4201a"
     },
     {
       "address": "0x4202e",
@@ -13909,9 +13978,10 @@
       "mode": "Thumb",
       "qualified_name": "QHash<QString,QVariant>::detach",
       "relative_path": "functions/0x42080.c",
-      "sha256": "7cafc48546e34b0552b56c962c9ddfa2bdcfd5883d58ffc1e667cfd97bd8bea9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b012a8b6b945cd2f7f981008ea9ec46c26d34e9b622deb897d76546ec1abb601",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x420a4 → 0x2fb54 detach_helper，0x420ae → 0x2fc50 deref，0x420b8 → 0x2ecd0 free_helper，0x4208c cmp r2, #1，0x420cc asrs r0, r5, #0x13"
     },
     {
       "address": "0x420d0",
@@ -13930,9 +14000,10 @@
       "mode": "Thumb",
       "qualified_name": "QHash<QString,QVariant>::value",
       "relative_path": "functions/0x4212a.c",
-      "sha256": "39526942ccbbed4e9a9603f6ce3fd3f3dfc30ed41bfe5aa9fea7dc94e3753931",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "508ff730ed6b3dede708fe9c162f782bcae3a31422ca0354ff31e31be49ba084",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4213e → 0x2d788 QVariant，0x4214a → 0x2f6c0 findNode，0x42138 cbnz r3, #0x42146，0x42152 cmp r3, r1"
     },
     {
       "address": "0x4215a",
@@ -13990,9 +14061,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x42224.c",
-      "sha256": "0e60a32882a57eed1488ba7b03005c13269996978b0470e6d13a62f02bdb208e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8b10c9da0474a7ce11a4c73d2215c2dd90a68099635cec17fc45deebba87ed6b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x42244 → 0x2f594 __dynamic_cast，0x4229c → 0x41e78 FUN_00041e78，0x422a4 → 0x2e4ac ~QSharedPointer，0x422ae → 0x2e8e4 ref，0x42230 cbz r0, #0x4224c，0x422c8 asrs r0, r3, #9"
     },
     {
       "address": "0x422cc",
@@ -14000,9 +14072,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x422cc.c",
-      "sha256": "a84c14c6b8d24f88b866ab4c39cff46904e8b96b9d9df9b578301372dfdfb424",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f0751522ba9eb394531e9f3e57983c32a3fbe92c706ff553f705439ddffff99e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x422ec → 0x2f594 __dynamic_cast，0x42344 → 0x41e78 FUN_00041e78，0x4234c → 0x2dc88 ~QSharedPointer，0x42356 → 0x2e8e4 ref，0x422d8 cbz r0, #0x422f4，0x42370 asrs r0, r3, #9"
     },
     {
       "address": "0x42374",
@@ -14139,9 +14212,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x42760.c",
-      "sha256": "d97a0cb2fc059134737ff1c8480b1b62968708799b9f7f9f7a2f3ec0714e0d7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7841d4b55a3c63fd9d6a3207d6b572b8a661ce222207da44a92686864ba8785c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4276c → 0x2f5ac normalizedType，0x42776 → 0x2f0c4 qRegisterNormalizedMetaType<std::vector<unsigned_char,std::allocator<unsigned_char>>>，0x4277e → 0x2f000 ~QByteArray"
     },
     {
       "address": "0x42794",
@@ -14168,9 +14242,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x4289c.c",
-      "sha256": "e993181ff5ad85376b06d3f944fb41861a766dfa32a14630eda5afde801380bd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc6e679b6e06a06bddcf0c650ce18dcf541830402bba12d44fc7f7bb4db7fdbf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x428a8 → 0x2f5ac normalizedType，0x428b2 → 0x2f7e0 qRegisterNormalizedMetaType<std::vector<int,std::allocator<int>>>，0x428ba → 0x2f000 ~QByteArray"
     },
     {
       "address": "0x428d0",
@@ -14179,9 +14254,10 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<std::vector<int,std::allocator<int>>>::qt_metatype_id",
       "relative_path": "functions/0x428d0.c",
-      "sha256": "1bd53fbb2a30b44b8ef410657b562ba7e987d144fec2d3c3a38761a993230724",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ef23545266283841f815083d2d7cd942bc71491a40685432178cabbf1400672a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x428e2 → 0x2eb18 typeName，0x428ea → 0x2f280 strlen，0x428fe → 0x2ce68 reserve，0x42910 → 0x2f274 append，0x428dc cmp r5, #0，0x42974 asrs r4, r0, #0xd"
     },
     {
       "address": "0x4297c",
@@ -14230,9 +14306,10 @@
       "mode": "Thumb",
       "qualified_name": "QSharedPointer<MCUCOMModule>::deref",
       "relative_path": "functions/0x42b48.c",
-      "sha256": "b24d3af3c1cd49258ffffc30270116638bd1f702b66a15ecc6e2cca0afe9466e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9139ec46cd9ca8e600ab02347d35cb7b5fe461f6d73b149d365693bfbe0f8bfa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x42b4a → 0x41e78 FUN_00041e78，0x42b48 cbz r0, #0x42b4e"
     },
     {
       "address": "0x42b50",
@@ -14280,9 +14357,10 @@
       "mode": "Thumb",
       "qualified_name": "QString::toStdString[abi:cxx11]",
       "relative_path": "functions/0x42c18.c",
-      "sha256": "42219690165e69a476c65bf4f95fb0f44e9dcc0c5bacd6247842ea38421f1918",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "57b9ea387ec6c235769d22ff1372e707c347f6307187d4b61278650d6da3db22",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x42c20 → 0x2cf20 toUtf8_helper，0x42c3a → 0x2d478 _M_construct<char_const*>，0x42c42 → 0x2f000 ~QByteArray，0x42c34 str r3, [r4]"
     },
     {
       "address": "0x42c58",
@@ -14291,9 +14369,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::unZIPEggFilePackage",
       "relative_path": "functions/0x42c58.c",
-      "sha256": "c13a69e7dc2da419bdea1bc455a58247454fd431f94130e525e49da4296c58ad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dde72ee304a6d9c293908d301ca09fa4f0edd2245e688d88596674a18618b853",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x42c62 → 0x2e718 fork，0x42c74 → 0x2d6c8 toStdString[abi:cxx11]，0x42c92 → 0x2db9c execl，0x42c98 → 0x2ccac _M_dispose，0x42c68 cbnz r0, #0x42c9c"
     },
     {
       "address": "0x42cbc",
@@ -14322,9 +14401,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcu_log_write",
       "relative_path": "functions/0x4305c.c",
-      "sha256": "d4c87f5604d27ff27b11eed9aaa0c1fb382b3561d2489136339e955b15342d8f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cda25f8dc0832eda2aef0f0d7ea6019a43c5b3c67a952ad0e1bb8c0f248c0cc8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4307c 查询文件位置，0x43080 装载 0x200000，0x4308a 在长度不超过阈值时绕过轮转"
     },
     {
       "address": "0x43118",
@@ -14353,9 +14433,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::moduleStateChanged",
       "relative_path": "functions/0x43900.c",
-      "sha256": "476ef5306b20687dc74e03723a7eabbaf152ef4fe607eefaf93813915ed1ea3f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aa57c0980e4095a49df280febb1d6e59b2f757bfc0cd3699ee14cd65d3d68c26",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4390c 比较 bluetooth，0x43912 比较模块状态 2，匹配后 0x4391c 尾跳"
     },
     {
       "address": "0x43928",
@@ -14374,9 +14455,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_rx_ride_info_status_handle",
       "relative_path": "functions/0x43a6c.c",
-      "sha256": "53c889fc34434fff1162266f93f07727f79b989b016a9279bd8d38320936160e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fedb15ae5d4107726a882383d64a1981e994605757c551db5f1536484f32f3fd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x43c40 → 0x2d68c send_ride_info_record_req，0x43c52 → 0x2e5d0 MCU_SIGNAL_RIDE_INFO_RECORD，0x43adc cbnz r5, #0x43b20，0x43da0 cbnz r5, #0x43dfe"
     },
     {
       "address": "0x43db0",
@@ -14445,9 +14527,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::ManualupdateCustomizeSoundEffectsProcess",
       "relative_path": "functions/0x44418.c",
-      "sha256": "f62b1f0f3ada75703eb4a1ec805bf1eb24fe069059a3e84e03fb06816f20c0cf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "29a5c2c8119fbc71c4e60432fd4ee675ff8140df210019b64ad50b27436e0918",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4442e → 0x2dc3c memset，0x4449e → 0x2d6c8 toStdString[abi:cxx11]，0x444a8 → 0x2da60 getFileName，0x444b0 → 0x2ccac _M_dispose，0x4442c str r1, [r5]，0x44894 strh r0, [r5, #0x24]"
     },
     {
       "address": "0x4489c",
@@ -14456,9 +14539,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::BytesSoundEffectFileOneFrameToSend",
       "relative_path": "functions/0x4489c.c",
-      "sha256": "b831fae6e27129d2016521bf9fbf2379f2933bf4b98180b483c50f87f5603018",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "45f182d8e67a5e7c6bd3a3dc378656b4ea05b4344e7ea98ab0e04cf7e11fa5bc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x44936 → 0x2f1b0 memcpy，0x448c4 cmp r7, r5，0x44954 asrs r4, r1, #0x13"
     },
     {
       "address": "0x44970",
@@ -14477,9 +14561,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::unZIPSoundEffectFilePackage",
       "relative_path": "functions/0x44c58.c",
-      "sha256": "82cb0f7e86940c5089573731ac7451ba5667f83bff9575f1383851ed3d7a045c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b7b2ebe90d483377198c57d99d7b1e2158a28165ba4bdec6dca87243dca4f1cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x44c60 → 0x2e718 fork，0x44cd0 → 0x2db9c execl，0x44d20 → 0x2e4d0 waitpid，0x44c66 cmp r0, #0，0x44d78 strh r4, [r0, #0x30]"
     },
     {
       "address": "0x44d7c",
@@ -14488,9 +14573,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::getAudioFileNames[abi:cxx11]",
       "relative_path": "functions/0x44d7c.c",
-      "sha256": "5e8b772ab7b56edd70a675ddbdefd00c0a63b5d129521d8db5d67d42ff11c543",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dd2c0769f1bc840937a644e7be0992c27f33bad786610bfbeb21cfb5687de145",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x44d90 → 0x2dc64 opendir，0x44e5e → 0x2da9c readdir64，0x44e74 → 0x42bf4 FUN_00042bf4，0x44e82 → 0x2f720 string，0x44d84 strd r3, r3, [r0]，0x44f5c strh r3, [r6, #0x26]"
     },
     {
       "address": "0x44f60",
@@ -14499,9 +14585,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::final",
       "relative_path": "functions/0x44f60.c",
-      "sha256": "498149f411eaaf70d7dc58c5f378e1315a3fc67425901dc715644b2367253321",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "de268f83feb1ce91f516b2071b11cb78c7c4e08a45ff9360c0af8b265fe53aa4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4505a → 0x2ed0c getThreadRun，0x45058 cbz r0, #0x450b0，0x4512c strh r4, [r0, #0x1c]"
     },
     {
       "address": "0x45130",
@@ -14510,9 +14597,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMPlugin::final",
       "relative_path": "functions/0x45130.c",
-      "sha256": "0ac6cb18a3ef16482ff676e22eb0afd83764e0ec2b010f1df754e282bcaf8538",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "13f0e72531d796e61300568b2df6e9823f5546804f2710fe1a0d9744adfefec4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x45136 → 0x2f188 final，0x45134 cbz r0, #0x4513a"
     },
     {
       "address": "0x45140",
@@ -14531,9 +14619,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMPlugin::initial",
       "relative_path": "functions/0x452ec.c",
-      "sha256": "da31b5dabc60409d037e10ee5a916bfe8ff0317951eb44232e2eaf5466627dd2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "481807e3bf77ea2500740984a0a9fbe95868aa274f504887d0f2fc49a4ea0fcb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x452fe → 0x2eb30 operator.new，0x45304 → 0x2db3c MCUCOMModule，0x45322 → 0x2d0cc setQObjectShared，0x4532e → 0x2ef08 deref，0x452f8 cmp r3, #0，0x453e4 strh r7, [r1, #0xa]"
     },
     {
       "address": "0x453e8",
@@ -14542,9 +14631,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::pfc_server_start",
       "relative_path": "functions/0x453e8.c",
-      "sha256": "d6d92ce909acc0cee62a58727736f65f1f5e130c8c4e0d8276e9c3f1d4f72ae8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5456ec67c9f578ba6eb4e0f41e44e008212475e48ff5ee7de83acab0afedb75f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x45444 → 0x2f41c startTimer，0x4543c cbz r4, #0x4544a，0x45474 asrs r4, r2, #0x1f"
     },
     {
       "address": "0x45478",
@@ -14583,9 +14673,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_get_data_stri",
       "relative_path": "functions/0x467d8.c",
-      "sha256": "0a8e18e7c876f83a4548d5276098c024b12e7fa56551c3960a5c969f82c5d83d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4869824bd76e915d5b477d5e2dba478b1ba59791a1d092790ac6e66261405ff5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x467ec → 0x2dd74 string，0x467fa → 0x2ed6c parse_string_value，0x46800 → 0x2ccac _M_dispose"
     },
     {
       "address": "0x46814",
@@ -14615,9 +14706,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::api_getdata_instant_fule_consume",
       "relative_path": "functions/0x47018.c",
-      "sha256": "a5f3eb6cd039a4852907aca850ba35b76a9f7babae7f62d455f8f334e9d608bd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7d1cce785e6ded3ad8fd5ad3642290604a47c42ac3fdb5024178f3b7ee5c6805",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4703c → 0x2f058 __aeabi_uidiv，0x47056 → 0x2ce74 MCUCOM_SIGNAL_INSTANT_FUEL_CONSUM，0x47026 cmp r1, #9，0x470d8 strh r1, [r7, #0x3c]"
     },
     {
       "address": "0x470e8",
@@ -14701,9 +14793,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_ATE_BATTERY_GET",
       "relative_path": "functions/0x47ab8.c",
-      "sha256": "a05d5640708f8af67c1974eeba5cca7f89d58e3a4b308c1f9f5364219cc4169a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3aad66f064df1336cf7c2ef443db61c77026738def9c1a5ad0836ead163a0a93",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x47ac6 → 0x2e158 at，0x47af8 → 0x2d530 combinByteToInt，0x47f28 → 0x2e1c4 localtime，0x47b04 cmp r3, r0，0x48078 str r6, [r5, #0x38]"
     },
     {
       "address": "0x48080",
@@ -14866,9 +14959,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_slot_ATE_wifi_selfChkDone",
       "relative_path": "functions/0x4b190.c",
-      "sha256": "895079b0a66338004839f28fe66ed405480daa3098fe2112eccc640530a3a3a7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7c96769684a96a709d31fe0a7c4bb9b844d0d954501007c9da98652606070464",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4b1a0 → 0x2eb7c vector，0x4b1ac → 0x2cef0 setIntVectorVehiclePropValue，0x4b1fc → 0x2de2c at，0x4b19c cbz r5, #0x4b1b6，0x4b258 asrs r1, r4, #0x16"
     },
     {
       "address": "0x4b264",
@@ -14887,9 +14981,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_ATE_Requ_btVersion",
       "relative_path": "functions/0x4b3a8.c",
-      "sha256": "62faf79ad33a6e87af7dcbc6b821e7a55c3f4baf9d3b5c606a753adff7d138b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f1ff5b3c5a95d14f68703f7b7529ba196bf38d450239fe483712a4774ebc426a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4b3f6 → 0x2e158 at，0x4b414 → 0x2f228 mcucom_signal_Requ_BTVersion，0x4b428 asrs r6, r2, #0xe，0x4b438 asrs r7, r4, #0xe"
     },
     {
       "address": "0x4b440",
@@ -14898,9 +14993,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_ATE_Requ_btVersion960",
       "relative_path": "functions/0x4b440.c",
-      "sha256": "718e09a8e8194b1dde90637f8acd4a33b63cedb1d16e1685cffdfd4a457f36df",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e59a4aae33434c2c82970986a7a1bb2d5acfea4f5b8062954bfe0f9e44e027e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4b48e → 0x2e158 at，0x4b4ac → 0x2d454 mcucom_signal_Requ_BTVersion960，0x4b4c0 asrs r6, r7, #0xb，0x4b4d4 tst r0, r2"
     },
     {
       "address": "0x4b4d8",
@@ -14909,9 +15005,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_ATE_Requ_btDeviceTest",
       "relative_path": "functions/0x4b4d8.c",
-      "sha256": "8314a0ebfa6342d567b1e28d47a6f86a9637bc3f374860eb651bbadd4753bc35",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "388c6ce08884c0f97e4215a9d8a5edd808516ac7fb1c64bfbdf26c109ddb6728",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4b526 → 0x2e158 at，0x4b54e → 0x2ea58 mcucom_signal_Requ_TestBTDevice，0x4b560 asrs r6, r4, #9，0x4b570 asrs r7, r6, #9"
     },
     {
       "address": "0x4b578",
@@ -14920,9 +15017,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_ATE_Six_Axis_Angle_Offset",
       "relative_path": "functions/0x4b578.c",
-      "sha256": "4d248d5991cd03f8a0d316416c6f41f8a58cd6443ffefd3468394a988b955cdd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "299d40fc50b6175303819a8460ceb429cb66d913ac8c3f5c7ae6d316e54ca6b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4b5d2 → 0x2e158 at，0x4b608 → 0x2ee18 property_get，0x4b664 → 0x2da2c qmi8658_read_sensordata，0x4b6ca → 0x2f498 sprintf，0x4b66a cmp r3, #0，0x4b7dc asrs r1, r0, #2"
     },
     {
       "address": "0x4b7e4",
@@ -14941,9 +15039,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_ATE_SYSTEM_COMMON_SET",
       "relative_path": "functions/0x4b8c8.c",
-      "sha256": "601e4a2db5c6df91789eaf793cc3b3fdc242954488d9eeaae0d2f9ea71c47bb5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e517ceb1e7f64f622e533693ddb33b739c254ecaba451e1f83cd20c3a498e3f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4b928 → 0x2e158 at，0x4b966 → 0x2f434 combinByteToUint16，0x4b98a → 0x2ebf4 append，0x4b9ac → 0x2fb3c number，0x4b96c cmp r0, #0，0x4badc asrs r5, r1, #0x14"
     },
     {
       "address": "0x4bb0c",
@@ -14952,9 +15051,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_ATE_VERSION_INFO_GET",
       "relative_path": "functions/0x4bb0c.c",
-      "sha256": "3f81a29361ab5bd90ec488adf667338a21d63da8816c27cd88cfaa741167e87f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7ba115797b19a7c57e858fc9a71bb4895bd7c3d4d627de07668770975bc4989f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4bb76 → 0x2e158 at，0x4bbae → 0x2d764 vector，0x4bcfa → 0x2d7f4 vector，0x4bd02 → 0x2f678 MCUCOM_SIGNAL_VERSION_GAUGE，0x4bbe0 cmp r3, #0x28，0x4bef2 cmp r6, #0xa"
     },
     {
       "address": "0x4bff8",
@@ -14993,9 +15093,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_ATE_CtrlBackLight",
       "relative_path": "functions/0x4c4c8.c",
-      "sha256": "2c0f008864e25a42709fbb55cd509461bc20ddf0e5dc4301a4ee6dc4287e4fb2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e9f795d9e947401c5ded13ba36037297dca3059b0093e5a804c5b8895375088d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4c4f0 → 0x2ee18 property_get，0x4c55c → 0x2f6f0 strcmp，0x4c578 → 0x2ebdc property_set，0x4c694 → 0x2f744 getInstance，0x4c560 cbz r0, #0x4c5be，0x4c8b0 asrs r0, r6, #3"
     },
     {
       "address": "0x4c930",
@@ -15004,9 +15105,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_ATE_Requ_chkScreen",
       "relative_path": "functions/0x4c930.c",
-      "sha256": "53705a26e2084e6b9c1ffd571087958f5efd1bc87418fcaa98b1fb323b25f28b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab0a97d3edb41bd4bf5055896c95ed84b808241c63f76ed8aa6f517611fe87ad",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4c9d4 → 0x2e158 at，0x4cad8 → 0x42bf4 FUN_00042bf4，0x4cae2 → 0x2e36c mcucom_ATE_CtrlBackLight，0x4cae8 → 0x2ccac _M_dispose，0x4c93c cmp r3, #8，0x4cc58 cmp r4, #0xad"
     },
     {
       "address": "0x4cc68",
@@ -15015,9 +15117,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_Requ_QRCode",
       "relative_path": "functions/0x4cc68.c",
-      "sha256": "9f990c9fc492b6e95d3f508a07700f94642e789f38fd9e9e9ef1c35542989874",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "54e2a27d53cbbe8dc1c154e38d9f7805da1b951810688c676e47a2505979d4a2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4ccbe → 0x2e158 at，0x4ccea → 0x2ccb8 mcucom_signal_Requ_QRCode，0x4cce4 cmp r3, #1"
     },
     {
       "address": "0x4cd14",
@@ -15026,9 +15129,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_rx_CFRide",
       "relative_path": "functions/0x4cd14.c",
-      "sha256": "a41d36e2b6189da8b6174fe331ff199381aa7f63df0f9d1bcdee698e4e5c622a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5394878446abb311253be1351300ea3454abde952315220543be8364fdd95fbe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4cd74 → 0x2e158 at，0x4cd9c → 0x2f1ec mcucom_signal_CFRide，0x4cd94 cmp r2, #1，0x4cda6 strb r2, [r5, r3]"
     },
     {
       "address": "0x4cdcc",
@@ -15127,9 +15231,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_send_cfwordfun",
       "relative_path": "functions/0x4e26c.c",
-      "sha256": "60bf3f56cb1d6168f44fd444217d6852e9a1eeb939127d6f3522b87323f42f2c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5ecfdf13949af6eeb96c582e1adc44dd50b21ba21f04be8906cbe786aaad1bea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4e27e → 0x2d764 vector，0x4e2a2 → 0x2e158 at，0x4e2fa → 0x2fb3c number，0x4e31c → 0x2d7f4 vector，0x4e2b0 strb r3, [r0]，0x4e364 asrs r5, r2, #0x16"
     },
     {
       "address": "0x4e374",
@@ -15138,9 +15243,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_send_tboxconfiglist",
       "relative_path": "functions/0x4e374.c",
-      "sha256": "c7320769d605fb2d2590d2a1c71e2c788026bafd2bb46eca01ef5a2130955d79",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6ab6f8c01a2cc2aaf96bd890ff7949be32a92b4ca380e242f3e33aafcc132a9e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4e386 → 0x2d764 vector，0x4e3aa → 0x2e158 at，0x4e402 → 0x2fb3c number，0x4e424 → 0x2d7f4 vector，0x4e3b8 strb r3, [r0]，0x4e46c asrs r5, r1, #0x12"
     },
     {
       "address": "0x4e47c",
@@ -15149,9 +15255,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_send_setitem1",
       "relative_path": "functions/0x4e47c.c",
-      "sha256": "ecd42589e73d69928f6c6c0607d02a9824e1c2cf5a0e195feab4f4dd841ac0a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8e18e48939bdedffe9f86311739632b517d4c6ef3be6cc930949a6db30cefade",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4e48e → 0x2d764 vector，0x4e4b2 → 0x2e158 at，0x4e50a → 0x2fb3c number，0x4e52c → 0x2d7f4 vector，0x4e4c0 strb r3, [r0]，0x4e574 asrs r5, r0, #0xe"
     },
     {
       "address": "0x4e584",
@@ -15160,9 +15267,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_send_setitem2",
       "relative_path": "functions/0x4e584.c",
-      "sha256": "168c6bc821e2a0bb778489057abcec1ff3fd55941fb1a6c2c536da25bcbc1dac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2ec559d7c8c1901f16ace26fe19735be409df197ea70912ae1b6939a60253d8e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4e596 → 0x2d764 vector，0x4e5ba → 0x2e158 at，0x4e612 → 0x2fb3c number，0x4e634 → 0x2d7f4 vector，0x4e5c8 strb r3, [r0]，0x4e67c asrs r5, r7, #9"
     },
     {
       "address": "0x4e68c",
@@ -15171,9 +15279,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_send_setitem3",
       "relative_path": "functions/0x4e68c.c",
-      "sha256": "45e0393f63f2c8992e8f07299b3704a9da9e715c9a00db25384d0ec0f58da80a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e2b282ff3a8c61d024b5f9abd9731fc1315c78968c9b7e74aaba9fa4e7da0ee3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4e69e → 0x2d764 vector，0x4e6c2 → 0x2e158 at，0x4e71a → 0x2fb3c number，0x4e73c → 0x2d7f4 vector，0x4e6d0 strb r3, [r0]，0x4e784 asrs r5, r6, #5"
     },
     {
       "address": "0x4e794",
@@ -15182,9 +15291,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_send_setitem4",
       "relative_path": "functions/0x4e794.c",
-      "sha256": "c60774d8e6550d75b26a2270d9856e30b17f190ac810246c5def6503a1276b13",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b2a98547391d2d0bb02161b90467c2c754007ac7ec29d7b54b244331dcec9198",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4e7a6 → 0x2d764 vector，0x4e7ca → 0x2e158 at，0x4e822 → 0x2fb3c number，0x4e844 → 0x2d7f4 vector，0x4e7d8 strb r3, [r0]，0x4e88c asrs r5, r5, #1"
     },
     {
       "address": "0x4e89c",
@@ -15193,9 +15303,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_send_setitem6",
       "relative_path": "functions/0x4e89c.c",
-      "sha256": "7b5407b7c5358c15ee966a77080ec0a2d30f3a1e3e2e9d1d26c2f04fad116d5c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6111f4c1fcdd402e793bebba0ff738c906be4e7ed68123289cded16ad88f6475",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4e8ae → 0x2d764 vector，0x4e8d2 → 0x2e158 at，0x4e92a → 0x2fb3c number，0x4e94c → 0x2d7f4 vector，0x4e8e0 strb r3, [r0]，0x4e944 cmp r6, #8"
     },
     {
       "address": "0x4e9a4",
@@ -15324,9 +15435,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_reset_ride_info",
       "relative_path": "functions/0x4f618.c",
-      "sha256": "f3ef731f9113cad79c6ad2ffdf76939548403378e1c9a77af195e2067e124660",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "da7002a5851b76f5f89788bb9c4a32293d46fa77ce2993d4639615306b493c8f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4f68a → 0x2e6c4 emplace_back<unsigned_char>，0x4f73a → 0x2dc3c memset，0x4f75c → 0x2e7e8 MCUCOM_SIGNAL_RESTORE_FACTORY，0x4f642 and r6, r6, #3，0x4f804 asrs r0, r1, #1"
     },
     {
       "address": "0x4f824",
@@ -15365,9 +15477,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_tx_send_get_ride_info_timeout",
       "relative_path": "functions/0x4f95c.c",
-      "sha256": "60695463fe5bb4b8f17d9b9571c4ae16108a23368667250524d859c6a0eaebcf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b7fb8e5fe9b952c3c20778d36e362d38857638eff5578fad3aa70b9e1002bc4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4f9bc → 0x2f8a8 start_get_ride_info_from_cloud，0x4fa78 → 0x2eae8 stop，0x4f9c0 cbz r0, #0x4fa16，0x4fa1c cmp r3, #0xa"
     },
     {
       "address": "0x4faec",
@@ -15396,9 +15509,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::SplitSignalChunkSoundEffectHandleData",
       "relative_path": "functions/0x50480.c",
-      "sha256": "cfc0f6bd7eb493df07633786e7a2971a052a62adc5f41b26ba6daf2ba5149bbb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "844b713b02b78efdfedceb94f234f48c46273845e121822ef5f9821662d0df99",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5049c → 0x2dc3c memset，0x504fa → 0x2edf4 mcucom_set_system_send，0x50508 → 0x2f54c ManualupdateCustomizeSoundEffectsProcess，0x5050e → 0x2f364 usleep，0x50498 str r6, [r0], #4，0x50714 strb.w r3, [r8]"
     },
     {
       "address": "0x507f8",
@@ -15507,9 +15621,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_tx_tire_front",
       "relative_path": "functions/0x516ac.c",
-      "sha256": "fb94c6ae75df39fd86fb7fbde8e9a1b149f94658e17b985efee641d84f084c17",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "42abde85eed3882f6d3d1ac792c6ceda83a5a85c87bbb1a6d13a3b663286b0c7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x516ba → 0x2d148 mcucom_ble_tire_pressure，0x516c4 → 0x2f81c mcucom_ble_tire_temp，0x516d6 → 0x2eb4c mcucom_ble_tire_warn"
     },
     {
       "address": "0x51764",
@@ -15518,9 +15633,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_tx_tire_rear",
       "relative_path": "functions/0x51764.c",
-      "sha256": "587f5bb600105dcbc7fa43073cf5045395f36f9ec0d67b37e10bef4a5e4346a9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ad86b19715152d4f88f783cd21ecf4e328a6109446bf975030d9d060ccfb3521",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x51772 → 0x2d148 mcucom_ble_tire_pressure，0x5177c → 0x2f81c mcucom_ble_tire_temp，0x5178e → 0x2eb4c mcucom_ble_tire_warn"
     },
     {
       "address": "0x5181c",
@@ -15549,9 +15665,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_get_data_vect",
       "relative_path": "functions/0x51ba4.c",
-      "sha256": "2e33868d21093e9ccb3d7df2e3875e365cf56f12640dd6bacd0c1bad514a6637",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc8b92915c5020a43209daf3134fd8d1886b5467229fa896dce81fa7f113a64a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x51bb8 → 0x2eb7c vector，0x51bc6 → 0x2e218 parse_int_vector_value"
     },
     {
       "address": "0x51be0",
@@ -15631,9 +15748,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_get_data_int",
       "relative_path": "functions/0x52698.c",
-      "sha256": "c5ef834842ff6f0fc02b7b5091b1677c7b641a5062a21ff6e5602970a263911c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dbc8edfa75385c1e0694665ec412b6809da1df9f4b65a5f6753fc9cc01770170",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x52698 → 0x2f92c parse_int_value"
     },
     {
       "address": "0x5269c",
@@ -15812,9 +15930,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_tx_send_internal_version_info_timeout",
       "relative_path": "functions/0x53a3c.c",
-      "sha256": "abe8461a97e6c10ea5a93ab42ee1a6f3712e4b8274783095768dc94cd139f2e2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2f3c5fb00bcd9c060a30a2177b6ed4107100ff17cbcc0ce79f211603280a0ed1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x53a8a → 0x2faa0 internal_set_SWVersion，0x53a92 → 0x2eae8 stop，0x53aa4 asrs r4, r0, #0x16"
     },
     {
       "address": "0x53ac0",
@@ -15843,9 +15962,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_setVehicle_select",
       "relative_path": "functions/0x53ef0.c",
-      "sha256": "ffcf03a1192781ed6e400b4f4f766f8fd35df572cdeaca36d58d99be847adbec",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "de2d809173ee1af15096f0d977ab5ba55935e61ea77a3dc0e239b068a622a2f5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x53ef8 → 0x2e23c GetInstance，0x53f10 blx r4，0x540ac strh r0, [r2, #0x3e]"
     },
     {
       "address": "0x540f4",
@@ -15854,9 +15974,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_rx_synchronization_status",
       "relative_path": "functions/0x540f4.c",
-      "sha256": "4a9928eb3c0bb8b46bc4ed9552273f6b5157622ab9164ab12d1a91101dc76122",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5e793ed75d77caa7a11d1b8c1bc62f8b4b3f00cb24811d707321ce6c1b91ca40",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x541ae → 0x2d84c checkUint8AndEmitSignalInt，0x541d4 → 0x2e73c checkUint8AndEmitSignalIntWithBit，0x54206 → 0x2cdfc mcucom_setVehicle_select，0x542dc → 0x2d960 mcucom_rx_ride_info_status_handle，0x54104 cmp r6, #8，0x54414 strh r0, [r7, #0x30]"
     },
     {
       "address": "0x544b8",
@@ -15875,9 +15996,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_rx_ride_info_update",
       "relative_path": "functions/0x54cdc.c",
-      "sha256": "27a31f86d22b59eb3772f716f74adbc1e6f4d2dea92c33b1242443249be9da28",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "74aa89372bc8050407030d5112e7f46cacc91b987ccbbc8070b6356a8459ea34",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x54d98 → 0x2ebf4 append，0x54db0 → 0x2fb3c number，0x54db8 → 0x2ea94 append，0x54ea6 → 0x2dc3c memset，0x54da6 cmp r3, r6，0x550ec strh.w r0, [sb, #0x140]"
     },
     {
       "address": "0x55580",
@@ -15886,9 +16008,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::connect_to_wifi_timeout",
       "relative_path": "functions/0x55580.c",
-      "sha256": "b298debcaff78e1e3f58c33235b57ad72b9d62b17791d3954a2bc4d01a583107",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "87b14cb5beb024fbb3c6fbc7f02f5770e2dc6d15b0321484a3501eaa7009c03e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x55596 → 0x42bf4 FUN_00042bf4，0x5559e → 0x2e800 getWifiState，0x555a6 → 0x2ccac _M_dispose，0x5567c → 0x2d6c8 toStdString[abi:cxx11]，0x555aa cmp r7, #4，0x557c4 strb r0, [r4, #0x17]"
     },
     {
       "address": "0x557cc",
@@ -15907,9 +16030,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_rx_weather_text_wifi_info",
       "relative_path": "functions/0x55930.c",
-      "sha256": "ad41ae2a648e7b69dd4795a689f51b857e05b717c920600c18fd3d4ef78c9407",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3125dd5ad3dac8b41eef7954b34a074f8a998f9e02e7453840a687e8ce38c87d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x55958 → 0x2dc3c memset，0x559de → 0x2e158 at，0x55aa6 → 0x2f434 combinByteToUint16，0x55bcc → 0x2e914 __cxa_guard_acquire，0x55966 strh r3, [r6, #-0x1c]，0x56d84 cmp r4, #0xf2"
     },
     {
       "address": "0x56d88",
@@ -15948,9 +16072,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_ATE_Requ_chkLED",
       "relative_path": "functions/0x57c60.c",
-      "sha256": "99be2f9ecb40cd1e45ebd8d595fc22a202e5df2a86a9ccf62e5fc739a1b10d63",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0b1c2972dbd58f55f3dbdec381241dd0fdad8f3db2d83ba8fe0f13a23d9d1a72",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x57cba → 0x2e158 at，0x57cdc → 0x2d764 vector，0x57cfe → 0x2d7f4 vector，0x57d06 → 0x2d4b4 mcucom_rx_indicator_lamp_handle，0x57cea cmp r2, #1，0x57cf6 cmp r3, #0x10"
     },
     {
       "address": "0x57da0",
@@ -16000,9 +16125,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_get_ride_eggs_info",
       "relative_path": "functions/0x5907c.c",
-      "sha256": "5bb1c3929ceb2597efbfd951b1843d65d0c29e92a8f29fca3278a1d6b3048729",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b153743a83e2ceb1649742355f22a68aa69cf71202c9230a96a42bb6da85b02e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x590ca 与 0x590ce 确定复制区间，0x590d4、0x590da 每轮读写四字节"
     },
     {
       "address": "0x59108",
@@ -16011,9 +16137,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_rx_power_on_passwd_handle",
       "relative_path": "functions/0x59108.c",
-      "sha256": "a4e5d272082ba0ec43bf928273b5e60eeaac52d2dc9bab500e258bd5a6d15694",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e4db06c3bc4f23da35721e9fe18761f4546954fae3475289ce5b532e77c55766",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x591d0 → 0x2e73c checkUint8AndEmitSignalIntWithBit，0x59116 cmp.w r8, #6，0x5929c asrs r0, r0, #0x13"
     },
     {
       "address": "0x592a4",
@@ -16052,9 +16179,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::FBL_BootJumpRequest_10",
       "relative_path": "functions/0x5971c.c",
-      "sha256": "6c95e14243e72b586800837c47d8198ba19c7086fd228b225859775b534905db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ec2df9f9549d439b1060f62b38c5535c5c08f93b62f0b970d0f481087e1a5e83",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x59746 → 0x2dc3c memset，0x59766 → 0x2f094 FBL_Service_NegtiveResp，0x597fc → 0x2cfcc resize，0x59874 → 0x2fc98 detach，0x5974a cmp.w r8, #0x30，0x59b64 cmp r5, #0x89"
     },
     {
       "address": "0x59b6c",
@@ -16063,9 +16191,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::FBL_RequestDownload_34",
       "relative_path": "functions/0x59b6c.c",
-      "sha256": "8eb35e2ed1fe6a0516f59d554403b5e5ad42be96331e260d4b517644db67a352",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1e0bd66f915e1ed7350e20884c222e697fa373a89c6af472be3aead9f823264",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x59b8e → 0x2dc3c memset，0x59bb2 → 0x2f094 FBL_Service_NegtiveResp，0x59d30 → 0x2f1b0 memcpy，0x59d3a → 0x2f070 FBL_Service_PossitiveResp，0x59b92 cmp.w r8, #0xb，0x59da8 cmp r7, #0xf4"
     },
     {
       "address": "0x59db8",
@@ -16074,9 +16203,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::FBL_TransferData_36",
       "relative_path": "functions/0x59db8.c",
-      "sha256": "02ff6d9b1d9dd681a2bc903dcf970a227a1af303ca325c2f702554f85b2bf45f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "75f6730eeb8c6d4a7f1e8eaa6578836a7014d0a4c576612e2552fe76c2f148bd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x59ddc → 0x2dc3c memset，0x59dfa → 0x2f094 FBL_Service_NegtiveResp，0x59eba → 0x2d6c8 toStdString[abi:cxx11]，0x59ec4 → 0x2f890 fopen64，0x59de0 cmp r6, #7，0x59fe8 cmp r0, #0x83"
     },
     {
       "address": "0x59ff0",
@@ -16085,9 +16215,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::FBL_TransferExit_37",
       "relative_path": "functions/0x59ff0.c",
-      "sha256": "a77df75c10da071b9d822655e6e36e5b448f61da259517684e5e109730d2cd1d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "161302ff11eaeb3f66bffdf24b011062f379dcc1c14d5c1983f227192c65dfca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5a014 → 0x2dc3c memset，0x5a02c → 0x2f094 FBL_Service_NegtiveResp，0x5a0a4 → 0x2f1b0 memcpy，0x5a0ae → 0x2f070 FBL_Service_PossitiveResp，0x5a018 cmp r6, r8，0x5a0d8 cmp r4, #0x60"
     },
     {
       "address": "0x5a0e0",
@@ -16106,9 +16237,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::FBL_RoutineControl_31",
       "relative_path": "functions/0x5a350.c",
-      "sha256": "1a329698ce9b7d297259f255c7708041a297a09e8dafd8fb269d55211f75d62c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dfda0aaf5c1e2118f9808974f336b4ce4f43f03091575869c7921f2d49bb4879",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5a372 → 0x2dc3c memset，0x5a38e → 0x2f094 FBL_Service_NegtiveResp，0x5a404 → 0x2f434 combinByteToUint16，0x5a418 → 0x2d9e4 read_file，0x5a376 cmp.w r8, #7，0x5a59c strh r1, [r0, r5]"
     },
     {
       "address": "0x5a5b4",
@@ -16117,9 +16249,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_rx_upgrade_egg_handle",
       "relative_path": "functions/0x5a5b4.c",
-      "sha256": "c3674861e2c21b3928e5c0e21ed1ebfa462b7ec51e6be7d52473a87e4692a3a7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "09475fa6dae3e918f55029e5d62310a53ce571d2fb59e25dba9814de12479ee1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5a638 → 0x2e158 at，0x5a754 → 0x2d864 FBL_BootJumpRequest_10，0x5a766 → 0x2ecc4 FBL_RequestDownload_34，0x5a774 → 0x2ebac FBL_TransferData_36，0x5a5be cmp.w r3, #0x100，0x5a874 str r5, [r7, r1]"
     },
     {
       "address": "0x5a88c",
@@ -16128,9 +16261,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_rx_upgrade_sound_effect_handle",
       "relative_path": "functions/0x5a88c.c",
-      "sha256": "53aefa37d1326a0ae42350f5237665d798076b7b4b2c1a98b06743ad6874f7a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "76fed9182d5179c4c36eea8de71d4a4a0cd41724d83912eab145e9d78aadf4bb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5a926 → 0x2e158 at，0x5a9e2 → 0x2ebf4 append，0x5a9fe → 0x2fb3c number，0x5aa06 → 0x2ea94 append，0x5a89a cmp.w r3, #0x100，0x5b098 asrs r7, r7, #0x1d"
     },
     {
       "address": "0x5b0a4",
@@ -16149,9 +16283,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_rx_tbox_config_list_handle",
       "relative_path": "functions/0x5b56c.c",
-      "sha256": "730aa74a415b8cc7b14b8bcac9e07dbccf4cd40fcc49c59118e5baa75a6fff75",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "06659f2de5b2f903098c6d71abbf0715e04a65241e8c9e2bd69e5c171d7c6f1d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5b618 → 0x2e23c GetInstance，0x5b6be → 0x2e158 at，0x5b71c → 0x2fb3c number，0x5b742 → 0x2d7f4 vector，0x5b578 cmp r3, #8，0x5b834 asrs r5, r0, #0x20"
     },
     {
       "address": "0x5b83c",
@@ -16160,9 +16295,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_tx_soundeffect_play",
       "relative_path": "functions/0x5b83c.c",
-      "sha256": "bd0971949753ed82429c10dbc1eb488c6a8be901a3746e88979bb7b6c0541723",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2d8b6a4c5d91c1a723be584ff25ec02acef5d6da8d60ea84b64b5ef29713d1c5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5b8c2 → 0x2f498 sprintf，0x5b8cc → 0x2f9f8 buildsoundeffectplay，0x5b8d6 → 0x2e1b8 send_soundeffectbuf，0x5b84a cbz r3, #0x5b8b2，0x5b994 asrs r0, r6, #0xe"
     },
     {
       "address": "0x5b99c",
@@ -16171,9 +16307,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::initeggplayermsgqueue",
       "relative_path": "functions/0x5b99c.c",
-      "sha256": "d62d0179695356c38f84e05499232e56440e15e443185ac7b2d7ff1c7d0908bc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9c928233c30b9f8ee8cd0fbeb77e66455256b6427f3f6689265a6b08bb2556fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5ba0e → 0x2d0d8 msgget，0x5ba1a str r0, [r3]，0x5bad8 strh r0, [r0, #0x3a]"
     },
     {
       "address": "0x5badc",
@@ -16182,9 +16319,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::writeeggplayermsgqueue",
       "relative_path": "functions/0x5badc.c",
-      "sha256": "74d3e234157f3c4b8ae9e12d4d9fbecae56ec99c45587a9362bbcc1c712ffe43",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "65e2fc8d5562660bff054af2f5fa99ff0f1585fae4d43c224a8cb006571c7230",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5baec → 0x2deec toLatin1_helper，0x5baf2 → 0x2fc98 detach，0x5bafe → 0x2e248 strcpy，0x5bb04 → 0x2f000 ~QByteArray，0x5bbec strh r5, [r1, #0x34]，0x5bc1c strh r7, [r1, #0x32]"
     },
     {
       "address": "0x5bc20",
@@ -16193,9 +16331,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::readeggplayermsgqueue",
       "relative_path": "functions/0x5bc20.c",
-      "sha256": "1467700a4642040416ad67d5434ff76a03ec0d5d0f5b8a741ddf9f9cd295ac79",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1545030c26f6e31e7bd66b5f39b0f4aa9ea700a23176de1e12091cde8b7ccbe9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5bc3c → 0x2fce4 msgrcv，0x5bcac → 0x2d3f4 strncmp，0x5bcb4 → 0x2dff4 MCUCOM_SIGNAL_PLAY_FESTIVALEGG_FILE_FINISH，0x5bcca → 0x2d8ac puts，0x5bc50 strb r2, [r3, #-0x40]，0x5bd64 strh r7, [r3, #0x2a]"
     },
     {
       "address": "0x5bd68",
@@ -16204,9 +16343,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::playfestivaleggfile",
       "relative_path": "functions/0x5bd68.c",
-      "sha256": "151de813308aa9c8ae27d598d239cb88fa43f59f5513b938b22cc54b0db19e66",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "345f127b55be7e48e0c2cd60da697e3dadee5784a4992b684595dc03da17f715",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5bdb6 → 0x2e718 fork，0x5bdc2 → 0x2d6c8 toStdString[abi:cxx11]，0x5bdd2 → 0x2db9c execl，0x5bdd8 → 0x2ccac _M_dispose，0x5bdbc cbnz r0, #0x5be0c，0x5becc strh r4, [r2, #0x26]"
     },
     {
       "address": "0x5bed0",
@@ -16215,9 +16355,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::playnewfestivaleggfile",
       "relative_path": "functions/0x5bed0.c",
-      "sha256": "750c10139bca530acf784c65d836175c265a03c644958bfaea6b31cfac399cfc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0bd6a0c427c51a5376b58dac43c3893e0985741ec566c1e9d630235db9787c7a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5bf1e → 0x2e718 fork，0x5bf2a → 0x2d6c8 toStdString[abi:cxx11]，0x5bf3a → 0x2db9c execl，0x5bf40 → 0x2ccac _M_dispose，0x5bf24 cbnz r0, #0x5bf74，0x5c034 strh r5, [r7, #0x20]"
     },
     {
       "address": "0x5c038",
@@ -16236,9 +16377,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::playfestivalegglocalsoundeffectfile",
       "relative_path": "functions/0x5c134.c",
-      "sha256": "ff79b76e0457f676eed41d1b02db2814f853f51da71f9ac03ca6e7af56bb8e54",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1bf8334543d75b9d4aeb9190eea434c3f351787e16590516b453bc39079d3d76",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5c13e → 0x2f63c getInstance，0x5c1dc → 0x2e718 fork，0x5c212 → 0x2dc3c memset，0x5c21c → 0x2e248 strcpy，0x5c150 cbz r2, #0x5c196，0x5c370 strh r0, [r5, #0x14]"
     },
     {
       "address": "0x5c374",
@@ -16247,9 +16389,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::recvMcuTOSocNoticeHandle",
       "relative_path": "functions/0x5c374.c",
-      "sha256": "73f9f4b43011f91baf42777521c46f217f12dfaa667b025ca8d5284ac4994176",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bdd47d28e4aeb354bb6d8e567c76f6e4e4fa218084814d206b3b57af755c60a8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5c378 → 0x2e96c set_main_audio_track_volume_default，0x5c380 → 0x2dcec resetRideEggOdoInfoHandle，0x5c38e → 0x2d900 fromUtf8，0x5c396 → 0x2dd04 playfestivalegglocalsoundeffectfile，0x5c3b0 strh r4, [r5, #0x10]"
     },
     {
       "address": "0x5c3b4",
@@ -16258,9 +16401,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_ATE_SYSTEM_FACTORY_SET",
       "relative_path": "functions/0x5c3b4.c",
-      "sha256": "5d2280e7a549d37c98b30fe47fcdbdb134f253fe35f788dcbefd33bbab68eccf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e72201db1e7edbe90cb1ee5a0f0ff7522ddc9577c982060e43d407aa91d2f3d5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5c40e → 0x2e158 at，0x5c44c → 0x2f434 combinByteToUint16，0x5c466 → 0x2e96c set_main_audio_track_volume_default，0x5c46c → 0x2dcec resetRideEggOdoInfoHandle，0x5c452 cmp r0, #9，0x5c534 strh r4, [r2, #8]"
     },
     {
       "address": "0x5c548",
@@ -16269,9 +16413,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::checklocalaudioplayerpidstatus",
       "relative_path": "functions/0x5c548.c",
-      "sha256": "568ef96882a144690d7ddf3e07d2b6c598dc5fa69c8c86b1c474143dfdbefb9a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b61913aba3fde32387718871efb827b517a31f0b9689e65281ca242ad35ac58",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5c56a → 0x2e4d0 waitpid，0x5c650 → 0x2d8c4 set_bt_audio_track，0x5c6d2 → 0x2f498 sprintf，0x5c6d8 → 0x2e200 system，0x5c554 cmp r3, #0，0x5c76c strh r7, [r4]"
     },
     {
       "address": "0x5c770",
@@ -16280,9 +16425,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::poweron_gunCharger_detect_notify",
       "relative_path": "functions/0x5c770.c",
-      "sha256": "a64b7af68d95844cfa87313e0f44351fe166d7827a19b8b2489f5e04161139dd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2de6191c0b3bd79108001c89a60cf04beef1f09cdbb32512f12bfaf2622d34ca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5c782 → 0x2e2b8 open64，0x5c792 → 0x2e194 ioctl，0x5c960 → 0x2de08 close，0x5c796 cmp r0, #0，0x5cbb8 cmp r4, #0xfb"
     },
     {
       "address": "0x5cbd8",
@@ -16353,9 +16499,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::mcucom_get_data_byte",
       "relative_path": "functions/0x5e850.c",
-      "sha256": "5c898ff2ea17fc323fc4b437b198053f5827b8a545b0c71065fc6184cff2a374",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc693fcdc0d25612823e1c59ed5ada8b79f3c79ebcae6d4a0575e0eb7dc2e2e5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5e864 → 0x2d7f4 vector，0x5e872 → 0x2e678 parse_byte_vector_value"
     },
     {
       "address": "0x5e88c",
@@ -16363,9 +16510,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x5e88c.c",
-      "sha256": "74195737359d39b29652c8700157443d774198dc361da332963e5513f612ba15",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d9446b314ccb28cfb8b97f7c51faa26cd529f586c90dca1c4e5bc231b5a01a67",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x5f178，0x5e89a → 0x2f280 strlen，0x5e8ae → 0x2f75c _M_create，0x5e8be → 0x2d084 _S_copy_chars，0x5e894 str r3, [r0]，0x5e8cc strb r1, [r2, r3]"
     },
     {
       "address": "0x5e8d2",
@@ -16403,9 +16551,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x5e946.c",
-      "sha256": "93cf5b24151ac92042f05f3e30a3a7d234c06b925369238c1a65c7d560c16461",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3db48fdb0cfd540eeb8384299704783757b482a8869bb6d8c66deef739db5a47",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接引用来自 0x5ea70、0x5ebbc，0x5e968 → 0x2ec1c ~WifiStaInfo，0x5e96e → 0x2dbc4 operator.delete，0x5e97a → 0x2eb3c，0x5e95a cmp r7, r5，0x5e962 cmp r6, #0"
     },
     {
       "address": "0x5e97e",
@@ -16514,9 +16663,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<WifiControl::WifiStaInfo>::detach_helper",
       "relative_path": "functions/0x5ebbc.c",
-      "sha256": "e9f4a4542f68fab32e9e2e48edbc3b56e8a7b1f184320c8b965674c377e77322",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "352f9c9ae234266fba470609b645e9c062a5aa24792a91331548aef2b06439a0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5ebcc → 0x2d81c detach，0x5ebe8 → 0x2f8e4 node_copy，0x5ebee → 0x2fc50 deref，0x5ebfa → 0x5e946 FUN_0005e946，0x5ebf2 cbnz r0, #0x5ec16，0x5ec08 str r5, [r4]"
     },
     {
       "address": "0x5ec18",
@@ -16535,9 +16685,10 @@
       "mode": "Thumb",
       "qualified_name": "ATETest::wifiTest",
       "relative_path": "functions/0x5ecb4.c",
-      "sha256": "0d499f2bf3761af5337c13fc4f670f3bb4e7eaec63d0101f04140a6d8a3a6779",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b4d9b94b4d635a1f9b8113a72c676550ddeb61891c7689c9980ae736b3892d9e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5ecbc → 0x2cd24 getInstance，0x5ecd6 → 0x2f5ac normalizedType，0x5ed08 → 0x2f630 registerNormalizedType，0x5ed0e → 0x2f000 ~QByteArray，0x5ecc8 str r0, [r6, #8]，0x5eec0 str r3, [r4, #0x30]"
     },
     {
       "address": "0x5eec4",
@@ -16556,9 +16707,10 @@
       "mode": "Thumb",
       "qualified_name": "ATETest::scanComplete",
       "relative_path": "functions/0x5f178.c",
-      "sha256": "487907d4893f835cb79d9c68847ce8cbd6944d05b99330696ef83465e9560f12",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aa6e827edba1e6f8803b380bf2cf499a355db4731c2eaffd6c34ef0aa1d88abb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5f1e0 → 0x5e88c FUN_0005e88c，0x5f204 → 0x2dad0 staConnect，0x5f20a → 0x2ccac _M_dispose，0x5f18e cmp r2, #0，0x5f2c8 str r3, [r4]"
     },
     {
       "address": "0x5f2cc",
@@ -16567,9 +16719,10 @@
       "mode": "Thumb",
       "qualified_name": "ATETest::connComplete",
       "relative_path": "functions/0x5f2cc.c",
-      "sha256": "a51668c292561f94dd0675f02c926baa6fdaf566365aed0c28b6170665dbc0f1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ebbbdbadf388565069ed4a00574e7a03e4dc2df64a9171ae1079a6ee7f323a91",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5f33c → 0x2d900 fromUtf8，0x5f2ec cbz r3, #0x5f350，0x5f420 ands r6, r6"
     },
     {
       "address": "0x5f424",
@@ -16577,9 +16730,11 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x5f424.c",
-      "sha256": "b286597b89403eccb229b4cd5d53ab02549a244f98174948aa3f14a790269988",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c804bb42acdb6fe0141aec0b41d2fd84546b307d4a4dc498b37fc43854314ef4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5f428 的空指针分支保留 r0=0，0x5f44e 截为半字，0x5f456 条件异或，0x5f460 不覆盖 r0",
+      "body_review": "已对照 Thumb 指令修正伪代码，保留原始导出来源"
     },
     {
       "address": "0x5f464",
@@ -16587,9 +16742,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x5f464.c",
-      "sha256": "7de34fa944d53ac25d43f2d6f2f558e984d9ee35ed3db1d556f8dd941ded48f1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc6457c2dc93eb9206fac2e43b8841c811d93ea3a93186f9dc5880b387395b20",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5f47a 设置首块初值，0x5f496 从常量池读取多项式，0x5f4fc 执行末尾取反"
     },
     {
       "address": "0x5f504",
@@ -16606,9 +16762,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x5f510.c",
-      "sha256": "2871b4b0545c8aa8a0aca9e83867e97b0ddf666e3c009d9ab91699b752c9713a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "417aa8baeadcafcceefd3e2cb7f2d41461241416f7a113492c59115a4101a363",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5f520 计算首块，0x5f530 续算。0x5f528 将两条路径的 r0 存到 +4"
     },
     {
       "address": "0x5f536",
@@ -20105,9 +20262,10 @@
       "mode": "Thumb",
       "qualified_name": "QWeakPointer<QObject>::assign<QObject>",
       "relative_path": "functions/0x63c5c.c",
-      "sha256": "489aac88789005d819f4e429eff19ac287a4b76257c2412d1c2e709cb4d21bed",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "de8244348a1fc1cfee625133e144feb758d6f34f25af0ca671306d55ad57de66",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x63c66 → 0x2fd38 getAndRef，0x63c7a → 0x2ee00 ref<int>，0x63c82 → 0x2ee0c deref<int>，0x63c8c → 0x2dbc4 operator.delete，0x63c62 cbz r1, #0x63ca0，0x63c90 strd r5, r6, [r4]"
     },
     {
       "address": "0x63ca4",
@@ -20115,9 +20273,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x63ca4.c",
-      "sha256": "88e7e8231c758e59a716c448ba5f0755c55507952c7f43ed492eeb80a858731f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4331403817f420905579f955f177245d714d3aed15eea9b6e4de0943d4a89647",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x63cbc → 0x2e914 __cxa_guard_acquire，0x63ccc → 0x2f210 __cxa_guard_release，0x63cde → 0x2dc4c __aeabi_atexit，0x63cf4 → 0x2eb30 operator.new，0x63cb4 ands r4, r4, #1，0x63d40 str r2, [r5, #0x4c]"
     },
     {
       "address": "0x63d44",

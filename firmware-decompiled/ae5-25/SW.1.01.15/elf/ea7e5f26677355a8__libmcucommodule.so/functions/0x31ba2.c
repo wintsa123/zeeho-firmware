@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、DIALOG_INFO::DIALOG_INFO 的调用。
+// 功能：分离弹窗列表存储，逐项分配并复制 DIALOG_INFO，递减旧块引用，最后一个引用释放时转到 0x302c6。
 // 名称：detach_helper
 // 地址：0x31ba2
 // 组件：libmcucommodule.so

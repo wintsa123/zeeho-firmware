@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QProcessEnvironment::systemEnvironment、QProcessEnvironment::value 的调用。
+// 功能：从系统进程环境按键读取字符串，未提供值时使用空字符串，释放临时环境对象并返回输出缓冲。
 // 名称：FUN_00041cfc
 // 地址：0x41cfc
 // 组件：libmcucommodule.so

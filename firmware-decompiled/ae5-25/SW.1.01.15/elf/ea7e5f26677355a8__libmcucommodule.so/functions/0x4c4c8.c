@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、QMessageLogger::debug 的调用。
+// 功能：读取并按模式更新自动背光属性，再按配置选择平台调光接口或系统背光命令，记录各分支结果。
 // 名称：mcucom_ATE_CtrlBackLight
 // 地址：0x4c4c8
 // 组件：libmcucommodule.so

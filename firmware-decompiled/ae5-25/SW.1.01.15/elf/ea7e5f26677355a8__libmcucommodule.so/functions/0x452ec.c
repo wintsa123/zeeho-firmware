@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::MCUCOMModule、QtSharedPointer::ExternalRefCountData::setQObjectShared 的调用。
+// 功能：在插件 +0x10 为空时分配并构造 MCU 对象，设置共享控制块和删除器，替换旧引用后返回。
 // 名称：initial
 // 地址：0x452ec
 // 组件：libmcucommodule.so

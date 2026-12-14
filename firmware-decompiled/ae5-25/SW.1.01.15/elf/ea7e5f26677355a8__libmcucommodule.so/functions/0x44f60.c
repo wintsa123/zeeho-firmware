@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：模块退出时检查 +0x101538 的 CFCP 对象，若线程仍运行则记录错误。两条路径均返回零，本函数没有停止线程的调用。
 // 名称：final
 // 地址：0x44f60
 // 组件：libmcucommodule.so

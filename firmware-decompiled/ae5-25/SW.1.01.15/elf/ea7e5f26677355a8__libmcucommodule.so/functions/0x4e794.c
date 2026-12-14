@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、at 的调用。
+// 功能：逐字节读取 +0x1463 起的八字节设置项 4，记录内容后发送向量副本。
 // 名称：mcucom_send_setitem4
 // 地址：0x4e794
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：根据布尔参数选择 true 或 false 文本，送入调试流后处理分隔空格。
 // 名称：operator<<
 // 地址：0x41290
 // 组件：libmcucommodule.so

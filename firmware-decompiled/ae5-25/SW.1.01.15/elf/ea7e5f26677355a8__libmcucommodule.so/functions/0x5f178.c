@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：产测扫描成功后构造连接参数并提交站点连接，释放临时字符串，扫描失败时只记录日志。
 // 名称：scanComplete
 // 地址：0x5f178
 // 组件：libmcucommodule.so

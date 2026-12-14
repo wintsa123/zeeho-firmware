@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、buildsoundeffectplay 的调用。
+// 功能：音效更新期间跳过按键播放，空闲时将编号格式化为至少四位十进制文本，组装播放请求并返回发送结果。
 // 名称：mcucom_tx_soundeffect_play
 // 地址：0x5b83c
 // 组件：libmcucommodule.so

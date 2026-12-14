@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：分离并扩展弹窗列表，两段复制保留插入位置前后的节点，旧块引用归零后释放。
 // 名称：detach_helper_grow
 // 地址：0x4046e
 // 组件：libmcucommodule.so
