@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、HintPreloadData 的调用。
+// 功能：图形驱动系统接口为原子计数器建立并初始化存储。
 // 名称：gckOS_AtomConstruct
 // 地址：0xc056ca28
 // 组件：Linux

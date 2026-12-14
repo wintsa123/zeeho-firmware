@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idivmod 的调用。
+// 功能：图形驱动算术接口通过 __aeabi_idivmod 取整数余数，除数为零时直接返回零。
 // 名称：gckMATH_ModuloInt
 // 地址：0xc056b15c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_nents、sg_next 的调用。
+// 功能：AES-GCM 平台实现，处理直接缓冲解密的独立子路径。
 // 名称：sp_aes_gcm_decrypt_zc_sb
 // 地址：0xc05fdb34
 // 组件：Linux

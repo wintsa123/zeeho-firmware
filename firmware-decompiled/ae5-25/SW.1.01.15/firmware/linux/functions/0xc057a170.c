@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Print 的调用。
+// 功能：GPU 页表接口查询并输出指定虚拟地址的页表项。
 // 名称：gckMMU_DumpPageTableEntry
 // 地址：0xc057a170
 // 组件：Linux

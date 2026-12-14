@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Allocate、gckOS_ZeroMemory 的调用。
+// 功能：GPU 事件接口建立管理对象并初始化关联资源。
 // 名称：gckEVENT_Construct
 // 地址：0xc05766dc
 // 组件：Linux

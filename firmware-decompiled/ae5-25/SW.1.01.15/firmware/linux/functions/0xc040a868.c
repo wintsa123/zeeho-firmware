@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_put_float、CARRY4 的调用。
+// 功能：VFP 单精度路径，将浮点值转换为无符号整数并写回目标寄存器。
 // 名称：vfp_single_ftoui
 // 地址：0xc040a868
 // 组件：Linux

@@ -2,9 +2,9 @@
 
 # htb_la-htb.o · ARM:LE:32:v8 · 4071d921ebc4
 
-[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [归档与链接后插件对照](../libnl-review.md)
 
-正文 3 · 未确认 3 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 4 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
 原件路径 `filesystems/spsdk/lib/libnl/cli/qdisc/htb.a`
 
@@ -16,9 +16,9 @@
 
 静态库成员。以下功能依据静态注释推断。
 
-- [0x10000](functions/0x10000.c) 功能未能确认；代码段的 Thumb 入口，缺少重定位信息，自指分支不能证明递归或死循环。
-- [0x10828](functions/0x10828.c) 功能未能确认；初始化段的 Thumb 入口，缺少重定位信息，自指分支不能证明递归或死循环。
-- [0x1084c](functions/0x1084c.c) 功能未能确认；清理段的 Thumb 入口，缺少重定位信息，自指分支不能证明递归或死循环。
+- [0x10000](functions/0x10000.c) 解析 HTB 类别的速率、量子、峰值速率、优先级及两个突发缓冲参数，优先级走无符号解析，其他项检查大小转换结果。
+- [0x10138](functions/0x10138.c) 独立解析 HTB 队列的 r2q 除数和默认类别编号，分别调用 rtnl\_htb\_set\_rate2quantum 和 rtnl\_htb\_set\_defcls。
+- [0x10828](functions/0x10828.c) htb 注册段先取队列描述符再取类别描述符，推定调用 nl\_cli\_tc\_register。
 
 ## 调用线索
 

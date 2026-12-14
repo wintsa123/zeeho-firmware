@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sched_getaffinity、CARRY4 的调用。
+// 功能：系统调用 242，获取处理器亲和性并按缓冲区长度返回掩码。
 // 名称：sys_sched_getaffinity
 // 地址：0xc0434ec4
 // 组件：Linux

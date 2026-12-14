@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_panic_constprop_0、vfp_raise_sigfpe 的调用。
+// 功能：根据浮点状态和异常标志选择发送浮点信号或输出 VFP 错误信息。
 // 名称：vfp_raise_exceptions
 // 地址：0xc0409d44
 // 组件：Linux

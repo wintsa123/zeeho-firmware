@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、hal_i2cm_reset 的调用。
+// 功能：复位 I²C 主控，配置 DMA 和总线频率后执行读传输。
 // 名称：sp_i2cm_dma_read
 // 地址：0xc05ee7a4
 // 组件：Linux

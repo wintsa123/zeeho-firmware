@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sockfd_lookup_light、move_addr_to_kernel 的调用。
+// 功能：系统调用 283，复制目标地址后交给套接字连接操作。
 // 名称：sys_connect
 // 地址：0xc061782c
 // 组件：Linux

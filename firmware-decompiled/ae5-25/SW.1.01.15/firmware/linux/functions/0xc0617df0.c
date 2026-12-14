@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sys_recvmmsg、arm_copy_from_user 的调用。
+// 功能：系统调用 365，根据超时和标志批量接收消息并逐条回写长度。
 // 名称：sys_recvmmsg
 // 地址：0xc0617df0
 // 组件：Linux

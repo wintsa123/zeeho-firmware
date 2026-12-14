@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __msecs_to_jiffies、mod_delayed_work_on 的调用。
+// 功能：图形驱动系统接口把毫秒延时换算为节拍并安排延迟工作。
 // 名称：gckOS_StartTimer
 // 地址：0xc056e870
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：GPU 硬件接口读取设备对象 +0x94 的电源管理状态。
 // 名称：gckHARDWARE_QueryPowerManagementState
 // 地址：0xc057cfc4
 // 组件：Linux

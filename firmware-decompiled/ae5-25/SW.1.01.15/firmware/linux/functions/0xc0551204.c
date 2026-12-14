@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_clk_get、seq_printf 的调用。
+// 功能：遍历平台时钟，按名称和当前频率两列写入 proc 输出。
 // 名称：sp_clk_proc_show
 // 地址：0xc0551204
 // 组件：Linux

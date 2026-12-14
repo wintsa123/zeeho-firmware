@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_wait_entry、prepare_to_wait_event 的调用。
+// 功能：使用等待队列和定时调度等待 BCH 完成事件。
 // 名称：sp_bch_wait.part.0.constprop.0
 // 地址：0xc05b4cdc
 // 组件：Linux

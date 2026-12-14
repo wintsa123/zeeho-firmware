@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_WriteRegisterEx、gckOS_ReadRegisterEx 的调用。
+// 功能：GPU 硬件接口选择并读取图形硬件性能计数器。
 // 名称：gckHARDWARE_ReadPerformanceRegister
 // 地址：0xc057bfc4
 // 组件：Linux

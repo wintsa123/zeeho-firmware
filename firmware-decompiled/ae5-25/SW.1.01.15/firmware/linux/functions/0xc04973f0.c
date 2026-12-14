@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getname_flags、do_execveat_common 的调用。
+// 功能：系统调用 387，按目录描述符和执行标志处理程序路径及映像替换。
 // 名称：sys_execveat
 // 地址：0xc04973f0
 // 组件：Linux

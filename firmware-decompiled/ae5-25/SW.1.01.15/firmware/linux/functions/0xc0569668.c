@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _random_read_part_0、init_wait_entry 的调用。
+// 功能：系统调用 384，校验标志和请求长度，再按随机源状态选择等待或返回数据。
 // 名称：sys_getrandom
 // 地址：0xc0569668
 // 组件：Linux

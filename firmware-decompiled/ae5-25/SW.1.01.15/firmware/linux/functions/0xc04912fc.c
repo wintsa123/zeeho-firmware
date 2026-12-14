@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 user_path_at_empty、inode_permission 的调用。
+// 功能：系统调用 61，解析和检查目录，更新进程根目录。
 // 名称：sys_chroot
 // 地址：0xc04912fc
 // 组件：Linux

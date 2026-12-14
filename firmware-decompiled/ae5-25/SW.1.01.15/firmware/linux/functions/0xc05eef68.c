@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、_sp_i2cm_psu_power_part_0 的调用。
+// 功能：按消息方向与长度分派 I²C 普通读写或 DMA 传输。
 // 名称：sp_master_xfer
 // 地址：0xc05eef68
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dma_contiguous_reserve_area、printk 的调用。
+// 功能：通过 dma_contiguous_reserve_area 为启动保护预留 CMA 连续内存。
 // 名称：sp_bootup_prot_reserve_cma
 // 地址：0xc07e20b2
 // 组件：Linux

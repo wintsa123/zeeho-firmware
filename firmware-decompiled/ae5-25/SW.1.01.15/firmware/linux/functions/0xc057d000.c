@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_ReadRegisterEx、gckOS_WriteRegisterEx 的调用。
+// 功能：GPU 硬件接口配置图形硬件性能统计寄存器的启用状态。
 // 名称：gckHARDWARE_SetGpuProfiler
 // 地址：0xc057d000
 // 组件：Linux

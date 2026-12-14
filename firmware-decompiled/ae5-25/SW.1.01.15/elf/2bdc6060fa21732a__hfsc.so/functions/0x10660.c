@@ -1,16 +1,12 @@
-// 功能：通过过程链接表转发对 strdup 的调用。
+// 功能：通过 GOT 槽 0x21028 尾跳至 strdup 的当前绑定，保留调用方寄存器参数和 LR。
 // 名称：strdup
 // 地址：0x10660
 // 组件：hfsc.so
-// 反编译器：Ghidra 12.2
+// 反编译器：ARM/Thumb 指令及动态重定位复核，手工还原伪 C
 
-/* WARNING: Unknown calling convention -- yet parameter storage is locked */
-
-char * strdup(char *__s)
-
+// 寄存器伪代码。装载器填入外部目标，原型和栈参数沿用上层调用。
+void strdup(void)
 {
-  char *pcVar1;
-
-  pcVar1 = strdup(__s);
-  return pcVar1;
+  r12 = 0x21028;
+  pc = *(code **)r12;
 }

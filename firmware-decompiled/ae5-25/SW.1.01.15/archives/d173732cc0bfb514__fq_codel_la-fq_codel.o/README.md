@@ -2,9 +2,9 @@
 
 # fq_codel_la-fq_codel.o · ARM:LE:32:v8 · d173732cc0bf
 
-[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [归档与链接后插件对照](../libnl-review.md)
 
-正文 3 · 未确认 3 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 3 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
 原件路径 `filesystems/spsdk/lib/libnl/cli/qdisc/fq_codel.a`
 
@@ -16,9 +16,9 @@
 
 静态库成员。以下功能依据静态注释推断。
 
-- [0x10000](functions/0x10000.c) 功能未能确认；代码段的 Thumb 入口，缺少重定位信息，自指分支不能证明递归或死循环。
-- [0x10398](functions/0x10398.c) 功能未能确认；初始化段的 Thumb 入口，缺少重定位信息，自指分支不能证明递归或死循环。
-- [0x103a8](functions/0x103a8.c) 功能未能确认；清理段的 Thumb 入口，缺少重定位信息，自指分支不能证明递归或死循环。
+- [0x10000](functions/0x10000.c) 按五项字节跳表分派 fq\_codel 的 limit、quantum、flows、interval 和 target，各值先解析为无符号整数。
+- [0x10398](functions/0x10398.c) fq\_codel 注册段按 .data+0x70 取队列描述符，推定调用 nl\_cli\_tc\_register。
+- [0x103a8](functions/0x103a8.c) fq\_codel 注销段按 .data+0x70 取队列描述符，推定调用 nl\_cli\_tc\_unregister。
 
 ## 调用线索
 

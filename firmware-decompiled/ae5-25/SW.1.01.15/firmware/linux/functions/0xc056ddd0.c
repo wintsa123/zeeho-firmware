@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_interruptible 的调用。
+// 功能：图形驱动系统接口以可中断方式等待取得信号量。
 // 名称：gckOS_AcquireSemaphore
 // 地址：0xc056ddd0
 // 组件：Linux

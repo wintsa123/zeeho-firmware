@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、sigsuspend 的调用。
+// 功能：系统调用 179，复制临时信号掩码并挂起，等待信号后恢复处理。
 // 名称：sys_rt_sigsuspend
 // 地址：0xc0427b84
 // 组件：Linux

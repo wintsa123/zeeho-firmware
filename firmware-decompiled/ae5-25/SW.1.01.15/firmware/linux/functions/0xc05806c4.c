@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_GetPageSize、gckOS_AllocateNonPagedMemory 的调用。
+// 功能：GPU 硬件接口准备硬件操作函数及相关地址记录。
 // 名称：gckHARDWARE_PrepareFunctions
 // 地址：0xc05806c4
 // 组件：Linux

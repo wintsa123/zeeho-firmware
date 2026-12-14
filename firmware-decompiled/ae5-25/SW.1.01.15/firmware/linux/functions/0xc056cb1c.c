@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：图形驱动系统接口对共享计数器执行原子递减。
 // 名称：gckOS_AtomDecrement
 // 地址：0xc056cb1c
 // 组件：Linux

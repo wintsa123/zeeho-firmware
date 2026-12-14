@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_get_float、vfp_single_normalise_denormal 的调用。
+// 功能：VFP 单精度路径，组合浮点乘法和加法并完成舍入。
 // 名称：vfp_single_multiply_accumulate.constprop.0
 // 地址：0xc040b36c
 // 组件：Linux

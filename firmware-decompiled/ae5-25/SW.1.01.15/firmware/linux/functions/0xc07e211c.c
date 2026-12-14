@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、kmem_cache_alloc 的调用。
+// 功能：分配平台 IPC 对象，创建内核线程并申请中断。
 // 名称：sp_ipc_init
 // 地址：0xc07e211c
 // 组件：Linux

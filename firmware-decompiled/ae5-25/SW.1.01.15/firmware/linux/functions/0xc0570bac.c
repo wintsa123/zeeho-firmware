@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckVIDMEM_HANDLE_Lookup、gckKERNEL_RemoveProcessDB 的调用。
+// 功能：图形驱动内核接口根据句柄查找显存节点，移除进程记录并归还引用。
 // 名称：gckKERNEL_ReleaseVideoMemory
 // 地址：0xc0570bac
 // 组件：Linux

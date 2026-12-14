@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：GPU 硬件接口向非空输出参数分别写入 0x8000000 与零。
 // 名称：gckHARDWARE_QuerySystemMemory
 // 地址：0xc057cb84
 // 组件：Linux

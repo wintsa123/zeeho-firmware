@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Print、gckOS_ReadRegisterEx 的调用。
+// 功能：GPU 硬件接口输出图形地址转换异常诊断信息。
 // 名称：gckHARDWARE_DumpMMUException
 // 地址：0xc057eacc
 // 组件：Linux

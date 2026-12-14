@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__task_pid_nr_ns 的调用。
+// 功能：图形驱动系统接口分配同步信号并初始化等待队列，登记到整数编号表。
 // 名称：gckOS_CreateSignal
 // 地址：0xc056e010
 // 组件：Linux

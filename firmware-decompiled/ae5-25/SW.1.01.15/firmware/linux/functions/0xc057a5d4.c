@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckMATH_ModuloInt 的调用。
+// 功能：显存管理接口按大小和对齐要求从显存池分配连续区间。
 // 名称：gckVIDMEM_AllocateLinear
 // 地址：0xc057a5d4
 // 组件：Linux

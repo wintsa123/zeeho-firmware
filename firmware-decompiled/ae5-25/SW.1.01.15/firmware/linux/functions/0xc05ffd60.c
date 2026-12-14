@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_ctx_queue、crypto_ctx_wait 的调用。
+// 功能：ChaCha20-Poly1305 平台实现，提交数据变换请求。
 // 名称：sp_chacha20poly1305_do_crypt
 // 地址：0xc05ffd60
 // 组件：Linux

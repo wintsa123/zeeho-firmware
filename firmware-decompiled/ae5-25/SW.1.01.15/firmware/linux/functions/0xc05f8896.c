@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_nents、scatterwalk_map_and_copy 的调用。
+// 功能：AES-GCM 平台实现，执行直接缓冲的解密与校验路径。
 // 名称：sp_aes_gcm_decrypt_zc
 // 地址：0xc05f8896
 // 组件：Linux

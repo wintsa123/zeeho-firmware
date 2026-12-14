@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、vmalloc 的调用。
+// 功能：图形驱动系统接口按请求大小选择内核分配或虚拟连续分配并输出指针。
 // 名称：gckOS_AllocateMemory
 // 地址：0xc056b8d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spi_nand_getfeatures、mmiocpy 的调用。
+// 功能：从 DMA、器件编号或特性读取路径取得数据并填充缓冲。
 // 名称：sp_spinand_read_buf
 // 地址：0xc05b49b4
 // 组件：Linux

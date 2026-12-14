@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_GetProfileTick、CARRY4 的调用。
+// 功能：GPU 状态计时接口查询图形核心各状态对应的累计时间。
 // 名称：gckSTATETIMER_Query
 // 地址：0xc057c19c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__task_pid_nr_ns 的调用。
+// 功能：图形驱动系统接口清理页锁定期间建立的用户映射及记录。
 // 名称：gckOS_UnlockPages
 // 地址：0xc056d0e4
 // 组件：Linux

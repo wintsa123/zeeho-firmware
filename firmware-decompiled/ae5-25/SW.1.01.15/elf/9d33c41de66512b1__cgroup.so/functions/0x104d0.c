@@ -1,14 +1,11 @@
-// 功能：将调用转交给 __gmon_start__，不传入参数。
+// 功能：取性能分析钩子 __gmon_start__ 的动态槽，未绑定时返回，否则尾跳 0x10464。
 // 名称：FUN_000104d0
 // 地址：0x104d0
 // 组件：cgroup.so
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Removing unreachable block (ram,0x000104e4) */
+// 反编译器：ARM/Thumb 指令及动态重定位复核，手工还原伪 C
 
 void FUN_000104d0(void)
-
 {
-  __gmon_start__();
-  return;
+  if (*(code **)0x21038 != 0)
+    __gmon_start__();
 }

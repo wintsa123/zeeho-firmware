@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_FreePagedMemory、gckOS_Free 的调用。
+// 功能：显存管理接口释放此前分配的内存。
 // 名称：gckVIDMEM_Free
 // 地址：0xc057a894
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_AtomDecrement 的调用。
+// 功能：显存管理接口归还显存节点引用，按剩余引用决定是否释放。
 // 名称：gckVIDMEM_NODE_Dereference
 // 地址：0xc057afd4
 // 组件：Linux

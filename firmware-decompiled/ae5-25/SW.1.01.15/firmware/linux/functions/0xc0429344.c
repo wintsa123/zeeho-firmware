@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable、CARRY4 的调用。
+// 功能：系统调用 121，校验权限及长度后更新 UTS 命名空间中的域名。
 // 名称：sys_setdomainname
 // 地址：0xc0429344
 // 组件：Linux

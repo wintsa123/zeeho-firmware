@@ -1,16 +1,12 @@
-// 功能：通过过程链接表转发对 strchr 的调用。
+// 功能：通过 GOT 槽 0x21044 尾跳至 strchr 的当前绑定，保留调用方寄存器参数和 LR。
 // 名称：strchr
 // 地址：0x106b4
 // 组件：hfsc.so
-// 反编译器：Ghidra 12.2
+// 反编译器：ARM/Thumb 指令及动态重定位复核，手工还原伪 C
 
-/* WARNING: Unknown calling convention -- yet parameter storage is locked */
-
-char * strchr(char *__s,int __c)
-
+// 寄存器伪代码。装载器填入外部目标，原型和栈参数沿用上层调用。
+void strchr(void)
 {
-  char *pcVar1;
-
-  pcVar1 = strchr(__s,__c);
-  return pcVar1;
+  r12 = 0x21044;
+  pc = *(code **)r12;
 }

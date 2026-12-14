@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfs_fstatat、cp_new_stat64 的调用。
+// 功能：系统调用 196，查询链接自身属性并写回 64 位 stat 结构。
 // 名称：sys_lstat64
 // 地址：0xc0495acc
 // 组件：Linux

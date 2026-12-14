@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、printk 的调用。
+// 功能：填充分组密码算法描述并交给内核算法注册接口。
 // 名称：sp_register_blkcipher_alg
 // 地址：0xc05f6d66
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：图形驱动内核接口查找图形内存对应的 GPU 访问地址。
 // 名称：gckKERNEL_GetGPUAddress
 // 地址：0xc05714b4
 // 组件：Linux

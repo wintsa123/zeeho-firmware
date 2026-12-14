@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_ReleaseMutex 的调用。
+// 功能：GPU 页表接口归还指定页表区间并更新空闲记录。
 // 名称：gckMMU_FreePages
 // 地址：0xc0579ffc
 // 组件：Linux

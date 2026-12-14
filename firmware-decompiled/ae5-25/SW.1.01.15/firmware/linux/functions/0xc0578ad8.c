@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_FreeMemory、gckOS_DeleteMutex 的调用。
+// 功能：图形驱动堆接口清理关联资源并销毁对象。
 // 名称：gckHEAP_Destroy
 // 地址：0xc0578ad8
 // 组件：Linux

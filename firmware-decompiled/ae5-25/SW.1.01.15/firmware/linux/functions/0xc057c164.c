@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_GetProfileTick、CARRY4 的调用。
+// 功能：GPU 状态计时接口将经过的时间累计到相应状态的计数器。
 // 名称：gckSTATETIMER_Accumulate
 // 地址：0xc057c164
 // 组件：Linux

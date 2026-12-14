@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、ktime_get_with_offset 的调用。
+// 功能：系统调用 116，汇总运行时间、负载和内存等系统统计并复制到用户区。
 // 名称：sys_sysinfo
 // 地址：0xc0429be0
 // 组件：Linux

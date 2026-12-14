@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、mutex_lock 的调用。
+// 功能：图形驱动系统接口将已有内存绑定到图形驱动的内存描述符。
 // 名称：gckOS_WrapMemory
 // 地址：0xc056ea0c
 // 组件：Linux

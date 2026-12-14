@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ptrace_notify、send_sig 的调用。
+// 功能：在系统调用退出时根据线程标志通知跟踪处理。
 // 名称：syscall_trace_exit
 // 地址：0xc040ef7c
 // 组件：Linux

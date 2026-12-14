@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sunplus_uart_init_config、uart_register_driver 的调用。
+// 功能：读取 UART 配置并依次注册串口核心、平台设备及驱动，保留失败清理路径。
 // 名称：sunplus_uart_init
 // 地址：0xc07eae62
 // 组件：Linux

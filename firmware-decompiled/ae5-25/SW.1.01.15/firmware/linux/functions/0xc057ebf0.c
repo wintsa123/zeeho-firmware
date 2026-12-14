@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_PrintN、gckOS_ReadRegisterEx 的调用。
+// 功能：GPU 硬件接口输出图形硬件状态及相关寄存器诊断。
 // 名称：gckHARDWARE_DumpGPUState
 // 地址：0xc057ebf0
 // 组件：Linux

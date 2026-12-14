@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0x69。
+// 功能：GPU 硬件接口按特性编号查询当前图形核心的能力标志。
 // 名称：gckHARDWARE_IsFeatureAvailable
 // 地址：0xc057ea04
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckHARDWARE_Interrupt 的调用。
+// 功能：图形驱动内核接口通知类型为零时转交硬件中断入口，其他类型返回零。
 // 名称：gckKERNEL_Notify
 // 地址：0xc056b138
 // 组件：Linux

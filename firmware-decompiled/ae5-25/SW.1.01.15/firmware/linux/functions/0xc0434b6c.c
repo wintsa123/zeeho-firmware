@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_process_by_pid_part_0、find_task_by_vpid 的调用。
+// 功能：系统调用 157，查询目标任务当前调度策略。
 // 名称：sys_sched_getscheduler
 // 地址：0xc0434b6c
 // 组件：Linux

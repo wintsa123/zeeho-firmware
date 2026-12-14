@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Destroy、gckOS_Free 的调用。
+// 功能：GPU 页表接口清理关联资源并销毁对象。
 // 名称：gckMMU_Destroy
 // 地址：0xc057974c
 // 组件：Linux

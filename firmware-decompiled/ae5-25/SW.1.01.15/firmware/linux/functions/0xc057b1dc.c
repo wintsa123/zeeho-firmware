@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Allocate、gckOS_ZeroMemory 的调用。
+// 功能：显存管理接口将用户提供的内存包装成虚拟显存节点。
 // 名称：gckVIDMEM_ConstructVirtualFromUserMemory
 // 地址：0xc057b1dc
 // 组件：Linux

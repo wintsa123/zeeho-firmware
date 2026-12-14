@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、do_blocks 的调用。
+// 功能：整理剩余数据与分块状态，导出异步散列上下文。
 // 名称：sp_ahash_export
 // 地址：0xc060332e
 // 组件：Linux

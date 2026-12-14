@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_GetProcessID、gckOS_QueryNeedCopy 的调用。
+// 功能：GPU 事件接口复制或映射调用方事件记录并提交。
 // 名称：gckEVENT_Commit
 // 地址：0xc0577ca0
 // 组件：Linux

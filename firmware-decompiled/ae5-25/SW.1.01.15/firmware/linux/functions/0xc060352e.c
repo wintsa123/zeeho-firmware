@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_ctx_init、sp_dma_pool_alloc 的调用。
+// 功能：建立异步散列硬件上下文并分配 DMA 缓冲。
 // 名称：sp_ahash_cra_init
 // 地址：0xc060352e
 // 组件：Linux

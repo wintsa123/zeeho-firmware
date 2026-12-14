@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、CARRY4 的调用。
+// 功能：VFP 双精度路径，按浮点状态执行规格化和舍入，再写回目标寄存器。
 // 名称：vfp_double_normaliseround
 // 地址：0xc040c37c
 // 组件：Linux

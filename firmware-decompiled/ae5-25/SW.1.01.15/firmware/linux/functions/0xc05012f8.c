@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_get_type_from_user_constprop_0、strndup_user 的调用。
+// 功能：系统调用 310，解析请求描述与目标密钥环并提交查找。
 // 名称：sys_request_key
 // 地址：0xc05012f8
 // 组件：Linux

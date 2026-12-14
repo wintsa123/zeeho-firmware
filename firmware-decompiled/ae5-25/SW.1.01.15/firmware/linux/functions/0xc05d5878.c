@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ep9_handle_constprop_0 的调用。
+// 功能：在工作队列中调用 EP9 端点处理函数。
 // 名称：sp_udc_ep9_work
 // 地址：0xc05d5878
 // 组件：Linux

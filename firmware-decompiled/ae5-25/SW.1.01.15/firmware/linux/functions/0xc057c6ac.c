@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：GPU 硬件接口按硬件寻址方式拆分内存池编号与地址偏移。
 // 名称：gckHARDWARE_SplitMemory
 // 地址：0xc057c6ac
 // 组件：Linux

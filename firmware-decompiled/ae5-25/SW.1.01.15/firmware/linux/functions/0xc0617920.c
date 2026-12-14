@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 import_single_range、sockfd_lookup_light 的调用。
+// 功能：系统调用 290，导入用户数据及可选目的地址，提交套接字发送。
 // 名称：sys_sendto
 // 地址：0xc0617920
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、find_process_by_pid_part_0 的调用。
+// 功能：系统调用 381，按用户结构长度返回任务的调度策略和附加属性。
 // 名称：sys_sched_getattr
 // 地址：0xc0434c18
 // 组件：Linux

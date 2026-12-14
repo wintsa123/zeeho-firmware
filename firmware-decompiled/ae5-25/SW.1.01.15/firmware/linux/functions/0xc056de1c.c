@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：图形驱动系统接口释放信号量结构。
 // 名称：gckOS_DestroySemaphore
 // 地址：0xc056de1c
 // 组件：Linux

@@ -1,43 +1,37 @@
-// 功能：解析 bfifo 队列的帮助和字节上限选项；替代反编译结果中的重复输出调用尚未确认。
+// 功能：解析 bfifo 队列的字节上限，nl_size2int 返回负值时上报格式错误，成功时把换算值传给限长设置函数，帮助只打印一次。
 // 名称：FUN_00010594
 // 地址：0x10594
 // 组件：bfifo.so
-// 反编译器：angr 9.2.213
+// 反编译器：ARM/Thumb 指令及动态重定位复核，手工还原伪 C
 
-extern int g_21048;
-extern unsigned int optarg;
-
-unsigned int sub_10595(int a0, int a1, int a2)
+void FUN_00010594(void *tc, int argc, char **argv)
 {
-    unsigned int v2;  // r0
-    unsigned int v3;  // r0
-    unsigned int v0;  // [bp-0x34]
-    unsigned int flag;  // [bp-0x2c]
+  static const struct option options[] = {
+    { "help", 0, NULL, 'h' },
+    { "limit", 1, NULL, 0x101 },
+    { NULL, 0, NULL, 0 }
+  };
+  // 原调用点后没有正常续段，按 nl_cli_fatal 终止当前路径。
 
-    while (true)
-    {
-        flag = 0;
-        v2 = getopt_long(a1, a2, "h", 0x21048, &flag);
-        if (v2 == 4294967295)
-            return v2;
-        switch (v2)
-        {
-        case 104:
-            v3 = puts("Usage: nl-qdisc-add [...] bfifo [OPTIONS]...\n\nOPTIONS\n     --help                Show this help text.\n     --limit=LIMIT         Maximum queue length in number of bytes.\n\nEXAMPLE    # Attach bfifo with a 4KB bytes limit to eth1\n    nl-qdisc-add --dev=eth1 --parent=root bfifo --limit=4096");
-            return puts("Usage: nl-qdisc-add [...] bfifo [OPTIONS]...\n\nOPTIONS\n     --help                Show this help text.\n     --limit=LIMIT         Maximum queue length in number of bytes.\n\nEXAMPLE    # Attach bfifo with a 4KB bytes limit to eth1\n    nl-qdisc-add --dev=eth1 --parent=root bfifo --limit=4096");
-        case 257:
-            v0 = 0x100000;
-            if (nl_size2int(optarg) >= 0)
-            {
-                rtnl_qdisc_fifo_set_limit(a0);
-                break;
-            }
-            else
-            {
-                nl_cli_fatal();
-            }
-        default:
-            continue;
-        }
+  for (;;) {
+    int index = 0;
+    switch (getopt_long(argc, argv, "h", options, &index)) {
+    case -1:
+      return;
+    case 'h':
+      puts("Usage: nl-qdisc-add [...] bfifo [OPTIONS]...\n\nOPTIONS\n     --help                Show this help text.\n     --limit=LIMIT         Maximum queue length in number of bytes.\n\nEXAMPLE    # Attach bfifo with a 4KB bytes limit to eth1\n    nl-qdisc-add --dev=eth1 --parent=root bfifo --limit=4096");
+      return;
+    case 0x101: {
+      int bytes = nl_size2int(optarg);
+      if (bytes < 0) {
+        nl_cli_fatal(bytes, "Unable to parse bfifo limit \"%s\": Invalid format.", optarg);
+        return;
+      }
+      rtnl_qdisc_fifo_set_limit(tc, bytes);
+      break;
     }
+    default:
+      break;
+    }
+  }
 }

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VFP_bounce、process_exception 的调用。
+// 功能：检查异常控制和 FPSCR 状态，选择异常处理或跳过当前异常。
 // 名称：look_for_VFP_exceptions
 // 地址：0xc040a13e
 // 组件：Linux

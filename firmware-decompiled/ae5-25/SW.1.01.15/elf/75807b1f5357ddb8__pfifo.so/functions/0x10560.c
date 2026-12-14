@@ -1,14 +1,10 @@
-// 功能：直接返回，伪代码中未见其他操作。
+// 功能：初始化数组首项，尾跳到事务内存克隆表注册检查。本件表为空。
 // 名称：_INIT_0
 // 地址：0x10560
 // 组件：pfifo.so
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Removing unreachable block (ram,0x00010504) */
-/* WARNING: Removing unreachable block (ram,0x0001050a) */
+// 反编译器：ARM/Thumb 指令及动态重定位复核，手工还原伪 C
 
 void _INIT_0(void)
-
 {
-  return;
+  FUN_000104ec();
 }

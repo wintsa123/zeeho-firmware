@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Print、gckOS_ReadRegisterEx 的调用。
+// 功能：GPU 命令队列接口输出正在执行的图形命令缓冲区。
 // 名称：gckCOMMAND_DumpExecutingBuffer
 // 地址：0xc0574460
 // 组件：Linux

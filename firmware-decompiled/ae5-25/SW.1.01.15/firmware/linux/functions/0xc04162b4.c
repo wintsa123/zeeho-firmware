@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down、dlMalloc_Check 的调用。
+// 功能：在信号量保护下调用 dlMalloc_Check 检查分块分配状态。
 // 名称：sp_chunk_check
 // 地址：0xc04162b4
 // 组件：Linux

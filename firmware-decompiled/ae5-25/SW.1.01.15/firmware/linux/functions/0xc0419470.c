@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 platform_get_resource、mutex_lock 的调用。
+// 功能：查找平台资源，提交 CBDMA 读方向传输并处理超时。
 // 名称：sp_cbdma_read
 // 地址：0xc0419470
 // 组件：Linux

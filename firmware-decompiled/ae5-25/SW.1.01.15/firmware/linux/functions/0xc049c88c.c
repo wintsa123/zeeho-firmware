@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getname_flags、filename_create 的调用。
+// 功能：系统调用 331，相对目录描述符解析新名称并建立符号链接。
 // 名称：sys_symlinkat
 // 地址：0xc049c88c
 // 组件：Linux

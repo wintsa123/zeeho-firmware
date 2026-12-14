@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Broadcast、gckOS_Delay 的调用。
+// 功能：图形驱动内核接口根据显存池与对齐要求分配线性显存，按配置尝试虚拟内存路径。
 // 名称：gckKERNEL_AllocateLinearMemory
 // 地址：0xc057094c
 // 组件：Linux

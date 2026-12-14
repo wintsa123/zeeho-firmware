@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_ReleaseMutex 的调用。
+// 功能：图形驱动内核接口从驱动对象名映射回指针。
 // 名称：gckKERNEL_QueryPointerFromName
 // 地址：0xc0571ce8
 // 组件：Linux

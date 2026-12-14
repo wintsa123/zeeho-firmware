@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、gckOS_AcquireMutex 的调用。
+// 功能：在互斥锁保护下遍历 16 个进程哈希桶，按 PID 和进程名称两列列出图形驱动客户。
 // 名称：gc_clients_show
 // 地址：0xc0569b68
 // 组件：Linux

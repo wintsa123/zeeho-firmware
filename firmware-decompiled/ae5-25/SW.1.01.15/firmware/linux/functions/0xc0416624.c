@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_killable、printk 的调用。
+// 功能：按池取得分配设备并在信号量保护下批量释放 CMA 分块。
 // 名称：sp_chunk_free_all
 // 地址：0xc0416624
 // 组件：Linux

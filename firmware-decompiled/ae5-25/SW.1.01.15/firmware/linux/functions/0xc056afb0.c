@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckKERNEL_QueryPointerFromName、gckOS_MapMemory 的调用。
+// 功能：图形驱动内核接口将指定内存映射到调用进程并记录对应关系。
 // 名称：gckKERNEL_MapMemory
 // 地址：0xc056afb0
 // 组件：Linux

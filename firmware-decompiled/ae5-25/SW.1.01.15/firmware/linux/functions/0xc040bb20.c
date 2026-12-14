@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_get_double、vfp_put_double 的调用。
+// 功能：VFP 双精度路径，翻转符号位并写回 VFP 寄存器。
 // 名称：vfp_double_fneg
 // 地址：0xc040bb20
 // 组件：Linux

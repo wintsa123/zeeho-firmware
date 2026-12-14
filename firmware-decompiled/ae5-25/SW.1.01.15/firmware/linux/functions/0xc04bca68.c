@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_unused_fd_flags、eventfd_file_create_part_0 的调用。
+// 功能：系统调用 356，按初值和标志建立事件计数描述符。
 // 名称：sys_eventfd2
 // 地址：0xc04bca68
 // 组件：Linux

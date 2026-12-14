@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：GPU 硬件接口输出当前频率比例、最低比例和固定上限 64。
 // 名称：gckHARDWARE_GetFscaleValue
 // 地址：0xc057d104
 // 组件：Linux

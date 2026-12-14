@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckKERNEL_AllocateNameFromPointer、gckEVENT_AllocateRecord 的调用。
+// 功能：GPU 事件接口登记销毁虚拟命令缓冲的事件。
 // 名称：gckEVENT_DestroyVirtualCommandBuffer
 // 地址：0xc05771c8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_unlock 的调用。
+// 功能：图形驱动系统接口检查互斥锁对象后调用 mutex_unlock。
 // 名称：gckOS_ReleaseMutex
 // 地址：0xc056c960
 // 组件：Linux

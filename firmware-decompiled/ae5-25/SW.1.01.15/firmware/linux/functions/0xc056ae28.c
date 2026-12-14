@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckHARDWARE_SetPowerManagementState、free_irq 的调用。
+// 功能：图形设备接口停用图形核心的中断处理并停止后台线程。
 // 名称：gckGALDEVICE_Stop
 // 地址：0xc056ae28
 // 组件：Linux

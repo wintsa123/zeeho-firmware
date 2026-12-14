@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_aes_gcm_calc_mackey、printk 的调用。
+// 功能：AES-GCM 平台实现，分派解密请求并处理认证结果。
 // 名称：sp_aes_gcm_decrypt
 // 地址：0xc05f935a
 // 组件：Linux

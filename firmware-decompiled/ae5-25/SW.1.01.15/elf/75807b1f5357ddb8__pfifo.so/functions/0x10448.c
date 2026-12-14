@@ -1,16 +1,12 @@
-// 功能：通过过程链接表转发对 puts 的调用。
+// 功能：通过 GOT 槽 0x2101c 尾跳至 puts 的当前绑定，保留调用方寄存器参数和 LR。
 // 名称：puts
 // 地址：0x10448
 // 组件：pfifo.so
-// 反编译器：Ghidra 12.2
+// 反编译器：ARM/Thumb 指令及动态重定位复核，手工还原伪 C
 
-/* WARNING: Unknown calling convention -- yet parameter storage is locked */
-
-int puts(char *__s)
-
+// 寄存器伪代码。装载器填入外部目标，原型和栈参数沿用上层调用。
+void puts(void)
 {
-  int iVar1;
-
-  iVar1 = puts(__s);
-  return iVar1;
+  r12 = 0x2101c;
+  pc = *(code **)r12;
 }

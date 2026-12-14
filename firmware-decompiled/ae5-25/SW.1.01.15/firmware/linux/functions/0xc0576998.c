@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckMATH_ModuloInt 的调用。
+// 功能：GPU 事件接口为待提交事件取得一个可用的硬件事件槽。
 // 名称：gckEVENT_GetEvent
 // 地址：0xc0576998
 // 组件：Linux

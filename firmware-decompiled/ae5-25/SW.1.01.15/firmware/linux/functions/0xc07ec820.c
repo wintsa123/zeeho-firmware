@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __init_waitqueue_head、__mutex_init 的调用。
+// 功能：建立 USB 主机延时初始化的等待队列、互斥量、工作队列和定时器。
 // 名称：sunplus_usb_host_delay_init
 // 地址：0xc07ec820
 // 组件：Linux

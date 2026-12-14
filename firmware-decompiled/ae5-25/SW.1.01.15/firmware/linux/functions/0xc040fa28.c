@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 restore_sigframe、restore_altstack 的调用。
+// 功能：从实时信号帧恢复上下文和备用信号栈，帧无效时转异常处理。
 // 名称：sys_rt_sigreturn
 // 地址：0xc040fa28
 // 组件：Linux

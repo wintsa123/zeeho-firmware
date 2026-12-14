@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、sp_power_cfg 的调用。
+// 功能：在互斥锁及电源管理保护下提交 CBDMA 填充，等待完成并报告超时。
 // 名称：sp_cbdma_memset
 // 地址：0xc04191b0
 // 组件：Linux

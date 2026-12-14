@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：GPU 硬件接口读取硬件对象记录的内存容量和布局参数。
 // 名称：gckHARDWARE_QueryMemory
 // 地址：0xc057c5e0
 // 组件：Linux

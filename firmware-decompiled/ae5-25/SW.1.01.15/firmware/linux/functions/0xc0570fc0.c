@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Print、gckOS_PrintN 的调用。
+// 功能：图形驱动内核接口处理图形核心异常恢复，复位硬件并通知未完成事件。
 // 名称：gckKERNEL_Recovery
 // 地址：0xc0570fc0
 // 组件：Linux

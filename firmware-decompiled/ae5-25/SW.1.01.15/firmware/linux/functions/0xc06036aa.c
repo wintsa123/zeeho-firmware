@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_dma_pool_free、crypto_ctx_exit 的调用。
+// 功能：清理异步散列上下文并释放 DMA 缓冲。
 // 名称：sp_ahash_cra_exit
 // 地址：0xc06036aa
 // 组件：Linux

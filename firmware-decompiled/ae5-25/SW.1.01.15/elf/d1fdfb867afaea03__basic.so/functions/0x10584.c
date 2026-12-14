@@ -1,12 +1,12 @@
-// 功能：通过过程链接表转发对 rtnl_tc_str2handle 的调用。
+// 功能：通过 GOT 槽 0x21038 尾跳至 rtnl_tc_str2handle 的当前绑定，保留调用方寄存器参数和 LR。
 // 名称：rtnl_tc_str2handle
 // 地址：0x10584
 // 组件：basic.so
-// 反编译器：Ghidra 12.2
+// 反编译器：ARM/Thumb 指令及动态重定位复核，手工还原伪 C
 
+// 寄存器伪代码。装载器填入外部目标，原型和栈参数沿用上层调用。
 void rtnl_tc_str2handle(void)
-
 {
-  rtnl_tc_str2handle();
-  return;
+  r12 = 0x21038;
+  pc = *(code **)r12;
 }

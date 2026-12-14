@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_ReleaseMutex 的调用。
+// 功能：图形驱动内核接口根据整数编号查找绑定的图形对象。
 // 名称：gckKERNEL_QueryIntegerId
 // 地址：0xc0571bb4
 // 组件：Linux

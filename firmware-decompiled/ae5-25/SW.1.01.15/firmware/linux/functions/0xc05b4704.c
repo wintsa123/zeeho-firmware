@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spi_nand_write_by_dma、printk 的调用。
+// 功能：分派闪存复位、地址设置和页传输等 NAND 命令。
 // 名称：sp_spinand_cmdfunc
 // 地址：0xc05b4704
 // 组件：Linux

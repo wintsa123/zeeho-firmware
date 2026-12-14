@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、device_del 的调用。
+// 功能：停止 USB 设备控制器并移除对应设备。
 // 名称：sp_udc_stop
 // 地址：0xc05d37f0
 // 组件：Linux

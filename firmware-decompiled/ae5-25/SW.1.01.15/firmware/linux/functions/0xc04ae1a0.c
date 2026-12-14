@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wakeup_flusher_threads、iterate_supers 的调用。
+// 功能：系统调用 36，发起全系统文件与缓存回写。
 // 名称：sys_sync
 // 地址：0xc04ae1a0
 // 组件：Linux

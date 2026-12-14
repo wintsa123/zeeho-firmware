@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_DestroyKernelVirtualMapping、gckMMU_FreePages 的调用。
+// 功能：图形驱动内核接口解除虚拟命令缓冲映射并归还 GPU 页表及物理页。
 // 名称：gckKERNEL_DestroyVirtualCommandBuffer
 // 地址：0xc057141c
 // 组件：Linux

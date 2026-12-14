@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_sys_times、arm_copy_to_user 的调用。
+// 功能：系统调用 43，汇总进程及已等待子进程的用户态和内核态 CPU 时间。
 // 名称：sys_times
 // 地址：0xc0428ed8
 // 组件：Linux

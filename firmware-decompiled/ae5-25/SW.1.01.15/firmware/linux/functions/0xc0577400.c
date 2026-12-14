@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckKERNEL_AllocateNameFromPointer、gckEVENT_AllocateRecord 的调用。
+// 功能：GPU 事件接口登记完成后释放连续内存的事件。
 // 名称：gckEVENT_FreeContiguousMemory
 // 地址：0xc0577400
 // 组件：Linux

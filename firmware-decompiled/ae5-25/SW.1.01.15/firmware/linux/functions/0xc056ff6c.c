@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Free、gckDEBUGFS_DIR_Deinit 的调用。
+// 功能：图形驱动系统接口释放已登记的内存分配器并清理调试目录。
 // 名称：gckOS_FreeAllocators
 // 地址：0xc056ff6c
 // 组件：Linux

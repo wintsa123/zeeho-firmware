@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：图形驱动系统接口复制用户数据到内核，处理未复制的剩余字节。
 // 名称：gckOS_CopyFromUserData
 // 地址：0xc056d2c4
 // 组件：Linux

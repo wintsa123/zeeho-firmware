@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、vfp_get_float 的调用。
+// 功能：输出未处理的 VFP 指令、控制状态及浮点寄存器诊断。
 // 名称：vfp_panic.constprop.0
 // 地址：0xc040d79c
 // 组件：Linux

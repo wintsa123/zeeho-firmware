@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Allocate、gckOS_ZeroMemory 的调用。
+// 功能：显存管理接口为显存节点分配进程可引用的句柄。
 // 名称：gckVIDMEM_HANDLE_Allocate
 // 地址：0xc057a1dc
 // 组件：Linux

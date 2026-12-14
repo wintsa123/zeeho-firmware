@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_udc_enable_constprop_0、DataSynchronizationBarrier 的调用。
+// 功能：从挂起恢复 USB 从设备控制器并重新使能。
 // 名称：sp_udc_resume
 // 地址：0xc05d43f0
 // 组件：Linux

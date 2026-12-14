@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、do_sigtimedwait 的调用。
+// 功能：系统调用 177，复制信号集和可选超时参数，等待匹配信号并返回其信息。
 // 名称：sys_rt_sigtimedwait
 // 地址：0xc04273dc
 // 组件：Linux

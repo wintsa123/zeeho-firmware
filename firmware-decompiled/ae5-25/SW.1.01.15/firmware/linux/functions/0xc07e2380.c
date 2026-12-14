@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 psu_create_procfs_entry、Init_Sppsu_List 的调用。
+// 功能：创建电源管理的 proc 接口并初始化子系统链表。
 // 名称：sp_psu_init
 // 地址：0xc07e2380
 // 组件：Linux

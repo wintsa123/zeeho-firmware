@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fdget、force_page_cache_readahead 的调用。
+// 功能：系统调用 225，按描述符、偏移和长度请求预读取文件页。
 // 名称：sys_readahead
 // 地址：0xc046b0a0
 // 组件：Linux

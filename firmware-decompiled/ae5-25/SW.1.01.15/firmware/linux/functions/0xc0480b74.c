@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write_killable、find_vma 的调用。
+// 功能：系统调用 394，把附带保护键的用户内存权限请求转交 do_mprotect_pkey。
 // 名称：sys_pkey_mprotect
 // 地址：0xc0480b74
 // 组件：Linux

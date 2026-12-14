@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckKERNEL_FindHandleDatbase、gckOS_AcquireMutex 的调用。
+// 功能：显存管理接口减少显存句柄的引用并按需删除。
 // 名称：gckVIDMEM_HANDLE_Dereference
 // 地址：0xc057ada4
 // 组件：Linux

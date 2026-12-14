@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_ioctx、__init_waitqueue_head 的调用。
+// 功能：系统调用 244，查找异步 I/O 上下文并等待销毁处理。
 // 名称：sys_io_destroy
 // 地址：0xc04bddd4
 // 组件：Linux

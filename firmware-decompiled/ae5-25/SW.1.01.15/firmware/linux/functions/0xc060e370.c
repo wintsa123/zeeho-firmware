@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、seq_puts 的调用。
+// 功能：打印 Binder 节点状态与关联进程，随后遍历节点偏移 0x3c 的待处理异步事务链表。
 // 名称：print_binder_node
 // 地址：0xc060e370
 // 组件：Linux

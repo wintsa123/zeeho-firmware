@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 user_path_at_empty、mnt_want_write 的调用。
+// 功能：系统调用 325，按目录描述符、路径及标志设置文件属主与组号。
 // 名称：sys_fchownat
 // 地址：0xc0491420
 // 组件：Linux

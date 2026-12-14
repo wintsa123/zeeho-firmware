@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、mutex_lock 的调用。
+// 功能：在互斥锁保护下复位并准备 BCH 纠错引擎。
 // 名称：sp_bch_init
 // 地址：0xc05b5298
 // 组件：Linux

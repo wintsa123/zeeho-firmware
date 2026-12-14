@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AllocateNonPagedMemory 的调用。
+// 功能：图形驱动系统接口使用常驻内存路径申请连续区间并输出地址。
 // 名称：gckOS_AllocateContiguous
 // 地址：0xc056d178
 // 组件：Linux

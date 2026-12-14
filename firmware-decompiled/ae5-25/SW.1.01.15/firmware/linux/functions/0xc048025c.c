@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、down_write_killable 的调用。
+// 功能：系统调用 253，按文件页偏移重新建立指定区间的映射。
 // 名称：sys_remap_file_pages
 // 地址：0xc048025c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_MemoryBarrier、gckKERNEL_Notify 的调用。
+// 功能：GPU 硬件接口更新硬件命令队列尾位置并同步缓冲。
 // 名称：gckHARDWARE_UpdateQueueTail
 // 地址：0xc057ca94
 // 组件：Linux

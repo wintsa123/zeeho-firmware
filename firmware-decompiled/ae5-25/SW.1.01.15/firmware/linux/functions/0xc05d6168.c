@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、DataSynchronizationBarrier 的调用。
+// 功能：从控制端点 FIFO 读取数据并更新 EP0 请求状态。
 // 名称：sp_udc_read_ep0_fifo
 // 地址：0xc05d6168
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_ns_fget、create_new_namespaces 的调用。
+// 功能：系统调用 375，根据给定的描述符和命名空间类型切换任务上下文。
 // 名称：sys_setns
 // 地址：0xc0430534
 // 组件：Linux

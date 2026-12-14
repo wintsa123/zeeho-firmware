@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_ReleaseMutex 的调用。
+// 功能：图形驱动内核接口从资源跟踪表中删除记录。
 // 名称：gckKERNEL_DeleteRecord
 // 地址：0xc057480c
 // 组件：Linux

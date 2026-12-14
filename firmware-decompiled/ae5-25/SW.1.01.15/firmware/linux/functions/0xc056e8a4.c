@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cancel_delayed_work 的调用。
+// 功能：图形驱动系统接口取消指定计时器关联的延迟工作。
 // 名称：gckOS_StopTimer
 // 地址：0xc056e8a4
 // 组件：Linux

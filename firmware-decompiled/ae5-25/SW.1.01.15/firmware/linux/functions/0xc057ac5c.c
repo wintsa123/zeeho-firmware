@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_UnlockPages 的调用。
+// 功能：显存管理接口解除显存锁定并处理延迟释放状态。
 // 名称：gckVIDMEM_Unlock
 // 地址：0xc057ac5c
 // 组件：Linux

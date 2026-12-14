@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_put_double、vfp_single_normalise_denormal 的调用。
+// 功能：VFP 单精度路径，转换到双精度并在目标精度下规格化舍入。
 // 名称：vfp_single_fcvtd
 // 地址：0xc040aac8
 // 组件：Linux

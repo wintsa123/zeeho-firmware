@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __chunk_malloc、set_page_attr 的调用。
+// 功能：分配分块内存并调整相应页的缓存属性。
 // 名称：sp_chunk_malloc_cache
 // 地址：0xc04165f0
 // 组件：Linux

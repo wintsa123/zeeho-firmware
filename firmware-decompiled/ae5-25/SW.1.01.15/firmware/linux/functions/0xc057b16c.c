@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckVIDMEM_HANDLE_LookupAndReference、gckOS_Allocate 的调用。
+// 功能：显存管理接口为显存节点建立文件描述符。
 // 名称：gckVIDMEM_NODE_GetFd
 // 地址：0xc057b16c
 // 组件：Linux

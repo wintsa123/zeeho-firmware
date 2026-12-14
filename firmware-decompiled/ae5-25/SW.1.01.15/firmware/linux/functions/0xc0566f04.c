@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按线路规程编号是否为 0x12 设置或清除 Sunplus UART 端口对象 +0x94 的 0x800 标志。
 // 名称：sunplus_uart_ops_set_ldisc
 // 地址：0xc0566f04
 // 组件：Linux

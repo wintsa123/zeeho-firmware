@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_sys_poll、poll_select_set_timeout 的调用。
+// 功能：系统调用 168，处理毫秒超时，等待文件描述符数组中的事件。
 // 名称：sys_poll
 // 地址：0xc049f7ec
 // 组件：Linux

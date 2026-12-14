@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fsnotify_alloc_group、kmem_cache_alloc 的调用。
+// 功能：系统调用 360，检查标志、创建文件监视实例并分配描述符。
 // 名称：sys_inotify_init1
 // 地址：0xc04b9cf0
 // 组件：Linux

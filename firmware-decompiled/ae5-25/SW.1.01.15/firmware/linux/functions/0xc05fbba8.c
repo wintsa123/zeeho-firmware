@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、sp_chacha20poly1305_calc_mackey 的调用。
+// 功能：ChaCha20-Poly1305 平台实现，分派解密请求并处理认证结果。
 // 名称：sp_chacha20poly1305_decrypt
 // 地址：0xc05fbba8
 // 组件：Linux

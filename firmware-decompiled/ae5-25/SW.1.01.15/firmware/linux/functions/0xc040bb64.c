@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、vfp_propagate_nan 的调用。
+// 功能：VFP 双精度路径，对展开后的操作数执行对阶加法，并处理特殊浮点值。
 // 名称：vfp_double_add
 // 地址：0xc040bb64
 // 组件：Linux

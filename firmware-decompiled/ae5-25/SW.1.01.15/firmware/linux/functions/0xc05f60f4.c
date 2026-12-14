@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_ctx_init、sp_dma_pool_alloc 的调用。
+// 功能：建立分组密码上下文并分配 DMA 缓冲，失败时清理上下文。
 // 名称：sp_blkcipher_init
 // 地址：0xc05f60f4
 // 组件：Linux

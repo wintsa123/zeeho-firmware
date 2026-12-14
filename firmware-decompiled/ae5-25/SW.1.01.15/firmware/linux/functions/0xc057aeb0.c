@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckKERNEL_FindHandleDatbase、gckOS_AcquireMutex 的调用。
+// 功能：显存管理接口通过进程句柄表查找显存节点。
 // 名称：gckVIDMEM_HANDLE_Lookup
 // 地址：0xc057aeb0
 // 组件：Linux

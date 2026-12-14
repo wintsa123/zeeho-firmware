@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 platform_add_devices、__platform_driver_register 的调用。
+// 功能：添加板级看门狗设备并注册平台驱动。
 // 名称：sp_wd_init
 // 地址：0xc07ed11c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_wait_entry、prepare_to_wait_event 的调用。
+// 功能：将调用者加入等待队列并带超时等待 CBDMA 事件。
 // 名称：sp_cbdma_wait
 // 地址：0xc0419124
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_irq 的调用。
+// 功能：图形设备接口按登记状态撤销矢量图形核心的中断处理。
 // 名称：gckGALDEVICE_Release_ISR_VG
 // 地址：0xc056ab20
 // 组件：Linux

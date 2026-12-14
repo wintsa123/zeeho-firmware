@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 restore_sigframe、force_sig 的调用。
+// 功能：恢复普通信号帧中的寄存器与信号掩码，帧无效时转异常处理。
 // 名称：sys_sigreturn
 // 地址：0xc040f9d4
 // 组件：Linux

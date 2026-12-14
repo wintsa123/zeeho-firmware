@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_get_double、vfp_double_normalise_denormal 的调用。
+// 功能：VFP 双精度路径，组合浮点乘法和加法并完成舍入。
 // 名称：vfp_double_multiply_accumulate
 // 地址：0xc040cd7c
 // 组件：Linux

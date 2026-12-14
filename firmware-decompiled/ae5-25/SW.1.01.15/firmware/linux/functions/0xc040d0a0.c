@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_get_double、vfp_double_normalise_denormal 的调用。
+// 功能：VFP 双精度路径，模拟乘法并把乘积交给规格化和舍入路径。
 // 名称：vfp_double_fmul
 // 地址：0xc040d0a0
 // 组件：Linux

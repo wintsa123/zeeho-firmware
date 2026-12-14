@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 platform_device_register、__platform_driver_register 的调用。
+// 功能：注册平台硬件加速设备与驱动，初始化散列及其他算法。
 // 名称：sp_crypto_module_init
 // 地址：0xc07ed204
 // 组件：Linux

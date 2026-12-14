@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 4。
+// 功能：图形驱动内核接口按池类型选择并输出对应的显存对象。
 // 名称：gckKERNEL_GetVideoMemoryPool
 // 地址：0xc056af78
 // 组件：Linux

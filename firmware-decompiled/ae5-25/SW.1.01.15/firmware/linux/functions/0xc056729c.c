@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、free_irq 的调用。
+// 功能：关闭 Sunplus 串口，释放中断并撤销电源管理回调。
 // 名称：sunplus_uart_ops_shutdown
 // 地址：0xc056729c
 // 组件：Linux

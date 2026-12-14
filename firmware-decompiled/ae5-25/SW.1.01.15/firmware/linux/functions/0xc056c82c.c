@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、vunmap 的调用。
+// 功能：图形驱动系统接口在互斥锁保护下解除物理区间对应的虚拟映射。
 // 名称：gckOS_UnmapPhysical
 // 地址：0xc056c82c
 // 组件：Linux

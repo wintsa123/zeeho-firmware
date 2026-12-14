@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：系统调用 60，保留低九个权限位并交换当前进程的文件创建掩码，返回旧值。
 // 名称：sys_umask
 // 地址：0xc04297a0
 // 组件：Linux

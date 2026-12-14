@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sockfd_lookup_light、___sys_sendmsg 的调用。
+// 功能：系统调用 296，导入消息头及向量，提交单条套接字消息发送。
 // 名称：sys_sendmsg
 // 地址：0xc0617b88
 // 组件：Linux

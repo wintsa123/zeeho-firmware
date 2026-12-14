@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、down_trylock 的调用。
+// 功能：通过 DMA 接收 EP11 批量 OUT 数据并更新请求状态。
 // 名称：sp_ep11_bulkout_dma.constprop.0
 // 地址：0xc05d85a8
 // 组件：Linux

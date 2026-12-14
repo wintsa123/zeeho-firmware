@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __request_region 的调用。
+// 功能：从端口映射地址申请 0x80 字节资源，申请失败返回 -16。
 // 名称：sunplus_uart_ops_request_port
 // 地址：0xc0566f24
 // 组件：Linux

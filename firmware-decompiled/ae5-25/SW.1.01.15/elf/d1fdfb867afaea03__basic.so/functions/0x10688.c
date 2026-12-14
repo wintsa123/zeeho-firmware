@@ -1,44 +1,42 @@
-// 功能：功能未能确认；可见对 getopt_long、rtnl_tc_str2handle 的调用。
+// 功能：解析 basic 分类器的目标句柄及扩展匹配表达式，句柄转换失败时上报参数错误，帮助路径打印一次并退出。
 // 名称：FUN_00010688
 // 地址：0x10688
 // 组件：basic.so
-// 反编译器：Ghidra 12.2
+// 反编译器：ARM/Thumb 指令及动态重定位复核，手工还原伪 C
 
-int FUN_00010688(undefined4 param_1,undefined4 param_2,undefined4 param_3)
-
+void FUN_00010688(void *tc, int argc, char **argv)
 {
-  int iVar1;
-  undefined4 uVar2;
-  undefined4 uVar3;
-  uint extraout_r2;
-  undefined4 local_30;
-  undefined4 local_2c [2];
+  static const struct option options[] = {
+    { "help", 0, NULL, 'h' },
+    { "target", 1, NULL, 't' },
+    { "ematch", 1, NULL, 'e' },
+    { NULL, 0, NULL, 0 }
+  };
+  // 原调用点后没有正常续段，按 nl_cli_fatal 终止当前路径。
 
-  while( true ) {
-    local_2c[0] = 0;
-    iVar1 = getopt_long(param_2,param_3,"ht:e:",&DAT_00021058,local_2c);
-    if (iVar1 == -1) {
-      return -1;
-    }
-    if (iVar1 == 0x68) break;
-    if (iVar1 == 0x74) {
-      iVar1 = rtnl_tc_str2handle(optarg,&local_30);
-      uVar2 = optarg;
-      if (iVar1 < 0) {
-        uVar3 = nl_geterror();
-        nl_cli_fatal(iVar1,"Unable to parse target \"%s\":",uVar2,uVar3);
-        return (extraout_r2 >> 5) << 1;
+  for (;;) {
+    int index = 0;
+    switch (getopt_long(argc, argv, "ht:e:", options, &index)) {
+    case -1:
+      return;
+    case 'h':
+      puts("Usage: nl-cls-add [...] basic [OPTIONS]...\n\nOPTIONS\n -h, --help                Show this help text.\n -t, --target=ID           Target class to send matching packets to\n -e, --ematch=EXPR         Ematch expression\n\nEXAMPLE    # Create a \"catch-all\" classifier, attached to \"q_root\", classyfing\n    # all not yet classified packets to class \"c_default\"\n    nl-cls-add --dev=eth0 --parent=q_root basic --target=c_default");
+      exit(0);
+    case 't': {
+      uint handle;
+      int result = rtnl_tc_str2handle(optarg, &handle);
+      if (result < 0) {
+        nl_cli_fatal(result, "Unable to parse target \"%s\":", optarg, nl_geterror(result));
+        return;
       }
-      rtnl_basic_set_target(param_1,local_30);
+      rtnl_basic_set_target(tc, handle);
+      break;
     }
-    else if (iVar1 == 0x65) {
-      uVar2 = nl_cli_cls_parse_ematch(param_1,optarg);
-      rtnl_basic_set_ematch(param_1,uVar2);
+    case 'e':
+      rtnl_basic_set_ematch(tc, nl_cli_cls_parse_ematch(tc, optarg));
+      break;
+    default:
+      break;
     }
   }
-  puts(
-      "Usage: nl-cls-add [...] basic [OPTIONS]...\n\nOPTIONS\n -h, --help                Show this help text.\n -t, --target=ID           Target class to send matching packets to\n -e, --ematch=EXPR         Ematch expression\n\nEXAMPLE    # Create a \"catch-all\" classifier, attached to \"q_root\", classyfing\n    # all not yet classified packets to class \"c_default\"\n    nl-cls-add --dev=eth0 --parent=q_root basic --target=c_default"
-      );
-                    /* WARNING: Subroutine does not return */
-  exit(0);
 }

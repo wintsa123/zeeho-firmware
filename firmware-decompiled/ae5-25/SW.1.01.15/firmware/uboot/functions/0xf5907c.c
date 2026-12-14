@@ -1,223 +1,28 @@
-// 功能：功能未能确认；可见计算前导零位数的操作。
+// 功能：处理非零有符号除数，先对绝对值执行逐位除法再按两数符号恢复商。返回位模式按 32 位保留。
 // 名称：FUN_00f5907c
 // 地址：0xf5907c
 // 组件：U-Boot
-// 反编译器：Ghidra 12.2
+// 反编译器：ARM 指令复核，手工还原伪 C
 
-uint FUN_00f5907c(uint param_1,uint param_2)
-
+/* 两个调用位置都预先比较了 r1 与零，且只在非零时到达这里。 */
+int FUN_00f5907c(int dividend, int divisor)
 {
-  uint uVar1;
-  int iVar2;
-  uint uVar3;
-  uint uVar4;
-  bool in_NG;
-  bool bVar5;
-  bool bVar6;
-  bool bVar7;
-  bool bVar8;
-  bool bVar9;
-  bool bVar10;
-  bool bVar11;
-  bool bVar12;
-  bool bVar13;
-  bool bVar14;
-  bool bVar15;
-  bool bVar16;
-  bool bVar17;
-  bool bVar18;
-  bool bVar19;
-  bool bVar20;
-  bool bVar21;
-  bool bVar22;
-  bool bVar23;
-  bool bVar24;
-  bool bVar25;
-  bool bVar26;
-  bool bVar27;
-  bool bVar28;
-  bool bVar29;
-  bool bVar30;
-  bool bVar31;
-  bool bVar32;
-  bool bVar33;
-  bool bVar34;
-  bool bVar35;
-
-  uVar4 = param_1 ^ param_2;
-  uVar1 = param_2;
-  if (in_NG) {
-    uVar1 = -param_2;
-  }
-  if (uVar1 - 1 == 0) {
-    if ((int)param_2 < 0) {
-      param_1 = -param_1;
+  uint x = dividend < 0 ? 0u - (uint)dividend : (uint)dividend;
+  uint y = divisor < 0 ? 0u - (uint)divisor : (uint)divisor;
+  uint q = 0;
+  if (y == 1)
+    q = x;
+  else if (x <= y)
+    q = x == y;
+  else if (!(y & (y - 1)))
+    q = x >> (31 - clz(y));
+  else {
+    for (int bit = clz(y) - clz(x); bit >= 0; --bit) {
+      uint d = y << bit;
+      q = (q << 1) | (x >= d);
+      if (x >= d)
+        x -= d;
     }
-    return param_1;
   }
-  uVar3 = param_1;
-  if ((int)param_1 < 0) {
-    uVar3 = -param_1;
-  }
-  if (uVar3 <= uVar1) {
-    if (uVar3 < uVar1) {
-      param_1 = 0;
-    }
-    if (uVar3 == uVar1) {
-      param_1 = (int)uVar4 >> 0x1f | 1;
-    }
-    return param_1;
-  }
-  if ((uVar1 & uVar1 - 1) == 0) {
-    uVar3 = uVar3 >> (0x1fU - LZCOUNT(uVar1) & 0xff);
-    if ((int)uVar4 < 0) {
-      uVar3 = -uVar3;
-    }
-    return uVar3;
-  }
-  iVar2 = 0x1f - (LZCOUNT(uVar1) - LZCOUNT(uVar3));
-  if (iVar2 != 0) {
-                    /* WARNING: Could not recover jumptable at 0x00f590bc. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-    uVar1 = (*(code *)(iVar2 * 0xc + 0xf590c4))();
-    return uVar1;
-  }
-  bVar5 = uVar1 << 0x1f <= uVar3;
-  if (bVar5) {
-    uVar3 = uVar3 + uVar1 * -0x80000000;
-  }
-  bVar6 = uVar1 << 0x1e <= uVar3;
-  if (bVar6) {
-    uVar3 = uVar3 + uVar1 * -0x40000000;
-  }
-  bVar7 = uVar1 << 0x1d <= uVar3;
-  if (bVar7) {
-    uVar3 = uVar3 + uVar1 * -0x20000000;
-  }
-  bVar8 = uVar1 << 0x1c <= uVar3;
-  if (bVar8) {
-    uVar3 = uVar3 + uVar1 * -0x10000000;
-  }
-  bVar9 = uVar1 << 0x1b <= uVar3;
-  if (bVar9) {
-    uVar3 = uVar3 + uVar1 * -0x8000000;
-  }
-  bVar10 = uVar1 << 0x1a <= uVar3;
-  if (bVar10) {
-    uVar3 = uVar3 + uVar1 * -0x4000000;
-  }
-  bVar11 = uVar1 << 0x19 <= uVar3;
-  if (bVar11) {
-    uVar3 = uVar3 + uVar1 * -0x2000000;
-  }
-  bVar12 = uVar1 << 0x18 <= uVar3;
-  if (bVar12) {
-    uVar3 = uVar3 + uVar1 * -0x1000000;
-  }
-  bVar13 = uVar1 << 0x17 <= uVar3;
-  if (bVar13) {
-    uVar3 = uVar3 + uVar1 * -0x800000;
-  }
-  bVar14 = uVar1 << 0x16 <= uVar3;
-  if (bVar14) {
-    uVar3 = uVar3 + uVar1 * -0x400000;
-  }
-  bVar15 = uVar1 << 0x15 <= uVar3;
-  if (bVar15) {
-    uVar3 = uVar3 + uVar1 * -0x200000;
-  }
-  bVar16 = uVar1 << 0x14 <= uVar3;
-  if (bVar16) {
-    uVar3 = uVar3 + uVar1 * -0x100000;
-  }
-  bVar17 = uVar1 << 0x13 <= uVar3;
-  if (bVar17) {
-    uVar3 = uVar3 + uVar1 * -0x80000;
-  }
-  bVar18 = uVar1 << 0x12 <= uVar3;
-  if (bVar18) {
-    uVar3 = uVar3 + uVar1 * -0x40000;
-  }
-  bVar19 = uVar1 << 0x11 <= uVar3;
-  if (bVar19) {
-    uVar3 = uVar3 + uVar1 * -0x20000;
-  }
-  bVar20 = uVar1 << 0x10 <= uVar3;
-  if (bVar20) {
-    uVar3 = uVar3 + uVar1 * -0x10000;
-  }
-  bVar21 = uVar1 << 0xf <= uVar3;
-  if (bVar21) {
-    uVar3 = uVar3 + uVar1 * -0x8000;
-  }
-  bVar22 = uVar1 << 0xe <= uVar3;
-  if (bVar22) {
-    uVar3 = uVar3 + uVar1 * -0x4000;
-  }
-  bVar23 = uVar1 << 0xd <= uVar3;
-  if (bVar23) {
-    uVar3 = uVar3 + uVar1 * -0x2000;
-  }
-  bVar24 = uVar1 << 0xc <= uVar3;
-  if (bVar24) {
-    uVar3 = uVar3 + uVar1 * -0x1000;
-  }
-  bVar25 = uVar1 << 0xb <= uVar3;
-  if (bVar25) {
-    uVar3 = uVar3 + uVar1 * -0x800;
-  }
-  bVar26 = uVar1 << 10 <= uVar3;
-  if (bVar26) {
-    uVar3 = uVar3 + uVar1 * -0x400;
-  }
-  bVar27 = uVar1 << 9 <= uVar3;
-  if (bVar27) {
-    uVar3 = uVar3 + uVar1 * -0x200;
-  }
-  bVar28 = uVar1 << 8 <= uVar3;
-  if (bVar28) {
-    uVar3 = uVar3 + uVar1 * -0x100;
-  }
-  bVar29 = uVar1 << 7 <= uVar3;
-  if (bVar29) {
-    uVar3 = uVar3 + uVar1 * -0x80;
-  }
-  bVar30 = uVar1 << 6 <= uVar3;
-  if (bVar30) {
-    uVar3 = uVar3 + uVar1 * -0x40;
-  }
-  bVar31 = uVar1 << 5 <= uVar3;
-  if (bVar31) {
-    uVar3 = uVar3 + uVar1 * -0x20;
-  }
-  bVar32 = uVar1 << 4 <= uVar3;
-  if (bVar32) {
-    uVar3 = uVar3 + uVar1 * -0x10;
-  }
-  bVar33 = uVar1 << 3 <= uVar3;
-  if (bVar33) {
-    uVar3 = uVar3 + uVar1 * -8;
-  }
-  bVar34 = uVar1 << 2 <= uVar3;
-  if (bVar34) {
-    uVar3 = uVar3 + uVar1 * -4;
-  }
-  bVar35 = uVar1 << 1 <= uVar3;
-  if (bVar35) {
-    uVar3 = uVar3 + uVar1 * -2;
-  }
-  uVar1 = (((((((((((((((((((((((((((((((uint)bVar5 * 2 + (uint)bVar6) * 2 + (uint)bVar7) * 2 +
-                                     (uint)bVar8) * 2 + (uint)bVar9) * 2 + (uint)bVar10) * 2 +
-                                  (uint)bVar11) * 2 + (uint)bVar12) * 2 + (uint)bVar13) * 2 +
-                               (uint)bVar14) * 2 + (uint)bVar15) * 2 + (uint)bVar16) * 2 +
-                            (uint)bVar17) * 2 + (uint)bVar18) * 2 + (uint)bVar19) * 2 + (uint)bVar20
-                         ) * 2 + (uint)bVar21) * 2 + (uint)bVar22) * 2 + (uint)bVar23) * 2 +
-                     (uint)bVar24) * 2 + (uint)bVar25) * 2 + (uint)bVar26) * 2 + (uint)bVar27) * 2 +
-                 (uint)bVar28) * 2 + (uint)bVar29) * 2 + (uint)bVar30) * 2 + (uint)bVar31) * 2 +
-             (uint)bVar32) * 2 + (uint)bVar33) * 2 + (uint)bVar34) * 2 + (uint)bVar35) * 2 +
-          (uint)(uVar1 <= uVar3);
-  if ((int)uVar4 < 0) {
-    uVar1 = -uVar1;
-  }
-  return uVar1;
+  return (int)(((dividend ^ divisor) < 0) ? 0u - q : q);
 }

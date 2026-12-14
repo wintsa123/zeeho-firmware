@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Allocate、__mutex_init 的调用。
+// 功能：GPU 同步栅栏接口分配并初始化图形同步栅栏。
 // 名称：gckFENCE_Create
 // 地址：0xc057303c
 // 组件：Linux

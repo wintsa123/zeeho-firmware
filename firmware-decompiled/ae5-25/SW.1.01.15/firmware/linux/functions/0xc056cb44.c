@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 schedule_hrtimeout 的调用。
+// 功能：图形驱动系统接口根据延迟参数安排线程等待。
 // 名称：gckOS_Delay
 // 地址：0xc056cb44
 // 组件：Linux

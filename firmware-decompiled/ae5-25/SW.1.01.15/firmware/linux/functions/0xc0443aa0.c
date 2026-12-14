@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、do_adjtimex 的调用。
+// 功能：系统调用 124，复制时钟校正参数，处理时间调整并返回状态。
 // 名称：sys_adjtimex
 // 地址：0xc0443aa0
 // 组件：Linux

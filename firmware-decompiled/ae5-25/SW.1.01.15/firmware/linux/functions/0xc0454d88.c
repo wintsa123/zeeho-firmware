@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、capable 的调用。
+// 功能：系统调用 379，通过文件描述符读取模块镜像并调用 load_module。
 // 名称：sys_finit_module
 // 地址：0xc0454d88
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sys_sigreturn 的调用。
+// 功能：系统调用 119，把 sp + 8 置入 r0，清零 r8 后转交 sys_sigreturn。
 // 名称：sys_sigreturn_wrapper
 // 地址：0xc040e150
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、kmem_cache_alloc 的调用。
+// 功能：系统调用 350，根据时钟与标志建立计时器描述符。
 // 名称：sys_timerfd_create
 // 地址：0xc04bbeec
 // 组件：Linux

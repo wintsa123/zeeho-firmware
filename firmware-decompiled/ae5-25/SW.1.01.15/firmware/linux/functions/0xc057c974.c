@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_4 < 0x20。
+// 功能：GPU 硬件接口生成图形处理管线切换命令。
 // 名称：gckHARDWARE_PipeSelect
 // 地址：0xc057c974
 // 组件：Linux

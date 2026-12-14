@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_work_pending、local_restart 的调用。
+// 功能：检查线程标志低四位，有待处理工作时跳往 slow_work_pending。
 // 名称：ret_to_user_from_irq
 // 地址：0xc040d974
 // 组件：Linux

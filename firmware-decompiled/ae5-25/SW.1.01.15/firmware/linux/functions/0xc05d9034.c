@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_trylock、DataSynchronizationBarrier 的调用。
+// 功能：依据端点和 DMA 状态选择 EP11 普通或 DMA 接收路径。
 // 名称：sp_udc_ep11_work
 // 地址：0xc05d9034
 // 组件：Linux

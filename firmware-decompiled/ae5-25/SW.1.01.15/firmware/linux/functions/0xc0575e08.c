@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、_PrintString_constprop_0 的调用。
+// 功能：图形驱动系统接口按长度与级别参数输出跟踪文本。
 // 名称：gckOS_DebugTraceN
 // 地址：0xc0575e08
 // 组件：Linux

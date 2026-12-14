@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kstrtoint 的调用。
+// 功能：在互斥锁下解析 sysfs 整数输入，按有效值请求释放启动保护内存。
 // 名称：sp_bootup_prot_free_store
 // 地址：0xc04172b8
 // 组件：Linux

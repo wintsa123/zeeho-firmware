@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cancel_delayed_work_sync、vfree 的调用。
+// 功能：图形驱动系统接口同步取消延迟工作后释放计时器对象。
 // 名称：gckOS_DestroyTimer
 // 地址：0xc056e80c
 // 组件：Linux

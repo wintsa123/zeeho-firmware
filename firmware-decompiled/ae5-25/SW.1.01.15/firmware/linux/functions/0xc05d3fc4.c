@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、kmem_cache_alloc 的调用。
+// 功能：为端点分配并初始化 USB 请求结构。
 // 名称：sp_udc_alloc_request
 // 地址：0xc05d3fc4
 // 组件：Linux

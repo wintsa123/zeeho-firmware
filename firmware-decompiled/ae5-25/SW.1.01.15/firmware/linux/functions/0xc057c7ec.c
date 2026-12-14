@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_MemoryBarrier、gckOS_GetPhysicalAddress 的调用。
+// 功能：GPU 硬件接口构造命令流结束指令并返回需要的空间。
 // 名称：gckHARDWARE_End
 // 地址：0xc057c7ec
 // 组件：Linux

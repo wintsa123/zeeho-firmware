@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined1 *)(param_1 + 0x2c) 分派处理分支。
+// 功能：重新设置 USB 设备端点的最大包长。
 // 名称：sp_udc_ep_maxpacket_reset
 // 地址：0xc05d34b8
 // 组件：Linux

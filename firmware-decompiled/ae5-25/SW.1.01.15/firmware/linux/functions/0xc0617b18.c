@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sockfd_lookup_light、fput 的调用。
+// 功能：系统调用 293，按方向参数关闭套接字的发送或接收通道。
 // 名称：sys_shutdown
 // 地址：0xc0617b18
 // 组件：Linux

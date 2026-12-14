@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fdget、arm_copy_from_user 的调用。
+// 功能：系统调用 391，按两个文件的偏移与长度复制区间，并按需回写偏移。
 // 名称：sys_copy_file_range
 // 地址：0xc04936a0
 // 组件：Linux

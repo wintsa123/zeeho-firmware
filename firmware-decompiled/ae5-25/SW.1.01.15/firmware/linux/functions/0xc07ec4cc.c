@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 platform_device_register、__platform_driver_register 的调用。
+// 功能：注册 BCH 平台设备及驱动。
 // 名称：sp_bch_module_init
 // 地址：0xc07ec4cc
 // 组件：Linux

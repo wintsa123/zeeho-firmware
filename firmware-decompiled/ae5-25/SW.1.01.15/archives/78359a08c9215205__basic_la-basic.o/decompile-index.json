@@ -9,8 +9,8 @@
     "misidentified": 9,
     "entries": 12,
     "functions": 3,
-    "unconfirmed": 3,
-    "truncated": 1
+    "unconfirmed": 0,
+    "truncated": 0
   },
   "external_index": "external-symbols.json",
   "external_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
@@ -22,15 +22,25 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x10000.c",
-      "sha256": "b50c504c1424fdd4109a2c95b50184cc38558583e6f3ae3c91e779027e762e6b",
-      "unconfirmed": true,
-      "truncated": true,
-      "source": "section",
+      "sha256": "e0a544dcf8f753f7fdb9a538cd91e4d05b61f1634108da5be219f4f43c4a9562",
+      "source": "independent",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息；静态库成员缺少重定位，现有 Thumb 节入口仍截断",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。比对链接后重定位目标"
+      "reason": "选项表 .data+0x0 与同包插件的长选项和编号逐项一致。0x10038 后检查 −1 和 h，0x1008c 恢复 PC。同包 basic.so（d1fdfb867afaea03）0x10688 的动态符号和参数流用于还原外部调用",
+      "flow_status": "conditional",
+      "flow_evidence": "对照 basic.so 0x10688，本段 9 个自指 BL 为链接占位，外部符号按参数流与已链接调用位置推断",
+      "analysis_evidence": "选项表 .data+0x0 与同包插件的长选项和编号逐项一致。0x10038 后检查 −1 和 h，0x1008c 恢复 PC。同包 basic.so（d1fdfb867afaea03）0x10688 的动态符号和参数流用于还原外部调用",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "b50c504c1424fdd4109a2c95b50184cc38558583e6f3ae3c91e779027e762e6b",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "prior_reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息；静态库成员缺少重定位，现有 Thumb 节入口仍截断",
+      "original_flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。比对链接后重定位目标",
+      "flow_review": "归档只保留调用点的占位编码，链接目标依据同包插件推定",
+      "reviewed": true
     },
     {
       "address": "0x10038",
@@ -118,14 +128,23 @@
       "mode": "Thumb",
       "old_status": "new",
       "relative_path": "functions/0x102f0.c",
-      "sha256": "d92442bc0b6e61386dfe64064f4b6d387bd06f2841304f83ab93fce374d62d88",
-      "unconfirmed": true,
-      "source": "section",
+      "sha256": "eb20f33964a8d752090b7b723bde97abdec41a3223f1b24a42719136ea4b35d8",
+      "source": "independent",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text.startup Thumb，入口 ldr r0, [pc, #4]。比对链接后重定位目标"
+      "reason": ".text.startup 保留描述符偏移 .data+0x40，同包 basic.so（d1fdfb867afaea03）0x105b0 的调用与描述符对应关系为 0x102f2 对应 0x21098，跳板绑定 nl_cli_tc_register",
+      "flow_status": "conditional",
+      "flow_evidence": "0x102f2 处的 B.W 为链接占位，动态插件的 0x105b6 B.W 到 0x104fc，重定位符号为 nl_cli_tc_register",
+      "analysis_evidence": ".text.startup 保留描述符偏移 .data+0x40，同包 basic.so（d1fdfb867afaea03）0x105b0 的调用与描述符对应关系为 0x102f2 对应 0x21098，跳板绑定 nl_cli_tc_register",
+      "original_warnings": [
+        "/* WARNING: Do nothing block with infinite loop */"
+      ],
+      "prior_sha256": "d92442bc0b6e61386dfe64064f4b6d387bd06f2841304f83ab93fce374d62d88",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "prior_reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
+      "original_flow_evidence": ".text.startup Thumb，入口 ldr r0, [pc, #4]。比对链接后重定位目标",
+      "flow_review": "归档只保留调用点的占位编码，链接目标依据同包插件推定",
+      "reviewed": true
     },
     {
       "address": "0x10300",
@@ -134,14 +153,23 @@
       "mode": "Thumb",
       "old_status": "new",
       "relative_path": "functions/0x10300.c",
-      "sha256": "b6cd7c5addad68268c72af32209929a601738a672e612349009185fc473f32ea",
-      "unconfirmed": true,
-      "source": "section",
+      "sha256": "8c3688d569f3c09a34f99c1aa2d141b5cfa0ba22cb6ad18e629246298ceba0c9",
+      "source": "independent",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text.exit Thumb，入口 ldr r0, [pc, #4]。比对链接后重定位目标"
+      "reason": ".text.exit 保留描述符偏移 .data+0x40，同包 basic.so（d1fdfb867afaea03）0x105a0 的调用与描述符对应关系为 0x10302 对应 0x21098，跳板绑定 nl_cli_tc_unregister",
+      "flow_status": "conditional",
+      "flow_evidence": "0x10302 处的 B.W 为链接占位，动态插件的 0x105a6 B.W 到 0x10590，重定位符号为 nl_cli_tc_unregister",
+      "analysis_evidence": ".text.exit 保留描述符偏移 .data+0x40，同包 basic.so（d1fdfb867afaea03）0x105a0 的调用与描述符对应关系为 0x10302 对应 0x21098，跳板绑定 nl_cli_tc_unregister",
+      "original_warnings": [
+        "/* WARNING: Do nothing block with infinite loop */"
+      ],
+      "prior_sha256": "b6cd7c5addad68268c72af32209929a601738a672e612349009185fc473f32ea",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "prior_reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
+      "original_flow_evidence": ".text.exit Thumb，入口 ldr r0, [pc, #4]。比对链接后重定位目标",
+      "flow_review": "归档只保留调用点的占位编码，链接目标依据同包插件推定",
+      "reviewed": true
     }
   ]
 }

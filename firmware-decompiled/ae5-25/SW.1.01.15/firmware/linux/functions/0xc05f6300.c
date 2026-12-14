@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_nents、sg_next 的调用。
+// 功能：遍历散列表并将分组密码传输请求提交到硬件队列。
 // 名称：sp_blkcipher_crypt_zc
 // 地址：0xc05f6300
 // 组件：Linux

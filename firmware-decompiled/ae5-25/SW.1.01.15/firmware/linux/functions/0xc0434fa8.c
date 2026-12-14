@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_process_by_pid_part_0、find_task_by_vpid 的调用。
+// 功能：系统调用 161，获取目标任务的轮转调度时间片并写入时间结构。
 // 名称：sys_sched_rr_get_interval
 // 地址：0xc0434fa8
 // 组件：Linux

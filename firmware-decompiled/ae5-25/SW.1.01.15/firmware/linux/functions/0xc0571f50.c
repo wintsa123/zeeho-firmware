@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_ReleaseMutex 的调用。
+// 功能：图形驱动内核接口将共享缓冲映射给调用方并维护引用。
 // 名称：gckKERNEL_MapShBuffer
 // 地址：0xc0571f50
 // 组件：Linux

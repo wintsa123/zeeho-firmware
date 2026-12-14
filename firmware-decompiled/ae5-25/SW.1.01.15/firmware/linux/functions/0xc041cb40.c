@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、si_meminfo 的调用。
+// 功能：按控制码处理平台内存信息请求，并在内核与用户缓冲区之间传输数据。
 // 名称：sp_meminfo_ioctl
 // 地址：0xc041cb40
 // 组件：Linux

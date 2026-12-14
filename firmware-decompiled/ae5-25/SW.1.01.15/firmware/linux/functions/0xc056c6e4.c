@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：图形驱动系统接口检查页帧并按物理区域类型建立内核映射。
 // 名称：gckOS_MapPhysical
 // 地址：0xc056c6e4
 // 组件：Linux

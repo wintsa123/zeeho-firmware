@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_Allocate 的调用。
+// 功能：图形驱动内核接口创建进程资源数据库和关联编号表。
 // 名称：gckKERNEL_CreateProcessDB
 // 地址：0xc0574948
 // 组件：Linux

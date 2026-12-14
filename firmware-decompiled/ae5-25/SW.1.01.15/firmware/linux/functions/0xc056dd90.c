@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：图形驱动系统接口分配并初始化同步信号量。
 // 名称：gckOS_CreateSemaphore
 // 地址：0xc056dd90
 // 组件：Linux

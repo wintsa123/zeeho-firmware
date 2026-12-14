@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、sunplus_uart_init_config 的调用。
+// 功能：初始化端口与时钟配置，登记电源回调并将串口加入 UART 核心。
 // 名称：sunplus_uart_platform_driver_probe
 // 地址：0xc0567640
 // 组件：Linux

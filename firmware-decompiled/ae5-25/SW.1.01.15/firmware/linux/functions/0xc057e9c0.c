@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：GPU 硬件接口向有效输出指针写入零，表示此处不要求附加基地址。
 // 名称：gckHARDWARE_NeedBaseAddress
 // 地址：0xc057e9c0
 // 组件：Linux

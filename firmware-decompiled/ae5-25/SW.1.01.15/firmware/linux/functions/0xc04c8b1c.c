@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 generic_permission、pid_task 的调用。
+// 功能：先执行通用访问检查，再核对描述符目录与任务的归属关系。
 // 名称：proc_fd_permission
 // 地址：0xc04c8b1c
 // 组件：Linux

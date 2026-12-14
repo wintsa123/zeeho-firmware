@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：图形驱动系统接口在互斥锁保护下请求变更 GPU 供电或时钟状态。
 // 名称：gckOS_SetGPUPower
 // 地址：0xc056de78
 // 组件：Linux

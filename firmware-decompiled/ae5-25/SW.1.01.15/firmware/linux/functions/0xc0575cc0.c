@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、_PrintString_constprop_0 的调用。
+// 功能：图形驱动系统接口格式化输出指定图形数据缓冲的内容。
 // 名称：gckOS_DumpBuffer
 // 地址：0xc0575cc0
 // 组件：Linux

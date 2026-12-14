@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_group_exit、__wake_up_sync_key 的调用。
+// 功能：系统调用 248，把退出码编码为等待状态后终止当前线程组。
 // 名称：sys_exit_group
 // 地址：0xc0420e84
 // 组件：Linux

@@ -7,30 +7,30 @@
   "legacy_entries": 400270,
   "component_count": 464,
   "counts": {
-    "written": 359607,
+    "written": 359633,
     "external": 38034,
-    "entries": 398448,
-    "functions": 359607,
-    "unconfirmed": 156668,
-    "truncated": 28,
+    "entries": 398478,
+    "functions": 359633,
+    "unconfirmed": 155632,
+    "truncated": 26,
     "candidates": 3197,
-    "truncated_bodies": 28,
+    "truncated_bodies": 26,
     "truncated_candidates": 0,
-    "flow_warnings": 6397,
-    "misidentified": 807,
-    "valid_non_candidate": 356410,
-    "annotated": 359607,
+    "flow_warnings": 6399,
+    "misidentified": 811,
+    "valid_non_candidate": 356436,
+    "annotated": 359633,
     "annotation_coverage_percent": 100,
     "failed": 0,
     "stops_only": 0
   },
   "by_group": {
     "elf": {
-      "written": 324780,
+      "written": 324808,
       "external": 38034,
-      "entries": 363157,
-      "functions": 324780,
-      "unconfirmed": 130951,
+      "entries": 363185,
+      "functions": 324808,
+      "unconfirmed": 130921,
       "truncated": 26,
       "candidates": 3197,
       "truncated_bodies": 26,
@@ -50,28 +50,28 @@
       "flow_warnings": 0
     },
     "archives": {
-      "written": 31,
+      "written": 33,
       "misidentified": 99,
-      "entries": 130,
-      "functions": 31,
-      "unconfirmed": 31,
-      "truncated": 2,
+      "entries": 132,
+      "functions": 33,
+      "unconfirmed": 0,
+      "truncated": 0,
       "candidates": 0,
-      "truncated_bodies": 2,
+      "truncated_bodies": 0,
       "truncated_candidates": 0,
-      "flow_warnings": 31
+      "flow_warnings": 33
     },
     "firmware": {
-      "written": 31793,
+      "written": 31789,
       "entries": 31864,
-      "functions": 31793,
-      "unconfirmed": 23559,
+      "functions": 31789,
+      "unconfirmed": 22584,
       "truncated": 0,
       "candidates": 0,
       "truncated_bodies": 0,
       "truncated_candidates": 0,
       "flow_warnings": 502,
-      "misidentified": 71
+      "misidentified": 75
     },
     "wireless/realtek": {
       "written": 2549,
@@ -87,38 +87,37 @@
     }
   },
   "comparison": {
-    "identical": 341140,
+    "identical": 340981,
     "external": 38034,
-    "changed": 15677,
-    "misidentified": 803,
-    "legacy": 35,
-    "added": 2759
+    "changed": 15834,
+    "misidentified": 807,
+    "legacy": 33,
+    "added": 2789
   },
   "body_sources": {
-    "fresh": 352734,
+    "fresh": 352578,
     "thumb": 22,
-    "legacy": 35,
-    "section": 31,
-    "independent": 6776,
-    "angr": 2,
+    "legacy": 33,
+    "independent": 6992,
+    "angr": 1,
     "raw": 7
   },
   "diagnostics": {
     "output": "function-diagnostics.tsv",
-    "sha256": "817ceef00aa83c5806f1c37941618e4ce1b8bfb10bff02e862e864c0b8d0c966",
-    "rows": 42921,
+    "sha256": "4fc56dfd709e440d90c9b982cb570b9c91725dee41e6f8196d42581535181a4a",
+    "rows": 42953,
     "legacy_results": {
       "truncated": {
         "external": 38947,
-        "truncated": 28,
+        "truncated": 26,
         "recovered": 241,
         "misidentified": 327,
-        "partial": 60
+        "partial": 62
       },
       "failed": {
         "misidentified": 32,
-        "recovered": 41,
-        "partial": 7
+        "recovered": 42,
+        "partial": 6
       }
     }
   },
@@ -149,7 +148,7 @@
         "input_sha256": "27737bb895b36ce60011e074d79470993d4a27af3f5ccf76b543d290fbb5dacb"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/27737bb895b36ce6__hfsc_la-hfsc.o/decompile-index.json",
-      "index_sha256": "e2ccacf899fb1200e5c27fc74d1b02a473256118c028ab1c707addac6e5ac72b",
+      "index_sha256": "4c0fca1fe1f69b13e9022b266083ae8cd243f5310de61141dedd8085c3de03e0",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/hfsc.a/hfsc_la-hfsc.o.c"
       ],
@@ -157,26 +156,26 @@
       "old_entries": 26,
       "fresh_entries": 30,
       "comparison": {
-        "identical": 2,
         "misidentified": 24,
-        "added": 4
+        "added": 5,
+        "changed": 2
       },
       "function_counts": {
-        "written": 4,
+        "written": 5,
         "misidentified": 26,
-        "entries": 30,
-        "functions": 4,
-        "unconfirmed": 4,
+        "entries": 31,
+        "functions": 5,
+        "unconfirmed": 0,
         "truncated": 0
       },
       "body_sources": {
-        "section": 4
+        "independent": 5
       },
       "body_details": {
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 4
+        "flow_warnings": 5
       }
     },
     {
@@ -205,7 +204,7 @@
         "input_sha256": "3994019f18a84eb9e4280508204dbc91773d3a8f2f056d2c34f9d1347da647f3"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/3994019f18a84eb9__blackhole_la-blackhole.o/decompile-index.json",
-      "index_sha256": "20e9120c89a5b0166b0270d0d79bb9cb5bf453a8d1845b69fbaf0d63fdcf1e48",
+      "index_sha256": "dda669c0bf34a15dd73be4eb590cc511ea2436476e9cfe548cfd2b1728e42e59",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/blackhole.a/blackhole_la-blackhole.o.c"
       ],
@@ -221,11 +220,11 @@
         "misidentified": 2,
         "entries": 5,
         "functions": 3,
-        "unconfirmed": 3,
+        "unconfirmed": 0,
         "truncated": 0
       },
       "body_sources": {
-        "section": 3
+        "independent": 3
       },
       "body_details": {
         "candidates": 0,
@@ -260,7 +259,7 @@
         "input_sha256": "4071d921ebc497e1035e3dc96353c6faca604ae7744fe8aad9641de75f928c34"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/4071d921ebc497e1__htb_la-htb.o/decompile-index.json",
-      "index_sha256": "5597b326a2b5da5ab956ad8baaaf11fadb9074344b22cc9f9b2b7ff042e835de",
+      "index_sha256": "b707644f58e2c7bd3a80773e8f11d6985a9be6f1d22670b4ccd61fb7ec96edc3",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/htb.a/htb_la-htb.o.c"
       ],
@@ -268,26 +267,26 @@
       "old_entries": 26,
       "fresh_entries": 30,
       "comparison": {
-        "identical": 1,
         "misidentified": 25,
-        "added": 4
+        "added": 5,
+        "changed": 1
       },
       "function_counts": {
-        "written": 3,
+        "written": 4,
         "misidentified": 27,
-        "entries": 30,
-        "functions": 3,
-        "unconfirmed": 3,
+        "entries": 31,
+        "functions": 4,
+        "unconfirmed": 0,
         "truncated": 0
       },
       "body_sources": {
-        "section": 3
+        "independent": 4
       },
       "body_details": {
         "candidates": 0,
         "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 3
+        "flow_warnings": 4
       }
     },
     {
@@ -316,7 +315,7 @@
         "input_sha256": "527c58ad27c32f65662a7876b78e67df52dfe7718c67047490c5a850b88c448e"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/527c58ad27c32f65__pfifo_la-pfifo.o/decompile-index.json",
-      "index_sha256": "95a3763c8b527f0b0635cab3edf7de45336567d63dea05cc9d356ae5bc648aa3",
+      "index_sha256": "415fb961dfa35d6053b68e11d391e37fdfacba295932652f26916cb721585027",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/pfifo.a/pfifo_la-pfifo.o.c"
       ],
@@ -324,20 +323,20 @@
       "old_entries": 5,
       "fresh_entries": 7,
       "comparison": {
-        "identical": 1,
         "misidentified": 4,
-        "added": 2
+        "added": 2,
+        "changed": 1
       },
       "function_counts": {
         "written": 3,
         "misidentified": 4,
         "entries": 7,
         "functions": 3,
-        "unconfirmed": 3,
+        "unconfirmed": 0,
         "truncated": 0
       },
       "body_sources": {
-        "section": 3
+        "independent": 3
       },
       "body_details": {
         "candidates": 0,
@@ -372,7 +371,7 @@
         "input_sha256": "78359a08c9215205e1ba0e0a65b1897400f0822e87fc102155b9bd3413c6cf5f"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/78359a08c9215205__basic_la-basic.o/decompile-index.json",
-      "index_sha256": "e8d7d406ba88cc2d402eada98225e73ffc7ce0c60ac8e0b8d0eeab8c414f6ca1",
+      "index_sha256": "333629b4248ca711bebfc84bfd5b13d9d19107cfe24394ea3b780e756a4c7a57",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/basic.a/basic_la-basic.o.c"
       ],
@@ -380,24 +379,24 @@
       "old_entries": 10,
       "fresh_entries": 12,
       "comparison": {
-        "identical": 1,
         "misidentified": 9,
-        "added": 2
+        "added": 2,
+        "changed": 1
       },
       "function_counts": {
         "written": 3,
         "misidentified": 9,
         "entries": 12,
         "functions": 3,
-        "unconfirmed": 3,
-        "truncated": 1
+        "unconfirmed": 0,
+        "truncated": 0
       },
       "body_sources": {
-        "section": 3
+        "independent": 3
       },
       "body_details": {
         "candidates": 0,
-        "truncated_bodies": 1,
+        "truncated_bodies": 0,
         "truncated_candidates": 0,
         "flow_warnings": 3
       }
@@ -428,7 +427,7 @@
         "input_sha256": "a331d7f8aabe2a6f5d8f2d3ac31572d4e701ab3615c7566bf65ffcecad84d7b8"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/a331d7f8aabe2a6f__bfifo_la-bfifo.o/decompile-index.json",
-      "index_sha256": "f7f5698c2c1c59f3130a5e754fa62a4173250fb5ff2411aab49ae2b386484790",
+      "index_sha256": "90b5e4493afc4440a4c4bf9e75128119b84778d4363cd98eec98b4f35400e0a6",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/bfifo.a/bfifo_la-bfifo.o.c"
       ],
@@ -445,15 +444,15 @@
         "misidentified": 5,
         "entries": 8,
         "functions": 3,
-        "unconfirmed": 3,
-        "truncated": 1
+        "unconfirmed": 0,
+        "truncated": 0
       },
       "body_sources": {
-        "section": 3
+        "independent": 3
       },
       "body_details": {
         "candidates": 0,
-        "truncated_bodies": 1,
+        "truncated_bodies": 0,
         "truncated_candidates": 0,
         "flow_warnings": 3
       }
@@ -484,7 +483,7 @@
         "input_sha256": "affeacff63a2a6333f105d9ed6d48103b425aa543889fddcf89479284811ebac"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/affeacff63a2a633__cgroup_la-cgroup.o/decompile-index.json",
-      "index_sha256": "a799166b3e355f12fc4a5fdfcdfa294b4e4bfe764cd5bd8f230a7e4076000e4b",
+      "index_sha256": "d7a9193a935dc8f67f52fcf73330b2ca69f0d0dfd602a7aa9796239ef93f133b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/cgroup.a/cgroup_la-cgroup.o.c"
       ],
@@ -492,20 +491,20 @@
       "old_entries": 6,
       "fresh_entries": 8,
       "comparison": {
-        "identical": 1,
         "misidentified": 5,
-        "added": 2
+        "added": 2,
+        "changed": 1
       },
       "function_counts": {
         "written": 3,
         "misidentified": 5,
         "entries": 8,
         "functions": 3,
-        "unconfirmed": 3,
+        "unconfirmed": 0,
         "truncated": 0
       },
       "body_sources": {
-        "section": 3
+        "independent": 3
       },
       "body_details": {
         "candidates": 0,
@@ -540,7 +539,7 @@
         "input_sha256": "cc7d8847c6c888946d9ee189eaa694504d323ae22554d0359c770816147477f8"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/cc7d8847c6c88894__ingress_la-ingress.o/decompile-index.json",
-      "index_sha256": "67751f6a92d8f3ca2426ec1b5d5a035d5c2c3920722e7de1c4006a54db219561",
+      "index_sha256": "87dd4d23c87cbe01dc61bb36681df8cd6051bd23394566b362e0a0f696680522",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/ingress.a/ingress_la-ingress.o.c"
       ],
@@ -556,11 +555,11 @@
         "misidentified": 2,
         "entries": 5,
         "functions": 3,
-        "unconfirmed": 3,
+        "unconfirmed": 0,
         "truncated": 0
       },
       "body_sources": {
-        "section": 3
+        "independent": 3
       },
       "body_details": {
         "candidates": 0,
@@ -595,7 +594,7 @@
         "input_sha256": "d173732cc0bfb5149c3a0b8a1020618fe59adc7d518ae3e361d89508ca6940b4"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/d173732cc0bfb514__fq_codel_la-fq_codel.o/decompile-index.json",
-      "index_sha256": "a9073d93155beffb0d27a7bcc3ff74151a3701f76beb9464d6c581ada99827f5",
+      "index_sha256": "807686a925e5fa03dd71938cf4e9f65138e544019bfffeedcee6473df8549453",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/fq_codel.a/fq_codel_la-fq_codel.o.c"
       ],
@@ -603,20 +602,20 @@
       "old_entries": 13,
       "fresh_entries": 15,
       "comparison": {
-        "identical": 1,
         "misidentified": 12,
-        "added": 2
+        "added": 2,
+        "changed": 1
       },
       "function_counts": {
         "written": 3,
         "misidentified": 12,
         "entries": 15,
         "functions": 3,
-        "unconfirmed": 3,
+        "unconfirmed": 0,
         "truncated": 0
       },
       "body_sources": {
-        "section": 3
+        "independent": 3
       },
       "body_details": {
         "candidates": 0,
@@ -651,7 +650,7 @@
         "input_sha256": "efd5b0f2bb05e90b8a8010fb09e5b7825510281c7ce8870a2f7f193ab6e42c8b"
       },
       "index_file": "ae5-25/SW.1.01.15/archives/efd5b0f2bb05e90b__plug_la-plug.o/decompile-index.json",
-      "index_sha256": "7fe90c919709aba15696631ff3a6bc9470e8948a2e0a3644427431f2a76c28ab",
+      "index_sha256": "61e97f18ee9fa4e4ee87e19b6445d6eb5e8446dd752e506090200b7aab4b85ac",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/archives/plug.a/plug_la-plug.o.c"
       ],
@@ -659,20 +658,20 @@
       "old_entries": 8,
       "fresh_entries": 10,
       "comparison": {
-        "identical": 1,
         "misidentified": 7,
-        "added": 2
+        "added": 2,
+        "changed": 1
       },
       "function_counts": {
         "written": 3,
         "misidentified": 7,
         "entries": 10,
         "functions": 3,
-        "unconfirmed": 3,
+        "unconfirmed": 0,
         "truncated": 0
       },
       "body_sources": {
-        "section": 3
+        "independent": 3
       },
       "body_details": {
         "candidates": 0,
@@ -3088,7 +3087,7 @@
         "elf_entry": "0x71c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/1fecc92eb823c8b5__htb.so/decompile-index.json",
-      "index_sha256": "4f73de9774b1bf9e88927e3fe70f26fa3cfdc286addd50caab05f11d3022d70d",
+      "index_sha256": "04ff08aa6e4e7361780d77c0fbe955d5d65b8993b7b57a76d378eb7c0a5dfdf6",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnl/cli/qdisc/htb.so.c"
       ],
@@ -3096,19 +3095,22 @@
       "old_entries": 45,
       "fresh_entries": 45,
       "comparison": {
-        "identical": 26,
-        "external": 19
+        "identical": 4,
+        "external": 19,
+        "changed": 22,
+        "added": 2
       },
       "function_counts": {
-        "written": 26,
+        "written": 28,
         "external": 19,
-        "entries": 45,
-        "functions": 26,
-        "unconfirmed": 3,
+        "entries": 47,
+        "functions": 28,
+        "unconfirmed": 0,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 26
+        "fresh": 4,
+        "independent": 24
       },
       "body_details": {
         "candidates": 0,
@@ -3956,7 +3958,7 @@
         "elf_entry": "0x6dc"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2bdc6060fa21732a__hfsc.so/decompile-index.json",
-      "index_sha256": "22b28ef01a4b0e15656e124afcd07c5443488d7ac3b0a8e8e86bcd0cb5cb0345",
+      "index_sha256": "3210783246d1eccf4d519674010a9a572047ac3c9d5e44cea5d3bf00a97a8a71",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnl/cli/qdisc/hfsc.so.c"
       ],
@@ -3964,19 +3966,22 @@
       "old_entries": 46,
       "fresh_entries": 46,
       "comparison": {
-        "identical": 27,
-        "external": 19
+        "identical": 4,
+        "external": 19,
+        "changed": 23,
+        "added": 2
       },
       "function_counts": {
-        "written": 27,
+        "written": 29,
         "external": 19,
-        "entries": 46,
-        "functions": 27,
-        "unconfirmed": 4,
+        "entries": 48,
+        "functions": 29,
+        "unconfirmed": 0,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 27
+        "fresh": 4,
+        "independent": 25
       },
       "body_details": {
         "candidates": 0,
@@ -9318,7 +9323,7 @@
         "elf_entry": "0x564"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/756e8ca81f2f64e1__plug.so/decompile-index.json",
-      "index_sha256": "4b5af0bcd879d5dc4029cd67547967d7e71ab2b26484dcfe797c9d83c6751c90",
+      "index_sha256": "a5a53e01b7b2b8fd47e5cdaae13bc5ce0ddfc1c2a538a2222e1a98e8436f356b",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnl/cli/qdisc/plug.so.c"
       ],
@@ -9326,19 +9331,22 @@
       "old_entries": 31,
       "fresh_entries": 31,
       "comparison": {
-        "identical": 18,
-        "external": 13
+        "identical": 4,
+        "external": 13,
+        "added": 3,
+        "changed": 14
       },
       "function_counts": {
-        "written": 18,
+        "written": 21,
         "external": 13,
-        "entries": 31,
-        "functions": 18,
-        "unconfirmed": 3,
+        "entries": 34,
+        "functions": 21,
+        "unconfirmed": 0,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 18
+        "fresh": 4,
+        "independent": 17
       },
       "body_details": {
         "candidates": 0,
@@ -9359,7 +9367,7 @@
         "elf_entry": "0x47c"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/75807b1f5357ddb8__pfifo.so/decompile-index.json",
-      "index_sha256": "79ce164df5746d0985ef02e0bd068c856381752e8124f43da015d191e79b6eb6",
+      "index_sha256": "0061ae3b82ec8478870844d8ee4e7e96883514bc01ca8d8833248746d593fa9a",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnl/cli/qdisc/pfifo.so.c"
       ],
@@ -9367,19 +9375,22 @@
       "old_entries": 25,
       "fresh_entries": 25,
       "comparison": {
-        "identical": 15,
-        "external": 10
+        "identical": 4,
+        "external": 10,
+        "added": 3,
+        "changed": 11
       },
       "function_counts": {
-        "written": 15,
+        "written": 18,
         "external": 10,
-        "entries": 25,
-        "functions": 15,
-        "unconfirmed": 3,
+        "entries": 28,
+        "functions": 18,
+        "unconfirmed": 0,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 15
+        "fresh": 4,
+        "independent": 14
       },
       "body_details": {
         "candidates": 0,
@@ -11507,7 +11518,7 @@
         "elf_entry": "0x5c8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/92d3d9602cae4360__fq_codel.so/decompile-index.json",
-      "index_sha256": "04be9bb3ee073013f533ec2295bcd2ace591467ff433089ce2f3cd46dba3d599",
+      "index_sha256": "98f8e67454a4ca74c461e183ada354ab1b305c6e139cd6350c2960ad21612cd6",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnl/cli/qdisc/fq_codel.so.c"
       ],
@@ -11515,19 +11526,22 @@
       "old_entries": 33,
       "fresh_entries": 33,
       "comparison": {
-        "identical": 19,
-        "external": 14
+        "identical": 4,
+        "external": 14,
+        "changed": 15,
+        "added": 3
       },
       "function_counts": {
-        "written": 19,
+        "written": 22,
         "external": 14,
-        "entries": 33,
-        "functions": 19,
-        "unconfirmed": 3,
+        "entries": 36,
+        "functions": 22,
+        "unconfirmed": 0,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 19
+        "fresh": 4,
+        "independent": 18
       },
       "body_details": {
         "candidates": 0,
@@ -12205,7 +12219,7 @@
         "elf_entry": "0x4b0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/9d33c41de66512b1__cgroup.so/decompile-index.json",
-      "index_sha256": "3f22a3beae688adfe4bb5b4d62401297ec92f8962e70f44c0c16415b76c84959",
+      "index_sha256": "9bf6ca2bc42e84aa53068b907230698dea7af156b89061620f7207e6603ffc73",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnl/cli/cls/cgroup.so.c"
       ],
@@ -12213,19 +12227,22 @@
       "old_entries": 27,
       "fresh_entries": 27,
       "comparison": {
-        "identical": 16,
-        "external": 11
+        "identical": 4,
+        "external": 11,
+        "added": 3,
+        "changed": 12
       },
       "function_counts": {
-        "written": 16,
+        "written": 19,
         "external": 11,
-        "entries": 27,
-        "functions": 16,
-        "unconfirmed": 3,
+        "entries": 30,
+        "functions": 19,
+        "unconfirmed": 0,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 16
+        "fresh": 4,
+        "independent": 15
       },
       "body_details": {
         "candidates": 0,
@@ -12904,7 +12921,7 @@
         "elf_entry": "0x3d0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/aa8419597a8bdc2b__ingress.so/decompile-index.json",
-      "index_sha256": "12f6aaef246f185f58508a2b1b254e64a301171b5cb1f224eb1005f43c7487b9",
+      "index_sha256": "3f7d5f25fc0d7436ee015a91a3622bec07e850d967facfecf4d090a71fa10ff5",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnl/cli/qdisc/ingress.so.c"
       ],
@@ -12912,19 +12929,22 @@
       "old_entries": 21,
       "fresh_entries": 21,
       "comparison": {
-        "identical": 13,
-        "external": 8
+        "identical": 4,
+        "external": 8,
+        "added": 3,
+        "changed": 9
       },
       "function_counts": {
-        "written": 13,
+        "written": 16,
         "external": 8,
-        "entries": 21,
-        "functions": 13,
-        "unconfirmed": 3,
+        "entries": 24,
+        "functions": 16,
+        "unconfirmed": 0,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 13
+        "fresh": 4,
+        "independent": 12
       },
       "body_details": {
         "candidates": 0,
@@ -14392,7 +14412,7 @@
         "elf_entry": "0x3d4"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/bc5921a2f8972c17__blackhole.so/decompile-index.json",
-      "index_sha256": "49e16d44b7f88d9ffe03d122ec0ce227cafd94edb9372f8cb74de1aa8f2a1eda",
+      "index_sha256": "7aa515ccbbb6e940896bc640a6f28cc9f4204f6bc8d82229bc9fbda94522b58d",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnl/cli/qdisc/blackhole.so.c"
       ],
@@ -14400,19 +14420,22 @@
       "old_entries": 21,
       "fresh_entries": 21,
       "comparison": {
-        "identical": 13,
-        "external": 8
+        "identical": 4,
+        "external": 8,
+        "added": 3,
+        "changed": 9
       },
       "function_counts": {
-        "written": 13,
+        "written": 16,
         "external": 8,
-        "entries": 21,
-        "functions": 13,
-        "unconfirmed": 3,
+        "entries": 24,
+        "functions": 16,
+        "unconfirmed": 0,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 13
+        "fresh": 4,
+        "independent": 12
       },
       "body_details": {
         "candidates": 0,
@@ -15709,7 +15732,7 @@
         "elf_entry": "0x5a0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d1fdfb867afaea03__basic.so/decompile-index.json",
-      "index_sha256": "aefe1ff0d2afc0cc3c689ad1ea56c7037efbfadbadabe8771694fd8496a9330a",
+      "index_sha256": "2c85540d9aa7b10a47c335e1ab102f228811e136cace580dc3abfa4c64461113",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnl/cli/cls/basic.so.c"
       ],
@@ -15717,19 +15740,22 @@
       "old_entries": 35,
       "fresh_entries": 35,
       "comparison": {
-        "identical": 20,
-        "external": 15
+        "identical": 4,
+        "external": 15,
+        "added": 3,
+        "changed": 16
       },
       "function_counts": {
-        "written": 20,
+        "written": 23,
         "external": 15,
-        "entries": 35,
-        "functions": 20,
-        "unconfirmed": 3,
+        "entries": 38,
+        "functions": 23,
+        "unconfirmed": 0,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 20
+        "fresh": 4,
+        "independent": 19
       },
       "body_details": {
         "candidates": 0,
@@ -15791,7 +15817,7 @@
         "elf_entry": "0x4ac"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/d3b2ccc1d97c7186__bfifo.so/decompile-index.json",
-      "index_sha256": "eec491f515bcae68ff08d047166c290de76617c851e728c1a08b55c58510439c",
+      "index_sha256": "cd8b252738d8a5d23cd5ac8fee36054d15a7b07c99bf847f6b97c2b8fae2f49e",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libnl/cli/qdisc/bfifo.so.c"
       ],
@@ -15799,21 +15825,22 @@
       "old_entries": 27,
       "fresh_entries": 27,
       "comparison": {
-        "identical": 15,
-        "changed": 1,
-        "external": 11
+        "identical": 4,
+        "changed": 12,
+        "external": 11,
+        "added": 3
       },
       "function_counts": {
-        "written": 16,
+        "written": 19,
         "external": 11,
-        "entries": 27,
-        "functions": 16,
-        "unconfirmed": 2,
+        "entries": 30,
+        "functions": 19,
+        "unconfirmed": 0,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 15,
-        "angr": 1
+        "fresh": 4,
+        "independent": 15
       },
       "body_details": {
         "candidates": 0,
@@ -19024,7 +19051,7 @@
         "input_sha256": "e1c7ad9b291a3d20b88cfc6fe839cc1dddb67dbc97c08b8e1b901c108284f50b"
       },
       "index_file": "ae5-25/SW.1.01.15/firmware/linux/decompile-index.json",
-      "index_sha256": "e2a021fbc54a17e786974f26cb374a4947945035a37b74e559a5de6628bf1b5a",
+      "index_sha256": "da02b19cd566202bf3d6d27b47d5e9eb4fd42259e3432ecc3fcf0dda79de3e87",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/firmware/linux-4.9.217.c"
       ],
@@ -19032,24 +19059,24 @@
       "old_entries": 19259,
       "fresh_entries": 19248,
       "comparison": {
-        "changed": 9157,
+        "changed": 9156,
         "added": 1,
-        "identical": 10060,
-        "legacy": 24,
-        "misidentified": 18
+        "identical": 10059,
+        "legacy": 22,
+        "misidentified": 22
       },
       "function_counts": {
-        "written": 19242,
-        "misidentified": 18,
+        "written": 19238,
+        "misidentified": 22,
         "entries": 19260,
-        "functions": 19242,
-        "unconfirmed": 15577,
+        "functions": 19238,
+        "unconfirmed": 14611,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 19191,
-        "legacy": 24,
-        "independent": 27
+        "fresh": 19185,
+        "legacy": 22,
+        "independent": 31
       },
       "body_details": {
         "candidates": 0,
@@ -19092,7 +19119,7 @@
         "input_sha256": "5f8e284344190ac83ffc278dca7af5fcd2021838e548505b6f46fc80afe5a63d"
       },
       "index_file": "ae5-25/SW.1.01.15/firmware/uboot/decompile-index.json",
-      "index_sha256": "768779f481896f648252699530a6d193bf993136f0a5b51326d35e20bb23326f",
+      "index_sha256": "0a56e0c1edd4c70d93615a069ee9bb807065754ebc3cd3113eb00e99b308ef97",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/firmware/uboot2.c"
       ],
@@ -19101,19 +19128,19 @@
       "fresh_entries": 1235,
       "comparison": {
         "added": 647,
-        "identical": 1226,
-        "changed": 2
+        "identical": 1218,
+        "changed": 10
       },
       "function_counts": {
         "written": 1875,
         "entries": 1875,
         "functions": 1875,
-        "unconfirmed": 1000,
+        "unconfirmed": 991,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 1234,
-        "independent": 641
+        "fresh": 1226,
+        "independent": 649
       },
       "body_details": {
         "candidates": 0,
@@ -19915,8 +19942,8 @@
   ],
   "entry_review": {
     "output": "entry-review.tsv",
-    "sha256": "5d9285f507027a4aef5cf0775c469ce6dcf6eb983bc78403a1c5b97983def441",
-    "rows": 162397,
+    "sha256": "cdb298f1dbaa9228bd88a62f37b6129d33946534aa5a74db67be98c8c7fc39c9",
+    "rows": 161422,
     "baseline": "04a09b08142dfd478f6b8beeece816d7a11ea18f",
     "retries": 565
   }

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpu_architecture、on_each_cpu 的调用。
+// 功能：探测浮点硬件能力并注册 CPU 热插拔与线程状态通知。
 // 名称：vfp_init
 // 地址：0xc07df060
 // 组件：Linux

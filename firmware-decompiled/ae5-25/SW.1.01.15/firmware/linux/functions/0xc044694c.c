@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __lock_timer、warn_slowpath_null 的调用。
+// 功能：系统调用 261，删除指定进程计时器并释放关联资源。
 // 名称：sys_timer_delete
 // 地址：0xc044694c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckHARDWARE_WaitLink、_NewQueue 的调用。
+// 功能：GPU 命令队列接口在当前图形命令缓冲预留空间并返回写入位置。
 // 名称：gckCOMMAND_Reserve
 // 地址：0xc057385c
 // 组件：Linux

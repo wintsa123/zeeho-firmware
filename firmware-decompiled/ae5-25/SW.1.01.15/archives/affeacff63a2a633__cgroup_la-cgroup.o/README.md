@@ -2,9 +2,9 @@
 
 # cgroup_la-cgroup.o · ARM:LE:32:v8 · affeacff63a2
 
-[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [归档与链接后插件对照](../libnl-review.md)
 
-正文 3 · 未确认 3 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 3 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
 原件路径 `filesystems/spsdk/lib/libnl/cli/cls/cgroup.a`
 
@@ -16,9 +16,9 @@
 
 静态库成员。以下功能依据静态注释推断。
 
-- [0x10000](functions/0x10000.c) 功能未能确认；代码段的 Thumb 入口，缺少重定位信息，自指分支不能证明递归或死循环。
-- [0x101a0](functions/0x101a0.c) 功能未能确认；初始化段的 Thumb 入口，缺少重定位信息，自指分支不能证明递归或死循环。
-- [0x101b0](functions/0x101b0.c) 功能未能确认；清理段的 Thumb 入口，缺少重定位信息，自指分支不能证明递归或死循环。
+- [0x10000](functions/0x10000.c) 解析 cgroup 分类器的扩展匹配表达式，把解析结果传给 rtnl\_cgroup\_set\_ematch，帮助路径打印并退出。
+- [0x101a0](functions/0x101a0.c) cgroup 注册段按 .data+0x30 取分类器描述符，推定调用 nl\_cli\_tc\_register。
+- [0x101b0](functions/0x101b0.c) cgroup 注销段按 .data+0x30 取分类器描述符，推定调用 nl\_cli\_tc\_unregister。
 
 ## 调用线索
 

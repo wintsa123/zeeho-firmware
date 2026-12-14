@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Allocate、__mutex_init 的调用。
+// 功能：显存管理接口建立管理对象并初始化关联资源。
 // 名称：gckVIDMEM_Construct
 // 地址：0xc057a33c
 // 组件：Linux

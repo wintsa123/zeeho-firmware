@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dma_release_from_coherent、printk 的调用。
+// 功能：释放启动保护占用的 DMA 连续内存并记录保护状态。
 // 名称：sp_bootup_prot_free
 // 地址：0xc04171e4
 // 组件：Linux

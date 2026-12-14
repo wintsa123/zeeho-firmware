@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vm_mmap_pgoff、fget 的调用。
+// 功能：以页为单位处理文件偏移并建立虚拟内存映射。
 // 名称：sys_mmap_pgoff
 // 地址：0xc047e9fc
 // 组件：Linux

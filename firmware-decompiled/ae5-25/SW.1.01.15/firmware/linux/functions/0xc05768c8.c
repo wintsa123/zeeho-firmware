@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_StopTimer、gckOS_DestroyTimer 的调用。
+// 功能：GPU 事件接口清理关联资源并销毁对象。
 // 名称：gckEVENT_Destroy
 // 地址：0xc05768c8
 // 组件：Linux

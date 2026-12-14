@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_register_driver、cpufreq_register_notifier 的调用。
+// 功能：注册 Sunplus CPU 调频驱动和事件通知器。
 // 名称：sp_cpufreq_init
 // 地址：0xc07ea4fc
 // 组件：Linux

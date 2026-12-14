@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、kmem_cache_alloc 的调用。
+// 功能：复制用户 BCH 请求，在互斥锁下分派处理并回送结果。
 // 名称：sp_bch_ioctl
 // 地址：0xc05b4d60
 // 组件：Linux

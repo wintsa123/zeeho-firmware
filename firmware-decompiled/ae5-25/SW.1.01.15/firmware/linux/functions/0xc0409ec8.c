@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_save_state 的调用。
+// 功能：当前 VFP 硬件状态与线程保存区匹配时调用 vfp_save_state 同步。
 // 名称：vfp_sync_hwstate
 // 地址：0xc0409ec8
 // 组件：Linux

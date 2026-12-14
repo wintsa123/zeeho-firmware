@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、__mutex_init 的调用。
+// 功能：分配 DMA 池描述结构、维护可用块信息并初始化互斥锁。
 // 名称：sp_dma_pool_create
 // 地址：0xc05f4c06
 // 组件：Linux

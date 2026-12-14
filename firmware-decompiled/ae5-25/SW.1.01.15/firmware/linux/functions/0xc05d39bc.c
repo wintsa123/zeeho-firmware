@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、sp_udc_done 的调用。
+// 功能：处理 USB EP3 中断 IN 传输并通知请求完成。
 // 名称：sp_ep3_int_in
 // 地址：0xc05d39bc
 // 组件：Linux

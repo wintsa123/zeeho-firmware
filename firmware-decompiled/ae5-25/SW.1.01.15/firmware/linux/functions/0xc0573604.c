@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_AtomIncrement 的调用。
+// 功能：GPU 命令队列接口取得命令提交所需的同步资源。
 // 名称：gckCOMMAND_EnterCommit
 // 地址：0xc0573604
 // 组件：Linux

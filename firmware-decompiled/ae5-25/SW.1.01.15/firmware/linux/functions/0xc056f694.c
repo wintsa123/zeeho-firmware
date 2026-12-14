@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、down 的调用。
+// 功能：GPU 调试文件系统接口在信号量保护下销毁调试节点并释放缓冲。
 // 名称：gckDEBUGFS_FreeNode
 // 地址：0xc056f694
 // 组件：Linux

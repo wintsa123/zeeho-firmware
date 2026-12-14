@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Allocate、gckOS_GetProcessID 的调用。
+// 功能：显存管理接口分配虚拟显存节点并登记所需的页与属性。
 // 名称：gckVIDMEM_ConstructVirtual
 // 地址：0xc057a288
 // 组件：Linux

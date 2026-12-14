@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：系统调用 357，校验标志后创建事件轮询实例并分配描述符。
 // 名称：sys_epoll_create1
 // 地址：0xc04ba8ec
 // 组件：Linux

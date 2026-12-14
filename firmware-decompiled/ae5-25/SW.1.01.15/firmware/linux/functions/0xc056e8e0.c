@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__task_pid_nr_ns 的调用。
+// 功能：图形驱动系统接口取得当前任务名称并匹配指定名称片段。
 // 名称：gckOS_DetectProcessByName
 // 地址：0xc056e8e0
 // 组件：Linux

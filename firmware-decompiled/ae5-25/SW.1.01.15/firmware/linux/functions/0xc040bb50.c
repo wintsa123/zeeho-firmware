@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_get_double、vfp_put_double 的调用。
+// 功能：VFP 双精度路径，将源寄存器的浮点位模式复制到目标寄存器。
 // 名称：vfp_double_fcpy
 // 地址：0xc040bb50
 // 组件：Linux

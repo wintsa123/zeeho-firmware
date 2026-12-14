@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_destroy、class_destroy 的调用。
+// 功能：销毁内存信息设备节点和设备类，注销字符设备并释放编号。
 // 名称：sp_meminfo_exit
 // 地址：0xc041ced8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、sp_udc_nuke_constprop_0 的调用。
+// 功能：按请求设置 USB 设备上拉状态并处理待完成请求。
 // 名称：sp_udc_pullup
 // 地址：0xc05d6000
 // 组件：Linux

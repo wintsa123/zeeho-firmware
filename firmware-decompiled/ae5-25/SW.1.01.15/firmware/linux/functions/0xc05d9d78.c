@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 platform_get_resource、platform_get_irq 的调用。
+// 功能：取得平台内存和中断资源，初始化 USB 设备对象、映射和工作队列。
 // 名称：sp_udc_probe
 // 地址：0xc05d9d78
 // 组件：Linux

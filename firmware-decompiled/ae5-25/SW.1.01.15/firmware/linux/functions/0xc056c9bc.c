@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：图形驱动系统接口原子地将掩码位合入共享状态字。
 // 名称：gckOS_AtomSetMask
 // 地址：0xc056c9bc
 // 组件：Linux

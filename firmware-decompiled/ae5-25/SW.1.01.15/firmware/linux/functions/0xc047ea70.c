@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、sys_mmap_pgoff 的调用。
+// 功能：读取旧版映射参数结构，校验字节偏移对齐后转交按页映射路径。
 // 名称：sys_old_mmap
 // 地址：0xc047ea70
 // 组件：Linux

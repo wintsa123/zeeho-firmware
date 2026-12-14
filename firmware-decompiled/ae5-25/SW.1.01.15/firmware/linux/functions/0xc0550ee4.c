@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_generic_init 的调用。
+// 功能：通过 cpufreq_generic_init 将平台频率表交给 CPU 调频核心。
 // 名称：sp_cpufreq_cpu_init
 // 地址：0xc0550ee4
 // 组件：Linux

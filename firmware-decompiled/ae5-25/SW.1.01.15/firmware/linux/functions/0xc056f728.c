@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _DebugFSPrint_constprop_0 的调用。
+// 功能：GPU 调试文件系统接口向调试输出写入格式化文本。
 // 名称：gckDEBUGFS_Print
 // 地址：0xc056f728
 // 组件：Linux

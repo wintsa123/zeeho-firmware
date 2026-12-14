@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、down_killable 的调用。
+// 功能：检查空指针后取得分配设备并释放对应 CMA 分块。
 // 名称：sp_chunk_free
 // 地址：0xc0416750
 // 组件：Linux

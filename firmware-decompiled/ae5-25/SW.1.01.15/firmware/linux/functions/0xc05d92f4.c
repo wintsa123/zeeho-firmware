@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：将传输请求加入端点队列，按端点选择控制 FIFO 或异步调度。
 // 名称：sp_udc_queue
 // 地址：0xc05d92f4
 // 组件：Linux

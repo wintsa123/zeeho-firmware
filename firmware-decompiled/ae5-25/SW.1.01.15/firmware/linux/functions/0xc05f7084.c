@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_unregister_alg、kfree 的调用。
+// 功能：逐项注销分组密码算法并释放描述结构。
 // 名称：sp_cipher_finit
 // 地址：0xc05f7084
 // 组件：Linux

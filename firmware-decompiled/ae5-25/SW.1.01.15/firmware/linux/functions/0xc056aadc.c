@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 request_threaded_irq 的调用。
+// 功能：图形设备接口登记矢量图形核心的中断服务入口并记录申请状态。
 // 名称：gckGALDEVICE_Setup_ISR_VG
 // 地址：0xc056aadc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、kfree 的调用。
+// 功能：释放 USB 请求对象并检查队列状态。
 // 名称：sp_udc_free_request
 // 地址：0xc05d4008
 // 组件：Linux

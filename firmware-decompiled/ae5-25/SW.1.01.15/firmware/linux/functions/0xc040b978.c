@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、vfp_propagate_nan 的调用。
+// 功能：VFP 双精度路径，对展开后的操作数做乘法，遇到 NaN 时传播相应状态。
 // 名称：vfp_double_multiply
 // 地址：0xc040b978
 // 组件：Linux

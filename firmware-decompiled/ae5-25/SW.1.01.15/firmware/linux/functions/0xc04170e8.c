@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dma_alloc_from_coherent、printk 的调用。
+// 功能：申请启动阶段的连续内存并记录物理与虚拟地址，报告保护状态。
 // 名称：sp_bootup_prot_alloc
 // 地址：0xc04170e8
 // 组件：Linux

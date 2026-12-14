@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、sp_bch_init 的调用。
+// 功能：初始化 BCH、提交编码并等待完成，结束时释放互斥锁。
 // 名称：sp_bch_encode
 // 地址：0xc05b54dc
 // 组件：Linux

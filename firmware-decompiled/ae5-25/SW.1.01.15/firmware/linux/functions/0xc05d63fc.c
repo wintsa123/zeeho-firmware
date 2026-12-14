@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、sp_udc_nuke_constprop_0 的调用。
+// 功能：处理 USB EP0 控制请求的建立阶段及其分派。
 // 名称：sp_udc_handle_ep0s
 // 地址：0xc05d63fc
 // 组件：Linux

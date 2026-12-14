@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_GetBaseAddress 的调用。
+// 功能：显存管理接口锁定显存并取得可供图形核心使用的地址。
 // 名称：gckVIDMEM_Lock
 // 地址：0xc057aa24
 // 组件：Linux

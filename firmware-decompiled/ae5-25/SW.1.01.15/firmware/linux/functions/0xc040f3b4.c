@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、vfp_restore_user_hwstate 的调用。
+// 功能：从用户信号帧复制浮点状态并恢复用户 VFP 上下文。
 // 名称：restore_vfp_context
 // 地址：0xc040f3b4
 // 组件：Linux

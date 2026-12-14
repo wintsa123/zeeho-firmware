@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_utimes、arm_copy_from_user 的调用。
+// 功能：系统调用 326，按目录描述符及微秒时间结构更新文件时间。
 // 名称：sys_futimesat
 // 地址：0xc04ae654
 // 组件：Linux

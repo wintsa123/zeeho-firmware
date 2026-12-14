@@ -8,7 +8,7 @@
     "written": 1875,
     "entries": 1875,
     "functions": 1875,
-    "unconfirmed": 1000,
+    "unconfirmed": 991,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1508,13 +1508,23 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xf08db8.c",
-      "sha256": "934d67f415bda67db64c819e0637f949e3cb78eda7548def297ed63457596573",
-      "unconfirmed": true,
+      "sha256": "7c001cc236b47c9efb5922eb00027d21e9a8c415995fefca87bd2b6b7d158d25",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00f08ed8）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text ARM，入口 push {r3, lr}。核对间接跳转目标及返回寄存器"
+      "flow_status": "resolved",
+      "flow_evidence": "0xf08dbc 经字面量 0xf08dc4 取 0xf615c5 的 Resetting CPU 消息，0xf08dc0 调 0xf58db0。后者 0xf58de8 调复位，0xf58dec 自环。原警告 0xf08ed8 属于后一个寄存器打印函数",
+      "analysis_evidence": "0xf08dbc 经字面量 0xf08dc4 取 0xf615c5 的 Resetting CPU 消息，0xf08dc0 调 0xf58db0。后者 0xf58de8 调复位，0xf58dec 自环。原警告 0xf08ed8 属于后一个寄存器打印函数",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00f08ed8. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ],
+      "prior_sha256": "934d67f415bda67db64c819e0637f949e3cb78eda7548def297ed63457596573",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "reason": "0xf08dbc 经字面量 0xf08dc4 取 0xf615c5 的 Resetting CPU 消息，0xf08dc0 调 0xf58db0。后者 0xf58de8 调复位，0xf58dec 自环。原警告 0xf08ed8 属于后一个寄存器打印函数",
+      "original_flow_review": "跳转目标未完全恢复（0x00f08ed8）",
+      "original_flow_evidence": ".text ARM，入口 push {r3, lr}。核对间接跳转目标及返回寄存器",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xf08dc8",
@@ -1522,13 +1532,23 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xf08dc8.c",
-      "sha256": "fb76872a9cfd66ea3b8b0c5ed7d515d94036576826f9344aa7002534a016a6f1",
-      "unconfirmed": true,
+      "sha256": "1bfc69b62fcd057cd0aa6f2dfe1cb6b470f9395a407ac25a268604d848cb1762",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x00f08ed8）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text ARM，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器"
+      "flow_status": "resolved",
+      "flow_evidence": "0xf08dc8 保存 r4、r5、lr 并在 0xf08dd4 分配 0x8c 字节，0xf08de0 复制 0xf5a7f4 的 32 个模式字符串指针，0xf08eb4 提取低五位。0xf08ed4 回收 0x8c，原警告 0xf08ed8 的 POP {r4,r5,pc} 从已保存 LR 返回",
+      "analysis_evidence": "0xf08dc8 保存 r4、r5、lr 并在 0xf08dd4 分配 0x8c 字节，0xf08de0 复制 0xf5a7f4 的 32 个模式字符串指针，0xf08eb4 提取低五位。0xf08ed4 回收 0x8c，原警告 0xf08ed8 的 POP {r4,r5,pc} 从已保存 LR 返回",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00f08ed8. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ],
+      "prior_sha256": "fb76872a9cfd66ea3b8b0c5ed7d515d94036576826f9344aa7002534a016a6f1",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "reason": "0xf08dc8 保存 r4、r5、lr 并在 0xf08dd4 分配 0x8c 字节，0xf08de0 复制 0xf5a7f4 的 32 个模式字符串指针，0xf08eb4 提取低五位。0xf08ed4 回收 0x8c，原警告 0xf08ed8 的 POP {r4,r5,pc} 从已保存 LR 返回",
+      "original_flow_review": "跳转目标未完全恢复（0x00f08ed8）",
+      "original_flow_evidence": ".text ARM，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xf08f04",
@@ -21674,9 +21694,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xf58db0.c",
-      "sha256": "335b2d002330680d74ed1db137fb6e9c2a66b2965516458df66a9599831e35dd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b12437f3c05a708827752df682af964edc168c28f7e845f67ce6b18558cdbb60",
+      "status": "written",
+      "analysis_evidence": "0xf58dc4 调 0xf19d3c，0xf58dcc 以字符 10 调 0xf19c68，0xf58dd4 传入 100000。0xf58de8 调用 0xf0902c 后的 0xf58dec 分支回自身，不返回调用者",
+      "reviewed": true
     },
     {
       "address": "0xf58df4",
@@ -21694,9 +21715,14 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xf58e48.c",
-      "sha256": "5ffb6cb409c20e9b60ca5daa943ceaff0fcae09f95c5a1510b1c87c8bfc68a10",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c2a68846eaa4aea964d50ad4a9ba870f9f517db6145045f11e725f8d1ae7ffe3",
+      "status": "written",
+      "analysis_evidence": "0xf58e48 将传入编号由 r0 移到 r1，0xf58e50 通过 0xf58e60 取得 0xf6f49e 的 raise 格式串，0xf58e54 调 0xf19ce4，0xf58e58 将 r0 清零",
+      "prior_sha256": "5ffb6cb409c20e9b60ca5daa943ceaff0fcae09f95c5a1510b1c87c8bfc68a10",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "reason": "0xf58e48 将传入编号由 r0 移到 r1，0xf58e50 通过 0xf58e60 取得 0xf6f49e 的 raise 格式串，0xf58e54 调 0xf19ce4，0xf58e58 将 r0 清零",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xf58e68",
@@ -21704,13 +21730,23 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xf58e68.c",
-      "sha256": "c9c12aaf8ba7efac8c3845b38fb9dace774432c7c6e5a0304b61476c1c9e7f7c",
-      "unconfirmed": true,
+      "sha256": "b795649e5742b5089ad36b794da0d1a0746df20f0d0483e09e48c9cc3667d4e1",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00f58e9c）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text ARM，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器"
+      "flow_status": "resolved",
+      "flow_evidence": "0xf58e84 至 0xf58e9c 以 CLZ 差计算跳转位置。0xf58ea4 起逐项核对 32 组 12 字节的 CMP、ADC、SUBHS，移位量从 31 到 0。0xf59050 尾跳 0xf59d8c，后者将 r0 改为 8 并调用返回零的 0xf58e48",
+      "analysis_evidence": "0xf58e84 至 0xf58e9c 以 CLZ 差计算跳转位置。0xf58ea4 起逐项核对 32 组 12 字节的 CMP、ADC、SUBHS，移位量从 31 到 0。0xf59050 尾跳 0xf59d8c，后者将 r0 改为 8 并调用返回零的 0xf58e48",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00f58e9c. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ],
+      "prior_sha256": "c9c12aaf8ba7efac8c3845b38fb9dace774432c7c6e5a0304b61476c1c9e7f7c",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "reason": "0xf58e84 至 0xf58e9c 以 CLZ 差计算跳转位置。0xf58ea4 起逐项核对 32 组 12 字节的 CMP、ADC、SUBHS，移位量从 31 到 0。0xf59050 尾跳 0xf59d8c，后者将 r0 改为 8 并调用返回零的 0xf58e48",
+      "original_flow_review": "跳转目标未完全恢复（0x00f58e9c）",
+      "original_flow_evidence": ".text ARM，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xf59054",
@@ -21718,9 +21754,14 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xf59054.c",
-      "sha256": "78b2bd64feaf5b34e08f16b41a4ca3cfa43751c17ff92d721e50bffa4d04c112",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "386953cd8af77b648016e4a10600b41355ea7d0790e0c55800ae5a7d9fe7b9aa",
+      "status": "written",
+      "analysis_evidence": "0xf59060 调 0xf58e68，0xf59064 把原始操作数恢复至 r1、r2，0xf59068 乘除数和商后由 0xf5906c 执行 r1 减积，零除数路径由 0xf59d8c 保存并恢复 r1",
+      "prior_sha256": "78b2bd64feaf5b34e08f16b41a4ca3cfa43751c17ff92d721e50bffa4d04c112",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "reason": "0xf59060 调 0xf58e68，0xf59064 把原始操作数恢复至 r1、r2，0xf59068 乘除数和商后由 0xf5906c 执行 r1 减积，零除数路径由 0xf59d8c 保存并恢复 r1",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xf59074",
@@ -21728,13 +21769,23 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xf59074.c",
-      "sha256": "d38edfa3ceca3c7850d857c2f7a854139c810f338e3a1065a736438f9130eaeb",
-      "unconfirmed": true,
+      "sha256": "d9f5c0d54a3bf850b220b410a54bda1cfcec82d43cfd367e1aa4dffd08743349",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00f590bc）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text ARM，入口 cmp r1, #0。核对非连续块和共享尾段"
+      "flow_status": "resolved",
+      "flow_evidence": "0xf59074 CMP 设置条件码，0xf59078 为零跳 0xf59284，非零顺序进入 0xf5907c。0xf590bc 的计算 PC 由 0xf590c4 起的 32 组 CMP、ADC、SUBHS 验证，零路径 0xf59290 再跳 0xf59d8c 后由 0xf58e48 返回零",
+      "analysis_evidence": "0xf59074 CMP 设置条件码，0xf59078 为零跳 0xf59284，非零顺序进入 0xf5907c。0xf590bc 的计算 PC 由 0xf590c4 起的 32 组 CMP、ADC、SUBHS 验证，零路径 0xf59290 再跳 0xf59d8c 后由 0xf58e48 返回零",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00f590bc. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ],
+      "prior_sha256": "d38edfa3ceca3c7850d857c2f7a854139c810f338e3a1065a736438f9130eaeb",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "reason": "0xf59074 CMP 设置条件码，0xf59078 为零跳 0xf59284，非零顺序进入 0xf5907c。0xf590bc 的计算 PC 由 0xf590c4 起的 32 组 CMP、ADC、SUBHS 验证，零路径 0xf59290 再跳 0xf59d8c 后由 0xf58e48 返回零",
+      "original_flow_review": "跳转目标未完全恢复（0x00f590bc）",
+      "original_flow_evidence": ".text ARM，入口 cmp r1, #0。核对非连续块和共享尾段",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xf5907c",
@@ -21742,13 +21793,23 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xf5907c.c",
-      "sha256": "0fe9df90d049f1e63e81285128c6b9b81f49b3f3c39ef23b02206379dfd125ad",
-      "unconfirmed": true,
+      "sha256": "dd1f21010c0b7341380df599625c6ff40754ad1b021829934e0fa7de03b5f8d2",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00f590bc）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text ARM，入口 eor ip, r0, r1。核对间接跳转目标及返回寄存器"
+      "flow_status": "resolved",
+      "flow_evidence": "0xf59074 与 0xf59294 的 CMP r1,#0 均在进入时保留符号标志，0xf59080 是条件取负。0xf590bc 计算 PC 后落入 0xf590c4 起 32 组各 12 字节的 CMP、ADC、SUBHS。0xf59244 至 0xf5924c 按 ip 的符号位修正结果",
+      "analysis_evidence": "0xf59074 与 0xf59294 的 CMP r1,#0 均在进入时保留符号标志，0xf59080 是条件取负。0xf590bc 计算 PC 后落入 0xf590c4 起 32 组各 12 字节的 CMP、ADC、SUBHS。0xf59244 至 0xf5924c 按 ip 的符号位修正结果",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00f590bc. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ],
+      "prior_sha256": "0fe9df90d049f1e63e81285128c6b9b81f49b3f3c39ef23b02206379dfd125ad",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "reason": "0xf59074 与 0xf59294 的 CMP r1,#0 均在进入时保留符号标志，0xf59080 是条件取负。0xf590bc 计算 PC 后落入 0xf590c4 起 32 组各 12 字节的 CMP、ADC、SUBHS。0xf59244 至 0xf5924c 按 ip 的符号位修正结果",
+      "original_flow_review": "跳转目标未完全恢复（0x00f590bc）",
+      "original_flow_evidence": ".text ARM，入口 eor ip, r0, r1。核对间接跳转目标及返回寄存器",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xf59294",
@@ -21756,9 +21817,14 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xf59294.c",
-      "sha256": "c96bbd0ed45e4d11fc35b5700fa45cb38ed89855d34d99c1305c730a8b8d432e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5a82b0f6270b8eb70fc3abac477b816002692f03136eef8c80da2c9d78c3d1e3",
+      "status": "written",
+      "analysis_evidence": "0xf592a0 调 0xf5907c，0xf592a4 把原始操作数恢复至 r1、r2，0xf592a8 乘除数和商后由 0xf592ac 执行 r1 减积，零除数路径由 0xf59d8c 保存并恢复 r1",
+      "prior_sha256": "c96bbd0ed45e4d11fc35b5700fa45cb38ed89855d34d99c1305c730a8b8d432e",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "reason": "0xf592a0 调 0xf5907c，0xf592a4 把原始操作数恢复至 r1、r2，0xf592a8 乘除数和商后由 0xf592ac 执行 r1 减积，零除数路径由 0xf59d8c 保存并恢复 r1",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xf592b4",

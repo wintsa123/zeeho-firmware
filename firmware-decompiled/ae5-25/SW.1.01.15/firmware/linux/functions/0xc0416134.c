@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down、dlRebase 的调用。
+// 功能：取得信号量后重设分块分配器基址并调用 dlChunkSuspend。
 // 名称：sp_chunk_suspend
 // 地址：0xc0416134
 // 组件：Linux

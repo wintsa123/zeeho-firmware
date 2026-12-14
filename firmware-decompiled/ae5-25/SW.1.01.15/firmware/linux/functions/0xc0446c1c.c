@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、arm_copy_to_user 的调用。
+// 功能：系统调用 372，按时钟编号分派校时操作并返回更新后的参数。
 // 名称：sys_clock_adjtime
 // 地址：0xc0446c1c
 // 组件：Linux

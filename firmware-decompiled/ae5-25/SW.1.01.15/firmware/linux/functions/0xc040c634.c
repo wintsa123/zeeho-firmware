@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_get_double、vfp_put_double 的调用。
+// 功能：VFP 双精度路径，模拟除法，处理特殊值和舍入后写回结果。
 // 名称：vfp_double_fdiv
 // 地址：0xc040c634
 // 组件：Linux

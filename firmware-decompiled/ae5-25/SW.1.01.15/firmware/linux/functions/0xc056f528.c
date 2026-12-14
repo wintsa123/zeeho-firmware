@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down、vfree 的调用。
+// 功能：GPU 调试文件系统接口释放调试节点、缓冲和文件系统记录。
 // 名称：gckDEBUGFS_Terminate
 // 地址：0xc056f528
 // 组件：Linux

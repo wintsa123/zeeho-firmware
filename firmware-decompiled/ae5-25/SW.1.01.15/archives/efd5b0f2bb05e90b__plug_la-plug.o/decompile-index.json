@@ -9,7 +9,7 @@
     "misidentified": 7,
     "entries": 10,
     "functions": 3,
-    "unconfirmed": 3,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -21,14 +21,20 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10000.c",
-      "sha256": "e144a346db1fd4ff8edadae368d7a73b479b516a6bf36d3fadc64ffb0262aec7",
-      "unconfirmed": true,
-      "source": "section",
+      "sha256": "99c060a335e929cf4eb9549e5ef7c893f35ae49ba02398d00f96bf96071e99b4",
+      "source": "independent",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。比对链接后重定位目标"
+      "reason": "选项表 .data+0x0 与同包插件的长选项和编号逐项一致。0x1003c 后检查 −1 和 h，0x10096 恢复 PC。TBB 0x10056 目标 0x10076、0x1006e、0x10066、0x1005e。同包 plug.so（756e8ca81f2f64e1）0x1064c 的动态符号和参数流用于还原外部调用",
+      "flow_status": "conditional",
+      "flow_evidence": "对照 plug.so 0x1064c，本段 7 个自指 BL 为链接占位，外部符号按参数流与已链接调用位置推断",
+      "analysis_evidence": "选项表 .data+0x0 与同包插件的长选项和编号逐项一致。0x1003c 后检查 −1 和 h，0x10096 恢复 PC。TBB 0x10056 目标 0x10076、0x1006e、0x10066、0x1005e。同包 plug.so（756e8ca81f2f64e1）0x1064c 的动态符号和参数流用于还原外部调用",
+      "prior_sha256": "e144a346db1fd4ff8edadae368d7a73b479b516a6bf36d3fadc64ffb0262aec7",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "prior_reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
+      "original_flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。比对链接后重定位目标",
+      "flow_review": "归档只保留调用点的占位编码，链接目标依据同包插件推定",
+      "reviewed": true
     },
     {
       "address": "0x1003c",
@@ -94,14 +100,23 @@
       "mode": "Thumb",
       "old_status": "new",
       "relative_path": "functions/0x10718.c",
-      "sha256": "3ac58b00aa8bdf676d5f66dfd2a5ebfb5b136339d524fc34078fb2072a299cbc",
-      "unconfirmed": true,
-      "source": "section",
+      "sha256": "f4cef844802c3b3ee0c4f30e0295206decd8a31b346b00482a268531c5fec3d9",
+      "source": "independent",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text.startup Thumb，入口 ldr r0, [pc, #4]。比对链接后重定位目标"
+      "reason": ".text.startup 保留描述符偏移 .data+0x60，同包 plug.so（756e8ca81f2f64e1）0x10574 的调用与描述符对应关系为 0x1071a 对应 0x210b0，跳板绑定 nl_cli_tc_register",
+      "flow_status": "conditional",
+      "flow_evidence": "0x1071a 处的 B.W 为链接占位，动态插件的 0x1057a B.W 到 0x104d8，重定位符号为 nl_cli_tc_register",
+      "analysis_evidence": ".text.startup 保留描述符偏移 .data+0x60，同包 plug.so（756e8ca81f2f64e1）0x10574 的调用与描述符对应关系为 0x1071a 对应 0x210b0，跳板绑定 nl_cli_tc_register",
+      "original_warnings": [
+        "/* WARNING: Do nothing block with infinite loop */"
+      ],
+      "prior_sha256": "3ac58b00aa8bdf676d5f66dfd2a5ebfb5b136339d524fc34078fb2072a299cbc",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "prior_reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
+      "original_flow_evidence": ".text.startup Thumb，入口 ldr r0, [pc, #4]。比对链接后重定位目标",
+      "flow_review": "归档只保留调用点的占位编码，链接目标依据同包插件推定",
+      "reviewed": true
     },
     {
       "address": "0x10728",
@@ -110,14 +125,23 @@
       "mode": "Thumb",
       "old_status": "new",
       "relative_path": "functions/0x10728.c",
-      "sha256": "52d502d54e4648a673fd101480f480f6c452b45dd3ee8b2b4ae75a320835354b",
-      "unconfirmed": true,
-      "source": "section",
+      "sha256": "5664661b8fe8dfa01d9814cab1121f703865f88b577364e18d9aaa99dfd18403",
+      "source": "independent",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text.exit Thumb，入口 ldr r0, [pc, #4]。比对链接后重定位目标"
+      "reason": ".text.exit 保留描述符偏移 .data+0x60，同包 plug.so（756e8ca81f2f64e1）0x10564 的调用与描述符对应关系为 0x1072a 对应 0x210b0，跳板绑定 nl_cli_tc_unregister",
+      "flow_status": "conditional",
+      "flow_evidence": "0x1072a 处的 B.W 为链接占位，动态插件的 0x1056a B.W 到 0x10548，重定位符号为 nl_cli_tc_unregister",
+      "analysis_evidence": ".text.exit 保留描述符偏移 .data+0x60，同包 plug.so（756e8ca81f2f64e1）0x10564 的调用与描述符对应关系为 0x1072a 对应 0x210b0，跳板绑定 nl_cli_tc_unregister",
+      "original_warnings": [
+        "/* WARNING: Do nothing block with infinite loop */"
+      ],
+      "prior_sha256": "52d502d54e4648a673fd101480f480f6c452b45dd3ee8b2b4ae75a320835354b",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "prior_reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
+      "original_flow_evidence": ".text.exit Thumb，入口 ldr r0, [pc, #4]。比对链接后重定位目标",
+      "flow_review": "归档只保留调用点的占位编码，链接目标依据同包插件推定",
+      "reviewed": true
     }
   ]
 }

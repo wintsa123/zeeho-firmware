@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __task_pid_nr_ns、_GetPhysicalAddressProcess 的调用。
+// 功能：图形驱动系统接口查询当前进程中给定逻辑地址对应的物理地址。
 // 名称：gckOS_GetPhysicalAddress
 // 地址：0xc056c594
 // 组件：Linux

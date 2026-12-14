@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 user_path_at_empty、inode_permission 的调用。
+// 功能：系统调用 12，解析目录路径并更新当前工作目录。
 // 名称：sys_chdir
 // 地址：0xc049122c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：FPEXC 位 31 置位时转到 process_exception，其他情况恢复 FPEXC，将重试地址写到栈 +0x3c 并跳回 r9。
 // 名称：vfp_hw_state_valid
 // 地址：0xc040a12c
 // 组件：Linux

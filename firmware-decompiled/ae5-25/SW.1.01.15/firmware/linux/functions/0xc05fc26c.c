@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_unregister_algs 的调用。
+// 功能：注销带关联数据加密接口并释放算法记录。
 // 名称：sp_cipher_aead_finit
 // 地址：0xc05fc26c
 // 组件：Linux

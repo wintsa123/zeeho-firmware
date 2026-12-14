@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_parse_version、msgctl_nolock 的调用。
+// 功能：系统调用 304，按命令查询、修改或删除 System V 消息队列。
 // 名称：sys_msgctl
 // 地址：0xc04fbf80
 // 组件：Linux

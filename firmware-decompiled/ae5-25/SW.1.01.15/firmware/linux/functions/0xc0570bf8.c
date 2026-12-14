@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckVIDMEM_HANDLE_LookupAndReference、gckVIDMEM_Lock 的调用。
+// 功能：图形驱动内核接口查找并引用显存句柄，锁定节点后登记到进程数据库。
 // 名称：gckKERNEL_LockVideoMemory
 // 地址：0xc0570bf8
 // 组件：Linux

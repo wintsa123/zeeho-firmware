@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_task_mm、task_statm 的调用。
+// 功能：读取任务地址空间页数统计，通过 seq_file 输出 statm 并释放 mm 引用。
 // 名称：proc_pid_statm
 // 地址：0xc04c85d4
 // 组件：Linux

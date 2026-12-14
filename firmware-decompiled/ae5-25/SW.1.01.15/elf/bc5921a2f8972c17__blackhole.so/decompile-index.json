@@ -5,11 +5,11 @@
   "language": "ARM:LE:32:v8",
   "image_base": "00010000",
   "function_counts": {
-    "written": 13,
+    "written": 16,
     "external": 8,
-    "entries": 21,
-    "functions": 13,
-    "unconfirmed": 3,
+    "entries": 24,
+    "functions": 16,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -21,8 +21,26 @@
       "block": ".init",
       "mode": "ARM",
       "relative_path": "functions/0x10364.c",
-      "sha256": "dc8006015c9850036ea366026501110d6cdaf36d6bea36412d28538b99ce7deb",
-      "status": "written"
+      "sha256": "0ddf541299cbab693760687135db096d25f4eab9bfc6bc575dbee56c65a1f24a",
+      "status": "written",
+      "analysis_evidence": "ARM 0x10368 的 BL 指向 0x103f4，前后为 PUSH 与 POP",
+      "reviewed": true
+    },
+    {
+      "address": "0x10384",
+      "name": "nl_cli_tc_register",
+      "block": ".plt",
+      "mode": "Thumb",
+      "old_status": "new",
+      "analysis_evidence": "0x10384 的 BX PC 切到 0x10388。0x10388 起 ARM ADD、ADD、LDR PC 计算 GOT 槽 0x2100c。R_ARM_JUMP_SLOT 的符号为 nl_cli_tc_register。直接引用 0x103ea",
+      "entry_bytes": "7847fde700c68fe210ca8ce27cfcbce5",
+      "relocation": "R_ARM_JUMP_SLOT 0x2100c nl_cli_tc_register",
+      "reason": "0x10384 的 BX PC 切到 0x10388。0x10388 起 ARM ADD、ADD、LDR PC 计算 GOT 槽 0x2100c。R_ARM_JUMP_SLOT 的符号为 nl_cli_tc_register。直接引用 0x103ea",
+      "source": "independent",
+      "status": "written",
+      "relative_path": "functions/0x10384.c",
+      "reviewed": true,
+      "sha256": "6790c489c43c96be2a8cec376792a236b5c2d07f2860f8c83201201fa06582df"
     },
     {
       "address": "0x10394",
@@ -31,8 +49,15 @@
       "mode": "ARM",
       "qualified_name": "<EXTERNAL>::__cxa_finalize",
       "relative_path": "functions/0x10394.c",
-      "sha256": "d8ec10dae9284589a1df5da38fd60abfa9907a47cb899e8e17149360e6e96811",
-      "status": "written"
+      "sha256": "67022b77b77c09dcbe3693219ffb4135b080a6db3840ffbb28fe74877e2b96f2",
+      "status": "written",
+      "analysis_evidence": "0x10394 起 ARM ADD、ADD、LDR PC 计算 GOT 槽 0x21010。R_ARM_JUMP_SLOT 的符号为 __cxa_finalize。直接引用 0x10492",
+      "relocation": "R_ARM_JUMP_SLOT 0x21010 __cxa_finalize",
+      "prior_sha256": "d8ec10dae9284589a1df5da38fd60abfa9907a47cb899e8e17149360e6e96811",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "reason": "0x10394 起 ARM ADD、ADD、LDR PC 计算 GOT 槽 0x21010。R_ARM_JUMP_SLOT 的符号为 __cxa_finalize。直接引用 0x10492",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x103a0",
@@ -41,8 +66,34 @@
       "mode": "ARM",
       "qualified_name": "<EXTERNAL>::puts",
       "relative_path": "functions/0x103a0.c",
-      "sha256": "d4f82f3d28e5a31711c148512d07c99b751c0737a235eb926f170ce092baba95",
-      "status": "written"
+      "sha256": "9b58c246e0fa18fa2f6ccc39d61ceb014cafdf9df48ac87731dd6473ce15c561",
+      "status": "written",
+      "analysis_evidence": "0x103a0 起 ARM ADD、ADD、LDR PC 计算 GOT 槽 0x21014。R_ARM_JUMP_SLOT 的符号为 puts。直接引用 0x104fa",
+      "relocation": "R_ARM_JUMP_SLOT 0x21014 puts",
+      "original_warnings": [
+        "/* WARNING: Unknown calling convention -- yet parameter storage is locked */"
+      ],
+      "prior_sha256": "d4f82f3d28e5a31711c148512d07c99b751c0737a235eb926f170ce092baba95",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "reason": "0x103a0 起 ARM ADD、ADD、LDR PC 计算 GOT 槽 0x21014。R_ARM_JUMP_SLOT 的符号为 puts。直接引用 0x104fa",
+      "source": "independent",
+      "reviewed": true
+    },
+    {
+      "address": "0x103ac",
+      "name": "__gmon_start__",
+      "block": ".plt",
+      "mode": "ARM",
+      "old_status": "new",
+      "analysis_evidence": "0x103ac 起 ARM ADD、ADD、LDR PC 计算 GOT 槽 0x21018。R_ARM_JUMP_SLOT 的符号为 __gmon_start__。直接引用 0x1040c",
+      "entry_bytes": "00c68fe210ca8ce264fcbce5",
+      "relocation": "R_ARM_JUMP_SLOT 0x21018 __gmon_start__",
+      "reason": "0x103ac 起 ARM ADD、ADD、LDR PC 计算 GOT 槽 0x21018。R_ARM_JUMP_SLOT 的符号为 __gmon_start__。直接引用 0x1040c",
+      "source": "independent",
+      "status": "written",
+      "relative_path": "functions/0x103ac.c",
+      "reviewed": true,
+      "sha256": "6860c78463ee2ba225e36ea3c4d14553da9b64a3ed66a03fde1d856ee5341c7b"
     },
     {
       "address": "0x103b8",
@@ -51,8 +102,31 @@
       "mode": "ARM",
       "qualified_name": "<EXTERNAL>::getopt_long",
       "relative_path": "functions/0x103b8.c",
-      "sha256": "91f31e9915f8fabf25b6d3f0d60a194094383dcf1f73284931cfb84c8bb7ea4c",
-      "status": "written"
+      "sha256": "065e58bb3b4bec8c48070575f49cd79da7ca8643c9faa28a78ba384f8ca884ac",
+      "status": "written",
+      "analysis_evidence": "0x103b8 起 ARM ADD、ADD、LDR PC 计算 GOT 槽 0x2101c。R_ARM_JUMP_SLOT 的符号为 getopt_long。直接引用 0x104e8",
+      "relocation": "R_ARM_JUMP_SLOT 0x2101c getopt_long",
+      "prior_sha256": "91f31e9915f8fabf25b6d3f0d60a194094383dcf1f73284931cfb84c8bb7ea4c",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "reason": "0x103b8 起 ARM ADD、ADD、LDR PC 计算 GOT 槽 0x2101c。R_ARM_JUMP_SLOT 的符号为 getopt_long。直接引用 0x104e8",
+      "source": "independent",
+      "reviewed": true
+    },
+    {
+      "address": "0x103c4",
+      "name": "nl_cli_tc_unregister",
+      "block": ".plt",
+      "mode": "Thumb",
+      "old_status": "new",
+      "analysis_evidence": "0x103c4 的 BX PC 切到 0x103c8。0x103c8 起 ARM ADD、ADD、LDR PC 计算 GOT 槽 0x21020。R_ARM_JUMP_SLOT 的符号为 nl_cli_tc_unregister。直接引用 0x103da",
+      "entry_bytes": "7847fde700c68fe210ca8ce250fcbce5",
+      "relocation": "R_ARM_JUMP_SLOT 0x21020 nl_cli_tc_unregister",
+      "reason": "0x103c4 的 BX PC 切到 0x103c8。0x103c8 起 ARM ADD、ADD、LDR PC 计算 GOT 槽 0x21020。R_ARM_JUMP_SLOT 的符号为 nl_cli_tc_unregister。直接引用 0x103da",
+      "source": "independent",
+      "status": "written",
+      "relative_path": "functions/0x103c4.c",
+      "reviewed": true,
+      "sha256": "3b361d14ae51e9fd704920a57021a4072b5a5fa7e194d44e0d0110ffefe6e399"
     },
     {
       "address": "0x103d4",
@@ -60,9 +134,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x103d4.c",
-      "sha256": "77556e461b1ae33af3690d807c64aaae400ca139aea14bf0c3e69243a786b274",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a6839e3ac4817629a57aeb7d09f4946feab20d3f89d83cb2acca610730f27251",
+      "status": "written",
+      "analysis_evidence": ".fini_array 第二项 0x20f04 通过 R_ARM_RELATIVE 指向 0x103d5，0x103da B.W 到 0x103c4。nl_cli_tc_unregister 对应 队列描述符 0x21058（解析回调 0x104bc）",
+      "prior_sha256": "77556e461b1ae33af3690d807c64aaae400ca139aea14bf0c3e69243a786b274",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "reason": ".fini_array 第二项 0x20f04 通过 R_ARM_RELATIVE 指向 0x103d5，0x103da B.W 到 0x103c4。nl_cli_tc_unregister 对应 队列描述符 0x21058（解析回调 0x104bc）",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x103e4",
@@ -70,9 +149,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x103e4.c",
-      "sha256": "74262dcf8a596598beed4d043f7a7d0cd745043a3d270c144d59b0ef03c5b5dd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "94992f1d416b5992d770fff9b2d9688b1a01b5a6b21faa31d3e27f85397cee5e",
+      "status": "written",
+      "analysis_evidence": ".init_array 第二项 0x20efc 通过 R_ARM_RELATIVE 指向 0x103e5，0x103ea B.W 到 0x10384。nl_cli_tc_register 对应 队列描述符 0x21058（解析回调 0x104bc）",
+      "prior_sha256": "74262dcf8a596598beed4d043f7a7d0cd745043a3d270c144d59b0ef03c5b5dd",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "reason": ".init_array 第二项 0x20efc 通过 R_ARM_RELATIVE 指向 0x103e5，0x103ea B.W 到 0x10384。nl_cli_tc_register 对应 队列描述符 0x21058（解析回调 0x104bc）",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x103f4",
@@ -80,8 +164,17 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x103f4.c",
-      "sha256": "9fb950a8607765f177e0889d9340e1034e6841b74cec8941c3670646fb778b34",
-      "status": "written"
+      "sha256": "67db38cc879e11e4cb37c7e5a66f5f0f824b587e0bc1bd03ebd84fff9724ed43",
+      "status": "written",
+      "analysis_evidence": "0x10400 读取 GOT 0x2102c，R_ARM_GLOB_DAT 指向 __gmon_start__。0x10408 的 BXEQ LR 与 0x1040c 的 B 分别处理空值和非空值",
+      "original_warnings": [
+        "/* WARNING: Removing unreachable block (ram,0x00010408) */"
+      ],
+      "prior_sha256": "9fb950a8607765f177e0889d9340e1034e6841b74cec8941c3670646fb778b34",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "reason": "0x10400 读取 GOT 0x2102c，R_ARM_GLOB_DAT 指向 __gmon_start__。0x10408 的 BXEQ LR 与 0x1040c 的 B 分别处理空值和非空值",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x10418",
@@ -89,8 +182,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10418.c",
-      "sha256": "7d243cd849333c73910b69eef1552154b275a9750d2a75eea5c35c6a96a54257",
-      "status": "written"
+      "sha256": "e8f16883a44a24bdfe9f2d80b8e19a86b0646b167d6947f38764de0e623fe435",
+      "status": "written",
+      "analysis_evidence": "0x10418 的两处 PC 相对取值均还原为 0x21070，0x10426 的 BEQ 指向 0x10430。未取路径的 0x21028 对应 _ITM_deregisterTMCloneTable",
+      "reviewed": true
     },
     {
       "address": "0x10444",
@@ -98,8 +193,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10444.c",
-      "sha256": "00777ff8c36881e15fa7d6227b1cc69e8e6ffa9231e0240fb2c479c4e0f92532",
-      "status": "written"
+      "sha256": "4afd8835dc9324dadcb59da6cad1efea075f13b459eb485e4a4dd734a422addf",
+      "status": "written",
+      "analysis_evidence": "0x10444 的两处 PC 相对取值均还原为 0x21070，0x1045a 的 BEQ 指向 0x10464。未取路径的 0x21030 对应 _ITM_registerTMCloneTable",
+      "reviewed": true
     },
     {
       "address": "0x10478",
@@ -107,10 +204,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10478.c",
-      "sha256": "4a1e50d9fadb2ff03ed3643812226880faea9701d7682b2efc53067985c290e4",
+      "sha256": "044106f472a1afdb77daca8728bcc0a8f0c8942375bbf3f856fc60e7c85d0f0f",
       "status": "written",
       "reviewed": true,
-      "analysis_evidence": ".fini_array 首项 0x20f00 存放 0x479，装载偏移 0x10000，Thumb。0x10496 调用 0x10418，0x104a0 写回标记，0x104a2 恢复 PC"
+      "analysis_evidence": ".fini_array 首项为 0x10479。0x10484 的 CBNZ 对应 0x21070 一次性标志，0x1048a 的 CBZ 检查 0x21024 弱引用，空值时跳到 0x10496",
+      "prior_sha256": "4a1e50d9fadb2ff03ed3643812226880faea9701d7682b2efc53067985c290e4",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "reason": ".fini_array 首项为 0x10479。0x10484 的 CBNZ 对应 0x21070 一次性标志，0x1048a 的 CBZ 检查 0x21024 弱引用，空值时跳到 0x10496",
+      "source": "independent"
     },
     {
       "address": "0x104b8",
@@ -118,8 +219,18 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x104b8.c",
-      "sha256": "81f6671d6030c9bc66379751e2dc0b97027a6989f080c921e4376a3800735dce",
-      "status": "written"
+      "sha256": "324a75de1d29bee9deab27fd217a1872727360075d6919b8c9923f5837948998",
+      "status": "written",
+      "analysis_evidence": ".init_array 首项指向 0x104b9，Thumb B 目标 0x10444，下一项为独立的插件注册回调",
+      "original_warnings": [
+        "/* WARNING: Removing unreachable block (ram,0x0001045c) */",
+        "/* WARNING: Removing unreachable block (ram,0x00010462) */"
+      ],
+      "prior_sha256": "81f6671d6030c9bc66379751e2dc0b97027a6989f080c921e4376a3800735dce",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "reason": ".init_array 首项指向 0x104b9，Thumb B 目标 0x10444，下一项为独立的插件注册回调",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x104bc",
@@ -127,9 +238,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x104bc.c",
-      "sha256": "cdfb30fe7f8cca42ba0dd2bb696cf55a75ce7ce1abb69a0cf76d3bf27efbbd49",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1fa6374b733dbe78d43b75fc4deab5e031328684a406f8b5325ec6a18b159319",
+      "status": "written",
+      "analysis_evidence": "描述符 0x21058 的 +0xc 经重定位得到 Thumb 指针 0x104bd，0x104e8 调用 getopt_long，0x21038 对应 help，0x10500 恢复 PC",
+      "prior_sha256": "cdfb30fe7f8cca42ba0dd2bb696cf55a75ce7ce1abb69a0cf76d3bf27efbbd49",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "reason": "描述符 0x21058 的 +0xc 经重定位得到 Thumb 指针 0x104bd，0x104e8 调用 getopt_long，0x21038 对应 help，0x10500 恢复 PC",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x10510",
@@ -137,8 +253,10 @@
       "block": ".fini",
       "mode": "ARM",
       "relative_path": "functions/0x10510.c",
-      "sha256": "3e0392a8413b18af255ec96cd039f2b5b06a53dade54b91128007f585e398df3",
-      "status": "written"
+      "sha256": "65d5e497c9e8cda43ca790868d18822100f1ea1cf8cf3918430ed5b553e6e916",
+      "status": "written",
+      "analysis_evidence": ".fini 节仅 8 字节，0x10510 起 PUSH 与 POP 匹配，.fini_array[1] 指向 0x103d4",
+      "reviewed": true
     }
   ]
 }

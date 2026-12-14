@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、_AddFree 的调用。
+// 功能：GPU 页表接口从 GPU 页表分配可用页区间并返回设备地址。
 // 名称：gckMMU_AllocatePages
 // 地址：0xc0579b1c
 // 组件：Linux

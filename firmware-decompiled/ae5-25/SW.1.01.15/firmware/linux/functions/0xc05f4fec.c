@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、dma_release_from_coherent 的调用。
+// 功能：检查块归属后把已占用的 DMA 缓冲归还给池。
 // 名称：sp_dma_pool_free
 // 地址：0xc05f4fec
 // 组件：Linux

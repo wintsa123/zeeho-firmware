@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckEVENT_Submit、gckEVENT_GetEvent 的调用。
+// 功能：GPU 事件接口停止设备处理路径并清理状态。
 // 名称：gckEVENT_Stop
 // 地址：0xc05786a4
 // 组件：Linux

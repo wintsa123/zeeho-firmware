@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、crypto_ctx_queue 的调用。
+// 功能：AES-GCM 平台实现，准备认证运算使用的中间状态。
 // 名称：sp_aes_gcm_calc_mackey
 // 地址：0xc05fc5a2
 // 组件：Linux

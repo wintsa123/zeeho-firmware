@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfree、kfree 的调用。
+// 功能：图形驱动系统接口依据地址类型选择 kfree 或 vfree。
 // 名称：gckOS_FreeMemory
 // 地址：0xc056b92c
 // 组件：Linux

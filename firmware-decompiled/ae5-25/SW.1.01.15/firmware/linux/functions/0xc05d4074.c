@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_del_gadget_udc、free_irq 的调用。
+// 功能：注销 USB 设备控制器、释放中断并销毁工作队列和寄存器映射。
 // 名称：sp_udc_remove
 // 地址：0xc05d4074
 // 组件：Linux

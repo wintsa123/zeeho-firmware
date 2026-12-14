@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：图形驱动系统接口原子地清除共享状态字中的指定掩码位。
 // 名称：gckOS_AtomClearMask
 // 地址：0xc056c9f0
 // 组件：Linux

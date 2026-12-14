@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_GetProfileTick、CARRY4 的调用。
+// 功能：图形驱动内核接口根据资源类别向进程数据库增加跟踪记录。
 // 名称：gckKERNEL_AddProcessDB
 // 地址：0xc0574be8
 // 组件：Linux

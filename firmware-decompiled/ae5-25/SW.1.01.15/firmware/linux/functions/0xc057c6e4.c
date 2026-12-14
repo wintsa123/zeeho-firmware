@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_WriteRegisterEx 的调用。
+// 功能：GPU 硬件接口按缓冲地址和长度向硬件提交图形命令。
 // 名称：gckHARDWARE_Execute
 // 地址：0xc057c6e4
 // 组件：Linux

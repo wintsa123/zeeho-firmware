@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckHARDWARE_IsFeatureAvailable、gckOS_CreateSignal 的调用。
+// 功能：GPU 命令队列接口清理关联资源并销毁对象。
 // 名称：gckCOMMAND_Destroy
 // 地址：0xc0573308
 // 组件：Linux

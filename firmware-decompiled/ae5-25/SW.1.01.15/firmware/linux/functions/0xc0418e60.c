@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bus_for_each_dev 的调用。
+// 功能：通过总线设备枚举按名称查找 CBDMA 设备。
 // 名称：sp_cbdma_getbyname
 // 地址：0xc0418e60
 // 组件：Linux

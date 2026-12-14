@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_sys_truncate_part_0 的调用。
+// 功能：系统调用 92，按路径处理文件长度调整。
 // 名称：sys_truncate
 // 地址：0xc0490fe8
 // 组件：Linux

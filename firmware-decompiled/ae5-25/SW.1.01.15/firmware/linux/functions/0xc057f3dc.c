@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_ReadRegisterEx、gckOS_WriteRegisterEx 的调用。
+// 功能：GPU 硬件接口初始化图形寄存器、寻址参数和 MMU。
 // 名称：gckHARDWARE_InitializeHardware
 // 地址：0xc057f3dc
 // 组件：Linux

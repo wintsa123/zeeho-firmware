@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_emulate_instruction_constprop_0、vfp_panic_constprop_0 的调用。
+// 功能：处理需要软件模拟的 VFP 指令，传播模拟结果并检查浮点异常。
 // 名称：VFP_bounce
 // 地址：0xc0409e00
 // 组件：Linux

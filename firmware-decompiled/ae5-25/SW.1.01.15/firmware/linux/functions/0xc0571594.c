@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_MemoryBarrier 的调用。
+// 功能：GPU 入口队列接口按写入游标将新记录放入队列。
 // 名称：gckENTRYQUEUE_Enqueue
 // 地址：0xc0571594
 // 组件：Linux

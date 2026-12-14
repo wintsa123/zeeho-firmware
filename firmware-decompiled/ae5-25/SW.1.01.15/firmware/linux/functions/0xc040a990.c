@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_put_float 的调用。
+// 功能：VFP 单精度路径，清除符号位取得绝对值并写回 VFP 寄存器。
 // 名称：vfp_single_fabs
 // 地址：0xc040a990
 // 组件：Linux

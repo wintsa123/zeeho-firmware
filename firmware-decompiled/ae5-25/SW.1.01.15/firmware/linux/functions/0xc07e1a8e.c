@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、iotable_init 的调用。
+// 功能：通过 iotable_init 建立板级静态 I/O 映射。
 // 名称：sp_map_io
 // 地址：0xc07e1a8e
 // 组件：Linux

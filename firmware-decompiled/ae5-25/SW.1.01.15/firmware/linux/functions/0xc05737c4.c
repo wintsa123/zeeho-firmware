@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckHARDWARE_IsFeatureAvailable、gckOS_CreateSignal 的调用。
+// 功能：GPU 命令队列接口停止设备处理路径并清理状态。
 // 名称：gckCOMMAND_Stop
 // 地址：0xc05737c4
 // 组件：Linux

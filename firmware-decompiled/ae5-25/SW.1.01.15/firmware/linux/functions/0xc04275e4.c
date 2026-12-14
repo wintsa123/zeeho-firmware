@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、SCARRY4 的调用。
+// 功能：系统调用 178，复制并校验用户提供的信号信息后交给目标进程。
 // 名称：sys_rt_sigqueueinfo
 // 地址：0xc04275e4
 // 组件：Linux

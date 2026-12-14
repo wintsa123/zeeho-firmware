@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_sync_hwstate、arm_copy_to_user 的调用。
+// 功能：同步 VFP 状态并向调试接口导出浮点寄存器组。
 // 名称：vfp_get
 // 地址：0xc040eb38
 // 组件：Linux

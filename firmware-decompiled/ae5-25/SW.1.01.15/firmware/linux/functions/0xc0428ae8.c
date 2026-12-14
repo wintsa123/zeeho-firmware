@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepare_creds、ns_capable 的调用。
+// 功能：系统调用 210，处理真实、有效和保存组号，保留请求中未指定的项。
 // 名称：sys_setresgid
 // 地址：0xc0428ae8
 // 组件：Linux

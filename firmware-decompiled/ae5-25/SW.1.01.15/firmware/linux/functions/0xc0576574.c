@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __task_pid_nr_ns、strlen 的调用。
+// 功能：图形驱动系统接口组织并输出二进制跟踪记录。
 // 名称：gckOS_BinaryTrace
 // 地址：0xc0576574
 // 组件：Linux

@@ -1,13 +1,11 @@
-// 功能：功能未能确认；初始化段的 Thumb 入口，缺少重定位信息，自指分支不能证明递归或死循环。
+// 功能：fq_codel 注册段按 .data+0x70 取队列描述符，推定调用 nl_cli_tc_register。
 // 名称：FUN_00010398
 // 地址：0x10398
 // 组件：fq_codel_la-fq_codel.o
-// 反编译器：Ghidra 12.2
+// 反编译器：Thumb 指令与同包 ELF 对照，手工还原伪 C
 
+// 归档未保留外部重定位。符号按同包 fq_codel.so 的选项表、分支与调用位置推定。
 void FUN_00010398(void)
-
 {
-  do {
-                    /* WARNING: Do nothing block with infinite loop */
-  } while( true );
+  nl_cli_tc_register(&DAT_0001013c);
 }

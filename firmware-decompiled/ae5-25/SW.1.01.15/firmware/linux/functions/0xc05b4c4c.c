@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、DataSynchronizationBarrier 的调用。
+// 功能：对自动 BCH 纠错流程加锁并配置控制寄存器。
 // 名称：sp_autobch_config
 // 地址：0xc05b4c4c
 // 组件：Linux

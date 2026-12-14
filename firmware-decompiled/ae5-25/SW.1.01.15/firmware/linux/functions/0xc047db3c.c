@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write_killable、apply_mlockall_flags 的调用。
+// 功能：系统调用 153，清除进程已有映射及后续映射的内存锁定状态。
 // 名称：sys_munlockall
 // 地址：0xc047db3c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up、mtd_device_unregister 的调用。
+// 功能：注销 SPI NAND 设备及分区解析器，释放时钟和 DMA 资源。
 // 名称：sp_spinand_remove
 // 地址：0xc05b358c
 // 组件：Linux

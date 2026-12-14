@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __vfp_single_normaliseround 的调用。
+// 功能：VFP 单精度路径，把有符号整数转换为浮点值并舍入。
 // 名称：vfp_single_fsito
 // 地址：0xc040b320
 // 组件：Linux

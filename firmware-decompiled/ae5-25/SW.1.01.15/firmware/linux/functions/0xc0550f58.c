@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_clk_lookup_pllh_subclk_part_0、sp_clk_get_pllc 的调用。
+// 功能：按当前时钟源选择 PLLC 或 PLLH 子时钟计算 Cortex-A7 频率。
 // 名称：sp_clk_get_ca7
 // 地址：0xc0550f58
 // 组件：Linux

@@ -1,16 +1,12 @@
-// 功能：通过过程链接表转发对 strtoul 的调用。
+// 功能：通过 GOT 槽 0x21040 尾跳至 strtoul 的当前绑定，保留调用方寄存器参数和 LR。
 // 名称：strtoul
 // 地址：0x106a8
 // 组件：hfsc.so
-// 反编译器：Ghidra 12.2
+// 反编译器：ARM/Thumb 指令及动态重定位复核，手工还原伪 C
 
-/* WARNING: Unknown calling convention -- yet parameter storage is locked */
-
-ulong strtoul(char *__nptr,char **__endptr,int __base)
-
+// 寄存器伪代码。装载器填入外部目标，原型和栈参数沿用上层调用。
+void strtoul(void)
 {
-  ulong uVar1;
-
-  uVar1 = strtoul(__nptr,__endptr,__base);
-  return uVar1;
+  r12 = 0x21040;
+  pc = *(code **)r12;
 }

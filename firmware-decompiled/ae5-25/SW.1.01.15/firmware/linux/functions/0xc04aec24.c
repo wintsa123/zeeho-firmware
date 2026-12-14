@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 user_statfs、do_statfs_native 的调用。
+// 功能：系统调用 99，按路径读取文件系统统计量并转换为用户结构。
 // 名称：sys_statfs
 // 地址：0xc04aec24
 // 组件：Linux

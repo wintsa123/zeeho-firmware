@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_WriteMemory、gckOS_MemoryBarrier 的调用。
+// 功能：GPU 硬件接口构造跳至目标命令缓冲的 LINK 记录。
 // 名称：gckHARDWARE_Link
 // 地址：0xc057c9f8
 // 组件：Linux

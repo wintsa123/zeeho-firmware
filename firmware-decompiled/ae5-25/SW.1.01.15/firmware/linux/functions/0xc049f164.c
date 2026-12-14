@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_sys_select、poll_select_copy_remaining 的调用。
+// 功能：系统调用 142，复制超时与描述符集合，等待可读、可写或异常事件。
 // 名称：sys_select
 // 地址：0xc049f164
 // 组件：Linux

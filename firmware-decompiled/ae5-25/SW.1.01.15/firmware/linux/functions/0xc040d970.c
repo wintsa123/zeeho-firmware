@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、do_work_pending 的调用。
+// 功能：关 IRQ 后顺序进入 ret_to_user_from_irq，检查返回用户态前的线程标志。
 // 名称：ret_to_user
 // 地址：0xc040d970
 // 组件：Linux

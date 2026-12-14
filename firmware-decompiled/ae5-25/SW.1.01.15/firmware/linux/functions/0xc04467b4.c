@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __lock_timer、SBORROW4 的调用。
+// 功能：系统调用 260，读取计时器上次通知对应的超限次数。
 // 名称：sys_timer_getoverrun
 // 地址：0xc04467b4
 // 组件：Linux

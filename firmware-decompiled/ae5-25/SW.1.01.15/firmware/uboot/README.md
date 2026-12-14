@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,875 · 未确认 1,000 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 6 · 已解释 1 · 剩余疑点 5
+正文 1,875 · 未确认 991 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 6 · 已解释 6 · 剩余疑点 0
 
 原件路径 `partitions/uboot2.uimg`
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _sp_i2cm_psu_power_part_0、hal_i2cm_disable 的调用。
+// 功能：停用 I²C 主控制器并切换其电源状态。
 // 名称：sp_i2c_suspend
 // 地址：0xc05ee5c4
 // 组件：Linux

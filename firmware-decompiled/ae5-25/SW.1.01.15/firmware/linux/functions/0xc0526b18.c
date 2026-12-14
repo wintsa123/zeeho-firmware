@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_vpid、find_user 的调用。
+// 功能：系统调用 315，按目标范围查询 I/O 优先级。
 // 名称：sys_ioprio_get
 // 地址：0xc0526b18
 // 组件：Linux

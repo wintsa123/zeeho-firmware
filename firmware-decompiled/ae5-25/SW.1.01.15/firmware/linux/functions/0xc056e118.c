@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_find_slowpath 的调用。
+// 功能：图形驱动系统接口按信号编号查找记录并更新关联硬件。
 // 名称：gckOS_SignalSetHardware
 // 地址：0xc056e118
 // 组件：Linux

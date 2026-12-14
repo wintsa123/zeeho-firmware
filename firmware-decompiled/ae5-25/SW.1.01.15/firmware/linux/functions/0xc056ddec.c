@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_trylock 的调用。
+// 功能：图形驱动系统接口尝试非阻塞取得信号量并转换结果。
 // 名称：gckOS_TryAcquireSemaphore
 // 地址：0xc056ddec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fdget、user_path_at_empty 的调用。
+// 功能：系统调用 317，解析监视对象和事件掩码，为 inotify 实例增加或更新监视。
 // 名称：sys_inotify_add_watch
 // 地址：0xc04b9e08
 // 组件：Linux

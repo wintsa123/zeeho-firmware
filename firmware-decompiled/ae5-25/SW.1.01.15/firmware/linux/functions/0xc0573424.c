@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Allocate、gckOS_ZeroMemory 的调用。
+// 功能：GPU 命令队列接口建立管理对象并初始化关联资源。
 // 名称：gckCOMMAND_Construct
 // 地址：0xc0573424
 // 组件：Linux

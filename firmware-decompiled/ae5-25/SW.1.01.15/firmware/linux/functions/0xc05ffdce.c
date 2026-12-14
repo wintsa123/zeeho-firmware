@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_next 的调用。
+// 功能：ChaCha20-Poly1305 平台实现，检查散列表布局是否满足直接传输条件。
 // 名称：sp_chacha20poly1305_is_zc_valid
 // 地址：0xc05ffdce
 // 组件：Linux

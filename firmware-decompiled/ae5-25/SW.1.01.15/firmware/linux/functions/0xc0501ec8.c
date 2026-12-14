@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 keyctl_get_keyring_ID、keyctl_join_session_keyring 的调用。
+// 功能：系统调用 311，按操作码分派内核密钥环管理请求。
 // 名称：sys_keyctl
 // 地址：0xc0501ec8
 // 组件：Linux

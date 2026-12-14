@@ -1,62 +1,48 @@
-// 功能：功能未能确认；可见对 strdup、strstr 的调用。
+// 功能：解析 HFSC 服务曲线，m1 与 d 可省略且默认为零，m2 必需。复制失败返回 −12，格式失败返回 −22，成功时按顺序写出三个字。
 // 名称：FUN_000107e4
 // 地址：0x107e4
 // 组件：hfsc.so
-// 反编译器：Ghidra 12.2
+// 反编译器：ARM/Thumb 指令及动态重定位复核，手工还原伪 C
 
-undefined4 FUN_000107e4(char *param_1,ulong *param_2)
-
+int FUN_000107e4(char *text, uint *curve)
 {
-  char *__haystack;
-  char *pcVar1;
-  ulong uVar2;
-  ulong uVar3;
-  ulong uVar4;
-  char *pcVar5;
-  char *__s;
-  char *local_24 [2];
+  char *copy = strdup(text);
+  if (copy == NULL) return -12;
+  char *p = copy;
+  char *field, *value, *comma, *end;
+  uint m1 = 0, delay = 0, m2;
 
-  __haystack = strdup(param_1);
-  if (__haystack == (char *)0x0) {
-    return 0xfffffff4;
+  field = strstr(p, "m1:");
+  if (field != NULL) {
+    value = field + 3;
+    if (*value == 0 || (comma = strchr(value, ',')) == NULL) goto invalid;
+    *comma = 0;
+    m1 = strtoul(value, &end, 10);
+    if (end == value) goto invalid;
+    p = comma + 1;
   }
-  pcVar1 = strstr(__haystack,"m1:");
-  if (pcVar1 == (char *)0x0) {
-    uVar2 = 0;
-    pcVar1 = __haystack;
+  field = strstr(p, "d:");
+  if (field != NULL) {
+    value = field + 2;
+    if (*value == 0 || (comma = strchr(value, ',')) == NULL) goto invalid;
+    *comma = 0;
+    delay = strtoul(value, &end, 10);
+    if (end == value) goto invalid;
+    p = comma + 1;
   }
-  else {
-    pcVar5 = pcVar1 + 3;
-    if ((pcVar1[3] == '\0') || (pcVar1 = strchr(pcVar5,0x2c), pcVar1 == (char *)0x0))
-    goto LAB_000108ae;
-    *pcVar1 = '\0';
-    uVar2 = strtoul(pcVar5,local_24,10);
-    if (local_24[0] == pcVar5) goto LAB_000108ae;
-    pcVar1 = pcVar1 + 1;
-  }
-  pcVar5 = strstr(pcVar1,"d:");
-  if (pcVar5 == (char *)0x0) {
-    uVar3 = 0;
-  }
-  else {
-    __s = pcVar5 + 2;
-    if ((pcVar5[2] == '\0') || (pcVar1 = strchr(__s,0x2c), pcVar1 == (char *)0x0))
-    goto LAB_000108ae;
-    *pcVar1 = '\0';
-    uVar3 = strtoul(__s,local_24,10);
-    if (local_24[0] == __s) goto LAB_000108ae;
-    pcVar1 = pcVar1 + 1;
-  }
-  pcVar1 = strstr(pcVar1,"m2:");
-  if (((pcVar1 != (char *)0x0) && (pcVar1[3] != '\0')) &&
-     (uVar4 = strtoul(pcVar1 + 3,local_24,10), local_24[0] != pcVar1 + 3)) {
-    free(__haystack);
-    *param_2 = uVar2;
-    param_2[1] = uVar3;
-    param_2[2] = uVar4;
-    return 0;
-  }
-LAB_000108ae:
-  free(__haystack);
-  return 0xffffffea;
+  field = strstr(p, "m2:");
+  if (field == NULL || field[3] == 0) goto invalid;
+  value = field + 3;
+  m2 = strtoul(value, &end, 10);
+  if (end == value) goto invalid;
+
+  free(copy);
+  curve[0] = m1;
+  curve[1] = delay;
+  curve[2] = m2;
+  return 0;
+
+invalid:
+  free(copy);
+  return -22;
 }

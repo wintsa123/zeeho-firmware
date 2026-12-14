@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write_killable、apply_vma_lock_flags 的调用。
+// 功能：系统调用 151，取消指定虚拟地址区间的内存锁定。
 // 名称：sys_munlock
 // 地址：0xc047d9cc
 // 组件：Linux

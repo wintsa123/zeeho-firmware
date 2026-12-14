@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_GetProcessID、gckKERNEL_FindHandleDatbase 的调用。
+// 功能：显存管理接口查找显存句柄并取得引用。
 // 名称：gckVIDMEM_HANDLE_LookupAndReference
 // 地址：0xc057ae34
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __lock_timer、arm_copy_to_user 的调用。
+// 功能：系统调用 259，查询指定计时器的剩余时间和重复间隔。
 // 名称：sys_timer_gettime
 // 地址：0xc04466ec
 // 组件：Linux

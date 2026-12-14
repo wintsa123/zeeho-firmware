@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、CARRY4 的调用。
+// 功能：图形驱动系统接口释放 GPU 页表区间、页引用和用户映射记录。
 // 名称：gckOS_UnmapUserMemory
 // 地址：0xc056d9c8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、uart_insert_char 的调用。
+// 功能：将第二路接收 DMA 中断交给第一路的共用处理函数。
 // 名称：sunplus_uart_rxdma1_irq
 // 地址：0xc05674dc
 // 组件：Linux

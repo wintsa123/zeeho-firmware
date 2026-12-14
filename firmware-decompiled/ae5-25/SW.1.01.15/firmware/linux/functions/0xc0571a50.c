@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Free、gckOS_DeleteMutex 的调用。
+// 功能：图形驱动内核接口释放整数编号表和关联互斥锁。
 // 名称：gckKERNEL_DestroyIntegerDatabase
 // 地址：0xc0571a50
 // 组件：Linux

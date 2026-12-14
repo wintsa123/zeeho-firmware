@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_sigaltstack_constprop_0 的调用。
+// 功能：系统调用 186，设置或查询当前线程的备用信号栈。
 // 名称：sys_sigaltstack
 // 地址：0xc0427830
 // 组件：Linux

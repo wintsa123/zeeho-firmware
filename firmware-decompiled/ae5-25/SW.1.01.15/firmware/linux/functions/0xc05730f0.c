@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_DeleteMutex、gckOS_FreeNonPagedMemory 的调用。
+// 功能：GPU 同步栅栏接口解除同步栅栏的关联并释放资源。
 // 名称：gckFENCE_Destory
 // 地址：0xc05730f0
 // 组件：Linux

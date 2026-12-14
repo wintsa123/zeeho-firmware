@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：图形驱动系统接口释放分页内存对应的页和管理记录。
 // 名称：gckOS_FreePagedMemory
 // 地址：0xc056cd38
 // 组件：Linux

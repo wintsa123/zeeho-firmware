@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、printk 的调用。
+// 功能：将控制端点请求中的数据写入 EP0 发送 FIFO。
 // 名称：sp_udc_write_ep0_fifo
 // 地址：0xc05d3518
 // 组件：Linux

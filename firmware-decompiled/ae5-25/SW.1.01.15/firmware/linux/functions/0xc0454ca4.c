@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、capable 的调用。
+// 功能：系统调用 128，从用户内存复制模块镜像后调用 load_module 并回收临时缓冲。
 // 名称：sys_init_module
 // 地址：0xc0454ca4
 // 组件：Linux

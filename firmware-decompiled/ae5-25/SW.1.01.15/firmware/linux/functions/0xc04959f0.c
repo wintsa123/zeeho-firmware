@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 user_path_at_empty、path_put 的调用。
+// 功能：系统调用 332，基于目录描述符解析符号链接并复制链接内容。
 // 名称：sys_readlinkat
 // 地址：0xc04959f0
 // 组件：Linux

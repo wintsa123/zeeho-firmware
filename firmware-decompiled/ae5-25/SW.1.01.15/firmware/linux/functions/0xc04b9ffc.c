@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fdget、inotify_idr_find_locked 的调用。
+// 功能：系统调用 318，按监视编号从 inotify 实例移除监视。
 // 名称：sys_inotify_rm_watch
 // 地址：0xc04b9ffc
 // 组件：Linux

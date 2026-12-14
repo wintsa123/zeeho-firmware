@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckHARDWARE_WaitLink、gckHARDWARE_Link 的调用。
+// 功能：GPU 命令队列接口提交已准备的命令区间给 GPU 执行。
 // 名称：gckCOMMAND_Execute
 // 地址：0xc05738c8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckVIDMEM_ConstructVirtualFromUserMemory、gckVIDMEM_NODE_Allocate 的调用。
+// 功能：图形驱动内核接口将用户内存包装为显存节点并加入进程跟踪记录。
 // 名称：gckKERNEL_WrapUserMemory
 // 地址：0xc0570e00
 // 组件：Linux

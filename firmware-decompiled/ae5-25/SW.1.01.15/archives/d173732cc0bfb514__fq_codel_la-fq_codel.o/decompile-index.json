@@ -9,7 +9,7 @@
     "misidentified": 12,
     "entries": 15,
     "functions": 3,
-    "unconfirmed": 3,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -21,14 +21,20 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10000.c",
-      "sha256": "950f9160a32f2ac9d6c1ff030f23a7be5cc56c853dd6db34f07ad7287b880497",
-      "unconfirmed": true,
-      "source": "section",
+      "sha256": "c7b163d9b69d0dc25e8f5edd1a42fac5a1cb127188f5935b809fb3f9f610cba4",
+      "source": "independent",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。比对链接后重定位目标"
+      "reason": "选项表 .data+0x0 与同包插件的长选项和编号逐项一致。0x1003c 后检查 −1 和 h，0x100c8 恢复 PC。TBB 0x10056 目标 0x100a8、0x10096、0x10084、0x10072、0x10060。同包 fq_codel.so（92d3d9602cae4360）0x106b0 的动态符号和参数流用于还原外部调用",
+      "flow_status": "conditional",
+      "flow_evidence": "对照 fq_codel.so 0x106b0，本段 12 个自指 BL 为链接占位，外部符号按参数流与已链接调用位置推断",
+      "analysis_evidence": "选项表 .data+0x0 与同包插件的长选项和编号逐项一致。0x1003c 后检查 −1 和 h，0x100c8 恢复 PC。TBB 0x10056 目标 0x100a8、0x10096、0x10084、0x10072、0x10060。同包 fq_codel.so（92d3d9602cae4360）0x106b0 的动态符号和参数流用于还原外部调用",
+      "prior_sha256": "950f9160a32f2ac9d6c1ff030f23a7be5cc56c853dd6db34f07ad7287b880497",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "prior_reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
+      "original_flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。比对链接后重定位目标",
+      "flow_review": "归档只保留调用点的占位编码，链接目标依据同包插件推定",
+      "reviewed": true
     },
     {
       "address": "0x1003c",
@@ -134,14 +140,23 @@
       "mode": "Thumb",
       "old_status": "new",
       "relative_path": "functions/0x10398.c",
-      "sha256": "a92d2a0d09ae4aa4f9ec97ec37aa4222bebe35003134ed04c3c01b1e9f0d0c2d",
-      "unconfirmed": true,
-      "source": "section",
+      "sha256": "527413b32a890f05c8e29c9bc6730ca3a48388858ec061162f94a7b998c14392",
+      "source": "independent",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text.startup Thumb，入口 ldr r0, [pc, #4]。比对链接后重定位目标"
+      "reason": ".text.startup 保留描述符偏移 .data+0x70，同包 fq_codel.so（92d3d9602cae4360）0x105d8 的调用与描述符对应关系为 0x1039a 对应 0x210c4，跳板绑定 nl_cli_tc_register",
+      "flow_status": "conditional",
+      "flow_evidence": "0x1039a 处的 B.W 为链接占位，动态插件的 0x105de B.W 到 0x1053c，重定位符号为 nl_cli_tc_register",
+      "analysis_evidence": ".text.startup 保留描述符偏移 .data+0x70，同包 fq_codel.so（92d3d9602cae4360）0x105d8 的调用与描述符对应关系为 0x1039a 对应 0x210c4，跳板绑定 nl_cli_tc_register",
+      "original_warnings": [
+        "/* WARNING: Do nothing block with infinite loop */"
+      ],
+      "prior_sha256": "a92d2a0d09ae4aa4f9ec97ec37aa4222bebe35003134ed04c3c01b1e9f0d0c2d",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "prior_reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
+      "original_flow_evidence": ".text.startup Thumb，入口 ldr r0, [pc, #4]。比对链接后重定位目标",
+      "flow_review": "归档只保留调用点的占位编码，链接目标依据同包插件推定",
+      "reviewed": true
     },
     {
       "address": "0x103a8",
@@ -150,14 +165,23 @@
       "mode": "Thumb",
       "old_status": "new",
       "relative_path": "functions/0x103a8.c",
-      "sha256": "b335f7dd33a1fc8e8ab0638efb7d0fa6d786b712994c3bbbf9bc3b203a5ced16",
-      "unconfirmed": true,
-      "source": "section",
+      "sha256": "4bd7f4defb98667133de71744d54281201a1fbb0073e63c93af78a932f7c3af5",
+      "source": "independent",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text.exit Thumb，入口 ldr r0, [pc, #4]。比对链接后重定位目标"
+      "reason": ".text.exit 保留描述符偏移 .data+0x70，同包 fq_codel.so（92d3d9602cae4360）0x105c8 的调用与描述符对应关系为 0x103aa 对应 0x210c4，跳板绑定 nl_cli_tc_unregister",
+      "flow_status": "conditional",
+      "flow_evidence": "0x103aa 处的 B.W 为链接占位，动态插件的 0x105ce B.W 到 0x105b8，重定位符号为 nl_cli_tc_unregister",
+      "analysis_evidence": ".text.exit 保留描述符偏移 .data+0x70，同包 fq_codel.so（92d3d9602cae4360）0x105c8 的调用与描述符对应关系为 0x103aa 对应 0x210c4，跳板绑定 nl_cli_tc_unregister",
+      "original_warnings": [
+        "/* WARNING: Do nothing block with infinite loop */"
+      ],
+      "prior_sha256": "b335f7dd33a1fc8e8ab0638efb7d0fa6d786b712994c3bbbf9bc3b203a5ced16",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "prior_reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
+      "original_flow_evidence": ".text.exit Thumb，入口 ldr r0, [pc, #4]。比对链接后重定位目标",
+      "flow_review": "归档只保留调用点的占位编码，链接目标依据同包插件推定",
+      "reviewed": true
     }
   ]
 }

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_uart_put_char 的调用。
+// 功能：由串口号定位端口寄存器并输出单个控制台字符。
 // 名称：sunplus_uart_console_putchar
 // 地址：0xc0567ba4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、scatterwalk_map_and_copy 的调用。
+// 功能：按块更新平台散列上下文并整理余数缓冲。
 // 名称：sp_do_hash_update
 // 地址：0xc0602cb2
 // 组件：Linux

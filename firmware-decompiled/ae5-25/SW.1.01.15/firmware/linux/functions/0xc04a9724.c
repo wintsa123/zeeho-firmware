@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fdget、mnt_want_write_file 的调用。
+// 功能：系统调用 237，通过描述符删除指定扩展属性。
 // 名称：sys_fremovexattr
 // 地址：0xc04a9724
 // 组件：Linux

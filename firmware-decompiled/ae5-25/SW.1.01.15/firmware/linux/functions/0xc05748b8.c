@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_ReleaseMutex 的调用。
+// 功能：图形驱动内核接口根据进程标识在数据库链中查找记录。
 // 名称：gckKERNEL_FindDatabase
 // 地址：0xc05748b8
 // 组件：Linux

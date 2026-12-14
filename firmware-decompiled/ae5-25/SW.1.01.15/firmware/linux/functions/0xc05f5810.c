@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、sp_power_cfg 的调用。
+// 功能：在互斥锁下申请硬件加速设备并管理模块供电。
 // 名称：sp_crypto_alloc_dev
 // 地址：0xc05f5810
 // 组件：Linux

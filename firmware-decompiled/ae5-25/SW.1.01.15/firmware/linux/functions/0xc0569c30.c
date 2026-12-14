@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、_DumpState 的调用。
+// 功能：读取图形驱动调试项时触发状态转储处理。
 // 名称：gc_dump_trigger_show
 // 地址：0xc0569c30
 // 组件：Linux

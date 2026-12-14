@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckKERNEL_GetVideoMemoryPool、gckOS_AcquireMutex 的调用。
+// 功能：汇总并输出图形驱动内存占用统计。
 // 名称：gc_meminfo_show
 // 地址：0xc056a304
 // 组件：Linux

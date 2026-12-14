@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、dma_release_from_coherent 的调用。
+// 功能：在互斥锁下回收一致性 DMA 块及内存池结构。
 // 名称：sp_dma_pool_destroy
 // 地址：0xc05f4c94
 // 组件：Linux

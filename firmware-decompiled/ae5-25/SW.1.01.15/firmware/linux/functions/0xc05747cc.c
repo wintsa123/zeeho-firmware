@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：GPU 命令队列接口检查指定地址是否落在内核图形命令缓冲范围。
 // 名称：gckCOMMAND_AddressInKernelCommandBuffer
 // 地址：0xc05747cc
 // 组件：Linux

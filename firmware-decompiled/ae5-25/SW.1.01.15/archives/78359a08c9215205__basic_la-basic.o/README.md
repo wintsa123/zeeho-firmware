@@ -2,9 +2,9 @@
 
 # basic_la-basic.o · ARM:LE:32:v8 · 78359a08c921
 
-[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [归档与链接后插件对照](../libnl-review.md)
 
-正文 3 · 未确认 3 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 3 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
 原件路径 `filesystems/spsdk/lib/libnl/cli/cls/basic.a`
 
@@ -16,9 +16,9 @@
 
 静态库成员。以下功能依据静态注释推断。
 
-- [0x10000](functions/0x10000.c) 功能未能确认；静态库成员缺少重定位，现有 Thumb 节入口仍截断，正文不完整。
-- [0x102f0](functions/0x102f0.c) 功能未能确认；初始化段的 Thumb 入口，缺少重定位信息，自指分支不能证明递归或死循环。
-- [0x10300](functions/0x10300.c) 功能未能确认；清理段的 Thumb 入口，缺少重定位信息，自指分支不能证明递归或死循环。
+- [0x10000](functions/0x10000.c) 解析 basic 分类器的目标句柄及扩展匹配表达式，句柄转换失败时上报参数错误，帮助路径打印一次并退出。
+- [0x102f0](functions/0x102f0.c) basic 注册段按 .data+0x40 取分类器描述符，推定调用 nl\_cli\_tc\_register。
+- [0x10300](functions/0x10300.c) basic 注销段按 .data+0x40 取分类器描述符，推定调用 nl\_cli\_tc\_unregister。
 
 ## 调用线索
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_ReleaseMutex 的调用。
+// 功能：图形驱动内核接口按指定映射查询设备虚拟地址并输出结果。
 // 名称：gckKERNEL_QueryGPUAddress
 // 地址：0xc05714d0
 // 组件：Linux

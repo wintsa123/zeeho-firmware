@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、__lock_timer 的调用。
+// 功能：系统调用 258，设置指定计时器的到期值和重复间隔，按需返回旧值。
 // 名称：sys_timer_settime
 // 地址：0xc04467e8
 // 组件：Linux

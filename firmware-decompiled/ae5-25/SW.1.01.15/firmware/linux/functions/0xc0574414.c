@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckCONTEXT_Destroy 的调用。
+// 功能：GPU 命令队列接口解除调用方的命令上下文关联。
 // 名称：gckCOMMAND_Detach
 // 地址：0xc0574414
 // 组件：Linux

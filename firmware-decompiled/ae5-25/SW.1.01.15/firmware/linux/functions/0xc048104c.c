@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write_killable、do_munmap 的调用。
+// 功能：系统调用 163，按新长度和移动标志调整内存映射。
 // 名称：sys_mremap
 // 地址：0xc048104c
 // 组件：Linux

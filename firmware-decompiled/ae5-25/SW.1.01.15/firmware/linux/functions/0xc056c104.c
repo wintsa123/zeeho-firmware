@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、gckOS_Print 的调用。
+// 功能：图形驱动系统接口按指定图形核心选择寄存器区域并读取状态。
 // 名称：gckOS_ReadRegisterEx
 // 地址：0xc056c104
 // 组件：Linux

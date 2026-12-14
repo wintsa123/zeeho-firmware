@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_sched_setscheduler 的调用。
+// 功能：系统调用 156，按进程号和用户调度参数设置调度策略。
 // 名称：sys_sched_setscheduler
 // 地址：0xc04349e8
 // 组件：Linux

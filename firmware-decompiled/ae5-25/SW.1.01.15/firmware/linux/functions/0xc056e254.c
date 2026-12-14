@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_find_slowpath、HintPreloadData 的调用。
+// 功能：图形驱动系统接口查找用户信号并转交信号操作，结束后释放引用。
 // 名称：gckOS_UserSignal
 // 地址：0xc056e254
 // 组件：Linux

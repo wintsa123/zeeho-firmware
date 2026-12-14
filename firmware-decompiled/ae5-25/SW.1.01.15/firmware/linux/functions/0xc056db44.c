@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 enable_irq 的调用。
+// 功能：图形驱动系统接口按核心编号恢复对应中断。
 // 名称：gckOS_ResumeInterruptEx
 // 地址：0xc056db44
 // 组件：Linux

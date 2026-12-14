@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sockfd_lookup_light、___sys_recvmsg 的调用。
+// 功能：系统调用 297，接收单条套接字消息并更新用户消息头。
 // 名称：sys_recvmsg
 // 地址：0xc0617c88
 // 组件：Linux

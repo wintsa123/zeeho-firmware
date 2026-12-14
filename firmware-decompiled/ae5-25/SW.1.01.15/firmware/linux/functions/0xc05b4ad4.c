@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_spinand_read_buf 的调用。
+// 功能：复用 sp_spinand_read_buf 读取单个字节。
 // 名称：sp_spinand_read_byte
 // 地址：0xc05b4ad4
 // 组件：Linux

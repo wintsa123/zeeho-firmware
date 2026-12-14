@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckCOMMAND_EnterCommit、gckOS_AcquireMutex 的调用。
+// 功能：GPU 命令队列接口组织用户命令与上下文切换，更新链接和队列尾。
 // 名称：gckCOMMAND_Commit
 // 地址：0xc0573a1c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：图形驱动系统接口以独占访问循环交换整字内容并返回旧值。
 // 名称：gckOS_AtomicExchange
 // 地址：0xc056c974
 // 组件：Linux

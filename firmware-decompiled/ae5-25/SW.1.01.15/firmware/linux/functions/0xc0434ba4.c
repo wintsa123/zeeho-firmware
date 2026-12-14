@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_process_by_pid_part_0、find_task_by_vpid 的调用。
+// 功能：系统调用 155，读取目标任务的调度参数并复制到用户区。
 // 名称：sys_sched_getparam
 // 地址：0xc0434ba4
 // 组件：Linux

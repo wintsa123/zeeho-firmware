@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __task_pid_nr_ns、gckOS_UnmapMemoryEx 的调用。
+// 功能：图形驱动系统接口取得调用者进程号并委托扩展解除映射路径。
 // 名称：gckOS_UnmapUserLogical
 // 地址：0xc056bc04
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spi_nand_wait_dev_idle、DataSynchronizationBarrier 的调用。
+// 功能：等待芯片和 SPI 控制器空闲并报告未就绪状态。
 // 名称：sp_spinand_waitfunc
 // 地址：0xc05b3bf0
 // 组件：Linux

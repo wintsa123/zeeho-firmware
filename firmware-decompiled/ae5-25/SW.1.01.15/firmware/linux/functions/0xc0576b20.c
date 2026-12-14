@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckEVENT_AllocateRecord、gckOS_MemCopy 的调用。
+// 功能：GPU 事件接口把待处理的操作记录链接到事件列表。
 // 名称：gckEVENT_AddList
 // 地址：0xc0576b20
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepare_creds、override_creds 的调用。
+// 功能：系统调用 334，结合目录描述符检查路径访问权限。
 // 名称：sys_faccessat
 // 地址：0xc0491090
 // 组件：Linux

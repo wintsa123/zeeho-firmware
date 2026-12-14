@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_CreateSignal、gckEVENT_Signal 的调用。
+// 功能：GPU 命令队列接口提交完成事件并等待此前命令处理完毕。
 // 名称：gckCOMMAND_Stall
 // 地址：0xc05739a0
 // 组件：Linux

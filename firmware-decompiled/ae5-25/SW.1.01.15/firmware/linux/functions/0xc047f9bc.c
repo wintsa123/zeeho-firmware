@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write_killable、find_vma 的调用。
+// 功能：系统调用 45，调整进程数据段末端并返回实际生效的边界。
 // 名称：sys_brk
 // 地址：0xc047f9bc
 // 组件：Linux

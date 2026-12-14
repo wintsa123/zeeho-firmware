@@ -2,9 +2,9 @@
 
 # hfsc_la-hfsc.o · ARM:LE:32:v8 · 27737bb895b3
 
-[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [归档与链接后插件对照](../libnl-review.md)
 
-正文 4 · 未确认 4 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
+正文 5 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 0 · 剩余疑点 5
 
 原件路径 `filesystems/spsdk/lib/libnl/cli/qdisc/hfsc.a`
 
@@ -16,9 +16,9 @@
 
 静态库成员。以下功能依据静态注释推断。
 
-- [0x10000](functions/0x10000.c) 功能未能确认；代码段的 Thumb 入口，缺少重定位信息，自指分支不能证明递归或死循环。
-- [0x100fc](functions/0x100fc.c) 功能未能确认；代码段的 Thumb 入口，缺少重定位信息，自指分支不能证明递归或死循环。
-- [0x106f8](functions/0x106f8.c) 功能未能确认；初始化段的 Thumb 入口，缺少重定位信息，自指分支不能证明递归或死循环。
+- [0x10000](functions/0x10000.c) 解析 HFSC 服务曲线，m1 与 d 可省略且默认为零，m2 必需。复制失败返回 −12，格式失败返回 −22，成功时按顺序写出三个字。
+- [0x100fc](functions/0x100fc.c) 解析 HFSC 类别的实时、共享及上限曲线。sc 同时设置 rsc 和 fsc，除帮助路径外至少需成功设置一项。
+- [0x1020c](functions/0x1020c.c) 独立解析 HFSC 队列的默认类别编号，--default 转成无符号整数后调用 rtnl\_qdisc\_hfsc\_set\_defcls。
 
 ## 调用线索
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、prepend_path 的调用。
+// 功能：系统调用 183，结合进程根目录与工作目录构造当前路径并复制结果。
 // 名称：sys_getcwd
 // 地址：0xc04a1fcc
 // 组件：Linux

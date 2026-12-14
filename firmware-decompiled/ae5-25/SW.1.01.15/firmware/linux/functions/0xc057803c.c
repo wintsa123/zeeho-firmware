@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckEVENT_GetEvent、gckOS_GetProcessID 的调用。
+// 功能：GPU 事件接口处理图形合成请求及其关联事件。
 // 名称：gckEVENT_Compose
 // 地址：0xc057803c
 // 组件：Linux

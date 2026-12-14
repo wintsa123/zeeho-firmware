@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0xac 处的操作。
+// 功能：GPU 硬件接口登记图形中断管理器的回调与上下文。
 // 名称：gckHARDWARE_SetIsrManager
 // 地址：0xc057e9d0
 // 组件：Linux

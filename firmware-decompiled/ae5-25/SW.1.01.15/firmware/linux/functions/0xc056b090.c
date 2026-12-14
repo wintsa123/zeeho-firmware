@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckHARDWARE_SplitMemory、gckOS_GetProcessID 的调用。
+// 功能：图形驱动内核接口将显存区域映射为可供调用方使用的逻辑地址。
 // 名称：gckKERNEL_MapVideoMemory
 // 地址：0xc056b090
 // 组件：Linux

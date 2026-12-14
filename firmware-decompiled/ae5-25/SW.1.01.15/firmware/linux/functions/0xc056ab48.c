@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_create_on_node、wake_up_process 的调用。
+// 功能：图形设备接口按已启用的图形核心创建并唤醒处理线程。
 // 名称：gckGALDEVICE_Start_Threads
 // 地址：0xc056ab48
 // 组件：Linux

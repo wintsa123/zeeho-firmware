@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckKERNEL_FindDatabase、gckOS_AcquireMutex 的调用。
+// 功能：图形驱动内核接口查找进程持有的特定类别资源。
 // 名称：gckKERNEL_FindProcessDB
 // 地址：0xc0575120
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、console_xoff_xon 的调用。
+// 功能：分派 Sunplus 串口中断，处理字符接收、发送并通知 TTY 层继续写入。
 // 名称：sunplus_uart_irq
 // 地址：0xc0567bc4
 // 组件：Linux

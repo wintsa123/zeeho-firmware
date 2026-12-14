@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remap_pfn_range 的调用。
+// 功能：使用 remap_pfn_range 将 IPC 页帧范围映射到用户区。
 // 名称：sp_ipc_mmap
 // 地址：0xc04177b8
 // 组件：Linux

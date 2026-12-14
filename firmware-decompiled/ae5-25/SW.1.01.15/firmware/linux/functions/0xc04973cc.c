@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getname、do_execveat_common 的调用。
+// 功能：系统调用 11，复制程序路径和参数，提交进程映像替换请求。
 // 名称：sys_execve
 // 地址：0xc04973cc
 // 组件：Linux

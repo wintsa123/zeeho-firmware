@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_ReadRegisterEx、gckOS_Delay 的调用。
+// 功能：GPU 硬件接口读取空闲状态寄存器，按参数决定是否等待。
 // 名称：gckHARDWARE_GetIdle
 // 地址：0xc057cddc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_clk_set_ca7、sp_clk_get_ca7 的调用。
+// 功能：按调频目标更新 Cortex-A7 时钟并读回当前频率。
 // 名称：sp_cpufreq_target
 // 地址：0xc0551178
 // 组件：Linux

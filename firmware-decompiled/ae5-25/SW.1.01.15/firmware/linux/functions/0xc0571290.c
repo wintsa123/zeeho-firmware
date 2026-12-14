@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Allocate、gckOS_ZeroMemory 的调用。
+// 功能：图形驱动内核接口分配并初始化虚拟命令缓冲、物理页及内核映射。
 // 名称：gckKERNEL_AllocateVirtualCommandBuffer
 // 地址：0xc0571290
 // 组件：Linux

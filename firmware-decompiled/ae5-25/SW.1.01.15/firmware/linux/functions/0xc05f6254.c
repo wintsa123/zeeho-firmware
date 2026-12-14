@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、printk 的调用。
+// 功能：校验输入长度并更新分组密码上下文。
 // 名称：sp_blkcipher_setkey
 // 地址：0xc05f6254
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sys_epoll_wait、arm_copy_from_user 的调用。
+// 功能：系统调用 346，按临时信号掩码和超时等待事件轮询结果。
 // 名称：sys_epoll_pwait
 // 地址：0xc04bb370
 // 组件：Linux

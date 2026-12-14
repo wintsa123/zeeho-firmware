@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_4、kmem_cache_alloc 的调用。
+// 功能：系统调用 243，校验事件数并建立异步 I/O 上下文，向用户区输出句柄。
 // 名称：sys_io_setup
 // 地址：0xc04bd7bc
 // 组件：Linux

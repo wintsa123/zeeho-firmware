@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__task_pid_nr_ns 的调用。
+// 功能：图形驱动系统接口固定内存页并取得可供映射的逻辑地址。
 // 名称：gckOS_LockPages
 // 地址：0xc056cdc0
 // 组件：Linux

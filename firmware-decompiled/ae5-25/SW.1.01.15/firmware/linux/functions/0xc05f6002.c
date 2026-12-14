@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tasklet_kill、free_irq 的调用。
+// 功能：停止硬件加速器下半部，回收中断、环、DMA 池和映射。
 // 名称：sp_crypto_remove
 // 地址：0xc05f6002
 // 组件：Linux

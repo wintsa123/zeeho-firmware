@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、idr_find_slowpath 的调用。
+// 功能：图形驱动系统接口根据编号和状态更新信号，按需完成等待事件。
 // 名称：gckOS_Signal
 // 地址：0xc056e1e4
 // 组件：Linux

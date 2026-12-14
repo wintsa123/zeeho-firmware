@@ -1,47 +1,46 @@
-// 功能：功能未能确认；可见对 getopt_long、nl_cli_parse_u32 的调用。
+// 功能：按五项字节跳表分派 fq_codel 的 limit、quantum、flows、interval 和 target，各值先解析为无符号整数。
 // 名称：FUN_000106b0
 // 地址：0x106b0
 // 组件：fq_codel.so
-// 反编译器：Ghidra 12.2
+// 反编译器：ARM/Thumb 指令及动态重定位复核，手工还原伪 C
 
-void FUN_000106b0(undefined4 param_1,undefined4 param_2,undefined4 param_3)
-
+void FUN_000106b0(void *tc, int argc, char **argv)
 {
-  int iVar1;
-  undefined4 uVar2;
-  undefined4 local_2c [2];
+  static const struct option options[] = {
+    { "help", 0, NULL, 'h' },
+    { "limit", 1, NULL, 0x101 },
+    { "quantum", 1, NULL, 0x102 },
+    { "flows", 1, NULL, 0x103 },
+    { "interval", 1, NULL, 0x104 },
+    { "target", 1, NULL, 0x105 },
+    { NULL, 0, NULL, 0 }
+  };
 
-  while( true ) {
-    local_2c[0] = 0;
-    iVar1 = getopt_long(param_2,param_3,&DAT_000107a0,&DAT_00021054,local_2c);
-    if (iVar1 == -1) {
+  for (;;) {
+    int index = 0;
+    switch (getopt_long(argc, argv, "h", options, &index)) {
+    case -1:
       return;
-    }
-    if (iVar1 == 0x68) break;
-    switch(iVar1) {
+    case 'h':
+      puts("Usage: nl-qdisc-add [...] fq_codel [OPTIONS]...\n\nOPTIONS\n     --help                Show this help text.\n     --limit=LIMIT         Maximum queue length in number of bytes.\n     --quantum=SIZE        Amount of bytes to serve at once.\n     --flows=N             Number of flows.\n     --interval=N          The interval in usec.\n     --target=N            The minimum delay in usec.\n\nEXAMPLE    # Attach fq_codel with a 4096 packets limit to eth1\n    nl-qdisc-add --dev=eth1 --parent=root fq_codel --limit=4096");
+      return;
     case 0x101:
-      uVar2 = nl_cli_parse_u32(optarg);
-      rtnl_qdisc_fq_codel_set_limit(param_1,uVar2);
+      rtnl_qdisc_fq_codel_set_limit(tc, nl_cli_parse_u32(optarg));
       break;
     case 0x102:
-      uVar2 = nl_cli_parse_u32(optarg);
-      rtnl_qdisc_fq_codel_set_quantum(param_1,uVar2);
+      rtnl_qdisc_fq_codel_set_quantum(tc, nl_cli_parse_u32(optarg));
       break;
     case 0x103:
-      uVar2 = nl_cli_parse_u32(optarg);
-      rtnl_qdisc_fq_codel_set_flows(param_1,uVar2);
+      rtnl_qdisc_fq_codel_set_flows(tc, nl_cli_parse_u32(optarg));
       break;
     case 0x104:
-      uVar2 = nl_cli_parse_u32(optarg);
-      rtnl_qdisc_fq_codel_set_interval(param_1,uVar2);
+      rtnl_qdisc_fq_codel_set_interval(tc, nl_cli_parse_u32(optarg));
       break;
     case 0x105:
-      uVar2 = nl_cli_parse_u32(optarg);
-      rtnl_qdisc_fq_codel_set_target(param_1,uVar2);
+      rtnl_qdisc_fq_codel_set_target(tc, nl_cli_parse_u32(optarg));
+      break;
+    default:
+      break;
     }
   }
-  puts(
-      "Usage: nl-qdisc-add [...] fq_codel [OPTIONS]...\n\nOPTIONS\n     --help                Show this help text.\n     --limit=LIMIT         Maximum queue length in number of bytes.\n     --quantum=SIZE        Amount of bytes to serve at once.\n     --flows=N             Number of flows.\n     --interval=N          The interval in usec.\n     --target=N            The minimum delay in usec.\n\nEXAMPLE    # Attach fq_codel with a 4096 packets limit to eth1\n    nl-qdisc-add --dev=eth1 --parent=root fq_codel --limit=4096"
-      );
-  return;
 }

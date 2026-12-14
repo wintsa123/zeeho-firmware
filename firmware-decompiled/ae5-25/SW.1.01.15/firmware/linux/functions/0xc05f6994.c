@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scatterwalk_map_and_copy、scatterwalk_advance_ex 的调用。
+// 功能：处理分组密码请求，按缓冲布局选择直接传输或复制。
 // 名称：sp_blkcipher_crypt
 // 地址：0xc05f6994
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_chrdev_region、printk 的调用。
+// 功能：注册平台内存信息字符设备、设备类和节点，保留出错清理路径。
 // 名称：sp_meminfo_init
 // 地址：0xc041cdc4
 // 组件：Linux

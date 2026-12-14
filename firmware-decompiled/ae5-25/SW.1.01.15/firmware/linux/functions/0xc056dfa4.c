@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 current_kernel_time64 的调用。
+// 功能：图形驱动系统接口查询性能计时使用的时基。
 // 名称：gckOS_QueryProfileTickRate
 // 地址：0xc056dfa4
 // 组件：Linux

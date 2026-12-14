@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、sys_select 的调用。
+// 功能：从用户结构取旧版五个参数后调用通用选择处理。
 // 名称：sys_old_select
 // 地址：0xc049f40c
 // 组件：Linux

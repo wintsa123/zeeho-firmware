@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_udc_done 的调用。
+// 功能：在 USB 端点队列中查找待取消请求并调用 sp_udc_done。
 // 名称：sp_udc_dequeue
 // 地址：0xc05d38d8
 // 组件：Linux

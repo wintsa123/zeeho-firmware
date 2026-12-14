@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_get_double、vfp_put_float 的调用。
+// 功能：VFP 双精度路径，转换到单精度并在目标精度下规格化舍入。
 // 名称：vfp_double_fcvts
 // 地址：0xc040c0c4
 // 组件：Linux

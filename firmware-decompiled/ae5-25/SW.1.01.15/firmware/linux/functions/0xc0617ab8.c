@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sockfd_lookup_light、sock_getsockopt 的调用。
+// 功能：系统调用 295，按协议层次读取套接字选项及实际长度。
 // 名称：sys_getsockopt
 // 地址：0xc0617ab8
 // 组件：Linux

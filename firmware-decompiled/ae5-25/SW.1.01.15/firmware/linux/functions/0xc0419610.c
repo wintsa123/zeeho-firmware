@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_sysrq_key 的调用。
+// 功能：通过 register_sysrq_key 登记平台系统请求键处理项。
 // 名称：sp_sysrq_init
 // 地址：0xc0419610
 // 组件：Linux

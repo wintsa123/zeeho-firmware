@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Allocate、__mutex_init 的调用。
+// 功能：图形驱动内核接口建立管理对象并初始化关联资源。
 // 名称：gckKERNEL_Construct
 // 地址：0xc05716b8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_ioctx、aio_read_events 的调用。
+// 功能：系统调用 245，从异步 I/O 上下文读取完成事件并处理可选超时。
 // 名称：sys_io_getevents
 // 地址：0xc04be388
 // 组件：Linux

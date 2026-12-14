@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_GetBaseAddress 的调用。
+// 功能：GPU 硬件接口查询当前设备映射的基地址。
 // 名称：gckHARDWARE_GetBaseAddress
 // 地址：0xc057e99c
 // 组件：Linux

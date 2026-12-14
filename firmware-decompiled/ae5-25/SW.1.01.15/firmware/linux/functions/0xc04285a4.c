@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_vpid、find_task_by_vpid 的调用。
+// 功能：系统调用 96，查询选定任务集合的最高优先级，按系统调用编码返回。
 // 名称：sys_getpriority
 // 地址：0xc04285a4
 // 组件：Linux

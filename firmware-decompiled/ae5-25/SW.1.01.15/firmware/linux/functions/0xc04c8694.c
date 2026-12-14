@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、HintPreloadData 的调用。
+// 功能：按目录项中的描述符名称查找进程并交给 fd 或 fdinfo 的实例化回调。
 // 名称：proc_lookupfd_common
 // 地址：0xc04c8694
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、printk 的调用。
+// 功能：构造异步散列描述符并提交给 crypto_register_ahash。
 // 名称：sp_register_ahash_alg
 // 地址：0xc06036de
 // 组件：Linux

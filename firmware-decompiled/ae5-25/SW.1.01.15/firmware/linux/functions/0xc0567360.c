@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、uart_insert_char 的调用。
+// 功能：处理串口 DMA 接收中断，逐字符写入串口缓冲并通知 TTY 层。
 // 名称：sunplus_uart_rxdma0_irq
 // 地址：0xc0567360
 // 组件：Linux

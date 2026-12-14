@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_ReadRegisterEx 的调用。
+// 功能：GPU 硬件接口更新图形硬件频率比例值。
 // 名称：gckHARDWARE_SetFscaleValue
 // 地址：0xc057d04c
 // 组件：Linux

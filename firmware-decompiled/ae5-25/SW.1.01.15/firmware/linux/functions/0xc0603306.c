@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_ahash_init、sp_ahash_finup 的调用。
+// 功能：串联散列初始化、更新和最终结果输出。
 // 名称：sp_ahash_digest
 // 地址：0xc0603306
 // 组件：Linux

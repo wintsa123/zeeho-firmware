@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将串口调制解调器控制标志映射为 Sunplus UART 寄存器位。
 // 名称：sunplus_uart_ops_set_mctrl
 // 地址：0xc0566f8c
 // 组件：Linux

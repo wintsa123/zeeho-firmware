@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_trylock 的调用。
+// 功能：图形驱动系统接口根据等待方式选择阻塞获取、尝试获取或超时重试互斥锁。
 // 名称：gckOS_AcquireMutex
 // 地址：0xc056c8e8
 // 组件：Linux

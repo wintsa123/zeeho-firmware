@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_create_dir 的调用。
+// 功能：GPU 调试文件系统接口创建驱动使用的 debugfs 目录。
 // 名称：gckDEBUGFS_DIR_Init
 // 地址：0xc056ef68
 // 组件：Linux

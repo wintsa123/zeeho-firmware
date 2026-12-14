@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x5f0 处的操作。
+// 功能：GPU 硬件接口仅将范围 1 至 64 的最低频率比例写入 +0x5f0，范围外不改变原值。
 // 名称：gckHARDWARE_SetMinFscaleValue
 // 地址：0xc057d11c
 // 组件：Linux

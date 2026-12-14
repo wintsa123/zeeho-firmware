@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_add 的调用。
+// 功能：根据平台启动信息向 memblock 添加物理内存区间。
 // 名称：sp_fixup
 // 地址：0xc07e1ad4
 // 组件：Linux

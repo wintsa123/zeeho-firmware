@@ -1,112 +1,82 @@
-// 功能：功能未能确认；代码段的 Thumb 入口，缺少重定位信息，自指分支不能证明递归或死循环。
+// 功能：解析 HTB 类别的速率、量子、峰值速率、优先级及两个突发缓冲参数，优先级走无符号解析，其他项检查大小转换结果。
 // 名称：FUN_00010000
 // 地址：0x10000
 // 组件：htb_la-htb.o
-// 反编译器：Ghidra 12.2
+// 反编译器：Thumb 指令与同包 ELF 对照，手工还原伪 C
 
-void FUN_00010000(undefined4 param_1,undefined4 param_2,undefined4 param_3)
-
+// 归档未保留外部重定位。符号按同包 htb.so 的选项表、分支与调用位置推定。
+void FUN_00010000(void *tc, int argc, char **argv)
 {
-  int iVar1;
-  undefined4 uVar2;
-  undefined4 extraout_r2;
-  undefined8 uVar3;
-  undefined4 uStack_54;
-  undefined4 uStack_50;
-  undefined4 uStack_4c;
-  undefined4 uStack_48;
-  undefined4 uStack_44;
-  undefined4 uStack_40;
-  undefined4 uStack_3c;
-  undefined4 *puStack_38;
-  code *UNRECOVERED_JUMPTABLE;
-  undefined4 *local_30;
-  undefined4 local_24;
+  static const struct option options[] = {
+    { "help", 0, NULL, 'h' },
+    { "rate", 1, NULL, 0x101 },
+    { "quantum", 1, NULL, 0x102 },
+    { "ceil", 1, NULL, 0x103 },
+    { "prio", 1, NULL, 0x104 },
+    { "burst", 1, NULL, 0x105 },
+    { "cburst", 1, NULL, 0x106 },
+    { NULL, 0, NULL, 0 }
+  };
+  // 原调用点后没有正常续段，按 nl_cli_fatal 终止当前路径。
 
-LAB_00010028:
-  local_24 = 0;
-  local_30 = &local_24;
-  iVar1 = switchD_00010056::default(param_2,param_3,0,0);
-  if (iVar1 == -1) {
-    return;
-  }
-  if (iVar1 == 0x68) {
-    FUN_000100de(0);
-    return;
-  }
-  switch(iVar1) {
-  case 0x101:
-    iVar1 = FUN_000100c6(uRam00000000);
-    if (-1 < iVar1) {
-      FUN_000100d0(param_1);
-      goto LAB_00010028;
+  for (;;) {
+    int index = 0;
+    switch (getopt_long(argc, argv, "h", options, &index)) {
+    case -1:
+      return;
+    case 'h':
+      puts("Usage: nl-class-add [...] htb [OPTIONS]...\n\nOPTIONS\n     --help                Show this help text.\n     --rate=RATE           Rate limit.\n     --ceil=RATE           Rate limit while borrowing (default: equal to --rate).\n     --prio=PRIO           Priority, lower is served first (default: 0).\n     --quantum=SIZE        Amount of bytes to serve at once (default: rate/r2q).\n     --burst=SIZE          Max charge size of rate burst buffer (default: auto).\n     --cburst=SIZE         Max charge size of ceil rate burst buffer (default: auto)\n\nEXAMPLE    # Attach class 1:1 to htb qdisc 1: and rate limit it to 20mbit\n    nl-class-add --dev=eth1 --parent=1: --classid=1:1 htb --rate=20mbit");
+      return;
+    case 0x101: {
+      int size = nl_size2int(optarg);
+      if (size < 0) {
+        nl_cli_fatal(size, "Unable to parse htb rate \"%s\": Invalid format.", optarg);
+        return;
+      }
+      rtnl_htb_set_rate(tc, size);
+      break;
     }
-    break;
-  case 0x102:
-    iVar1 = FUN_000100b2(uRam00000000);
-    if (iVar1 < 0) goto LAB_00010108;
-    FUN_000100bc(param_1);
-    goto LAB_00010028;
-  case 0x103:
-    iVar1 = FUN_0001009e(uRam00000000);
-    if (iVar1 < 0) goto LAB_00010118;
-    FUN_000100a8(param_1);
-    goto LAB_00010028;
-  case 0x104:
-    uVar2 = FUN_0001008c(uRam00000000);
-    FUN_00010094(param_1,uVar2);
-    goto LAB_00010028;
-  case 0x105:
-    iVar1 = FUN_00010078(uRam00000000);
-    if (iVar1 < 0) goto LAB_00010128;
-    FUN_00010082(param_1);
-    goto LAB_00010028;
-  case 0x106:
-    iVar1 = FUN_00010064(uRam00000000);
-    if (-1 < iVar1) {
-      FUN_0001006e(param_1);
-      goto LAB_00010028;
+    case 0x102: {
+      int size = nl_size2int(optarg);
+      if (size < 0) {
+        nl_cli_fatal(size, "Unable to parse quantum \"%s\": Invalid format.", optarg);
+        return;
+      }
+      rtnl_htb_set_quantum(tc, size);
+      break;
     }
-    iVar1 = FUN_000100f4(iVar1,0,uRam00000000);
-    break;
-  default:
-    goto LAB_00010028;
+    case 0x103: {
+      int size = nl_size2int(optarg);
+      if (size < 0) {
+        nl_cli_fatal(size, "Unable to parse htb ceil rate \"%s\": Invalid format.", optarg);
+        return;
+      }
+      rtnl_htb_set_ceil(tc, size);
+      break;
+    }
+    case 0x104:
+      rtnl_htb_set_prio(tc, nl_cli_parse_u32(optarg));
+      break;
+    case 0x105: {
+      int size = nl_size2int(optarg);
+      if (size < 0) {
+        nl_cli_fatal(size, "Unable to parse burst \"%s\": Invalid format.", optarg);
+        return;
+      }
+      rtnl_htb_set_rbuffer(tc, size);
+      break;
+    }
+    case 0x106: {
+      int size = nl_size2int(optarg);
+      if (size < 0) {
+        nl_cli_fatal(size, "Unable to parse cburst \"%s\": Invalid format.", optarg);
+        return;
+      }
+      rtnl_htb_set_cbuffer(tc, size);
+      break;
+    }
+    default:
+      break;
+    }
   }
-  iVar1 = FUN_00010104(iVar1,0,uRam00000000);
-LAB_00010108:
-  iVar1 = FUN_00010114(iVar1,0,uRam00000000);
-LAB_00010118:
-  iVar1 = FUN_00010124(iVar1,0,uRam00000000);
-LAB_00010128:
-  uVar3 = FUN_00010134(iVar1,0,uRam00000000);
-  UNRECOVERED_JUMPTABLE = FUN_00010134 + 5;
-  uStack_40 = 0;
-  uStack_44 = 0;
-  uStack_48 = 0;
-  uStack_50 = param_3;
-  uStack_4c = param_2;
-  uStack_3c = param_1;
-  puStack_38 = &local_24;
-LAB_0001015c:
-  uStack_54 = 0;
-  iVar1 = FUN_00010170((int)((ulonglong)uVar3 >> 0x20),extraout_r2,0,0x80,&uStack_54);
-  if (iVar1 == -1) goto LAB_00010196;
-  if (iVar1 == 0x101) {
-    uVar2 = FUN_000101b2(uRam00000000);
-    FUN_000101ba((int)uVar3,uVar2);
-    goto LAB_0001015c;
-  }
-  if (iVar1 == 0x102) {
-    uVar2 = FUN_000101a0(uRam00000000);
-    FUN_000101a8((int)uVar3,uVar2);
-  }
-  else if (iVar1 == 0x68) {
-    FUN_00010192(0);
-LAB_00010196:
-                    /* WARNING: Could not recover jumptable at 0x00010198. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-    (*UNRECOVERED_JUMPTABLE)();
-    return;
-  }
-  goto LAB_0001015c;
 }

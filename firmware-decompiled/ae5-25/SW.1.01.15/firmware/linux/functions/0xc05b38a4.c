@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_power_cfg、printk 的调用。
+// 功能：按片号更新电源和片选，等待 SPI 控制器空闲。
 // 名称：sp_spinand_select_chip
 // 地址：0xc05b38a4
 // 组件：Linux

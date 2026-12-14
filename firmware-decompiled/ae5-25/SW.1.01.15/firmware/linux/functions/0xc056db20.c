@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disable_irq 的调用。
+// 功能：图形驱动系统接口按核心编号选择并暂停对应中断。
 // 名称：gckOS_SuspendInterruptEx
 // 地址：0xc056db20
 // 组件：Linux

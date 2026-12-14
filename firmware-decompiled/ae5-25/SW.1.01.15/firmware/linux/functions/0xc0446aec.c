@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、__memzero 的调用。
+// 功能：系统调用 262，复制用户时间值并调用指定时钟的设置操作。
 // 名称：sys_clock_settime
 // 地址：0xc0446aec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_ReleaseMutex 的调用。
+// 功能：图形驱动内核接口查找进程对应的显存句柄表。
 // 名称：gckKERNEL_FindHandleDatbase
 // 地址：0xc05755c0
 // 组件：Linux

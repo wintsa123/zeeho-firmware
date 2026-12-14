@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：系统调用 241，复制处理器掩码并设置目标任务允许使用的处理器。
 // 名称：sys_sched_setaffinity
 // 地址：0xc0434e00
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_ReleaseMutex 的调用。
+// 功能：GPU 事件接口清理指定进程保留的事件记录。
 // 名称：gckEVENT_FreeProcess
 // 地址：0xc05785ac
 // 组件：Linux

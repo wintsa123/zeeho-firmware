@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、mutex_lock 的调用。
+// 功能：图形驱动系统接口按分配选项申请分页内存并登记描述结构。
 // 名称：gckOS_AllocatePagedMemoryEx
 // 地址：0xc056cbf8
 // 组件：Linux

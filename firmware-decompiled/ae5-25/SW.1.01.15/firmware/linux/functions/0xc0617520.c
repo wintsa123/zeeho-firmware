@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sock_create、get_unused_fd_flags 的调用。
+// 功能：系统调用 288，创建一对互相连接的套接字并复制两端描述符。
 // 名称：sys_socketpair
 // 地址：0xc0617520
 // 组件：Linux

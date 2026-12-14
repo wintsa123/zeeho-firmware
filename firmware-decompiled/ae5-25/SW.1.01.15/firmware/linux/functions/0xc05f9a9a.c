@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_ctx_init、sp_dma_pool_alloc 的调用。
+// 功能：ChaCha20-Poly1305 平台实现，初始化上下文及 DMA 缓冲。
 // 名称：sp_chacha20poly1305_init
 // 地址：0xc05f9a9a
 // 组件：Linux

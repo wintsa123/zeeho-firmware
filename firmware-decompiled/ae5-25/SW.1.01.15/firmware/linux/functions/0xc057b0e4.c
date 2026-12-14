@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckKERNEL_QueryIntegerId 的调用。
+// 功能：显存管理接口查找并引用其他上下文导出的命名显存节点。
 // 名称：gckVIDMEM_NODE_Import
 // 地址：0xc057b0e4
 // 组件：Linux

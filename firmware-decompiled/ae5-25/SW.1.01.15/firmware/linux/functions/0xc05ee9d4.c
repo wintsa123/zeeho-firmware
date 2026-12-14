@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、mmiocpy 的调用。
+// 功能：复制待发数据，复位 I²C 主控后配置 DMA 并执行写传输。
 // 名称：sp_i2cm_dma_write
 // 地址：0xc05ee9d4
 // 组件：Linux

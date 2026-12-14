@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、do_kernel_restart 的调用。
+// 功能：关闭 IRQ 后按重启状态选择处理分支，通知 MCU 看门狗并等待，重启未生效时记录失败并停机。
 // 名称：machine_restart
 // 地址：0xc040f098
 // 组件：Linux

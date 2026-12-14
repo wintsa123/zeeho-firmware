@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sockfd_lookup_light、move_addr_to_user 的调用。
+// 功能：系统调用 286，查询本地套接字地址并复制给调用方。
 // 名称：sys_getsockname
 // 地址：0xc061787c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__udivsi3 的调用。
+// 功能：以整数除法和移位估算浮点平方根的有效数。
 // 名称：vfp_estimate_sqrt_significand
 // 地址：0xc040b500
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、sp_power_cfg 的调用。
+// 功能：释放硬件加速设备并在互斥锁下更新模块供电。
 // 名称：sp_crypto_free_dev
 // 地址：0xc05f58c0
 // 组件：Linux

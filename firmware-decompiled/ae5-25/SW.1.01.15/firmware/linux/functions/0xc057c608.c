@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：GPU 硬件接口查询芯片型号、版本和特性字段。
 // 名称：gckHARDWARE_QueryChipIdentity
 // 地址：0xc057c608
 // 组件：Linux

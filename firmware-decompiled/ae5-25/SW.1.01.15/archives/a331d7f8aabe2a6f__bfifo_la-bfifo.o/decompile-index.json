@@ -9,8 +9,8 @@
     "misidentified": 5,
     "entries": 8,
     "functions": 3,
-    "unconfirmed": 3,
-    "truncated": 1
+    "unconfirmed": 0,
+    "truncated": 0
   },
   "external_index": "external-symbols.json",
   "external_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
@@ -22,15 +22,25 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x10000.c",
-      "sha256": "1039056f7e70c405306cfeeb3b59415ae09a85b8485e7a1d1adb64e9438fa9a6",
-      "unconfirmed": true,
-      "truncated": true,
-      "source": "section",
+      "sha256": "2e544c51fac3181c8403e68979492c7358280f3c7d7215add7ad8028c5f8fa85",
+      "source": "independent",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息；静态库成员缺少重定位，现有 Thumb 节入口仍截断",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。比对链接后重定位目标"
+      "reason": "选项表 .data+0x0 与同包插件的长选项和编号逐项一致。0x10038 后检查 −1 和 h，0x1006e 恢复 PC。同包 bfifo.so（d3b2ccc1d97c7186）0x10594 的动态符号和参数流用于还原外部调用",
+      "flow_status": "conditional",
+      "flow_evidence": "对照 bfifo.so 0x10594，本段 5 个自指 BL 为链接占位，外部符号按参数流与已链接调用位置推断",
+      "analysis_evidence": "选项表 .data+0x0 与同包插件的长选项和编号逐项一致。0x10038 后检查 −1 和 h，0x1006e 恢复 PC。同包 bfifo.so（d3b2ccc1d97c7186）0x10594 的动态符号和参数流用于还原外部调用",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "1039056f7e70c405306cfeeb3b59415ae09a85b8485e7a1d1adb64e9438fa9a6",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "prior_reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息；静态库成员缺少重定位，现有 Thumb 节入口仍截断",
+      "original_flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。比对链接后重定位目标",
+      "flow_review": "归档只保留调用点的占位编码，链接目标依据同包插件推定",
+      "reviewed": true
     },
     {
       "address": "0x10038",
@@ -83,14 +93,23 @@
       "mode": "Thumb",
       "old_status": "new",
       "relative_path": "functions/0x10240.c",
-      "sha256": "cbccdfafb1d8f39f5c52ebfd597f7927a165fcd06298ce8dfad9a5de2d228c64",
-      "unconfirmed": true,
-      "source": "section",
+      "sha256": "0b3f04e39bfa6bbaee9d6934583541e692b33eb0a360539461f53c93f0a7bd20",
+      "source": "independent",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text.startup Thumb，入口 ldr r0, [pc, #4]。比对链接后重定位目标"
+      "reason": ".text.startup 保留描述符偏移 .data+0x30，同包 bfifo.so（d3b2ccc1d97c7186）0x104bc 的调用与描述符对应关系为 0x10242 对应 0x21078，跳板绑定 nl_cli_tc_register",
+      "flow_status": "conditional",
+      "flow_evidence": "0x10242 处的 B.W 为链接占位，动态插件的 0x104c2 B.W 到 0x10438，重定位符号为 nl_cli_tc_register",
+      "analysis_evidence": ".text.startup 保留描述符偏移 .data+0x30，同包 bfifo.so（d3b2ccc1d97c7186）0x104bc 的调用与描述符对应关系为 0x10242 对应 0x21078，跳板绑定 nl_cli_tc_register",
+      "original_warnings": [
+        "/* WARNING: Do nothing block with infinite loop */"
+      ],
+      "prior_sha256": "cbccdfafb1d8f39f5c52ebfd597f7927a165fcd06298ce8dfad9a5de2d228c64",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "prior_reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
+      "original_flow_evidence": ".text.startup Thumb，入口 ldr r0, [pc, #4]。比对链接后重定位目标",
+      "flow_review": "归档只保留调用点的占位编码，链接目标依据同包插件推定",
+      "reviewed": true
     },
     {
       "address": "0x10250",
@@ -99,14 +118,23 @@
       "mode": "Thumb",
       "old_status": "new",
       "relative_path": "functions/0x10250.c",
-      "sha256": "36b7560d4fa4c04d4e1773318c8c5ae11eecc1c1f6ea7dff7de8bc586381d837",
-      "unconfirmed": true,
-      "source": "section",
+      "sha256": "0c76be86351e5077f0a357364ac5bc4f1100f4c3bf3da52eeda8055eb0ea4f55",
+      "source": "independent",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text.exit Thumb，入口 ldr r0, [pc, #4]。比对链接后重定位目标"
+      "reason": ".text.exit 保留描述符偏移 .data+0x30，同包 bfifo.so（d3b2ccc1d97c7186）0x104ac 的调用与描述符对应关系为 0x10252 对应 0x21078，跳板绑定 nl_cli_tc_unregister",
+      "flow_status": "conditional",
+      "flow_evidence": "0x10252 处的 B.W 为链接占位，动态插件的 0x104b2 B.W 到 0x10490，重定位符号为 nl_cli_tc_unregister",
+      "analysis_evidence": ".text.exit 保留描述符偏移 .data+0x30，同包 bfifo.so（d3b2ccc1d97c7186）0x104ac 的调用与描述符对应关系为 0x10252 对应 0x21078，跳板绑定 nl_cli_tc_unregister",
+      "original_warnings": [
+        "/* WARNING: Do nothing block with infinite loop */"
+      ],
+      "prior_sha256": "36b7560d4fa4c04d4e1773318c8c5ae11eecc1c1f6ea7dff7de8bc586381d837",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "prior_reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
+      "original_flow_evidence": ".text.exit Thumb，入口 ldr r0, [pc, #4]。比对链接后重定位目标",
+      "flow_review": "归档只保留调用点的占位编码，链接目标依据同包插件推定",
+      "reviewed": true
     }
   ]
 }

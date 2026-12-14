@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_nents、scatterwalk_map_and_copy 的调用。
+// 功能：ChaCha20-Poly1305 平台实现，执行直接缓冲的加密与认证路径。
 // 名称：sp_chacha20poly1305_encrypt_zc
 // 地址：0xc05f9fa4
 // 组件：Linux

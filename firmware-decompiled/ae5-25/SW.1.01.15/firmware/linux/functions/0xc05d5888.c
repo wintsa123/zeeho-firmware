@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_udc_done 的调用。
+// 功能：逐项结束并清理指定 USB 端点中的待处理请求。
 // 名称：sp_udc_nuke.constprop.0
 // 地址：0xc05d5888
 // 组件：Linux

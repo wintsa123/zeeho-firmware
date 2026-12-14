@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 anon_inode_getfd 的调用。
+// 功能：图形驱动系统接口通过匿名 inode 建立图形对象的文件描述符。
 // 名称：gckOS_GetFd
 // 地址：0xc056e9e8
 // 组件：Linux

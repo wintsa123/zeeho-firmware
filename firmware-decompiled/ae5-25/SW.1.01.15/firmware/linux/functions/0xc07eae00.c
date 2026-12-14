@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 uart_parse_options、uart_set_options 的调用。
+// 功能：检查控制台端口号，解析可选串口参数并调用 uart_set_options 应用。
 // 名称：sunplus_console_setup
 // 地址：0xc07eae00
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：图形驱动系统接口从 CPU 物理地址计算设备侧地址并写回。
 // 名称：gckOS_CPUPhysicalToGPUPhysical
 // 地址：0xc056e92c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：GPU 硬件接口检查给定地址是否落在硬件函数记录范围。
 // 名称：gckHARDWARE_AddressInHardwareFuncions
 // 地址：0xc058076c
 // 组件：Linux

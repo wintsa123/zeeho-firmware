@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：将保存的内核启动命令行写入 proc 的顺序文件输出。
 // 名称：cmdline_proc_show
 // 地址：0xc04c8fcc
 // 组件：Linux

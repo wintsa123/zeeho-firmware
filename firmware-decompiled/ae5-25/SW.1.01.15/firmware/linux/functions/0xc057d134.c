@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：GPU 硬件接口读出设备对象 +0xc8 的关电超时设置。
 // 名称：gckHARDWARE_QueryPowerOffTimeout
 // 地址：0xc057d134
 // 组件：Linux

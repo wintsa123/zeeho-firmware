@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：图形驱动系统接口通过内存分配器操作表 +0x14 释放内核虚拟映射。
 // 名称：gckOS_DestroyKernelVirtualMapping
 // 地址：0xc056b810
 // 组件：Linux

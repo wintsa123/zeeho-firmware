@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_UnmapUserPointer、gckOS_CopyToUserData 的调用。
+// 功能：图形驱动内核接口回收用户数据映射或将内核缓冲复制回调用方。
 // 名称：gckKERNEL_CloseUserData
 // 地址：0xc0571228
 // 组件：Linux

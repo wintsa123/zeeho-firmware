@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、DataSynchronizationBarrier 的调用。
+// 功能：设置或清除 USB 设备端点暂停状态。
 // 名称：sp_udc_set_halt
 // 地址：0xc05d3d10
 // 组件：Linux

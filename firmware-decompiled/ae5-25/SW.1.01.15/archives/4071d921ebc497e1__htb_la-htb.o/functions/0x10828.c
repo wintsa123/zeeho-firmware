@@ -1,14 +1,12 @@
-// 功能：功能未能确认；初始化段的 Thumb 入口，缺少重定位信息，自指分支不能证明递归或死循环。
+// 功能：htb 注册段先取队列描述符再取类别描述符，推定调用 nl_cli_tc_register。
 // 名称：FUN_00010828
 // 地址：0x10828
 // 组件：htb_la-htb.o
-// 反编译器：Ghidra 12.2
+// 反编译器：Thumb 指令与同包 ELF 对照，手工还原伪 C
 
+// 归档未保留外部重定位。符号按同包 htb.so 的选项表、分支与调用位置推定。
 void FUN_00010828(void)
-
 {
-  FUN_00010836(0xc0);
-  do {
-                    /* WARNING: Do nothing block with infinite loop */
-  } while( true );
+  nl_cli_tc_register(&DAT_00010284);
+  nl_cli_tc_register(&DAT_0001029c);
 }

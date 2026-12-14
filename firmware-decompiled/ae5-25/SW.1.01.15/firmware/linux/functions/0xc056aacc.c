@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckGALDEVICE_Destroy_part_0 的调用。
+// 功能：图形设备接口清理关联资源并销毁对象。
 // 名称：gckGALDEVICE_Destroy
 // 地址：0xc056aacc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、hal_i2cm_reset 的调用。
+// 功能：配置 I²C 主控频率与从机地址，执行非 DMA 写入。
 // 名称：sp_i2cm_write
 // 地址：0xc05eed68
 // 组件：Linux

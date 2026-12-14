@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：AES-GCM 平台实现，检查并设置认证标签长度。
 // 名称：sp_aes_gcm_setauthsize
 // 地址：0xc05fc726
 // 组件：Linux

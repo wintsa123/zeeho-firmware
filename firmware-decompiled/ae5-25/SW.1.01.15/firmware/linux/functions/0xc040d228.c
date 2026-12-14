@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_get_double、vfp_propagate_nan 的调用。
+// 功能：VFP 双精度路径，估算有效数后计算平方根，处理特殊值及舍入。
 // 名称：vfp_double_fsqrt
 // 地址：0xc040d228
 // 组件：Linux

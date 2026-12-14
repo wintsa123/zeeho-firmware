@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_spinand_select_chip、spi_nand_getfeatures 的调用。
+// 功能：读写 SPI NAND 特性字段并配置选中的芯片。
 // 名称：sp_spinand_config_dev
 // 地址：0xc05b3b2c
 // 组件：Linux

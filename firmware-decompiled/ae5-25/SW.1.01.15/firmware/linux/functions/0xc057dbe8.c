@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_MemCopy 的调用。
+// 功能：GPU 硬件接口获取图形上下文的性能统计记录。
 // 名称：gckHARDWARE_QueryContextProfile
 // 地址：0xc057dbe8
 // 组件：Linux

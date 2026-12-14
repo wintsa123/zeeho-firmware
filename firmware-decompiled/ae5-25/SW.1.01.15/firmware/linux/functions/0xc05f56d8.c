@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__tasklet_schedule 的调用。
+// 功能：处理硬件加速器中断，按状态调度下半部或转交 RSA 处理。
 // 名称：sp_crypto_irq
 // 地址：0xc05f56d8
 // 组件：Linux

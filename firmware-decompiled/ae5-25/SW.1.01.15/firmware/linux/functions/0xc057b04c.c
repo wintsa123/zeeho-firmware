@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_GetProcessID、gckOS_AcquireMutex 的调用。
+// 功能：显存管理接口为显存节点分配可共享的对象名。
 // 名称：gckVIDMEM_NODE_Name
 // 地址：0xc057b04c
 // 组件：Linux

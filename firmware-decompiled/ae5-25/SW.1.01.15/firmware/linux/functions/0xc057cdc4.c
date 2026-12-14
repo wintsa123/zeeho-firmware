@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：GPU 硬件接口将第二参数左移 12 位，与第三参数和 0x80000000 合并为 GPU 虚拟地址。
 // 名称：gckHARDWARE_BuildVirtualAddress
 // 地址：0xc057cdc4
 // 组件：Linux

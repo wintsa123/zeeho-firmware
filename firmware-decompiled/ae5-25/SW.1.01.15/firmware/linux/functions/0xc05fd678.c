@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、mmiocpy 的调用。
+// 功能：AES-GCM 平台实现，分派加密请求并整理输出。
 // 名称：sp_aes_gcm_encrypt
 // 地址：0xc05fd678
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckHARDWARE_QueryStateTimer、seq_printf 的调用。
+// 功能：查询图形核心状态计时器，以纳秒输出各状态的累计时间。
 // 名称：gc_idle_show
 // 地址：0xc0569e1c
 // 组件：Linux

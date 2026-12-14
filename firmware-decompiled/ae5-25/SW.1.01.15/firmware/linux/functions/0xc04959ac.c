@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfs_fstatat、cp_new_stat 的调用。
+// 功能：系统调用 107，获取链接自身属性并复制为本机 stat 结构。
 // 名称：sys_newlstat
 // 地址：0xc04959ac
 // 组件：Linux

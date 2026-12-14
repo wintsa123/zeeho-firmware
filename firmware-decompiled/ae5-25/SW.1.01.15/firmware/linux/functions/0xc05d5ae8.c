@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、mod_timer 的调用。
+// 功能：轮询 USB 帧起始状态，按结果通知等待者并重排定时器。
 // 名称：sp_sof_state_polling
 // 地址：0xc05d5ae8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、printk 的调用。
+// 功能：接收 USB EP11 批量 OUT 数据并更新请求完成状态。
 // 名称：sp_ep11_bulkout.constprop.0
 // 地址：0xc05d4dc8
 // 组件：Linux

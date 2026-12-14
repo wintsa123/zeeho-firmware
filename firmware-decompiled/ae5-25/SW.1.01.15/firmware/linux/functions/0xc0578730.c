@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Print、gckOS_AtomGet 的调用。
+// 功能：GPU 事件接口输出待处理事件及队列状态。
 // 名称：gckEVENT_Dump
 // 地址：0xc0578730
 // 组件：Linux

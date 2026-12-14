@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Print、gckOS_DebugTrace 的调用。
+// 功能：图形驱动系统接口输出严重错误诊断信息。
 // 名称：gckOS_DebugFatal
 // 地址：0xc0575f84
 // 组件：Linux

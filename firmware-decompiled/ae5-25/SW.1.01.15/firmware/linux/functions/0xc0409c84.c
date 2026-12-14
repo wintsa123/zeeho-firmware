@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、send_sig_info 的调用。
+// 功能：准备信号信息并向当前任务发送浮点异常信号。
 // 名称：vfp_raise_sigfpe
 // 地址：0xc0409c84
 // 组件：Linux

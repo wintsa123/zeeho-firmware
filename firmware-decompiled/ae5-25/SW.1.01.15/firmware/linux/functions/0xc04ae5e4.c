@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_utimes、arm_copy_from_user 的调用。
+// 功能：系统调用 348，按目录描述符及纳秒时间结构更新文件时间。
 // 名称：sys_utimensat
 // 地址：0xc04ae5e4
 // 组件：Linux

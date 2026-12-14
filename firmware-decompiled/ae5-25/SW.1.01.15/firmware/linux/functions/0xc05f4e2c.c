@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、dma_alloc_from_coherent 的调用。
+// 功能：在可中断的互斥锁下查找可用 DMA 块并按需分配。
 // 名称：sp_dma_pool_alloc
 // 地址：0xc05f4e2c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ptrace_notify、send_sig 的调用。
+// 功能：处理系统调用入口跟踪和审计条件，返回要执行的系统调用编号。
 // 名称：syscall_trace_enter
 // 地址：0xc040ef00
 // 组件：Linux

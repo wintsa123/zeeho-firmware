@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_nents、sg_next 的调用。
+// 功能：ChaCha20-Poly1305 平台实现，处理直接缓冲解密的独立子路径。
 // 名称：sp_chacha20poly1305_decrypt_zc_sb
 // 地址：0xc0600ff8
 // 组件：Linux

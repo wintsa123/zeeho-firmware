@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 current_is_single_threaded、copy_fs_struct 的调用。
+// 功能：系统调用 337，解析资源分离标志，按需复制或切换当前任务的共享上下文。
 // 名称：sys_unshare
 // 地址：0xc041ec40
 // 组件：Linux

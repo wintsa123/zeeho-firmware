@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_GetProcessID、gckKERNEL_DestroyProcessDB 的调用。
+// 功能：图形驱动内核接口按当前进程号处理图形设备的进程附加或分离，维护引用计数。
 // 名称：gckKERNEL_AttachProcess
 // 地址：0xc0570e58
 // 组件：Linux

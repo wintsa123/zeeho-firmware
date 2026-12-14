@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__memzero 的调用。
+// 功能：GPU 调试文件系统接口建立带等待队列及缓冲的调试文件节点。
 // 名称：gckDEBUGFS_CreateNode
 // 地址：0xc056f5b8
 // 组件：Linux

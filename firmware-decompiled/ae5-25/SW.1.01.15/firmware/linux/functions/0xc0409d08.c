@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_single_cpdo、vfp_double_cpdo 的调用。
+// 功能：按指令位域选择单精度或双精度 VFP 数据处理模拟器。
 // 名称：vfp_emulate_instruction.constprop.0
 // 地址：0xc0409d08
 // 组件：Linux

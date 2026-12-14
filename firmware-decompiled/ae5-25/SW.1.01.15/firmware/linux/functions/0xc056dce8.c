@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckHARDWARE_SetPowerManagementState、gckKERNEL_AddProcessDB 的调用。
+// 功能：图形驱动系统接口根据通知类型向图形子系统分派设备状态变化。
 // 名称：gckOS_Broadcast
 // 地址：0xc056dce8
 // 组件：Linux

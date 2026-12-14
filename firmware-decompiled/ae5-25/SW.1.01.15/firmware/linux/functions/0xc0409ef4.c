@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、vfp_sync_hwstate 的调用。
+// 功能：按线程通知类型清空或复制 +0xf8 起的 0x110 字节 VFP 状态区，按需使当前状态指针失效。
 // 名称：vfp_notifier
 // 地址：0xc0409ef4
 // 组件：Linux

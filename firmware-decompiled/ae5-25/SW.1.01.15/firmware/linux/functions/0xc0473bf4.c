@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strnlen_user、__kmalloc 的调用。
+// 功能：系统调用 385，核对标志和名称后创建内存文件并分配描述符。
 // 名称：sys_memfd_create
 // 地址：0xc0473bf4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Register_Sppsu_fops、printk 的调用。
+// 功能：为目标 UART 注册电源管理回调并启用对应电源配置。
 // 名称：sunplus_uart_sp_psu_activate
 // 地址：0xc05677d4
 // 组件：Linux

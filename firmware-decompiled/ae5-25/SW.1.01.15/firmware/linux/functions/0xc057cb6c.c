@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：GPU 硬件接口返回命令缓冲的对齐和预留空间要求。
 // 名称：gckHARDWARE_QueryCommandBuffer
 // 地址：0xc057cb6c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、_UnmapUserLogical 的调用。
+// 功能：图形驱动系统接口查找指定进程的映射记录，解除用户映射后释放记录。
 // 名称：gckOS_UnmapMemoryEx
 // 地址：0xc056bb28
 // 组件：Linux

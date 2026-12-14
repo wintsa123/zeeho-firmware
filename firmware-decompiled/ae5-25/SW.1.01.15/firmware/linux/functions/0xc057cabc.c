@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_GetPhysicalAddress、gckOS_UserLogicalToPhysical 的调用。
+// 功能：GPU 硬件接口转换逻辑地址以供硬件命令使用。
 // 名称：gckHARDWARE_ConvertLogical
 // 地址：0xc057cabc
 // 组件：Linux

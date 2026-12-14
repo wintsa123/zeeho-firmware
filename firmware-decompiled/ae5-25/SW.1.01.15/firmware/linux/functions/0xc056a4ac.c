@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__memzero 的调用。
+// 功能：图形设备接口创建系统接口、核心对象和显存资源，按硬件类型初始化图形设备。
 // 名称：gckGALDEVICE_Construct
 // 地址：0xc056a4ac
 // 组件：Linux

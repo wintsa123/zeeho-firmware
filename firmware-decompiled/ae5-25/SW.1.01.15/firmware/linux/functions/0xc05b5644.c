@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 misc_deregister、software_udf 的调用。
+// 功能：注销 BCH 设备并释放中断、时钟和寄存器映射。
 // 名称：sp_bch_remove
 // 地址：0xc05b5644
 // 组件：Linux

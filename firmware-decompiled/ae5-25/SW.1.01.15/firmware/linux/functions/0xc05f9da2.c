@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_dma_pool_free、crypto_ctx_exit 的调用。
+// 功能：ChaCha20-Poly1305 平台实现，释放 DMA 与硬件上下文。
 // 名称：sp_chacha20poly1305_exit
 // 地址：0xc05f9da2
 // 组件：Linux

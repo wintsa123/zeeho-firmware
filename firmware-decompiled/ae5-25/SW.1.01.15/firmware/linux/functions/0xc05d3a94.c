@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、sp_udc_done 的调用。
+// 功能：处理 USB EP8 批量 IN 请求并在结束时调用 sp_udc_done。
 // 名称：sp_ep8_bulkin
 // 地址：0xc05d3a94
 // 组件：Linux

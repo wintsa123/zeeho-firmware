@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 syscall_trace_exit、ret_to_user 的调用。
+// 功能：将系统调用结果保存到寄存器帧，调用 syscall_trace_exit 后返回用户态。
 // 名称：__sys_trace_return
 // 地址：0xc040dac0
 // 组件：Linux

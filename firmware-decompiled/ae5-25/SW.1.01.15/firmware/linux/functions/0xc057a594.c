@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Free、gckOS_DeleteMutex 的调用。
+// 功能：显存管理接口清理关联资源并销毁对象。
 // 名称：gckVIDMEM_Destroy
 // 地址：0xc057a594
 // 组件：Linux

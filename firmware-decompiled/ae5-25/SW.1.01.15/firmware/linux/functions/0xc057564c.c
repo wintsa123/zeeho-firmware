@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_Print 的调用。
+// 功能：图形驱动内核接口遍历并打印进程图形资源跟踪信息。
 // 名称：gckKERNEL_DumpProcessDB
 // 地址：0xc057564c
 // 组件：Linux

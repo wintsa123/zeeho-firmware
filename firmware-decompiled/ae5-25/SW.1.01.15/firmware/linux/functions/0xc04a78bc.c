@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable、user_path_at_empty 的调用。
+// 功能：系统调用 218，检查挂载关系，交换根挂载点并安置原根目录。
 // 名称：sys_pivot_root
 // 地址：0xc04a78bc
 // 组件：Linux

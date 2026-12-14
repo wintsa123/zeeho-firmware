@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckCONTEXT_Construct 的调用。
+// 功能：GPU 命令队列接口为调用方建立命令上下文关联。
 // 名称：gckCOMMAND_Attach
 // 地址：0xc05743b4
 // 组件：Linux

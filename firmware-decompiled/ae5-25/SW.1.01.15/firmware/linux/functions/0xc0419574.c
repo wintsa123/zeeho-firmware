@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：按锁编号执行平台 TSET 获取操作，编号不合法时记录错误。
 // 名称：sp_tset_lock
 // 地址：0xc0419574
 // 组件：Linux

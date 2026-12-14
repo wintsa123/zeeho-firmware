@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 platform_get_resource、__release_region 的调用。
+// 功能：释放 CBDMA 内存区域、映射和中断并唤醒等待者。
 // 名称：sp_cbdma_remove
 // 地址：0xc0418ed8
 // 组件：Linux

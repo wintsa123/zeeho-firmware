@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strndup_user、copy_mount_options 的调用。
+// 功能：系统调用 21，复制路径、类型及挂载数据并提交挂载处理。
 // 名称：sys_mount
 // 地址：0xc04a77f8
 // 组件：Linux

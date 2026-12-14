@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfs_fstat、cp_new_stat 的调用。
+// 功能：系统调用 108，按描述符读取文件属性并转换为本机 stat 结构。
 // 名称：sys_newfstat
 // 地址：0xc04959d0
 // 组件：Linux

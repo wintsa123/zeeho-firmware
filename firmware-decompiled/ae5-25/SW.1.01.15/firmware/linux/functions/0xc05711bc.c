@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_CopyFromUserData、gckOS_MapUserPointer 的调用。
+// 功能：图形驱动内核接口根据复制选项建立用户缓冲映射或把数据复制到内核。
 // 名称：gckKERNEL_OpenUserData
 // 地址：0xc05711bc
 // 组件：Linux

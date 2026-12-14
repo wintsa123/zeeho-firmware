@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_GetPhysicalAddress 的调用。
+// 功能：GPU 硬件接口生成图形 MMU 的状态设置记录。
 // 名称：gckHARDWARE_SetMMUStates
 // 地址：0xc057ccc8
 // 组件：Linux

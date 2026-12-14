@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、SCARRY4 的调用。
+// 功能：系统调用 363，核对线程组及线程编号，提交附带用户数据的信号。
 // 名称：sys_rt_tgsigqueueinfo
 // 地址：0xc0427660
 // 组件：Linux

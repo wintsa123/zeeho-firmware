@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckKERNEL_FindDatabase、gckOS_Print 的调用。
+// 功能：图形驱动内核接口输出按进程或类别统计的显存使用量。
 // 名称：gckKERNEL_DumpVidMemUsage
 // 地址：0xc0575740
 // 组件：Linux

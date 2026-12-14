@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、Register_Sppsu_fops 的调用。
+// 功能：注册平台电源回调，准备 I²C 主控制器及 DMA 寄存器映射和适配器。
 // 名称：sp_i2c_probe
 // 地址：0xc05ee658
 // 组件：Linux

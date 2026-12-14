@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、printk 的调用。
+// 功能：选择并应用 Cortex-A7 时钟参数，通过 usleep_range 等待时钟切换。
 // 名称：sp_clk_set_ca7
 // 地址：0xc0550e34
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_parse_version、shmctl_down 的调用。
+// 功能：系统调用 308，分派共享内存段的属性查询、变更和删除操作。
 // 名称：sys_shmctl
 // 地址：0xc04feb4c
 // 组件：Linux

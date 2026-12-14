@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __platform_driver_register、platform_device_register 的调用。
+// 功能：注册 CBDMA 平台驱动及设备并报告失败。
 // 名称：sp_cbdma_modinit
 // 地址：0xc07e2328
 // 组件：Linux

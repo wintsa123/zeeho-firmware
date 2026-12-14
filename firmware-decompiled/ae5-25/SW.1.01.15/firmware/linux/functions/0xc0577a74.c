@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_GetTicks、gckCOMMAND_EnterCommit 的调用。
+// 功能：GPU 事件接口整理事件列表并在命令队列中安排硬件通知。
 // 名称：gckEVENT_Submit
 // 地址：0xc0577a74
 // 组件：Linux

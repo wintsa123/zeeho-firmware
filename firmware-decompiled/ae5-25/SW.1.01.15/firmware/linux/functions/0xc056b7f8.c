@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：图形驱动系统接口通过内存分配器操作表 +0x10 建立内核虚拟映射。
 // 名称：gckOS_CreateKernelVirtualMapping
 // 地址：0xc056b7f8
 // 组件：Linux

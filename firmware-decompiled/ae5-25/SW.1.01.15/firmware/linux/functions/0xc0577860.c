@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckEVENT_AllocateRecord、gckOS_MemCopy 的调用。
+// 功能：GPU 事件接口处理图形命令提交完成通知。
 // 名称：gckEVENT_CommitDone
 // 地址：0xc0577860
 // 组件：Linux

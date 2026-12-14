@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、DataSynchronizationBarrier 的调用。
+// 功能：处理 USB 设备控制器中断，分派 EP3、EP8、EP9 和 EP11 等端点事件。
 // 名称：sp_udc_irq
 // 地址：0xc05d6a5c
 // 组件：Linux

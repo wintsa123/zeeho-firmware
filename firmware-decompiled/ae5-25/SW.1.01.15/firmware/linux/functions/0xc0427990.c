@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_sigaction、arm_copy_to_user 的调用。
+// 功能：系统调用 174，校验信号集大小，安装或读取实时信号处理动作。
 // 名称：sys_rt_sigaction
 // 地址：0xc0427990
 // 组件：Linux

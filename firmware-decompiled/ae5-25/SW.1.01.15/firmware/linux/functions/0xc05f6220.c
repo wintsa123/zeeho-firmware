@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_dma_pool_free、crypto_ctx_exit 的调用。
+// 功能：释放分组密码的 DMA 缓冲和上下文。
 // 名称：sp_blkcipher_exit
 // 地址：0xc05f6220
 // 组件：Linux

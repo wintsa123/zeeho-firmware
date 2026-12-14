@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_get_type_from_user_constprop_0、lookup_user_key 的调用。
+// 功能：系统调用 309，校验类型、描述与数据后向目标密钥环提交新增或更新请求。
 // 名称：sys_add_key
 // 地址：0xc05011a4
 // 组件：Linux

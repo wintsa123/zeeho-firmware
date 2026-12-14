@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_ReleaseMutex 的调用。
+// 功能：图形驱动堆接口释放此前分配的内存。
 // 名称：gckHEAP_Free
 // 地址：0xc0578dbc
 // 组件：Linux

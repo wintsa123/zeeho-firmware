@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、gckOS_Print 的调用。
+// 功能：图形驱动系统接口核对设备状态，在加锁保护下更新指定偏移的图形寄存器。
 // 名称：gckOS_WriteRegister
 // 地址：0xc056c1f4
 // 组件：Linux

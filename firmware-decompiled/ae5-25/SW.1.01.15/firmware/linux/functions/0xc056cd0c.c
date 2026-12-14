@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AllocatePagedMemoryEx 的调用。
+// 功能：图形驱动系统接口通过分页内存分配接口建立驱动可管理的页集合。
 // 名称：gckOS_AllocatePagedMemory
 // 地址：0xc056cd0c
 // 组件：Linux

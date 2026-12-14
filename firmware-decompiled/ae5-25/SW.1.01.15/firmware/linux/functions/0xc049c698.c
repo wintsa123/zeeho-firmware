@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getname_flags、filename_create 的调用。
+// 功能：系统调用 324，按目录描述符和文件模式建立节点。
 // 名称：sys_mknodat
 // 地址：0xc049c698
 // 组件：Linux

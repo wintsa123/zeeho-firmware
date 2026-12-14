@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_vpid、pid_task 的调用。
+// 功能：图形驱动系统接口按进程号查找任务并复制进程名称。
 // 名称：gckOS_GetProcessNameByPid
 // 地址：0xc056e8b8
 // 组件：Linux

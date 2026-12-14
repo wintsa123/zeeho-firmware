@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_clk_get_pllc、sp_clk_get_dpll 的调用。
+// 功能：按时钟编号分派平台时钟频率查询。
 // 名称：sp_clk_get
 // 地址：0xc0550fa8
 // 组件：Linux

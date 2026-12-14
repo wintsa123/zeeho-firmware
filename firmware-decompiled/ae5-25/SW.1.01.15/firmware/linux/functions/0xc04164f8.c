@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_bootup_prot_get_device、printk 的调用。
+// 功能：按池编号查找分配设备，处理启动保护设备并报告无效编号。
 // 名称：sp_get_devive_by_pool
 // 地址：0xc04164f8
 // 组件：Linux

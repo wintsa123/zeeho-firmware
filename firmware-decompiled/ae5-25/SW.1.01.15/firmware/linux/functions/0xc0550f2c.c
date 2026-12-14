@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按选择字段查询 PLLH 子时钟频率表。
 // 名称：sp_clk_lookup_pllh_subclk.part.0
 // 地址：0xc0550f2c
 // 组件：Linux

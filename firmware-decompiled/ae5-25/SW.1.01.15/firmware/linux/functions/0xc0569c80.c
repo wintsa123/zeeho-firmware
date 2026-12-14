@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、seq_printf 的调用。
+// 功能：按进程数据库内容生成图形资源调试报告。
 // 名称：gc_db_show
 // 地址：0xc0569c80
 // 组件：Linux

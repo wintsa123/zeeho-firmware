@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_sync_hwstate、mmiocpy 的调用。
+// 功能：同步硬件寄存器并复制用户 VFP 上下文，为信号帧保存状态。
 // 名称：vfp_preserve_user_clear_hwstate
 // 地址：0xc0409fac
 // 组件：Linux

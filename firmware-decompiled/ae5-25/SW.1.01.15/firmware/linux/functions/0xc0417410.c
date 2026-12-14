@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：在互斥锁保护下更新 IPC 挂起状态。
 // 名称：sp_ipc_suspend_set
 // 地址：0xc0417410
 // 组件：Linux

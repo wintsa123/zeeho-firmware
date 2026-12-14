@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfree、kfree 的调用。
+// 功能：图形驱动系统接口回收原子计数器存储。
 // 名称：gckOS_AtomDestroy
 // 地址：0xc056ca78
 // 组件：Linux

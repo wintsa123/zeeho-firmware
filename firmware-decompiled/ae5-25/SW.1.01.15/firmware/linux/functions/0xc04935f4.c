@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_sendfile、arm_copy_from_user 的调用。
+// 功能：系统调用 239，在描述符之间传送文件数据，按需回写 64 位输入偏移。
 // 名称：sys_sendfile64
 // 地址：0xc04935f4
 // 组件：Linux

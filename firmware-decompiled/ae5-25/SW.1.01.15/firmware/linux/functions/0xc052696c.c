@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、find_vpid 的调用。
+// 功能：系统调用 314，按目标范围设置 I/O 优先级。
 // 名称：sys_ioprio_set
 // 地址：0xc052696c
 // 组件：Linux

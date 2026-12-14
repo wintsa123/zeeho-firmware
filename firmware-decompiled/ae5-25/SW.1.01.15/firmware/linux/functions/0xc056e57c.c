@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、idr_find_slowpath 的调用。
+// 功能：图形驱动系统接口删除用户信号引用并在最后一次引用释放时回收记录。
 // 名称：gckOS_DestroyUserSignal
 // 地址：0xc056e57c
 // 组件：Linux

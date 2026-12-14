@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__free_pages 的调用。
+// 功能：图形驱动系统接口清理关联资源并销毁对象。
 // 名称：gckOS_Destroy
 // 地址：0xc056b678
 // 组件：Linux

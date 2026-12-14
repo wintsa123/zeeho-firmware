@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckDEBUGFS_DIR_Init、_DefaultAlloctorInit 的调用。
+// 功能：图形驱动系统接口初始化分配器调试目录并逐项构造内存分配器。
 // 名称：gckOS_ImportAllocators
 // 地址：0xc056fef8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 uart_get_baud_rate、__udivsi3 的调用。
+// 功能：取得串口波特率并计算分频值，更新线路格式和串口超时。
 // 名称：sunplus_uart_ops_set_termios
 // 地址：0xc056712c
 // 组件：Linux

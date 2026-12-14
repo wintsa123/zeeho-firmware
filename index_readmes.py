@@ -245,6 +245,8 @@ def component(c, diag, pages, review):
         refs += ' · [回调表](callbacks.md)'
     if c['group'] == 'wireless/realtek':
         refs += ' · [地址换算和分支约定](../realtek-review.md)'
+    if c['group'] == 'archives':
+        refs += ' · [归档与链接后插件对照](../libnl-review.md)'
     if details['candidates']:
         refs += ' · [内嵌载荷与地址映射](../embedded-review.md)'
     pages[base] = [f'# {title}', '[上级分类](../README.md) · ' + refs, summary(stats),
@@ -322,6 +324,8 @@ def generate():
                       '更新正文、组件索引、复查记录和总清单的摘要与计数后，在仓库根运行 `python3 index_readmes.py` 更新变化的页面，再运行 `python3 index_readmes.py --check`。']
         if folder.name == 'firmware':
             lines += ['[主固件入口复核与 DSP 载荷范围](recovery.md)']
+        if folder.name == 'archives':
+            lines += ['[libnl 选项、队列解析器和外部调用](libnl-review.md)']
         if folder.name == 'realtek':
             lines += ['[分支约定、段地址换算与复核范围](realtek-review.md)']
         if folder.name == 'elf':

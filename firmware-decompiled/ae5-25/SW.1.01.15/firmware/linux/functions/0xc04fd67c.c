@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_parse_version、semctl_down 的调用。
+// 功能：系统调用 300，分派信号量集合的状态查询、赋值和删除操作。
 // 名称：sys_semctl
 // 地址：0xc04fd67c
 // 组件：Linux

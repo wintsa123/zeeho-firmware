@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 can_do_mlock_part_0、lru_add_drain_all 的调用。
+// 功能：系统调用 152，根据标志请求锁定已有或将来创建的内存映射。
 // 名称：sys_mlockall
 // 地址：0xc047da28
 // 组件：Linux

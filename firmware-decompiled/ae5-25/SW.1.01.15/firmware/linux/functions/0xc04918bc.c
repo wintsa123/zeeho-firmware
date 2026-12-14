@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、tty_vhangup_self 的调用。
+// 功能：系统调用 111，校验权限并对当前控制终端发起挂断。
 // 名称：sys_vhangup
 // 地址：0xc04918bc
 // 组件：Linux

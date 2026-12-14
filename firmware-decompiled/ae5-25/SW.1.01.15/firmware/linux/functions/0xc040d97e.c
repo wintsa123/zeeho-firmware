@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 context_tracking_user_enter、software_udf 的调用。
+// 功能：通知用户态上下文进入，切换寄存器组恢复用户栈及返回地址，最后执行异常返回。
 // 名称：no_work_pending
 // 地址：0xc040d97e
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devm_request_threaded_irq、dev_err 的调用。
+// 功能：绑定平台看门狗中断并向 watchdog 子系统登记设备。
 // 名称：sp_wd_probe
 // 地址：0xc05f0604
 // 组件：Linux

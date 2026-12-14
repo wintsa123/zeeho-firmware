@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gpio_set_first、gpio_set_master 的调用。
+// 功能：将指定 GPIO 切到主控输出，按第二参数是否为零驱动 MCU 看门狗状态并打印函数名。
 // 名称：cfmoto_set_mcu_watchdog_status
 // 地址：0xc040f060
 // 组件：Linux

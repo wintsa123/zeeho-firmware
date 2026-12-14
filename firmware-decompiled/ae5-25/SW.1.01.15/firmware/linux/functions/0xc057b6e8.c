@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_CreateUserVirtualMapping、gckKERNEL_AllocateNameFromPointer 的调用。
+// 功能：GPU 上下文接口把上下文缓冲映射到可访问的逻辑地址。
 // 名称：gckCONTEXT_MapBuffer
 // 地址：0xc057b6e8
 // 组件：Linux

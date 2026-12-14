@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_chunk_free、set_page_attr 的调用。
+// 功能：更新页面缓存属性并释放相应分块。
 // 名称：sp_chunk_free_cache
 // 地址：0xc04167ec
 // 组件：Linux

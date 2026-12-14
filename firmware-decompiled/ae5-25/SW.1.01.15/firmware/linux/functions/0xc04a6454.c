@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable、user_path_mountpoint_at 的调用。
+// 功能：系统调用 52，解析挂载目标及卸载标志，提交卸载处理。
 // 名称：sys_umount
 // 地址：0xc04a6454
 // 组件：Linux

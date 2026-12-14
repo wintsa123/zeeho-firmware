@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_ReleaseMutex、gckOS_ReleaseSemaphore 的调用。
+// 功能：GPU 命令队列接口完成提交临界区并释放同步资源。
 // 名称：gckCOMMAND_ExitCommit
 // 地址：0xc05736e4
 // 组件：Linux

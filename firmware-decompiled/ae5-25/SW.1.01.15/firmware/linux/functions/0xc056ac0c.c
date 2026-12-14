@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 up、kthread_stop 的调用。
+// 功能：图形设备接口通知图形处理线程停止并回收线程引用。
 // 名称：gckGALDEVICE_Stop_Threads
 // 地址：0xc056ac0c
 // 组件：Linux

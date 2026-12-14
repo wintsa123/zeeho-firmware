@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _NewQueue、gckHARDWARE_WaitLink 的调用。
+// 功能：GPU 命令队列接口启动设备处理路径。
 // 名称：gckCOMMAND_Start
 // 地址：0xc0573750
 // 组件：Linux

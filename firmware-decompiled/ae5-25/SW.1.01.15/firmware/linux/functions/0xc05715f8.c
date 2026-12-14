@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Allocate、gckOS_ZeroMemory 的调用。
+// 功能：图形驱动内核接口构造整数编号表及其同步对象。
 // 名称：gckKERNEL_CreateIntegerDatabase
 // 地址：0xc05715f8
 // 组件：Linux

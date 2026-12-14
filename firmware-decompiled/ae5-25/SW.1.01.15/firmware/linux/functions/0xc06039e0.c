@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_register_ahash_alg 的调用。
+// 功能：批量注册平台异步散列算法。
 // 名称：sp_register_ahash_algs
 // 地址：0xc06039e0
 // 组件：Linux

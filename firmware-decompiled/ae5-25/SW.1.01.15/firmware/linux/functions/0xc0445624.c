@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、hrtimer_nanosleep 的调用。
+// 功能：系统调用 162，读取请求的睡眠间隔，执行可被信号打断的高精度等待。
 // 名称：sys_nanosleep
 // 地址：0xc0445624
 // 组件：Linux

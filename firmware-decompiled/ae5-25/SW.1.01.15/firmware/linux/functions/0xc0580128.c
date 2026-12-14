@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_ResetGPU、_ResetGPU 的调用。
+// 功能：GPU 硬件接口经平台或内部复位路径重置图形核心并重新初始化硬件。
 // 名称：gckHARDWARE_Reset
 // 地址：0xc0580128
 // 组件：Linux

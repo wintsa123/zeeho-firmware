@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、debugfs_create_file 的调用。
+// 功能：GPU 调试文件系统接口遍历文件描述表并创建调试文件，失败时清理。
 // 名称：gckDEBUGFS_DIR_CreateFiles
 // 地址：0xc056ef88
 // 组件：Linux

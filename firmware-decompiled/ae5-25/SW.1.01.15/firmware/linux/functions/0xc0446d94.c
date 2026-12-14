@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、__memzero 的调用。
+// 功能：系统调用 265，依据时钟编号、标志与时间参数分派定时等待。
 // 名称：sys_clock_nanosleep
 // 地址：0xc0446d94
 // 组件：Linux

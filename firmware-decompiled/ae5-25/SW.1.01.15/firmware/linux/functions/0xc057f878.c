@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_GetProcessID、gckOS_GetThreadID 的调用。
+// 功能：GPU 硬件接口协调 GPU 电源状态转换及相关同步操作。
 // 名称：gckHARDWARE_SetPowerManagementState
 // 地址：0xc057f878
 // 组件：Linux

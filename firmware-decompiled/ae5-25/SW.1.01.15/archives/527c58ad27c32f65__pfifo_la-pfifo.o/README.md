@@ -2,9 +2,9 @@
 
 # pfifo_la-pfifo.o · ARM:LE:32:v8 · 527c58ad27c3
 
-[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [归档与链接后插件对照](../libnl-review.md)
 
-正文 3 · 未确认 3 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 3 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
 原件路径 `filesystems/spsdk/lib/libnl/cli/qdisc/pfifo.a`
 
@@ -16,9 +16,9 @@
 
 静态库成员。以下功能依据静态注释推断。
 
-- [0x10000](functions/0x10000.c) 功能未能确认；代码段的 Thumb 入口，缺少重定位信息，自指分支不能证明递归或死循环。
-- [0x101f8](functions/0x101f8.c) 功能未能确认；初始化段的 Thumb 入口，缺少重定位信息，自指分支不能证明递归或死循环。
-- [0x10208](functions/0x10208.c) 功能未能确认；清理段的 Thumb 入口，缺少重定位信息，自指分支不能证明递归或死循环。
+- [0x10000](functions/0x10000.c) 解析 pfifo 队列允许的分组数量，用无符号整数设置上限，帮助路径打印后返回。
+- [0x101f8](functions/0x101f8.c) pfifo 注册段按 .data+0x30 取队列描述符，推定调用 nl\_cli\_tc\_register。
+- [0x10208](functions/0x10208.c) pfifo 注销段按 .data+0x30 取队列描述符，推定调用 nl\_cli\_tc\_unregister。
 
 ## 调用线索
 

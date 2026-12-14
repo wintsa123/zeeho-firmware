@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sockfd_lookup_light、fput 的调用。
+// 功能：系统调用 374，遍历消息数组进行批量发送，按条写回已发送长度。
 // 名称：sys_sendmmsg
 // 地址：0xc0617c4c
 // 组件：Linux

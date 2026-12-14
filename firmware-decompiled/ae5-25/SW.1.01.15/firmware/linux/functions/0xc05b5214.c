@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、mutex_unlock 的调用。
+// 功能：取得自动 BCH 纠错结果并解锁，异常时进入 BCH 复位分支。
 // 名称：sp_autobch_result
 // 地址：0xc05b5214
 // 组件：Linux

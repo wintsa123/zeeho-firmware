@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sunplus_uart_sp_psu_activate、sunplus_uart_ops_request_port 的调用。
+// 功能：先激活串口电源，配置标志位 0 置位时将端口类型设为 199 并申请区域。
 // 名称：sunplus_uart_ops_config_port
 // 地址：0xc056784c
 // 组件：Linux

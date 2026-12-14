@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_udc_handle_ep0s、enable_irq 的调用。
+// 功能：在延迟工作中完成 EP0 配置处理并重新启用中断。
 // 名称：sp_udc_configure_work
 // 地址：0xc05d8508
 // 组件：Linux

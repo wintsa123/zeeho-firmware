@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、printk 的调用。
+// 功能：初始化 USB 设备控制器的寄存器和中断设置。
 // 名称：sp_udc_enable.constprop.0
 // 地址：0xc05d4164
 // 组件：Linux

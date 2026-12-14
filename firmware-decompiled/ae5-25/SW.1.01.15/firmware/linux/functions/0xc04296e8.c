@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、do_prlimit 的调用。
+// 功能：系统调用 75，读取用户提供的资源限制并提交更新。
 // 名称：sys_setrlimit
 // 地址：0xc04296e8
 // 组件：Linux

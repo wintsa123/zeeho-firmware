@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckENTRYQUEUE_Dequeue、gckOS_ReadRegisterEx 的调用。
+// 功能：GPU 事件接口记录触发的硬件事件标志。
 // 名称：gckEVENT_Interrupt
 // 地址：0xc0578168
 // 组件：Linux

@@ -1,12 +1,10 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：注册 basic 分类器描述符，解析入口为 0x10688。
 // 名称：_INIT_1
 // 地址：0x105b0
 // 组件：basic.so
-// 反编译器：Ghidra 12.2
+// 反编译器：ARM/Thumb 指令及动态重定位复核，手工还原伪 C
 
 void _INIT_1(void)
-
 {
-  (*(code *)&LAB_00010500)(0x21098);
-  return;
+  nl_cli_tc_register(&DAT_00021098);
 }

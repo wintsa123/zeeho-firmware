@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sockfd_lookup_light、move_addr_to_kernel 的调用。
+// 功能：系统调用 282，将用户地址复制到内核后交给套接字绑定操作。
 // 名称：sys_bind
 // 地址：0xc061768c
 // 组件：Linux

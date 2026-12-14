@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_get_double、vfp_double_normalise_denormal 的调用。
+// 功能：VFP 双精度路径，模拟加法，调用展开数加法后规格化并舍入。
 // 名称：vfp_double_fadd
 // 地址：0xc040cf94
 // 组件：Linux

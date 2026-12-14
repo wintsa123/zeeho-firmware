@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_DestroySemaphore、gckOS_DeleteMutex 的调用。
+// 功能：GPU 硬件接口清理关联资源并销毁对象。
 // 名称：gckHARDWARE_Destroy
 // 地址：0xc057c568
 // 组件：Linux

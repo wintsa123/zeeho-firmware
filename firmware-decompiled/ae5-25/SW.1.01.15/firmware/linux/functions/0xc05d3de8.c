@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、printk 的调用。
+// 功能：依据描述符设置 USB 设备端点并启用传输。
 // 名称：sp_udc_ep_enable
 // 地址：0xc05d3de8
 // 组件：Linux

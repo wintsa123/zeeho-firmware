@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、idr_find_slowpath 的调用。
+// 功能：图形驱动系统接口释放映射引用，必要时移除编号并释放信号对象。
 // 名称：gckOS_UnmapSignal
 // 地址：0xc056e428
 // 组件：Linux

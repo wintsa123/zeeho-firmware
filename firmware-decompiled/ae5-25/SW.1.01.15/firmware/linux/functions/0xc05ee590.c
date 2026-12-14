@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _sp_i2cm_psu_power_part_0、hal_i2cm_enable 的调用。
+// 功能：恢复 I²C 控制器电源并调用 hal_i2cm_enable。
 // 名称：sp_i2c_resume
 // 地址：0xc05ee590
 // 组件：Linux

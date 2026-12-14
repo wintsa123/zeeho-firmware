@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_create_group、printk 的调用。
+// 功能：为启动保护设备创建 sysfs 属性组，失败时打印错误码。
 // 名称：sp_bootup_prot_create_sysfs
 // 地址：0xc04170b0
 // 组件：Linux

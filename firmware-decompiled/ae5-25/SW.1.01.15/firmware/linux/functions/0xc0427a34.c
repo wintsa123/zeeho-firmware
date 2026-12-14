@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_4、do_sigaction 的调用。
+// 功能：系统调用 67，在旧版用户信号结构与内核动作结构间转换并调用 do_sigaction。
 // 名称：sys_sigaction
 // 地址：0xc0427a34
 // 组件：Linux

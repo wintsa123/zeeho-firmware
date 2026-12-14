@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_work_pending、local_restart 的调用。
+// 功能：调用 do_work_pending 处理返回用户态前的任务，必要时恢复参数并跳回 local_restart。
 // 名称：slow_work_pending
 // 地址：0xc040d958
 // 组件：Linux

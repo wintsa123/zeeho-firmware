@@ -1,12 +1,12 @@
-// 功能：通过过程链接表转发对 nl_cli_cls_parse_ematch 的调用。
+// 功能：通过 GOT 槽 0x21034 尾跳至 nl_cli_cls_parse_ematch 的当前绑定，保留调用方寄存器参数和 LR。
 // 名称：nl_cli_cls_parse_ematch
 // 地址：0x10578
 // 组件：basic.so
-// 反编译器：Ghidra 12.2
+// 反编译器：ARM/Thumb 指令及动态重定位复核，手工还原伪 C
 
+// 寄存器伪代码。装载器填入外部目标，原型和栈参数沿用上层调用。
 void nl_cli_cls_parse_ematch(void)
-
 {
-  nl_cli_cls_parse_ematch();
-  return;
+  r12 = 0x21034;
+  pc = *(code **)r12;
 }

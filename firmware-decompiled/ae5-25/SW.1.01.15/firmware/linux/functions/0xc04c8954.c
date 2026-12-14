@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_pid_make_inode、d_set_d_op 的调用。
+// 功能：创建描述符信息文件的 inode，绑定目录项操作后重新校验。
 // 名称：proc_fdinfo_instantiate
 // 地址：0xc04c8954
 // 组件：Linux

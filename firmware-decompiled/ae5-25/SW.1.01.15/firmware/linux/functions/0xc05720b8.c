@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_ReleaseMutex 的调用。
+// 功能：图形驱动内核接口从共享缓冲取出内容并回填请求参数。
 // 名称：gckKERNEL_ReadShBuffer
 // 地址：0xc05720b8
 // 组件：Linux

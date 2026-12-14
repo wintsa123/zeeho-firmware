@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_GetPhysicalAddress、gckOS_WriteRegisterEx 的调用。
+// 功能：GPU 硬件接口应用图形 MMU 的页表与控制配置。
 // 名称：gckHARDWARE_SetMMU
 // 地址：0xc057f2b8
 // 组件：Linux

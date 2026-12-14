@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_dma_map_page、DataSynchronizationBarrier 的调用。
+// 功能：经 DMA 读取闪存页，结合时序调整与 BCH 结果处理数据。
 // 名称：sp_spinand_read_page
 // 地址：0xc05b4290
 // 组件：Linux

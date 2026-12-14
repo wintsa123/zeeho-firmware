@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_get_float、vfp_single_normalise_denormal 的调用。
+// 功能：VFP 单精度路径，模拟乘法并把乘积交给规格化和舍入路径。
 // 名称：vfp_single_fmul
 // 地址：0xc040b25c
 // 组件：Linux

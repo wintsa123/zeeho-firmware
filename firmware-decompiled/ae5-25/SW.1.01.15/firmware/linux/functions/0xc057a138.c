@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AtomSetMask 的调用。
+// 功能：GPU 页表接口标记图形页表变更并请求地址转换缓存刷新。
 // 名称：gckMMU_Flush
 // 地址：0xc057a138
 // 组件：Linux

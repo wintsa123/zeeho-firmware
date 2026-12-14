@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、printk 的调用。
+// 功能：轮询 USB 控制器状态，更新定时器并按状态通知等待者或切换 USB。
 // 名称：sp_udc_state_polling
 // 地址：0xc05d59a4
 // 组件：Linux

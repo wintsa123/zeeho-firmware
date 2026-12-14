@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、uart_console_write 的调用。
+// 功能：在串口控制台写入路径中保存中断状态并委托 uart_console_write。
 // 名称：sunplus_console_write
 // 地址：0xc05674e0
 // 组件：Linux

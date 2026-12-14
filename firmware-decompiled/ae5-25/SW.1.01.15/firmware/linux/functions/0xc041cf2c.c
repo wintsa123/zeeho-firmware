@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、DataSynchronizationBarrier 的调用。
+// 功能：记录重启提示，延时循环后通过内存屏障和平台寄存器提交重启。
 // 名称：sp_restart
 // 地址：0xc041cf2c
 // 组件：Linux

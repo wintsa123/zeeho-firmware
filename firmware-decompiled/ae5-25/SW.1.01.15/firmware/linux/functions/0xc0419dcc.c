@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、strcpy 的调用。
+// 功能：从平台配置区定位键与分隔符，将值复制到输出缓冲。
 // 名称：sp_config_get_string
 // 地址：0xc0419dcc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_udc_nuke_constprop_0、DataSynchronizationBarrier 的调用。
+// 功能：清理挂起请求后停用 USB 设备端点。
 // 名称：sp_udc_ep_disable
 // 地址：0xc05d5e34
 // 组件：Linux

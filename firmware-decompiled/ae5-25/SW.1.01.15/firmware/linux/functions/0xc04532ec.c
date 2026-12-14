@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、strncpy_from_user 的调用。
+// 功能：系统调用 129，检查卸载条件，处理模块退出和资源回收。
 // 名称：sys_delete_module
 // 地址：0xc04532ec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 v7_dma_flush_range 的调用。
+// 功能：图形驱动系统接口通过平台 DMA 缓存刷新路径同步指定内存区间。
 // 名称：gckOS_CacheFlush
 // 地址：0xc056dca0
 // 组件：Linux

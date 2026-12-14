@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_Allocate 的调用。
+// 功能：GPU 事件接口取得用于记录延后操作的事件结构。
 // 名称：gckEVENT_AllocateRecord
 // 地址：0xc0576a80
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_dma_pool_free、crypto_ctx_exit 的调用。
+// 功能：AES-GCM 平台实现，释放 DMA 与硬件上下文。
 // 名称：sp_aes_gcm_exit
 // 地址：0xc05f7488
 // 组件：Linux

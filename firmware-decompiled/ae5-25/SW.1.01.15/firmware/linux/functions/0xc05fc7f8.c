@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_ctx_queue、crypto_ctx_wait 的调用。
+// 功能：AES-GCM 平台实现，提交数据变换请求。
 // 名称：sp_aes_gcm_do_crypt
 // 地址：0xc05fc7f8
 // 组件：Linux

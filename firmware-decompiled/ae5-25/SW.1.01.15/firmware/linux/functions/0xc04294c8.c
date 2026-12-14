@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_prlimit、arm_copy_to_user 的调用。
+// 功能：系统调用 191，返回指定资源的当前软限制和硬限制。
 // 名称：sys_getrlimit
 // 地址：0xc04294c8
 // 组件：Linux

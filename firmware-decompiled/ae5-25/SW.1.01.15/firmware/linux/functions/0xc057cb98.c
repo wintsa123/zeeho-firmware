@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckCOMMAND_Reserve、gckCOMMAND_Execute 的调用。
+// 功能：GPU 硬件接口生成图形地址转换缓存刷新命令。
 // 名称：gckHARDWARE_FlushMMU
 // 地址：0xc057cb98
 // 组件：Linux

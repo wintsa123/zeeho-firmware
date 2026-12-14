@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_getitimer、arm_copy_to_user 的调用。
+// 功能：系统调用 105，读取进程间隔计时器并将当前值写入用户区。
 // 名称：sys_getitimer
 // 地址：0xc0445ad8
 // 组件：Linux

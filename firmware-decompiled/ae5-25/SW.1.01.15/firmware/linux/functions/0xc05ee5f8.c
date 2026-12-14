@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _sp_i2cm_psu_power_part_0、i2c_del_adapter 的调用。
+// 功能：移除 I²C 适配器并释放传输缓冲、控制器与中断资源。
 // 名称：sp_i2c_remove
 // 地址：0xc05ee5f8
 // 组件：Linux

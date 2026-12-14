@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __task_pid_nr_ns 的调用。
+// 功能：图形驱动系统接口查询调用进程在 PID 命名空间中的进程号。
 // 名称：gckOS_GetProcessID
 // 地址：0xc056de30
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_dma_map_page、mmiocpy 的调用。
+// 功能：协调 BCH 编码、DMA 页写入和时序调整。
 // 名称：sp_spinand_write_page
 // 地址：0xc05b3e28
 // 组件：Linux

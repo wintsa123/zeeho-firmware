@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_GetProcessID、gckKERNEL_QueryVideoMemory 的调用。
+// 功能：图形驱动内核接口按用户请求类型分派显存、命令提交、事件及硬件状态操作。
 // 名称：gckKERNEL_Dispatch
 // 地址：0xc0572174
 // 组件：Linux

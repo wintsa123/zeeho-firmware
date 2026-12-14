@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 import_single_range、sockfd_lookup_light 的调用。
+// 功能：系统调用 292，接收套接字数据并按需将来源地址复制给调用方。
 // 名称：sys_recvfrom
 // 地址：0xc06179ac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sockfd_lookup_light、sock_setsockopt 的调用。
+// 功能：系统调用 294，按协议层次设置套接字选项。
 // 名称：sys_setsockopt
 // 地址：0xc0617a50
 // 组件：Linux

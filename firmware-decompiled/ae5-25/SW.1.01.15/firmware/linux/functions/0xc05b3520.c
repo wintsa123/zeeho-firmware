@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：分配并填充 Linux 和 User 两项闪存分区描述。
 // 名称：sunplus_parse_cfg_partitions
 // 地址：0xc05b3520
 // 组件：Linux

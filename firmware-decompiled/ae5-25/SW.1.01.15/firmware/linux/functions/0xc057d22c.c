@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_ReadRegisterEx、gckOS_WriteRegisterEx 的调用。
+// 功能：GPU 硬件接口读取图形性能寄存器并写入调用方的统计结构。
 // 名称：gckHARDWARE_QueryProfileRegisters
 // 地址：0xc057d22c
 // 组件：Linux

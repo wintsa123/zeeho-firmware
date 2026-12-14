@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_clk_init、printk 的调用。
+// 功能：初始化平台时钟并配置架构定时器。
 // 名称：sp_timer_init
 // 地址：0xc07e1a2a
 // 组件：Linux

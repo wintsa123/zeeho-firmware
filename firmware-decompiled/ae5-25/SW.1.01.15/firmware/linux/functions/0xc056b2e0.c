@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__memzero 的调用。
+// 功能：图形驱动系统接口建立管理对象并初始化关联资源。
 // 名称：gckOS_Construct
 // 地址：0xc056b2e0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_register_blkcipher_alg 的调用。
+// 功能：逐项登记平台支持的分组密码算法。
 // 名称：sp_register_blkcipher_algs
 // 地址：0xc05f702c
 // 组件：Linux

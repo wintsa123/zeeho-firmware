@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_MemoryBarrier、gckOS_AtomSetMask 的调用。
+// 功能：GPU 硬件接口构造请求硬件产生指定事件的命令记录。
 // 名称：gckHARDWARE_Event
 // 地址：0xc057c8b4
 // 组件：Linux

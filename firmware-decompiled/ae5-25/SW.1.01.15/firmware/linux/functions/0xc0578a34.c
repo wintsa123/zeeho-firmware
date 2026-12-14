@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AllocateMemory、gckOS_Allocate 的调用。
+// 功能：图形驱动堆接口建立管理对象并初始化关联资源。
 // 名称：gckHEAP_Construct
 // 地址：0xc0578a34
 // 组件：Linux

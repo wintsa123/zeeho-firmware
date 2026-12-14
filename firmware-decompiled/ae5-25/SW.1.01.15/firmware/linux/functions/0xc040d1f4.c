@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_get_float、vfp_double_normaliseround 的调用。
+// 功能：VFP 双精度路径，把无符号整数转换为浮点值并舍入。
 // 名称：vfp_double_fuito
 // 地址：0xc040d1f4
 // 组件：Linux

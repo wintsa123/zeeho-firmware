@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 user_path_at_empty、chmod_common 的调用。
+// 功能：系统调用 333，相对于目录描述符解析路径后变更文件权限。
 // 名称：sys_fchmodat
 // 地址：0xc04913b8
 // 组件：Linux

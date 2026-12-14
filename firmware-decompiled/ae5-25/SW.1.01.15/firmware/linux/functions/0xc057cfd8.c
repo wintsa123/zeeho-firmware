@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_ReleaseMutex 的调用。
+// 功能：GPU 硬件接口设置图形硬件的电源管理开关。
 // 名称：gckHARDWARE_SetPowerManagement
 // 地址：0xc057cfd8
 // 组件：Linux

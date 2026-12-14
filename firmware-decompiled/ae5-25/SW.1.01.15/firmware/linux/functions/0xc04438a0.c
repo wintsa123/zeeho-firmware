@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_gettimeofday、arm_copy_to_user 的调用。
+// 功能：系统调用 78，将当前时间和可选时区信息写入用户缓冲。
 // 名称：sys_gettimeofday
 // 地址：0xc04438a0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_to_user、arm_copy_from_user 的调用。
+// 功能：系统调用 175，校验实时信号集长度，按选项更新阻塞信号并返回旧集合。
 // 名称：sys_rt_sigprocmask
 // 地址：0xc0426edc
 // 组件：Linux

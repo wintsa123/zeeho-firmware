@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、vfp_preserve_user_clear_hwstate 的调用。
+// 功能：保存并清理用户浮点硬件状态，将 VFP 上下文复制到信号帧。
 // 名称：preserve_vfp_context
 // 地址：0xc040f4d0
 // 组件：Linux

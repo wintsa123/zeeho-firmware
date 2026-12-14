@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：将待写数据复制到 SPI NAND 缓冲区并维护当前位置。
 // 名称：sp_spinand_write_buf
 // 地址：0xc05b3648
 // 组件：Linux

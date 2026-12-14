@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 platform_device_register、hal_pwm_set_duty 的调用。
+// 功能：注册板级平台设备并应用 PWM 占空比配置。
 // 名称：sp_init
 // 地址：0xc07e1a54
 // 组件：Linux

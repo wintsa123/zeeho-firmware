@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、mutex_lock 的调用。
+// 功能：图形驱动系统接口分配常驻内存页并建立内核虚拟地址和跟踪记录。
 // 名称：gckOS_AllocateNonPagedMemory
 // 地址：0xc056bc58
 // 组件：Linux

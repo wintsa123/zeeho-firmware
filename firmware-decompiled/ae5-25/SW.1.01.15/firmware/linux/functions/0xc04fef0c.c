@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write_killable、find_vma 的调用。
+// 功能：系统调用 306，查找指定地址的共享内存映射并解除关联。
 // 名称：sys_shmdt
 // 地址：0xc04fef0c
 // 组件：Linux

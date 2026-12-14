@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_Allocate 的调用。
+// 功能：图形驱动内核接口为指针登记并分配驱动对象名。
 // 名称：gckKERNEL_AllocateNameFromPointer
 // 地址：0xc0571c08
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_ReleaseMutex 的调用。
+// 功能：图形驱动内核接口归还整数编号并移除对应记录。
 // 名称：gckKERNEL_FreeIntegerId
 // 地址：0xc0571b68
 // 组件：Linux

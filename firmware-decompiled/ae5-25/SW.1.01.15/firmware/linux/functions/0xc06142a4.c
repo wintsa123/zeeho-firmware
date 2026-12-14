@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、devm_kmalloc 的调用。
+// 功能：初始化 SPI NAND 等待队列，映射平台资源并登记设备。
 // 名称：sp_spinand_probe
 // 地址：0xc06142a4
 // 组件：Linux

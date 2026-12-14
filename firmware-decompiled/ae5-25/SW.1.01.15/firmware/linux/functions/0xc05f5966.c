@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 platform_get_resource、printk 的调用。
+// 功能：映射硬件加速器资源，建立传输环并申请中断。
 // 名称：sp_crypto_probe
 // 地址：0xc05f5966
 // 组件：Linux

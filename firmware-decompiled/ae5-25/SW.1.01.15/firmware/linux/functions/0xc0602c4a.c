@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_unregister_aeads 的调用。
+// 功能：注销平台 AEAD 算法并清理记录。
 // 名称：sp_aead_finit
 // 地址：0xc0602c4a
 // 组件：Linux

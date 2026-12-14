@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、mutex_lock 的调用。
+// 功能：图形驱动系统接口建立用户内存与 GPU 页表的对应关系，并登记映射资源。
 // 名称：gckOS_MapUserMemory
 // 地址：0xc056d3a8
 // 组件：Linux

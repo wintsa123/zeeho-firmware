@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_propagate_nan、vfp_single_normalise_denormal 的调用。
+// 功能：VFP 单精度路径，估算有效数后计算平方根，处理特殊值及舍入。
 // 名称：vfp_single_fsqrt
 // 地址：0xc040b600
 // 组件：Linux

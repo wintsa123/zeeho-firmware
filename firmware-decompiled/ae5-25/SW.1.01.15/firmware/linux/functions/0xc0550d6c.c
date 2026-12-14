@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__udivsi3 的调用。
+// 功能：解析 DPLL 分频字段并计算时钟频率。
 // 名称：sp_clk_get_dpll
 // 地址：0xc0550d6c
 // 组件：Linux

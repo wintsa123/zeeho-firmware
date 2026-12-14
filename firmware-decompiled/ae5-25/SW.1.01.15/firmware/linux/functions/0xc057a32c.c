@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Free 的调用。
+// 功能：显存管理接口释放虚拟显存节点及关联记录。
 // 名称：gckVIDMEM_DestroyVirtual
 // 地址：0xc057a32c
 // 组件：Linux

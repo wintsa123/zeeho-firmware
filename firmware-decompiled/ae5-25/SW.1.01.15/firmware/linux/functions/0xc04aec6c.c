@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fd_statfs、do_statfs_native 的调用。
+// 功能：系统调用 100，按描述符读取所在文件系统统计量并转换为用户结构。
 // 名称：sys_fstatfs
 // 地址：0xc04aec6c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_task_by_vpid、ptrace_may_access 的调用。
+// 功能：系统调用 339，查询目标线程的健壮互斥链表头及结构长度。
 // 名称：sys_get_robust_list
 // 地址：0xc0451554
 // 组件：Linux

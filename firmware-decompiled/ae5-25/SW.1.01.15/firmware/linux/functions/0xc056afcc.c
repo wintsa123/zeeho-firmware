@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckKERNEL_QueryPointerFromName、gckOS_UnmapMemory 的调用。
+// 功能：图形驱动内核接口解除当前进程中对应的内存映射。
 // 名称：gckKERNEL_UnmapMemory
 // 地址：0xc056afcc
 // 组件：Linux

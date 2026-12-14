@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckVIDMEM_HANDLE_Lookup、gckVIDMEM_Unlock 的调用。
+// 功能：图形驱动内核接口查找句柄并请求解除显存节点的锁定。
 // 名称：gckKERNEL_UnlockVideoMemory
 // 地址：0xc0570cd4
 // 组件：Linux

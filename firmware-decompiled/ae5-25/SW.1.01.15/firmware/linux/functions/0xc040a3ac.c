@@ -1,14 +1,13 @@
-// 功能：功能未能确认；通过 &UNK_c040a3b4 + param_1 * 8 处的函数指针间接调用。
+// 功能：根据 r0 的索引读取 VFP d0 至 d31，r0、r1 接收 64 位原始数据。索引 32 返回零。
 // 名称：vfp_get_double
 // 地址：0xc040a3ac
 // 组件：Linux
-// 反编译器：Ghidra 12.2
+// 反编译器：Thumb 指令及 VFP 寄存器分派复核，手工还原伪 C
 
-void vfp_get_double(int param_1)
-
+/* 仅描述已核实的索引 0 至 32。VFP_D 表示寄存器组，实际指令按 8 字节步长跳转，无范围检查。 */
+ulonglong vfp_get_double(uint index)
 {
-                    /* WARNING: Could not recover jumptable at 0xc040a3b2. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*(code *)(&UNK_c040a3b4 + param_1 * 8))();
-  return;
+  if (index == 32)
+    return 0;
+  return VFP_D[index];
 }

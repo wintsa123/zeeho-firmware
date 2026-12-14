@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_FreeNonPagedMemory 的调用。
+// 功能：图形驱动系统接口通过常驻内存释放接口回收连续区间。
 // 名称：gckOS_FreeContiguous
 // 地址：0xc056d1ac
 // 组件：Linux

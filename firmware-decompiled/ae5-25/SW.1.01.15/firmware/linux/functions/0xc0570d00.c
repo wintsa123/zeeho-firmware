@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckKERNEL_QueryProcessDB 的调用。
+// 功能：图形驱动内核接口汇总指定进程的图形资源使用数据。
 // 名称：gckKERNEL_QueryDatabase
 // 地址：0xc0570d00
 // 组件：Linux

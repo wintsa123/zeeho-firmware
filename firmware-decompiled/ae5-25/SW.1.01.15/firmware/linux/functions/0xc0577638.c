@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckEVENT_AllocateRecord、gckOS_MemCopy 的调用。
+// 功能：GPU 事件接口登记同步信号通知事件。
 // 名称：gckEVENT_Signal
 // 地址：0xc0577638
 // 组件：Linux

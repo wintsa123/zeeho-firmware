@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、_AddFree 的调用。
+// 功能：GPU 页表接口按扩展参数为指定图形地址范围申请页表项。
 // 名称：gckMMU_AllocatePagesEx
 // 地址：0xc0579d5c
 // 组件：Linux

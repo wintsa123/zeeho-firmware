@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、vfp_save_state 的调用。
+// 功能：准备内核 NEON 运算上下文，必要时保存用户浮点状态。
 // 名称：kernel_neon_begin
 // 地址：0xc0409cc4
 // 组件：Linux

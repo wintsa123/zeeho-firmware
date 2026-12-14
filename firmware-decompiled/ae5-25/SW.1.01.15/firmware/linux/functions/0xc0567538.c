@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_config_get_int、printk 的调用。
+// 功能：读取 bt_in_where 和 uadma1_port 等平台配置，选择蓝牙与串口 DMA 使用的端口。
 // 名称：sunplus_uart_init_config
 // 地址：0xc0567538
 // 组件：Linux

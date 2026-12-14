@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 13 · 未确认 3 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 16 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libnl/cli/qdisc/ingress.so`
 
@@ -16,13 +16,13 @@
 
 共享库。以下功能依据静态注释推断。
 
-- [0x103f0](functions/0x103f0.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x10414](functions/0x10414.c) 直接返回，伪代码中未见其他操作。
-- [0x10440](functions/0x10440.c) 直接返回，伪代码中未见其他操作。
+- [0x103e0](functions/0x103e0.c) 注册 ingress 队列描述符，解析入口为 0x104b8。
+- [0x103f0](functions/0x103f0.c) 取性能分析钩子 \_\_gmon\_start\_\_ 的动态槽，未绑定时返回，否则尾跳 0x103a8。
+- [0x10414](functions/0x10414.c) 检查事务内存克隆表的注销范围。本件首尾地址相同，直接返回，未进入 \_ITM\_deregisterTMCloneTable 路径。
 
 ## 调用线索
 
-[0x10360](functions/0x10360.c) → [0x103f0](functions/0x103f0.c) · [0x10474](functions/0x10474.c) → [0x10414](functions/0x10414.c)
+[0x10360](functions/0x10360.c) → [0x103f0](functions/0x103f0.c) · [0x10474](functions/0x10474.c) → [0x10414](functions/0x10414.c) · [0x104b4](functions/0x104b4.c) → [0x10440](functions/0x10440.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

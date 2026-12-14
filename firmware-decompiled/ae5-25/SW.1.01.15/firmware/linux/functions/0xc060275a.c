@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、mmiocpy 的调用。
+// 功能：ChaCha20-Poly1305 平台实现，分派解密请求并处理认证结果。
 // 名称：sp_chacha20poly1305_decrypt
 // 地址：0xc060275a
 // 组件：Linux

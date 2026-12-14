@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfp_get_float 的调用。
+// 功能：比较单精度浮点操作数，生成比较条件和特殊值状态。
 // 名称：vfp_compare.constprop.0
 // 地址：0xc040abec
 // 组件：Linux

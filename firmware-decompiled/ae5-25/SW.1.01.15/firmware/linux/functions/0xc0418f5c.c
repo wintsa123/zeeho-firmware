@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__mutex_init 的调用。
+// 功能：建立 CBDMA 互斥锁和等待队列，取得平台资源并映射寄存器。
 // 名称：sp_cbdma_probe
 // 地址：0xc0418f5c
 // 组件：Linux

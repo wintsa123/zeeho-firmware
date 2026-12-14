@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_GetProfileTick 的调用。
+// 功能：GPU 硬件接口读取硬件状态计时器的统计结果。
 // 名称：gckHARDWARE_QueryStateTimer
 // 地址：0xc0580798
 // 组件：Linux

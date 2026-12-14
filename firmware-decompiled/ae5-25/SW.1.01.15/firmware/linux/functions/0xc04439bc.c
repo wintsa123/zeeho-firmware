@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、do_sys_settimeofday64 的调用。
+// 功能：系统调用 79，从用户区读取时间和可选时区后提交系统时钟更新。
 // 名称：sys_settimeofday
 // 地址：0xc04439bc
 // 组件：Linux

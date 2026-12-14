@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_remove、kfree 的调用。
+// 功能：GPU 调试文件系统接口移除调试目录下已登记的文件并释放记录。
 // 名称：gckDEBUGFS_DIR_RemoveFiles
 // 地址：0xc056f080
 // 组件：Linux

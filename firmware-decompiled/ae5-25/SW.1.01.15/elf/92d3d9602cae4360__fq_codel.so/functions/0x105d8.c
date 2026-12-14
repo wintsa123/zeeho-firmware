@@ -1,12 +1,10 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：注册 fq_codel 队列描述符，解析入口为 0x106b0。
 // 名称：_INIT_1
 // 地址：0x105d8
 // 组件：fq_codel.so
-// 反编译器：Ghidra 12.2
+// 反编译器：ARM/Thumb 指令及动态重定位复核，手工还原伪 C
 
 void _INIT_1(void)
-
 {
-  (*(code *)&LAB_00010540)(0x210c4);
-  return;
+  nl_cli_tc_register(&DAT_000210c4);
 }

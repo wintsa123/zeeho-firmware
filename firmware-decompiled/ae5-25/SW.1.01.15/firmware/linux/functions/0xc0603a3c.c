@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_unregister_ahash、kfree 的调用。
+// 功能：注销异步散列算法并回收记录。
 // 名称：sp_hash_finit
 // 地址：0xc0603a3c
 // 组件：Linux

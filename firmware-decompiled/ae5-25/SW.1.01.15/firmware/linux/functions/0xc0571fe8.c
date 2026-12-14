@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_ReleaseMutex 的调用。
+// 功能：图形驱动内核接口校验长度并向共享缓冲写入数据。
 // 名称：gckKERNEL_WriteShBuffer
 // 地址：0xc0571fe8
 // 组件：Linux

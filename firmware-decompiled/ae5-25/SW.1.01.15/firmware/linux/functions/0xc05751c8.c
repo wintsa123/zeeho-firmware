@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckKERNEL_FindDatabase、gckVIDMEM_HANDLE_Lookup 的调用。
+// 功能：图形驱动内核接口释放指定进程持有的图形资源和跟踪数据。
 // 名称：gckKERNEL_DestroyProcessDB
 // 地址：0xc05751c8
 // 组件：Linux

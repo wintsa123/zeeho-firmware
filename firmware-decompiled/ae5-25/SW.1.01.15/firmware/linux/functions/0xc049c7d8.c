@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getname_flags、filename_create 的调用。
+// 功能：系统调用 323，相对目录描述符解析路径并创建目录。
 // 名称：sys_mkdirat
 // 地址：0xc049c7d8
 // 组件：Linux

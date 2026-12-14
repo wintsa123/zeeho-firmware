@@ -9,7 +9,7 @@
     "misidentified": 2,
     "entries": 5,
     "functions": 3,
-    "unconfirmed": 3,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -22,14 +22,20 @@
       "mode": "Thumb",
       "old_status": "new",
       "relative_path": "functions/0x10000.c",
-      "sha256": "84f3065dd5fe57c81118c9009db8ed1a20aff02099cf2075475e7057be5cf37c",
-      "unconfirmed": true,
-      "source": "section",
+      "sha256": "f2047d1b1a92ea008f960de3f92ba3041da33c3f2f8b25896d7915810ffee9f6",
+      "source": "independent",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。比对链接后重定位目标"
+      "reason": "选项表 .data+0x0 与同包插件的长选项和编号逐项一致。0x10038 后检查 −1 和 h，0x10054 恢复 PC。同包 ingress.so（aa8419597a8bdc2b）0x104b8 的动态符号和参数流用于还原外部调用",
+      "flow_status": "conditional",
+      "flow_evidence": "对照 ingress.so 0x104b8，本段 2 个自指 BL 为链接占位，外部符号按参数流与已链接调用位置推断",
+      "analysis_evidence": "选项表 .data+0x0 与同包插件的长选项和编号逐项一致。0x10038 后检查 −1 和 h，0x10054 恢复 PC。同包 ingress.so（aa8419597a8bdc2b）0x104b8 的动态符号和参数流用于还原外部调用",
+      "prior_sha256": "84f3065dd5fe57c81118c9009db8ed1a20aff02099cf2075475e7057be5cf37c",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "prior_reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
+      "original_flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。比对链接后重定位目标",
+      "flow_review": "归档只保留调用点的占位编码，链接目标依据同包插件推定",
+      "reviewed": true
     },
     {
       "address": "0x10038",
@@ -54,14 +60,23 @@
       "mode": "Thumb",
       "old_status": "new",
       "relative_path": "functions/0x10158.c",
-      "sha256": "009acb366db3ac6570e5e10bbbd8d965d58ea949de64f08f91ebda9d43ca7132",
-      "unconfirmed": true,
-      "source": "section",
+      "sha256": "399003ed7d6d2970eacfdc78defe90767350d38c11a87fbe1f88a91f37e7ddfd",
+      "source": "independent",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text.startup Thumb，入口 ldr r0, [pc, #4]。比对链接后重定位目标"
+      "reason": ".text.startup 保留描述符偏移 .data+0x20，同包 ingress.so（aa8419597a8bdc2b）0x103e0 的调用与描述符对应关系为 0x1015a 对应 0x21058，跳板绑定 nl_cli_tc_register",
+      "flow_status": "conditional",
+      "flow_evidence": "0x1015a 处的 B.W 为链接占位，动态插件的 0x103e6 B.W 到 0x10380，重定位符号为 nl_cli_tc_register",
+      "analysis_evidence": ".text.startup 保留描述符偏移 .data+0x20，同包 ingress.so（aa8419597a8bdc2b）0x103e0 的调用与描述符对应关系为 0x1015a 对应 0x21058，跳板绑定 nl_cli_tc_register",
+      "original_warnings": [
+        "/* WARNING: Do nothing block with infinite loop */"
+      ],
+      "prior_sha256": "009acb366db3ac6570e5e10bbbd8d965d58ea949de64f08f91ebda9d43ca7132",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "prior_reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
+      "original_flow_evidence": ".text.startup Thumb，入口 ldr r0, [pc, #4]。比对链接后重定位目标",
+      "flow_review": "归档只保留调用点的占位编码，链接目标依据同包插件推定",
+      "reviewed": true
     },
     {
       "address": "0x10168",
@@ -70,14 +85,23 @@
       "mode": "Thumb",
       "old_status": "new",
       "relative_path": "functions/0x10168.c",
-      "sha256": "48bfa45dbc4d840ba0bdcf1add8076717b426aedb75d87e9f63e710662fc59b4",
-      "unconfirmed": true,
-      "source": "section",
+      "sha256": "41db90f1b274ccb1a901178bec4ac08dde0227fe6579c0a9b3f8cb7d8e58cfd6",
+      "source": "independent",
       "control_flow_warning": true,
       "status": "written",
-      "reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text.exit Thumb，入口 ldr r0, [pc, #4]。比对链接后重定位目标"
+      "reason": ".text.exit 保留描述符偏移 .data+0x20，同包 ingress.so（aa8419597a8bdc2b）0x103d0 的调用与描述符对应关系为 0x1016a 对应 0x21058，跳板绑定 nl_cli_tc_unregister",
+      "flow_status": "conditional",
+      "flow_evidence": "0x1016a 处的 B.W 为链接占位，动态插件的 0x103d6 B.W 到 0x103c0，重定位符号为 nl_cli_tc_unregister",
+      "analysis_evidence": ".text.exit 保留描述符偏移 .data+0x20，同包 ingress.so（aa8419597a8bdc2b）0x103d0 的调用与描述符对应关系为 0x1016a 对应 0x21058，跳板绑定 nl_cli_tc_unregister",
+      "original_warnings": [
+        "/* WARNING: Do nothing block with infinite loop */"
+      ],
+      "prior_sha256": "48bfa45dbc4d840ba0bdcf1add8076717b426aedb75d87e9f63e710662fc59b4",
+      "prior_commit": "15ddd48c3ffc32845c7f507606fca464163fc318",
+      "prior_reason": "独立指定 Thumb 节入口，调用目标缺少重定位信息",
+      "original_flow_evidence": ".text.exit Thumb，入口 ldr r0, [pc, #4]。比对链接后重定位目标",
+      "flow_review": "归档只保留调用点的占位编码，链接目标依据同包插件推定",
+      "reviewed": true
     }
   ]
 }

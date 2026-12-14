@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckKERNEL_DestroyProcessDB、gckEVENT_Submit 的调用。
+// 功能：图形驱动内核接口按指定进程处理设备附加和分离，更新进程数据库。
 // 名称：gckKERNEL_AttachProcessEx
 // 地址：0xc0570f14
 // 组件：Linux
